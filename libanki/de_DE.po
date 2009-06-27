@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: libanki_de_DE\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2009-06-26 09:47+0900\n"
-"PO-Revision-Date: 2009-06-19 19:18+0100\n"
+"PO-Revision-Date: 2009-06-27 02:32+0100\n"
 "Last-Translator: Michael Jürges <michael.juerges@googlemail.com>\n"
 "Language-Team: Deutsch <de@li.org>\n"
 "MIME-Version: 1.0\n"
@@ -45,12 +45,16 @@ msgstr ""
 "Der Import unterstützt nur eine aktive Kartenvorlage. Bitte deaktiviere\n"
 "alle Kartenvorlagen bis auf eine."
 
-#: stats.py:343 stats.py:347 stats.py:351
+#: stats.py:343
+#: stats.py:347
+#: stats.py:351
 #, python-format
 msgid "%(partOf)d of %(totalSum)d"
 msgstr "%(partOf)d von %(totalSum)d"
 
-#: stats.py:271 stats.py:278 stats.py:301
+#: stats.py:271
+#: stats.py:278
+#: stats.py:301
 #, python-format
 msgid "%s ago"
 msgstr "vor %s"
@@ -145,11 +149,14 @@ msgstr[0] "%s Jahr"
 msgstr[1] "%s Jahre"
 
 #: importing/csvfile.py:48
-#, fuzzy, python-format
+#, python-format
 msgid "'%(row)s' had %(num1)d fields, expected %(num2)d"
-msgstr "Zeile %(line)d hat %(num1)d Felder, erwarte %(num2)d"
+msgstr "'%(row)s' hat %(num1)d Felder, erwartet waren %(num2)d"
 
-#: stats.py:380 stats.py:383 stats.py:386 stats.py:389
+#: stats.py:380
+#: stats.py:383
+#: stats.py:386
+#: stats.py:389
 #, python-format
 msgid "<b>%(a)d</b> (<b>%(b)s</b>/day)"
 msgstr "<b>%(a)d</b> (<b>%(b)s</b>/Tag)"
@@ -188,7 +195,7 @@ msgstr ""
 "%(new)s"
 
 #: sync.py:240
-#, fuzzy, python-format
+#, python-format
 msgid ""
 "<table>\n"
 "<tr><td><b>Added/Changed&nbsp;&nbsp;&nbsp;</b></td>\n"
@@ -201,11 +208,10 @@ msgid ""
 msgstr ""
 "<table>\n"
 "<tr><td><b>Hinzugefügt/Geändert&nbsp;&nbsp;&nbsp;</b></td>\n"
-"<td><b>Lokal&nbsp;&nbsp;&nbsp;</b></td><td><b>Server</b></td></tr>\n"
+"<td><b>Hier&nbsp;&nbsp;&nbsp;</b></td><td><b>Server</b></td></tr>\n"
 "<tr><td>Karten</td><td>%(lc)d</td><td>%(rc)d</td></tr>\n"
 "<tr><td>Fakten</td><td>%(lf)d</td><td>%(rf)d</td></tr>\n"
 "<tr><td>Modelle</td><td>%(lm)d</td><td>%(rm)d</td></tr>\n"
-"<tr><td>Media</td><td>%(lM)s</td><td>%(rM)s</td></tr>\n"
 "<tr><td>Statistiken</td><td>%(ls)s</td><td>%(rs)s</td></tr>\n"
 "</table>"
 
@@ -221,7 +227,9 @@ msgstr "Letzten Monat hinzugefügt"
 msgid "Added last week"
 msgstr "Letzte Woche hinzugefügt"
 
-#: exporting.py:55 exporting.py:235 importing/__init__.py:264
+#: exporting.py:55
+#: exporting.py:235
+#: importing/__init__.py:264
 msgid "Anki Deck (*.anki)"
 msgstr "Anki Stapeldatei (*.anki)"
 
@@ -299,7 +307,7 @@ msgstr "Richtige Antworten"
 
 #: importing/csvfile.py:83
 msgid "Couldn't determine format of file."
-msgstr ""
+msgstr "Konnte das Format der Datei nicht bestimmen."
 
 #: importing/__init__.py:266
 msgid "CueCard Deck (*.wcu)"
@@ -389,7 +397,7 @@ msgstr "Gelöscht: "
 #: media.py:242
 #, python-format
 msgid "Downloading %(a)d of %(b)d..."
-msgstr ""
+msgstr "Lade %(a)d von %(b)d herunter..."
 
 #: stats.py:274
 msgid "Due"
@@ -438,11 +446,13 @@ msgstr "Erstmalig letzte Woche"
 msgid "First-seen cards:"
 msgstr "Erstmalig gesehene Karten:"
 
-#: importing/__init__.py:57 importing/anki10.py:30
+#: importing/__init__.py:57
+#: importing/anki10.py:30
 msgid "Importing..."
 msgstr "Importiere..."
 
-#: stats.py:275 stats.py:366
+#: stats.py:275
+#: stats.py:366
 msgid "Interval"
 msgstr "Intervall"
 
@@ -462,7 +472,9 @@ msgstr "Vorheriges Intervall"
 msgid "Left"
 msgstr "Links"
 
-#: graphs.py:151 graphs.py:177 graphs.py:335
+#: graphs.py:151
+#: graphs.py:177
+#: graphs.py:335
 msgid "Mature"
 msgstr "Alt"
 
@@ -474,7 +486,9 @@ msgstr "Alte Karten:"
 msgid "Mature cards: <!--correct answers-->"
 msgstr "Alte Karten:"
 
-#: media.py:176 media.py:178 media.py:179
+#: media.py:176
+#: media.py:178
+#: media.py:179
 msgid "MediaMissing"
 msgstr "FehlendeMediendateien"
 
@@ -495,7 +509,8 @@ msgstr "Modell-Tags"
 msgid "Modify fields..."
 msgstr "Bearbeite Felder..."
 
-#: graphs.py:175 graphs.py:333
+#: graphs.py:175
+#: graphs.py:333
 msgid "New"
 msgstr "Neu"
 
@@ -615,7 +630,8 @@ msgstr "Zeige neue Karten in umgekehrter Reihenfolge des Hinzufügens"
 msgid "Spread new cards out through reviews"
 msgstr "Verteile neue Karten über die Wiederholungen"
 
-#: exporting.py:164 exporting.py:196
+#: exporting.py:164
+#: exporting.py:196
 msgid "Text files (*.txt)"
 msgstr "Textdateien (*.txt)"
 
@@ -627,7 +643,8 @@ msgstr "Text getrennt durch Tabulatoren oder Semikolons (*)"
 msgid "The current model didn't exist"
 msgstr "Das aktuelle Modell war nicht vorhanden"
 
-#: importing/csvfile.py:45 importing/wcu.py:29
+#: importing/csvfile.py:45
+#: importing/wcu.py:29
 msgid "The file was not in UTF8 format."
 msgstr "Die Datei ist nicht im UTF8-Format."
 
@@ -637,28 +654,28 @@ msgid "The next review is in <b>%s</b>."
 msgstr "Die nächste Wiederholung ist in <b>%s</b>."
 
 #: deck.py:778
-#, fuzzy, python-format
+#, python-format
 msgid "There is %d delayed new card."
 msgid_plural "There are %d delayed new cards."
 msgstr[0] "Es gibt <b>%d</b> wartende Karte."
 msgstr[1] "Es gibt <b>%d</b> wartende Karten."
 
 #: deck.py:792
-#, fuzzy, python-format
+#, python-format
 msgid "There is %d inactive card."
 msgid_plural "There are %d inactive cards."
-msgstr[0] "Es gibt <b>%d</b> ausgesetzte Karte."
-msgstr[1] "Es gibt <b>%d</b> ausgesetzte Karten."
+msgstr[0] "Es gibt <b>%d</b> inaktive Karte."
+msgstr[1] "Es gibt <b>%d</b> inaktive Karten."
 
 #: deck.py:799
-#, fuzzy, python-format
+#, python-format
 msgid "There is %d leech."
 msgid_plural "There are %d leeches."
-msgstr[0] "Es gibt <b>%d</b> wartende Karte."
-msgstr[1] "Es gibt <b>%d</b> wartende Karten."
+msgstr[0] "Es gibt <b>%d</b> Bremser."
+msgstr[1] "Es gibt <b>%d</b> Bremser."
 
 #: deck.py:785
-#, fuzzy, python-format
+#, python-format
 msgid "There is %d suspended card."
 msgid_plural "There are %d suspended cards."
 msgstr[0] "Es gibt <b>%d</b> ausgesetzte Karte."
@@ -710,7 +727,9 @@ msgstr "Aktualisiere Prioritäten..."
 msgid "Upgrading Deck..."
 msgstr "Aktualisiere Stapel..."
 
-#: graphs.py:150 graphs.py:176 graphs.py:334
+#: graphs.py:150
+#: graphs.py:176
+#: graphs.py:334
 msgid "Young"
 msgstr "Jung"
 
@@ -726,11 +745,16 @@ msgstr "Junge Karten: "
 msgid "[invalid question/answer format]"
 msgstr "[ungültiges Frage/Antwort-Format]"
 
-#: sync.py:231 sync.py:235
+#: sync.py:231
+#: sync.py:235
 msgid "all"
 msgstr "Alle"
 
-#: stats.py:368 stats.py:370 stats.py:372 stats.py:374 stats.py:376
+#: stats.py:368
+#: stats.py:370
+#: stats.py:372
+#: stats.py:374
+#: stats.py:376
 msgid "cards/day"
 msgstr "Karten/Tag"
 
@@ -749,51 +773,36 @@ msgstr "unbekannt"
 
 #~ msgid "%(count)s %(gradename)s kanji."
 #~ msgstr "%(count)s %(gradename)s Kanji."
-
 #~ msgid "%(gradename)s: %(count)s of %(total)s (%(percent)0.1f%%)."
 #~ msgstr "%(gradename)s: %(count)s von %(total)s (%(percent)0.1f%%)."
-
 #~ msgid "<h1>Kanji statistics</h1>The %d seen cards in this deck contain:"
 #~ msgstr "<h1>Kanji-Statistik</h1>Die %d gesehenen Karten in diesem Stapel enthalten:"
-
 #~ msgid "<h1>Missing</h1>"
 #~ msgstr "<h1>Fehlend</h1>"
-
 #~ msgid "<h1>Non-Jouyou</h1>"
 #~ msgstr "<h1>Nicht-Jouyou</h1>"
-
 #~ msgid "<h1>Seen</h1>"
 #~ msgstr "<h1>Gesehen</h1>"
-
 #~ msgid "<li>%d total unique kanji.</li>"
 #~ msgstr "<li>insgesamt %d verschiedene Kanji.</li>"
-
 #~ msgid "Anki deck (*.anki)"
 #~ msgstr "Anki Stapeldatei (*.anki)"
-
 #~ msgid "Anki decks (*.anki)"
 #~ msgstr "Anki Stapeldateien (*.anki)"
-
 #~ msgid "Cantonese"
 #~ msgstr "Kantonesisch"
-
 #~ msgid "Couldn't find pattern. The file should be a series of lines separated by tabs or semicolons."
 #~ msgstr "Kann kein Muster finden. Die Datei sollte aus einer Folge von durch Tabulatoren oder Semikolons getrennten Zeilen bestehen."
-
 #~ msgid "Japanese"
 #~ msgstr "Japanisch"
-
 #~ msgid "Jouyou levels:"
 #~ msgstr "Jouyou-Level:"
-
 #~ msgid "Line %(line)d doesn't match pattern '%(pat)s'"
 #~ msgstr "Zeile %(line)d entspricht nicht dem Muster '%(pat)s'"
-
 #~ msgid "Mandarin"
 #~ msgstr "Mandarin"
-
 #~ msgid "Rebuilding queue..."
 #~ msgstr "Warteschlange neu anlegen..."
-
 #~ msgid "The file had no non-empty lines."
 #~ msgstr "Die Datei hat keine nichtleeren Zeilen."
+
