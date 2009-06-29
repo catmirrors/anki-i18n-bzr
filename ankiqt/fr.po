@@ -7,9 +7,9 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Anki 0.3\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2009-06-26 09:49+0900\n"
-"PO-Revision-Date: 2008-09-24 02:36+0100\n"
-"Last-Translator: Emmanuel JARRI <emmanuel.jarri@gmail.com>\n"
+"POT-Creation-Date: 2009-06-23 16:48+0200\n"
+"PO-Revision-Date: 2009-06-26 23:53+0100\n"
+"Last-Translator: Jean-Pierre.Tosoni <j p  dot  t o s o n i  at  f r e e  dot  f r>\n"
 "Language-Team: LMS <anki_tradu@laurentsteffan.com>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -17,7 +17,40 @@ msgstr ""
 "X-Poedit-Language: French\n"
 "X-Poedit-Country: FRANCE\n"
 "X-Poedit-SourceCharset: utf-8\n"
-"X-Poedit-Basepath: /home/laurent/Japonais\n"
+"X-Poedit-Basepath: /usr/share/anki/ankiqt\n"
+"Plural-Forms: nplurals=2; plural=n != 1\n"
+
+#: ui/about.py:13
+#, python-format
+msgid ""
+"\n"
+"<center><img src=\":/icons/anki-logo-thin.png\"></center>\n"
+"<p>\n"
+"Anki is a friendly, intelligent spaced learning system. It's free and open\n"
+"source.<p>\n"
+"Version %(ver)s<br>\n"
+"<a href=\"http://ichi2.net/anki/\">Visit website</a></span>\n"
+"<p>\n"
+"Written by Damien Elmes, with patches, translation, testing and design from:<p>%(cont)s\n"
+"<p>\n"
+"If you have contributed and are not on this list, please get in touch.\n"
+"<p>\n"
+"A big thanks to all the people who have provided suggestions, bug reports and\n"
+"donations."
+msgstr ""
+"\n"
+"<center><img src=\":/icons/anki-logo-thin.png\"></center>\n"
+"<p>\n"
+"Anki est un système d'apprentissage par répétition espacée, intelligent et\n"
+"commode. Il est gratuit et open source.<p>\n"
+"Version %(ver)s<br>\n"
+"<a href=\"http://ichi2.net/anki/\">Visiter le site web</a></span>\n"
+"<p>\n"
+"Écrit par Damien Elmes, incluant les corrections, traductions, test et conception de :<p>%(cont)s\n"
+"<p>\n"
+"Si vous avez contribué mais que vous n'êtes pas dans cette liste, contactez moi.\n"
+"<p>\n"
+"Un grand merci à tous ceux qui ont fourni des suggestions, des rapports de bogue et des dons."
 
 #: ui/status.py:250
 msgid ""
@@ -31,415 +64,386 @@ msgid ""
 msgstr ""
 "\n"
 "<h1>Temps</h1>\n"
-"Anki mesure le temps que vous regardez les cartes.<br>\n"
+"Anki mesure le temps que vous passez à regarder les cartes.<br>\n"
 "Ceci permet d'estimer le temps restant, mais n'est pas <br>\n"
 "utilisé pour la planification des cartes.<br><br>\n"
-"Idéalement, le temps par carte est de 10 secondes<br>\n"
+"Idéalement, le temps par carte est de 10 secondes.<br>\n"
 "Cliquez sur le compteur pour en savoir plus."
 
 #: ui/sound.py:19
 msgid "  Stop"
-msgstr ""
+msgstr "  Stop"
 
-#: ui/main.py:1190
-#, fuzzy, python-format
+#: ui/main.py:1193
+#, python-format
 msgid " (Alt+%d)"
-msgstr "Alt+%d"
+msgstr " (Alt+%d)"
 
-#: ui/main.py:1187
+# Spécific to Darwin environment
+#: ui/main.py:1190
 #, python-format
 msgid " (Command+Option+%d)"
-msgstr ""
+msgstr " (Command+Option+%d)"
 
-#: ui/main.py:2120
+#: ui/main.py:2123
 msgid " (and proxy settings)"
-msgstr ""
+msgstr " (et les paramètres proxy)"
 
 #: ui/sync.py:167
-#, fuzzy, python-format
+#, python-format
 msgid " * %s fetching payload..."
-msgstr "Synchronisation des cartes..."
+msgstr " * %s récupération des données..."
 
 #: ui/sync.py:164
 #, python-format
 msgid " * %s no changes found."
-msgstr ""
+msgstr " * %s inchangé."
 
 #: ui/sync.py:161
 #, python-format
 msgid " * %s no longer exists."
-msgstr ""
+msgstr " * %s n'existe plus."
 
 #: forms/displayproperties.py:370
-#, fuzzy
 msgid " <b>When editing (overrides above):</b>"
-msgstr "<b>Lors de l'ajout/modification</b>"
+msgstr " <b>Lors de modifications (prioritaire sur ci-dessus)</b>"
 
 #: forms/displayproperties.py:366
-#, fuzzy
 msgid " <b>When reviewing and editing:</b>"
-msgstr "<b>Lors de l'ajout/modification</b>"
+msgstr "<b>Lors de révisions/modifications</b>"
 
-#: ui/main.py:459
-msgid " It has been suspended."
-msgstr ""
-
-#: ui/main.py:2350
+#: ui/main.py:2353
 msgid " Please ensure it is set correctly and then restart Anki."
-msgstr ""
+msgstr "Assurez-vous de la remettre à l'heure puis relancez Anki."
 
 #: ui/sync.py:169
 #, python-format
 msgid " applied %d modified cards."
-msgstr ""
+msgstr "%d cartes modifiées ont été traitées."
 
-#: ui/cardlist.py:1038
+#: ui/cardlist.py:1025
 #, python-format
 msgid "%(a)d of %(b)d fact updated"
 msgid_plural "%(a)d of %(b)d facts updated"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%(a)d sur %(b)d fait modifié"
+msgstr[1] "%(a)d sur %(b)d faits modifiés"
 
-#: ui/deckproperties.py:108
-#, fuzzy, python-format
+#: ui/deckproperties.py:105
+#, python-format
 msgid "%(name)s [%(facts)d fact]"
 msgid_plural "%(name)s [%(facts)d facts]"
-msgstr[0] "%(name)s [%(facts)d faits]"
+msgstr[0] "%(name)s [%(facts)d fait]"
 msgstr[1] "%(name)s [%(facts)d faits]"
 
-#: ui/status.py:231 ui/status.py:233 ui/status.py:238 ui/status.py:242
-#: ui/status.py:244 ui/status.py:246
+#: ui/status.py:231
+#: ui/status.py:233
+#: ui/status.py:238
+#: ui/status.py:242
+#: ui/status.py:244
+#: ui/status.py:246
 #, python-format
 msgid "%(partOf)d of %(totalSum)d"
-msgstr ""
+msgstr "%(partOf)d sur %(totalSum)d"
 
-#: ui/main.py:2264
-#, fuzzy, python-format
+#: ui/main.py:2267
+#, python-format
 msgid "%(path)s (%(due)d of %(cards)d due) - %(title)s"
-msgstr "%(path)s (%(facts)d faits, %(cards)d cartes) - %(title)s"
+msgstr "%(path)s (%(due)d cartes prêtes sur %(cards)d) - %(title)s"
 
-#: ui/getshared.py:92
+#: ui/getshared.py:126
 #, python-format
 msgid "%6d day ago"
 msgid_plural "%6d days ago"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "il y a %6d jour"
+msgstr[1] "il y a %6d jours"
 
 #: ui/exporting.py:76
 #, python-format
 msgid "%d exported."
 msgstr "%d exporté."
 
-#: ui/main.py:2683
+#: ui/main.py:2685
 #, python-format
 msgid "%d missing file found.<br>"
 msgid_plural "%d missing files found.<br>"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "trouvé %d fichier manquant.<br>"
+msgstr[1] "trouvé %d fichiers manquants.<br>"
 
-#: ui/main.py:2672
+#: ui/main.py:2674
 #, python-format
 msgid "%d missing reference."
 msgid_plural "%d missing references."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d référence manquante."
+msgstr[1] "%d références manquantes."
 
-#: ui/cardlist.py:534
-#, fuzzy, python-format
+#: ui/cardlist.py:521
+#, python-format
 msgid "%d selected"
 msgid_plural "%d selected"
-msgstr[0] "%(del)d effacé."
-msgstr[1] "%(del)d effacé."
+msgstr[0] "%d sélectionnée"
+msgstr[1] "%d sélectionnées"
 
-#: ui/main.py:2686
-#, fuzzy, python-format
+#: ui/main.py:2688
+#, python-format
 msgid "%d successfully retrieved."
-msgstr "Export réussi."
+msgstr "%d récupérés avec succès."
 
-#: ui/main.py:2674
-#, fuzzy, python-format
+#: ui/main.py:2676
+#, python-format
 msgid "%d unused file removed."
 msgid_plural "%d unused files removed."
-msgstr[0] ""
-"%(a)d références orphelines.\n"
-"%(b)d fichiers utilisés supprimés."
-msgstr[1] ""
-"%(a)d références orphelines.\n"
-"%(b)d fichiers utilisés supprimés."
+msgstr[0] "%d fichier inutilisé supprimé."
+msgstr[1] "%d fichiers inutilisés supprimés."
 
-#: ui/cardlist.py:212 ui/main.py:1159
+#: ui/cardlist.py:209
+#: ui/main.py:1162
 #, python-format
 msgid "%s ago"
 msgstr "Il y a %s "
 
-#: forms/main.py:1446
-#, fuzzy
+#: forms/main.py:1447
 msgid "&About..."
 msgstr "À &propos..."
 
 #: forms/cardlist.py:263
 msgid "&Actions"
-msgstr ""
+msgstr "&Actions"
 
-#: forms/deckproperties.py:341 forms/modelproperties.py:300
+#: forms/deckproperties.py:327
+#: forms/modelproperties.py:300
 #: forms/modelproperties.py:313
 msgid "&Add"
 msgstr "&Ajouter"
 
-#: forms/main.py:1431
-#, fuzzy
+#: forms/main.py:1432
 msgid "&Add Items..."
-msgstr "Ajouter des &faits..."
+msgstr "&Ajouter des cartes..."
 
-#: forms/deckproperties.py:353
+#: forms/deckproperties.py:339
 msgid "&Add Source"
-msgstr ""
+msgstr "&Ajouter une source"
 
 #: forms/cardlist.py:268
-#, fuzzy
 msgid "&Add Tags..."
-msgstr "Ajouter un marqueur..."
+msgstr "&Ajouter des marqueurs..."
 
-#: forms/main.py:1509
-#, fuzzy
+#: forms/main.py:1510
 msgid "&Bury Fact"
-msgstr "&Marquer la carte"
+msgstr "&Enterrer le fait"
 
-#: forms/main.py:1447
+#: forms/main.py:1448
 msgid "&Card Statistics"
 msgstr "Statistiques de la &carte"
 
-#: forms/main.py:1422
+#: forms/main.py:1423
 msgid "&Close"
 msgstr "Fermer"
 
 #: forms/cardlist.py:294
-#, fuzzy
 msgid "&Cram..."
-msgstr "&Forum..."
+msgstr "Ba&chotage..."
 
-#: forms/main.py:1449
-#, fuzzy
+#: forms/main.py:1450
 msgid "&Deck Properties..."
-msgstr "Propriétés du &paquet..."
+msgstr "Propriétés du pa&quet..."
 
-#: forms/main.py:1440
+#: forms/main.py:1441
 msgid "&Deck Statistics"
 msgstr "Statistiques du &paquet"
 
-#: forms/deckproperties.py:343 forms/modelproperties.py:303
+#: forms/deckproperties.py:329
+#: forms/modelproperties.py:303
 #: forms/modelproperties.py:318
 msgid "&Delete"
 msgstr "Effacer"
 
-#: forms/main.py:1491
-#, fuzzy
+#: forms/main.py:1492
 msgid "&Delete Card"
-msgstr "Effacer"
+msgstr "&Supprimer la carte"
 
-#: forms/deckproperties.py:354
-#, fuzzy
+#: forms/deckproperties.py:340
 msgid "&Delete Source"
-msgstr "Effacer carte"
+msgstr "&Supprimer la source"
 
 #: forms/cardlist.py:269
-#, fuzzy
 msgid "&Delete Tags..."
-msgstr "Supprimer le marqueur.."
+msgstr "&Supprimer des marqueurs.."
 
-#: forms/main.py:1484
+#: forms/main.py:1485
 msgid "&Disable All Plugins"
-msgstr ""
+msgstr "&Désactiver tous les Plugins"
 
 #: forms/cardlist.py:289
 msgid "&Documentation"
-msgstr ""
+msgstr "&Documentation"
 
-#: forms/main.py:1500
-#, fuzzy
+#: forms/main.py:1501
 msgid "&Donate..."
-msgstr "À &propos..."
+msgstr "Faire un &don..."
 
-#: forms/main.py:1410
-#, fuzzy
+#: forms/main.py:1411
 msgid "&Download"
-msgstr "À &propos..."
+msgstr "&Télécharger"
 
-#: forms/cardlist.py:262 forms/deckproperties.py:342 forms/main.py:1408
+#: forms/cardlist.py:262
+#: forms/deckproperties.py:328
+#: forms/main.py:1409
 msgid "&Edit"
 msgstr "Modifi&er"
 
-#: forms/main.py:1483
+#: forms/main.py:1484
 msgid "&Enable All Plugins"
-msgstr ""
+msgstr "Activ&er tous les Plugins"
 
-#: forms/main.py:1409
+#: forms/main.py:1410
 msgid "&File"
-msgstr ""
+msgstr "&Fichier"
 
 #: forms/cardlist.py:276
 msgid "&Find"
-msgstr ""
+msgstr "Rechercher (&F)"
 
-#: forms/main.py:1457
-#, fuzzy
+#: forms/main.py:1458
 msgid "&Fonts and Colours..."
-msgstr "Polices et couleurs"
+msgstr "P&olices et couleurs..."
 
-#: forms/main.py:1470
-#, fuzzy
+#: forms/main.py:1471
 msgid "&Forum..."
 msgstr "&Forum..."
 
 #: forms/cardlist.py:270
-#, fuzzy
 msgid "&Generate Cards..."
-msgstr "Effacer"
+msgstr "Générer les cartes..."
 
 #: forms/cardlist.py:264
 msgid "&Go"
-msgstr ""
+msgstr "Aller à (&G)"
 
-#: forms/main.py:1453
-#, fuzzy
+#: forms/main.py:1454
 msgid "&Graphs..."
-msgstr "&Graphiques"
+msgstr "&Graphiques..."
 
-#: forms/cardlist.py:265 forms/main.py:1407
+#: forms/cardlist.py:265
+#: forms/main.py:1408
 msgid "&Help"
-msgstr "&Aide"
+msgstr "Aid&e"
 
-#: forms/importing.py:105
+#: forms/importing.py:100
 msgid "&Import"
 msgstr "&Importer"
 
-#: forms/main.py:1451
-#, fuzzy
+#: forms/main.py:1452
 msgid "&Import..."
 msgstr "&Importer..."
 
 #: forms/cardlist.py:275
-#, fuzzy
 msgid "&Invert Selection"
-msgstr "Sélection vide"
+msgstr "&Inverser la sélection"
 
 #: forms/cardlist.py:286
-#, fuzzy
 msgid "&Last Card"
-msgstr "Carte précédente"
+msgstr "Dernière carte (&L)"
 
-#: forms/main.py:1390
+#: forms/main.py:1391
 msgid "&Learn More"
-msgstr ""
+msgstr "Continuer à apprendre (&L)"
 
-#: forms/main.py:1459
-#, fuzzy
+#: forms/main.py:1460
 msgid "&Mark Fact"
-msgstr "&Marquer la carte"
+msgstr "&Marquer le fait"
 
-#: forms/main.py:1418
-#, fuzzy
+#: forms/main.py:1419
 msgid "&New"
-msgstr "&Nouveau..."
+msgstr "&Nouveau"
 
 #: forms/cardlist.py:280
-#, fuzzy
 msgid "&Next Card"
-msgstr "Effacer"
+msgstr "Carte suiva&nte"
 
-#: forms/main.py:1482
-#, fuzzy
+#: forms/main.py:1483
 msgid "&Open Plugin Folder..."
-msgstr "Ouvrir l'exe&mple..."
+msgstr "Ouvrir le répertoire de plugin"
 
-#: forms/main.py:1420
-#, fuzzy
+#: forms/main.py:1421
 msgid "&Open..."
 msgstr "&Ouvrir..."
 
-#: forms/main.py:1437
-#, fuzzy
+#: forms/main.py:1438
 msgid "&Preferences"
-msgstr "Préférences"
+msgstr "&Préférences"
 
 #: forms/cardlist.py:282
-#, fuzzy
 msgid "&Previous Card"
-msgstr "Aperçu"
+msgstr "Carte &précédente"
 
-#: forms/main.py:1501
-#, fuzzy
+#: forms/main.py:1502
 msgid "&Record Noise Profile..."
-msgstr "Choisissez le fichier..."
+msgstr "En&registrer le profil de bruit..."
 
-#: forms/cardlist.py:274 forms/main.py:1490
+#: forms/cardlist.py:274
+#: forms/main.py:1491
 msgid "&Redo"
-msgstr ""
+msgstr "&Refaire"
 
-#: forms/main.py:1444
-#, fuzzy
+#: forms/main.py:1445
 msgid "&Report Bug..."
-msgstr "Signaler un &bogue..."
+msgstr "Signale&r un bogue..."
 
 #: forms/cardlist.py:271
 msgid "&Reschedule..."
-msgstr ""
+msgstr "&Replanifier..."
 
-#: forms/main.py:1425
+#: forms/main.py:1426
 msgid "&Save"
 msgstr "&Enregistrer"
 
-#: forms/main.py:1413
-#, fuzzy
+#: forms/main.py:1414
 msgid "&Settings"
-msgstr "Préférences avancées"
+msgstr "Paramètre&s"
 
 #: forms/cardlist.py:300
-#, fuzzy
 msgid "&Sort"
 msgstr "&Tri"
 
-#: forms/main.py:1498
+#: forms/main.py:1499
 msgid "&Study Options..."
-msgstr ""
+msgstr "Option&s d'apprentissage..."
 
-#: forms/main.py:1462
-#, fuzzy
+#: forms/main.py:1463
 msgid "&Suspend Card"
-msgstr "&Suspendre le fait"
+msgstr "Suspen&dre la carte"
 
 #: forms/cardlist.py:296
-#, fuzzy
 msgid "&Suspend Cards"
-msgstr "&Suspendre le fait"
+msgstr "Suspen&dre les cartes"
 
-#: forms/main.py:1411
+#: forms/main.py:1412
 msgid "&Tools"
 msgstr "Ou&tils"
 
-#: forms/cardlist.py:273 forms/main.py:1468
+#: forms/cardlist.py:273
+#: forms/main.py:1469
 msgid "&Undo"
-msgstr ""
+msgstr "Défaire (&U)"
 
 #: forms/cardlist.py:297
-#, fuzzy
 msgid "&Unsuspend Cards"
-msgstr "&Suspendre le fait"
+msgstr "Dé-s&uspendre les cartes"
 
-#: ui/cardlist.py:444
+#: ui/cardlist.py:433
 #, python-format
 msgid "'%s'"
-msgstr ""
+msgstr "'%s'"
 
-#: ui/cardlist.py:210
+#: ui/cardlist.py:207
 msgid "(new card)"
-msgstr "(carte nouvelle)"
+msgstr "(nouvelle carte)"
 
 #: ui/modelproperties.py:253
 msgid "; disabled"
 msgstr "; désactivé"
 
-#: forms/deckproperties.py:348
+#: forms/deckproperties.py:334
 msgid ""
 "<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.0//EN\" \"http://www.w3.org/TR/REC-html40/strict.dtd\">\n"
 "<html><head><meta name=\"qrichtext\" content=\"1\" /><style type=\"text/css\">\n"
@@ -447,6 +451,11 @@ msgid ""
 "</style></head><body style=\" font-family:'Arial'; font-size:8pt; font-weight:400; font-style:normal;\">\n"
 "<p style=\" margin-top:18px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:xx-large; font-weight:600;\"><span style=\" font-size:xx-large;\">Sources</span></p></body></html>"
 msgstr ""
+"<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.0//EN\" \"http://www.w3.org/TR/REC-html40/strict.dtd\">\n"
+"<html><head><meta name=\"qrichtext\" content=\"1\" /><style type=\"text/css\">\n"
+"p, li { white-space: pre-wrap; }\n"
+"</style></head><body style=\" font-family:'Arial'; font-size:8pt; font-weight:400; font-style:normal;\">\n"
+"<p style=\" margin-top:18px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:xx-large; font-weight:600;\"><span style=\" font-size:xx-large;\">Sources</span></p></body></html>"
 
 #: forms/addcards.py:88
 msgid ""
@@ -456,223 +465,189 @@ msgid ""
 "</style></head><body style=\" font-family:'Sans Serif'; font-size:8pt; font-weight:400; font-style:normal;\">\n"
 "<p style=\"-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:'Arial';\"></p></body></html>"
 msgstr ""
+"<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.0//EN\" \"http://www.w3.org/TR/REC-html40/strict.dtd\">\n"
+"<html><head><meta name=\"qrichtext\" content=\"1\" /><style type=\"text/css\">\n"
+"p, li { white-space: pre-wrap; }\n"
+"</style></head><body style=\" font-family:'Sans Serif'; font-size:8pt; font-weight:400; font-style:normal;\">\n"
+"<p style=\"-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:'Arial';\"></p></body></html>"
 
-#: ui/cardlist.py:385
+#: ui/cardlist.py:375
 msgid "<Filter>"
-msgstr ""
+msgstr "<Filtre>"
 
 #: forms/preferences.py:357
 msgid "<a href=\"backups\">Open backup folder</a>"
-msgstr ""
+msgstr "<a href=\"backups\">Ouvrir le répertoire des sauvegardes</a>"
 
-#: forms/deckproperties.py:335
+#: forms/deckproperties.py:321
 msgid "<a href=\"http://ichi2.net/anki/wiki/DeckProperties#Synchronization\">Help</a>"
-msgstr ""
+msgstr "<a href=\"http://ichi2.net/anki/wiki/DeckProperties#Synchronization\">Aide</a>"
 
-#: ui/about.py:17
-msgid "<a href='http://ichi2.net/anki/'>Visit website</a>"
-msgstr ""
-
-#: ui/main.py:454
+#: ui/main.py:459
 #, python-format
-msgid "<b>%s</b>... is a <a href=\"http://ichi2.net/anki/wiki/Leeches\">leech</a>."
+msgid ""
+"<b>%s</b>... is a <a href=\"http://ichi2.net/anki/wiki/Leeches\">leech</a>\n"
+"and has been suspended."
 msgstr ""
+"<b>%s</b>... est une <a href=\"http://ichi2.net/anki/wiki/Leeches\">sangsue</a>\n"
+"et a été suspendue."
 
-#: forms/deckproperties.py:368
-#, fuzzy
+#: forms/deckproperties.py:354
 msgid "<b>1: Again (Mature)</b>"
-msgstr "<b>J'ai fait une erreur (1) sur une carte mûre</b>"
+msgstr "<b>1: répétition (mûre)</b>"
 
-#: forms/deckproperties.py:370
-#, fuzzy
+#: forms/deckproperties.py:356
 msgid "<b>1: Again (Young)</b>"
-msgstr "<b>J'ai fait une erreur (1) sur une carte mûre</b>"
+msgstr "<b>1: répétition (jeune)</b>"
 
-#: forms/deckproperties.py:369
-#, fuzzy
+#: forms/deckproperties.py:355
 msgid "<b>1: Failure Multiplier</b>"
-msgstr "<b>Fichier à importer</b> :"
+msgstr "<b>1: Multiplicateur d'erreur</b>"
 
-#: forms/deckproperties.py:367
-#, fuzzy
+#: forms/deckproperties.py:353
 msgid "<b>2: Initial Hard Interval</b>"
-msgstr "<b>Intervalle maximum</b>"
+msgstr "<b>2: Intervalle initial pour difficile</b>"
 
-#: forms/deckproperties.py:362
-#, fuzzy
+#: forms/deckproperties.py:348
 msgid "<b>3: Initial Good Interval</b>"
-msgstr "<b>Intervalle maximum</b>"
+msgstr "<b>3: Intervalle initial pour bon</b>"
 
-#: forms/deckproperties.py:361
-#, fuzzy
+#: forms/deckproperties.py:347
 msgid "<b>4: Initial Easy Interval</b>"
-msgstr "<b>Intervalle maximum</b>"
+msgstr "<b>4: Intervalle initial pour facile</b>"
 
 #: forms/modelproperties.py:320
-#, fuzzy
 msgid "<b>Answer</b>"
 msgstr "<b>Format de la réponse</b>"
 
 #: ui/modelchooser.py:51
-#, fuzzy
 msgid "<b>Cards</b>:"
-msgstr "<b>Difficile</b>"
+msgstr "<b>Cartes</b>:"
 
-#: ui/main.py:1143
-#, fuzzy
+#: ui/main.py:1146
 msgid "<b>Deck</b>"
-msgstr "<b>Nom</b>"
+msgstr "<b>Paquet</b>"
 
-#: ui/main.py:1145
-#, fuzzy
+#: ui/main.py:1148
 msgid "<b>Due<br>Today</b>"
-msgstr "<b>Nom</b>"
+msgstr "<b>Prêtes<br>aujourd'hui</b>"
 
 #: forms/exporting.py:55
 msgid "<b>Export format</b>:"
 msgstr "<b>Format d'exportation</b>"
 
 #: forms/findreplace.py:61
-#, fuzzy
 msgid "<b>Find</b>:"
-msgstr "<b>Difficile</b>"
+msgstr "<b>Rechercher</b>:"
 
 #: forms/editfont.py:61
-#, fuzzy
 msgid "<b>Font Size</b>:"
-msgstr "<b>Difficile</b>"
+msgstr "<b>Taille de police</b>:"
 
 #: forms/editfont.py:60
-#, fuzzy
 msgid "<b>Font</b>:"
-msgstr "<b>Difficile</b>"
+msgstr "<b>Police</b>:"
 
-#: forms/deckproperties.py:338
-#, fuzzy
+#: forms/deckproperties.py:324
 msgid "<b>High Priority</b>"
-msgstr "<h2>Priorité haute</h2>"
+msgstr "<b>Priorité haute</b>"
 
 #: forms/findreplace.py:64
-#, fuzzy
 msgid "<b>In</b>:"
-msgstr "<b>Nom</b>:"
-
-#: forms/deckproperties.py:380
-msgid "<b>Leech failure threshold</b>"
-msgstr ""
+msgstr "<b>dans</b>:"
 
 #: forms/exporting.py:56
 msgid "<b>Limit to tags</b>:"
 msgstr "<b>Limiter aux marqueurs</b>:"
 
 #: forms/editfont.py:62
-#, fuzzy
 msgid "<b>Line Size</b>:"
-msgstr "<b>Difficile</b>"
+msgstr "<b>Longueur de ligne</b>:"
 
-#: forms/deckproperties.py:339
-#, fuzzy
+#: forms/deckproperties.py:325
 msgid "<b>Low Priority</b>"
-msgstr "<h2>Priorité faible</h2>"
+msgstr "<b>Priorité faible</b>"
 
-#: forms/deckproperties.py:376
+#: forms/deckproperties.py:362
 msgid "<b>Maximum failed cards</b>"
-msgstr ""
+msgstr "<b>Nombre max de cartes erronées</b>"
 
 #: forms/modelproperties.py:298
-#, fuzzy
 msgid "<b>Media URL</B>"
-msgstr "<b>Intermédiaire</b>"
+msgstr "<b>URL du média</b>"
 
 #: forms/modelproperties.py:296
-#, fuzzy
 msgid "<b>Minimum spacing</b>"
-msgstr "<b>Espacement des cartes</b>"
+msgstr "<b>Espacement minimum</b>"
 
 #: ui/modelchooser.py:26
-#, fuzzy
 msgid "<b>Model</b>:"
-msgstr "<b><u>M</u>odèle</b>:"
+msgstr "<b>Modèle</b>:"
 
-#: forms/modelproperties.py:294 forms/modelproperties.py:308
+#: forms/modelproperties.py:294
+#: forms/modelproperties.py:308
 #: forms/modelproperties.py:321
 msgid "<b>Name</b>"
 msgstr "<b>Nom</b>"
 
 #: forms/changemodel.py:77
-#, fuzzy
 msgid "<b>New Model</b>:"
-msgstr "<b><u>M</u>odèle</b>:"
+msgstr "<b>Nouveau modèle</b>:"
 
-#: forms/main.py:1384
-#, fuzzy
+#: forms/main.py:1385
 msgid "<b>New cards per day:</b>"
-msgstr "<b>Nombre de nouvelles cartes par jour</b>"
+msgstr "<b>Nombre de nouvelles cartes par jour:</b>"
 
-#: forms/deckproperties.py:377
-#, fuzzy
+#: forms/deckproperties.py:363
 msgid "<b>New day starts at</b>"
-msgstr "<b>Caractéristiques</b>"
+msgstr "<b>Le jour suivant commence à</b>"
 
-#: ui/main.py:1149
-#, fuzzy
+#: ui/main.py:1152
 msgid "<b>New<br>Today</b>"
-msgstr "<b>Nom</b>"
+msgstr "<b>Nouvelles<br>aujourd'hui</b>"
 
 #: forms/changemodel.py:75
-#, fuzzy
 msgid "<b>Old Model</b>:"
-msgstr "<b><u>M</u>odèle</b>:"
+msgstr "<b>Ancien modèle</b>:"
 
-#: forms/modelproperties.py:306 forms/modelproperties.py:319
-#, fuzzy
+#: forms/modelproperties.py:306
+#: forms/modelproperties.py:319
 msgid "<b>Options</b>"
-msgstr "<b>Description</b>"
+msgstr "<b>Options</b>"
 
 #: forms/modelproperties.py:322
-#, fuzzy
 msgid "<b>Question</b>"
-msgstr "<b>Format de la question</b>"
+msgstr "<b>Question</b>"
 
 #: forms/findreplace.py:62
-#, fuzzy
 msgid "<b>Replace With</b>:"
-msgstr "<b>Placement des cartes</b> :"
+msgstr "<b>Remplacer par</b>:"
 
-#: forms/main.py:1382
-#, fuzzy
+#: forms/main.py:1383
 msgid "<b>Session limit (minutes):</b>"
-msgstr "<b>Masquage de la question</b>"
+msgstr "<b>Limite de session (minutes):</b>"
 
-#: forms/main.py:1386
-#, fuzzy
+#: forms/main.py:1387
 msgid "<b>Session limit (questions):"
-msgstr "Alignement de la question"
+msgstr "<b>Limite de session (questions):</b>"
 
-#: forms/deckproperties.py:378
+#: forms/deckproperties.py:364
 msgid "<b>Show failed cards early</b>"
-msgstr ""
+msgstr "<b>Re-montrer rapidement après erreur</b>"
 
 #: forms/modelproperties.py:297
-#, fuzzy
 msgid "<b>Spacing multipler</b>"
-msgstr "<b>Fichier à importer</b> :"
+msgstr "<b>Multiplicateur d'espacement</b>"
 
-#: forms/deckproperties.py:379
-#, fuzzy
-msgid "<b>Suspend leeches</b>"
-msgstr "<h2>Suspendu</h2>"
-
-#: forms/importing.py:101
-#, fuzzy
+#: forms/importing.py:97
 msgid "<b>Tags to append</b>:"
-msgstr "Marqueurs à ajouter :"
+msgstr "<b>Marqueurs à ajouter</b>:"
 
 #: forms/modelproperties.py:295
 msgid "<b>Tags</b>"
 msgstr "<b>Marqueurs</b>"
 
-#: ui/getshared.py:114
+#: ui/getshared.py:148
 #, python-format
 msgid ""
 "<b>Title</b>: %(title)s<br>\n"
@@ -683,13 +658,19 @@ msgid ""
 "<b>Modified</b>: %(mod)s ago<br>\n"
 "<br>%(description)s"
 msgstr ""
+"<b>Titre</b>: %(title)s<br>\n"
+"<b>Marqueurs</b>: %(tags)s<br>\n"
+"<b>Taille</b>: %(size)0.2fKB<br>\n"
+"<b>Auteur</b>: %(author)s<br>\n"
+"<b>Téléchargements</b>: %(count)s<br>\n"
+"<b>Modifié il y a</b>: %(mod)s<br>\n"
+"<br>%(description)s"
 
-#: forms/deckproperties.py:337
-#, fuzzy
+#: forms/deckproperties.py:323
 msgid "<b>Very High Priority</b>"
-msgstr "<h2>Priorité très haute</h2>"
+msgstr "<b>Très haute priorité</b>"
 
-#: ui/main.py:1241
+#: ui/main.py:1244
 msgid ""
 "<br>\n"
 "<font size=+1>\n"
@@ -698,25 +679,28 @@ msgid ""
 "</font>\n"
 "<br>\n"
 msgstr ""
+"<br>\n"
+"<font size=+1>\n"
+"Bienvenue dans Anki! Cliquez <b>télécharger un paquet</b> pour commencer. Vous pouvez revenir ici\n"
+"plus tard en utilisant Fichier>Fermer.\n"
+"</font>\n"
+"<br>\n"
 
 #: ui/sync.py:155
 msgid "<br><br>Checking deck subscriptions..."
-msgstr ""
+msgstr "<br><br>Contrôle de l'inscription à des paquets..."
 
 #: ui/graphs.py:206
-#, fuzzy
 msgid "<h1>Added</h1>"
 msgstr "<h1>Cartes ajoutées</h1>"
 
+#: forms/deckproperties.py:344
+msgid "<h1>Advanced Scheduling</h1>"
+msgstr "<h1>Planification avancée</h1>"
+
 #: forms/preferences.py:360
-#, fuzzy
 msgid "<h1>Advanced settings</h1>"
 msgstr "<h1>Préférences avancées</h1>"
-
-#: forms/deckproperties.py:358
-#, fuzzy
-msgid "<h1>Advanced</h1>"
-msgstr "<h1>Cartes ajoutées</h1>"
 
 #: ui/update.py:70
 #, python-format
@@ -732,162 +716,146 @@ msgstr ""
 "<br><br>"
 
 #: forms/preferences.py:348
-#, fuzzy
 msgid "<h1>Autosaving</h1>"
-msgstr "<h1>Anki</h1>"
+msgstr "<h1>Sauvegarde automatique</h1>"
 
 #: forms/preferences.py:354
 msgid "<h1>Backups</h1>Decks are backed up when they are opened, and only if they have been modified since the last backup."
-msgstr ""
+msgstr "<h1>Sauvegardes</h1>Les paquets sont sauvegardés au moment de leur ouverture, et seulement s'ils ont été modifiés depuis la dernière sauvegarde."
 
 #: forms/modelproperties.py:312
-#, fuzzy
 msgid "<h1>Card Templates</h1>"
-msgstr "<h1>Facilité de la carte</h1>"
+msgstr "<h1>Modèles de cartes</h1>"
 
-#: ui/main.py:1742
+#: ui/main.py:1745
 msgid ""
 "<h1>Cramming</h1>\n"
 "You are currently cramming. Any edits you make to this deck\n"
 "will be lost when you close the deck."
 msgstr ""
+"<h1>Bachotage</h1>\n"
+"Vous êtes en train de bachoter. Les modifications que vous apportez à ce paquet\n"
+"seront perdues quand vous le fermerez."
 
 #: ui/graphs.py:217
-#, fuzzy
 msgid "<h1>Cumulative Due</h1>"
-msgstr "<h1>Vue cumulée des échéances de cartes</h>"
+msgstr "<h1>Cartes échues en cumul</h1>"
 
-#: ui/main.py:1642
+#: ui/main.py:1645
 msgid "<h1>Current card</h1>"
 msgstr "<h1>Carte actuelle</h1>"
 
-#: forms/main.py:1393
-#, fuzzy
+#: forms/main.py:1394
 msgid "<h1>Decks</h1>"
-msgstr "<h1>Cartes à échéance</h1>"
+msgstr "<h1>Paquets de cartes</h1>"
 
 #: ui/graphs.py:191
-#, fuzzy
 msgid "<h1>Due</h1>"
-msgstr "<h1>Cartes à échéance</h1>"
+msgstr "<h1>Échéance des cartes</h1>"
 
 #: ui/graphs.py:227
-#, fuzzy
 msgid "<h1>Eases</h1>"
-msgstr "<h1>Modèles de carte</h1>"
+msgstr "<h1>Facilité de réponse</h1>"
 
 #: ui/status.py:106
 msgid "<h1>Estimated time</h1>This is how long it will take to complete the current mode at your current pace."
 msgstr "<h1>Durée estimée</h1>C'est le temps qu'il vous faudra pour terminer le mode courant à votre rythme actuel."
 
 #: forms/modelproperties.py:299
-#, fuzzy
 msgid "<h1>Fields</h1>"
 msgstr "<h1>Champs</h1>"
 
 #: ui/graphs.py:212
-#, fuzzy
 msgid "<h1>First Answered</h1>"
 msgstr "<h1>Première réponse</h1>"
 
 #: forms/modelproperties.py:293
-#, fuzzy
 msgid "<h1>General</h1>"
-msgstr "<h1>Intervalles de carte</h1>"
+msgstr "<h1>Général</h1>"
 
 #: ui/graphs.py:222
-#, fuzzy
 msgid "<h1>Intervals</h1>"
-msgstr "<h1>Intervalles de carte</h1>"
+msgstr "<h1>Intervalles</h1>"
 
 #: forms/preferences.py:327
-#, fuzzy
 msgid "<h1>Language</h1>"
-msgstr "<h1>Facilité de la carte</h1>"
+msgstr "<h1>Langue</h1>"
 
-#: ui/main.py:1645
+#: ui/main.py:1648
 msgid "<h1>Last card</h1>"
 msgstr "<h1>Dernière carte</h1>"
 
-#: ui/main.py:1943
+#: ui/main.py:1946
 msgid "<h1>Learning More</h1>Click the clock in the toolbar to finish."
-msgstr ""
+msgstr "<h1>Apprendre plus</h1>Cliquer sur l'horloge dans la barre d'outils pour terminer."
 
-#: forms/deckproperties.py:340
-#, fuzzy
+#: forms/deckproperties.py:326
 msgid "<h1>Models</h1>"
-msgstr "<h1>Modèles de carte</h1>"
+msgstr "<h1>Modèles</h1>"
 
-#: ui/main.py:877
+#: ui/main.py:880
 msgid "<h1>Online Account</h1>To use your free <a href=\"http://anki.ichi2.net/\">online account</a>,<br>please enter your details below.<br><br>You can change your details later with<br>Settings->Preferences->Sync<br>"
-msgstr ""
+msgstr "<h1>Compte en ligne</h1>Pour utiliser votre <a href=\"http://anki.ichi2.net/\">compte en ligne</a> gratuit,<br> merci de taper vos informations ci-dessous.<br><br>Vous pouvez changer vos informations par la suite avec <br>Paramètres->Préférences->Réseau<br>"
 
 #: ui/sync.py:209
-#, fuzzy
 msgid "<h1>Open Online Deck</h1>"
-msgstr "<h1>Vue cumulée des échéances de cartes</h>"
+msgstr "<h1>Ouvrir un paquet en ligne</h>"
 
-#: forms/deckproperties.py:336
-#, fuzzy
+#: forms/deckproperties.py:322
 msgid "<h1>Priorities</h1>"
-msgstr "<h1>Propriétés de modèle</h1>"
+msgstr "<h1>Priorités</h1>"
 
 #: forms/preferences.py:341
-#, fuzzy
 msgid "<h1>Proxy</h1>"
-msgstr "<h1>Propriétés de modèle</h1>"
+msgstr "<h1>Proxy</h1>"
 
 #: ui/graphs.py:196
-#, fuzzy
 msgid "<h1>Reps</h1>"
-msgstr "<h1>Champs</h1>"
+msgstr "<h1>Réponses</h1>"
 
 #: ui/graphs.py:201
-#, fuzzy
 msgid "<h1>Review Time</h1>"
-msgstr "<h1>Champs</h1>"
+msgstr "<h1>Durée de révision</h1>"
 
-#: ui/main.py:1949
+#: ui/main.py:1952
 msgid "<h1>Reviewing Early</h1>Click the clock in the toolbar to finish."
-msgstr ""
+msgstr "<h1>Réviser en avance</h1>Cliquer sur l'horloge dans la barre d'outils pour terminer."
 
 #: forms/preferences.py:328
-#, fuzzy
 msgid "<h1>Reviewing</h1>"
-msgstr "<h1>Champs</h1>"
+msgstr "<h1>En révision</h1>"
 
 #: forms/changemap.py:40
-#, fuzzy
 msgid "<h1>Select Target Field</h1>"
-msgstr "<h1>Cartes à échéance</h1>"
+msgstr "<h1>Choisir un champ cible</h1>"
 
-#: ui/main.py:1418
-#, fuzzy
+#: ui/main.py:1421
 msgid "<h1>Study Options</h1>"
-msgstr "<b>Description</b>"
+msgstr "<h1>Options d'apprentissage</h1>"
 
-#: forms/deckproperties.py:346
-#, fuzzy
+#: forms/deckproperties.py:332
 msgid "<h1>Synchronisation</h1>"
-msgstr "<h1>Description du paquet</h1>"
+msgstr "<h1>Synchronisation</h1>"
 
 #: forms/preferences.py:336
-#, fuzzy
 msgid "<h1>Synchronisation</h1><a href=\"http://anki.ichi2.net/\">Create a free account</a>."
-msgstr "<h1>Synchronisation</h1>Synchroniser vous permet d'accéder à votre paquet depuis le Web et votre téléphone mobile. Vous pouvez <a href=\"http://anki.ichi2.net/\">créer gratuitement un compte</a>."
+msgstr "<h1>Synchronisation</h1><a href=\"http://anki.ichi2.net/\">Créer un compte gratuit</a>."
 
 #: ui/sync.py:207
-#, fuzzy
 msgid "<h1>Synchronize</h1>"
-msgstr "<h1>Description du paquet</h1>"
+msgstr "<h1>Synchroniser</h1>"
 
-#: ui/main.py:977
+#: ui/main.py:980
 msgid ""
 "<h1>Unsaved Deck</h1>\n"
 "Careful. You're editing an unsaved Deck.<br>\n"
 "Choose File -> Save to start autosaving<br>\n"
 "your deck."
 msgstr ""
+"<h1>Paquet non enregistré</h1>\n"
+"Prudence. Vous modifiez un paquet non enregistré sur disque.<br>\n"
+"Choisissez Fichier-> Enregistrer pour démarrer l'enregistrement<br>\n"
+"automatique de votre paquet."
 
 #: ui/unsaved.py:13
 msgid ""
@@ -899,12 +867,11 @@ msgstr ""
 "        non enregistrées. Souhaitez-vous les enregistrer,\n"
 "        les jeter, ou annuler cette opération ?        "
 
-#: ui/main.py:1420
-#, fuzzy
+#: ui/main.py:1423
 msgid "<h1>Well done!</h1>"
-msgstr "<h1>Champs</h1>"
+msgstr "<h1>Bravo !</h1>"
 
-#: ui/importing.py:254
+#: ui/importing.py:206
 msgid "<ignored>"
 msgstr "<ignoré>"
 
@@ -912,65 +879,55 @@ msgstr "<ignoré>"
 msgid "<p><a href=hide:>Hide this</a>"
 msgstr "<p><a href=hide:>Cacher ceci</a>"
 
-#: ui/about.py:33
-msgid "A big thanks to all the people who have provided suggestions, bug reports and donations."
-msgstr ""
-
 #: forms/about.py:41
 msgid "About Anki"
 msgstr "À propos de Anki"
 
 #: forms/activetags.py:41
 msgid "Active Tags"
-msgstr ""
+msgstr "Marqueurs actifs"
 
-#: forms/main.py:1412
-#, fuzzy
+#: forms/main.py:1413
 msgid "Ad&vanced"
-msgstr "&Avancé"
+msgstr "A&vancé"
 
-#: ui/addcards.py:65 ui/addcards.py:128
-#, fuzzy
+#: ui/addcards.py:65
+#: ui/addcards.py:128
 msgid "Add"
-msgstr "&Ajouter"
+msgstr "Ajouter"
 
 #: ui/addcards.py:70
 msgid "Add (shortcut: command+return)"
-msgstr ""
+msgstr "Ajouter (raccourci: command+entrée)"
 
 #: ui/addcards.py:72
 msgid "Add (shortcut: ctrl+return)"
-msgstr ""
+msgstr "Ajouter (raccourci: ctrl+entrée)"
 
 #: forms/addcards.py:87
-#, fuzzy
 msgid "Add Items"
-msgstr "Ajouter des &faits..."
+msgstr "Ajouter des éléments"
 
 #: ui/addcards.py:35
-#, fuzzy, python-format
+#, python-format
 msgid "Add Items - %s"
-msgstr "Ajouter des &faits..."
+msgstr "Ajouter des éléments - %s"
 
 #: ui/view.py:290
-#, fuzzy
 msgid "Add Material"
-msgstr "Modèle"
+msgstr "Ajouter du matériel"
 
 #: forms/addmodel.py:43
-#, fuzzy
 msgid "Add Model"
-msgstr "Modèle"
+msgstr "Ajouter un modèle"
 
-#: ui/cardlist.py:787
-#, fuzzy
+#: ui/cardlist.py:774
 msgid "Add Tags"
-msgstr "Ajouter un marqueur..."
+msgstr "Ajouter des marqueurs"
 
 #: ui/facteditor.py:235
-#, fuzzy
 msgid "Add a picture (F3)"
-msgstr "Ajouter une image (Ctrl+P)"
+msgstr "Ajouter une image (F3)"
 
 #: ui/facteditor.py:845
 msgid "Add an image"
@@ -981,99 +938,97 @@ msgid "Add audio"
 msgstr "Ajouter un son"
 
 #: ui/facteditor.py:245
-#, fuzzy
 msgid "Add audio/video (F4)"
-msgstr "Ajouter un son"
+msgstr "Ajouter son ou vidéo (F4)"
 
 #: forms/preferences.py:365
 msgid "Add hidden char to text (fixes Thai on OSX)"
-msgstr ""
+msgstr "Ajouter un caractère caché au texte (corrige le Thai sur OSX)"
 
-#: forms/main.py:1432
+#: forms/main.py:1433
 msgid "Add new items to Anki by typing them in"
-msgstr ""
+msgstr "Ajouter de nouveaux éléments à Anki en les tapant au clavier"
 
 #: ui/modelchooser.py:179
-#, fuzzy, python-format
+#, python-format
 msgid "Add: %s"
-msgstr "Ajouter un marqueur..."
+msgstr "Ajouter: %s"
 
 #: ui/graphs.py:151
-#, fuzzy
 msgid "Added"
-msgstr "&Ajouter"
+msgstr "Ajouté"
 
 #: ui/addcards.py:143
-#, fuzzy, python-format
+#, python-format
 msgid "Added %(num)d card(s) for <a href=\"%(id)d\">%(str)s</a>."
-msgstr "Ajouté %(num)d carte(s) pour '%(str)s'."
+msgstr "Ajouté %(num)d carte(s) pour <a href=\"%(id)d\">%(str)s</a>."
 
-#: forms/deckproperties.py:381 forms/preferences.py:371
-#, fuzzy
+#: forms/deckproperties.py:365
+#: forms/preferences.py:371
 msgid "Advanced"
-msgstr "&Avancé"
+msgstr "Avancé"
 
-#: forms/main.py:1400
+#: forms/main.py:1401
 msgid "Again"
-msgstr ""
+msgstr "Redemander"
 
-#: ui/cardlist.py:1006
-#, fuzzy
+#: ui/cardlist.py:993
 msgid "All Fields"
-msgstr "Champs"
+msgstr "Tous les champs"
 
 #: ui/status.py:236
-#, fuzzy
 msgid "All Reviews"
-msgstr "En révision"
+msgstr "Toutes les révisions"
 
 #: forms/modelproperties.py:324
 msgid "Allow the answer to be blank"
-msgstr ""
+msgstr "Autoriser les réponses vides"
 
-#: ui/main.py:1815
+#: ui/main.py:1818
 msgid "Already cramming. Please close this deck first."
-msgstr ""
+msgstr "Bachotage déjà en cours. Fermez d'abord ce paquet."
 
-#: ui/main.py:1191
+#: ui/main.py:1194
 #, python-format
 msgid "Alt+%d"
 msgstr "Alt+%d"
 
-#: ui/main.py:2707
-#, fuzzy
+#: ui/main.py:2709
 msgid "Alt+m"
-msgstr "Alt+A"
+msgstr "Alt+m"
 
 #: forms/preferences.py:362
 msgid "Alternative theme"
-msgstr ""
+msgstr "Autre thème"
 
 #: forms/preferences.py:366
 msgid "Always open last deck on startup"
-msgstr ""
+msgstr "Au démarrage, ouvrir automatiquement le dernier paquet"
 
 #: ui/facteditor.py:931
-#, fuzzy, python-format
+#, python-format
 msgid "An error occured while opening %s"
-msgstr ""
-"Erreur lors de la mise à jour:\n"
-"%s"
+msgstr "Erreur lors de l'ouverture de %s"
 
-#: ui/main.py:202
+#: ui/main.py:198
 msgid ""
 "An error occurred in a plugin. Please contact the plugin author.<br>\n"
 "Please do not file a bug report with Anki.<br>"
 msgstr ""
+"Une erreur est survenue dans un plugin. Merci de contacter l'auteur du plugin.<br>\n"
+"Merci de ne pas rédiger un rapport de bug au sujet d'Anki."
 
-#: ui/main.py:711
+#: ui/main.py:714
 msgid ""
 "An error occurred while trying to build the queue.\n"
 "Would you like to try check the deck for errors?\n"
 "This may take some time."
 msgstr ""
+"Une erreur s'est produite pendant la création de la liste d'attente.\n"
+"Voulez-vous essayer de vérifier la validité du paquet ?\n"
+"Cela peut prendre un peu de temps."
 
-#: ui/main.py:193
+#: ui/main.py:189
 msgid ""
 "An error occurred. Please:<p>\n"
 "<ol>\n"
@@ -1083,17 +1038,22 @@ msgid ""
 "If it does not fix the problem, please copy the following<br>\n"
 "into a bug report:<br>\n"
 msgstr ""
+"Une erreur s'est produite. Merci de:<p>\n"
+"<ol>\n"
+"<li><b>Redémarrer Anki</b>.\n"
+"<li><b>Outils > Avancé > Vérifier la BD</b>.\n"
+"</ol>\n"
+"Si ça ne règle pas le problème, merci de copier ce qui suit<br>\n"
+"dans un rapport de bug:<br>\n"
 
-#: ui/deckproperties.py:188 ui/main.py:2647 forms/main.py:1378
-#: forms/sort.py:45 forms/syncdeck.py:42
+#: ui/deckproperties.py:185
+#: ui/main.py:2649
+#: forms/main.py:1378
+#: forms/syncdeck.py:42
 msgid "Anki"
 msgstr "Anki"
 
-#: ui/about.py:14
-msgid "Anki is a friendly, intelligent spaced learning system. It's free and open source."
-msgstr ""
-
-#: ui/main.py:1288
+#: ui/main.py:1291
 #, python-format
 msgid ""
 "Anki was unable to save your configuration file:\n"
@@ -1102,7 +1062,8 @@ msgstr ""
 "Anki n'a pas pu enregistrer votre fichier de configuration:\n"
 "%s"
 
-#: ui/cardlist.py:49 ui/cardlist.py:433
+#: ui/cardlist.py:48
+#: ui/cardlist.py:423
 msgid "Answer"
 msgstr "Réponse"
 
@@ -1122,31 +1083,22 @@ msgstr "Police de la réponse"
 msgid "Answer size"
 msgstr "Taille de la réponse"
 
-#: forms/main.py:1460
+#: forms/main.py:1461
 msgid "Apply the 'marked' tag to this fact, so you find it later in the browser"
-msgstr ""
+msgstr "Associer le marqueur 'marked' à ce fait, pour pouvoir le retrouver plus tard dans la liste"
 
 #: ui/sync.py:141
-#, fuzzy
 msgid "Applying reply..."
 msgstr "Application de la réponse..."
 
-#: forms/importing.py:103
-msgid "Auto-detect file format"
-msgstr ""
-
-#: ui/importing.py:159
-#, python-format
-msgid "Auto-detected &delimiter: %s"
-msgstr ""
-
-#: ui/status.py:234 ui/status.py:239
+#: ui/status.py:234
+#: ui/status.py:239
 msgid "Average time per answer: "
-msgstr ""
+msgstr "Temps moyen par réponse:"
 
 #: ui/view.py:292
 msgid "Back to Deck Browser"
-msgstr ""
+msgstr "Retour à la liste des paquets"
 
 #: forms/displayproperties.py:364
 msgid "Background colour"
@@ -1158,7 +1110,7 @@ msgstr "Texte en gras (Ctrl+B)"
 
 #: ui/preferences.py:30
 msgid "Brazillian Portuguese"
-msgstr ""
+msgstr "Portugais brésilien"
 
 #: ui/main.py:90
 #, python-format
@@ -1167,68 +1119,61 @@ msgid ""
 "\n"
 "%s"
 msgstr ""
+"Plugin défectueux:\n"
+"\n"
+"%s"
 
-#: forms/main.py:1434
-#, fuzzy
+#: forms/main.py:1435
 msgid "Brows&e Items..."
-msgstr "Ajouter des &faits..."
+msgstr "&Éditer les cartes..."
 
 #: forms/cardlist.py:260
 msgid "Browse Items"
-msgstr ""
+msgstr "Parcourir"
 
-#: forms/main.py:1435
+#: forms/main.py:1436
 msgid "Browse and edit all items"
-msgstr ""
+msgstr "Parcourir et modifier tous les éléments"
 
-#: ui/cardlist.py:528
-#, fuzzy, python-format
+#: ui/cardlist.py:515
+#, python-format
 msgid "Browser (%(cur)d of %(tot)d card shown; %(sel)s)"
 msgid_plural "Browser (%(cur)d of %(tot)d cards shown; %(sel)s)"
-msgstr[0] "Anki - Modifier le paquet (%(cur)d cartes sur %(tot)d visibles)"
-msgstr[1] "Anki - Modifier le paquet (%(cur)d cartes sur %(tot)d visibles)"
+msgstr[0] "Anki - Modifier le paquet (%(cur)d carte visible sur %(tot)d; %(sel)s)"
+msgstr[1] "Anki - Modifier le paquet (%(cur)d cartes visibles sur %(tot)d; %(sel)s)"
 
 #: forms/editfont.py:59
-#, fuzzy
 msgid "Browser Font"
-msgstr "Police de la réponse"
+msgstr "Police de l'éditeur"
 
-#: ui/cardlist.py:496
+#: ui/cardlist.py:483
 msgid "Building Index..."
-msgstr ""
+msgstr "Construction d'index..."
 
-#: ui/main.py:1712
+#: ui/main.py:1715
 msgid "Bury"
-msgstr ""
+msgstr "Enterrer"
 
-#: ui/importing.py:124
-msgid ""
-"By default, Anki will detect the character between fields, such as\n"
-"a tab, comma, and so on. If Anki is detecting the character incorrectly,\n"
-"you can enter it here. Use \\t to represent tab."
-msgstr ""
-
-#: forms/main.py:1479
-#, fuzzy
+#: forms/main.py:1480
 msgid "C&ram..."
-msgstr "&Forum..."
+msgstr "&Bachotage..."
 
-#: forms/main.py:1494
+#: forms/main.py:1495
 msgid "Cache LaTeX"
-msgstr ""
+msgstr "Mise en cache LaTeX"
 
-#: ui/cardlist.py:904
+#: ui/cardlist.py:891
 msgid "Can only change one model at a time."
-msgstr ""
+msgstr "Impossible de modifier plusieurs modèles en même temps."
 
-#: ui/cardlist.py:860 ui/cardlist.py:998
+#: ui/cardlist.py:847
+#: ui/cardlist.py:985
 msgid "Can only operate on one model at a time."
-msgstr ""
+msgstr "Impossible de travailler sur plusieurs modèles en même temps."
 
-#: ui/main.py:2662
-#, fuzzy
+#: ui/main.py:2664
 msgid "Cancel"
-msgstr "&Changer..."
+msgstr "A&nnuler"
 
 #: ui/modelproperties.py:254
 #, python-format
@@ -1241,122 +1186,115 @@ msgid "Card %d"
 msgstr "Carte %d"
 
 #: forms/modelproperties.py:325
-#, fuzzy
 msgid "Card Templates"
-msgstr "<h1>Facilité de la carte</h1>"
+msgstr "Modèles de carte"
 
 #: ui/modelproperties.py:336
-#, fuzzy, python-format
+#, python-format
 msgid "Card-%d"
-msgstr "Carte %d"
+msgstr "Carte-%d"
 
 #: forms/displayproperties.py:355
 msgid "Card:"
 msgstr "Carte:"
 
 #: forms/displayproperties.py:365
-#, fuzzy
 msgid "Cards"
-msgstr "Carte:"
+msgstr "Cartes"
 
 #: ui/tray.py:93
 msgid "Cards are waiting"
-msgstr ""
+msgstr "Il y a des cartes en attente"
 
 #: forms/activetags.py:42
 msgid "Cards with any of the selected tags below will not be shown."
-msgstr ""
+msgstr "Les cartes comportant l'un des marqueurs ci-dessous ne s'afficheront pas."
 
-#: ui/main.py:1456
-#, fuzzy
+#: ui/main.py:1459
 msgid "Cards/day:"
-msgstr "Carte:"
+msgstr "Cartes/jour:"
 
-#: ui/main.py:1455
+#: ui/main.py:1458
 msgid "Cards/session:"
-msgstr ""
+msgstr "Cartes/session:"
 
-#: ui/importing.py:256
+#: ui/importing.py:208
 msgid "Change"
 msgstr "&Changer..."
 
-#: ui/cardlist.py:1211
-#, fuzzy, python-format
+#: ui/cardlist.py:1198
+#, python-format
 msgid "Change %s to:"
-msgstr "<h1>Facilité de la carte</h1>"
+msgstr "Changer %s en:"
 
 #: forms/cardlist.py:291
-#, fuzzy
 msgid "Change &Model..."
-msgstr "<h1>Facilité de la carte</h1>"
+msgstr "Changer le &modèle..."
 
-#: ui/cardlist.py:911 forms/changemodel.py:74
-#, fuzzy
+#: ui/cardlist.py:898
+#: forms/changemodel.py:74
 msgid "Change Model"
-msgstr "<h1>Facilité de la carte</h1>"
-
-#: forms/main.py:1477
-#, fuzzy
-msgid "Check Media Database..."
-msgstr "Vérifier la cohérence de la base de média"
-
-#: ui/sync.py:172
-#, fuzzy
-msgid "Check complete."
-msgstr "Synchronisation effectuée."
-
-#: ui/main.py:1217
-msgid "Check due counts again (F5)"
-msgstr ""
-
-#: forms/main.py:1474
-#, fuzzy
-msgid "Check the database for errors"
-msgstr "Vérifier la cohérence de la base de données"
+msgstr "Changer le modèle"
 
 #: forms/main.py:1478
-msgid "Check the files in the media directory"
-msgstr ""
+msgid "Check Media Database..."
+msgstr "Contrôler la base de média"
 
-#: ui/main.py:1063
+#: ui/sync.py:172
+msgid "Check complete."
+msgstr "Contrôle terminé."
+
+#: ui/main.py:1220
+msgid "Check due counts again (F5)"
+msgstr "Recalculer les compteurs de cartes prêtes (F5)"
+
+#: forms/main.py:1475
+msgid "Check the database for errors"
+msgstr "Chercher des erreurs dans la base de données"
+
+#: forms/main.py:1479
+msgid "Check the files in the media directory"
+msgstr "Contrôler les fichiers dans le répertoire de média"
+
+#: ui/main.py:1066
 #, python-format
 msgid "Checking deck %(x)d of %(y)d..."
-msgstr ""
+msgstr "Contrôle du paquet %(x)d sur %(y)d..."
 
 #: ui/preferences.py:31
 msgid "Chinese - Simplified"
-msgstr ""
+msgstr "Chinois simplifié"
 
 #: ui/preferences.py:32
 msgid "Chinese - Traditional"
-msgstr ""
+msgstr "Chinois traditionnel"
 
 #: ui/facteditor.py:216
 msgid "Choose colour (F7 then F5)"
-msgstr ""
+msgstr "Choisir la couleur (F7 puis F5)"
 
 #: ui/exporting.py:66
 msgid "Choose file to export to"
 msgstr "Choisissez le fichier d'export"
 
-#: forms/main.py:1486
+#: forms/main.py:1487
 msgid "Choose the categories to show during review"
-msgstr ""
+msgstr "Choisir les catégories à montrer pendant la révision"
 
 #: ui/status.py:228
-#, fuzzy
 msgid "Click the bars to learn more."
-msgstr "Vérifier la cohérence de la base de données"
+msgstr "Cliquer sur les barres pour en savoir plus."
 
 #: ui/tray.py:96
 msgid "Click to hide Anki"
-msgstr ""
+msgstr "Cliquer pour cacher Anki"
 
 #: ui/tray.py:98
 msgid "Click to show Anki"
-msgstr ""
+msgstr "Cliquer pour faire apparaître Anki"
 
-#: ui/addcards.py:76 forms/displayproperties.py:376
+#: ui/addcards.py:76
+#: forms/displayproperties.py:376
 msgid "Close"
 msgstr "Fermer"
 
@@ -1364,154 +1302,149 @@ msgstr "Fermer"
 msgid "Close and lose current input?"
 msgstr "Fermer en perdant la saisie en cours ?"
 
-#: forms/main.py:1423
+#: forms/main.py:1424
 msgid "Close this deck and return to the deck browser"
-msgstr ""
+msgstr "Fermer ce paquet et retourner à la liste des paquets"
 
 #: ui/facteditor.py:292
 msgid "Cloze (F9)"
-msgstr ""
+msgstr "Texte à trous (F9)"
 
 #: ui/modelproperties.py:304
 #, python-format
 msgid "Compare with field '%s'"
-msgstr ""
+msgstr "Comparer avec le champ '%s'"
 
-#: forms/main.py:1438
+#: forms/main.py:1439
 msgid "Configure interface language and options"
-msgstr ""
+msgstr "Configurer les options et la langue de l'interface"
 
-#: forms/main.py:1499
+#: forms/main.py:1500
 msgid "Configure review options"
-msgstr ""
+msgstr "Configurer les options d'étude"
 
 #: ui/sync.py:86
-#, fuzzy
 msgid "Connecting..."
 msgstr "Connexion..."
 
-#: ui/main.py:1520
+#: ui/main.py:1523
 msgid "Continue &Reviewing"
-msgstr ""
+msgstr "Continuer à étudie&r"
 
-#: forms/main.py:1380
+#: forms/main.py:1381
 msgid "Continue Reviewing"
-msgstr ""
+msgstr "Continuer à étudier"
 
 #: ui/modelchooser.py:185
 #, python-format
 msgid "Copy: %s"
-msgstr ""
+msgstr "Copie de: %s"
 
 #: ui/status.py:243
-#, fuzzy
 msgid "Correct first time: "
-msgstr "Première fois"
+msgstr "Correct dès la 1ère fois:"
 
-#: ui/status.py:232 ui/status.py:237
+#: ui/status.py:232
+#: ui/status.py:237
 msgid "Correct over a month: "
-msgstr ""
+msgstr "Correct à plus d'un mois:"
 
 #: ui/status.py:230
 msgid "Correct today: "
-msgstr ""
+msgstr "Correct aujourd'hui:"
 
 #: ui/status.py:241
 msgid "Correct under a month: "
-msgstr ""
+msgstr "Correct à moins d'un mois:"
 
-#: ui/main.py:191
+#: ui/main.py:187
 msgid "Couldn't play sound. Please install mplayer."
-msgstr ""
+msgstr "Impossible de jouer le son. Merci d'installer mplayer."
 
-#: ui/main.py:1836
-#, fuzzy
+#: ui/main.py:1839
 msgid "Cram"
-msgstr "&Forum..."
+msgstr "Bachotage..."
 
-#: ui/cardlist.py:891
+#: ui/cardlist.py:878
 msgid "Cram selected cards in new deck?"
-msgstr ""
+msgstr "Isoler les cartes sélectionnées dans un nouveau paquet pour bachoter ?"
 
-#: forms/main.py:1395
-#, fuzzy
+#: forms/main.py:1396
 msgid "Create"
-msgstr "Date de création"
+msgstr "Créer"
 
 #: ui/sync.py:212
 #, python-format
 msgid "Create '%s' on server"
 msgstr "Créer '%s' sur le serveur"
 
-#: ui/cardlist.py:234 ui/cardlist.py:434
-#, fuzzy
+#: ui/cardlist.py:229
+#: ui/cardlist.py:424
 msgid "Created"
-msgstr "Date de création"
+msgstr "Créé"
 
-#: ui/main.py:1188
-#, fuzzy, python-format
+#: ui/main.py:1191
+#, python-format
 msgid "Ctrl+Alt+%d"
-msgstr "Ctrl+A"
+msgstr "Ctrl+Alt+%d"
 
-#: forms/main.py:1433
+#: forms/main.py:1434
 msgid "Ctrl+D"
 msgstr "Ctrl+D"
 
-#: forms/cardlist.py:267 forms/main.py:1493
-#, fuzzy
+#: forms/cardlist.py:267
+#: forms/main.py:1494
 msgid "Ctrl+Del"
-msgstr "Ctrl+D"
+msgstr "Ctrl+Suppr"
 
-#: forms/main.py:1489
+#: forms/main.py:1490
 msgid "Ctrl+E"
 msgstr "Ctrl+E"
 
 #: forms/cardlist.py:287
-#, fuzzy
 msgid "Ctrl+End"
-msgstr "Ctrl+E"
+msgstr "Ctrl+Fin"
 
 #: ui/addcards.py:73
 msgid "Ctrl+Enter"
 msgstr "Ctrl+Entrée"
 
-#: forms/cardlist.py:277 forms/main.py:1436
-#, fuzzy
+#: forms/cardlist.py:277
+#: forms/main.py:1437
 msgid "Ctrl+F"
-msgstr "Ctrl+1"
+msgstr "Ctrl+F"
 
 #: ui/facteditor.py:340
-#, fuzzy
 msgid "Ctrl+F9"
-msgstr "Ctrl+1"
+msgstr "Ctrl+F9"
 
 #: forms/cardlist.py:285
-#, fuzzy
 msgid "Ctrl+Home"
-msgstr "Ctrl+m"
+msgstr "Ctrl+Début"
 
-#: forms/main.py:1461
-#, fuzzy
+#: forms/main.py:1462
 msgid "Ctrl+M"
-msgstr "Ctrl+1"
+msgstr "Ctrl+M"
 
-#: forms/cardlist.py:281 forms/main.py:1419
+#: forms/cardlist.py:281
+#: forms/main.py:1420
 msgid "Ctrl+N"
 msgstr "Ctrl+N"
 
-#: forms/main.py:1421
+#: forms/main.py:1422
 msgid "Ctrl+O"
 msgstr "Ctrl+O"
 
-#: forms/cardlist.py:283 forms/main.py:1439
+#: forms/cardlist.py:283
+#: forms/main.py:1440
 msgid "Ctrl+P"
 msgstr "Ctrl+P"
 
-#: forms/main.py:1417
+#: forms/main.py:1418
 msgid "Ctrl+Q"
 msgstr "Ctrl+Q"
 
-#: forms/main.py:1514
+#: forms/main.py:1515
 msgid "Ctrl+R"
 msgstr "Ctrl+R"
 
@@ -1519,42 +1452,38 @@ msgstr "Ctrl+R"
 msgid "Ctrl+Return"
 msgstr "Ctrl+Retour"
 
-#: forms/main.py:1427
+#: forms/main.py:1428
 msgid "Ctrl+S"
 msgstr "Ctrl+S"
 
-#: forms/main.py:1511
-#, fuzzy
+#: forms/main.py:1512
 msgid "Ctrl+Shift+B"
-msgstr "Ctrl+1"
+msgstr "Ctrl+Shift+B"
 
 #: forms/cardlist.py:279
-#, fuzzy
 msgid "Ctrl+Shift+F"
-msgstr "Ctrl+1"
+msgstr "Ctrl+Shift+F"
 
-#: forms/cardlist.py:301 forms/main.py:1464
-#, fuzzy
+#: forms/cardlist.py:301
+#: forms/main.py:1465
 msgid "Ctrl+Shift+S"
-msgstr "Ctrl+1"
+msgstr "Ctrl+Shift+S"
 
 #: forms/cardlist.py:299
-#, fuzzy
 msgid "Ctrl+T"
-msgstr "Ctrl+1"
+msgstr "Ctrl+T"
 
-#: forms/main.py:1424
+#: forms/main.py:1425
 msgid "Ctrl+W"
 msgstr "Ctrl+W"
 
-#: forms/main.py:1430
+#: forms/main.py:1431
 msgid "Ctrl+Y"
 msgstr "Ctrl+Y"
 
-#: forms/main.py:1469
-#, fuzzy
+#: forms/main.py:1470
 msgid "Ctrl+Z"
-msgstr "Ctrl+1"
+msgstr "Ctrl+Z"
 
 #: ui/facteditor.py:140
 msgid "Ctrl+b"
@@ -1565,19 +1494,16 @@ msgid "Ctrl+i"
 msgstr "Ctrl+i"
 
 #: ui/facteditor.py:316
-#, fuzzy
 msgid "Ctrl+l, e"
-msgstr "Ctrl+e"
+msgstr "Ctrl+l, e"
 
 #: ui/facteditor.py:305
-#, fuzzy
 msgid "Ctrl+l, l"
-msgstr "Ctrl+l"
+msgstr "Ctrl+l, l"
 
 #: ui/facteditor.py:327
-#, fuzzy
 msgid "Ctrl+l, m"
-msgstr "Ctrl+l"
+msgstr "Ctrl+l, m"
 
 #: ui/facteditor.py:162
 msgid "Ctrl+u"
@@ -1585,7 +1511,7 @@ msgstr "Ctrl+u"
 
 #: ui/graphs.py:149
 msgid "Cumulative"
-msgstr ""
+msgstr "Échues cumulées"
 
 #: forms/cardlist.py:261
 msgid "Current Card"
@@ -1593,169 +1519,163 @@ msgstr "Carte actuelle"
 
 #: ui/modelchooser.py:43
 msgid "Customize Models"
-msgstr ""
+msgstr "Personnaliser les modèles"
 
-#: forms/main.py:1458
-#, fuzzy
+#: forms/main.py:1459
 msgid "Customize fonts, colours and alignment"
-msgstr "Personnaliser les polices, les couleurs et l'alignement."
+msgstr "Personnaliser les polices, les couleurs et l'alignement"
 
-#: forms/main.py:1450
-#, fuzzy
+#: forms/main.py:1451
 msgid "Customize syncing, scheduling, priorities and models"
-msgstr "Personnaliser la synchro, la planification, les priorités et les modèles."
+msgstr "Personnaliser la synchro, la planification, les priorités et les modèles"
 
 #: ui/preferences.py:33
 msgid "Czech"
 msgstr "Tchèque"
 
-#: ui/main.py:2639
+#: ui/main.py:2641
 #, python-format
 msgid ""
 "Database optimized.\n"
 "Shrunk by %dKB"
 msgstr ""
+"Base de données optimisée.\n"
+"Réduite de %dkB"
 
 #: ui/graphs.py:164
-#, fuzzy
 msgid "Deck Graphs"
 msgstr "Graphiques de paquet"
 
-#: ui/deckproperties.py:211 forms/deckproperties.py:334
-#, fuzzy
+#: ui/deckproperties.py:208
+#: forms/deckproperties.py:320
 msgid "Deck Properties"
-msgstr "Propriétés du &paquet..."
+msgstr "Propriétés du paquet"
 
-#: ui/main.py:935 ui/main.py:1001
+#: ui/main.py:938
+#: ui/main.py:1004
 msgid "Deck files (*.anki)"
 msgstr "Fichiers de paquets (*.anki)"
 
-#: ui/main.py:679
+#: ui/main.py:682
 msgid "Deck is already open."
-msgstr ""
+msgstr "Le paquet est déjà ouvert."
 
-#: ui/main.py:1210 ui/main.py:1702 forms/cardlist.py:266
-#, fuzzy
+#: ui/main.py:1213
+#: ui/main.py:1705
+#: forms/cardlist.py:266
 msgid "Delete"
-msgstr "Effacer"
+msgstr "Supprimer"
 
-#: ui/main.py:1269
-#, fuzzy, python-format
+#: ui/main.py:1272
+#, python-format
 msgid "Delete %s?"
-msgstr "Supprimer le marqueur.."
+msgstr "Supprimer %s ?"
 
-#: ui/cardlist.py:773
-#, fuzzy
+#: ui/cardlist.py:760
 msgid "Delete Cards"
-msgstr "Effacer"
+msgstr "Supprimer les cartes"
 
-#: ui/main.py:2660
-#, fuzzy
+#: ui/main.py:2662
 msgid "Delete Refs"
-msgstr "Supprimer le marqueur.."
+msgstr "Supprimer les références"
 
-#: ui/cardlist.py:798
-#, fuzzy
+#: ui/cardlist.py:785
 msgid "Delete Tags"
-msgstr "Supprimer le marqueur.."
+msgstr "Supprimer les marqueurs"
 
 #: forms/preferences.py:368
 msgid "Delete original media on add"
-msgstr ""
+msgstr "Supprimer le média originel lors de l'ajout"
 
-#: forms/main.py:1492
+#: forms/main.py:1493
 msgid "Delete the currently displayed card"
-msgstr ""
+msgstr "Supprimer la carte affichée actuellement"
 
 #: ui/sync.py:133
-#, fuzzy
 msgid "Determining differences..."
 msgstr "Détermination des différences..."
-
-#: forms/infodialog.py:36
-msgid "Dialog"
-msgstr "Dialogue"
 
 #: ui/modelproperties.py:326
 msgid "Disa&ble"
 msgstr "Désactiver"
 
-#: ui/importing.py:31
+#: ui/importing.py:30
 msgid "Discard field"
 msgstr "Supprimer le champ"
 
 #: forms/preferences.py:335
 msgid "Display"
-msgstr ""
+msgstr "Affichage"
 
-#: forms/main.py:1480
+#: forms/main.py:1481
 msgid "Do an extra review of specified cards before a test"
-msgstr ""
+msgstr "\"Bachoter\": faire une révision supplémentaire des cartes spécifiées avant un examen"
 
-#: forms/main.py:1442
+# in Menu>Help
+#: forms/main.py:1443
 msgid "Documentation"
-msgstr ""
+msgstr "Documentation"
 
 #: ui/modelproperties.py:303
 msgid "Don't ask me to type in the answer"
-msgstr ""
+msgstr "Ne pas me demander de taper la réponse"
 
-#: forms/main.py:1394
-#, fuzzy
+#: forms/main.py:1395
 msgid "Download"
-msgstr "À &propos..."
+msgstr "Télécharger"
 
-#: forms/main.py:1515
-#, fuzzy
+#: forms/main.py:1516
 msgid "Download Missing Media"
-msgstr "À &propos..."
+msgstr "Télécharger média manquant"
 
-#: ui/getshared.py:36
+#: ui/getshared.py:35
 msgid "Download Shared Deck"
-msgstr ""
+msgstr "Télécharger un paquet partagé"
 
-#: ui/getshared.py:38
+#: ui/getshared.py:37
 msgid "Download Shared Plugin"
-msgstr ""
+msgstr "Télécharger un plugin partagé"
 
-#: forms/main.py:1506
+#: forms/main.py:1507
 msgid "Download a deck that people have shared publicly"
-msgstr ""
+msgstr "Télécharger un paquet que quelqu'un a partagé publiquement"
 
-#: forms/main.py:1504
+#: forms/main.py:1505
 msgid "Download a deck that you synced from another computer"
-msgstr ""
+msgstr "Télécharger un paquet que vous avez synchronisé depuis un autre ordinateur"
 
-#: forms/main.py:1508
+#: forms/main.py:1509
 msgid "Download a plugin to add new features or change Anki's behaviour"
-msgstr ""
+msgstr "Télécharger un plugin pour ajouter des fonctionnalités ou changer le comportement d'Anki"
 
-#: ui/getshared.py:172
-#, fuzzy, python-format
+#: ui/getshared.py:203
+#, python-format
 msgid "Downloaded %dKB"
-msgstr "À &propos..."
+msgstr "%dkB téléchargés"
 
-#: ui/main.py:2159
+#: ui/main.py:2162
 #, python-format
 msgid "Downloaded %dKB from server..."
-msgstr ""
+msgstr "%dkB téléchargés du serveur..."
 
 #: ui/sync.py:128
-#, fuzzy
 msgid "Downloading..."
-msgstr "À &propos..."
+msgstr "Téléchargement en cours..."
 
-#: ui/getshared.py:142 ui/getshared.py:146
-#, fuzzy
+#: ui/getshared.py:176
+#: ui/getshared.py:180
 msgid "Downloads"
-msgstr "À &propos..."
+msgstr "Téléchargements"
 
-#: ui/cardlist.py:50 ui/cardlist.py:246 ui/cardlist.py:391 ui/cardlist.py:436
+#: ui/cardlist.py:49
+#: ui/cardlist.py:239
+#: ui/cardlist.py:381
+#: ui/cardlist.py:426
 #: ui/graphs.py:148
 msgid "Due"
-msgstr ""
+msgstr "Échéance"
 
-#: forms/main.py:1416
+#: forms/main.py:1417
 msgid "E&xit"
 msgstr "&Quitter"
 
@@ -1764,62 +1684,56 @@ msgstr "&Quitter"
 msgid "ETA: <b>%(timeLeft)s</b>"
 msgstr "Fin prévue: <b>%(timeLeft)s</b>"
 
-#: ui/cardlist.py:242 ui/cardlist.py:439
-#, fuzzy
+#: ui/cardlist.py:237
+#: ui/cardlist.py:429
 msgid "Ease"
-msgstr "Facile"
+msgstr "Facilité"
 
 #: ui/graphs.py:153
-#, fuzzy
 msgid "Eases"
-msgstr "Facile"
+msgstr "Facilité de réponse"
 
-#: forms/main.py:1406
+#: forms/main.py:1407
 msgid "Easy"
 msgstr "Facile"
 
 #: ui/facteditor.py:468
-#, fuzzy
 msgid "Edit"
-msgstr "Modifi&er"
-
-#: forms/main.py:1487
-#, fuzzy
-msgid "Edit &Current..."
-msgstr "Carte actuelle"
+msgstr "&Modifier"
 
 #: forms/main.py:1488
-#, fuzzy
+msgid "Edit &Current..."
+msgstr "Modifier &cette carte..."
+
+#: forms/main.py:1489
 msgid "Edit the currently displayed item"
-msgstr "Modifier le modèle en cours"
+msgstr "Modifier l'élément affiché"
 
 #: ui/modelproperties.py:328
 msgid "Ena&ble"
 msgstr "Activer"
 
-#: ui/main.py:2000
+#: ui/main.py:2003
 msgid "Enable syncing, choose a name, then sync again."
-msgstr ""
+msgstr "Activez la synchronisation, choisissez un nom, et recommencez la synchronisation."
 
 #: ui/preferences.py:29
 msgid "English"
 msgstr "Anglais"
 
-#: ui/cardlist.py:785
-#, fuzzy
+#: ui/cardlist.py:772
 msgid "Enter tags to add:"
-msgstr "Saisir le(s) marqueur(s) à ajouter à chaque carte :"
+msgstr "Saisir le(s) marqueur(s) à ajouter:"
 
-#: ui/cardlist.py:796
-#, fuzzy
+#: ui/cardlist.py:783
 msgid "Enter tags to delete:"
-msgstr "Saisir le(s) marqueur(s) à effacer de chaque carte :"
+msgstr "Saisir le(s) marqueur(s) à effacer:"
 
 #: ui/preferences.py:34
 msgid "Estonian"
-msgstr ""
+msgstr "Estonien"
 
-#: forms/main.py:1455
+#: forms/main.py:1456
 msgid "Expor&t..."
 msgstr "E&xporter..."
 
@@ -1828,83 +1742,79 @@ msgid "Export"
 msgstr "E&xporter..."
 
 #: ui/exporting.py:48
-#, fuzzy
 msgid "Export..."
-msgstr "E&xporter..."
+msgstr "Exporter..."
 
 #: forms/cardlist.py:278
-#, fuzzy
 msgid "F&act"
-msgstr "Faits..."
+msgstr "F&aits"
 
 #: forms/cardlist.py:284
-#, fuzzy
 msgid "F&irst Card"
-msgstr "<h1>Première réponse</h1>"
+msgstr "Prem&ière carte"
 
-#: forms/cardlist.py:290 forms/main.py:1443
+#: forms/cardlist.py:290
+#: forms/main.py:1444
 msgid "F1"
-msgstr ""
+msgstr "F1"
 
 #: ui/facteditor.py:274
 msgid "F2"
-msgstr ""
+msgstr "F2"
 
 #: ui/facteditor.py:232
 msgid "F3"
-msgstr ""
+msgstr "F3"
 
 #: ui/facteditor.py:242
 msgid "F4"
-msgstr ""
+msgstr "F4"
 
-#: ui/facteditor.py:252 ui/main.py:1218 forms/main.py:1467
+#: ui/facteditor.py:252
+#: ui/main.py:1221
+#: forms/main.py:1468
 msgid "F5"
-msgstr ""
+msgstr "F5"
 
 #: ui/facteditor.py:218
 msgid "F7, F5"
-msgstr ""
+msgstr "F7, F5"
 
 #: ui/facteditor.py:195
 msgid "F7, F6"
-msgstr ""
+msgstr "F7, F6"
 
 #: ui/facteditor.py:171
 msgid "F7, F7"
-msgstr ""
+msgstr "F7, F7"
 
 #: ui/facteditor.py:206
 msgid "F7, F8"
-msgstr ""
+msgstr "F7, F8"
 
 #: ui/facteditor.py:287
 msgid "F9"
-msgstr ""
+msgstr "F9"
 
-#: ui/cardlist.py:440
-#, fuzzy
+#: ui/cardlist.py:430
 msgid "Fact Created"
-msgstr "Date de création"
+msgstr "Fait créé"
 
-#: ui/getshared.py:142
-#, fuzzy
+#: ui/getshared.py:176
 msgid "Facts"
-msgstr "Faits..."
+msgstr "Faits"
 
-#: ui/main.py:2146
+#: ui/main.py:2149
 msgid "Failed to upload media. Please run 'check media db'."
-msgstr ""
+msgstr "Échec à l'envoi du média. Veuillez exécuter 'contrôler la base de média'."
 
 #: ui/sync.py:119
-#, fuzzy
 msgid "Fetching summary from server..."
-msgstr "Récupération du résumé sur le serveur.."
+msgstr "Récupération du résumé sur le serveur..."
 
-#: forms/main.py:1392
-#, fuzzy
+#: forms/main.py:1393
 msgid "Fi&nish"
-msgstr "Fini"
+msgstr "Termi&ner"
 
 #: ui/displayproperties.py:192
 #, python-format
@@ -1916,93 +1826,88 @@ msgstr "Champ %(num)d: %(name)s"
 msgid "Field %(num)d: %(name)s [%(cards)s non-empty]"
 msgstr "Champ %(num)d: %(name)s [%(cards)s non vides]"
 
-#: ui/modelproperties.py:134 ui/modelproperties.py:152
+#: ui/modelproperties.py:134
+#: ui/modelproperties.py:152
 #, python-format
 msgid "Field %d"
 msgstr "Champ %d"
 
-#: ui/importing.py:247
+#: ui/importing.py:199
 #, python-format
 msgid "Field <b>%d</b> of file is:"
 msgstr "Le champ <b>%d</b> du fichier est :"
 
-#: forms/importing.py:104
+#: forms/importing.py:99
 msgid "Field mapping"
 msgstr "Correspondance des champs"
 
-#: forms/changemodel.py:79 forms/displayproperties.py:373
+#: forms/changemodel.py:79
+#: forms/displayproperties.py:373
 msgid "Fields"
 msgstr "Champs"
 
 #: forms/cardlist.py:298
 msgid "Fil&ters"
-msgstr ""
+msgstr "Fil&tres"
 
 #: forms/cardlist.py:293
 msgid "Find and Re&place..."
-msgstr ""
+msgstr "Rechercher et Rem&placer..."
 
-#: ui/cardlist.py:1011 forms/findreplace.py:60
+#: ui/cardlist.py:998
+#: forms/findreplace.py:60
 msgid "Find and Replace"
-msgstr ""
+msgstr "Rechercher et Remplacer"
 
 #: ui/preferences.py:35
-#, fuzzy
 msgid "Finnish"
-msgstr "Fini"
+msgstr "Finnois"
 
 #: ui/graphs.py:152
-#, fuzzy
 msgid "First Answered"
-msgstr "<h1>Première réponse</h1>"
+msgstr "Première réponse le"
 
 #: forms/cardlist.py:295
-#, fuzzy
 msgid "Font..."
-msgstr "À &propos..."
+msgstr "Police..."
 
 #: forms/displayproperties.py:354
-#, fuzzy
 msgid "Fonts & Colours"
 msgstr "Polices et couleurs"
 
-#: ui/main.py:1209
-#, fuzzy
-msgid "Forget"
-msgstr "Modèle"
-
-#: ui/main.py:1262
-#, fuzzy, python-format
-msgid "Forget %s?"
-msgstr "Modèle"
-
 #: ui/main.py:1212
+msgid "Forget"
+msgstr "Oublier"
+
+#: ui/main.py:1265
+#, python-format
+msgid "Forget %s?"
+msgstr "Oublier %s ?"
+
+#: ui/main.py:1215
 msgid "Forget removes the deck from the list without deleting."
-msgstr ""
+msgstr "'Oublier' enlève le paquet de la liste sans le supprimer."
 
 #: ui/preferences.py:36
 msgid "French"
 msgstr "Français"
 
-#: forms/main.py:1512
-#, fuzzy
+#: forms/main.py:1513
 msgid "Full Database Check..."
-msgstr "Vérifier la cohérence de la base de média"
+msgstr "Contrôle complet de la base de données"
 
 #: forms/modelproperties.py:311
-#, fuzzy
 msgid "General && Fields"
-msgstr "&Champs"
+msgstr "Général && Champs"
 
-#: ui/cardlist.py:870 forms/addcardmodels.py:34
-#, fuzzy
+#: ui/cardlist.py:857
+#: forms/addcardmodels.py:34
 msgid "Generate Cards"
-msgstr "Effacer"
+msgstr "Créer les cartes"
 
-#: ui/cardlist.py:876
-#, fuzzy
+#: ui/cardlist.py:863
 msgid "Generating Cards..."
-msgstr "Effacer"
+msgstr "Création des cartes..."
 
 #: ui/preferences.py:37
 msgid "German"
@@ -2010,30 +1915,29 @@ msgstr "Allemand"
 
 #: forms/share.py:73
 msgid "Get Shared Decks/Plugins"
-msgstr ""
+msgstr "Obtenir des paquets/plugins partagés"
 
-#: forms/main.py:1404
+#: forms/main.py:1405
 msgid "Good"
-msgstr ""
+msgstr "Bon"
 
 #: forms/edithtml.py:34
 msgid "HTML Editor"
-msgstr ""
+msgstr "Éditeur HTML"
 
 #: ui/facteditor.py:339
-#, fuzzy
 msgid "HTML Editor (Ctrl+F9)"
-msgstr "Ajouter un son (Ctrl+S)"
+msgstr "Éditeur HTML (Ctrl+F9)"
 
-#: forms/main.py:1402
-#, fuzzy
+#: forms/main.py:1403
 msgid "Hard"
-msgstr "Carte:"
+msgstr "Difficile"
 
-#: ui/addcards.py:80 forms/displayproperties.py:374 forms/main.py:1389
-#, fuzzy
+#: ui/addcards.py:80
+#: forms/displayproperties.py:374
+#: forms/main.py:1390
 msgid "Help"
-msgstr "&Aide"
+msgstr "Aid&e"
 
 #: forms/modelproperties.py:323
 msgid "Hide the question when showing answer"
@@ -2041,15 +1945,11 @@ msgstr "Cacher la question en montrant la réponse"
 
 #: forms/preferences.py:342
 msgid "Host"
-msgstr ""
+msgstr "Nom ou adresse proxy"
 
-#: ui/deckproperties.py:84
+#: ui/deckproperties.py:81
 msgid "ID"
-msgstr ""
-
-#: ui/about.py:31
-msgid "If you have contributed and are not on this list, please get in touch."
-msgstr ""
+msgstr "ID"
 
 #: ui/update.py:79
 msgid "Ignore this update"
@@ -2059,71 +1959,73 @@ msgstr "Ignorer cette mise à jour"
 msgid "Images (*.jpg *.png *.gif *.tiff *.svg *.tif *.jpeg)"
 msgstr "Images (*.jpg *.png *.gif *.tiff *.svg *.tif *.jpeg)"
 
-#: ui/importing.py:89 ui/importing.py:169 forms/changemap.py:39
-#: forms/importing.py:99 forms/main.py:1396
+#: ui/importing.py:83
+#: ui/importing.py:123
+#: forms/changemap.py:39
+#: forms/importing.py:95
+#: forms/main.py:1397
 msgid "Import"
 msgstr "Importer"
 
-#: forms/main.py:1452
+#: forms/main.py:1453
 msgid "Import cards from text files, Anki files and more"
-msgstr ""
+msgstr "Importer des cartes depuis des fichiers texte, des fichiers Anki, etc."
 
-#: ui/importing.py:179
-#, fuzzy
+#: ui/importing.py:133
 msgid "Import failed.\n"
 msgstr "Échec de l'importation.\n"
 
-#: forms/importing.py:100
+#: forms/importing.py:96
 msgid "Import options"
 msgstr "Options d'importation"
 
-#: ui/importing.py:187
-#, fuzzy, python-format
+#: ui/importing.py:141
+#, python-format
 msgid "Importing complete. %(num)d facts imported from %(file)s.\n"
-msgstr "Importation terminée. %(num)d cartes importées de %(file)s.\n"
+msgstr "Importation terminée. %(num)d faits importés de %(file)s.\n"
 
-#: ui/importing.py:174
+#: ui/importing.py:128
 msgid "Importing failed.\n"
 msgstr "Échec de l'importation.\n"
 
-#: ui/importing.py:163
-#, fuzzy
+#: ui/importing.py:117
 msgid "Importing..."
-msgstr "&Importer..."
+msgstr "Importation..."
 
-#: forms/main.py:1485
-#, fuzzy
+#: forms/main.py:1486
 msgid "Inactive &Tags..."
-msgstr "Supprimer le marqueur.."
+msgstr "Désac&tiver des marqueurs..."
 
 #: forms/exporting.py:57
 msgid "Include scheduling information"
-msgstr "Inclure les données de planification.."
+msgstr "Inclure les données de planification."
 
 #: forms/exporting.py:58
 msgid "Include tags"
 msgstr "Inclure les marqueurs"
 
-#: ui/cardlist.py:238 ui/cardlist.py:437 ui/graphs.py:150
+#: ui/cardlist.py:233
+#: ui/cardlist.py:427
+#: ui/graphs.py:150
 msgid "Interval"
 msgstr "Intervalle"
 
-#: ui/cardlist.py:1029
+#: ui/cardlist.py:1016
 msgid "Invalid regular expression."
-msgstr ""
+msgstr "Expression régulière invalide."
 
 #: ui/activetags.py:26
 msgid "Invert"
-msgstr ""
+msgstr "Inverser"
 
-#: ui/main.py:2347
+#: ui/main.py:2350
 #, python-format
 msgid "It is %(sec)d second %(type)s.\n"
 msgid_plural "It is %(sec)d seconds %(type)s.\n"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Elle %(type)s d'%(sec)d seconde.\n"
+msgstr[1] "Elle %(type)s de %(sec)d secondes.\n"
 
-#: ui/main.py:2102
+#: ui/main.py:2105
 #, python-format
 msgid ""
 "It is off by %d second.\n"
@@ -2132,11 +2034,15 @@ msgid_plural ""
 "It is off by %d seconds.\n"
 "\n"
 msgstr[0] ""
+"Elle est décalée d'%d seconde.\n"
+"\n"
 msgstr[1] ""
+"Elle est décalée de %d secondes.\n"
+"\n"
 
 #: ui/preferences.py:38
 msgid "Italian"
-msgstr ""
+msgstr "Italien"
 
 #: ui/facteditor.py:150
 msgid "Italic text (Ctrl+i)"
@@ -2148,86 +2054,72 @@ msgstr "Japonais"
 
 #: forms/preferences.py:355
 msgid "Keep"
-msgstr ""
+msgstr "Conserver"
 
 #: ui/preferences.py:40
 msgid "Korean"
 msgstr "Coréen"
 
-#: ui/cardlist.py:244 ui/cardlist.py:441
-#, fuzzy
-msgid "Lapses"
-msgstr "Facile"
-
 #: ui/facteditor.py:304
-#, fuzzy
 msgid "Latex (Ctrl+l then l)"
 msgstr "Latex (Ctrl+L)"
 
 #: ui/facteditor.py:315
-#, fuzzy
 msgid "Latex equation (Ctrl+l then e)"
-msgstr "Équation LaTeX (Ctrl+E)"
+msgstr "Équation LaTeX (Ctrl+l puis e)"
 
 #: ui/facteditor.py:326
-#, fuzzy
 msgid "Latex math environment (Ctrl+l then m)"
-msgstr "Environnement maths de LaTeX (Ctrl+M)"
+msgstr "Environnement maths de LaTeX (Ctrl+l puis m)"
 
-#: ui/cardlist.py:393
-#, fuzzy
+#: ui/cardlist.py:383
 msgid "Leech"
-msgstr "Tchèque"
+msgstr "Sangsue"
 
-#: ui/main.py:1837
+#: ui/main.py:1840
 msgid "Loading deck..."
-msgstr ""
+msgstr "Chargement du paquet..."
 
-#: ui/main.py:1656
-#, fuzzy
+#: ui/main.py:1659
 msgid "Loading graphs (may take time)..."
-msgstr "Chargement des graphiques (peut être long).."
+msgstr "Chargement des graphiques (peut être long)..."
 
-#: forms/getshared.py:91
-#, fuzzy
+#: forms/getshared.py:90
 msgid "Loading..."
-msgstr "Enregistrement.."
+msgstr "Chargement.."
 
-#: ui/importing.py:192
+#: ui/importing.py:146
 msgid "Log of import:\n"
 msgstr "Journal de l'importation:\n"
 
-#: ui/importing.py:157
-#, python-format
-msgid "Manual &delimiter: %s"
-msgstr ""
-
-#: ui/importing.py:24
+#: ui/importing.py:23
 #, python-format
 msgid "Map to %s"
 msgstr "Appliquer sur %s"
 
-#: ui/importing.py:30
-#, fuzzy
+#: ui/importing.py:29
 msgid "Map to Tags"
-msgstr "Appliquer sur %s"
+msgstr "Associer à des marqueurs"
 
-#: ui/cardlist.py:387
-#, fuzzy
+#: ui/cardlist.py:377
 msgid "Marked"
-msgstr "Carte:"
+msgstr "Marqué"
 
-#: forms/deckproperties.py:363 forms/deckproperties.py:364
-#: forms/deckproperties.py:366 forms/reschedule.py:84
+#: forms/deckproperties.py:349
+#: forms/deckproperties.py:350
+#: forms/deckproperties.py:352
+#: forms/reschedule.py:84
 msgid "Max"
 msgstr "Max"
 
 #: forms/preferences.py:369
 msgid "Max deck name length in deck browser:"
-msgstr ""
+msgstr "Longueur max du nom de paquet dans la liste:"
 
-#: forms/deckproperties.py:359 forms/deckproperties.py:360
-#: forms/deckproperties.py:365 forms/reschedule.py:82
+#: forms/deckproperties.py:345
+#: forms/deckproperties.py:346
+#: forms/deckproperties.py:351
+#: forms/reschedule.py:82
 msgid "Min"
 msgstr "Min"
 
@@ -2235,34 +2127,37 @@ msgstr "Min"
 msgid "Model"
 msgstr "Modèle"
 
-#: ui/modelproperties.py:35 forms/modelproperties.py:292
+#: ui/modelproperties.py:35
+#: forms/modelproperties.py:292
 msgid "Model Properties"
 msgstr "Propriétés du modèle"
 
-#: forms/deckproperties.py:344
-#, fuzzy
+#: forms/deckproperties.py:330
 msgid "Models && Priorities"
-msgstr "Propriétés du modèle"
+msgstr "Modèles et Priorités"
 
-#: ui/cardlist.py:236 ui/cardlist.py:435 ui/getshared.py:146
-#, fuzzy
+#: ui/cardlist.py:231
+#: ui/cardlist.py:425
+#: ui/getshared.py:180
 msgid "Modified"
-msgstr "Date modifiée"
+msgstr "Modifiée"
 
 #: ui/preferences.py:41
 msgid "Mongolian"
-msgstr ""
+msgstr "Mongolien"
 
-#: ui/main.py:1208 forms/main.py:1388
-#, fuzzy
+#: ui/main.py:1211
+#: forms/main.py:1389
 msgid "More"
-msgstr "Modèle"
+msgstr "Autres choix"
 
-#: forms/modelproperties.py:302 forms/modelproperties.py:315
+#: forms/modelproperties.py:302
+#: forms/modelproperties.py:315
 msgid "Move &Up"
 msgstr "Monter"
 
-#: forms/modelproperties.py:305 forms/modelproperties.py:317
+#: forms/modelproperties.py:305
+#: forms/modelproperties.py:317
 msgid "Move Dow&n"
 msgstr "Descendre"
 
@@ -2282,218 +2177,197 @@ msgstr "Descendre ce champs"
 msgid "Move selected field up"
 msgstr "Monter ce champs"
 
-#: ui/cardlist.py:1292
-msgid "Must map at least one template."
-msgstr ""
-
-#: ui/deckproperties.py:85
-#, fuzzy
+#: ui/deckproperties.py:82
 msgid "Name"
-msgstr "Exemple"
+msgstr "Nom"
 
-#: forms/deckproperties.py:355
-#, fuzzy
+#: forms/deckproperties.py:341
 msgid "Name on server: "
-msgstr "Créer '%s' sur le serveur"
+msgstr "Nom sur le serveur:"
 
 #: forms/preferences.py:347
 msgid "Network"
-msgstr ""
+msgstr "Réseau"
 
-#: ui/main.py:1459
-#, fuzzy
+#: ui/main.py:1462
 msgid "New today:"
-msgstr "En révision"
+msgstr "Nouvelles aujourd'hui:"
 
-#: ui/main.py:1460
-#, fuzzy
+#: ui/main.py:1463
 msgid "New total:"
-msgstr "En révision"
+msgstr "Nouveau total:"
 
 #: ui/facteditor.py:204
 msgid "Next colour (F7 then F8)"
-msgstr ""
+msgstr "Couleur suivante (F7 puis F8)"
 
 #: ui/facteditor.py:790
 msgid "Next field must be blank."
-msgstr ""
+msgstr "Le prochain champ doit être vide."
 
-#: ui/main.py:1830 ui/main.py:1867
+#: ui/main.py:1833
+#: ui/main.py:1870
 msgid "No cards matched the provided tags."
-msgstr ""
+msgstr "Aucune carte ne correspondait aux marqueurs fournis."
 
 #: ui/facteditor.py:1046
 msgid "No cards to preview."
-msgstr ""
+msgstr "Aucune carte à prévisualiser."
 
 #: ui/sync.py:150
-#, fuzzy
 msgid "No changes found."
-msgstr "Aucuns problème détecté"
+msgstr "Aucun changement détecté."
 
-#: ui/main.py:1648
+#: ui/main.py:1651
 msgid "No current card or last card."
 msgstr "Pas de carte actuelle ni précédente."
 
-#: ui/cardlist.py:395
-#, fuzzy
+#: ui/cardlist.py:385
 msgid "No fact tags"
-msgstr "Tous les marqueurs"
+msgstr "Pas de marqueurs de faits"
 
-#: ui/main.py:2680
+#: ui/main.py:2682
 msgid "No media URLs defined for this deck."
-msgstr ""
+msgstr "Aucun URL de média défini pour ce paquet."
 
 #: ui/preferences.py:42
-#, fuzzy
 msgid "Norwegian"
-msgstr "Coréen"
+msgstr "Norvégien"
 
-#: ui/cardlist.py:1207
-#, fuzzy
+#: ui/cardlist.py:1194
 msgid "Nothing"
-msgstr "Options d'importation"
+msgstr "Rien"
 
-#: ui/getshared.py:110
-#, fuzzy
+#: ui/getshared.py:144
 msgid "Nothing selected."
-msgstr "Actions sur la sélection de..."
+msgstr "Rien de sélectionné."
 
-#: ui/main.py:1184
-#, fuzzy
+#: ui/main.py:1187
 msgid "Open"
-msgstr "&Ouvrir..."
+msgstr "Ouvrir"
 
-#: ui/main.py:763
-#, fuzzy
+#: ui/main.py:766
 msgid "Open Recent Deck"
-msgstr "&Récemment ouverts"
+msgstr "Ouvrir paquet récent"
 
-#: forms/main.py:1513
-#, fuzzy
+#: forms/main.py:1514
 msgid "Open Recent..."
-msgstr "&Récemment ouverts"
+msgstr "Ouvrir &Récent..."
 
-#: ui/main.py:937
+#: ui/main.py:940
 msgid "Open deck"
 msgstr "Ouvrir le paquet"
 
-#: forms/main.py:1445
-#, fuzzy
+#: forms/main.py:1446
 msgid "Open the bug tracker"
-msgstr "Ouvrir le suivi de bogues."
+msgstr "Ouvrir le suivi de bogues"
 
-#: ui/main.py:1194
-#, fuzzy, python-format
+#: ui/main.py:1197
+#, python-format
 msgid "Open this deck%s"
-msgstr "Ouvrir le paquet"
+msgstr "Ouvrir ce paquet%s"
 
-#: forms/main.py:1475
+#: forms/main.py:1476
 msgid "Optimize Database"
 msgstr "Optimiser la base de données"
 
-#: ui/main.py:1570
-#, fuzzy
+#: ui/main.py:1573
 msgid "Ordering..."
-msgstr "Enregistrement.."
+msgstr "Classement.."
 
 #: ui/sync.py:217
-#, fuzzy, python-format
+#, python-format
 msgid "Overwrite '%s' on server"
-msgstr "Fusionner avec '%s' sur le serveur"
+msgstr "Remplacer '%s' sur le serveur"
 
-#: forms/main.py:1414
+#: forms/main.py:1415
 msgid "P&lugins"
-msgstr ""
+msgstr "P&lugins"
 
 #: ui/exporting.py:17
 msgid "Packaged Anki Deck (*.zip)"
-msgstr ""
+msgstr "Paquet Anki compressé (*.zip)"
 
-#: forms/preferences.py:337 forms/preferences.py:344
+#: forms/preferences.py:337
+#: forms/preferences.py:344
 msgid "Password"
 msgstr "Mot de passe"
 
-#: ui/main.py:889
-#, fuzzy
+#: ui/main.py:892
 msgid "Password:"
-msgstr "Mot de passe"
+msgstr "Mot de passe:"
 
 #: ui/status.py:227
-#, fuzzy
 msgid "Performance"
-msgstr "Préférences"
+msgstr "Performance"
 
-#: forms/main.py:1503
+#: forms/main.py:1504
 msgid "Personal Deck..."
-msgstr ""
+msgstr "Paquet personnel..."
 
-#: forms/main.py:1466
+#: forms/main.py:1467
 msgid "Play the last-played audio again"
-msgstr ""
+msgstr "Rejouer le dernier son"
 
 #: ui/modelproperties.py:165
 msgid "Please add a new field first."
 msgstr "Veuillez d'abord ajouter un autre champ."
 
 #: ui/modelproperties.py:380
-#, fuzzy
 msgid "Please add a new template first."
-msgstr "Veuillez d'abord ajouter un autre champ."
+msgstr "Veuillez d'abord ajouter un autre modèle."
 
-#: ui/deckproperties.py:149
+#: ui/deckproperties.py:146
 msgid "Please add another model first."
 msgstr "Veuillez d'abord ajouter un autre modèle."
 
-#: forms/sort.py:46
-msgid "Please choose a field to sort by."
-msgstr "Choisissez un champ sur lequel trier."
+#: ui/getshared.py:90
+msgid "Please check the proxy settings."
+msgstr "Merci de contrôler les paramètres de proxy."
 
 #: ui/sync.py:70
 msgid "Please double-check your username/password."
 msgstr "Veuillez vérifier votre nom d'utilisateur et votre mot de passe."
 
 #: ui/modelproperties.py:408
-#, fuzzy
 msgid "Please enable a different template first."
 msgstr "Veuillez d'abord activer un modèle différent."
 
-#: ui/cardlist.py:841
+#: ui/cardlist.py:828
 msgid "Please enter a valid start and end range."
-msgstr ""
+msgstr "Merci d'indiquer un intervalle début-fin valide."
 
 #: ui/facteditor.py:908
 msgid ""
 "Please install <a href=\"http://www.thalictrum.com/software/lame-3.97.dmg.gz\">lame</a>\n"
 "to enable recording."
 msgstr ""
+"Merci d'installer <a href=\"http://www.thalictrum.com/software/lame-3.97.dmg.gz\">lame</a>\n"
+"pour pouvoir enregistrer."
 
-#: ui/main.py:1674
+#: ui/main.py:1677
 msgid "Please install python-matplotlib to access graphs."
 msgstr "Installez python-matplotlib pour accéder aux graphes."
 
-#: ui/main.py:2605
+#: ui/main.py:2607
 msgid "Please restart Anki before checking the DB."
-msgstr ""
+msgstr "Merci de redémarrer Anki avant de vérifier la BD."
 
-#: ui/getshared.py:229
-#, fuzzy
+#: ui/getshared.py:263
 msgid "Plugin downloaded. Please restart Anki."
-msgstr "Mise à jour terminée. Veuillez redémarrer Anki."
+msgstr "Plugin téléchargé. Veuillez redémarrer Anki."
 
 #: ui/preferences.py:43
-#, fuzzy
 msgid "Polish"
-msgstr "Anglais"
+msgstr "Polonais"
 
 #: forms/preferences.py:345
-#, fuzzy
 msgid "Port"
-msgstr "&Tri"
+msgstr "Port"
 
-#: forms/main.py:1495
+#: forms/main.py:1496
 msgid "Pre-generate PNG images of LaTeX cards"
-msgstr ""
+msgstr "Pré-générer les images PNG des cartes LaTeX"
 
 #: forms/preferences.py:326
 msgid "Preferences"
@@ -2501,39 +2375,37 @@ msgstr "Préférences"
 
 #: ui/sync.py:122
 msgid "Preparing full sync..."
-msgstr ""
+msgstr "Préparation d'une synchronisation complète..."
 
 #: forms/modelproperties.py:307
 msgid "Prevent duplicates"
-msgstr ""
+msgstr "Empêcher les doublons"
 
 #: forms/preferences.py:333
 msgid "Prevent edits until answer shown"
-msgstr ""
+msgstr "Empêcher les modifications avant affichage de la réponse"
 
 #: forms/modelproperties.py:309
 msgid "Prevent empty entries"
-msgstr ""
+msgstr "Empêcher les saisies vides"
 
 #: forms/displayproperties.py:377
 msgid "Preview"
 msgstr "Aperçu"
 
 #: ui/facteditor.py:279
-#, fuzzy
 msgid "Preview (F2)"
-msgstr "Aperçu"
+msgstr "Aperçu (F2)"
 
 #: forms/previewcards.py:37
-#, fuzzy
 msgid "Preview Cards"
-msgstr "Aperçu"
+msgstr "Aperçu des cartes"
 
 #: ui/facteditor.py:193
 msgid "Previous colour (F7 then F6)"
-msgstr ""
+msgstr "Couleur précédente (F7 puis F6)"
 
-#: ui/main.py:2620
+#: ui/main.py:2622
 #, python-format
 msgid ""
 "Problems found:\n"
@@ -2542,17 +2414,18 @@ msgstr ""
 "Problèmes détectés :\n"
 "%s"
 
-#: ui/graphs.py:253 ui/graphs.py:284 ui/utils.py:223
-#, fuzzy
+#: ui/graphs.py:253
+#: ui/graphs.py:284
+#: ui/utils.py:223
 msgid "Processing..."
-msgstr "Connexion..."
+msgstr "Traitement..."
 
 #: forms/preferences.py:330
-#, fuzzy
 msgid "Put space between question and answer"
-msgstr "Cacher la question en montrant la réponse"
+msgstr "Séparer la question et la réponse par un grand espace"
 
-#: ui/cardlist.py:48 ui/cardlist.py:432
+#: ui/cardlist.py:47
+#: ui/cardlist.py:422
 msgid "Question"
 msgstr "Question"
 
@@ -2572,135 +2445,126 @@ msgstr "Police de la question"
 msgid "Question size"
 msgstr "Taille de la question"
 
-#: forms/main.py:1473
+#: forms/main.py:1474
 msgid "Quick Database Check"
-msgstr ""
+msgstr "Contrôle rapide de la base de données"
 
-#: ui/main.py:1576 ui/main.py:1857
-#, fuzzy
+#: ui/main.py:1579
+#: ui/main.py:1860
 msgid "Randomizing..."
-msgstr "Enregistrement.."
+msgstr "Mélange..."
 
-#: forms/main.py:1391
-#, fuzzy
+#: forms/main.py:1392
 msgid "Re&view Early"
-msgstr "En révision"
+msgstr "Ré&viser à l'avance"
 
-#: forms/main.py:1502
+#: forms/main.py:1503
 msgid "Record 10 seconds of silence so that the record function can cancel noise"
-msgstr ""
+msgstr "Enregistrer 10 secondes de silence, ce qui permet à la fonction d'enregistrement d'éliminer le bruit"
 
 #: ui/facteditor.py:255
-#, fuzzy
 msgid "Record audio (F5)"
-msgstr "Ajouter un son"
+msgstr "Enregistrer un son (F5)"
 
 #: ui/sound.py:27
 #, python-format
 msgid "Recording...<br>Time: %0.1f"
-msgstr ""
+msgstr "Enregistrement...<br>Durée: %0.1f"
 
-#: ui/cardlist.py:545 ui/main.py:2321
+#: ui/cardlist.py:532
+#: ui/main.py:2324
 #, python-format
 msgid "Redo %s"
-msgstr ""
+msgstr "Refaire %s"
 
-#: ui/graphs.py:236 ui/main.py:1216
+#: ui/graphs.py:236
+#: ui/main.py:1219
 msgid "Refresh"
-msgstr ""
+msgstr "Actualiser"
 
-#: forms/main.py:1481
+#: forms/main.py:1482
 msgid "Release Notes..."
-msgstr ""
+msgstr "Notes sur la version..."
 
 #: ui/status.py:199
-#, fuzzy
 msgid "Remaining cards"
-msgstr "Restants : "
+msgstr "Cartes restantes"
 
 #: ui/status.py:162
 msgid "Remaining: "
 msgstr "Restants : "
 
-#: forms/main.py:1497
+#: forms/main.py:1498
 msgid "Remove generated PNG images of LaTeX cards"
-msgstr ""
+msgstr "Supprimer les images PNG créées des cartes LaTeX"
 
-#: forms/main.py:1476
+#: forms/main.py:1477
 msgid "Remove unused space, making the database file smaller"
-msgstr ""
+msgstr "Supprimer les espaces inutiles, ce qui réduit la taille de la base de données"
 
-#: forms/main.py:1465
-#, fuzzy
+#: forms/main.py:1466
 msgid "Repeat &Audio"
-msgstr "Répé&ter le son précédent"
+msgstr "Rejouer le son"
 
-#: ui/cardlist.py:1014
-#, fuzzy
+#: ui/cardlist.py:1001
 msgid "Replacing..."
-msgstr "Connexion..."
+msgstr "Remplacement..."
 
-#: ui/cardlist.py:240 ui/cardlist.py:438 ui/graphs.py:154
+#: ui/cardlist.py:235
+#: ui/cardlist.py:428
+#: ui/graphs.py:154
 msgid "Reps"
-msgstr ""
+msgstr "Réponses"
 
-#: ui/cardlist.py:825 forms/reschedule.py:79
-#, fuzzy
+#: ui/cardlist.py:812
+#: forms/reschedule.py:79
 msgid "Reschedule"
-msgstr "Planification"
+msgstr "Replanifier"
 
 #: forms/reschedule.py:80
-#, fuzzy
 msgid "Reschedule as new cards"
-msgstr "Veuillez d'abord ajouter une autre carte."
+msgstr "Replanifier comme nouvelles cartes"
 
 #: forms/reschedule.py:81
 msgid "Reschedule with initial interval in range:"
-msgstr ""
+msgstr "Replanifier avec un intervalle initial dans la fourchette:"
 
 #: forms/cardlist.py:288
-#, fuzzy
 msgid "Reverse &Order"
-msgstr "Inverser le sens"
+msgstr "Inverser l'&ordre"
 
-#: forms/main.py:1387
-#, fuzzy
+#: forms/main.py:1388
 msgid "Review"
-msgstr "En révision"
+msgstr "Réviser"
 
 #: ui/graphs.py:155
-#, fuzzy
 msgid "Review Time"
-msgstr "En révision"
+msgstr "Durée de révision"
 
-#: ui/main.py:1458
-#, fuzzy
+#: ui/main.py:1461
 msgid "Reviews due:"
-msgstr "En révision"
+msgstr "Révisions à faire:"
 
 #: ui/status.py:229
-#, fuzzy
 msgid "Reviews today"
-msgstr "En révision"
+msgstr "Révisions du jour"
 
-#: forms/main.py:1428
+#: forms/main.py:1429
 msgid "S&ync"
 msgstr "S&ync"
 
 #: ui/sound.py:50
 #, python-format
 msgid "Sampling silence...<br>Time: %0.1f"
-msgstr ""
+msgstr "Échantillonnage du silence...<br>Temps: %0.1f"
 
-#: forms/main.py:1471
-#, fuzzy
+#: forms/main.py:1472
 msgid "Save &As..."
 msgstr "Enregistrer &sous..."
 
-#: ui/main.py:994
-#, fuzzy
+#: ui/main.py:997
 msgid "Save Deck As"
-msgstr "Enregistrer le paquet"
+msgstr "Enregistrer le paquet sous"
 
 #: forms/preferences.py:350
 msgid "Save after adding"
@@ -2710,136 +2574,123 @@ msgstr "Enregistrer après avoir ajouté"
 msgid "Save after answering"
 msgstr "Enregistrer après avoir répondu à"
 
-#: forms/main.py:1456
+#: forms/main.py:1457
 msgid "Save cards in a new deck or text file for sharing with others"
-msgstr ""
+msgstr "Enregistrer les cartes dans un nouveau paquet ou un fichier texte pour les partager avec d'autres personnes"
 
-#: forms/main.py:1426
-#, fuzzy
+#: forms/main.py:1427
 msgid "Save this deck now"
-msgstr "Synchronisez ce paquet sous le nom :"
+msgstr "Enregistrer ce paquet maintenant"
 
-#: forms/main.py:1472
+#: forms/main.py:1473
 msgid "Save this deck, giving it a new name"
-msgstr ""
+msgstr "Enregistrer ce paquet sous un nouveau nom"
 
 #: forms/preferences.py:351
 msgid "Save when closing"
 msgstr "Enregistrer à la fermeture"
 
 #: forms/preferences.py:359
-#, fuzzy
 msgid "Saving"
-msgstr "Échec de l'enregistrement"
+msgstr "Enregistrement"
 
-#: forms/getshared.py:90 forms/share.py:74
-#, fuzzy
+#: forms/getshared.py:89
+#: forms/share.py:74
 msgid "Search:"
-msgstr "&Recherche"
+msgstr "Recherche:"
 
 #: forms/cardlist.py:272
 msgid "Select &All"
-msgstr ""
+msgstr "Tout sélectionner (&A)"
 
 #: forms/cardlist.py:292
-#, fuzzy
 msgid "Select &Facts"
-msgstr "Supprimer le fait"
+msgstr "Sélectionner des &faits"
 
 #: ui/activetags.py:18
-#, fuzzy
 msgid "Select All"
-msgstr "Supprimer le marqueur.."
+msgstr "Tout sélectionner"
 
 #: ui/activetags.py:22
-#, fuzzy
 msgid "Select None"
-msgstr "Supprimer le marqueur.."
+msgstr "Ne rien sélectionner"
 
-#: ui/main.py:1488
-#, fuzzy
+#: ui/main.py:1491
 msgid "Session Statistics"
-msgstr "Statistiques du &paquet"
+msgstr "Statistiques de session"
 
 #: ui/facteditor.py:170
 msgid "Set colour (F7 then F7)"
-msgstr ""
+msgstr "Choisir la couleur (F7 puis F7)"
 
-#: forms/main.py:1505
-#, fuzzy
+#: forms/main.py:1506
 msgid "Shared Deck..."
-msgstr "Enregistrer le paquet"
+msgstr "Paquet partagé..."
 
-#: forms/main.py:1507
-#, fuzzy
+#: forms/main.py:1508
 msgid "Shared Plugin..."
-msgstr "Tri.."
+msgstr "Plugin partagé..."
 
 #: ui/modelchooser.py:42
-#, fuzzy
 msgid "Shift+Alt+e"
-msgstr "Ctrl+A"
+msgstr "Shift+Alt+e"
 
 #: ui/modelchooser.py:29
-#, fuzzy
 msgid "Shift+Alt+m"
-msgstr "Ctrl+A"
+msgstr "Shift+Alt+m"
 
-#: ui/main.py:600 forms/main.py:1398
-#, fuzzy
+#: ui/main.py:603
+#: forms/main.py:1399
 msgid "Show Answer"
 msgstr "Montrer la réponse"
 
 #: ui/facteditor.py:262
 msgid "Show advanced options"
-msgstr ""
+msgstr "Afficher les options avancées"
 
 #: forms/preferences.py:367
 msgid "Show decks with cards due first in browser"
-msgstr ""
+msgstr "Dans la liste, afficher en premier les paquets ayant des cartes prêtes"
 
 #: forms/preferences.py:329
-#, fuzzy
 msgid "Show divider between question and answer"
-msgstr "Cacher la question en montrant la réponse"
+msgstr "Séparer la question et la réponse par un trait"
 
 #: forms/preferences.py:332
 msgid "Show due count and progress during review"
-msgstr ""
+msgstr "Afficher le nombre de cartes prêtes et la progression pendant les révisions"
 
-#: forms/main.py:1454
+#: forms/main.py:1455
 msgid "Show graphical statistics about your deck"
-msgstr ""
+msgstr "Afficher les statistiques de votre paquet sous forme graphique"
 
 #: forms/preferences.py:331
 msgid "Show next time before answer"
-msgstr ""
+msgstr "Afficher le prochain temps avant la réponse"
 
 #: forms/displayproperties.py:375
 msgid "Show preview"
 msgstr "Prévisualiser"
 
-#: forms/main.py:1441
+#: forms/main.py:1442
 msgid "Show some textual statistics about your deck"
-msgstr ""
+msgstr "Afficher les statistiques de votre paquet sous forme de texte"
 
-#: forms/main.py:1448
-#, fuzzy
+#: forms/main.py:1449
 msgid "Show statistics about the current card and last card"
-msgstr "Pas de carte actuelle ni précédente."
+msgstr "Afficher les statistiques de la carte actuelle et de la carte précédente"
 
 #: forms/preferences.py:363
-#, fuzzy
 msgid "Show study options on deck load"
-msgstr "Montrer la barre d'outils au démarrage"
+msgstr "Montrer les options d'apprentissage au chargement du paquet"
 
-#: forms/main.py:1397
+#: forms/main.py:1398
 msgid "Show the answer (shortcut key: space or enter)"
-msgstr ""
+msgstr "Afficher la réponse (raccourci: espace ou entrée)"
 
-#: forms/main.py:1399
+#: forms/main.py:1400
 msgid "Show this card again soon (shortcut key: 1)"
-msgstr ""
+msgstr "Ré-afficher cette carte bientôt (raccourci: 1)"
 
 #: forms/preferences.py:361
 msgid "Show timer"
@@ -2850,103 +2701,99 @@ msgid "Show tray icon"
 msgstr "Montrer l'icône systray"
 
 #: ui/graphs.py:232
-#, fuzzy
 msgid "Show/Hide"
-msgstr "Montrer l'horloge"
+msgstr "Montrer/cacher"
 
-#: ui/main.py:2104
-#, fuzzy
+#: ui/main.py:2107
 msgid ""
 "Since this can cause many problems with syncing,\n"
 "syncing is disabled until you fix the problem."
 msgstr ""
-"L'horloge de votre ordinateur n'est pas bien réglée.\n"
-"Il est %(sec)d secondes %(type)s.\n"
-"Merci de vérifier qu'elle est bien réglée et redémarrez Anki."
+"Comme cela peut causer de multiples problèmes avec la synchronisation,\n"
+"la synchronisation est désactivée jusqu'à ce que vous corrigiez le problème."
 
-#: ui/addcards.py:134 ui/cardlist.py:660
+#: ui/addcards.py:134
+#: ui/cardlist.py:647
 msgid "Some fields are missing or not unique."
-msgstr ""
+msgstr "Certains champs manquent ou ne sont pas uniques."
 
-#: forms/preferences.py:334 forms/preferences.py:346 forms/preferences.py:358
+#: forms/preferences.py:334
+#: forms/preferences.py:346
+#: forms/preferences.py:358
 #: forms/preferences.py:370
 msgid "Some settings will take effect after you restart Anki."
-msgstr ""
+msgstr "Certains paramètres n'agiront qu'après redémarrage d'Anki."
 
-#: ui/main.py:648
-#, fuzzy
+#: ui/main.py:651
 msgid "Soon"
-msgstr "Options d'importation"
+msgstr "Bientôt"
 
 #: forms/modelproperties.py:310
 msgid "Sort as numbers"
-msgstr ""
+msgstr "Tri numérique"
 
 #: ui/facteditor.py:874
-#, fuzzy
-msgid "Sounds/Videos (*.mp3 *.ogg *.wav *.avi *.ogv *.mpg *.mpeg *.mov)"
-msgstr "Sons (*.mp3 *.ogg *.wav)"
+msgid "Sounds/Videos (*.mp3 *.ogg *.wav *.avi *.ogv *.mpg *.mpeg)"
+msgstr "Sons/Vidéos (*.mp3 *.ogg *.wav *.avi *.ogv *.mpg *.mpeg)"
 
-#: ui/deckproperties.py:189
+#: ui/deckproperties.py:186
 msgid "Source ID:"
-msgstr ""
+msgstr "ID de la source:"
 
 #: ui/preferences.py:44
 msgid "Spanish"
 msgstr "Espagnol"
 
-#: ui/main.py:1522
+#: ui/main.py:1525
 msgid "Start &Reviewing"
-msgstr ""
+msgstr "Commencer à &réviser"
 
 #: ui/view.py:291
 msgid "Start adding your own material."
-msgstr ""
+msgstr "Commencer à ajouter votre propre matériel."
 
-#: forms/main.py:1415
-#, fuzzy
+#: forms/main.py:1416
 msgid "Startup"
-msgstr "Statut"
+msgstr "Démarrage"
 
-#: forms/importing.py:106
+#: forms/importing.py:101
 msgid "Status"
 msgstr "Statut"
 
-#: forms/main.py:1463
-#, fuzzy
+#: forms/main.py:1464
 msgid "Stop reviewing this card until it's unsuspended in the browser"
-msgstr "Arrêter de réviser cette carte jusqu'à ce qu'elle soit dé-suspendue dans l'éditeur."
+msgstr "Ne plus réviser cette carte jusqu'à ce qu'elle soit dé-suspendue dans l'éditeur."
 
-#: ui/main.py:1234
+#: ui/main.py:1237
 #, python-format
 msgid "Studied <b>%(reps)d card</b> in <b>%(time)s</b> today."
 msgid_plural "Studied <b>%(reps)d cards</b> in <b>%(time)s</b> today."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Aujourd'hui, <b>%(reps)d carte</b> étudiée en <b>%(time)s</b>."
+msgstr[1] "Aujourd'hui, <b>%(reps)d cartes</b> étudiées en <b>%(time)s</b>."
 
-#: ui/cardlist.py:807 ui/main.py:1693
-#, fuzzy
+#: ui/cardlist.py:794
+#: ui/main.py:1696
 msgid "Suspend"
-msgstr "&Suspendre le fait"
+msgstr "Suspendre"
 
-#: forms/main.py:1510
+#: forms/main.py:1511
 msgid "Suspend the current fact until the deck is closed and opened again"
-msgstr ""
+msgstr "Suspendre le fait courant jusqu'à ce que le paquet soit fermé et ré-ouvert"
 
-#: ui/cardlist.py:389
-#, fuzzy
+#: ui/cardlist.py:379
 msgid "Suspended"
-msgstr "&Suspendre le fait"
+msgstr "Suspendu"
 
 #: ui/preferences.py:45
 msgid "Swedish"
-msgstr ""
+msgstr "Suédois"
 
-#: ui/main.py:2118
+#: ui/main.py:2121
 msgid "Sync Failed. Please check your internet connection."
-msgstr ""
+msgstr "Échec de la synchronisation. Merci de contrôler votre connexion Internet."
 
-#: ui/sync.py:130 ui/sync.py:144
+#: ui/sync.py:130
+#: ui/sync.py:144
 msgid "Sync complete."
 msgstr "Synchronisation effectuée."
 
@@ -2958,37 +2805,33 @@ msgstr "Synchroniser à la fermeture"
 msgid "Sync on open"
 msgstr "Synchroniser à l'ouverture"
 
-#: forms/deckproperties.py:357
-#, fuzzy
+#: forms/deckproperties.py:343
 msgid "Synchronisation"
-msgstr "Auto-enregistrement et synchronisation"
+msgstr "Synchronisation"
 
-#: forms/deckproperties.py:347
-#, fuzzy
+#: forms/deckproperties.py:333
 msgid "Synchronize this deck"
-msgstr "Synchronisez ce paquet sous le nom :"
+msgstr "Synchroniser ce paquet"
 
-#: forms/main.py:1429
-#, fuzzy
+#: forms/main.py:1430
 msgid "Synchronize this deck with Anki Online"
-msgstr "Synchronisez ce paquet sous le nom :"
+msgstr "Synchroniser ce paquet avec Anki Online"
 
-#: ui/main.py:2124 ui/main.py:2126
-#, fuzzy
+#: ui/main.py:2127
+#: ui/main.py:2129
 msgid "Syncing Media..."
-msgstr "Synchronisation des faits."
+msgstr "Synchronisation de média..."
 
 #: ui/sync.py:190
 #, python-format
 msgid "Syncing failed: %(a)s"
 msgstr "Échec de la synchronisation : %(a)s"
 
-#: ui/main.py:2658
-#, fuzzy
+#: ui/main.py:2660
 msgid "Tag Cards"
-msgstr "Cartes"
+msgstr "Marquer des cartes"
 
-#: forms/importing.py:102
+#: forms/importing.py:98
 msgid "Tag facts with duplicate fields instead of deleting"
 msgstr "Marquer les faits avec des champs en double, plutôt que les supprimer"
 
@@ -2996,120 +2839,115 @@ msgstr "Marquer les faits avec des champs en double, plutôt que les supprimer"
 msgid "Tags"
 msgstr "Marqueurs"
 
-#: ui/main.py:1820
-#, fuzzy
+#: ui/main.py:1823
 msgid "Tags to cram:"
-msgstr "Marqueurs à ajouter :"
+msgstr "Marqueurs à bachoter :"
 
-#: ui/cardlist.py:1289
-#, fuzzy
+#: ui/cardlist.py:1276
 msgid "Targets must be unique."
-msgstr "'%s' doit être unique"
+msgstr "Les cibles doivent être uniques"
 
 #: forms/changemodel.py:78
-#, fuzzy
 msgid "Templates"
-msgstr "<h1>Facilité de la carte</h1>"
+msgstr "Modèles"
 
-#: forms/changemodel.py:76 forms/share.py:76
+#: forms/changemodel.py:76
+#: forms/main.py:1379
+#: forms/share.py:76
 msgid "TextLabel"
-msgstr ""
+msgstr "TextLabel"
 
-#: forms/main.py:1381
+#: forms/main.py:1382
 msgid "The <b>number of minutes in a session</b>. When a session is finished, this screen will be shown again, allowing you to start another session. Choose 0 for no limit."
-msgstr ""
+msgstr "Le <b>nombre de minutes pour une session</b>. Quand une session est terminée, cet écran réapparaîtra, vous permettant de démarrer une autre session. Choisissez 0 pour ne pas avoir de limite."
 
-#: forms/main.py:1385
+#: forms/main.py:1386
 msgid "The <b>number of questions in a session</b>. When a session is finished, this screen will be shown again, allowing you to start another session. Choose 0 for no limit."
-msgstr ""
+msgstr "Le <b>nombre de questions pour une session</b>. Quand une session est terminée, cet écran réapparaîtra, vous permettant de démarrer une autre session. Choisissez 0 pour ne pas avoir de limite."
 
 #: ui/addcards.py:138
 msgid ""
 "The input you have provided would make an empty\n"
 "question or answer on all cards."
 msgstr ""
+"Ce que vous avez tapé créerait une question ou une\n"
+"réponse vide dans toutes les cartes. "
 
-#: forms/main.py:1383
+#: forms/main.py:1384
 msgid "The maximum number of <b>new cards shown per day</b>. The default is 20, to ensure you don't get overwhelmed with reviews after a few days."
-msgstr ""
+msgstr "Le nombre maximum de <b>nouvelles cartes proposées par jour</b>. La valeur par défaut est 20, pour que vous ne soyez pas noyé sous les révisions après quelques jours."
 
-#: ui/main.py:1495
-#, fuzzy
+#: ui/main.py:1498
 msgid "The number of cards that are waiting to be reviewed today"
-msgstr "Le nombre de cartes ajoutées un jour donné."
+msgstr "Le nombre de cartes en attente de révision aujourd'hui"
 
-#: ui/main.py:1489
-#, fuzzy
+#: ui/main.py:1492
 msgid "The number of cards you studied in the current session (blue) and previous session (black)"
-msgstr "Le nombre de cartes ajoutées un jour donné."
+msgstr "Le nombre de cartes étudiées dans la session actuelle (en bleu) et dans la session précédente (en noir)"
 
-#: ui/main.py:1491
-#, fuzzy
+#: ui/main.py:1494
 msgid "The number of cards you studied today (blue) and yesterday (black)"
-msgstr "Le nombre de cartes ajoutées un jour donné."
+msgstr "Le nombre de cartes étudiées aujourd'hui (en bleu) et hier (en noir)"
 
-#: ui/main.py:1493
+#: ui/main.py:1496
 msgid "The number of minutes you studied today (blue) and yesterday (black)"
-msgstr ""
+msgstr "Le nombre de minutes occupées à étudier aujourd'hui (bleu) et hier (noir)"
 
-#: ui/main.py:1497
-#, fuzzy
+#: ui/main.py:1500
 msgid "The number of new cards that are waiting to be learnt today"
-msgstr "Le nombre de cartes ajoutées un jour donné."
+msgstr "Le nombre de nouvelles cartes à apprendre aujourd'hui"
 
 #: ui/sync.py:73
 msgid "The sync protocol has changed. Please upgrade."
 msgstr "Le protocole de synchro a change. Veuillez effectuer une mise à jour."
 
-#: ui/main.py:1499
-#, fuzzy
+#: ui/main.py:1502
 msgid "The total number of new cards in the deck"
-msgstr "Le nombre de cartes ajoutées un jour donné."
+msgstr "Le nombre total de nouvelles cartes dans le paquet"
 
 #: ui/status.py:203
 #, python-format
 msgid "There is <b>%d</b> card awaiting review."
 msgid_plural "There are <b>%d</b> cards awaiting review."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Il y a <b>%d</b> carte prête à réviser."
+msgstr[1] "Il y a <b>%d</b> cartes prêtes à réviser."
 
 #: ui/status.py:212
 #, python-format
 msgid "There is <b>%d</b> delayed card."
 msgid_plural "There are <b>%d</b> delayed cards."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Il y a <b>%d</b> carte reportée."
+msgstr[1] "Il y a <b>%d</b> cartes reportées."
 
 #: ui/status.py:200
 #, python-format
 msgid "There is <b>%d</b> failed card due soon."
 msgid_plural "There are <b>%d</b> failed cards due soon."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Il y a <b>%d</b> carte bientôt prête."
+msgstr[1] "Il y a <b>%d</b> cartes bientôt prêtes."
 
 #: ui/status.py:206
 #, python-format
 msgid "There is <b>%d</b> new card due today."
 msgid_plural "There are <b>%d</b> new cards due today."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Il y a <b>%d</b> nouvelle carte prête pour aujourd'hui."
+msgstr[1] "Il y a <b>%d</b> nouvelles cartes prêtes pour aujourd'hui."
 
 #: ui/status.py:209
 #, python-format
 msgid "There is <b>%d</b> new card in total."
 msgid_plural "There are <b>%d</b> new cards in total."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Il y a <b>%d</b> nouvelle carte au total."
+msgstr[1] "Il y a <b>%d</b> nouvelles cartes au total."
 
 #: ui/view.py:228
-#, fuzzy, python-format
+#, python-format
 msgid "This card was due in %s."
-msgstr "Carte suivante prévue dans %s"
+msgstr "Cette carte était prête depuis %s."
 
 #: ui/view.py:255
-#, fuzzy
 msgid "This card will appear again later."
-msgstr "Cette carte réapparaîtra dans <b>%(next)s</b>."
+msgstr "Cette carte réapparaîtra plus tard."
 
 #: ui/modelproperties.py:172
 #, python-format
@@ -3128,7 +2966,7 @@ msgstr ""
 msgid "This file exists. Are you sure you want to overwrite it?"
 msgstr "Ce fichier existe. Êtes-vous sûr de vouloir le remplacer ?"
 
-#: ui/deckproperties.py:161
+#: ui/deckproperties.py:158
 #, python-format
 msgid ""
 "This model is used by %d facts.\n"
@@ -3139,15 +2977,18 @@ msgstr ""
 "Êtes-vous sûr de vouloir l'effacer ?\n"
 "Si vous l'effacez, vous perdrez ces cartes."
 
-#: ui/deckproperties.py:154
+#: ui/deckproperties.py:151
 #, python-format
 msgid ""
 "This model is used by deck source:\n"
 "%s\n"
 "You will need to remove the source first."
 msgstr ""
+"Ce modèle est utilisé par la source de paquet:\n"
+"%s\n"
+"Vous devez d'abord supprimer la source."
 
-#: ui/main.py:2607
+#: ui/main.py:2609
 msgid ""
 "This operation will find and fix some common problems.<br>\n"
 "<br>\n"
@@ -3157,8 +2998,15 @@ msgid ""
 "<b>This operation is not undoable.</b><br>\n"
 "Proceed?"
 msgstr ""
+"Cette opération va trouver et corriger certains problèmes usuels.<br>\n"
+"<br>\n"
+"Lors de la prochaine synchro, toutes les cartes seront envoyées au serveur.<br>\n"
+"Toute modification effectuée sur le serveur depuis votre dernière synchro sera perdue.<br>\n"
+"<br>\n"
+"<b>Cette opération ne peut pas être défaite.</b><br>\n"
+"Continuer ?"
 
-#: ui/main.py:2649
+#: ui/main.py:2651
 msgid ""
 "This operation:<br>\n"
 " - deletes files not referenced by cards<br>\n"
@@ -3169,9 +3017,17 @@ msgid ""
 "<b>This operation is not undoable.</b><br>\n"
 "Consider backing up your media directory first."
 msgstr ""
+"Cette opération:<br>\n"
+" - supprime les fichiers non cités par une carte<br>\n"
+" - soit marque les cartes, soit supprime les références aux fichiers manquants<br>\n"
+" - renomme les fichiers avec un nom constitué de lettres et de chiffres<br>\n"
+" - recalcule les codes de contrôle (checksums) des fichiers modifiés<br>\n"
+"<br>\n"
+"<b>Cette opération ne peut pas être défaite.</b><br>\n"
+"Envisagez de sauvegarder votre répertoire de média auparavant."
 
 #: ui/modelproperties.py:387
-#, fuzzy, python-format
+#, python-format
 msgid ""
 "This template is used by %d cards. If you delete it,\n"
 "all the cards will be deleted too. If you just\n"
@@ -3182,23 +3038,23 @@ msgid ""
 "Really delete these cards?"
 msgstr ""
 "%d cartes utilisent ce modèle. Si vous l'effacez,\n"
-"vous effacerez en même temps toutes ces cartes.\n"
+"vous supprimerez en même temps toutes ces cartes.\n"
 "Si vous voulez juste éviter la création de futures\n"
 "cartes avec ce modèle, veuillez utiliser plutôt le \n"
 "bouton 'désactiver'.\n"
 "\n"
-"Faut-il vraiment effacer ces cartes ?"
+"Faut-il vraiment supprimer ces cartes ?"
 
-#: ui/main.py:1457
+#: ui/main.py:1460
 msgid "Time/day:"
-msgstr ""
+msgstr "Durée/jour:"
 
-#: ui/getshared.py:142 ui/getshared.py:146
-#, fuzzy
+#: ui/getshared.py:176
+#: ui/getshared.py:180
 msgid "Title"
-msgstr "éléments"
+msgstr "Titre"
 
-#: ui/main.py:1666
+#: ui/main.py:1669
 msgid ""
 "To display graphs, Anki needs a .dll file which\n"
 "you don't have. Please install:\n"
@@ -3208,42 +3064,39 @@ msgstr ""
 
 #: ui/tray.py:91
 msgid "Today's reviews are finished"
-msgstr ""
+msgstr "Les révisions d'aujourd'hui sont terminées"
 
-#: ui/main.py:1621
+#: ui/main.py:1624
 msgid "Toggle Toolbar"
-msgstr ""
+msgstr "Commuter la barre d'outils"
 
 #: ui/status.py:245
 msgid "Total correct: "
-msgstr ""
+msgstr "Total correct: "
 
-#: ui/status.py:235 ui/status.py:240
-#, fuzzy
+#: ui/status.py:235
+#: ui/status.py:240
 msgid "Total review time: "
-msgstr "En révision"
+msgstr "Temps total de révision:"
 
 #: ui/sync.py:138
-#, fuzzy
 msgid "Transferring payload..."
-msgstr "Synchronisation des cartes..."
+msgstr "Transfert des données..."
 
 #: forms/findreplace.py:63
 msgid "Treat input as regular expression"
-msgstr ""
+msgstr "Traiter l'entrée en tant qu'expression régulière"
 
 #: forms/share.py:75
 msgid "Type:"
-msgstr ""
+msgstr "Type:"
 
-#: ui/getshared.py:57 ui/getshared.py:174
-#, fuzzy
-msgid ""
-"Unable to connect to server.\n"
-"\n"
-msgstr "Impossible de se connecter au serveur"
+#: ui/getshared.py:91
+#: ui/getshared.py:215
+msgid "Unable to connect to server."
+msgstr "Impossible de se connecter au serveur."
 
-#: ui/main.py:684
+#: ui/main.py:687
 msgid ""
 "Unable to load deck.\n"
 "\n"
@@ -3255,12 +3108,21 @@ msgid ""
 "\n"
 "To upgrade an old deck, download Anki 0.9.8.7."
 msgstr ""
+"Impossible de charger le paquet.\n"
+"\n"
+"Causes possibles:\n"
+" - le fichier n'est pas un paquet Anki\n"
+" - le paquet est en lecture seule\n"
+" - le répertoire est en lecture seule\n"
+" - le paquet a été créé avec un Anki < 0.9\n"
+"\n"
+"Pour mettre à niveau un vieux paquet, téléchargez Anki 0.9.8.7."
 
-#: ui/main.py:945
+#: ui/main.py:948
 msgid "Unable to load file."
 msgstr "Impossible de charger le fichier."
 
-#: ui/importing.py:222
+#: ui/importing.py:174
 #, python-format
 msgid ""
 "Unable to read file.\n"
@@ -3271,92 +3133,90 @@ msgstr ""
 "\n"
 "%(info)s"
 
-#: ui/main.py:720
-#, fuzzy
+#: ui/main.py:723
 msgid "Unable to recover. Deck load failed."
-msgstr "Impossible de charger le fichier."
+msgstr "Impossible de récupérer. Le chargement du paquet a échoué."
 
-#: forms/main.py:1496
+#: forms/main.py:1497
 msgid "Uncache LaTeX"
-msgstr ""
+msgstr "Annuler mise en cache LaTeX"
 
 #: ui/facteditor.py:161
 msgid "Underline text (Ctrl+u)"
 msgstr "Texte souligné (Ctrl+U)"
 
-#: ui/cardlist.py:539 ui/main.py:2315
-#, fuzzy, python-format
+#: ui/cardlist.py:526
+#: ui/main.py:2318
+#, python-format
 msgid "Undo %s"
-msgstr "dans %s : "
+msgstr "Défaire %s"
 
 #: ui/sync.py:75
 #, python-format
 msgid "Unknown error: %s"
 msgstr "Erreur inconnue: %s"
 
-#: ui/cardlist.py:816
-#, fuzzy
+#: ui/cardlist.py:803
 msgid "Unsuspend"
-msgstr "&Suspendre le fait"
+msgstr "Dé-suspendre"
 
-#: ui/main.py:2355
+#: ui/main.py:2358
 msgid ""
 "Updating Anki...\n"
 " - you can keep studying\n"
 " - please don't close this"
 msgstr ""
+"Mise à jour d'Anki...\n"
+" - vous pouvez continuer à étudier\n"
+" - ne fermez pas ceci s'il vous plaît"
 
-#: ui/main.py:2156
+#: ui/main.py:2159
 #, python-format
 msgid "Uploaded %dKB to server..."
-msgstr ""
+msgstr "Envoyé %dkB au serveur..."
 
 #: ui/sync.py:125
-#, fuzzy
 msgid "Uploading..."
-msgstr "Enregistrement.."
+msgstr "Envoi..."
 
 #: forms/displayproperties.py:369
 msgid "Use custom colour"
 msgstr "Utiliser une couleur personnalisée"
 
-#: forms/displayproperties.py:368 forms/displayproperties.py:372
+#: forms/displayproperties.py:368
+#: forms/displayproperties.py:372
 msgid "Use custom font"
 msgstr "Utiliser une police personnalisée"
 
-#: forms/displayproperties.py:367 forms/displayproperties.py:371
+#: forms/displayproperties.py:367
+#: forms/displayproperties.py:371
 msgid "Use custom size"
 msgstr "Taille de police personnalisée"
 
-#: forms/preferences.py:338 forms/preferences.py:343
+#: forms/preferences.py:338
+#: forms/preferences.py:343
 msgid "Username"
 msgstr "Nom d'utilisateur"
 
-#: ui/main.py:885
-#, fuzzy
+#: ui/main.py:888
 msgid "Username:"
-msgstr "Nom d'utilisateur"
+msgstr "Nom d'utilisateur:"
 
-#: ui/about.py:16
-#, fuzzy, python-format
-msgid "Version %s"
-msgstr "dans %s : "
-
-#: forms/main.py:1401
+#: forms/main.py:1402
 msgid "Wait a little longer next time (shortcut key: 2)"
-msgstr ""
+msgstr "Attendre un peu plus longtemps la prochaine fois (raccourci: 2)"
 
-#: forms/main.py:1405
+#: forms/main.py:1406
 msgid "Wait a lot longer next time (shortcut key: 4)"
-msgstr ""
+msgstr "Attendre beaucoup plus longtemps la prochaine fois (raccourci: 4)"
 
-#: forms/main.py:1403
+#: forms/main.py:1404
 msgid "Wait longer next time (shortcut key: 3)"
-msgstr ""
+msgstr "Attendre plus longtemps la prochaine fois (raccourci: 3)"
 
 #: ui/view.py:289
 msgid "Welcome to Anki!"
-msgstr ""
+msgstr "Bienvenue dans Anki !"
 
 #: ui/view.py:251
 #, python-format
@@ -3367,91 +3227,89 @@ msgstr "Bravo ! Cette carte réapparaîtra dans <b>%(next)s</b>."
 msgid "Would you like to download it now?"
 msgstr "Souhaitez-vous le télécharger maintenant ?"
 
-#: ui/about.py:19
-#, python-format
-msgid "Written by Damien Elmes, with patches, translation, testing and design from:<p>%(cont)s"
-msgstr ""
-
-#: forms/main.py:1379
+#: forms/main.py:1380
 msgid "X"
-msgstr ""
+msgstr "X"
 
-#: ui/main.py:1734 ui/main.py:1782 ui/main.py:2643
+#: ui/main.py:1737
+#: ui/main.py:1785
+#: ui/main.py:2645
 msgid "You are currently cramming. Please close this deck first."
-msgstr ""
+msgstr "Vous êtes en train de bachoter. Fermez d'abord ce paquet."
 
-#: ui/main.py:2101 ui/main.py:2346
+#: ui/main.py:2104
+#: ui/main.py:2349
 msgid "Your computer clock is not set to the correct time.\n"
-msgstr ""
+msgstr "L'horloge de votre ordinateur n'est pas à l'heure correcte.\n"
 
-#: ui/main.py:1671
-#, fuzzy
+#: ui/main.py:1674
 msgid ""
 "Your version of Matplotlib is broken.\n"
 "Please see http://ichi2.net/anki/wiki/MatplotlibBroken"
 msgstr ""
 "Votre version de Matplotlib est cassée.\n"
-"Merci de regarder http://repose.ath.cx/tracker/anki/issue102"
+"Merci de consulter http://ichi2.net/anki/wiki/MatplotlibBroken"
 
 #: forms/preferences.py:356
 msgid "backups of each deck"
-msgstr ""
+msgstr "sauvegardes de chaque paquet"
 
 #: forms/preferences.py:352
 msgid "cards"
 msgstr "cartes"
 
-#: forms/deckproperties.py:373 forms/deckproperties.py:374
-#: forms/deckproperties.py:375 forms/reschedule.py:83 forms/reschedule.py:85
+#: forms/deckproperties.py:359
+#: forms/deckproperties.py:360
+#: forms/deckproperties.py:361
+#: forms/reschedule.py:83
+#: forms/reschedule.py:85
 msgid "days"
-msgstr ""
+msgstr "jours"
 
-#: ui/main.py:2344
+# the clock is X seconds early = l'horloge avance de X secondes
+#: ui/main.py:2347
 msgid "early"
-msgstr "plus tôt"
+msgstr "avance"
 
 #: forms/preferences.py:353
 msgid "facts"
 msgstr "faits"
 
-#: ui/cardlist.py:214
+#: ui/cardlist.py:211
 #, python-format
 msgid "in %s"
 msgstr "dans %s : "
 
-#: forms/deckproperties.py:345
-#, fuzzy
+#: forms/deckproperties.py:331
 msgid "label"
-msgstr "tard"
+msgstr "label"
 
-#: ui/main.py:2342
+# the clock is X seconds late = l'horloge retarde de X secondes
+#: ui/main.py:2345
 msgid "late"
-msgstr "tard"
+msgstr "retarde"
 
-#: ui/importing.py:250
+#: ui/importing.py:202
 #, python-format
 msgid "mapped to <b>%s</b>"
 msgstr "associé à <b>%s</b>"
 
-#: ui/importing.py:252
-#, fuzzy
+#: ui/importing.py:204
 msgid "mapped to <b>Tags</b>"
-msgstr "associé à <b>%s</b>"
+msgstr "associé à <b>Marqueurs</b>"
 
-#: forms/deckproperties.py:371 forms/deckproperties.py:372
-#, fuzzy
+#: forms/deckproperties.py:357
+#: forms/deckproperties.py:358
 msgid "mins"
-msgstr "dans %s : "
+msgstr "mins"
 
-#: forms/deckproperties.py:356
-#, fuzzy
+#: forms/deckproperties.py:342
 msgid "option"
-msgstr "Options d'importation"
+msgstr "option"
 
 #: forms/syncdeck.py:43
-#, fuzzy
 msgid "toplabel"
-msgstr "tard"
+msgstr "toplabel"
 
 #~ msgid ""
 #~ "\n"
@@ -3495,7 +3353,6 @@ msgstr "tard"
 #~ "(essayer de produire vous-même l'idée ou la phrase cibles) qu'en <b>'Reconnaissance'</b>\n"
 #~ "(reconnaître et comprendre rapidement l'idée ou la phrase cibles). Pour modifier\n"
 #~ "quelles cartes seront automatiquement créées, cliquez le bouton en haut à droite."
-
 #~ msgid ""
 #~ "\n"
 #~ "<h1>Anki</h1>\n"
@@ -3514,7 +3371,6 @@ msgstr "tard"
 #~ "conçu pour maximiser votre potentiel mémoriel.<p/>Il est libre et gratuit, et sous la licence GPL.<p/>\n"
 #~ "Version %s<br>\n"
 #~ "<a href=\"http://ichi2.net/anki/\">Visiter le site web (en anglais)</a></span>\n"
-
 #~ msgid ""
 #~ "\n"
 #~ "<h1>Congratulations!</h1>You have finished the deck for now.<br>\n"
@@ -3535,7 +3391,6 @@ msgstr "tard"
 #~ "Les cartes espacées sont celles que vous ne verrez pas pendant un certain temps parce que vous avez récemment vu<br>\n"
 #~ " une carte similaire. Les cartes suspendues sont celles que vous avez ôtées du processus d'apprentissage - vous ne les<br>\n"
 #~ " verrez pas jusqu'à ce que vous les \"dé-suspendiez\"."
-
 #~ msgid ""
 #~ "\n"
 #~ "<h1>Congratulations!</h1>You have successfully reviewed all your previously\n"
@@ -3544,7 +3399,6 @@ msgstr "tard"
 #~ msgstr ""
 #~ "\n"
 #~ "<h1>Félicitations !</h1>Vous avez révisé avec succès toutes les cartes que vous aviez déjà vues.Vous pouvez continuer à vous entraîner avec de nouvelles cartes, ou revenir une autre fois.<p>"
-
 #~ msgid ""
 #~ "\n"
 #~ "<h1>Empty deck</h1>The current deck has no cards in it. Please select 'Add\n"
@@ -3553,7 +3407,6 @@ msgstr "tard"
 #~ "\n"
 #~ "<h1>Paquet vide</h1>Le paquet actuel ne contient pas de carte. Choisissez 'Ajouter \n"
 #~ "carte' dans le menu Éditer."
-
 #~ msgid ""
 #~ "\n"
 #~ "<h1>Learning new cards</h1>Anki is currently in 'learning mode'.\n"
@@ -3573,7 +3426,6 @@ msgstr "tard"
 #~ "et les touches numériques.\n"
 #~ "<p>\n"
 #~ "<a href=\"http://ichi2.net/anki/wiki/Learning_new_cards\">More information</a>\n"
-
 #~ msgid ""
 #~ "\n"
 #~ "<h1>Learning new cards</h1>You are about to see some cards for the first\n"
@@ -3609,7 +3461,6 @@ msgstr "tard"
 #~ "Si vous vous rendez compte que vous voyez et oubliez certaines cartes de \n"
 #~ "nombreuses fois,envisagez de ralentir et d'inventer des mnémoniques pour\n"
 #~ "les cartes les plus difficiles."
-
 #~ msgid ""
 #~ "\n"
 #~ "<h1>Reviewing</h1>You are currently looking at a card you have seen before.\n"
@@ -3628,7 +3479,6 @@ msgstr "tard"
 #~ "le nombre \"Restants\" indique combien de mots déjà révisés vous attendent aujourd'hui.\n"
 #~ "Une fois que ce nombre atteint 0, vous pouvez fermer Anki, ou continuer\n"
 #~ "d'étudier de nouvelles cartes."
-
 #~ msgid ""
 #~ "\n"
 #~ "<h1>Upgrade deck</h1>Anki\n"
@@ -3650,7 +3500,6 @@ msgstr "tard"
 #~ "de continuer.\n"
 #~ "<p>\n"
 #~ "Le processus de mise à jour peut prendre un certain temps."
-
 #~ msgid ""
 #~ "\n"
 #~ "<h1>Welcome to Anki!</h1>If this is your first time using Anki, you may\n"
@@ -3663,7 +3512,6 @@ msgstr "tard"
 #~ "vous pouvez essayer un des paquets d'exemples, disponibles dans le menu Paquet.\n"
 #~ "<p/>\n"
 #~ "Pour commencer votre propre paquet, cliquer l'icône à gauche sur la barre ci-dessus.\n"
-
 #~ msgid ""
 #~ "\n"
 #~ "The last operation was '%s'."
@@ -3674,17 +3522,14 @@ msgstr "tard"
 #, fuzzy
 #~ msgid " (Ctrl+%d)"
 #~ msgstr "Ctrl+1"
-
 #~ msgid " <b>When quizzing/adding/editing</b>"
 #~ msgstr "<b>Lors du questionnaire/ajout/modification</b>"
 
 #, fuzzy
 #~ msgid "%(name)s [%(facts)d facts, %(cards)d cards]"
 #~ msgstr "%(path)s (%(facts)d faits, %(cards)d cartes) - %(title)s"
-
 #~ msgid "%d duplicates were found. They are tagged as 'duplicate'.\n"
 #~ msgstr "Anki a trouvé %d doubles. Ils sont marqués comme 'duplicate'.\n"
-
 #~ msgid ""
 #~ "%s.\n"
 #~ "Anki can only merge models if they have exactly\n"
@@ -3693,13 +3538,10 @@ msgstr "tard"
 #~ "%s.\n"
 #~ "Anki peut combiner des modèles uniquement\n"
 #~ "s'ils ont le même nombre de champs et de cartes."
-
 #~ msgid "&Add cards"
 #~ msgstr "&Ajouter cartes"
-
 #~ msgid "&Advanced"
 #~ msgstr "&Avancé"
-
 #~ msgid "&Deck"
 #~ msgstr "Paquet"
 
@@ -3726,10 +3568,8 @@ msgstr "tard"
 #, fuzzy
 #~ msgid "&Guide..."
 #~ msgstr "&Nouveau..."
-
 #~ msgid "&Kanji Statistics"
 #~ msgstr "Statistiques sur les &Kanji"
-
 #~ msgid "&Lookup"
 #~ msgstr "Rechercher"
 
@@ -3752,29 +3592,22 @@ msgstr "tard"
 #, fuzzy
 #~ msgid "&Suspend"
 #~ msgstr "&Suspendre le fait"
-
 #~ msgid "&Undo last answer"
 #~ msgstr "Annuler réponse précédente"
 
 #, fuzzy
 #~ msgid "&Unsuspend"
 #~ msgstr "&Suspendre le fait"
-
 #~ msgid "'%s' must not be empty"
 #~ msgstr "'%s' ne doit pas être vide"
-
 #~ msgid "...&expression on ALC"
 #~ msgstr "...&expression sur ALC"
-
 #~ msgid "...&kanji selection on Edict"
 #~ msgstr "...sélection de &kanji sur Edict"
-
 #~ msgid "...&meaning on ALC"
 #~ msgstr "...traduction sur ALC"
-
 #~ msgid "...&selection on ALC"
 #~ msgstr "...&sélection sur ALC"
-
 #~ msgid "...&word selection on Edict"
 #~ msgstr "...sélection de mot sur Edict"
 
@@ -3785,138 +3618,102 @@ msgstr "tard"
 #, fuzzy
 #~ msgid "<a href=py:non>Non-jouyou</a><br>"
 #~ msgstr "<a href=py:miss>Kanji manquant</a><br>"
-
 #~ msgid "<a href=py:occur>Kanji report</a>"
 #~ msgstr "<a href=py:occur>Rapport sur les Kanji</a>"
 
 #, fuzzy
 #~ msgid "<a href=py:seen>Seen</a><br>"
 #~ msgstr "<a href=py:miss>Kanji manquant</a><br>"
-
 #~ msgid "<b>%(ease0)s</b>"
 #~ msgstr "<b>%(ease0)s</b>"
-
 #~ msgid "<b>%(ease1)s</b>"
 #~ msgstr "<b>%(ease1)s</b>"
-
 #~ msgid "<b>%(ease2)s</b>"
 #~ msgstr "<b>%(ease2)s</b>"
-
 #~ msgid "<b>%(ease3)s</b>"
 #~ msgstr "<b>%(ease3)s</b>"
-
 #~ msgid "<b>%(ease4)s</b>"
 #~ msgstr "<b>%(ease4)s</b>"
-
 #~ msgid "<b>%s</b> in model"
 #~ msgstr "<b>%s</b> dans le modèle"
 
 #, fuzzy
 #~ msgid "<b>0: Totally Forgot</b>"
 #~ msgstr "<b>Complètement oublié (0)</b>"
-
 #~ msgid "<b><u>C</u>ards</b>:"
 #~ msgstr "<b><u>C</u>artes</b> :"
-
 #~ msgid "<b>Answer format<a href=\"http://ichi2.net/anki/wiki/Key_Terms_and_Concepts#head-b8916ff117aa0da4a414ce9b9b9be4a232eab2f4\">?</a></b>"
 #~ msgstr "<b>Format des réponses <a href=\"http://ichi2.net/anki/wiki/Key_Terms_and_Concepts#head-b8916ff117aa0da4a414ce9b9b9be4a232eab2f4\">?</a></b>"
-
 #~ msgid "<b>Append tags</b>:"
 #~ msgstr "<b>Ajouter marqueurs</b>:"
-
 #~ msgid "<b>Card spacing<a href=\"http://ichi2.net/anki/wiki/Key_Terms_and_Concepts#head-59a81e35b6afb23930005e943068945214d194b3\">?</a></b>"
 #~ msgstr "<b>Espacement des cartes <a href=\"http://ichi2.net/anki/wiki/Key_Terms_and_Concepts#head-59a81e35b6afb23930005e943068945214d194b3\">?</a></b>"
-
 #~ msgid "<b>Card-specific tags</b>"
 #~ msgstr "<b>Marqueurs de carte</b>"
-
 #~ msgid "<b>Description</b>:"
 #~ msgstr "<b>Description</b> :"
-
 #~ msgid "<b>Easy</b>"
 #~ msgstr "<b>Facile</b>"
-
 #~ msgid "<b>Features</b>:"
 #~ msgstr "<b>Caractéristiques</b> :"
-
 #~ msgid "<b>Features<a href=\"http://ichi2.net/anki/wiki/Key_Terms_and_Concepts#head-f57a8f871fc97ceb2f6daa43528fd640ee63b4f4\">?</a></b>"
 #~ msgstr "<b>Fonctionnalités <a href=\"http://ichi2.net/anki/wiki/Key_Terms_and_Concepts#head-f57a8f871fc97ceb2f6daa43528fd640ee63b4f4\">?</a></b>"
-
 #~ msgid "<b>File to import</b>:"
 #~ msgstr "<b>Fichier à importer</b> :"
 
 #, fuzzy
 #~ msgid "<b>Hours to shift midnight</b>"
 #~ msgstr "<b>Masquage de la question</b>"
-
 #~ msgid "<b>How well did you remember?</b>"
 #~ msgstr "<b>Vous en êtes vous bien rappelé ?</b>"
-
 #~ msgid "<b>Interval cap</b>"
 #~ msgstr "<b>Intervalle maximum</b>"
-
 #~ msgid "<b>Made a mistake (1) on a mature<a href=\"http://ichi2.net/anki/wiki/Key_Terms_and_Concepts#head-3b268fd372f260751f5e9020a79d54a4f68e1829\">?</a> card</b>"
 #~ msgstr "<b>Erreur (1) sur une ancienne <a href=\"http://ichi2.net/anki/wiki/Key_Terms_and_Concepts#head-3b268fd372f260751f5e9020a79d54a4f68e1829\">?</a> carte</b>"
-
 #~ msgid "<b>Made a mistake (1) on a young card"
 #~ msgstr "<b>J'ai fait une erreur (1) sur une carte jeune</b>"
-
 #~ msgid "<b>Made a mistake (1) on a young<a href=\"http://ichi2.net/anki/wiki/Key_Terms_and_Concepts#head-3b268fd372f260751f5e9020a79d54a4f68e1829\">?</a> card"
 #~ msgstr "<b>Erreur (1) sur une jeune <a href=\"http://ichi2.net/anki/wiki/Key_Terms_and_Concepts#head-3b268fd372f260751f5e9020a79d54a4f68e1829\">?</a> carte</b>"
-
 #~ msgid "<b>Maximum failed cards<a href=\"http://ichi2.net/anki/wiki/Key_Terms_and_Concepts#head-e081bb818555df4a9fd06e16e685835a95303e0c\">?</a></b>"
 #~ msgstr "<b>Maximum de cartes échouées en attente <a href=\"http://ichi2.net/anki/wiki/Key_Terms_and_Concepts#head-e081bb818555df4a9fd06e16e685835a95303e0c\">?</a></b>"
-
 #~ msgid "<b>Name/tag</b>"
 #~ msgstr "<b>Nom/marqueur</b>"
-
 #~ msgid "<b>Name/tag<a href=\"http://ichi2.net/anki/wiki/Key_Terms_and_Concepts#head-09efbe5fd6809ae0d90543adf92014b8eb9ef1bf\">?</a></b>"
 #~ msgstr "<b>Nom/Marqueur <a href=\"http://ichi2.net/anki/wiki/Key_Terms_and_Concepts#head-09efbe5fd6809ae0d90543adf92014b8eb9ef1bf\">?</a></b>"
-
 #~ msgid "<b>Numeric?</b>"
 #~ msgstr "<b>Numérique ?</b>"
-
 #~ msgid "<b>Question format<a href=\"http://ichi2.net/anki/wiki/Key_Terms_and_Concepts#head-b8916ff117aa0da4a414ce9b9b9be4a232eab2f4\">?</a></b>"
 #~ msgstr "<b>Format des questions <a href=\"http://ichi2.net/anki/wiki/Key_Terms_and_Concepts#head-b8916ff117aa0da4a414ce9b9b9be4a232eab2f4\">?</a></b>"
-
 #~ msgid "<b>Repositioning</b>:"
 #~ msgstr "<b>Repositionnement</b> :"
-
 #~ msgid "<b>Required?</b>"
 #~ msgstr "<b>Obligatoire ?</b>"
-
 #~ msgid "<b>Show failed cards early<a href=\"http://ichi2.net/anki/wiki/Key_Terms_and_Concepts#head-c34f83f4acaf3d9a8f59dcff02dd6abec930ebaf\">?</a></b>"
 #~ msgstr "<b>Revoir plus tôt les cartes échouées <a href=\"http://ichi2.net/anki/wiki/Key_Terms_and_Concepts#head-c34f83f4acaf3d9a8f59dcff02dd6abec930ebaf\">?</a></b>"
-
 #~ msgid "<b>Statistics</b>"
 #~ msgstr "<b>Statistiques</b>"
 
+#, fuzzy
+#~ msgid "<b>Suspended</b>"
+#~ msgstr "<h2>Suspendu</h2>"
 #~ msgid "<b>Tag</b>"
 #~ msgstr "<b>Marqueur</b>"
-
 #~ msgid "<b>Tags</b>:"
 #~ msgstr "<b>Marqueurs</b>:"
-
 #~ msgid "<b>Tags<a href=\"http://ichi2.net/anki/wiki/Key_Terms_and_Concepts#head-09efbe5fd6809ae0d90543adf92014b8eb9ef1bf\">?</a></b>"
 #~ msgstr "<b>Marqueurs <a href=\"http://ichi2.net/anki/wiki/Key_Terms_and_Concepts#head-09efbe5fd6809ae0d90543adf92014b8eb9ef1bf\">?</a></b>"
 
 #, fuzzy
 #~ msgid "<b>Target Card Template</b>:"
 #~ msgstr "<h1>Facilité de la carte</h1>"
-
 #~ msgid "<b>Type of file</b>:"
 #~ msgstr "<b>Type de fichier</b>:"
-
 #~ msgid "<b>Unique?"
 #~ msgstr "<b>Unique ?</b>"
 
 #, fuzzy
 #~ msgid "<h1>Add Model</h1>"
 #~ msgstr "<h1>Modèles de carte</h1>"
-
-#, fuzzy
-#~ msgid "<h1>Advanced Scheduling</h1>"
-#~ msgstr "<h1>Préférences avancées</h1>"
 
 #, fuzzy
 #~ msgid "<h1>Advanced settings</h1>Some settings require a restart."
@@ -3927,24 +3724,20 @@ msgstr "tard"
 #~ msgstr ""
 #~ "<h1>Anki a été mis à jour</h1>Une nouvelle version d'Anki est\n"
 #~ "        disponible.<br/>"
-
 #~ msgid "<h1>Autosaving</h1>Anki can save your progress automatically."
 #~ msgstr "<h1>Auto-enregistrement</h1>Anki peut enregistrer automatiquement votre avancement."
-
 #~ msgid "<h1>Available fields</h1>Please choose which field you would like to import into. If you select \"Discard field\", all data from this field will be lost."
 #~ msgstr "<h1>Champs disponibles</h1>Veuillez choisir dans quel champ vous souhaitez importer. Si vous choisissez \"Supprimer le champ\", toutes les données de ce champ seront perdues."
 
 #, fuzzy
 #~ msgid "<h1>Basic Scheduling</h1>"
 #~ msgstr "<h1>Dernière carte</h1>"
-
 #~ msgid "<h1>Building revision queue..</h1>"
 #~ msgstr "<h1>Construction de la liste de révisions...</h1>"
 
 #, fuzzy
 #~ msgid "<h1>Card Models</h1>"
 #~ msgstr "<h1>Modèles de carte</h1>"
-
 #~ msgid ""
 #~ "<h1>Congratulations!</h1>\n"
 #~ "            You have successfully reviewed all your\n"
@@ -3972,19 +3765,14 @@ msgstr "tard"
 #, fuzzy
 #~ msgid "<h1>Day Rollover</h1>"
 #~ msgstr "<h1>Barre d'outils</h1>"
-
 #~ msgid "<h1>Deck description</h1>"
 #~ msgstr "<h1>Description du paquet</h1>"
-
 #~ msgid "<h1>Delay on mistake</h1>The time until Anki shows you a card you got wrong. The default is 10 minutes."
 #~ msgstr "<h1>Délai sur erreur</h1>Le temps écoulé avant qu'Anki ne vous montre une carte où vous vous étiez trompé. Par défaut, 10 minutes."
-
 #~ msgid "<h1>Empty deck</h1>Your deck is empty. Please add some cards."
 #~ msgstr "<h1>Paquet vide</h1>Votre paquet est vide. Veuillez ajouter des cartes."
-
 #~ msgid "<h1>Failed card limit & collapsing</h1>"
 #~ msgstr "<h1>Limite pour l'entraînement final et les cartes en échec</h1>"
-
 #~ msgid ""
 #~ "<h1>Final review</h1>You are now being\n"
 #~ "shown cards that are due soon (in the next 5 hours by default). This includes\n"
@@ -3995,7 +3783,6 @@ msgstr "tard"
 #~ "à revoir bientôt (dans les 5 prochaines heures par default).\n"
 #~ "Ceci inclut les cartes auxquelles vous avez échoué. Vous pouvez les revoir tout de suite,\n"
 #~ "ou attendre plus tard, selon votre goût."
-
 #~ msgid "<h1>Finished</h1>You have finished the deck for now."
 #~ msgstr "<h1>Terminé</h1>Vous avez terminé le paquet pour le moment."
 
@@ -4010,38 +3797,28 @@ msgstr "tard"
 #, fuzzy
 #~ msgid "<h1>General Model Properties</h1>"
 #~ msgstr "<h1>Propriétés de modèle</h1>"
-
 #~ msgid "<h1>High priority</h1>A comma-separated list of tags to prioritize. Matching cards (both seen and unseen) will be presented before other pending cards."
 #~ msgstr "<h1>Priorité élevée</h1>Une liste de marqueurs prioritaires, séparés par des virgules. Les cartes associées (visibles ou non) seront présentées avant les autres cartes en attente."
-
 #~ msgid "<h1>High priority</h1>Matching previously seen cards will be shown before other previously seen cards. Matching new cards will be displayed before other new cards."
 #~ msgstr "<h1>Priorité élevée</h1>Les cartes associées que vous avez déjà vues seront montrées avant les autres cartes déjà vues. Les nouvelles cartes associées seront montrées avant les autres cartes nouvelles."
-
 #~ msgid "<h1>Initial intervals</h1>The delay Anki uses for the first interval is adjustable. One reason to change it (temporarily) is if you're about to add a large amount of previously known material. Anki will pick a random time between min and max for scheduling items. All times are in days."
 #~ msgstr "<h1>Intervalles initiaux</h1>Le délai qu'Anki met en oeuvre pour le premier intervalle est ajustable. On peut par exemple le changer (temporairement) quand on est sur le point de rajouter une grande quantité d'informations déjà connues. Anki choisira un délai aléatoire compris entre min et max pour planifier les éléments. Tous les délais sont en jours."
-
 #~ msgid "<h1>Interface language</h1>The language for the user interface: dialogs, menus, etc."
 #~ msgstr "<h1>Langue de l'interface</h1>La langue de l'interface utilisateur : dialogues, menus, etc."
-
 #~ msgid "<h1>Learning</h1>You are currently learning new cards."
 #~ msgstr "<h1>Apprentissage</h1>Vous apprenez actuellement de nouvelles cartes."
 
 #, fuzzy
 #~ msgid "<h1>Main Window</h1>"
 #~ msgstr "<h1>Dernière carte</h1>"
-
 #~ msgid "<h1>Maximum repetition interval</h1>By default Anki will prevent cards from being scheduled more than 5 years into the future."
 #~ msgstr "<h1>Intervalle de répétition maximal</h1>Par défaut, Anki empêchera la planification de cartes à plus de 5 ans dans le futur."
-
 #~ msgid "<h1>Models</h1>Models define what sort of information you're studying, and the way to show it to you. Models range from a simple representation of a single flashcard with a \"front\" and \"back\" side, to more complicated domain specific models: a model for Russian verbs may define two verb forms, and test you on both of them."
 #~ msgstr "<h1>Modèles</h1>Les modèles définissent le genre d'informations que vous étudiez, et la façon de vous les présenter. Les modèles peuvent aller d'une simple représentation d'une fiche de révision unique avec un côté \"recto\" et un \"verso\" à des modèles plus complexes spécifiques d'un domaine : un modèle pour les verbes russes pourra définir deux formes de verbes, et vous tester sur les deux."
-
 #~ msgid "<h1>New cards</h1>The initial times to use when scheduling cards, in days."
 #~ msgstr "<h1>Cartes nouvelles et jeunes</h1>Les temps initiaux, en jours, pour la planification des cartes."
-
 #~ msgid "<h1>Postponing</h1>Any cards matching one of these tags will not be shown when reviewing, until you explicitly remove the tag in the editor. The tag 'Suspended' is set by default. When using the cellphone interface, a special tag \"nophone\" applies. Use this in your cards to prevent cards with images, etc from showing on your phone. The web interface similarly sets a special tag, \"noweb\"."
 #~ msgstr "<h1>Remise à plus tard</h1>Une carte comprenant un de ces marqueurs ne sera pas montrée pendant les révisions, jusqu'à ce que vous enleviez explicitement le marqueur dans l'éditeur. Le marqueur 'Suspendu' est positionné par défaut. Lorsque vous utilisez l'interphone pour téléphone mobile, un marqueur spécial, \"nophone\", est appliqué. Utilisez-le dans vos cartes pour empêcher les cartes avec des images, etc. d'être affichées sur votre téléphone. De même, l'interface web positionne un marqueur spécial, \"noweb\"."
-
 #~ msgid "<h1>Priorities</h1>A comma-separated list of tags to prioritize or deprioritize<a href=\"http://ichi2.net/anki/wiki/CardDisplayOrderAndPriorities\">?</a>"
 #~ msgstr "<h1>Priorités</h1>Liste de marqueurs séparés par des virgules <a href=\"http://ichi2.net/anki/wiki/CardDisplayOrderAndPriorities\">?</a>"
 
@@ -4062,26 +3839,20 @@ msgstr "tard"
 #~ "        La barre montre votre taux de rappel pour les cardes auxquelles vous avez<br>\n"
 #~ "        répondu correctement après une semaine ou plus. Les cartes de moins d'une semaine<br>\n"
 #~ "        ne sont pas considérées comme déjà mémorisées.<br><br><b>Exactes et plus d'une semaine : %(gMatureYes%)0.1f%% (%(gMatureYes)d sur %(gMatureTotal)d)</b><br>Exactes et moins d'une semaine: %(gYoungYes%)0.1f%% (%(gYoungYes)d sur %(gYoungTotal)d)<br>Exactes dès la première fois : %(gNewYes%)0.1f%% (%(gNewYes)d sur %(gNewTotal)d)<br>Total d'exactes : %(gYesTotal%)0.1f%% (%(gYesTotal)d de %(gTotal)d)<br><br>Temps moyen de réponse : %(avgTime)s<br>Temps distrait total : %(disTime)s<br>Temps de révision total : %(revTime)s"
-
 #~ msgid "<h1>Reviewing</h1>You are reviewing previously-seen cards."
 #~ msgstr "<h1>Révision</h1>Vous révisez des cartes déjà vues."
 
 #, fuzzy
 #~ msgid "<h1>Select tags to suspend</h1>"
 #~ msgstr "<h1>Cartes à échéance</h1>"
-
 #~ msgid "<h1>Standard colours</h1>These colours are used for all decks."
 #~ msgstr "<h1>Couleurs standard</h1>Ces couleurs sont utilisées pour tous les paquets."
-
 #~ msgid "<h1>Standard fonts</h1>See 'display properties' for deck specific font preferences."
 #~ msgstr "<h1>Police standard</h1>Voir 'afficher les propriétés' pour les préférences de police, spécifiques à un paquet."
-
 #~ msgid "<h1>Synchronisation</h1>Synchronisation lets you use your deck on multiple computers at the same time. You can also use it to study on the web, for when you're not at home. You can also study on your mobile phone if your phone has internet access."
 #~ msgstr "<h1>Synchronisation</h1>Synchroniser vous permet d'utiliser votre paquet simultanément depuis plusieurs ordinateurs. Vous pouvez aussi l'effectuer pour étudier depuis le Web, pour les moments où vous n'êtes pas chez vous. Vous pouvez également étudier depuis votre téléphone mobile si votre téléphone dispose d'un accès Internet."
-
 #~ msgid "<h1>Update Anki manually</h1>Usually there is no need to do this. You will be notified automatically when a new version of Anki is available. "
 #~ msgstr "<h1>Mettre à jour Anki manuellement</h1>Habituellement vous n'avez pas besoin de le faire. Vous serez automatiquement averti lorsqu'une nouvelle version d'Anki sera disponible."
-
 #~ msgid "<h1>Very high priority</h1>A comma-separated list of tags to prioritize. Any matching cards will be displayed before anything else, regardless of whether they have been seen before."
 #~ msgstr "<h1>Priorité très élevée</h1>Une liste de marqueurs prioritaires, séparés par des virgules. Les cartes associées (qu'elles aient ou non déjà été vues) seront présentées avant toutes les autres."
 
@@ -4092,7 +3863,6 @@ msgstr "tard"
 #, fuzzy
 #~ msgid "<h1>Welcome Back!</h1>"
 #~ msgstr "<h1>Vue cumulée des échéances de cartes</h>"
-
 #~ msgid ""
 #~ "<h1>Welcome to Anki!</h1>\n"
 #~ "<p>\n"
@@ -4229,16 +3999,12 @@ msgstr "tard"
 #, fuzzy
 #~ msgid "<h1>Welcome!</h1>"
 #~ msgstr "<h1>Cartes à échéance</h1>"
-
 #~ msgid "<h1>What would you like to study?</h1>"
 #~ msgstr "<h1>Que souhaitez-vous étudier ?</h1>"
-
 #~ msgid "<h1>Where should we synchronize to?</h1>"
 #~ msgstr "<h1>Vers où devrions-nous synchroniser ?</h1>"
-
 #~ msgid "<h1>Where should we synchronize to?</h1>Please choose a deck on the server to synchronize with, or create a new one."
 #~ msgstr "<h1>Que devons-nous synchroniser ?</h1>Merci de choisir un paquet à synchroniser sur le serveur, ou d'en créer un nouveau."
-
 #~ msgid ""
 #~ "<h2>All Reviews</h2>\n"
 #~ "<b>Correct over a month: %(gMatureYes%)0.1f%%\n"
@@ -4263,47 +4029,34 @@ msgstr "tard"
 #~ "(%(gNewYes)d sur %(gNewTotal)d)<br>\n"
 #~ "Total de cartes correctes : %(gYesTotal%)0.1f%%\n"
 #~ "(%(gYesTotal)d sur %(gTotal)d)"
-
 #~ msgid "A flashcard is made from a number of fields, like \"meaning\", \"notes\", etc."
 #~ msgstr "Une fiche de révision comprend plusieurs champs, tels que \"signification\", \"notes\", etc."
-
 #~ msgid "A pre-made quiz style."
 #~ msgstr "Un modèle de test tout prêt"
-
 #~ msgid "A simple front-to-back quiz style."
 #~ msgstr "Un modèle simple de test recto-verso"
-
 #~ msgid "About right"
 #~ msgstr "À peu près correct"
 
 #, fuzzy
 #~ msgid "Add &Cards..."
 #~ msgstr "&Ajouter cartes..."
-
 #~ msgid "Add Cards"
 #~ msgstr "Ajouter cartes"
-
 #~ msgid "Add Missing Active Cards"
 #~ msgstr "Ajouter cartes actives manquantes"
-
 #~ msgid "Add a new model"
 #~ msgstr "Ajouter un nouveau modèle"
-
 #~ msgid "All fields valid"
 #~ msgstr "Champs corrects"
-
 #~ msgid "All tags"
 #~ msgstr "Tous les marqueurs"
-
 #~ msgid "Alt+C"
 #~ msgstr "Alt+C"
-
 #~ msgid "Alt+E"
 #~ msgstr "Alt+E"
-
 #~ msgid "Alt+M"
 #~ msgstr "Alt+M"
-
 #~ msgid ""
 #~ "An Anki lock file exists, which indicates that\n"
 #~ "another copy of Anki is running. If Anki or your\n"
@@ -4318,38 +4071,28 @@ msgstr "tard"
 #~ "\n"
 #~ "Souhaitez-vous ignorer le fichier de verrouillage et démarrer\n"
 #~ "quand même Anki ?"
-
 #~ msgid "An existing online deck."
 #~ msgstr "Un paquet en ligne existant."
 
 #, fuzzy
 #~ msgid "Anki - Add Items"
 #~ msgstr "Anki - Ajouter cartes"
-
 #~ msgid "Answer count"
 #~ msgstr "Nombre de réponses"
-
 #~ msgid "Application-wide preferences."
 #~ msgstr "Préférences de l'application"
-
 #~ msgid "Are you sure you wish to lose all progress on the selected cards?"
 #~ msgstr "Êtes-vous sûr de vouloir perdre tous vos progrès relatifs aux cartes sélectionnées ?"
-
 #~ msgid "Are you sure you wish to reset the last iteration on the selected cards?"
 #~ msgstr "Êtes-vous sûr de vouloir réinitialiser la dernière itération pour les cartes sélectionnées ?"
-
 #~ msgid "Barely remembered. Back one step."
 #~ msgstr "Je m'en suis à peine rappelé - répéter à l'étape antérieure."
-
 #~ msgid "Can't look up a selection with a newline."
 #~ msgstr "Impossible de rechercher une sélection contenant un retour à la ligne."
-
 #~ msgid "Card editor"
 #~ msgstr "Éditeur de carte"
-
 #~ msgid "Card info"
 #~ msgstr "Information de carte"
-
 #~ msgid "Card properties"
 #~ msgstr "Propriétés de carte"
 
@@ -4368,80 +4111,60 @@ msgstr "tard"
 #, fuzzy
 #~ msgid "Change Template"
 #~ msgstr "<h1>Facilité de la carte</h1>"
-
 #~ msgid "Change field mapping"
 #~ msgstr "Changer la correspondance des champs"
-
 #~ msgid "Choose &file..."
 #~ msgstr "Choisissez le fichier..."
-
 #~ msgid "Choose a name for your new deck"
 #~ msgstr "Choisissez un nom pour votre nouveau paquet"
-
 #~ msgid "Choose file..."
 #~ msgstr "Choisissez le fichier..."
-
 #~ msgid ""
 #~ "Click the close button or import another file.\n"
 #~ "\n"
 #~ msgstr ""
 #~ "Cliquez sur le bouton de fermeture ou importez un autre fichier.\n"
 #~ "\n"
-
 #~ msgid "Completely forgot"
 #~ msgstr "Complètement oublié."
-
 #~ msgid "Completely forgot. Go back to day 1."
 #~ msgstr "J'ai complètement oublié. Retour au jour 1."
-
 #~ msgid "Completely forgot. Reset progress."
 #~ msgstr "J'ai complètement oublié. Recommencer tout."
 
 #, fuzzy
 #~ msgid "Copy '%s' from server"
 #~ msgstr "Créer '%s' sur le serveur"
-
 #~ msgid "Couldn't find the problem. Please open an issue on the issue tracker."
 #~ msgstr "Problème inconnu. Merci de reporter ce bug (via le menu Aide)."
 
 #, fuzzy
 #~ msgid "Create Deck"
 #~ msgstr "Date de création"
-
 #~ msgid "Created: %(c)s ago<br>Next due: %(n)s<br>Interval: %(i)0.0f days<br>Average: %(a)s<br>Total: %(t)s<br>Reviews: %(cor)d/%(tot)d<br>Successive: %(suc)d"
 #~ msgstr "Créée il y a : %(c)s <br>Échéance : %(n)s<br>Intervalle : %(i)0.0f jours<br>Moyenne : %(a)s<br>Total : %(t)s<br>Révisions : %(cor)d/%(tot)d<br>Successions : %(suc)d"
-
 #~ msgid "Ctrl+1"
 #~ msgstr "Ctrl+1"
-
 #~ msgid "Ctrl+2"
 #~ msgstr "Ctrl+2"
-
 #~ msgid "Ctrl+3"
 #~ msgstr "Ctrl+3"
-
 #~ msgid "Ctrl+4"
 #~ msgstr "Ctrl+4"
-
 #~ msgid "Ctrl+5"
 #~ msgstr "Ctrl+5"
-
 #~ msgid "Ctrl+A"
 #~ msgstr "Ctrl+A"
 
 #, fuzzy
 #~ msgid "Ctrl+Shift+r"
 #~ msgstr "Ctrl+1"
-
 #~ msgid "Ctrl+p"
 #~ msgstr "Ctrl+p"
-
 #~ msgid "Ctrl+r"
 #~ msgstr "Ctrl+r"
-
 #~ msgid "Ctrl+s"
 #~ msgstr "Ctrl+s"
-
 #~ msgid "Current &Fact"
 #~ msgstr "Fait actuel"
 
@@ -4452,119 +4175,92 @@ msgstr "tard"
 #, fuzzy
 #~ msgid "Customize card layout, fields, etc"
 #~ msgstr "Personnaliser la disposition des cartes, des champs, etc."
-
 #~ msgid "Deck files (*.fc *.anki)"
 #~ msgstr "Fichiers de paquets (*.fc *.anki)"
-
 #~ msgid "Deck files (*.fc)"
 #~ msgstr "Fichiers de paquets (*.fc)"
-
 #~ msgid "Deck is not modified."
 #~ msgstr "Le paquet n'est pas modifié."
 
 #, fuzzy
 #~ msgid "Del"
 #~ msgstr "Effacer"
-
 #~ msgid "Delete Fact Tag..."
 #~ msgstr "Supprimer le marqueur de fait.."
 
 #, fuzzy
 #~ msgid "Description"
 #~ msgstr "<b>Description</b>"
-
 #~ msgid "Description && Synchronisation"
 #~ msgstr "Description && Synchronisation"
-
+#~ msgid "Dialog"
+#~ msgstr "Dialogue"
 #~ msgid "Difficult"
 #~ msgstr "Difficile"
-
 #~ msgid "Difficulty"
 #~ msgstr "Difficulté"
 
 #, fuzzy
 #~ msgid "Disp&lay Properties..."
 #~ msgstr "Propriétés d'&affichage..."
-
 #~ msgid "Don't show this again."
 #~ msgstr "Ne plus afficher ce message"
 
 #, fuzzy
 #~ msgid "Download Deck"
 #~ msgstr "À &propos..."
-
 #~ msgid "Downloading anki updater - %d%% complete."
 #~ msgstr "Téléchargement de la mise à jour de anki - complet à %d%%."
-
 #~ msgid "Due date"
 #~ msgstr "Date d'échéance"
-
 #~ msgid "Dutch (the Netherlands)"
 #~ msgstr "Hollandais (Pays-Bas)"
 
 #, fuzzy
 #~ msgid "Edit Items"
 #~ msgstr "Anki - Modifier paquet"
-
 #~ msgid "Edit card"
 #~ msgstr "Modifier carte"
-
 #~ msgid "Edit deck properties"
 #~ msgstr "Modifier les propriétés d'un paquet"
-
 #~ msgid "Empty"
 #~ msgstr "Vide"
-
 #~ msgid "Empty selection."
 #~ msgstr "Sélection vide"
-
 #~ msgid "Enter tag(s) to add to each fact:"
 #~ msgstr "Saisir le(s) marqueur(s) à ajouter à chaque fait :"
-
 #~ msgid "Enter tag(s) to delete from each fact:"
 #~ msgstr "Saisir le(s) marqueur(s) à effacer de chaque fait :"
-
 #~ msgid "Error building queue. Attempting recovery.."
 #~ msgstr "Erreur de construction de file d'attente. Tentative de récupération ..."
-
 #~ msgid "Error running initHook. Broken plugin?"
 #~ msgstr "Erreur à l'exécution de initHook. Plugin cassé ?"
-
 #~ msgid ""
 #~ "Even non-selected cards will be deleted if they share the\n"
 #~ "same fact as a selected card. Are you sure?"
 #~ msgstr ""
 #~ "Même les cartes non-sélectionnées seront effacées si elles\n"
 #~ "ont un fait commun avec la carte sélectionnée. Êtes-vous sûr ?"
-
 #~ msgid "Example added card:\n"
 #~ msgstr "Example added card:\n"
-
 #~ msgid "Export file"
 #~ msgstr "Exporter fichier"
-
 #~ msgid "Export to..."
 #~ msgstr "E&xporter vers..."
-
 #~ msgid "Fact <b>suspended</b>. You can list suspended cards in the editor."
 #~ msgstr "Fait <b>suspendu</b>. Vous pouvez lister les cartes suspendues dans l'éditeur."
-
 #~ msgid "Field '%s'"
 #~ msgstr "Champ '%s'"
-
 #~ msgid "Field properties"
 #~ msgstr "Propriétés du champ"
 
 #, fuzzy
 #~ msgid "Find"
 #~ msgstr "Champs"
-
 #~ msgid "Flashcard text files (*.*)"
 #~ msgstr "Fichiers texte de flashcards"
-
 #~ msgid "For each fact..."
 #~ msgstr "Pour chaque fait..."
-
 #~ msgid "Foreground colour (Ctrl+r)"
 #~ msgstr "Couleur d'avant-plan (Ctrl+R)"
 
@@ -4579,121 +4275,90 @@ msgstr "tard"
 #, fuzzy
 #~ msgid "Get Shared..."
 #~ msgstr "Effacer"
-
 #~ msgid "Hide interval of last card"
 #~ msgstr "Cacher l'interval de la dernière carte"
-
 #~ msgid "Hide next interval when showing answer buttons"
 #~ msgstr "Cacher les intervalles en montrant les boutons de réponse"
-
 #~ msgid "Hide question/answer of last card"
 #~ msgstr "Cacher la carte précédante"
-
 #~ msgid ""
 #~ "If you delete all the card models, you won't be able to\n"
 #~ "add any cards. Please add a new model first."
 #~ msgstr ""
 #~ "Si vous effacez tous les modèles de cartes, vous ne pourrez\n"
 #~ "plus ajouter de cartes. Ajoutez d'abord un nouveau modèle."
-
 #~ msgid ""
 #~ "If you disable all the card models, you won't be able to\n"
 #~ "add any cards. Please enable a different model first."
 #~ msgstr ""
 #~ "Si vous désactivez tous les modèles de cartes, vous ne pourrez\n"
 #~ "plus ajouter de cartes. Activez d'abord un modèle différent."
-
 #~ msgid "Images (*.jpg *.png)"
 #~ msgstr "Images (*.jpg *.png)"
 
 #, fuzzy
 #~ msgid "Import Text File"
 #~ msgstr "Importer un fichier"
-
 #~ msgid "Import failed. Required field '%s' was empty."
 #~ msgstr "Échec de l'importation. Le champ obligatoire '%s' était vide."
 
 #, fuzzy
 #~ msgid "Import failed: %s\n"
 #~ msgstr "%s: échec de l'importation"
-
 #~ msgid "Importing. Anki will freeze for a while.."
 #~ msgstr "Importation. Anki va faire la sieste pendant un moment.."
-
 #~ msgid "Initial delay in seconds for each card"
 #~ msgstr "Délai initial en secondes pour chaque carte"
-
 #~ msgid "Interface colour"
 #~ msgstr "Couleur de l'interface"
 
 #, fuzzy
 #~ msgid "Interface font"
 #~ msgstr "Interface"
-
 #~ msgid "Language, Fonts and Colours"
 #~ msgstr "Langue, polices et couleurs"
-
 #~ msgid "Last card colour"
 #~ msgstr "Couleur de la carte précédente"
-
 #~ msgid "Latex"
 #~ msgstr "Latex"
-
 #~ msgid "Learning"
 #~ msgstr "Apprentissage"
-
 #~ msgid "Looking %s up on ALC.."
 #~ msgstr "Recherche de %s sur ALC.."
-
 #~ msgid "Looking %s up on edict.."
 #~ msgstr "Recherche de %s sur edict.."
-
 #~ msgid "Made a mistake"
 #~ msgstr "J'ai fait une erreur"
-
 #~ msgid "Made a mistake. Back two steps."
 #~ msgstr "J'ai fait une erreur. Revenir deux étapes en arrière."
-
 #~ msgid "Make &Due"
 #~ msgstr "Fixer l'échéance"
-
 #~ msgid "Matplotlib appears to be broken."
 #~ msgstr "Matplotlib semble défectueux."
 
 #, fuzzy
 #~ msgid "Merge Models..."
 #~ msgstr "Synchronisation des modèles..."
-
 #~ msgid "Merge complete."
 #~ msgstr "Combinaison effectuée."
-
 #~ msgid "Minimum interval multiplier<a href=\"http://ichi2.net/anki/wiki/Key_Terms_and_Concepts#head-51074b785bb6049b44fce9f18fca198100c4d2f7\">?</a>"
 #~ msgstr "Multiple d'interval minimum <a href=\"http://ichi2.net/anki/wiki/Key_Terms_and_Concepts#head-51074b785bb6049b44fce9f18fca198100c4d2f7\">?</a>"
-
 #~ msgid "Minimum spacing<a href=\"http://ichi2.net/anki/wiki/Key_Terms_and_Concepts#head-4ee3a58e2fdd61da8ef81984213862d3bc0ed4bd\">?</a>"
 #~ msgstr "Espacement minimum <a href=\"http://ichi2.net/anki/wiki/Key_Terms_and_Concepts#head-4ee3a58e2fdd61da8ef81984213862d3bc0ed4bd\">?</a>"
-
 #~ msgid "Model properties"
 #~ msgstr "Propriétés du modèle"
-
 #~ msgid "Models"
 #~ msgstr "Modèles"
-
 #~ msgid "Next due"
 #~ msgstr "Prochaine échéance"
-
 #~ msgid "Next in <b>%(ease2)s</b>"
 #~ msgstr "Suivante dans <b>%(ease2)s</b>"
-
 #~ msgid "Next in <b>%(ease3)s</b>"
 #~ msgstr "Suivante dans <b>%(ease3)s</b>"
-
 #~ msgid "Next in <b>%(ease4)s</b>"
 #~ msgstr "Suivante dans <b>%(ease4)s</b>"
-
 #~ msgid "No expression in current card."
 #~ msgstr "Aucune expression dans la carte en cours."
-
 #~ msgid "No meaning in current card."
 #~ msgstr "Aucune signification dans la carte en cours."
 
@@ -4705,7 +4370,6 @@ msgstr "tard"
 #~ msgstr ""
 #~ "Aucuns modèles à combiner. Pour le faire les \n"
 #~ "modèles doivent porter le même nom."
-
 #~ msgid ""
 #~ "No problems found. Some data structures have been rebuilt in case\n"
 #~ "they were causing problems. On the next sync, all cards will be\n"
@@ -4714,13 +4378,10 @@ msgstr "tard"
 #~ "Aucun problème détecté. Certaines structures de données ont été reconstruites\n"
 #~ "afin d'éviter qu'elles ne posent problème. Lors de la prochaine synchronisation\n"
 #~ "toutes les cartes seront renvoyées au serveur."
-
 #~ msgid "Not syncing, username or password unset."
 #~ msgstr "Pas de synchronisation, le nom d'utilisateur ou le mot de passe n'ont pas été saisis."
-
 #~ msgid "Number of hours to space this card apart from others."
 #~ msgstr "Nombre d'heures pour espacer cette carte loin des autres."
-
 #~ msgid "One or more cards are generated for each piece of information you enter into Anki. Here you can control how many cards are generated, and what they look like. Spacing is the amount of time before showing a different card for the same piece of information."
 #~ msgstr "Anki crée une ou plusieurs cartes pour chaque information que vous saisissez. Ici vous pouvez établir le nombre et l'apparence des cartes à créer. L'espacement est le temps qui doit s'écouler avant de montrer une autre carte concernant la même information."
 
@@ -4731,64 +4392,46 @@ msgstr "tard"
 #, fuzzy
 #~ msgid "Open On&line..."
 #~ msgstr "Ouvrir l'exe&mple..."
-
 #~ msgid "Open Sa&mple..."
 #~ msgstr "Ouvrir l'exe&mple..."
-
 #~ msgid "Percentage of minimum interval"
 #~ msgstr "Pourcentage de l'intervalle minimum."
-
 #~ msgid "Period"
 #~ msgstr "Période"
-
 #~ msgid "Please add a new card first."
 #~ msgstr "Veuillez d'abord ajouter une autre carte."
-
+#~ msgid "Please choose a field to sort by."
+#~ msgstr "Choisissez un champ sur lequel trier."
 #~ msgid "Please double-check your username."
 #~ msgstr "Veuillez vérifier votre nom d'utilisateur."
-
 #~ msgid "Please ensure all cards have a unique name."
 #~ msgstr "Veuillez donner un nom différent à chaque carte."
-
 #~ msgid "Please ensure all fields have a unique name."
 #~ msgstr "Veuillez donner un nom différent à chaque champ. "
-
 #~ msgid "Please save the current file."
 #~ msgstr "Enregistrer le fichier en cours"
-
 #~ msgid "Prevent me from entering the same thing in this field twice"
 #~ msgstr "M'empêcher d'ajouter la même chose deux fois dans ce champ."
-
 #~ msgid "Prevent new cards from being added if this field is blank"
 #~ msgstr "Empêcher l'ajout de nouvelles cartes si ce champ est vide."
-
 #~ msgid "Priorities && Suspending"
 #~ msgstr "Priorités et report"
-
 #~ msgid "Question/Answer:"
 #~ msgstr "Question/réponse:"
-
 #~ msgid "Randomize cards after they have been answered once."
 #~ msgstr "Mélanger les cartes après la première réponse."
-
 #~ msgid "Read-only. Please use Deck -> Save As"
 #~ msgstr "En lecture seulement. Utilisez le menu Paquet -> Enregistrer sous"
-
 #~ msgid "Remembered after thinking for a while."
 #~ msgstr "Je m'en suis souvenu après avoir longtemps réfléchi."
-
 #~ msgid "Remembered easily - ready to level up."
 #~ msgstr "Je m'en suis souvenu rapidement - prêt à changer de niveau."
-
 #~ msgid "Remembered easily."
 #~ msgstr "Je m'en suis rappelé facilement."
-
 #~ msgid "Repeat &Answer Audio"
 #~ msgstr "Répéter le son de la &réponse"
-
 #~ msgid "Repeat &Question Audio"
 #~ msgstr "Répéter le son de la &question"
-
 #~ msgid "Reset Progress"
 #~ msgstr "&Réinitialiser l'avancement"
 
@@ -4799,7 +4442,6 @@ msgstr "tard"
 #, fuzzy
 #~ msgid "Save && Sync"
 #~ msgstr "Enregistrer et synchroniser"
-
 #~ msgid "Save and S&ync"
 #~ msgstr "Enregistrer et synchroniser"
 
@@ -4814,44 +4456,32 @@ msgstr "tard"
 #, fuzzy
 #~ msgid "Search"
 #~ msgstr "&Recherche"
-
 #~ msgid "Sending payload (local +%(a)d/-%(b)d, remote +%(c)d/-%(d)d cards).."
 #~ msgstr "Envoi du contenu (local +%(a)d/-%(b)d, distant +%(c)d/-%(d)d cartes)."
-
 #~ msgid "Server is down or operation failed."
 #~ msgstr "Le serveur est arrêté ou l'opération a échoué."
 
 #, fuzzy
 #~ msgid "Show welcome back screen on startup"
 #~ msgstr "Montrer la barre d'outils au démarrage"
-
 #~ msgid "Some fields are <a href=http://ichi2.net/anki/wiki/Key_Terms_and_Concepts#head-6ba367d55922a618ab147debfbac98635d1a4dc2>missing</a> or not <a href=http://ichi2.net/anki/wiki/Key_Terms_and_Concepts#head-0c33560cb828fde1c19af1cd260388457b57812a>unique</a>."
 #~ msgstr "Certains champs sont <a href=http://ichi2.net/anki/wiki/Key_Terms_and_Concepts#head-6ba367d55922a618ab147debfbac98635d1a4dc2>manquants</a> ou non  <a href=http://ichi2.net/anki/wiki/Key_Terms_and_Concepts#head-0c33560cb828fde1c19af1cd260388457b57812a>uniques</a>."
-
 #~ msgid "Sort this field using numeric order instead of string order"
 #~ msgstr "Trier ce champ dans l'ordre numérique au lieu de alphabétique"
-
 #~ msgid "Special features used by the field."
 #~ msgstr "Caractéristiques spéciales mises en oeuvre par ce champ."
-
 #~ msgid "Special features used by the model."
 #~ msgstr "Caractéristiques spéciales mises en oeuvre par ce modèle."
-
 #~ msgid "Start Edit Deck with only current card selected"
 #~ msgstr "Ne montrer d'abord que la carte courante lors de l'édition de paquet"
-
 #~ msgid "Sync: nothing to do"
 #~ msgstr "Synchronisation : rien à faire"
-
 #~ msgid "Syncing deck metadata.."
 #~ msgstr "Synchronisation des méta-données de paquets.."
-
 #~ msgid "Syncing deck scheduling data.."
 #~ msgstr "Synchronisation des données de planning des paquets.."
-
 #~ msgid "Syncing facts metadata.."
 #~ msgstr "Synchronisation des méta-données de faits.."
-
 #~ msgid ""
 #~ "Syncing failed halfway through. If it fails again, please\n"
 #~ "email your deck to the Anki author.\n"
@@ -4860,35 +4490,26 @@ msgstr "tard"
 #~ "La synchronisation a échoué à mi-chemin. Si elle échoue encore, veuillez\n"
 #~ "envoyer votre paquet par mail à l'auteur de Anki.\n"
 #~ "\n"
-
 #~ msgid "Syncing not enabled! See deck preferences."
 #~ msgstr "Synchronisation désactivée! Voir les préférences de paquet."
-
 #~ msgid "Syncing..done. Local +%(a)d/-%(b)d, remote +%(c)d/-%(d)d cards."
 #~ msgstr "Synchronisation.. terminée. Local %(a)d/%(b)d, distant %(c)d/%(d)d."
-
 #~ msgid "Tag:"
 #~ msgstr "Marqueur:"
-
 #~ msgid "Tall buttons (for touchscreen)"
 #~ msgstr "Grands boutons (pour écran tactile)"
-
 #~ msgid "The amount of times you answered a card at each ease level."
 #~ msgstr "Le nombre de fois où vous avez répondu à une carte à chaque niveau de facilité."
-
 #~ msgid "The maximum number of failed cards to allow at once."
 #~ msgstr "Le nombre maximum de cartes en échec autorisées simultanément."
-
 #~ msgid ""
 #~ "The number of cards due each day over the period.\n"
 #~ "Today is 0; cards less than zero are overdue."
 #~ msgstr ""
 #~ "Le nombre de cartes échues chaque jour pendant la période.\n"
 #~ "Aujourd'hui est 0 ; les cartes inférieures à 0 ont dépassé leur échéance."
-
 #~ msgid "The number of cards due each day, assuming no study."
 #~ msgstr "Le nombre de cartes échues chaque jour, en supposant que vous n'étudiez pas."
-
 #~ msgid ""
 #~ "The number of cards first answered on a given day.\n"
 #~ "This will be different to 'added cards' if you are\n"
@@ -4897,10 +4518,8 @@ msgstr "tard"
 #~ "Le nombre de cartes auxquelles vous avez répondu pour la première fois un jour donnée.\n"
 #~ "Ce nombre sera différent de 'cartes ajoutées' si vous utilisez\n"
 #~ "un paquet déjà préparé."
-
 #~ msgid "The number of cards scheduled for a given number of days."
 #~ msgstr "Le nombre de cartes planifiées pour un nombre donné de jours."
-
 #~ msgid "The order to show new cards."
 #~ msgstr "L'ordre d'affichage des nouvelles cartes."
 
@@ -4921,57 +4540,42 @@ msgstr "tard"
 #~ "(%(dYesTotal)d sur %(dTotal)d)</b><br>\n"
 #~ "Temps moyen par carte : %(avgTime)s<br>\n"
 #~ "Temps total de révision : %(revTime)s"
-
 #~ msgid "This card has been scheduled for review in <b>%s</b>."
 #~ msgstr "Cette carte est planifiée pour une révision dans <b>%s</b>. "
-
 #~ msgid "Toggle Delete"
 #~ msgstr "Effacer (ou non)"
-
 #~ msgid "Unable to load the same deck twice."
 #~ msgstr "Impossible de charger deux fois le même paquet."
-
 #~ msgid "Unable to open file"
 #~ msgstr "Impossible d'ouvrir le fichier"
-
 #~ msgid "Unable to reach server"
 #~ msgstr "Impossible de se connecter au serveur"
-
 #~ msgid ""
 #~ "Unable to save file!\n"
 #~ "%s"
 #~ msgstr ""
 #~ "impossible de sauvegarder le fichier!\n"
 #~ "%s"
-
 #~ msgid "Update complete. Please restart Anki."
 #~ msgstr "Mise à jour terminée. Veuillez redémarrer Anki."
-
 #~ msgid "Updating.."
 #~ msgstr "Mise à jour..."
-
 #~ msgid "Use compact answer button style"
 #~ msgstr "Utiliser un style de bouton-réponse compact"
-
 #~ msgid "Use existing '%s' on server"
 #~ msgstr "Utiliser '%s' présent sur le serveur"
-
 #~ msgid "Want to practice again in a few days."
 #~ msgstr "Je veux m'entraîner encore dans quelques jours."
-
 #~ msgid "Want to practice again tomorrow."
 #~ msgstr "Je veux m'entraîner encore demain."
-
 #~ msgid "Would you like to merge models that have the same name?"
 #~ msgstr "Voulez vous combiner les modèles qui portent le même nom ?"
-
 #~ msgid ""
 #~ "Would you like to remove unused files from the media directory, and\n"
 #~ "tag or delete references to missing files?"
 #~ msgstr ""
 #~ "Voulez vous supprimer les fichiers inutilisés du dossier media, et \n"
 #~ "marquer ou supprimer les références aux fichiers manquants ?"
-
 #~ msgid ""
 #~ "Your computer clock is not set to the correct time.\n"
 #~ "It is %(sec)d seconds %(type)s.\n"
@@ -4980,3 +4584,4 @@ msgstr "tard"
 #~ "L'horloge de votre ordinateur n'est pas bien réglée.\n"
 #~ "Il est %(sec)d secondes %(type)s.\n"
 #~ "Merci de vérifier qu'elle est bien réglée et redémarrez Anki."
+
