@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Anki Japanese Translation v0.2\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2009-06-26 09:47+0900\n"
+"POT-Creation-Date: 2009-06-23 16:46+0200\n"
 "PO-Revision-Date: 2009-06-23 20:59-0800\n"
 "Last-Translator: Jarvik7 <jarvik7@gmail.com>\n"
 "Language-Team: Jarvik7 <jarvik7@gmail.com>\n"
@@ -18,7 +18,7 @@ msgstr ""
 "X-Poedit-Country: JAPAN\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 
-#: sound.py:248
+#: sound.py:240
 msgid ""
 "\n"
 "Error processing audio.\n"
@@ -29,24 +29,28 @@ msgid ""
 "Command was:\n"
 msgstr ""
 
-#: importing/__init__.py:125
+#: importing/__init__.py:124
 msgid ""
 "\n"
 "The current importer only supports a single active card template. Please disable\n"
 "all but one card template."
 msgstr ""
 
-#: stats.py:343 stats.py:347 stats.py:351
+#: stats.py:343
+#: stats.py:347
+#: stats.py:351
 #, python-format
 msgid "%(partOf)d of %(totalSum)d"
 msgstr ""
 
-#: stats.py:271 stats.py:278 stats.py:301
+#: stats.py:271
+#: stats.py:278
+#: stats.py:301
 #, python-format
 msgid "%s ago"
 msgstr "%s前"
 
-#: deck.py:1315
+#: deck.py:1284
 #, python-format
 msgid "%s copy"
 msgstr ""
@@ -123,12 +127,15 @@ msgid "%s year<!--after>"
 msgid_plural "%s years<!--after>"
 msgstr[0] "%s年間"
 
-#: importing/csvfile.py:48
+#: importing/csvfile.py:43
 #, python-format
 msgid "'%(row)s' had %(num1)d fields, expected %(num2)d"
 msgstr ""
 
-#: stats.py:380 stats.py:383 stats.py:386 stats.py:389
+#: stats.py:380
+#: stats.py:383
+#: stats.py:386
+#: stats.py:389
 #, python-format
 msgid "<b>%(a)d</b> (<b>%(b)s</b>/day)"
 msgstr ""
@@ -138,7 +145,7 @@ msgstr ""
 msgid "<b>%(a)s</b>/day, <b>%(b)s</b>/mon"
 msgstr ""
 
-#: deck.py:804
+#: deck.py:773
 #, python-format
 msgid ""
 "<div style=\"white-space: normal;\">\n"
@@ -153,7 +160,7 @@ msgstr ""
 "%(spaceSusp)s\n"
 "</div>"
 
-#: deck.py:731
+#: deck.py:700
 #, python-format
 msgid ""
 "<style>b { color: #00f; }</style>\n"
@@ -191,7 +198,9 @@ msgstr "先月に追加した"
 msgid "Added last week"
 msgstr "先週に追加した"
 
-#: exporting.py:55 exporting.py:235 importing/__init__.py:264
+#: exporting.py:55
+#: exporting.py:235
+#: importing/__init__.py:263
 msgid "Anki Deck (*.anki)"
 msgstr "Anki式単語帳 (*.anki)"
 
@@ -239,11 +248,11 @@ msgstr "真ん中"
 msgid "Changed"
 msgstr "編集された時"
 
-#: deck.py:1378
+#: deck.py:1347
 msgid "Changing cards..."
 msgstr "カードを変更中…"
 
-#: deck.py:1338
+#: deck.py:1307
 msgid "Changing fields..."
 msgstr "フィールドを変更中…"
 
@@ -251,11 +260,11 @@ msgstr "フィールドを変更中…"
 msgid "Check Media DB"
 msgstr "メディアデータベースを検査する"
 
-#: deck.py:2297
+#: deck.py:2259
 msgid "Checking integrity..."
 msgstr "データの保全を確認中…"
 
-#: deck.py:2307
+#: deck.py:2269
 msgid "Checking schema..."
 msgstr "スキーマを確認中…"
 
@@ -267,19 +276,19 @@ msgstr "ファイルのチェックサムを計算中…"
 msgid "Correct answers"
 msgstr "正解"
 
-#: importing/csvfile.py:83
+#: importing/csvfile.py:86
 msgid "Couldn't determine format of file."
 msgstr "ファイルの形式を認識できませんでした。"
 
-#: importing/__init__.py:266
+#: importing/__init__.py:265
 msgid "CueCard Deck (*.wcu)"
 msgstr "CueCard式単語帳 (*.wcu)"
 
-#: deck.py:3364
+#: deck.py:3315
 msgid "Custom failed cards handling"
 msgstr ""
 
-#: deck.py:2300
+#: deck.py:2262
 msgid ""
 "Database file is damaged.\n"
 "Please restore from automatic backup (see FAQ)."
@@ -294,11 +303,11 @@ msgstr "単語帳の総計"
 msgid "Deck created: <b>%s</b> ago<br>"
 msgstr ""
 
-#: deck.py:2692
+#: deck.py:2654
 msgid "Deck missing core table"
 msgstr ""
 
-#: deck.py:2310
+#: deck.py:2272
 msgid "Deck was missing a model"
 msgstr ""
 
@@ -310,49 +319,49 @@ msgstr ""
 msgid "Delete unused files..."
 msgstr "使用されていないファイルを削除する…"
 
-#: deck.py:2345
+#: deck.py:2307
 #, python-format
 msgid "Deleted %d card with missing fact"
 msgid_plural "Deleted %d cards with missing fact"
 msgstr[0] ""
 msgstr[1] ""
 
-#: deck.py:2357
+#: deck.py:2319
 #, python-format
 msgid "Deleted %d card with no card template"
 msgid_plural "Deleted %d cards with no card template"
 msgstr[0] ""
 msgstr[1] ""
 
-#: deck.py:2372
+#: deck.py:2334
 #, python-format
 msgid "Deleted %d dangling field"
 msgid_plural "Deleted %d dangling fields"
 msgstr[0] ""
 msgstr[1] ""
 
-#: deck.py:2334
+#: deck.py:2296
 #, python-format
 msgid "Deleted %d fact with missing fields"
 msgid_plural "Deleted %d facts with missing fields"
 msgstr[0] ""
 msgstr[1] ""
 
-#: deck.py:2363
+#: deck.py:2325
 #, python-format
 msgid "Deleted %d fact with no cards"
 msgid_plural "Deleted %d facts with no cards"
 msgstr[0] ""
 msgstr[1] ""
 
-#: deck.py:2324
+#: deck.py:2286
 #, python-format
 msgid "Deleted %d field with missing field model"
 msgid_plural "Deleted %d fields with missing field model"
 msgstr[0] ""
 msgstr[1] ""
 
-#: deck.py:2376
+#: deck.py:2338
 msgid "Deleted: "
 msgstr "削除済み："
 
@@ -385,7 +394,7 @@ msgstr "エクスポート中…"
 msgid "Facts in tab-separated text file (*.txt)"
 msgstr "ネタがタブ区切り形式ファイルにある (*.txt)"
 
-#: deck.py:2742
+#: deck.py:2701
 msgid "File is in use by another process"
 msgstr "他のプロセスによりファイルが使用中です。"
 
@@ -405,11 +414,13 @@ msgstr "先週に初めて"
 msgid "First-seen cards:"
 msgstr "初めて出て来たカード："
 
-#: importing/__init__.py:57 importing/anki10.py:30
+#: importing/anki10.py:30
+#: importing/__init__.py:56
 msgid "Importing..."
 msgstr "インポート中…"
 
-#: stats.py:275 stats.py:366
+#: stats.py:275
+#: stats.py:366
 msgid "Interval"
 msgstr "期間"
 
@@ -429,7 +440,9 @@ msgstr "前回の期間"
 msgid "Left"
 msgstr "左"
 
-#: graphs.py:151 graphs.py:177 graphs.py:335
+#: graphs.py:151
+#: graphs.py:177
+#: graphs.py:335
 msgid "Mature"
 msgstr "復習期間が長い"
 
@@ -441,16 +454,18 @@ msgstr "復習期間の長いカード: <!--card count-->"
 msgid "Mature cards: <!--correct answers-->"
 msgstr "復習期間の長いカード: <!--correct answers-->"
 
-#: media.py:176 media.py:178 media.py:179
+#: media.py:176
+#: media.py:178
+#: media.py:179
 msgid "MediaMissing"
 msgstr ""
 
-#: importing/__init__.py:118
+#: importing/__init__.py:117
 #, python-format
 msgid "Missing required/unique field '%(field)s'"
 msgstr ""
 
-#: importing/__init__.py:265
+#: importing/__init__.py:264
 msgid "Mnemosyne Deck (*.mem)"
 msgstr "Mnemosyne式単語帳 (*.mem)"
 
@@ -462,11 +477,12 @@ msgstr "モデルのタグ"
 msgid "Modify fields..."
 msgstr "フィールドを編集..."
 
-#: graphs.py:175 graphs.py:333
+#: graphs.py:175
+#: graphs.py:333
 msgid "New"
 msgstr "新しい"
 
-#: deck.py:746
+#: deck.py:715
 msgid "No cards are due."
 msgstr "期限切れのカードはありません。"
 
@@ -474,23 +490,23 @@ msgstr "期限切れのカードはありません。"
 msgid "Please add some cards first."
 msgstr "先にカードを追加してください。"
 
-#: deck.py:2554
+#: deck.py:2516
 msgid "Processing..."
 msgstr "処理中..."
 
-#: deck.py:2394
+#: deck.py:2356
 msgid "Rebuilding QA cache..."
 msgstr "QAキャッシュを再処理中..."
 
-#: deck.py:2410
+#: deck.py:2372
 msgid "Rebuilding counts..."
 msgstr "合計の再処理中..."
 
-#: deck.py:2388
+#: deck.py:2350
 msgid "Rebuilding tag cache..."
 msgstr "タグ・キャッシュを再処理中..."
 
-#: deck.py:2408
+#: deck.py:2370
 msgid "Rebuilding types..."
 msgstr "タイプの再処理中..."
 
@@ -510,19 +526,19 @@ msgstr "来月の復習回数"
 msgid "Reps next week"
 msgstr "来週の復習回数"
 
-#: deck.py:3351
+#: deck.py:3302
 msgid "Review cards from largest interval"
 msgstr "復習期間の一番長いカードから勉強する"
 
-#: deck.py:3352
+#: deck.py:3303
 msgid "Review cards from smallest interval"
 msgstr "復習期間の一番短いカードから勉強する"
 
-#: deck.py:3353
+#: deck.py:3304
 msgid "Review cards in order due"
 msgstr "期限切れのカードから勉強する"
 
-#: deck.py:3354
+#: deck.py:3305
 msgid "Review cards in random order"
 msgstr "カードを無作為に選んで勉強する"
 
@@ -538,102 +554,104 @@ msgstr "右"
 msgid "Scan fields..."
 msgstr "フィールドの検索…"
 
-#: deck.py:3360
+#: deck.py:3311
 msgid "Show failed cards at end"
 msgstr "解答できなかったカードを最後に表示"
 
-#: deck.py:3361
+#: deck.py:3312
 msgid "Show failed cards in 10 minutes"
 msgstr "解答できなかったカードの表示は10分後"
 
-#: deck.py:3363
+#: deck.py:3314
 msgid "Show failed cards in 3 days"
 msgstr "解答できなかったカードの表示は3日間後"
 
-#: deck.py:3362
+#: deck.py:3313
 msgid "Show failed cards in 8 hours"
 msgstr "解答できなかったカードの表示は8時間後"
 
-#: deck.py:3359
+#: deck.py:3310
 msgid "Show failed cards soon"
 msgstr "解答できなかったカードをまたすぐに表示"
 
-#: deck.py:3345
+#: deck.py:3296
 msgid "Show new cards after all other cards"
 msgstr "新しいカードを他のカードの後に表示する"
 
-#: deck.py:3346
+#: deck.py:3297
 msgid "Show new cards before reviews"
 msgstr "新しいカードを復習の前に表示する"
 
-#: deck.py:3338
+#: deck.py:3289
 msgid "Show new cards in order added"
 msgstr "新しいカードを追加順に表示する"
 
-#: deck.py:3337
+#: deck.py:3288
 msgid "Show new cards in random order"
 msgstr "新しいカードを無作為に選んで表示する"
 
-#: deck.py:3339
+#: deck.py:3290
 msgid "Show new cards in reverse order added"
 msgstr "新しいカードを追加順と逆に表示する"
 
-#: deck.py:3344
+#: deck.py:3295
 msgid "Spread new cards out through reviews"
 msgstr "新しいカードを勉強中にばらばらに表示する"
 
-#: exporting.py:164 exporting.py:196
+#: exporting.py:164
+#: exporting.py:196
 msgid "Text files (*.txt)"
 msgstr "テキストファイル (*.txt)"
 
-#: importing/__init__.py:263
+#: importing/__init__.py:262
 msgid "Text separated by tabs or semicolons (*)"
 msgstr ""
 
-#: deck.py:2316
+#: deck.py:2278
 msgid "The current model didn't exist"
 msgstr "現在のモデルが存在しません。"
 
-#: importing/csvfile.py:45 importing/wcu.py:29
+#: importing/csvfile.py:40
+#: importing/wcu.py:29
 msgid "The file was not in UTF8 format."
 msgstr "ファイルはUTF8式ではありませんでした。"
 
-#: deck.py:743
+#: deck.py:712
 #, python-format
 msgid "The next review is in <b>%s</b>."
 msgstr "次の勉強はあと<b>%s間</b>。"
 
-#: deck.py:778
+#: deck.py:747
 #, fuzzy, python-format
 msgid "There is %d delayed new card."
 msgid_plural "There are %d delayed new cards."
 msgstr[0] "<b>%d枚</b>の新しいカードがある予定です。"
 
-#: deck.py:792
+#: deck.py:761
 #, fuzzy, python-format
 msgid "There is %d inactive card."
 msgid_plural "There are %d inactive cards."
 msgstr[0] "<b>%d枚</b>の新しいカードがある予定です。"
 
-#: deck.py:799
+#: deck.py:768
 #, python-format
 msgid "There is %d leech."
 msgid_plural "There are %d leeches."
 msgstr[0] ""
 
-#: deck.py:785
+#: deck.py:754
 #, fuzzy, python-format
 msgid "There is %d suspended card."
 msgid_plural "There are %d suspended cards."
 msgstr[0] "<b>%d枚</b>の新しいカードがある予定です。"
 
-#: deck.py:736
+#: deck.py:705
 #, python-format
 msgid "There will be <b>%d new</b> card."
 msgid_plural "There will be <b>%d new</b> cards."
 msgstr[0] "<b>%d枚</b>の新しいカードがある予定です。"
 
-#: deck.py:739
+#: deck.py:708
 #, python-format
 msgid "There will be <b>%s review</b>."
 msgid_plural "There will be <b>%s reviews</b>."
@@ -651,7 +669,7 @@ msgstr "カードの合計数："
 msgid "Total number of facts:"
 msgstr "ネタの合計数："
 
-#: deck.py:1010
+#: deck.py:979
 msgid "Unknown"
 msgstr "不明"
 
@@ -663,15 +681,17 @@ msgstr "まだ見ていないカード"
 msgid "Update tags..."
 msgstr "タグを更新する…"
 
-#: deck.py:2391
+#: deck.py:2353
 msgid "Updating priorities..."
 msgstr "優先設定を更新中…"
 
-#: deck.py:2908
+#: deck.py:2867
 msgid "Upgrading Deck..."
 msgstr "単語帳を更新中…"
 
-#: graphs.py:150 graphs.py:176 graphs.py:334
+#: graphs.py:150
+#: graphs.py:176
+#: graphs.py:334
 msgid "Young"
 msgstr "復習期間が短い"
 
@@ -687,11 +707,16 @@ msgstr "復習期間の短いカード: <!--correct answers-->"
 msgid "[invalid question/answer format]"
 msgstr "[質問・解答の形式が正しくありません]"
 
-#: sync.py:231 sync.py:235
+#: sync.py:231
+#: sync.py:235
 msgid "all"
 msgstr "全て"
 
-#: stats.py:368 stats.py:370 stats.py:372 stats.py:374 stats.py:376
+#: stats.py:368
+#: stats.py:370
+#: stats.py:372
+#: stats.py:374
+#: stats.py:376
 msgid "cards/day"
 msgstr "一日当りのカードの枚数"
 
@@ -704,7 +729,7 @@ msgstr "日間"
 msgid "in %s"
 msgstr ""
 
-#: deck.py:763
+#: deck.py:732
 msgid "unknown"
 msgstr "不明"
 
@@ -719,18 +744,14 @@ msgstr "不明"
 #, fuzzy
 #~ msgid "%sy"
 #~ msgstr "%s日"
-
 #~ msgid "Back to front"
 #~ msgstr "裏側から表側"
-
 #~ msgid "Front to back"
 #~ msgstr "表側から裏側"
-
 #~ msgid "Japanese"
 #~ msgstr "日本語"
-
 #~ msgid "The file had no non-empty lines."
 #~ msgstr "ファイルは空白でした。"
-
 #~ msgid "a short time"
 #~ msgstr "何分"
+

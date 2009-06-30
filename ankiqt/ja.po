@@ -7,9 +7,9 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Anki Japanese Translation v0.2\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2009-06-26 09:49+0900\n"
-"PO-Revision-Date: 2009-06-17 01:43-0800\n"
-"Last-Translator: Jarvik7 <jarvik7@gmail.com>\n"
+"POT-Creation-Date: 2009-06-23 16:48+0200\n"
+"PO-Revision-Date: 2009-06-25 22:39-0500\n"
+"Last-Translator: Matthew Holtz <matthew.holtz@gmail.com>\n"
 "Language-Team: Jarvik7 <jarvik7@gmail.com>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -17,6 +17,25 @@ msgstr ""
 "X-Poedit-Language: Japanese\n"
 "X-Poedit-Country: JAPAN\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
+
+#: ui/about.py:13
+#, python-format
+msgid ""
+"\n"
+"<center><img src=\":/icons/anki-logo-thin.png\"></center>\n"
+"<p>\n"
+"Anki is a friendly, intelligent spaced learning system. It's free and open\n"
+"source.<p>\n"
+"Version %(ver)s<br>\n"
+"<a href=\"http://ichi2.net/anki/\">Visit website</a></span>\n"
+"<p>\n"
+"Written by Damien Elmes, with patches, translation, testing and design from:<p>%(cont)s\n"
+"<p>\n"
+"If you have contributed and are not on this list, please get in touch.\n"
+"<p>\n"
+"A big thanks to all the people who have provided suggestions, bug reports and\n"
+"donations."
+msgstr ""
 
 #: ui/status.py:250
 msgid ""
@@ -28,22 +47,29 @@ msgid ""
 "You should aim to answer each question within<br>\n"
 "10 seconds. Click the timer to learn more."
 msgstr ""
+"\n"
+"<h1>時間</h1>\n"
+"解答する時にカードの表示時間が記録されます。<br>\n"
+"この時間は、次回の解答時刻ではなく、<br>\n"
+"完了時刻を予想することに使います。<br><br>\n"
+"解答時間の目安は10秒ぐらいです。<br>\n"
+"詳細には時計をクリックして下さい。"
 
 #: ui/sound.py:19
 msgid "  Stop"
-msgstr ""
+msgstr "止める"
 
-#: ui/main.py:1190
+#: ui/main.py:1193
 #, fuzzy, python-format
 msgid " (Alt+%d)"
 msgstr "Alt+%d"
 
-#: ui/main.py:1187
+#: ui/main.py:1190
 #, python-format
 msgid " (Command+Option+%d)"
 msgstr " (Command+Option+%d)"
 
-#: ui/main.py:2120
+#: ui/main.py:2123
 #, fuzzy
 msgid " (and proxy settings)"
 msgstr "プロキシの設定を確認してくださし。"
@@ -71,11 +97,7 @@ msgstr "<b>編集する時（上の設定より優先）：</b>"
 msgid " <b>When reviewing and editing:</b>"
 msgstr "<b>編集と勉強する時：</b>"
 
-#: ui/main.py:459
-msgid " It has been suspended."
-msgstr ""
-
-#: ui/main.py:2350
+#: ui/main.py:2353
 msgid " Please ensure it is set correctly and then restart Anki."
 msgstr "設定を確認してAnkiを再起動してください。"
 
@@ -84,95 +106,101 @@ msgstr "設定を確認してAnkiを再起動してください。"
 msgid " applied %d modified cards."
 msgstr " 変更されたカードを%d個更新しました。"
 
-#: ui/cardlist.py:1038
+#: ui/cardlist.py:1025
 #, python-format
 msgid "%(a)d of %(b)d fact updated"
 msgid_plural "%(a)d of %(b)d facts updated"
 msgstr[0] ""
 msgstr[1] ""
 
-#: ui/deckproperties.py:108
+#: ui/deckproperties.py:105
 #, python-format
 msgid "%(name)s [%(facts)d fact]"
 msgid_plural "%(name)s [%(facts)d facts]"
 msgstr[0] ""
 msgstr[1] ""
 
-#: ui/status.py:231 ui/status.py:233 ui/status.py:238 ui/status.py:242
-#: ui/status.py:244 ui/status.py:246
+#: ui/status.py:231
+#: ui/status.py:233
+#: ui/status.py:238
+#: ui/status.py:242
+#: ui/status.py:244
+#: ui/status.py:246
 #, python-format
 msgid "%(partOf)d of %(totalSum)d"
-msgstr "%(totalSum)dのうちに%(partOf)d"
+msgstr "%(totalSum)dの中で%(partOf)d"
 
-#: ui/main.py:2264
+#: ui/main.py:2267
 #, python-format
 msgid "%(path)s (%(due)d of %(cards)d due) - %(title)s"
-msgstr "%(path)s（%(cards)d枚のうちに%(due)d枚のカードは満期）- %(title)s"
+msgstr "%(path)s（%(cards)d枚の中で%(due)d枚のカードは期限切れ）- %(title)s"
 
-#: ui/getshared.py:92
+#: ui/getshared.py:126
 #, python-format
 msgid "%6d day ago"
 msgid_plural "%6d days ago"
-msgstr[0] ""
+msgstr[0] "%6d日間前"
 
 #: ui/exporting.py:76
 #, python-format
 msgid "%d exported."
 msgstr "%d個をエクスポートしました。"
 
-#: ui/main.py:2683
+#: ui/main.py:2685
 #, python-format
 msgid "%d missing file found.<br>"
 msgid_plural "%d missing files found.<br>"
 msgstr[0] ""
 
-#: ui/main.py:2672
+#: ui/main.py:2674
 #, python-format
 msgid "%d missing reference."
 msgid_plural "%d missing references."
 msgstr[0] ""
 msgstr[1] ""
 
-#: ui/cardlist.py:534
+#: ui/cardlist.py:521
 #, python-format
 msgid "%d selected"
 msgid_plural "%d selected"
 msgstr[0] "%d個が選択されている"
 
-#: ui/main.py:2686
+#: ui/main.py:2688
 #, python-format
 msgid "%d successfully retrieved."
 msgstr ""
 
-#: ui/main.py:2674
+#: ui/main.py:2676
 #, python-format
 msgid "%d unused file removed."
 msgid_plural "%d unused files removed."
 msgstr[0] "%d個使用されていないファイルを削除しました。"
 
-#: ui/cardlist.py:212 ui/main.py:1159
+#: ui/cardlist.py:209
+#: ui/main.py:1162
 #, python-format
 msgid "%s ago"
 msgstr "%s前"
 
-#: forms/main.py:1446
+#: forms/main.py:1447
 msgid "&About..."
 msgstr "Ankiについて(&A)…"
 
 #: forms/cardlist.py:263
 msgid "&Actions"
-msgstr "アクション(&A)"
+msgstr "動作(&A)"
 
-#: forms/deckproperties.py:341 forms/modelproperties.py:300
+#: forms/deckproperties.py:327
+#: forms/modelproperties.py:300
 #: forms/modelproperties.py:313
 msgid "&Add"
 msgstr "追加(&A)"
 
-#: forms/main.py:1431
+#: forms/main.py:1432
 msgid "&Add Items..."
-msgstr "項目を追加(&A)…"
+msgstr "ファクトを追加(&A)…"
 
-#: forms/deckproperties.py:353
+#: forms/deckproperties.py:339
 msgid "&Add Source"
 msgstr "ソースを追加(&A)"
 
@@ -180,15 +208,15 @@ msgstr "ソースを追加(&A)"
 msgid "&Add Tags..."
 msgstr "タグを追加(&A)…"
 
-#: forms/main.py:1509
+#: forms/main.py:1510
 msgid "&Bury Fact"
 msgstr "ファクトを延期する(&B)"
 
-#: forms/main.py:1447
+#: forms/main.py:1448
 msgid "&Card Statistics"
 msgstr "カードの統計(&C)"
 
-#: forms/main.py:1422
+#: forms/main.py:1423
 msgid "&Close"
 msgstr "閉じる(&C)"
 
@@ -196,24 +224,25 @@ msgstr "閉じる(&C)"
 msgid "&Cram..."
 msgstr "詰め込み勉強(&C)…"
 
-#: forms/main.py:1449
+#: forms/main.py:1450
 msgid "&Deck Properties..."
 msgstr "単語帳プロパティ(&D)…"
 
-#: forms/main.py:1440
+#: forms/main.py:1441
 msgid "&Deck Statistics"
 msgstr "単語帳の統計(&D)"
 
-#: forms/deckproperties.py:343 forms/modelproperties.py:303
+#: forms/deckproperties.py:329
+#: forms/modelproperties.py:303
 #: forms/modelproperties.py:318
 msgid "&Delete"
 msgstr "削除(&D)"
 
-#: forms/main.py:1491
+#: forms/main.py:1492
 msgid "&Delete Card"
 msgstr "カードを削除(&D)"
 
-#: forms/deckproperties.py:354
+#: forms/deckproperties.py:340
 msgid "&Delete Source"
 msgstr "ソースを削除(&D)"
 
@@ -221,32 +250,34 @@ msgstr "ソースを削除(&D)"
 msgid "&Delete Tags..."
 msgstr "タグを削除(&D)…"
 
-#: forms/main.py:1484
+#: forms/main.py:1485
 msgid "&Disable All Plugins"
-msgstr "すべてのプラグインを無効にする(&D)"
+msgstr "全てのプラグインを無効にする(&D)"
 
 #: forms/cardlist.py:289
 msgid "&Documentation"
-msgstr "ドキュメンテーション(&D)"
+msgstr "使用説明(&D)"
 
-#: forms/main.py:1500
+#: forms/main.py:1501
 msgid "&Donate..."
 msgstr "寄付する(&D)…"
 
-#: forms/main.py:1410
+#: forms/main.py:1411
 #, fuzzy
 msgid "&Download"
 msgstr "ダウンロード"
 
-#: forms/cardlist.py:262 forms/deckproperties.py:342 forms/main.py:1408
+#: forms/cardlist.py:262
+#: forms/deckproperties.py:328
+#: forms/main.py:1409
 msgid "&Edit"
 msgstr "編集(&E)"
 
-#: forms/main.py:1483
+#: forms/main.py:1484
 msgid "&Enable All Plugins"
-msgstr "すべてのプラグインを有効にする(&E)"
+msgstr "全てのプラグインを有効にする(&E)"
 
-#: forms/main.py:1409
+#: forms/main.py:1410
 msgid "&File"
 msgstr "ファイル(&F)"
 
@@ -254,11 +285,11 @@ msgstr "ファイル(&F)"
 msgid "&Find"
 msgstr "検索(&F)"
 
-#: forms/main.py:1457
+#: forms/main.py:1458
 msgid "&Fonts and Colours..."
 msgstr "フォント設定(&F)…"
 
-#: forms/main.py:1470
+#: forms/main.py:1471
 msgid "&Forum..."
 msgstr "フォーラム(&F)…"
 
@@ -270,19 +301,20 @@ msgstr "カードを作成(&G)…"
 msgid "&Go"
 msgstr ""
 
-#: forms/main.py:1453
+#: forms/main.py:1454
 msgid "&Graphs..."
-msgstr "グラフ(&G)…"
+msgstr "図表(&G)…"
 
-#: forms/cardlist.py:265 forms/main.py:1407
+#: forms/cardlist.py:265
+#: forms/main.py:1408
 msgid "&Help"
 msgstr "ヘルプ(&H)"
 
-#: forms/importing.py:105
+#: forms/importing.py:100
 msgid "&Import"
 msgstr "インポート(&I)"
 
-#: forms/main.py:1451
+#: forms/main.py:1452
 msgid "&Import..."
 msgstr "インポート(&I)…"
 
@@ -295,15 +327,15 @@ msgstr "文字を反転表示してください。"
 msgid "&Last Card"
 msgstr "最後のカード(&L)"
 
-#: forms/main.py:1390
+#: forms/main.py:1391
 msgid "&Learn More"
-msgstr "もっとを学ぶ(&L)"
+msgstr "もっと学ぶ(&L)"
 
-#: forms/main.py:1459
+#: forms/main.py:1460
 msgid "&Mark Fact"
-msgstr "スターを付ける(&M)"
+msgstr "星を付ける(&M)"
 
-#: forms/main.py:1418
+#: forms/main.py:1419
 msgid "&New"
 msgstr "新規(&N)"
 
@@ -311,15 +343,15 @@ msgstr "新規(&N)"
 msgid "&Next Card"
 msgstr "次のカード(&N)"
 
-#: forms/main.py:1482
+#: forms/main.py:1483
 msgid "&Open Plugin Folder..."
 msgstr "プラグインフォルダを開く(&O)…"
 
-#: forms/main.py:1420
+#: forms/main.py:1421
 msgid "&Open..."
 msgstr "開く(&O)…"
 
-#: forms/main.py:1437
+#: forms/main.py:1438
 msgid "&Preferences"
 msgstr "設定(&P)"
 
@@ -327,27 +359,28 @@ msgstr "設定(&P)"
 msgid "&Previous Card"
 msgstr "前のカード(&P)"
 
-#: forms/main.py:1501
+#: forms/main.py:1502
 msgid "&Record Noise Profile..."
-msgstr ""
+msgstr "雑音レベルを録音…(&R)"
 
-#: forms/cardlist.py:274 forms/main.py:1490
+#: forms/cardlist.py:274
+#: forms/main.py:1491
 msgid "&Redo"
 msgstr "やり直す(&R)"
 
-#: forms/main.py:1444
+#: forms/main.py:1445
 msgid "&Report Bug..."
 msgstr "バグを報告(&R)…"
 
 #: forms/cardlist.py:271
 msgid "&Reschedule..."
-msgstr ""
+msgstr "次の表示時刻を変更…(&R)"
 
-#: forms/main.py:1425
+#: forms/main.py:1426
 msgid "&Save"
 msgstr "保存(&S)"
 
-#: forms/main.py:1413
+#: forms/main.py:1414
 msgid "&Settings"
 msgstr "設定(&S)"
 
@@ -355,11 +388,11 @@ msgstr "設定(&S)"
 msgid "&Sort"
 msgstr "順に分ける(&S)"
 
-#: forms/main.py:1498
+#: forms/main.py:1499
 msgid "&Study Options..."
 msgstr "勉強オプション(&S)…"
 
-#: forms/main.py:1462
+#: forms/main.py:1463
 #, fuzzy
 msgid "&Suspend Card"
 msgstr "ファクトを保留(&S)"
@@ -369,11 +402,12 @@ msgstr "ファクトを保留(&S)"
 msgid "&Suspend Cards"
 msgstr "保留されている(&S)"
 
-#: forms/main.py:1411
+#: forms/main.py:1412
 msgid "&Tools"
 msgstr "ツール(&T)"
 
-#: forms/cardlist.py:273 forms/main.py:1468
+#: forms/cardlist.py:273
+#: forms/main.py:1469
 msgid "&Undo"
 msgstr "取り消す(&U)"
 
@@ -382,12 +416,12 @@ msgstr "取り消す(&U)"
 msgid "&Unsuspend Cards"
 msgstr "ファクトを活性化する(&U)"
 
-#: ui/cardlist.py:444
+#: ui/cardlist.py:433
 #, python-format
 msgid "'%s'"
 msgstr ""
 
-#: ui/cardlist.py:210
+#: ui/cardlist.py:207
 msgid "(new card)"
 msgstr "(新規カード)"
 
@@ -395,7 +429,7 @@ msgstr "(新規カード)"
 msgid "; disabled"
 msgstr "；無効"
 
-#: forms/deckproperties.py:348
+#: forms/deckproperties.py:334
 msgid ""
 "<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.0//EN\" \"http://www.w3.org/TR/REC-html40/strict.dtd\">\n"
 "<html><head><meta name=\"qrichtext\" content=\"1\" /><style type=\"text/css\">\n"
@@ -423,7 +457,7 @@ msgstr ""
 "</style></head><body style=\" font-family:'Sans Serif'; font-size:8pt; font-weight:400; font-style:normal;\">\n"
 "<p style=\"-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:'Arial';\"></p></body></html>"
 
-#: ui/cardlist.py:385
+#: ui/cardlist.py:375
 msgid "<Filter>"
 msgstr "＜フィルタ＞"
 
@@ -431,41 +465,38 @@ msgstr "＜フィルタ＞"
 msgid "<a href=\"backups\">Open backup folder</a>"
 msgstr "<a href=\"backups\">バックアップフォルダーを開く</a>"
 
-#: forms/deckproperties.py:335
+#: forms/deckproperties.py:321
 msgid "<a href=\"http://ichi2.net/anki/wiki/DeckProperties#Synchronization\">Help</a>"
 msgstr "<a href=\"http://ichi2.net/anki/wiki/DeckProperties#Synchronization\">ヘルプ</a>"
 
-#: ui/about.py:17
-#, fuzzy
-msgid "<a href='http://ichi2.net/anki/'>Visit website</a>"
-msgstr "<a href=\"http://ichi2.net/anki/wiki/DeckProperties#Synchronization\">ヘルプ</a>"
+#: ui/main.py:459
+#, python-format
+msgid ""
+"<b>%s</b>... is a <a href=\"http://ichi2.net/anki/wiki/Leeches\">leech</a>\n"
+"and has been suspended."
+msgstr ""
 
-#: ui/main.py:454
-#, fuzzy, python-format
-msgid "<b>%s</b>... is a <a href=\"http://ichi2.net/anki/wiki/Leeches\">leech</a>."
-msgstr "<a href=\"http://ichi2.net/anki/wiki/DeckProperties#Synchronization\">ヘルプ</a>"
-
-#: forms/deckproperties.py:368
+#: forms/deckproperties.py:354
 msgid "<b>1: Again (Mature)</b>"
-msgstr "<b>もう一回（熟成）</b>"
+msgstr "<b>もう一回（復習期間が長い）</b>"
 
-#: forms/deckproperties.py:370
+#: forms/deckproperties.py:356
 msgid "<b>1: Again (Young)</b>"
-msgstr "<b>もう一回（新しい）</b>"
+msgstr "<b>もう一回（復習期間が短い）</b>"
 
-#: forms/deckproperties.py:369
+#: forms/deckproperties.py:355
 msgid "<b>1: Failure Multiplier</b>"
 msgstr "<b>1：失敗乗数</b>"
 
-#: forms/deckproperties.py:367
+#: forms/deckproperties.py:353
 msgid "<b>2: Initial Hard Interval</b>"
 msgstr "<b>2：初めての「難しい」期間</b>"
 
-#: forms/deckproperties.py:362
+#: forms/deckproperties.py:348
 msgid "<b>3: Initial Good Interval</b>"
 msgstr "<b>3：初めての「普通」期間</b>"
 
-#: forms/deckproperties.py:361
+#: forms/deckproperties.py:347
 msgid "<b>4: Initial Easy Interval</b>"
 msgstr "<b>4：初めての「簡単」期間</b>"
 
@@ -477,13 +508,13 @@ msgstr "<b>解答</b>"
 msgid "<b>Cards</b>:"
 msgstr "<b>カード</b>："
 
-#: ui/main.py:1143
+#: ui/main.py:1146
 msgid "<b>Deck</b>"
 msgstr "<b>単語帳</b>"
 
-#: ui/main.py:1145
+#: ui/main.py:1148
 msgid "<b>Due<br>Today</b>"
-msgstr "<b>今日<br>満期</b>"
+msgstr "<b>今日<br>期限切れ</b>"
 
 #: forms/exporting.py:55
 msgid "<b>Export format</b>:"
@@ -501,7 +532,7 @@ msgstr "<b>フォントサイズ</b>："
 msgid "<b>Font</b>:"
 msgstr "<b>フォント</b>："
 
-#: forms/deckproperties.py:338
+#: forms/deckproperties.py:324
 msgid "<b>High Priority</b>"
 msgstr "<b>高優先</b>"
 
@@ -509,11 +540,6 @@ msgstr "<b>高優先</b>"
 #, fuzzy
 msgid "<b>In</b>:"
 msgstr "<b>カード</b>："
-
-#: forms/deckproperties.py:380
-#, fuzzy
-msgid "<b>Leech failure threshold</b>"
-msgstr "<b>失敗されたカードを最優先する</b>"
 
 #: forms/exporting.py:56
 msgid "<b>Limit to tags</b>:"
@@ -524,17 +550,17 @@ msgstr "<b>このタグが付いている条件で</b>："
 msgid "<b>Line Size</b>:"
 msgstr "<b>モデル</b>："
 
-#: forms/deckproperties.py:339
+#: forms/deckproperties.py:325
 msgid "<b>Low Priority</b>"
 msgstr "<b>低優先</b>"
 
-#: forms/deckproperties.py:376
+#: forms/deckproperties.py:362
 msgid "<b>Maximum failed cards</b>"
 msgstr "<b>最大失敗されたカード数</b>"
 
 #: forms/modelproperties.py:298
 msgid "<b>Media URL</B>"
-msgstr ""
+msgstr "<b>メディアのURL</B>"
 
 #: forms/modelproperties.py:296
 msgid "<b>Minimum spacing</b>"
@@ -544,7 +570,8 @@ msgstr "<b>最低の間隔</b>"
 msgid "<b>Model</b>:"
 msgstr "<b>モデル</b>："
 
-#: forms/modelproperties.py:294 forms/modelproperties.py:308
+#: forms/modelproperties.py:294
+#: forms/modelproperties.py:308
 #: forms/modelproperties.py:321
 msgid "<b>Name</b>"
 msgstr "<b>名前</b>"
@@ -554,16 +581,16 @@ msgstr "<b>名前</b>"
 msgid "<b>New Model</b>:"
 msgstr "<b>モデル</b>："
 
-#: forms/main.py:1384
+#: forms/main.py:1385
 #, fuzzy
 msgid "<b>New cards per day:</b>"
 msgstr "<b>失敗されたカードを最優先する</b>"
 
-#: forms/deckproperties.py:377
+#: forms/deckproperties.py:363
 msgid "<b>New day starts at</b>"
 msgstr "<b>新しい日オフセット</b>"
 
-#: ui/main.py:1149
+#: ui/main.py:1152
 msgid "<b>New<br>Today</b>"
 msgstr "<b>今日<br>新しい</b>"
 
@@ -571,7 +598,8 @@ msgstr "<b>今日<br>新しい</b>"
 msgid "<b>Old Model</b>:"
 msgstr "<b>旧モデル</b>："
 
-#: forms/modelproperties.py:306 forms/modelproperties.py:319
+#: forms/modelproperties.py:306
+#: forms/modelproperties.py:319
 msgid "<b>Options</b>"
 msgstr "<b>オプション</b>"
 
@@ -583,15 +611,15 @@ msgstr "<b>質問</b>"
 msgid "<b>Replace With</b>:"
 msgstr "<b>置き換え文字列</b>："
 
-#: forms/main.py:1382
+#: forms/main.py:1383
 msgid "<b>Session limit (minutes):</b>"
-msgstr ""
+msgstr "<b>勉強時間の期限 (分）:</b>"
 
-#: forms/main.py:1386
+#: forms/main.py:1387
 msgid "<b>Session limit (questions):"
-msgstr ""
+msgstr "<b>勉強の質問期限 :"
 
-#: forms/deckproperties.py:378
+#: forms/deckproperties.py:364
 msgid "<b>Show failed cards early</b>"
 msgstr "<b>失敗されたカードを最優先する</b>"
 
@@ -599,12 +627,7 @@ msgstr "<b>失敗されたカードを最優先する</b>"
 msgid "<b>Spacing multipler</b>"
 msgstr "<b>間隔の乗数</b>"
 
-#: forms/deckproperties.py:379
-#, fuzzy
-msgid "<b>Suspend leeches</b>"
-msgstr "<b>保留された</b>"
-
-#: forms/importing.py:101
+#: forms/importing.py:97
 #, fuzzy
 msgid "<b>Tags to append</b>:"
 msgstr "<b>追加するタグ</b>："
@@ -613,7 +636,7 @@ msgstr "<b>追加するタグ</b>："
 msgid "<b>Tags</b>"
 msgstr "<b>タグ</b>"
 
-#: ui/getshared.py:114
+#: ui/getshared.py:148
 #, python-format
 msgid ""
 "<b>Title</b>: %(title)s<br>\n"
@@ -624,12 +647,19 @@ msgid ""
 "<b>Modified</b>: %(mod)s ago<br>\n"
 "<br>%(description)s"
 msgstr ""
+"<b>名前</b>: %(title)s<br>\n"
+"<b>タグ</b>: %(tags)s<br>\n"
+"<b>サイズ</b>: %(size)0.2fKB<br>\n"
+"<b>製作者</b>: %(author)s<br>\n"
+"<b>ダウンロード回数</b>: %(count)s<br>\n"
+"<b>前回更新</b>: %(mod)s日間前<br>\n"
+"<br>%(description)s"
 
-#: forms/deckproperties.py:337
+#: forms/deckproperties.py:323
 msgid "<b>Very High Priority</b>"
 msgstr "<b>最優先</b>"
 
-#: ui/main.py:1241
+#: ui/main.py:1244
 msgid ""
 "<br>\n"
 "<font size=+1>\n"
@@ -638,23 +668,28 @@ msgid ""
 "</font>\n"
 "<br>\n"
 msgstr ""
+"<br>\n"
+"<font size=+1>\n"
+"Ankiへようこそ! すぐに始めるには、<b>単語帳をダウンロード</b>をクリックして下さい。\n"
+"後でこの画面に戻るには、ファイルメニューの「閉じる」をクリックして下さい。\n"
+"</font>\n"
+"</br>\n"
 
 #: ui/sync.py:155
 msgid "<br><br>Checking deck subscriptions..."
-msgstr ""
+msgstr "<br><br>単語帳の購読を確認中…"
 
 #: ui/graphs.py:206
 msgid "<h1>Added</h1>"
 msgstr "<h1>入力</h1>"
 
+#: forms/deckproperties.py:344
+msgid "<h1>Advanced Scheduling</h1>"
+msgstr "<h1>上級スケジュール設定</h1>"
+
 #: forms/preferences.py:360
 msgid "<h1>Advanced settings</h1>"
 msgstr "<h1>上級設定</h1>"
-
-#: forms/deckproperties.py:358
-#, fuzzy
-msgid "<h1>Advanced</h1>"
-msgstr "<h1>入力</h1>"
 
 #: ui/update.py:70
 #, python-format
@@ -682,7 +717,7 @@ msgstr "<h1>バックアップ</h1>単語帳を開く時に以前のバックア
 msgid "<h1>Card Templates</h1>"
 msgstr "<h1>カードテンプレート</h1>"
 
-#: ui/main.py:1742
+#: ui/main.py:1745
 msgid ""
 "<h1>Cramming</h1>\n"
 "You are currently cramming. Any edits you make to this deck\n"
@@ -691,23 +726,23 @@ msgstr "<h1>詰め込み勉強中</h1>現在は詰め込み中です。編集さ
 
 #: ui/graphs.py:217
 msgid "<h1>Cumulative Due</h1>"
-msgstr "<h1>累加的な満期</h1>"
+msgstr "<h1>累加的な期限切れ</h1>"
 
-#: ui/main.py:1642
+#: ui/main.py:1645
 msgid "<h1>Current card</h1>"
 msgstr "<h1>現在のカード</h1>"
 
-#: forms/main.py:1393
+#: forms/main.py:1394
 msgid "<h1>Decks</h1>"
 msgstr "<h1>単語帳一覧</h1>"
 
 #: ui/graphs.py:191
 msgid "<h1>Due</h1>"
-msgstr "<h1>満期</h1>"
+msgstr "<h1>期限切れ</h1>"
 
 #: ui/graphs.py:227
 msgid "<h1>Eases</h1>"
-msgstr "<h1>優しさ</h1>"
+msgstr "<h1>易しさ</h1>"
 
 #: ui/status.py:106
 msgid "<h1>Estimated time</h1>This is how long it will take to complete the current mode at your current pace."
@@ -733,19 +768,19 @@ msgstr "<h1>期間</h1>"
 msgid "<h1>Language</h1>"
 msgstr "<h1>言語</h1>"
 
-#: ui/main.py:1645
+#: ui/main.py:1648
 msgid "<h1>Last card</h1>"
 msgstr "<h1>先のカード</h1>"
 
-#: ui/main.py:1943
+#: ui/main.py:1946
 msgid "<h1>Learning More</h1>Click the clock in the toolbar to finish."
-msgstr ""
+msgstr "<h1>もっと学ぶには</h1>ツールバーにある時計をクリックして下さい。"
 
-#: forms/deckproperties.py:340
+#: forms/deckproperties.py:326
 msgid "<h1>Models</h1>"
 msgstr "<h1>モデル</h1>"
 
-#: ui/main.py:877
+#: ui/main.py:880
 msgid "<h1>Online Account</h1>To use your free <a href=\"http://anki.ichi2.net/\">online account</a>,<br>please enter your details below.<br><br>You can change your details later with<br>Settings->Preferences->Sync<br>"
 msgstr ""
 
@@ -754,7 +789,7 @@ msgstr ""
 msgid "<h1>Open Online Deck</h1>"
 msgstr "<h1>オンライン単語帳を開く</h1>"
 
-#: forms/deckproperties.py:336
+#: forms/deckproperties.py:322
 msgid "<h1>Priorities</h1>"
 msgstr "<h1>優先</h1>"
 
@@ -770,7 +805,7 @@ msgstr "<h1>繰り返し数</h1>"
 msgid "<h1>Review Time</h1>"
 msgstr "<h1>勉強時間</h1>"
 
-#: ui/main.py:1949
+#: ui/main.py:1952
 msgid "<h1>Reviewing Early</h1>Click the clock in the toolbar to finish."
 msgstr "<h1>予習しています</h1>辞めたい時にツールバーにある時計をクリックしてください。"
 
@@ -783,11 +818,11 @@ msgstr "<h1>勉強</h1>"
 msgid "<h1>Select Target Field</h1>"
 msgstr "<h1>現在のカード</h1>"
 
-#: ui/main.py:1418
+#: ui/main.py:1421
 msgid "<h1>Study Options</h1>"
 msgstr "<h1>勉強オプション</h1>"
 
-#: forms/deckproperties.py:346
+#: forms/deckproperties.py:332
 msgid "<h1>Synchronisation</h1>"
 msgstr "<h1>同期</h1>"
 
@@ -800,7 +835,7 @@ msgstr "<h1>同期</h1><a href=\"http://anki.ichi2.net/\">無料で登録する<
 msgid "<h1>Synchronize</h1>"
 msgstr "<h1>同期</h1>"
 
-#: ui/main.py:977
+#: ui/main.py:980
 msgid ""
 "<h1>Unsaved Deck</h1>\n"
 "Careful. You're editing an unsaved Deck.<br>\n"
@@ -820,21 +855,17 @@ msgstr ""
 "<h1>変更された内容</h1>保存されてない変更内容があります。\n"
 "閉じる前に保存しますか。"
 
-#: ui/main.py:1420
+#: ui/main.py:1423
 msgid "<h1>Well done!</h1>"
-msgstr "<h1>よく出来まして！</h1>"
+msgstr "<h1>よく出来ました！</h1>"
 
-#: ui/importing.py:254
+#: ui/importing.py:206
 msgid "<ignored>"
 msgstr "<無視されています>"
 
 #: ui/help.py:66
 msgid "<p><a href=hide:>Hide this</a>"
-msgstr "<p><a href=hide:>消す</a>"
-
-#: ui/about.py:33
-msgid "A big thanks to all the people who have provided suggestions, bug reports and donations."
-msgstr ""
+msgstr "<p><a href=hide:>閉じる</a>"
 
 #: forms/about.py:41
 msgid "About Anki"
@@ -844,11 +875,12 @@ msgstr "Ankiについて"
 msgid "Active Tags"
 msgstr "活性タグ"
 
-#: forms/main.py:1412
+#: forms/main.py:1413
 msgid "Ad&vanced"
 msgstr "上級機能(&V)"
 
-#: ui/addcards.py:65 ui/addcards.py:128
+#: ui/addcards.py:65
+#: ui/addcards.py:128
 msgid "Add"
 msgstr "追加する"
 
@@ -867,17 +899,17 @@ msgstr "ファクトを選ぶ"
 #: ui/addcards.py:35
 #, python-format
 msgid "Add Items - %s"
-msgstr "項目を追加 - %s"
+msgstr "ファクトを追加 - %s"
 
 #: ui/view.py:290
 msgid "Add Material"
-msgstr "項目を追加する"
+msgstr "ファクトを追加する"
 
 #: forms/addmodel.py:43
 msgid "Add Model"
 msgstr "モデルを追加"
 
-#: ui/cardlist.py:787
+#: ui/cardlist.py:774
 msgid "Add Tags"
 msgstr "タグを追加"
 
@@ -901,7 +933,7 @@ msgstr "音声・ビデオを追加（F4）"
 msgid "Add hidden char to text (fixes Thai on OSX)"
 msgstr "テキストに透明な時を付ける（OSXでタイ語を直す）"
 
-#: forms/main.py:1432
+#: forms/main.py:1433
 msgid "Add new items to Anki by typing them in"
 msgstr "入力してファクトを追加する"
 
@@ -919,15 +951,16 @@ msgstr "追加された"
 msgid "Added %(num)d card(s) for <a href=\"%(id)d\">%(str)s</a>."
 msgstr "「<a href=\"%(id)d\">%(str)s</a>」のファクトで%(num)d枚のカードを追加しました。"
 
-#: forms/deckproperties.py:381 forms/preferences.py:371
+#: forms/deckproperties.py:365
+#: forms/preferences.py:371
 msgid "Advanced"
 msgstr "上級設定"
 
-#: forms/main.py:1400
+#: forms/main.py:1401
 msgid "Again"
 msgstr "もう一回"
 
-#: ui/cardlist.py:1006
+#: ui/cardlist.py:993
 msgid "All Fields"
 msgstr "全フィールド"
 
@@ -939,16 +972,16 @@ msgstr "全ての勉強"
 msgid "Allow the answer to be blank"
 msgstr "解答を入力しなくていい"
 
-#: ui/main.py:1815
+#: ui/main.py:1818
 msgid "Already cramming. Please close this deck first."
 msgstr "既に詰め込み勉強中です。先にこの単語帳を閉じてください。"
 
-#: ui/main.py:1191
+#: ui/main.py:1194
 #, python-format
 msgid "Alt+%d"
 msgstr "Alt+%d"
 
-#: ui/main.py:2707
+#: ui/main.py:2709
 msgid "Alt+m"
 msgstr "Alt+M"
 
@@ -965,20 +998,22 @@ msgstr "Ankiを起動する時に最後の単語帳を自動的に開く"
 msgid "An error occured while opening %s"
 msgstr "%sを開けませんでした"
 
-#: ui/main.py:202
+#: ui/main.py:198
 msgid ""
 "An error occurred in a plugin. Please contact the plugin author.<br>\n"
 "Please do not file a bug report with Anki.<br>"
 msgstr ""
+"プラグインにエラーが発生しました。プラグインの製作者までお知らせください。<br>\n"
+"<br>"
 
-#: ui/main.py:711
+#: ui/main.py:714
 msgid ""
 "An error occurred while trying to build the queue.\n"
 "Would you like to try check the deck for errors?\n"
 "This may take some time."
 msgstr ""
 
-#: ui/main.py:193
+#: ui/main.py:189
 msgid ""
 "An error occurred. Please:<p>\n"
 "<ol>\n"
@@ -989,16 +1024,14 @@ msgid ""
 "into a bug report:<br>\n"
 msgstr ""
 
-#: ui/deckproperties.py:188 ui/main.py:2647 forms/main.py:1378
-#: forms/sort.py:45 forms/syncdeck.py:42
+#: ui/deckproperties.py:185
+#: ui/main.py:2649
+#: forms/main.py:1378
+#: forms/syncdeck.py:42
 msgid "Anki"
 msgstr "Anki"
 
-#: ui/about.py:14
-msgid "Anki is a friendly, intelligent spaced learning system. It's free and open source."
-msgstr ""
-
-#: ui/main.py:1288
+#: ui/main.py:1291
 #, python-format
 msgid ""
 "Anki was unable to save your configuration file:\n"
@@ -1007,7 +1040,8 @@ msgstr ""
 "設定ファイルを保存できませんでした：\n"
 "%s"
 
-#: ui/cardlist.py:49 ui/cardlist.py:433
+#: ui/cardlist.py:48
+#: ui/cardlist.py:423
 msgid "Answer"
 msgstr "解答"
 
@@ -1027,7 +1061,7 @@ msgstr "解答フォント"
 msgid "Answer size"
 msgstr "解答サイズ"
 
-#: forms/main.py:1460
+#: forms/main.py:1461
 msgid "Apply the 'marked' tag to this fact, so you find it later in the browser"
 msgstr "カードブラウザで簡単に見つけれるように、このファクトにスターを付ける"
 
@@ -1035,16 +1069,8 @@ msgstr "カードブラウザで簡単に見つけれるように、このファ
 msgid "Applying reply..."
 msgstr ""
 
-#: forms/importing.py:103
-msgid "Auto-detect file format"
-msgstr ""
-
-#: ui/importing.py:159
-#, python-format
-msgid "Auto-detected &delimiter: %s"
-msgstr ""
-
-#: ui/status.py:234 ui/status.py:239
+#: ui/status.py:234
+#: ui/status.py:239
 msgid "Average time per answer: "
 msgstr "一枚当りかかった時間の平均："
 
@@ -1075,60 +1101,54 @@ msgstr ""
 "\n"
 "%s"
 
-#: forms/main.py:1434
+#: forms/main.py:1435
 msgid "Brows&e Items..."
 msgstr "カードブラウザを表示(&E)…"
 
 #: forms/cardlist.py:260
 msgid "Browse Items"
-msgstr "項目を閲覧する"
+msgstr "カードを閲覧する"
 
-#: forms/main.py:1435
+#: forms/main.py:1436
 msgid "Browse and edit all items"
-msgstr "全項目を閲覧して編集する"
+msgstr "全カードを閲覧して編集する"
 
-#: ui/cardlist.py:528
+#: ui/cardlist.py:515
 #, python-format
 msgid "Browser (%(cur)d of %(tot)d card shown; %(sel)s)"
 msgid_plural "Browser (%(cur)d of %(tot)d cards shown; %(sel)s)"
-msgstr[0] "カードブラウザ（%(tot)d枚のうちに%(cur)d枚のカードを表示しています；%(sel)s）"
+msgstr[0] "カードブラウザ（%(tot)d枚の中で%(cur)d枚のカードを表示しています；%(sel)s）"
 
 #: forms/editfont.py:59
 msgid "Browser Font"
 msgstr "カードブラウザのフォント"
 
-#: ui/cardlist.py:496
+#: ui/cardlist.py:483
 msgid "Building Index..."
 msgstr "索引を作成中’…"
 
-#: ui/main.py:1712
+#: ui/main.py:1715
 msgid "Bury"
 msgstr "延期する"
 
-#: ui/importing.py:124
-msgid ""
-"By default, Anki will detect the character between fields, such as\n"
-"a tab, comma, and so on. If Anki is detecting the character incorrectly,\n"
-"you can enter it here. Use \\t to represent tab."
-msgstr ""
-
-#: forms/main.py:1479
+#: forms/main.py:1480
 msgid "C&ram..."
 msgstr "積み込み勉強(&R)…"
 
-#: forms/main.py:1494
+#: forms/main.py:1495
 msgid "Cache LaTeX"
-msgstr ""
+msgstr "LaTeXをキャッシュ"
 
-#: ui/cardlist.py:904
+#: ui/cardlist.py:891
 msgid "Can only change one model at a time."
-msgstr ""
+msgstr "一つ以上のモデルは同時に変更出来ません。"
 
-#: ui/cardlist.py:860 ui/cardlist.py:998
+#: ui/cardlist.py:847
+#: ui/cardlist.py:985
 msgid "Can only operate on one model at a time."
-msgstr ""
+msgstr "一つ以上のモデルは同時に操作出来ません。"
 
-#: ui/main.py:2662
+#: ui/main.py:2664
 msgid "Cancel"
 msgstr "キャンセル"
 
@@ -1163,26 +1183,26 @@ msgstr "カード"
 
 #: ui/tray.py:93
 msgid "Cards are waiting"
-msgstr ""
+msgstr "まだ解答していないカードがあります"
 
 #: forms/activetags.py:42
 msgid "Cards with any of the selected tags below will not be shown."
 msgstr ""
 
-#: ui/main.py:1456
+#: ui/main.py:1459
 #, fuzzy
 msgid "Cards/day:"
 msgstr "カード:"
 
-#: ui/main.py:1455
+#: ui/main.py:1458
 msgid "Cards/session:"
 msgstr "一セッション当りのカードの枚数："
 
-#: ui/importing.py:256
+#: ui/importing.py:208
 msgid "Change"
 msgstr "変更"
 
-#: ui/cardlist.py:1211
+#: ui/cardlist.py:1198
 #, fuzzy, python-format
 msgid "Change %s to:"
 msgstr "変更"
@@ -1191,11 +1211,12 @@ msgstr "変更"
 msgid "Change &Model..."
 msgstr "モデルを変える(&M)…"
 
-#: ui/cardlist.py:911 forms/changemodel.py:74
+#: ui/cardlist.py:898
+#: forms/changemodel.py:74
 msgid "Change Model"
 msgstr "モデルを変える…"
 
-#: forms/main.py:1477
+#: forms/main.py:1478
 msgid "Check Media Database..."
 msgstr "メディアデータベースを検査…"
 
@@ -1203,22 +1224,22 @@ msgstr "メディアデータベースを検査…"
 msgid "Check complete."
 msgstr "検査を完了しました。"
 
-#: ui/main.py:1217
+#: ui/main.py:1220
 msgid "Check due counts again (F5)"
-msgstr ""
+msgstr "期限切れカードを数を再計算(F5)"
 
-#: forms/main.py:1474
+#: forms/main.py:1475
 msgid "Check the database for errors"
 msgstr "データベースはエラーがないかを検査する"
 
-#: forms/main.py:1478
+#: forms/main.py:1479
 msgid "Check the files in the media directory"
 msgstr "メディアフォルダにあるファイルを検査"
 
-#: ui/main.py:1063
+#: ui/main.py:1066
 #, python-format
 msgid "Checking deck %(x)d of %(y)d..."
-msgstr "%(y)d個のうちに%(x)d番目の単語帳を検査しています…"
+msgstr "%(y)d個の中で%(x)d番目の単語帳を検査しています…"
 
 #: ui/preferences.py:31
 msgid "Chinese - Simplified"
@@ -1236,7 +1257,7 @@ msgstr "色を選ぶ（F7そしてF5）"
 msgid "Choose file to export to"
 msgstr "どのファイルに対するエクスポートするか、選択してください。"
 
-#: forms/main.py:1486
+#: forms/main.py:1487
 msgid "Choose the categories to show during review"
 msgstr ""
 
@@ -1252,7 +1273,8 @@ msgstr "Ankiを隠す"
 msgid "Click to show Anki"
 msgstr "Ankiを表示"
 
-#: ui/addcards.py:76 forms/displayproperties.py:376
+#: ui/addcards.py:76
+#: forms/displayproperties.py:376
 msgid "Close"
 msgstr "閉じる"
 
@@ -1262,7 +1284,7 @@ msgstr ""
 "入力したデータはなくなります。\n"
 "よろしいですか。"
 
-#: forms/main.py:1423
+#: forms/main.py:1424
 msgid "Close this deck and return to the deck browser"
 msgstr "この単語帳を閉じて単語帳一覧に戻る"
 
@@ -1275,12 +1297,12 @@ msgstr "Cloze (F9)"
 msgid "Compare with field '%s'"
 msgstr "フィールド「%s」と比べる"
 
-#: forms/main.py:1438
+#: forms/main.py:1439
 #, fuzzy
 msgid "Configure interface language and options"
 msgstr "勉強オプションを設定する"
 
-#: forms/main.py:1499
+#: forms/main.py:1500
 msgid "Configure review options"
 msgstr "勉強オプションを設定する"
 
@@ -1288,11 +1310,11 @@ msgstr "勉強オプションを設定する"
 msgid "Connecting..."
 msgstr "接続中…"
 
-#: ui/main.py:1520
+#: ui/main.py:1523
 msgid "Continue &Reviewing"
 msgstr "勉強を続ける"
 
-#: forms/main.py:1380
+#: forms/main.py:1381
 msgid "Continue Reviewing"
 msgstr "勉強を続ける"
 
@@ -1305,7 +1327,8 @@ msgstr "%sをコピーして追加"
 msgid "Correct first time: "
 msgstr "初めて当たった："
 
-#: ui/status.py:232 ui/status.py:237
+#: ui/status.py:232
+#: ui/status.py:237
 msgid "Correct over a month: "
 msgstr "一ヶ月以上当たった："
 
@@ -1317,19 +1340,19 @@ msgstr "今日当たった："
 msgid "Correct under a month: "
 msgstr "一ヶ月以下当たった："
 
-#: ui/main.py:191
+#: ui/main.py:187
 msgid "Couldn't play sound. Please install mplayer."
 msgstr "音声を再生出来ませんでした。mplayerをインストールしてください。"
 
-#: ui/main.py:1836
+#: ui/main.py:1839
 msgid "Cram"
 msgstr "詰め込み勉強"
 
-#: ui/cardlist.py:891
+#: ui/cardlist.py:878
 msgid "Cram selected cards in new deck?"
 msgstr "選択されたカードを新規単語帳で詰め込み勉強しますか。"
 
-#: forms/main.py:1395
+#: forms/main.py:1396
 msgid "Create"
 msgstr "製作"
 
@@ -1338,24 +1361,26 @@ msgstr "製作"
 msgid "Create '%s' on server"
 msgstr "%sという単語帳をサーバーで作成"
 
-#: ui/cardlist.py:234 ui/cardlist.py:434
+#: ui/cardlist.py:229
+#: ui/cardlist.py:424
 msgid "Created"
 msgstr "カードの登録日"
 
-#: ui/main.py:1188
+#: ui/main.py:1191
 #, python-format
 msgid "Ctrl+Alt+%d"
 msgstr "Ctrl+Alt+%d"
 
-#: forms/main.py:1433
+#: forms/main.py:1434
 msgid "Ctrl+D"
 msgstr "Ctrl+D"
 
-#: forms/cardlist.py:267 forms/main.py:1493
+#: forms/cardlist.py:267
+#: forms/main.py:1494
 msgid "Ctrl+Del"
 msgstr "Ctrl+Del"
 
-#: forms/main.py:1489
+#: forms/main.py:1490
 msgid "Ctrl+E"
 msgstr "Ctrl+E"
 
@@ -1367,7 +1392,8 @@ msgstr "Ctrl+End"
 msgid "Ctrl+Enter"
 msgstr "Ctrl+Enter"
 
-#: forms/cardlist.py:277 forms/main.py:1436
+#: forms/cardlist.py:277
+#: forms/main.py:1437
 msgid "Ctrl+F"
 msgstr "Ctrl+F"
 
@@ -1379,27 +1405,29 @@ msgstr "Ctrl+F9"
 msgid "Ctrl+Home"
 msgstr "Ctrl+Home"
 
-#: forms/main.py:1461
+#: forms/main.py:1462
 msgid "Ctrl+M"
 msgstr "Ctrl+M"
 
-#: forms/cardlist.py:281 forms/main.py:1419
+#: forms/cardlist.py:281
+#: forms/main.py:1420
 msgid "Ctrl+N"
 msgstr "Ctrl+N"
 
-#: forms/main.py:1421
+#: forms/main.py:1422
 msgid "Ctrl+O"
 msgstr "Ctrl+O"
 
-#: forms/cardlist.py:283 forms/main.py:1439
+#: forms/cardlist.py:283
+#: forms/main.py:1440
 msgid "Ctrl+P"
 msgstr "Ctrl+P"
 
-#: forms/main.py:1417
+#: forms/main.py:1418
 msgid "Ctrl+Q"
 msgstr "Ctrl+Q"
 
-#: forms/main.py:1514
+#: forms/main.py:1515
 msgid "Ctrl+R"
 msgstr "Ctrl+R"
 
@@ -1407,11 +1435,11 @@ msgstr "Ctrl+R"
 msgid "Ctrl+Return"
 msgstr "Ctrl+Return"
 
-#: forms/main.py:1427
+#: forms/main.py:1428
 msgid "Ctrl+S"
 msgstr "Ctrl+S"
 
-#: forms/main.py:1511
+#: forms/main.py:1512
 msgid "Ctrl+Shift+B"
 msgstr "Ctrl+Shift+B"
 
@@ -1419,7 +1447,8 @@ msgstr "Ctrl+Shift+B"
 msgid "Ctrl+Shift+F"
 msgstr "Ctrl+Shift+F"
 
-#: forms/cardlist.py:301 forms/main.py:1464
+#: forms/cardlist.py:301
+#: forms/main.py:1465
 msgid "Ctrl+Shift+S"
 msgstr "Ctrl+Shift+S"
 
@@ -1427,15 +1456,15 @@ msgstr "Ctrl+Shift+S"
 msgid "Ctrl+T"
 msgstr "Ctrl+T"
 
-#: forms/main.py:1424
+#: forms/main.py:1425
 msgid "Ctrl+W"
 msgstr "Ctrl+W"
 
-#: forms/main.py:1430
+#: forms/main.py:1431
 msgid "Ctrl+Y"
 msgstr "Ctrl+Y"
 
-#: forms/main.py:1469
+#: forms/main.py:1470
 msgid "Ctrl+Z"
 msgstr "Ctrl+Z"
 
@@ -1465,7 +1494,7 @@ msgstr "Ctrl+U"
 
 #: ui/graphs.py:149
 msgid "Cumulative"
-msgstr ""
+msgstr "累積"
 
 #: forms/cardlist.py:261
 msgid "Current Card"
@@ -1475,11 +1504,11 @@ msgstr "現在のカード"
 msgid "Customize Models"
 msgstr "モデルを編集する"
 
-#: forms/main.py:1458
+#: forms/main.py:1459
 msgid "Customize fonts, colours and alignment"
 msgstr "フォント、フォントの色、テキストの揃えなどを設定する"
 
-#: forms/main.py:1450
+#: forms/main.py:1451
 msgid "Customize syncing, scheduling, priorities and models"
 msgstr "同期、スケジュール、優先設定、モデルなどを設定する"
 
@@ -1487,7 +1516,7 @@ msgstr "同期、スケジュール、優先設定、モデルなどを設定す
 msgid "Czech"
 msgstr "Česky"
 
-#: ui/main.py:2639
+#: ui/main.py:2641
 #, python-format
 msgid ""
 "Database optimized.\n"
@@ -1500,36 +1529,40 @@ msgstr ""
 msgid "Deck Graphs"
 msgstr "単語帳のグラフ"
 
-#: ui/deckproperties.py:211 forms/deckproperties.py:334
+#: ui/deckproperties.py:208
+#: forms/deckproperties.py:320
 msgid "Deck Properties"
 msgstr "単語帳プロパティ"
 
-#: ui/main.py:935 ui/main.py:1001
+#: ui/main.py:938
+#: ui/main.py:1004
 msgid "Deck files (*.anki)"
-msgstr "Ankiの単語帳 (*.anki)"
+msgstr "Anki式単語帳 (*.anki)"
 
-#: ui/main.py:679
+#: ui/main.py:682
 msgid "Deck is already open."
 msgstr "単語帳は既に開いています。"
 
-#: ui/main.py:1210 ui/main.py:1702 forms/cardlist.py:266
+#: ui/main.py:1213
+#: ui/main.py:1705
+#: forms/cardlist.py:266
 msgid "Delete"
 msgstr "削除"
 
-#: ui/main.py:1269
+#: ui/main.py:1272
 #, python-format
 msgid "Delete %s?"
 msgstr "%sをさくじょしますか。"
 
-#: ui/cardlist.py:773
+#: ui/cardlist.py:760
 msgid "Delete Cards"
 msgstr "カードを削除"
 
-#: ui/main.py:2660
+#: ui/main.py:2662
 msgid "Delete Refs"
 msgstr "カードタグを削除"
 
-#: ui/cardlist.py:798
+#: ui/cardlist.py:785
 msgid "Delete Tags"
 msgstr "タグを削除"
 
@@ -1537,7 +1570,7 @@ msgstr "タグを削除"
 msgid "Delete original media on add"
 msgstr "追加する時に元のメディアを削除する"
 
-#: forms/main.py:1492
+#: forms/main.py:1493
 msgid "Delete the currently displayed card"
 msgstr "現在のカードを削除する"
 
@@ -1546,15 +1579,11 @@ msgstr "現在のカードを削除する"
 msgid "Determining differences..."
 msgstr "格差を究明中…"
 
-#: forms/infodialog.py:36
-msgid "Dialog"
-msgstr ""
-
 #: ui/modelproperties.py:326
 msgid "Disa&ble"
 msgstr "無効にする(&B)"
 
-#: ui/importing.py:31
+#: ui/importing.py:30
 msgid "Discard field"
 msgstr ""
 
@@ -1562,11 +1591,11 @@ msgstr ""
 msgid "Display"
 msgstr "表示"
 
-#: forms/main.py:1480
+#: forms/main.py:1481
 msgid "Do an extra review of specified cards before a test"
 msgstr "テストの前に余分の復習する"
 
-#: forms/main.py:1442
+#: forms/main.py:1443
 msgid "Documentation"
 msgstr "ドキュメンテーション"
 
@@ -1574,41 +1603,41 @@ msgstr "ドキュメンテーション"
 msgid "Don't ask me to type in the answer"
 msgstr "解答を入力しない"
 
-#: forms/main.py:1394
+#: forms/main.py:1395
 msgid "Download"
 msgstr "ダウンロード"
 
-#: forms/main.py:1515
+#: forms/main.py:1516
 #, fuzzy
 msgid "Download Missing Media"
 msgstr "ダウンロード中…"
 
-#: ui/getshared.py:36
+#: ui/getshared.py:35
 msgid "Download Shared Deck"
 msgstr "公開された単語帳をダウンロードする"
 
-#: ui/getshared.py:38
+#: ui/getshared.py:37
 msgid "Download Shared Plugin"
 msgstr "公開されたプラグインをダウンロード"
 
-#: forms/main.py:1506
+#: forms/main.py:1507
 msgid "Download a deck that people have shared publicly"
 msgstr "公開された単語帳をダウンロードする"
 
-#: forms/main.py:1504
+#: forms/main.py:1505
 msgid "Download a deck that you synced from another computer"
 msgstr "別のパソコンで同期された単語帳をダウンロードする"
 
-#: forms/main.py:1508
+#: forms/main.py:1509
 msgid "Download a plugin to add new features or change Anki's behaviour"
 msgstr "プラグインをダウンロードして昨日を付けるかAnkiの作用を変更する"
 
-#: ui/getshared.py:172
+#: ui/getshared.py:203
 #, python-format
 msgid "Downloaded %dKB"
 msgstr "%dKBをダウンロードしました"
 
-#: ui/main.py:2159
+#: ui/main.py:2162
 #, python-format
 msgid "Downloaded %dKB from server..."
 msgstr "%dKBをサーバーからダウンロードしました…"
@@ -1617,17 +1646,21 @@ msgstr "%dKBをサーバーからダウンロードしました…"
 msgid "Downloading..."
 msgstr "ダウンロード中…"
 
-#: ui/getshared.py:142 ui/getshared.py:146
+#: ui/getshared.py:176
+#: ui/getshared.py:180
 #, fuzzy
 msgid "Downloads"
 msgstr "ダウンロード…"
 
-#: ui/cardlist.py:50 ui/cardlist.py:246 ui/cardlist.py:391 ui/cardlist.py:436
+#: ui/cardlist.py:49
+#: ui/cardlist.py:239
+#: ui/cardlist.py:381
+#: ui/cardlist.py:426
 #: ui/graphs.py:148
 msgid "Due"
-msgstr "満期"
+msgstr "期限切れ"
 
-#: forms/main.py:1416
+#: forms/main.py:1417
 msgid "E&xit"
 msgstr "終了(&X)"
 
@@ -1636,7 +1669,8 @@ msgstr "終了(&X)"
 msgid "ETA: <b>%(timeLeft)s</b>"
 msgstr "完了予定時刻：後<b>%(timeLeft)s</b>"
 
-#: ui/cardlist.py:242 ui/cardlist.py:439
+#: ui/cardlist.py:237
+#: ui/cardlist.py:429
 msgid "Ease"
 msgstr "易しさ"
 
@@ -1644,7 +1678,7 @@ msgstr "易しさ"
 msgid "Eases"
 msgstr "易しさ"
 
-#: forms/main.py:1406
+#: forms/main.py:1407
 msgid "Easy"
 msgstr "簡単"
 
@@ -1652,19 +1686,19 @@ msgstr "簡単"
 msgid "Edit"
 msgstr "編集"
 
-#: forms/main.py:1487
+#: forms/main.py:1488
 msgid "Edit &Current..."
 msgstr "現在のカードを編集(&C)…"
 
-#: forms/main.py:1488
+#: forms/main.py:1489
 msgid "Edit the currently displayed item"
-msgstr "現在の項目を編集"
+msgstr "現在のカードを編集"
 
 #: ui/modelproperties.py:328
 msgid "Ena&ble"
 msgstr "有効にする(&B)"
 
-#: ui/main.py:2000
+#: ui/main.py:2003
 msgid "Enable syncing, choose a name, then sync again."
 msgstr ""
 
@@ -1672,11 +1706,11 @@ msgstr ""
 msgid "English"
 msgstr ""
 
-#: ui/cardlist.py:785
+#: ui/cardlist.py:772
 msgid "Enter tags to add:"
 msgstr "タグを追加する："
 
-#: ui/cardlist.py:796
+#: ui/cardlist.py:783
 msgid "Enter tags to delete:"
 msgstr "タグを削除する："
 
@@ -1684,7 +1718,7 @@ msgstr "タグを削除する："
 msgid "Estonian"
 msgstr "Eesti"
 
-#: forms/main.py:1455
+#: forms/main.py:1456
 msgid "Expor&t..."
 msgstr "エクスポート(&T)…"
 
@@ -1704,7 +1738,8 @@ msgstr "ファクト(&A)"
 msgid "F&irst Card"
 msgstr "最初のカード(&I)"
 
-#: forms/cardlist.py:290 forms/main.py:1443
+#: forms/cardlist.py:290
+#: forms/main.py:1444
 msgid "F1"
 msgstr "F1"
 
@@ -1720,7 +1755,9 @@ msgstr "F3"
 msgid "F4"
 msgstr "F4"
 
-#: ui/facteditor.py:252 ui/main.py:1218 forms/main.py:1467
+#: ui/facteditor.py:252
+#: ui/main.py:1221
+#: forms/main.py:1468
 msgid "F5"
 msgstr "F5"
 
@@ -1744,16 +1781,16 @@ msgstr "F7, F8"
 msgid "F9"
 msgstr "F9"
 
-#: ui/cardlist.py:440
+#: ui/cardlist.py:430
 msgid "Fact Created"
 msgstr "ファクトの登録日"
 
-#: ui/getshared.py:142
+#: ui/getshared.py:176
 #, fuzzy
 msgid "Facts"
 msgstr "ファクト"
 
-#: ui/main.py:2146
+#: ui/main.py:2149
 msgid "Failed to upload media. Please run 'check media db'."
 msgstr "メディアのアップロードが失敗しました。「メディアデータベースを検査…」をしてください。"
 
@@ -1761,7 +1798,7 @@ msgstr "メディアのアップロードが失敗しました。「メディア
 msgid "Fetching summary from server..."
 msgstr ""
 
-#: forms/main.py:1392
+#: forms/main.py:1393
 #, fuzzy
 msgid "Fi&nish"
 msgstr "Svenska"
@@ -1776,21 +1813,23 @@ msgstr "フィールド%(num)d：「%(name)s」"
 msgid "Field %(num)d: %(name)s [%(cards)s non-empty]"
 msgstr "フィールド%(num)d：「%(name)s」（%(cards)sは空白ではない）"
 
-#: ui/modelproperties.py:134 ui/modelproperties.py:152
+#: ui/modelproperties.py:134
+#: ui/modelproperties.py:152
 #, python-format
 msgid "Field %d"
 msgstr "フィールド %d"
 
-#: ui/importing.py:247
+#: ui/importing.py:199
 #, python-format
 msgid "Field <b>%d</b> of file is:"
 msgstr "ファイルの<b>%d</b>番のフィールドは："
 
-#: forms/importing.py:104
+#: forms/importing.py:99
 msgid "Field mapping"
 msgstr ""
 
-#: forms/changemodel.py:79 forms/displayproperties.py:373
+#: forms/changemodel.py:79
+#: forms/displayproperties.py:373
 msgid "Fields"
 msgstr "フィールド"
 
@@ -1802,7 +1841,8 @@ msgstr "フィルタ(&T)"
 msgid "Find and Re&place..."
 msgstr "置き換えて検索(&P)…"
 
-#: ui/cardlist.py:1011 forms/findreplace.py:60
+#: ui/cardlist.py:998
+#: forms/findreplace.py:60
 msgid "Find and Replace"
 msgstr "置き換えて検索"
 
@@ -1822,16 +1862,16 @@ msgstr "フォント…"
 msgid "Fonts & Colours"
 msgstr "フォントパネル"
 
-#: ui/main.py:1209
+#: ui/main.py:1212
 msgid "Forget"
 msgstr "忘れる"
 
-#: ui/main.py:1262
+#: ui/main.py:1265
 #, python-format
 msgid "Forget %s?"
 msgstr "%sを忘れる？"
 
-#: ui/main.py:1212
+#: ui/main.py:1215
 msgid "Forget removes the deck from the list without deleting."
 msgstr "「忘れる」は単語帳を削除せずに一覧から取り除く。"
 
@@ -1839,7 +1879,7 @@ msgstr "「忘れる」は単語帳を削除せずに一覧から取り除く。
 msgid "French"
 msgstr "Français"
 
-#: forms/main.py:1512
+#: forms/main.py:1513
 msgid "Full Database Check..."
 msgstr "データベースを詳しく検査する…"
 
@@ -1847,12 +1887,13 @@ msgstr "データベースを詳しく検査する…"
 msgid "General && Fields"
 msgstr "一般とフィールド設定"
 
-#: ui/cardlist.py:870 forms/addcardmodels.py:34
+#: ui/cardlist.py:857
+#: forms/addcardmodels.py:34
 #, fuzzy
 msgid "Generate Cards"
 msgstr "カードを削除"
 
-#: ui/cardlist.py:876
+#: ui/cardlist.py:863
 msgid "Generating Cards..."
 msgstr "カードを作成中…"
 
@@ -1864,7 +1905,7 @@ msgstr "Deutsch"
 msgid "Get Shared Decks/Plugins"
 msgstr "公開単語帳とプラグインを取得"
 
-#: forms/main.py:1404
+#: forms/main.py:1405
 msgid "Good"
 msgstr "普通"
 
@@ -1876,11 +1917,13 @@ msgstr "HTMLエディタ"
 msgid "HTML Editor (Ctrl+F9)"
 msgstr "HTMLエディタ（Ctrl＋F9）"
 
-#: forms/main.py:1402
+#: forms/main.py:1403
 msgid "Hard"
 msgstr "難しい"
 
-#: ui/addcards.py:80 forms/displayproperties.py:374 forms/main.py:1389
+#: ui/addcards.py:80
+#: forms/displayproperties.py:374
+#: forms/main.py:1390
 msgid "Help"
 msgstr "ヘルプ"
 
@@ -1892,12 +1935,8 @@ msgstr "解答を表示する時に、質問を隠す"
 msgid "Host"
 msgstr "ホスト名"
 
-#: ui/deckproperties.py:84
+#: ui/deckproperties.py:81
 msgid "ID"
-msgstr ""
-
-#: ui/about.py:31
-msgid "If you have contributed and are not on this list, please get in touch."
 msgstr ""
 
 #: ui/update.py:79
@@ -1908,37 +1947,40 @@ msgstr "このアップデートを無視する"
 msgid "Images (*.jpg *.png *.gif *.tiff *.svg *.tif *.jpeg)"
 msgstr "映像 (*.jpg *.png *.gif *.tiff *.svg *.tif *.jpeg)"
 
-#: ui/importing.py:89 ui/importing.py:169 forms/changemap.py:39
-#: forms/importing.py:99 forms/main.py:1396
+#: ui/importing.py:83
+#: ui/importing.py:123
+#: forms/changemap.py:39
+#: forms/importing.py:95
+#: forms/main.py:1397
 msgid "Import"
 msgstr "インポート"
 
-#: forms/main.py:1452
+#: forms/main.py:1453
 msgid "Import cards from text files, Anki files and more"
 msgstr "テキストファイルやAnki式単語帳などからカードをインポートする。"
 
-#: ui/importing.py:179
+#: ui/importing.py:133
 msgid "Import failed.\n"
 msgstr "インポートは失敗しました。\n"
 
-#: forms/importing.py:100
+#: forms/importing.py:96
 msgid "Import options"
 msgstr "インポートオプション"
 
-#: ui/importing.py:187
+#: ui/importing.py:141
 #, python-format
 msgid "Importing complete. %(num)d facts imported from %(file)s.\n"
 msgstr "インポート完了しました。%(file)sから%(num)d個ファクトをインポートしました。\n"
 
-#: ui/importing.py:174
+#: ui/importing.py:128
 msgid "Importing failed.\n"
 msgstr "インポートは失敗しました。\n"
 
-#: ui/importing.py:163
+#: ui/importing.py:117
 msgid "Importing..."
 msgstr "インポート中…"
 
-#: forms/main.py:1485
+#: forms/main.py:1486
 #, fuzzy
 msgid "Inactive &Tags..."
 msgstr "活性タグ(&T)…"
@@ -1951,11 +1993,13 @@ msgstr "スケジュール情報を付属する"
 msgid "Include tags"
 msgstr "タグを付属する"
 
-#: ui/cardlist.py:238 ui/cardlist.py:437 ui/graphs.py:150
+#: ui/cardlist.py:233
+#: ui/cardlist.py:427
+#: ui/graphs.py:150
 msgid "Interval"
 msgstr "期間"
 
-#: ui/cardlist.py:1029
+#: ui/cardlist.py:1016
 msgid "Invalid regular expression."
 msgstr "無効な正規表現。"
 
@@ -1963,14 +2007,14 @@ msgstr "無効な正規表現。"
 msgid "Invert"
 msgstr ""
 
-#: ui/main.py:2347
+#: ui/main.py:2350
 #, python-format
 msgid "It is %(sec)d second %(type)s.\n"
 msgid_plural "It is %(sec)d seconds %(type)s.\n"
 msgstr[0] ""
 msgstr[1] ""
 
-#: ui/main.py:2102
+#: ui/main.py:2105
 #, python-format
 msgid ""
 "It is off by %d second.\n"
@@ -1979,7 +2023,8 @@ msgid_plural ""
 "It is off by %d seconds.\n"
 "\n"
 msgstr[0] ""
-msgstr[1] ""
+"%d秒のずれがあります。\n"
+"\n"
 
 #: ui/preferences.py:38
 msgid "Italian"
@@ -2001,11 +2046,6 @@ msgstr "バックアップファイルを"
 msgid "Korean"
 msgstr "한국어"
 
-#: ui/cardlist.py:244 ui/cardlist.py:441
-#, fuzzy
-msgid "Lapses"
-msgstr "易しさ"
-
 #: ui/facteditor.py:304
 msgid "Latex (Ctrl+l then l)"
 msgstr "LaTeX（Ctrl+LそしてL）"
@@ -2016,49 +2056,46 @@ msgstr "LaTeX方程式（Ctrl+LそしてE）"
 
 #: ui/facteditor.py:326
 msgid "Latex math environment (Ctrl+l then m)"
-msgstr ""
+msgstr "LaTeXの方程式環境(Ctrl-LそしてM)"
 
-#: ui/cardlist.py:393
+#: ui/cardlist.py:383
 #, fuzzy
 msgid "Leech"
 msgstr "Česky"
 
-#: ui/main.py:1837
+#: ui/main.py:1840
 msgid "Loading deck..."
 msgstr "単語帳を読み込み中…"
 
-#: ui/main.py:1656
+#: ui/main.py:1659
 msgid "Loading graphs (may take time)..."
 msgstr "グラフを作成中、しばらくお待ちしてください…"
 
-#: forms/getshared.py:91
+#: forms/getshared.py:90
 msgid "Loading..."
 msgstr "読み込み中…"
 
-#: ui/importing.py:192
+#: ui/importing.py:146
 msgid "Log of import:\n"
 msgstr "インポートログ：\n"
 
-#: ui/importing.py:157
-#, python-format
-msgid "Manual &delimiter: %s"
-msgstr ""
-
-#: ui/importing.py:24
+#: ui/importing.py:23
 #, python-format
 msgid "Map to %s"
 msgstr ""
 
-#: ui/importing.py:30
+#: ui/importing.py:29
 msgid "Map to Tags"
 msgstr ""
 
-#: ui/cardlist.py:387
+#: ui/cardlist.py:377
 msgid "Marked"
 msgstr "スターが付いている"
 
-#: forms/deckproperties.py:363 forms/deckproperties.py:364
-#: forms/deckproperties.py:366 forms/reschedule.py:84
+#: forms/deckproperties.py:349
+#: forms/deckproperties.py:350
+#: forms/deckproperties.py:352
+#: forms/reschedule.py:84
 msgid "Max"
 msgstr "最大"
 
@@ -2067,8 +2104,10 @@ msgstr "最大"
 msgid "Max deck name length in deck browser:"
 msgstr "この単語帳を閉じて単語帳一覧に戻る"
 
-#: forms/deckproperties.py:359 forms/deckproperties.py:360
-#: forms/deckproperties.py:365 forms/reschedule.py:82
+#: forms/deckproperties.py:345
+#: forms/deckproperties.py:346
+#: forms/deckproperties.py:351
+#: forms/reschedule.py:82
 msgid "Min"
 msgstr "最低"
 
@@ -2076,15 +2115,18 @@ msgstr "最低"
 msgid "Model"
 msgstr "モデル"
 
-#: ui/modelproperties.py:35 forms/modelproperties.py:292
+#: ui/modelproperties.py:35
+#: forms/modelproperties.py:292
 msgid "Model Properties"
 msgstr "モデルプロパティ"
 
-#: forms/deckproperties.py:344
+#: forms/deckproperties.py:330
 msgid "Models && Priorities"
 msgstr "モデルと優先設定"
 
-#: ui/cardlist.py:236 ui/cardlist.py:435 ui/getshared.py:146
+#: ui/cardlist.py:231
+#: ui/cardlist.py:425
+#: ui/getshared.py:180
 msgid "Modified"
 msgstr "変更日"
 
@@ -2092,15 +2134,18 @@ msgstr "変更日"
 msgid "Mongolian"
 msgstr "Монгол хэл"
 
-#: ui/main.py:1208 forms/main.py:1388
+#: ui/main.py:1211
+#: forms/main.py:1389
 msgid "More"
 msgstr "もっと"
 
-#: forms/modelproperties.py:302 forms/modelproperties.py:315
+#: forms/modelproperties.py:302
+#: forms/modelproperties.py:315
 msgid "Move &Up"
 msgstr "上に移転(&U)"
 
-#: forms/modelproperties.py:305 forms/modelproperties.py:317
+#: forms/modelproperties.py:305
+#: forms/modelproperties.py:317
 msgid "Move Dow&n"
 msgstr "下に移転(&N)"
 
@@ -2120,15 +2165,11 @@ msgstr "選択されたフィールドを下に移転"
 msgid "Move selected field up"
 msgstr "選択されたフィールドを上に移転"
 
-#: ui/cardlist.py:1292
-msgid "Must map at least one template."
-msgstr ""
-
-#: ui/deckproperties.py:85
+#: ui/deckproperties.py:82
 msgid "Name"
 msgstr "名"
 
-#: forms/deckproperties.py:355
+#: forms/deckproperties.py:341
 msgid "Name on server: "
 msgstr "サーバーでの名前"
 
@@ -2136,11 +2177,11 @@ msgstr "サーバーでの名前"
 msgid "Network"
 msgstr "ネットワーク"
 
-#: ui/main.py:1459
+#: ui/main.py:1462
 msgid "New today:"
 msgstr "今日新しい："
 
-#: ui/main.py:1460
+#: ui/main.py:1463
 msgid "New total:"
 msgstr "全部で新しい："
 
@@ -2152,7 +2193,8 @@ msgstr "次の色（F7そしてF8）"
 msgid "Next field must be blank."
 msgstr ""
 
-#: ui/main.py:1830 ui/main.py:1867
+#: ui/main.py:1833
+#: ui/main.py:1870
 msgid "No cards matched the provided tags."
 msgstr ""
 
@@ -2165,15 +2207,15 @@ msgstr ""
 msgid "No changes found."
 msgstr " * %sは変更されていません。"
 
-#: ui/main.py:1648
+#: ui/main.py:1651
 msgid "No current card or last card."
 msgstr "現在のカードも先のカードもありません。"
 
-#: ui/cardlist.py:395
+#: ui/cardlist.py:385
 msgid "No fact tags"
 msgstr "タグが付いていない"
 
-#: ui/main.py:2680
+#: ui/main.py:2682
 msgid "No media URLs defined for this deck."
 msgstr ""
 
@@ -2181,44 +2223,44 @@ msgstr ""
 msgid "Norwegian"
 msgstr "Norsk"
 
-#: ui/cardlist.py:1207
+#: ui/cardlist.py:1194
 msgid "Nothing"
 msgstr ""
 
-#: ui/getshared.py:110
+#: ui/getshared.py:144
 msgid "Nothing selected."
 msgstr "何も選択されていません。"
 
-#: ui/main.py:1184
+#: ui/main.py:1187
 msgid "Open"
 msgstr "開く"
 
-#: ui/main.py:763
+#: ui/main.py:766
 msgid "Open Recent Deck"
 msgstr "最近使った単語帳を開く"
 
-#: forms/main.py:1513
+#: forms/main.py:1514
 msgid "Open Recent..."
 msgstr "最近使った項目を開く…"
 
-#: ui/main.py:937
+#: ui/main.py:940
 msgid "Open deck"
 msgstr "単語帳を開く"
 
-#: forms/main.py:1445
+#: forms/main.py:1446
 msgid "Open the bug tracker"
 msgstr "バグ管理システムを開く"
 
-#: ui/main.py:1194
+#: ui/main.py:1197
 #, python-format
 msgid "Open this deck%s"
 msgstr "この単語帳を開く%s"
 
-#: forms/main.py:1475
+#: forms/main.py:1476
 msgid "Optimize Database"
 msgstr "データベースを最適化"
 
-#: ui/main.py:1570
+#: ui/main.py:1573
 #, fuzzy
 msgid "Ordering..."
 msgstr "読み込み中…"
@@ -2228,7 +2270,7 @@ msgstr "読み込み中…"
 msgid "Overwrite '%s' on server"
 msgstr "「%s」というサーバにある単語帳に合体する"
 
-#: forms/main.py:1414
+#: forms/main.py:1415
 msgid "P&lugins"
 msgstr "プラグイン(&L)"
 
@@ -2236,11 +2278,12 @@ msgstr "プラグイン(&L)"
 msgid "Packaged Anki Deck (*.zip)"
 msgstr ""
 
-#: forms/preferences.py:337 forms/preferences.py:344
+#: forms/preferences.py:337
+#: forms/preferences.py:344
 msgid "Password"
 msgstr "パスワード"
 
-#: ui/main.py:889
+#: ui/main.py:892
 msgid "Password:"
 msgstr "パスワード："
 
@@ -2248,12 +2291,12 @@ msgstr "パスワード："
 msgid "Performance"
 msgstr "実績"
 
-#: forms/main.py:1503
+#: forms/main.py:1504
 #, fuzzy
 msgid "Personal Deck..."
 msgstr "個人の単語帳"
 
-#: forms/main.py:1466
+#: forms/main.py:1467
 msgid "Play the last-played audio again"
 msgstr "最後に再生された音声を更に再生する"
 
@@ -2265,13 +2308,13 @@ msgstr "まず新しいフィールドを作成してください。"
 msgid "Please add a new template first."
 msgstr "先に新規テンプレートを追加してください。"
 
-#: ui/deckproperties.py:149
+#: ui/deckproperties.py:146
 msgid "Please add another model first."
 msgstr "まずもう一つのモデルを作成してください。"
 
-#: forms/sort.py:46
-msgid "Please choose a field to sort by."
-msgstr "フィールドの整列を選んでください。"
+#: ui/getshared.py:90
+msgid "Please check the proxy settings."
+msgstr "プロキシの設定を確認してくださし。"
 
 #: ui/sync.py:70
 msgid "Please double-check your username/password."
@@ -2281,9 +2324,9 @@ msgstr "ユーザー名とパスワードを確認してください。"
 msgid "Please enable a different template first."
 msgstr "先に他のテンプレートを有効にしてください。"
 
-#: ui/cardlist.py:841
+#: ui/cardlist.py:828
 msgid "Please enter a valid start and end range."
-msgstr ""
+msgstr "入力した範囲は正しくありません。"
 
 #: ui/facteditor.py:908
 msgid ""
@@ -2293,15 +2336,15 @@ msgstr ""
 "録音が出来るために<a href=\"http://www.thalictrum.com/software/lame-3.97.dmg.gz\">lame</a>\n"
 "をインストールしてください。"
 
-#: ui/main.py:1674
+#: ui/main.py:1677
 msgid "Please install python-matplotlib to access graphs."
 msgstr "python-matplotlabが必要です。python-matplotlibをインストールしてください。"
 
-#: ui/main.py:2605
+#: ui/main.py:2607
 msgid "Please restart Anki before checking the DB."
 msgstr "データベースを検査する前にAnkiを再起動してください。"
 
-#: ui/getshared.py:229
+#: ui/getshared.py:263
 msgid "Plugin downloaded. Please restart Anki."
 msgstr ""
 "プラグインのダウンロードは完了しました。\n"
@@ -2315,7 +2358,7 @@ msgstr "Polski"
 msgid "Port"
 msgstr "ポート番号"
 
-#: forms/main.py:1495
+#: forms/main.py:1496
 msgid "Pre-generate PNG images of LaTeX cards"
 msgstr ""
 
@@ -2333,7 +2376,7 @@ msgstr "重複を許さない"
 
 #: forms/preferences.py:333
 msgid "Prevent edits until answer shown"
-msgstr "解答の表示するまで編集をさせない"
+msgstr "解答の表示まで編集をさせない"
 
 #: forms/modelproperties.py:309
 msgid "Prevent empty entries"
@@ -2355,7 +2398,7 @@ msgstr "カードをプレビュー"
 msgid "Previous colour (F7 then F6)"
 msgstr "前の色（F7そしてF6）"
 
-#: ui/main.py:2620
+#: ui/main.py:2622
 #, python-format
 msgid ""
 "Problems found:\n"
@@ -2364,15 +2407,18 @@ msgstr ""
 "問題発見：\n"
 "%s"
 
-#: ui/graphs.py:253 ui/graphs.py:284 ui/utils.py:223
+#: ui/graphs.py:253
+#: ui/graphs.py:284
+#: ui/utils.py:223
 msgid "Processing..."
 msgstr "処理中…"
 
 #: forms/preferences.py:330
 msgid "Put space between question and answer"
-msgstr "質問と解答の間にスペースを残る"
+msgstr "質問と解答の間にスペースを空ける"
 
-#: ui/cardlist.py:48 ui/cardlist.py:432
+#: ui/cardlist.py:47
+#: ui/cardlist.py:422
 msgid "Question"
 msgstr "質問"
 
@@ -2392,20 +2438,21 @@ msgstr "質問フォント"
 msgid "Question size"
 msgstr "質問サイズ"
 
-#: forms/main.py:1473
+#: forms/main.py:1474
 msgid "Quick Database Check"
 msgstr "データベースを軽く検査する"
 
-#: ui/main.py:1576 ui/main.py:1857
+#: ui/main.py:1579
+#: ui/main.py:1860
 #, fuzzy
 msgid "Randomizing..."
 msgstr "読み込み中…"
 
-#: forms/main.py:1391
+#: forms/main.py:1392
 msgid "Re&view Early"
 msgstr "予習する"
 
-#: forms/main.py:1502
+#: forms/main.py:1503
 msgid "Record 10 seconds of silence so that the record function can cancel noise"
 msgstr "録音機能は雑音を取り消せるように、10秒の沈黙を録音してください"
 
@@ -2418,16 +2465,18 @@ msgstr "録音する（F5）"
 msgid "Recording...<br>Time: %0.1f"
 msgstr "録音中…<br>Time: %0.1f"
 
-#: ui/cardlist.py:545 ui/main.py:2321
+#: ui/cardlist.py:532
+#: ui/main.py:2324
 #, python-format
 msgid "Redo %s"
 msgstr "やり直す - %s"
 
-#: ui/graphs.py:236 ui/main.py:1216
+#: ui/graphs.py:236
+#: ui/main.py:1219
 msgid "Refresh"
 msgstr "再読み込み"
 
-#: forms/main.py:1481
+#: forms/main.py:1482
 msgid "Release Notes..."
 msgstr "更新履歴…"
 
@@ -2439,44 +2488,47 @@ msgstr "残っているカード"
 msgid "Remaining: "
 msgstr "残り："
 
-#: forms/main.py:1497
+#: forms/main.py:1498
 msgid "Remove generated PNG images of LaTeX cards"
-msgstr ""
+msgstr "LaTeXから作られたPNG式の画像を削除する。"
 
-#: forms/main.py:1476
+#: forms/main.py:1477
 msgid "Remove unused space, making the database file smaller"
 msgstr ""
 
-#: forms/main.py:1465
+#: forms/main.py:1466
 msgid "Repeat &Audio"
 msgstr "音声を再生(&A)"
 
-#: ui/cardlist.py:1014
+#: ui/cardlist.py:1001
 #, fuzzy
 msgid "Replacing..."
 msgstr "読み込み中…"
 
-#: ui/cardlist.py:240 ui/cardlist.py:438 ui/graphs.py:154
+#: ui/cardlist.py:235
+#: ui/cardlist.py:428
+#: ui/graphs.py:154
 msgid "Reps"
 msgstr "繰り返し数"
 
-#: ui/cardlist.py:825 forms/reschedule.py:79
+#: ui/cardlist.py:812
+#: forms/reschedule.py:79
 msgid "Reschedule"
-msgstr ""
+msgstr "次の解答時刻を再計算"
 
 #: forms/reschedule.py:80
 msgid "Reschedule as new cards"
-msgstr ""
+msgstr "新しいカードとして解答時刻を再計算する"
 
 #: forms/reschedule.py:81
 msgid "Reschedule with initial interval in range:"
-msgstr ""
+msgstr "次の範囲を使用して解答時刻を再計算する"
 
 #: forms/cardlist.py:288
 msgid "Reverse &Order"
 msgstr "逆順(&O)"
 
-#: forms/main.py:1387
+#: forms/main.py:1388
 #, fuzzy
 msgid "Review"
 msgstr "プレビュー"
@@ -2485,28 +2537,28 @@ msgstr "プレビュー"
 msgid "Review Time"
 msgstr "勉強した時間"
 
-#: ui/main.py:1458
+#: ui/main.py:1461
 msgid "Reviews due:"
-msgstr "満期カード："
+msgstr "期限切れたカード："
 
 #: ui/status.py:229
 msgid "Reviews today"
 msgstr "今日の勉強"
 
-#: forms/main.py:1428
+#: forms/main.py:1429
 msgid "S&ync"
 msgstr "同期(&Y)"
 
 #: ui/sound.py:50
 #, python-format
 msgid "Sampling silence...<br>Time: %0.1f"
-msgstr ""
+msgstr "雑音を録音中…<br>%0.1f秒"
 
-#: forms/main.py:1471
+#: forms/main.py:1472
 msgid "Save &As..."
 msgstr "別名で保存(&A)…"
 
-#: ui/main.py:994
+#: ui/main.py:997
 msgid "Save Deck As"
 msgstr "別名で保存"
 
@@ -2518,15 +2570,15 @@ msgstr "カードを追加する時に"
 msgid "Save after answering"
 msgstr "カードを答える時に"
 
-#: forms/main.py:1456
+#: forms/main.py:1457
 msgid "Save cards in a new deck or text file for sharing with others"
 msgstr "公開するために別の単語帳かテキストファイルに保存する"
 
-#: forms/main.py:1426
+#: forms/main.py:1427
 msgid "Save this deck now"
 msgstr "今すぐ単語帳を保存する"
 
-#: forms/main.py:1472
+#: forms/main.py:1473
 msgid "Save this deck, giving it a new name"
 msgstr "この単語帳を別の名前で保存する"
 
@@ -2538,7 +2590,8 @@ msgstr "閉じる時に自動的に保存する"
 msgid "Saving"
 msgstr "保存"
 
-#: forms/getshared.py:90 forms/share.py:74
+#: forms/getshared.py:89
+#: forms/share.py:74
 msgid "Search:"
 msgstr "検索："
 
@@ -2558,7 +2611,7 @@ msgstr "すべてを選択"
 msgid "Select None"
 msgstr "すべてを除外"
 
-#: ui/main.py:1488
+#: ui/main.py:1491
 msgid "Session Statistics"
 msgstr "セッションの統計"
 
@@ -2566,12 +2619,12 @@ msgstr "セッションの統計"
 msgid "Set colour (F7 then F7)"
 msgstr "色を付ける（F7そしてF7）"
 
-#: forms/main.py:1505
+#: forms/main.py:1506
 #, fuzzy
 msgid "Shared Deck..."
 msgstr "公開された単語帳"
 
-#: forms/main.py:1507
+#: forms/main.py:1508
 #, fuzzy
 msgid "Shared Plugin..."
 msgstr "公開されたプラグイン"
@@ -2584,7 +2637,8 @@ msgstr "Shift+Alt+E"
 msgid "Shift+Alt+m"
 msgstr "Shift+Alt+M"
 
-#: ui/main.py:600 forms/main.py:1398
+#: ui/main.py:603
+#: forms/main.py:1399
 msgid "Show Answer"
 msgstr "解答を表示"
 
@@ -2594,7 +2648,7 @@ msgstr "上級設定を表示"
 
 #: forms/preferences.py:367
 msgid "Show decks with cards due first in browser"
-msgstr "満期カードのある単語帳を単語帳一覧に先に表示"
+msgstr "期限切れたカードのある単語帳を単語帳一覧に先に表示"
 
 #: forms/preferences.py:329
 msgid "Show divider between question and answer"
@@ -2602,37 +2656,37 @@ msgstr "質問と解答の間に線を引く"
 
 #: forms/preferences.py:332
 msgid "Show due count and progress during review"
-msgstr ""
+msgstr "勉強中にカードの数や結果を表示する"
 
-#: forms/main.py:1454
+#: forms/main.py:1455
 msgid "Show graphical statistics about your deck"
 msgstr "単語帳についてのグラフを表示する"
 
 #: forms/preferences.py:331
 msgid "Show next time before answer"
-msgstr ""
+msgstr "解答する時に次の解答時刻を表示する"
 
 #: forms/displayproperties.py:375
 msgid "Show preview"
 msgstr "プレビューを表示"
 
-#: forms/main.py:1441
+#: forms/main.py:1442
 msgid "Show some textual statistics about your deck"
 msgstr "単語帳についての総計を表示する"
 
-#: forms/main.py:1448
+#: forms/main.py:1449
 msgid "Show statistics about the current card and last card"
 msgstr "現在のカードと先のカードの総計を表示する"
 
 #: forms/preferences.py:363
 msgid "Show study options on deck load"
-msgstr "単語帳を開くときに勉強オプションを表示"
+msgstr "単語帳を開く時に勉強オプションを表示"
 
-#: forms/main.py:1397
+#: forms/main.py:1398
 msgid "Show the answer (shortcut key: space or enter)"
 msgstr "解答を表示する（shortcut key: SpaceかReturn）"
 
-#: forms/main.py:1399
+#: forms/main.py:1400
 msgid "Show this card again soon (shortcut key: 1)"
 msgstr "このカードをすぐにまた表示する（shortcut key：1）"
 
@@ -2646,9 +2700,9 @@ msgstr "システムトレイにアイコンを表示"
 
 #: ui/graphs.py:232
 msgid "Show/Hide"
-msgstr "表示／隠し"
+msgstr "表示設定"
 
-#: ui/main.py:2104
+#: ui/main.py:2107
 msgid ""
 "Since this can cause many problems with syncing,\n"
 "syncing is disabled until you fix the problem."
@@ -2656,16 +2710,19 @@ msgstr ""
 "これで同期の問題がよく起こるので\n"
 "直すまで同期は無効しています。"
 
-#: ui/addcards.py:134 ui/cardlist.py:660
+#: ui/addcards.py:134
+#: ui/cardlist.py:647
 msgid "Some fields are missing or not unique."
 msgstr "或フィールドは空白か重複しています。"
 
-#: forms/preferences.py:334 forms/preferences.py:346 forms/preferences.py:358
+#: forms/preferences.py:334
+#: forms/preferences.py:346
+#: forms/preferences.py:358
 #: forms/preferences.py:370
 msgid "Some settings will take effect after you restart Anki."
 msgstr "或設定はAnkiを再起動後発効します。"
 
-#: ui/main.py:648
+#: ui/main.py:651
 msgid "Soon"
 msgstr "すぐに"
 
@@ -2674,10 +2731,10 @@ msgid "Sort as numbers"
 msgstr "番号順に分ける"
 
 #: ui/facteditor.py:874
-msgid "Sounds/Videos (*.mp3 *.ogg *.wav *.avi *.ogv *.mpg *.mpeg *.mov)"
-msgstr "音声・ビデオ (*.mp3 *.ogg *.wav *.avi *.ogv *.mpg *.mpeg *.mov)"
+msgid "Sounds/Videos (*.mp3 *.ogg *.wav *.avi *.ogv *.mpg *.mpeg)"
+msgstr "音声・ビデオ (*.mp3 *.ogg *.wav *.avi *.ogv *.mpg *.mpeg)"
 
-#: ui/deckproperties.py:189
+#: ui/deckproperties.py:186
 msgid "Source ID:"
 msgstr "ソースID："
 
@@ -2685,7 +2742,7 @@ msgstr "ソースID："
 msgid "Spanish"
 msgstr "Español"
 
-#: ui/main.py:1522
+#: ui/main.py:1525
 msgid "Start &Reviewing"
 msgstr "勉強を始める"
 
@@ -2693,34 +2750,35 @@ msgstr "勉強を始める"
 msgid "Start adding your own material."
 msgstr "自分の勉強したいことを入力しましょう！"
 
-#: forms/main.py:1415
+#: forms/main.py:1416
 msgid "Startup"
 msgstr "スタートアップ"
 
-#: forms/importing.py:106
+#: forms/importing.py:101
 msgid "Status"
 msgstr "ステイタス"
 
-#: forms/main.py:1463
+#: forms/main.py:1464
 msgid "Stop reviewing this card until it's unsuspended in the browser"
 msgstr "カードブラウザで活性化するまでこのカードを保留する"
 
-#: ui/main.py:1234
+#: ui/main.py:1237
 #, python-format
 msgid "Studied <b>%(reps)d card</b> in <b>%(time)s</b> today."
 msgid_plural "Studied <b>%(reps)d cards</b> in <b>%(time)s</b> today."
 msgstr[0] "今日は<b>%(time)s</b>で<b>%(reps)d枚</b>のカードを勉強しました。"
 
-#: ui/cardlist.py:807 ui/main.py:1693
+#: ui/cardlist.py:794
+#: ui/main.py:1696
 #, fuzzy
 msgid "Suspend"
 msgstr "保留されたファクト"
 
-#: forms/main.py:1510
+#: forms/main.py:1511
 msgid "Suspend the current fact until the deck is closed and opened again"
 msgstr "このファクトを単語帳が閉じて再開かせるまで保留する"
 
-#: ui/cardlist.py:389
+#: ui/cardlist.py:379
 msgid "Suspended"
 msgstr "保留された"
 
@@ -2728,14 +2786,15 @@ msgstr "保留された"
 msgid "Swedish"
 msgstr "Suomi"
 
-#: ui/main.py:2118
+#: ui/main.py:2121
 #, fuzzy
 msgid "Sync Failed. Please check your internet connection."
 msgstr ""
 "<h1>同期が失敗しました</h1>\n"
 "Anki Onlineに接続出来ませんでした。インタネットコネクションを確認してください。"
 
-#: ui/sync.py:130 ui/sync.py:144
+#: ui/sync.py:130
+#: ui/sync.py:144
 msgid "Sync complete."
 msgstr "同期を完了しました。"
 
@@ -2747,19 +2806,20 @@ msgstr "単語帳を閉じる時に自動的に同期する"
 msgid "Sync on open"
 msgstr "単語帳を開く時に自動的に同期する"
 
-#: forms/deckproperties.py:357
+#: forms/deckproperties.py:343
 msgid "Synchronisation"
 msgstr "同期"
 
-#: forms/deckproperties.py:347
+#: forms/deckproperties.py:333
 msgid "Synchronize this deck"
 msgstr "単語帳を同期する"
 
-#: forms/main.py:1429
+#: forms/main.py:1430
 msgid "Synchronize this deck with Anki Online"
 msgstr "Anki Onlineと同期します"
 
-#: ui/main.py:2124 ui/main.py:2126
+#: ui/main.py:2127
+#: ui/main.py:2129
 msgid "Syncing Media..."
 msgstr "メディアを同期中…"
 
@@ -2768,12 +2828,12 @@ msgstr "メディアを同期中…"
 msgid "Syncing failed: %(a)s"
 msgstr "同期が出来ませんでした：%(a)s"
 
-#: ui/main.py:2658
+#: ui/main.py:2660
 #, fuzzy
 msgid "Tag Cards"
 msgstr "最後のカード"
 
-#: forms/importing.py:102
+#: forms/importing.py:98
 msgid "Tag facts with duplicate fields instead of deleting"
 msgstr "重複しているファクトを削除の代わりにタグを付ける"
 
@@ -2781,27 +2841,29 @@ msgstr "重複しているファクトを削除の代わりにタグを付ける
 msgid "Tags"
 msgstr "タグ"
 
-#: ui/main.py:1820
+#: ui/main.py:1823
 msgid "Tags to cram:"
 msgstr "詰め込み勉強するタグ："
 
-#: ui/cardlist.py:1289
+#: ui/cardlist.py:1276
 msgid "Targets must be unique."
-msgstr ""
+msgstr "同じ対象ではいけません。"
 
 #: forms/changemodel.py:78
 msgid "Templates"
 msgstr "テンプレート"
 
-#: forms/changemodel.py:76 forms/share.py:76
+#: forms/changemodel.py:76
+#: forms/main.py:1379
+#: forms/share.py:76
 msgid "TextLabel"
 msgstr "タグ名"
 
-#: forms/main.py:1381
+#: forms/main.py:1382
 msgid "The <b>number of minutes in a session</b>. When a session is finished, this screen will be shown again, allowing you to start another session. Choose 0 for no limit."
 msgstr "<b>一回のセッション</b>のある分間。セッションが終わったらこの場面はまた表示されて、新しいセッションを始まれます。限界無しの場合は０を選択してください。"
 
-#: forms/main.py:1385
+#: forms/main.py:1386
 msgid "The <b>number of questions in a session</b>. When a session is finished, this screen will be shown again, allowing you to start another session. Choose 0 for no limit."
 msgstr "<b>一回のセッション</b>の出るカードの枚数。セッションが終わったらこの場面はまた表示されて、新しいセッションを始まれます。限界無しの場合は０を選択してください。"
 
@@ -2811,35 +2873,35 @@ msgid ""
 "question or answer on all cards."
 msgstr "入力されたデータで全枚のカードの質問か解答は空白になります。"
 
-#: forms/main.py:1383
+#: forms/main.py:1384
 msgid "The maximum number of <b>new cards shown per day</b>. The default is 20, to ensure you don't get overwhelmed with reviews after a few days."
 msgstr "<b>一日あたりの出て来る新しいカード</b>の最大枚数。数日間後圧倒しないように、初期設定は20枚。"
 
-#: ui/main.py:1495
+#: ui/main.py:1498
 msgid "The number of cards that are waiting to be reviewed today"
-msgstr ""
+msgstr "今日復習する必要があるカードの数"
 
-#: ui/main.py:1489
+#: ui/main.py:1492
 msgid "The number of cards you studied in the current session (blue) and previous session (black)"
 msgstr "最後（青）とその前（黒）のセッションの勉強していたカードの枚数"
 
-#: ui/main.py:1491
+#: ui/main.py:1494
 msgid "The number of cards you studied today (blue) and yesterday (black)"
 msgstr "今日（青）と昨日（黒）の勉強していたカードの枚数"
 
-#: ui/main.py:1493
+#: ui/main.py:1496
 msgid "The number of minutes you studied today (blue) and yesterday (black)"
 msgstr "今日（青）と昨日（黒）の勉強していた時間"
 
-#: ui/main.py:1497
+#: ui/main.py:1500
 msgid "The number of new cards that are waiting to be learnt today"
-msgstr ""
+msgstr "今日初めて勉強するカードの数"
 
 #: ui/sync.py:73
 msgid "The sync protocol has changed. Please upgrade."
 msgstr "同期プロトコルがかわりました。最新のAnkiにアップデートしてください。"
 
-#: ui/main.py:1499
+#: ui/main.py:1502
 msgid "The total number of new cards in the deck"
 msgstr "単語帳の新しいカードの枚数"
 
@@ -2847,8 +2909,7 @@ msgstr "単語帳の新しいカードの枚数"
 #, python-format
 msgid "There is <b>%d</b> card awaiting review."
 msgid_plural "There are <b>%d</b> cards awaiting review."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "復習する必要のあるカードは<b>%d</b>枚あります。"
 
 #: ui/status.py:212
 #, python-format
@@ -2860,13 +2921,13 @@ msgstr[0] "<b>%d</b>枚のカードは延期しています。"
 #, python-format
 msgid "There is <b>%d</b> failed card due soon."
 msgid_plural "There are <b>%d</b> failed cards due soon."
-msgstr[0] "<b>%d</b>枚の失敗されたカードはすぐに満期に成ります。"
+msgstr[0] "<b>%d</b>枚の失敗されたカードはすぐに期限切れに成ります。"
 
 #: ui/status.py:206
 #, python-format
 msgid "There is <b>%d</b> new card due today."
 msgid_plural "There are <b>%d</b> new cards due today."
-msgstr[0] "<b>%d</b>枚の新しいカードは今日満期になりました。"
+msgstr[0] "<b>%d</b>枚の新しいカードは今日期限切れになりました。"
 
 #: ui/status.py:209
 #, python-format
@@ -2877,7 +2938,7 @@ msgstr[0] "全部で<b>%d</b>枚のカードは新しいです。"
 #: ui/view.py:228
 #, python-format
 msgid "This card was due in %s."
-msgstr "このカードはあと%s満期になる予定でした。"
+msgstr "このカードはあと%s期限切れになる予定でした。"
 
 #: ui/view.py:255
 msgid "This card will appear again later."
@@ -2900,7 +2961,7 @@ msgstr ""
 msgid "This file exists. Are you sure you want to overwrite it?"
 msgstr "このファイルは既存しています。上書きしますか。"
 
-#: ui/deckproperties.py:161
+#: ui/deckproperties.py:158
 #, python-format
 msgid ""
 "This model is used by %d facts.\n"
@@ -2911,7 +2972,7 @@ msgstr ""
 "このモデルを削除すれば、関係しているカードも削除されます。\n"
 "このモデルを削除しますか。"
 
-#: ui/deckproperties.py:154
+#: ui/deckproperties.py:151
 #, python-format
 msgid ""
 "This model is used by deck source:\n"
@@ -2922,7 +2983,7 @@ msgstr ""
 "はこのモデルを使用しています。\n"
 "先にソースを削除してください。"
 
-#: ui/main.py:2607
+#: ui/main.py:2609
 msgid ""
 "This operation will find and fix some common problems.<br>\n"
 "<br>\n"
@@ -2932,8 +2993,15 @@ msgid ""
 "<b>This operation is not undoable.</b><br>\n"
 "Proceed?"
 msgstr ""
+"この操作はよくある問題を解決します。<br>\n"
+"<br>\n"
+"次の同期は、全てのカードをサーバーに送信します。<br>\n"
+"前回の同期以来、保存されていない変更を失います。<br>\n"
+"<br>\n"
+"<b>この操作を実行したら、元の状態に戻せません。</b><br>\n"
+"実行しますか？"
 
-#: ui/main.py:2649
+#: ui/main.py:2651
 msgid ""
 "This operation:<br>\n"
 " - deletes files not referenced by cards<br>\n"
@@ -2961,16 +3029,17 @@ msgstr ""
 "\n"
 "カードを削除してよろしいですか。"
 
-#: ui/main.py:1457
+#: ui/main.py:1460
 msgid "Time/day:"
-msgstr ""
+msgstr "時間/日"
 
-#: ui/getshared.py:142 ui/getshared.py:146
+#: ui/getshared.py:176
+#: ui/getshared.py:180
 #, fuzzy
 msgid "Title"
 msgstr "ファイル"
 
-#: ui/main.py:1666
+#: ui/main.py:1669
 msgid ""
 "To display graphs, Anki needs a .dll file which\n"
 "you don't have. Please install:\n"
@@ -2980,7 +3049,7 @@ msgstr "グラフを表示するための必要「.DLL」ファイルはあり�
 msgid "Today's reviews are finished"
 msgstr "今日の勉強は済みました"
 
-#: ui/main.py:1621
+#: ui/main.py:1624
 msgid "Toggle Toolbar"
 msgstr "ツールバーを表示"
 
@@ -2989,7 +3058,8 @@ msgstr "ツールバーを表示"
 msgid "Total correct: "
 msgstr "当てる："
 
-#: ui/status.py:235 ui/status.py:240
+#: ui/status.py:235
+#: ui/status.py:240
 msgid "Total review time: "
 msgstr "総使用時間："
 
@@ -3005,14 +3075,12 @@ msgstr "条件を正規表現として扱う"
 msgid "Type:"
 msgstr ""
 
-#: ui/getshared.py:57 ui/getshared.py:174
-#, fuzzy
-msgid ""
-"Unable to connect to server.\n"
-"\n"
+#: ui/getshared.py:91
+#: ui/getshared.py:215
+msgid "Unable to connect to server."
 msgstr "サーバーに接続出来ませんでした。"
 
-#: ui/main.py:684
+#: ui/main.py:687
 msgid ""
 "Unable to load deck.\n"
 "\n"
@@ -3034,11 +3102,11 @@ msgstr ""
 "\n"
 "古い単語帳をアップデートするためにAnki0.9.8.7をダウンロードしてください。"
 
-#: ui/main.py:945
+#: ui/main.py:948
 msgid "Unable to load file."
 msgstr "ファイルを開けませんでした。"
 
-#: ui/importing.py:222
+#: ui/importing.py:174
 #, python-format
 msgid ""
 "Unable to read file.\n"
@@ -3049,12 +3117,12 @@ msgstr ""
 "\n"
 "%(info)s"
 
-#: ui/main.py:720
+#: ui/main.py:723
 #, fuzzy
 msgid "Unable to recover. Deck load failed."
 msgstr "ファイルを開けませんでした。"
 
-#: forms/main.py:1496
+#: forms/main.py:1497
 msgid "Uncache LaTeX"
 msgstr ""
 
@@ -3062,7 +3130,8 @@ msgstr ""
 msgid "Underline text (Ctrl+u)"
 msgstr "下線（Ctrl+U）"
 
-#: ui/cardlist.py:539 ui/main.py:2315
+#: ui/cardlist.py:526
+#: ui/main.py:2318
 #, python-format
 msgid "Undo %s"
 msgstr "取り消す - %s"
@@ -3072,11 +3141,11 @@ msgstr "取り消す - %s"
 msgid "Unknown error: %s"
 msgstr "一般エラー：%s"
 
-#: ui/cardlist.py:816
+#: ui/cardlist.py:803
 msgid "Unsuspend"
 msgstr "活性化する"
 
-#: ui/main.py:2355
+#: ui/main.py:2358
 msgid ""
 "Updating Anki...\n"
 " - you can keep studying\n"
@@ -3086,7 +3155,7 @@ msgstr ""
 "●勉強を続けれるんですが、\n"
 "●このウインドウを閉じないでください"
 
-#: ui/main.py:2156
+#: ui/main.py:2159
 #, python-format
 msgid "Uploaded %dKB to server..."
 msgstr "%dKBをサーバーにアップロードされまして…"
@@ -3099,36 +3168,34 @@ msgstr "アップロード中…"
 msgid "Use custom colour"
 msgstr "カスタム色を使用"
 
-#: forms/displayproperties.py:368 forms/displayproperties.py:372
+#: forms/displayproperties.py:368
+#: forms/displayproperties.py:372
 msgid "Use custom font"
 msgstr "カスタムフォントを使用"
 
-#: forms/displayproperties.py:367 forms/displayproperties.py:371
+#: forms/displayproperties.py:367
+#: forms/displayproperties.py:371
 msgid "Use custom size"
 msgstr "カスタムサイズを使用"
 
-#: forms/preferences.py:338 forms/preferences.py:343
+#: forms/preferences.py:338
+#: forms/preferences.py:343
 msgid "Username"
 msgstr "ユーザー名"
 
-#: ui/main.py:885
+#: ui/main.py:888
 msgid "Username:"
 msgstr "ユーザー名："
 
-#: ui/about.py:16
-#, fuzzy, python-format
-msgid "Version %s"
-msgstr "後%s"
-
-#: forms/main.py:1401
+#: forms/main.py:1402
 msgid "Wait a little longer next time (shortcut key: 2)"
 msgstr "今度はもうちょっとだけ待つ（shortcut key：2）"
 
-#: forms/main.py:1405
+#: forms/main.py:1406
 msgid "Wait a lot longer next time (shortcut key: 4)"
 msgstr "今度は結構待つ（shortcut key：4）"
 
-#: forms/main.py:1403
+#: forms/main.py:1404
 msgid "Wait longer next time (shortcut key: 3)"
 msgstr "今度はもっと待つ（shortcut key：3）"
 
@@ -3139,30 +3206,28 @@ msgstr "Ankiへようこそ！"
 #: ui/view.py:251
 #, python-format
 msgid "Well done! This card will appear again in <b>%(next)s</b>."
-msgstr "よく来ました！このカードは後<b>%(next)s</b>また出て来る。"
+msgstr "よく出来ました！このカードは後<b>%(next)s</b>また出て来る。"
 
 #: ui/update.py:78
 msgid "Would you like to download it now?"
 msgstr "今ダウンロードしますか。"
 
-#: ui/about.py:19
-#, python-format
-msgid "Written by Damien Elmes, with patches, translation, testing and design from:<p>%(cont)s"
-msgstr ""
-
-#: forms/main.py:1379
+#: forms/main.py:1380
 msgid "X"
 msgstr ""
 
-#: ui/main.py:1734 ui/main.py:1782 ui/main.py:2643
+#: ui/main.py:1737
+#: ui/main.py:1785
+#: ui/main.py:2645
 msgid "You are currently cramming. Please close this deck first."
 msgstr "現在は詰め込み勉強中です。先にこの単語帳を閉じてください。"
 
-#: ui/main.py:2101 ui/main.py:2346
+#: ui/main.py:2104
+#: ui/main.py:2349
 msgid "Your computer clock is not set to the correct time.\n"
 msgstr "パソコンの時刻設定は正しくありません。\n"
 
-#: ui/main.py:1671
+#: ui/main.py:1674
 msgid ""
 "Your version of Matplotlib is broken.\n"
 "Please see http://ichi2.net/anki/wiki/MatplotlibBroken"
@@ -3172,18 +3237,21 @@ msgstr ""
 
 #: forms/preferences.py:356
 msgid "backups of each deck"
-msgstr "個を取っておきます"
+msgstr "個取っておきます"
 
 #: forms/preferences.py:352
 msgid "cards"
 msgstr "カード毎に保存する"
 
-#: forms/deckproperties.py:373 forms/deckproperties.py:374
-#: forms/deckproperties.py:375 forms/reschedule.py:83 forms/reschedule.py:85
+#: forms/deckproperties.py:359
+#: forms/deckproperties.py:360
+#: forms/deckproperties.py:361
+#: forms/reschedule.py:83
+#: forms/reschedule.py:85
 msgid "days"
 msgstr "日"
 
-#: ui/main.py:2344
+#: ui/main.py:2347
 msgid "early"
 msgstr ""
 
@@ -3191,35 +3259,36 @@ msgstr ""
 msgid "facts"
 msgstr "ファクト毎に保存する"
 
-#: ui/cardlist.py:214
+#: ui/cardlist.py:211
 #, python-format
 msgid "in %s"
 msgstr "後%s"
 
-#: forms/deckproperties.py:345
+#: forms/deckproperties.py:331
 msgid "label"
 msgstr ""
 
-#: ui/main.py:2342
+#: ui/main.py:2345
 #, fuzzy
 msgid "late"
 msgstr "削除"
 
-#: ui/importing.py:250
+#: ui/importing.py:202
 #, python-format
 msgid "mapped to <b>%s</b>"
 msgstr "<b>%s</b>へ写像しました"
 
-#: ui/importing.py:252
+#: ui/importing.py:204
 #, fuzzy
 msgid "mapped to <b>Tags</b>"
 msgstr "<b>%s</b>へ写像しました"
 
-#: forms/deckproperties.py:371 forms/deckproperties.py:372
+#: forms/deckproperties.py:357
+#: forms/deckproperties.py:358
 msgid "mins"
 msgstr "分"
 
-#: forms/deckproperties.py:356
+#: forms/deckproperties.py:342
 #, fuzzy
 msgid "option"
 msgstr "インポートオプション"
@@ -3230,112 +3299,78 @@ msgstr ""
 
 #~ msgid " (Ctrl+%d)"
 #~ msgstr " (Ctrl+%d)"
-
 #~ msgid "&Delete Fact"
 #~ msgstr "ファクトを削除(&D)"
-
 #~ msgid "&Download..."
 #~ msgstr "ダウンロード(&D)…"
-
 #~ msgid "&Get Plugins..."
 #~ msgstr "プラグインを取得(&G)…"
-
 #~ msgid "&Kanji Statistics"
 #~ msgstr "漢字の統計(&K)"
-
 #~ msgid "&Lookup"
 #~ msgstr "辞書で調べる(&L)"
-
 #~ msgid "...&expression on ALC"
 #~ msgstr "表現をALCで(&E)…"
-
 #~ msgid "...&kanji selection on Edict"
 #~ msgstr "選択されている漢字をALCで(&K)…"
-
 #~ msgid "...&meaning on ALC"
 #~ msgstr "意味をALCで(&M)…"
-
 #~ msgid "...&selection on ALC"
 #~ msgstr "選択をALCで(&S)…"
-
 #~ msgid "...&word selection on Edict"
 #~ msgstr "選択された言葉をEDICTで(&W)…"
-
 #~ msgid "123"
 #~ msgstr "123"
-
 #~ msgid "<a href=py:miss>Missing</a><br>"
 #~ msgstr "<a href=py:miss>必要の</a><br>"
-
 #~ msgid "<a href=py:non>Non-jouyou</a><br>"
 #~ msgstr "<a href=py:non>常用漢字以外の</a><br>"
-
 #~ msgid "<a href=py:seen>Seen</a><br>"
 #~ msgstr "<a href=py:seen>出たの</a><br>"
-
-#~ msgid "<h1>Advanced Scheduling</h1>"
-#~ msgstr "<h1>上級スケジュール設定</h1>"
-
+#~ msgid "<b>Suspended</b>"
+#~ msgstr "<b>保留された</b>"
 #~ msgid "Can't look up a selection with a newline."
 #~ msgstr "改行文字があると調べれることができません。"
-
 #~ msgid "Create Deck"
 #~ msgstr "単語帳を作る"
-
 #~ msgid "Ctrl+1"
 #~ msgstr "Ctrl+1"
-
 #~ msgid "Ctrl+2"
 #~ msgstr "Ctrl+2"
-
 #~ msgid "Ctrl+3"
 #~ msgstr "Ctrl+3"
-
 #~ msgid "Ctrl+4"
 #~ msgstr "Ctrl+4"
-
 #~ msgid "Ctrl+5"
 #~ msgstr "Ctrl+5"
-
 #~ msgid "Ctrl+Shift+r"
 #~ msgstr "Ctrl+Shift+R"
-
 #~ msgid "Current &Model..."
 #~ msgstr "現在のモデル(&M)…"
-
 #~ msgid "Download Deck"
 #~ msgstr "単語帳をダウンロード"
-
 #~ msgid "Empty selection."
 #~ msgstr "何も選択されていません。"
-
 #~ msgid "Get Shared..."
 #~ msgstr "公開のを取得…"
-
 #~ msgid "Import Text File"
 #~ msgstr "テキストファイルをインポート"
-
 #~ msgid "No expression in current card."
 #~ msgstr "現在のカードは、「表現」のフィールドは空白です。"
-
 #~ msgid "No meaning in current card."
 #~ msgstr "現在のカードは、「意味」のフィールドは空白です。"
-
 #~ msgid "Open Sa&mple..."
 #~ msgstr "例の単語帳を開く(&M)…"
-
-#~ msgid "Please check the proxy settings."
-#~ msgstr "プロキシの設定を確認してくださし。"
-
+#~ msgid "Please choose a field to sort by."
+#~ msgstr "フィールドの整列を選んでください。"
 #~ msgid "Repeat &Answer Audio"
 #~ msgstr "解答の音声を再生(&A)"
-
 #~ msgid "Repeat &Question Audio"
 #~ msgstr "質問の音声を再生(&Q)"
 
 #, fuzzy
 #~ msgid "Select tags to deactivate. Deselect tags to activate again."
 #~ msgstr "se保留させたいタグを選択してください。なお、活性化するためにタグを除外してください。"
-
 #~ msgid "Share..."
 #~ msgstr "公開する…"
+
