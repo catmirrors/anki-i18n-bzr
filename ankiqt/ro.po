@@ -6,9 +6,9 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: anki\n"
-"Report-Msgid-Bugs-To: FULL NAME <EMAIL@ADDRESS>\n"
-"POT-Creation-Date: 2009-06-30 12:55+0900\n"
-"PO-Revision-Date: 2009-07-02 17:33+0000\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2009-07-04 17:51+0900\n"
+"PO-Revision-Date: 2009-07-06 11:43+0000\n"
 "Last-Translator: Tacutu <Unknown>\n"
 "Language-Team: Romanian <ro@li.org>\n"
 "MIME-Version: 1.0\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n == 1 ? 0: (((n % 100 > 19) || ((n % 100 "
 "== 0) && (n != 0))) ? 2: 1));\n"
-"X-Launchpad-Export-Date: 2009-07-04 08:44+0000\n"
+"X-Launchpad-Export-Date: 2009-07-08 03:32+0000\n"
 "X-Generator: Launchpad (build Unknown)\n"
 
 #: ../ankiqt/ankiqt/ui/status.py:250
@@ -52,14 +52,14 @@ msgstr " (Alt+%d)"
 msgid " (Command+Option+%d)"
 msgstr " (Command+Option+%d)"
 
-#: ../ankiqt/ankiqt/ui/main.py:2120
+#: ../ankiqt/ankiqt/ui/main.py:2121
 msgid " (and proxy settings)"
 msgstr " (și configurări proxy)"
 
 #: ../ankiqt/ankiqt/ui/sync.py:167
 #, python-format
 msgid " * %s fetching payload..."
-msgstr ""
+msgstr " * %s se aduce încărcătura..."
 
 #: ../ankiqt/ankiqt/ui/sync.py:164
 #, python-format
@@ -73,7 +73,7 @@ msgstr " * %s nu mai există."
 
 #: ../ankiqt/ankiqt/forms/displayproperties.py:370
 msgid " <b>When editing (overrides above):</b>"
-msgstr ""
+msgstr " <b>La editare (prevalează opțiunile de mai sus):</b>"
 
 #: ../ankiqt/ankiqt/forms/displayproperties.py:366
 msgid " <b>When reviewing and editing:</b>"
@@ -83,16 +83,21 @@ msgstr " <b>La editare și recapitulare:</b>"
 msgid " It has been suspended."
 msgstr " A fost suspendat"
 
-#: ../ankiqt/ankiqt/ui/main.py:2350
+#: ../ankiqt/ankiqt/ui/main.py:2353
 msgid " Please ensure it is set correctly and then restart Anki."
-msgstr " Vă rog asigurațivă că este configurat corect și reporniți Anki"
+msgstr " Vă rog asigurați-vă că este configurat corect și reporniți Anki"
 
 #: ../ankiqt/ankiqt/ui/sync.py:169
 #, python-format
 msgid " applied %d modified cards."
-msgstr ""
+msgstr " s-au aplicat %d cartele modificate."
 
-#: ../ankiqt/ankiqt/ui/cardlist.py:1038
+#: ../ankiqt/ankiqt/ui/main.py:2702
+#, python-format
+msgid "%(a)d files exported to %(b)s.originals folder"
+msgstr "%(a)d fișiere exportate în dosarul %(b)s.originals"
+
+#: ../ankiqt/ankiqt/ui/cardlist.py:1044
 #, python-format
 msgid "%(a)d of %(b)d fact updated"
 msgid_plural "%(a)d of %(b)d facts updated"
@@ -115,7 +120,7 @@ msgstr[2] "%(name)s [%(facts)d de fapte]"
 msgid "%(partOf)d of %(totalSum)d"
 msgstr "%(partOf)d din %(totalSum)d"
 
-#: ../ankiqt/ankiqt/ui/main.py:2264
+#: ../ankiqt/ankiqt/ui/main.py:2267
 #, python-format
 msgid "%(path)s (%(due)d of %(cards)d due) - %(title)s"
 msgstr "%(path)s (%(due)d din %(cards)d plănuite) - %(title)s"
@@ -133,7 +138,7 @@ msgstr[2] "%6d de zile în urmă"
 msgid "%d exported."
 msgstr "%d exportate."
 
-#: ../ankiqt/ankiqt/ui/main.py:2698
+#: ../ankiqt/ankiqt/ui/main.py:2686
 #, python-format
 msgid "%d missing file found.<br>"
 msgid_plural "%d missing files found.<br>"
@@ -141,7 +146,7 @@ msgstr[0] "S-a găsit %d fișier lipsă.<br>"
 msgstr[1] "S-au găsit %d fișiere lipsă.<br>"
 msgstr[2] "S-au găsit %d de fișiere lipsă.<br>"
 
-#: ../ankiqt/ankiqt/ui/main.py:2687
+#: ../ankiqt/ankiqt/ui/main.py:2675
 #, python-format
 msgid "%d missing reference."
 msgid_plural "%d missing references."
@@ -157,12 +162,12 @@ msgstr[0] "%d selectată"
 msgstr[1] "%d selectate"
 msgstr[2] "%d selectate"
 
-#: ../ankiqt/ankiqt/ui/main.py:2701
+#: ../ankiqt/ankiqt/ui/main.py:2688
 #, python-format
 msgid "%d successfully retrieved."
-msgstr ""
+msgstr "%d obținut cu succes."
 
-#: ../ankiqt/ankiqt/ui/main.py:2689
+#: ../ankiqt/ankiqt/ui/main.py:2677
 #, python-format
 msgid "%d unused file removed."
 msgid_plural "%d unused files removed."
@@ -175,11 +180,11 @@ msgstr[2] "S-au șters %d de fișiere nefolosite."
 msgid "%s ago"
 msgstr "acum %s"
 
-#: ../ankiqt/ankiqt/forms/main.py:1446
+#: ../ankiqt/ankiqt/forms/main.py:1449
 msgid "&About..."
 msgstr "&Despre..."
 
-#: ../ankiqt/ankiqt/forms/cardlist.py:263
+#: ../ankiqt/ankiqt/forms/cardlist.py:270
 msgid "&Actions"
 msgstr "&Acțiuni"
 
@@ -189,7 +194,7 @@ msgstr "&Acțiuni"
 msgid "&Add"
 msgstr "&Adaugă"
 
-#: ../ankiqt/ankiqt/forms/main.py:1431
+#: ../ankiqt/ankiqt/forms/main.py:1434
 msgid "&Add Items..."
 msgstr "&Adaugă elemente..."
 
@@ -197,31 +202,31 @@ msgstr "&Adaugă elemente..."
 msgid "&Add Source"
 msgstr "&Adaugă sursă"
 
-#: ../ankiqt/ankiqt/forms/cardlist.py:268
+#: ../ankiqt/ankiqt/forms/cardlist.py:275
 msgid "&Add Tags..."
 msgstr "&Adaugă etichete"
 
-#: ../ankiqt/ankiqt/forms/main.py:1509
+#: ../ankiqt/ankiqt/forms/main.py:1512
 msgid "&Bury Fact"
 msgstr "În&groapă fapt"
 
-#: ../ankiqt/ankiqt/forms/main.py:1447
+#: ../ankiqt/ankiqt/forms/main.py:1450
 msgid "&Card Statistics"
 msgstr "Statistici &cartele"
 
-#: ../ankiqt/ankiqt/forms/main.py:1422
+#: ../ankiqt/ankiqt/forms/main.py:1425
 msgid "&Close"
 msgstr "În&chide"
 
-#: ../ankiqt/ankiqt/forms/cardlist.py:294
+#: ../ankiqt/ankiqt/forms/cardlist.py:301
 msgid "&Cram..."
 msgstr "To&ceală"
 
-#: ../ankiqt/ankiqt/forms/main.py:1449
+#: ../ankiqt/ankiqt/forms/main.py:1452
 msgid "&Deck Properties..."
 msgstr "&Proprietăți pachet..."
 
-#: ../ankiqt/ankiqt/forms/main.py:1440
+#: ../ankiqt/ankiqt/forms/main.py:1443
 msgid "&Deck Statistics"
 msgstr "Statistici &pachet"
 
@@ -231,7 +236,7 @@ msgstr "Statistici &pachet"
 msgid "&Delete"
 msgstr "Ș&terge"
 
-#: ../ankiqt/ankiqt/forms/main.py:1491
+#: ../ankiqt/ankiqt/forms/main.py:1494
 msgid "&Delete Card"
 msgstr "Ș&terge cartelă"
 
@@ -239,65 +244,65 @@ msgstr "Ș&terge cartelă"
 msgid "&Delete Source"
 msgstr "Ș&terge sursă"
 
-#: ../ankiqt/ankiqt/forms/cardlist.py:269
+#: ../ankiqt/ankiqt/forms/cardlist.py:276
 msgid "&Delete Tags..."
 msgstr "Ș&terge etichete..."
 
-#: ../ankiqt/ankiqt/forms/main.py:1484
+#: ../ankiqt/ankiqt/forms/main.py:1487
 msgid "&Disable All Plugins"
 msgstr "&Dezactivează toate modulele"
 
-#: ../ankiqt/ankiqt/forms/cardlist.py:289
+#: ../ankiqt/ankiqt/forms/cardlist.py:296
 msgid "&Documentation"
 msgstr "&Documentație"
 
-#: ../ankiqt/ankiqt/forms/main.py:1500
+#: ../ankiqt/ankiqt/forms/main.py:1503
 msgid "&Donate..."
 msgstr "D&onați..."
 
-#: ../ankiqt/ankiqt/forms/main.py:1410
+#: ../ankiqt/ankiqt/forms/main.py:1413
 msgid "&Download"
 msgstr "&Descarcă"
 
-#: ../ankiqt/ankiqt/forms/cardlist.py:262
+#: ../ankiqt/ankiqt/forms/cardlist.py:269
 #: ../ankiqt/ankiqt/forms/deckproperties.py:342
-#: ../ankiqt/ankiqt/forms/main.py:1408
+#: ../ankiqt/ankiqt/forms/main.py:1411
 msgid "&Edit"
-msgstr "&Editare"
+msgstr "&Editează"
 
-#: ../ankiqt/ankiqt/forms/main.py:1483
+#: ../ankiqt/ankiqt/forms/main.py:1486
 msgid "&Enable All Plugins"
 msgstr "Activ&ează toate modulele"
 
-#: ../ankiqt/ankiqt/forms/main.py:1409
+#: ../ankiqt/ankiqt/forms/main.py:1412
 msgid "&File"
 msgstr "&Fișier"
 
-#: ../ankiqt/ankiqt/forms/cardlist.py:276
+#: ../ankiqt/ankiqt/forms/cardlist.py:283
 msgid "&Find"
 msgstr "&Caută"
 
-#: ../ankiqt/ankiqt/forms/main.py:1457
+#: ../ankiqt/ankiqt/forms/main.py:1460
 msgid "&Fonts and Colours..."
 msgstr "&Fonturi și culori"
 
-#: ../ankiqt/ankiqt/forms/main.py:1470
+#: ../ankiqt/ankiqt/forms/main.py:1473
 msgid "&Forum..."
 msgstr "&Forum..."
 
-#: ../ankiqt/ankiqt/forms/cardlist.py:270
+#: ../ankiqt/ankiqt/forms/cardlist.py:277
 msgid "&Generate Cards..."
 msgstr "&Generează cartele..."
 
-#: ../ankiqt/ankiqt/forms/cardlist.py:264
+#: ../ankiqt/ankiqt/forms/cardlist.py:271
 msgid "&Go"
 msgstr "&Mergi"
 
-#: ../ankiqt/ankiqt/forms/main.py:1453
+#: ../ankiqt/ankiqt/forms/main.py:1456
 msgid "&Graphs..."
 msgstr "&Grafice..."
 
-#: ../ankiqt/ankiqt/forms/cardlist.py:265 ../ankiqt/ankiqt/forms/main.py:1407
+#: ../ankiqt/ankiqt/forms/cardlist.py:272 ../ankiqt/ankiqt/forms/main.py:1410
 msgid "&Help"
 msgstr "A&jutor"
 
@@ -305,101 +310,101 @@ msgstr "A&jutor"
 msgid "&Import"
 msgstr "&Importă"
 
-#: ../ankiqt/ankiqt/forms/main.py:1451
+#: ../ankiqt/ankiqt/forms/main.py:1454
 msgid "&Import..."
 msgstr "&Importă..."
 
-#: ../ankiqt/ankiqt/forms/cardlist.py:275
+#: ../ankiqt/ankiqt/forms/cardlist.py:282
 msgid "&Invert Selection"
 msgstr "&Inversează selecția"
 
-#: ../ankiqt/ankiqt/forms/cardlist.py:286
+#: ../ankiqt/ankiqt/forms/cardlist.py:293
 msgid "&Last Card"
 msgstr "U&ltima cartelă"
 
-#: ../ankiqt/ankiqt/forms/main.py:1390
+#: ../ankiqt/ankiqt/forms/main.py:1393
 msgid "&Learn More"
 msgstr "Învățați mai mu&lt"
 
-#: ../ankiqt/ankiqt/forms/main.py:1459
+#: ../ankiqt/ankiqt/forms/main.py:1462
 msgid "&Mark Fact"
 msgstr "&Marchează fapt"
 
-#: ../ankiqt/ankiqt/forms/main.py:1418
+#: ../ankiqt/ankiqt/forms/main.py:1421
 msgid "&New"
 msgstr "&Nou"
 
-#: ../ankiqt/ankiqt/forms/cardlist.py:280
+#: ../ankiqt/ankiqt/forms/cardlist.py:287
 msgid "&Next Card"
 msgstr "Cartela ur&mătoare"
 
-#: ../ankiqt/ankiqt/forms/main.py:1482
+#: ../ankiqt/ankiqt/forms/main.py:1485
 msgid "&Open Plugin Folder..."
 msgstr "Deschide d&osar module..."
 
-#: ../ankiqt/ankiqt/forms/main.py:1420
+#: ../ankiqt/ankiqt/forms/main.py:1423
 msgid "&Open..."
-msgstr "&Deschide..."
+msgstr "D&eschide..."
 
-#: ../ankiqt/ankiqt/forms/main.py:1437
+#: ../ankiqt/ankiqt/forms/main.py:1440
 msgid "&Preferences"
-msgstr "&Preferințe"
+msgstr "Pre&ferințe"
 
-#: ../ankiqt/ankiqt/forms/cardlist.py:282
+#: ../ankiqt/ankiqt/forms/cardlist.py:289
 msgid "&Previous Card"
-msgstr "C&artela anterioară"
+msgstr "Cartela a&nterioară"
 
-#: ../ankiqt/ankiqt/forms/main.py:1501
+#: ../ankiqt/ankiqt/forms/main.py:1504
 msgid "&Record Noise Profile..."
 msgstr "În&registrează profil zgomot..."
 
-#: ../ankiqt/ankiqt/forms/cardlist.py:274 ../ankiqt/ankiqt/forms/main.py:1490
+#: ../ankiqt/ankiqt/forms/cardlist.py:281 ../ankiqt/ankiqt/forms/main.py:1493
 msgid "&Redo"
 msgstr "&Repetă"
 
-#: ../ankiqt/ankiqt/forms/main.py:1444
+#: ../ankiqt/ankiqt/forms/main.py:1447
 msgid "&Report Bug..."
 msgstr "&Raportați eroare..."
 
-#: ../ankiqt/ankiqt/forms/cardlist.py:271
+#: ../ankiqt/ankiqt/forms/cardlist.py:278
 msgid "&Reschedule..."
 msgstr "&Re-planifică"
 
-#: ../ankiqt/ankiqt/forms/main.py:1425
+#: ../ankiqt/ankiqt/forms/main.py:1428
 msgid "&Save"
 msgstr "&Salvează"
 
-#: ../ankiqt/ankiqt/forms/main.py:1413
+#: ../ankiqt/ankiqt/forms/main.py:1416
 msgid "&Settings"
 msgstr "&Configurări"
 
-#: ../ankiqt/ankiqt/forms/cardlist.py:300
+#: ../ankiqt/ankiqt/forms/cardlist.py:307
 msgid "&Sort"
 msgstr "&Sortează"
 
-#: ../ankiqt/ankiqt/forms/main.py:1498
+#: ../ankiqt/ankiqt/forms/main.py:1501
 msgid "&Study Options..."
 msgstr "Opțiuni &studiu"
 
-#: ../ankiqt/ankiqt/forms/main.py:1462
+#: ../ankiqt/ankiqt/forms/main.py:1465
 msgid "&Suspend Card"
 msgstr "&Suspendă cartela"
 
-#: ../ankiqt/ankiqt/forms/cardlist.py:296
+#: ../ankiqt/ankiqt/forms/cardlist.py:303
 msgid "&Suspend Cards"
 msgstr "&Suspenă cartele"
 
-#: ../ankiqt/ankiqt/forms/main.py:1411
+#: ../ankiqt/ankiqt/forms/main.py:1414
 msgid "&Tools"
 msgstr "Unel&te"
 
-#: ../ankiqt/ankiqt/forms/cardlist.py:273 ../ankiqt/ankiqt/forms/main.py:1468
+#: ../ankiqt/ankiqt/forms/cardlist.py:280 ../ankiqt/ankiqt/forms/main.py:1471
 msgid "&Undo"
 msgstr "R&efă"
 
-#: ../ankiqt/ankiqt/forms/cardlist.py:297
+#: ../ankiqt/ankiqt/forms/cardlist.py:304
 msgid "&Unsuspend Cards"
-msgstr ""
+msgstr "De-s&uspendă cartele"
 
 #: ../ankiqt/ankiqt/ui/cardlist.py:444
 #, python-format
@@ -451,19 +456,19 @@ msgstr "<b>1: Din nou (Necoapte)</b>"
 
 #: ../ankiqt/ankiqt/forms/deckproperties.py:365
 msgid "<b>1: Failure Multiplier</b>"
-msgstr ""
+msgstr "<b>1: Multiplicator la greșeli</b>"
 
 #: ../ankiqt/ankiqt/forms/deckproperties.py:363
 msgid "<b>2: Initial Hard Interval</b>"
-msgstr "<b>2: Intervalul initial pentru ,,Dificil''</b>"
+msgstr "<b>2: Intervalul inițial pentru ,,Dificil''</b>"
 
 #: ../ankiqt/ankiqt/forms/deckproperties.py:358
 msgid "<b>3: Initial Good Interval</b>"
-msgstr "<b>3: Intervalul initial pentru ,,Bine''</b>"
+msgstr "<b>3: Intervalul inițial pentru ,,Bine''</b>"
 
 #: ../ankiqt/ankiqt/forms/deckproperties.py:357
 msgid "<b>4: Initial Easy Interval</b>"
-msgstr "<b>4: Intervalul initial pentru ,,Ușor''</b>"
+msgstr "<b>4: Intervalul inițial pentru ,,Ușor''</b>"
 
 #: ../ankiqt/ankiqt/forms/modelproperties.py:320
 msgid "<b>Answer</b>"
@@ -547,7 +552,7 @@ msgstr "<b>Nume</b>"
 msgid "<b>New Model</b>:"
 msgstr "<b>Model nou</b>:"
 
-#: ../ankiqt/ankiqt/forms/main.py:1384
+#: ../ankiqt/ankiqt/forms/main.py:1387
 msgid "<b>New cards per day:</b>"
 msgstr "<b>Cartele noi pe zi:</b>"
 
@@ -557,7 +562,7 @@ msgstr "<b>Ziua începe la ora</b>"
 
 #: ../ankiqt/ankiqt/ui/main.py:1149
 msgid "<b>New<br>Today</b>"
-msgstr "<b>Noi<br>pentru azi</b>"
+msgstr "<b>Noi<br>azi</b>"
 
 #: ../ankiqt/ankiqt/forms/changemodel.py:75
 msgid "<b>Old Model</b>:"
@@ -576,17 +581,17 @@ msgstr "<b>Întrebare</b>"
 msgid "<b>Replace With</b>:"
 msgstr "<b>Înlocuiește cu</b>:"
 
-#: ../ankiqt/ankiqt/forms/main.py:1382
+#: ../ankiqt/ankiqt/forms/main.py:1385
 msgid "<b>Session limit (minutes):</b>"
 msgstr "<b>Limită sesiune (minute):</b>"
 
-#: ../ankiqt/ankiqt/forms/main.py:1386
-msgid "<b>Session limit (questions):"
-msgstr "<b>Limită pe sesiune (întrebări):"
+#: ../ankiqt/ankiqt/forms/main.py:1389
+msgid "<b>Session limit (questions)</b>:"
+msgstr "<b>Limită pe sesiune (întrebări)</b>:"
 
 #: ../ankiqt/ankiqt/forms/deckproperties.py:374
 msgid "<b>Show failed cards early</b>"
-msgstr "<b>Arată repede cartelele ratate</b>"
+msgstr "<b>Arată repede cartelele gresite</b>"
 
 #: ../ankiqt/ankiqt/forms/modelproperties.py:297
 msgid "<b>Spacing multipler</b>"
@@ -647,7 +652,7 @@ msgstr ""
 
 #: ../ankiqt/ankiqt/ui/sync.py:155
 msgid "<br><br>Checking deck subscriptions..."
-msgstr ""
+msgstr "<br><br>Se verifică pachete abonate..."
 
 #: ../ankiqt/ankiqt/ui/graphs.py:206
 msgid "<h1>Added</h1>"
@@ -669,6 +674,10 @@ msgid ""
 "<a href=\"http://ichi2.net/anki/download/index.html#changes\">here</a>.\n"
 "<br><br>"
 msgstr ""
+"<h1>Anki a fost actualizat</h1>Anki %s a fost publicat.<br>\n"
+"Detalii despre noua versiune\n"
+"<a href=\"http://ichi2.net/anki/download/index.html#changes\">aici</a>.\n"
+"<br><br>"
 
 #: ../ankiqt/ankiqt/forms/preferences.py:348
 msgid "<h1>Autosaving</h1>"
@@ -704,7 +713,7 @@ msgstr "<h1>Planificate cumulativ</h1>"
 msgid "<h1>Current card</h1>"
 msgstr "<h1>Cartela curentă</h1>"
 
-#: ../ankiqt/ankiqt/forms/main.py:1393
+#: ../ankiqt/ankiqt/forms/main.py:1396
 msgid "<h1>Decks</h1>"
 msgstr "<h1>Pachete</h1>"
 
@@ -747,7 +756,7 @@ msgstr "<h1>Limbă</h1>"
 msgid "<h1>Last card</h1>"
 msgstr "<h1>Ultima cartelă</h1>"
 
-#: ../ankiqt/ankiqt/ui/main.py:1943
+#: ../ankiqt/ankiqt/ui/main.py:1944
 msgid "<h1>Learning More</h1>Click the clock in the toolbar to finish."
 msgstr "<h1>Învățați mai mult</h1>Clic pe ceasun din bară pentru a termina."
 
@@ -787,7 +796,7 @@ msgstr "<h1>Reprize</h1>"
 msgid "<h1>Review Time</h1>"
 msgstr "<h1>Timp pentru recapitulare</h1>"
 
-#: ../ankiqt/ankiqt/ui/main.py:1949
+#: ../ankiqt/ankiqt/ui/main.py:1950
 msgid "<h1>Reviewing Early</h1>Click the clock in the toolbar to finish."
 msgstr ""
 "<h1>Recapitulați mai devreme</h1>Clic pe ceasul de pe bara pentru a termina."
@@ -870,17 +879,17 @@ msgstr ""
 msgid "About Anki"
 msgstr "Despre Anki"
 
-#: ../ankiqt/ankiqt/forms/activetags.py:41
-msgid "Active Tags"
-msgstr "Etichete active"
-
-#: ../ankiqt/ankiqt/forms/main.py:1412
+#: ../ankiqt/ankiqt/forms/main.py:1415
 msgid "Ad&vanced"
 msgstr "A&vansat"
 
 #: ../ankiqt/ankiqt/ui/addcards.py:65 ../ankiqt/ankiqt/ui/addcards.py:128
 msgid "Add"
 msgstr "Adaugă"
+
+#: ../ankiqt/ankiqt/forms/cardlist.py:309
+msgid "Add &Items"
+msgstr "Adaugă &elemente"
 
 #: ../ankiqt/ankiqt/ui/addcards.py:70
 msgid "Add (shortcut: command+return)"
@@ -907,7 +916,7 @@ msgstr "Adăugare material"
 msgid "Add Model"
 msgstr "Adaugă model"
 
-#: ../ankiqt/ankiqt/ui/cardlist.py:787
+#: ../ankiqt/ankiqt/ui/cardlist.py:788
 msgid "Add Tags"
 msgstr "Adaugă etichete"
 
@@ -915,11 +924,11 @@ msgstr "Adaugă etichete"
 msgid "Add a picture (F3)"
 msgstr "Adaugă o imagine (F3)"
 
-#: ../ankiqt/ankiqt/ui/facteditor.py:845
+#: ../ankiqt/ankiqt/ui/facteditor.py:848
 msgid "Add an image"
 msgstr "Adaugă o imagine"
 
-#: ../ankiqt/ankiqt/ui/facteditor.py:875
+#: ../ankiqt/ankiqt/ui/facteditor.py:878
 msgid "Add audio"
 msgstr "Adaugă sonor"
 
@@ -931,14 +940,14 @@ msgstr "Adaugă sonor/video (F4)"
 msgid "Add hidden char to text (fixes Thai on OSX)"
 msgstr "Adaugă caracter ascuns în text (soluție pentru tailandeză în OSX)"
 
-#: ../ankiqt/ankiqt/forms/main.py:1432
+#: ../ankiqt/ankiqt/forms/main.py:1435
 msgid "Add new items to Anki by typing them in"
-msgstr ""
+msgstr "Introduceți noi elemente"
 
 #: ../ankiqt/ankiqt/ui/modelchooser.py:179
 #, python-format
 msgid "Add: %s"
-msgstr ""
+msgstr "Adaugă: %s"
 
 #: ../ankiqt/ankiqt/ui/graphs.py:151
 msgid "Added"
@@ -954,11 +963,11 @@ msgstr "S-au adăugat %(num)d cartele pentru <a href=\"%(id)d\">%(str)s</a>."
 msgid "Advanced"
 msgstr "Avansat"
 
-#: ../ankiqt/ankiqt/forms/main.py:1400
+#: ../ankiqt/ankiqt/forms/main.py:1403
 msgid "Again"
 msgstr "Din nou"
 
-#: ../ankiqt/ankiqt/ui/cardlist.py:1006
+#: ../ankiqt/ankiqt/ui/cardlist.py:1012
 msgid "All Fields"
 msgstr "Toate câmpurile"
 
@@ -979,7 +988,7 @@ msgstr "Deja în mod ,,toceală''. Închideti pachetul înainte."
 msgid "Alt+%d"
 msgstr "Alt+%d"
 
-#: ../ankiqt/ankiqt/ui/main.py:2722
+#: ../ankiqt/ankiqt/ui/main.py:2714
 msgid "Alt+m"
 msgstr "Alt+m"
 
@@ -991,7 +1000,7 @@ msgstr "Temă diferită"
 msgid "Always open last deck on startup"
 msgstr "La pornire, deschide mereu ultimul pachet"
 
-#: ../ankiqt/ankiqt/ui/facteditor.py:931
+#: ../ankiqt/ankiqt/ui/facteditor.py:934
 #, python-format
 msgid "An error occured while opening %s"
 msgstr "Eroare la deschiderea %s"
@@ -1019,7 +1028,7 @@ msgid ""
 "An error occurred. Please:<p>\n"
 "<ol>\n"
 "<li><b>Restart Anki</b>.\n"
-"<li><b>Tools > Advanced > Check DB</b>.\n"
+"<li><b>Tools > Advanced > Full Database Check</b>.\n"
 "</ol>\n"
 "If it does not fix the problem, please copy the following<br>\n"
 "into a bug report:<br>\n"
@@ -1027,13 +1036,13 @@ msgstr ""
 "A apărut o eroare. Încercați să:<p>\n"
 "<ol>\n"
 "<li><b>Reporniți Anki</b>.\n"
-"<li><b>Accesați Unelte > Advansat > Verifică baza de date</b>.\n"
+"<li><b>Accesați Unelte > Advansat > Verifică baza de date complet</b>.\n"
 "</ol>\n"
-"Dacă problema nu se rezolvă, copiați următoarele și trimiteți<br>\n"
-"un raport de defecțiune:<br>\n"
+"Dacă problema nu se rezolvă, copiați următoarele și trimiteți-le<br>\n"
+"într-un un raport de defecțiune:<br>\n"
 
-#: ../ankiqt/ankiqt/ui/deckproperties.py:188 ../ankiqt/ankiqt/ui/main.py:2662
-#: ../ankiqt/ankiqt/forms/main.py:1378 ../ankiqt/ankiqt/forms/sort.py:45
+#: ../ankiqt/ankiqt/ui/deckproperties.py:188 ../ankiqt/ankiqt/ui/main.py:2650
+#: ../ankiqt/ankiqt/forms/main.py:1381 ../ankiqt/ankiqt/forms/sort.py:45
 #: ../ankiqt/ankiqt/forms/syncdeck.py:42
 msgid "Anki"
 msgstr "Anki"
@@ -1043,7 +1052,7 @@ msgid ""
 "Anki is a friendly, intelligent spaced learning system. It's free and open "
 "source."
 msgstr ""
-"Anki este un system de învățare spațiată, inteligent și ușor de folosit. "
+"Anki este un sistem de învățare spațiată, inteligent și ușor de folosit. "
 "Este liber și are surse publice."
 
 #: ../ankiqt/ankiqt/ui/main.py:1288
@@ -1061,7 +1070,7 @@ msgstr "Răspuns"
 
 #: ../ankiqt/ankiqt/forms/displayproperties.py:363
 msgid "Answer alignment"
-msgstr ""
+msgstr "Aliniere răspuns"
 
 #: ../ankiqt/ankiqt/forms/displayproperties.py:358
 msgid "Answer colour"
@@ -1075,14 +1084,16 @@ msgstr "Font răspuns"
 msgid "Answer size"
 msgstr "Mărime răspuns"
 
-#: ../ankiqt/ankiqt/forms/main.py:1460
+#: ../ankiqt/ankiqt/forms/main.py:1463
 msgid ""
 "Apply the 'marked' tag to this fact, so you find it later in the browser"
 msgstr ""
+"Aplică acestul fapt eticheta ,,marcat'', ca să îl puteți găsi ulterior în "
+"navigator."
 
 #: ../ankiqt/ankiqt/ui/sync.py:141
 msgid "Applying reply..."
-msgstr ""
+msgstr "Se aplică replica...."
 
 #: ../ankiqt/ankiqt/forms/importing.py:103
 msgid "Auto-detect file format"
@@ -1091,7 +1102,7 @@ msgstr "Auto-detectare format fișier"
 #: ../ankiqt/ankiqt/ui/importing.py:159
 #, python-format
 msgid "Auto-detected &delimiter: %s"
-msgstr ""
+msgstr "&Delimitare autodetectată: %s"
 
 #: ../ankiqt/ankiqt/ui/status.py:234 ../ankiqt/ankiqt/ui/status.py:239
 msgid "Average time per answer: "
@@ -1109,10 +1120,6 @@ msgstr "Culoare fundal"
 msgid "Bold text (Ctrl+b)"
 msgstr "Text aldin (Ctrl+b)"
 
-#: ../ankiqt/ankiqt/ui/preferences.py:30
-msgid "Brazillian Portuguese"
-msgstr "Portugheză braziliană"
-
 #: ../ankiqt/ankiqt/ui/main.py:90
 #, python-format
 msgid ""
@@ -1124,28 +1131,29 @@ msgstr ""
 "\n"
 "%s"
 
-#: ../ankiqt/ankiqt/forms/main.py:1434
+#: ../ankiqt/ankiqt/forms/main.py:1437
 msgid "Brows&e Items..."
-msgstr ""
+msgstr "Na&vighează elemente..."
 
-#: ../ankiqt/ankiqt/forms/cardlist.py:260
+#: ../ankiqt/ankiqt/forms/cardlist.py:267
 msgid "Browse Items"
-msgstr ""
+msgstr "Navighează elemente"
 
-#: ../ankiqt/ankiqt/forms/main.py:1435
+#: ../ankiqt/ankiqt/forms/main.py:1438
 msgid "Browse and edit all items"
-msgstr ""
+msgstr "Navighează și editează toate elementele"
 
 #: ../ankiqt/ankiqt/ui/cardlist.py:528
 #, python-format
 msgid "Browser (%(cur)d of %(tot)d card shown; %(sel)s)"
 msgid_plural "Browser (%(cur)d of %(tot)d cards shown; %(sel)s)"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Navigator (afișată %(cur)d cartelă din %(tot)d; %(sel)s)"
+msgstr[1] "Navigator (afișate %(cur)d cartele din %(tot)d; %(sel)s)"
+msgstr[2] "Navigator (afișate %(cur)d de cartele din %(tot)d; %(sel)s)"
 
 #: ../ankiqt/ankiqt/forms/editfont.py:59
 msgid "Browser Font"
-msgstr ""
+msgstr "Font navigator"
 
 #: ../ankiqt/ankiqt/ui/cardlist.py:496
 msgid "Building Index..."
@@ -1165,23 +1173,23 @@ msgstr ""
 "taburi, virgule, etc. Dacă Anki nu detectează corect caracterul,\n"
 "îl puteți specifica aici. Folosiți \\t pentru tab."
 
-#: ../ankiqt/ankiqt/forms/main.py:1479
+#: ../ankiqt/ankiqt/forms/main.py:1482
 msgid "C&ram..."
 msgstr "&Toceală"
 
-#: ../ankiqt/ankiqt/forms/main.py:1494
+#: ../ankiqt/ankiqt/forms/main.py:1497
 msgid "Cache LaTeX"
-msgstr ""
+msgstr "Cache LaTeX"
 
-#: ../ankiqt/ankiqt/ui/cardlist.py:904
+#: ../ankiqt/ankiqt/ui/cardlist.py:905
 msgid "Can only change one model at a time."
 msgstr "Nu se poate schimba decît un model o dată."
 
-#: ../ankiqt/ankiqt/ui/cardlist.py:860 ../ankiqt/ankiqt/ui/cardlist.py:998
+#: ../ankiqt/ankiqt/ui/cardlist.py:861 ../ankiqt/ankiqt/ui/cardlist.py:1004
 msgid "Can only operate on one model at a time."
 msgstr "Nu se poate opera decît pe un model o dată."
 
-#: ../ankiqt/ankiqt/ui/main.py:2677
+#: ../ankiqt/ankiqt/ui/main.py:2665
 msgid "Cancel"
 msgstr "Anulare"
 
@@ -1232,21 +1240,21 @@ msgstr "Cartele/sesiune:"
 msgid "Change"
 msgstr "Modifică"
 
-#: ../ankiqt/ankiqt/ui/cardlist.py:1211
+#: ../ankiqt/ankiqt/ui/cardlist.py:1217
 #, python-format
 msgid "Change %s to:"
 msgstr "Schimbă %s în:"
 
-#: ../ankiqt/ankiqt/forms/cardlist.py:291
+#: ../ankiqt/ankiqt/forms/cardlist.py:298
 msgid "Change &Model..."
 msgstr "Modifică &Model..."
 
-#: ../ankiqt/ankiqt/ui/cardlist.py:911
+#: ../ankiqt/ankiqt/ui/cardlist.py:912
 #: ../ankiqt/ankiqt/forms/changemodel.py:74
 msgid "Change Model"
 msgstr "Modifică Model"
 
-#: ../ankiqt/ankiqt/forms/main.py:1477
+#: ../ankiqt/ankiqt/forms/main.py:1480
 msgid "Check Media Database..."
 msgstr "Verifică baza de date multimedia..."
 
@@ -1258,26 +1266,18 @@ msgstr "Verificare completă"
 msgid "Check due counts again (F5)"
 msgstr "Verifică din nou suma de cartele planificate (F5)"
 
-#: ../ankiqt/ankiqt/forms/main.py:1474
+#: ../ankiqt/ankiqt/forms/main.py:1477
 msgid "Check the database for errors"
 msgstr "Verifică baza de date"
 
-#: ../ankiqt/ankiqt/forms/main.py:1478
+#: ../ankiqt/ankiqt/forms/main.py:1481
 msgid "Check the files in the media directory"
 msgstr "Verifică fișierele din dosarul multimedia"
 
 #: ../ankiqt/ankiqt/ui/main.py:1063
 #, python-format
 msgid "Checking deck %(x)d of %(y)d..."
-msgstr ""
-
-#: ../ankiqt/ankiqt/ui/preferences.py:31
-msgid "Chinese - Simplified"
-msgstr "Chineză - simplificată"
-
-#: ../ankiqt/ankiqt/ui/preferences.py:32
-msgid "Chinese - Traditional"
-msgstr "Chineză - tradițională"
+msgstr "Se verifică pachetul  %(x)d din %(y)d..."
 
 #: ../ankiqt/ankiqt/ui/facteditor.py:216
 msgid "Choose colour (F7 then F5)"
@@ -1285,11 +1285,11 @@ msgstr "Alege culoare (F7, apoi F5)"
 
 #: ../ankiqt/ankiqt/ui/exporting.py:66
 msgid "Choose file to export to"
-msgstr ""
+msgstr "Alegeti fișierul în care se exportă"
 
-#: ../ankiqt/ankiqt/forms/main.py:1486
+#: ../ankiqt/ankiqt/forms/main.py:1489
 msgid "Choose the categories to show during review"
-msgstr ""
+msgstr "Alegeți categoriile care vor fi arătate la recapitulare"
 
 #: ../ankiqt/ankiqt/ui/status.py:228
 msgid "Click the bars to learn more."
@@ -1310,11 +1310,11 @@ msgstr "Închide"
 
 #: ../ankiqt/ankiqt/ui/addcards.py:186
 msgid "Close and lose current input?"
-msgstr ""
+msgstr "Închid și pierd ce ați introdus?"
 
-#: ../ankiqt/ankiqt/forms/main.py:1423
+#: ../ankiqt/ankiqt/forms/main.py:1426
 msgid "Close this deck and return to the deck browser"
-msgstr ""
+msgstr "Închide acest pachet și întoarce-te la navigatorul de pachete"
 
 #: ../ankiqt/ankiqt/ui/facteditor.py:292
 msgid "Cloze (F9)"
@@ -1323,13 +1323,13 @@ msgstr "Text lacunar (F9)"
 #: ../ankiqt/ankiqt/ui/modelproperties.py:304
 #, python-format
 msgid "Compare with field '%s'"
-msgstr ""
+msgstr "Compară cu câmpul '%s'"
 
-#: ../ankiqt/ankiqt/forms/main.py:1438
+#: ../ankiqt/ankiqt/forms/main.py:1441
 msgid "Configure interface language and options"
 msgstr "Configurează limba interfeței și alte opțiuni"
 
-#: ../ankiqt/ankiqt/forms/main.py:1499
+#: ../ankiqt/ankiqt/forms/main.py:1502
 msgid "Configure review options"
 msgstr "Configurează opțiuni recapitulare"
 
@@ -1341,7 +1341,7 @@ msgstr "Conectare..."
 msgid "Continue &Reviewing"
 msgstr "Continuă &recapitularea"
 
-#: ../ankiqt/ankiqt/forms/main.py:1380
+#: ../ankiqt/ankiqt/forms/main.py:1383
 msgid "Continue Reviewing"
 msgstr "Continuă recapitularea"
 
@@ -1352,11 +1352,11 @@ msgstr "Copiază: %s"
 
 #: ../ankiqt/ankiqt/ui/status.py:243
 msgid "Correct first time: "
-msgstr "Corecte din prima: "
+msgstr "Corecte prima dată: "
 
 #: ../ankiqt/ankiqt/ui/status.py:232 ../ankiqt/ankiqt/ui/status.py:237
 msgid "Correct over a month: "
-msgstr ""
+msgstr "Mature corecte: "
 
 #: ../ankiqt/ankiqt/ui/status.py:230
 msgid "Correct today: "
@@ -1364,7 +1364,7 @@ msgstr "Corecte azi: "
 
 #: ../ankiqt/ankiqt/ui/status.py:241
 msgid "Correct under a month: "
-msgstr ""
+msgstr "Necoapte corecte: "
 
 #: ../ankiqt/ankiqt/ui/main.py:191
 msgid "Couldn't play sound. Please install mplayer."
@@ -1374,11 +1374,11 @@ msgstr "Nu se poate reda sunetul. Instalați mplayer."
 msgid "Cram"
 msgstr "Toceală"
 
-#: ../ankiqt/ankiqt/ui/cardlist.py:891
+#: ../ankiqt/ankiqt/ui/cardlist.py:892
 msgid "Cram selected cards in new deck?"
-msgstr ""
+msgstr "Creez un pachet cu cartelele selectate pentru toceală?"
 
-#: ../ankiqt/ankiqt/forms/main.py:1395
+#: ../ankiqt/ankiqt/forms/main.py:1398
 msgid "Create"
 msgstr "Creează"
 
@@ -1389,26 +1389,26 @@ msgstr "Creează '%s' pe server"
 
 #: ../ankiqt/ankiqt/ui/cardlist.py:234 ../ankiqt/ankiqt/ui/cardlist.py:434
 msgid "Created"
-msgstr ""
+msgstr "Creată"
 
 #: ../ankiqt/ankiqt/ui/main.py:1188
 #, python-format
 msgid "Ctrl+Alt+%d"
 msgstr "Ctrl+Alt+%d"
 
-#: ../ankiqt/ankiqt/forms/main.py:1433
+#: ../ankiqt/ankiqt/forms/cardlist.py:310 ../ankiqt/ankiqt/forms/main.py:1436
 msgid "Ctrl+D"
 msgstr "Ctrl+D"
 
-#: ../ankiqt/ankiqt/forms/cardlist.py:267 ../ankiqt/ankiqt/forms/main.py:1493
+#: ../ankiqt/ankiqt/forms/cardlist.py:274 ../ankiqt/ankiqt/forms/main.py:1496
 msgid "Ctrl+Del"
 msgstr "Ctrl+Del"
 
-#: ../ankiqt/ankiqt/forms/main.py:1489
+#: ../ankiqt/ankiqt/forms/main.py:1492
 msgid "Ctrl+E"
 msgstr "Ctrl+E"
 
-#: ../ankiqt/ankiqt/forms/cardlist.py:287
+#: ../ankiqt/ankiqt/forms/cardlist.py:294
 msgid "Ctrl+End"
 msgstr "Ctrl+End"
 
@@ -1416,7 +1416,7 @@ msgstr "Ctrl+End"
 msgid "Ctrl+Enter"
 msgstr "Ctrl+Enter"
 
-#: ../ankiqt/ankiqt/forms/cardlist.py:277 ../ankiqt/ankiqt/forms/main.py:1436
+#: ../ankiqt/ankiqt/forms/cardlist.py:284 ../ankiqt/ankiqt/forms/main.py:1439
 msgid "Ctrl+F"
 msgstr "Ctrl+F"
 
@@ -1424,31 +1424,31 @@ msgstr "Ctrl+F"
 msgid "Ctrl+F9"
 msgstr "Ctrl+F9"
 
-#: ../ankiqt/ankiqt/forms/cardlist.py:285
+#: ../ankiqt/ankiqt/forms/cardlist.py:292
 msgid "Ctrl+Home"
 msgstr "Ctrl+Home"
 
-#: ../ankiqt/ankiqt/forms/main.py:1461
+#: ../ankiqt/ankiqt/forms/main.py:1464
 msgid "Ctrl+M"
 msgstr "Ctrl+M"
 
-#: ../ankiqt/ankiqt/forms/cardlist.py:281 ../ankiqt/ankiqt/forms/main.py:1419
+#: ../ankiqt/ankiqt/forms/cardlist.py:288 ../ankiqt/ankiqt/forms/main.py:1422
 msgid "Ctrl+N"
 msgstr "Ctrl+N"
 
-#: ../ankiqt/ankiqt/forms/main.py:1421
+#: ../ankiqt/ankiqt/forms/main.py:1424
 msgid "Ctrl+O"
 msgstr "Ctrl+O"
 
-#: ../ankiqt/ankiqt/forms/cardlist.py:283 ../ankiqt/ankiqt/forms/main.py:1439
+#: ../ankiqt/ankiqt/forms/cardlist.py:290 ../ankiqt/ankiqt/forms/main.py:1442
 msgid "Ctrl+P"
 msgstr "Ctrl+P"
 
-#: ../ankiqt/ankiqt/forms/main.py:1417
+#: ../ankiqt/ankiqt/forms/main.py:1420
 msgid "Ctrl+Q"
 msgstr "Ctrl+Q"
 
-#: ../ankiqt/ankiqt/forms/main.py:1514
+#: ../ankiqt/ankiqt/forms/main.py:1517
 msgid "Ctrl+R"
 msgstr "Ctrl+R"
 
@@ -1456,35 +1456,35 @@ msgstr "Ctrl+R"
 msgid "Ctrl+Return"
 msgstr "Ctrl+Return"
 
-#: ../ankiqt/ankiqt/forms/main.py:1427
+#: ../ankiqt/ankiqt/forms/main.py:1430
 msgid "Ctrl+S"
 msgstr "Ctrl+S"
 
-#: ../ankiqt/ankiqt/forms/main.py:1511
+#: ../ankiqt/ankiqt/forms/main.py:1514
 msgid "Ctrl+Shift+B"
 msgstr "Ctrl+Shift+B"
 
-#: ../ankiqt/ankiqt/forms/cardlist.py:279
+#: ../ankiqt/ankiqt/forms/cardlist.py:286
 msgid "Ctrl+Shift+F"
 msgstr "Ctrl+Shift+F"
 
-#: ../ankiqt/ankiqt/forms/cardlist.py:301 ../ankiqt/ankiqt/forms/main.py:1464
+#: ../ankiqt/ankiqt/forms/cardlist.py:308 ../ankiqt/ankiqt/forms/main.py:1467
 msgid "Ctrl+Shift+S"
 msgstr "Ctrl+Shift+S"
 
-#: ../ankiqt/ankiqt/forms/cardlist.py:299
+#: ../ankiqt/ankiqt/forms/cardlist.py:306
 msgid "Ctrl+T"
 msgstr "Ctrl+T"
 
-#: ../ankiqt/ankiqt/forms/main.py:1424
+#: ../ankiqt/ankiqt/forms/main.py:1427
 msgid "Ctrl+W"
 msgstr "Ctrl+W"
 
-#: ../ankiqt/ankiqt/forms/main.py:1430
+#: ../ankiqt/ankiqt/forms/main.py:1433
 msgid "Ctrl+Y"
 msgstr "Ctrl+Y"
 
-#: ../ankiqt/ankiqt/forms/main.py:1469
+#: ../ankiqt/ankiqt/forms/main.py:1472
 msgid "Ctrl+Z"
 msgstr "Ctrl+Z"
 
@@ -1516,7 +1516,7 @@ msgstr "Ctrl+u"
 msgid "Cumulative"
 msgstr "Cumulativ"
 
-#: ../ankiqt/ankiqt/forms/cardlist.py:261
+#: ../ankiqt/ankiqt/forms/cardlist.py:268
 msgid "Current Card"
 msgstr "Cartela curentă"
 
@@ -1524,19 +1524,15 @@ msgstr "Cartela curentă"
 msgid "Customize Models"
 msgstr "Personalizare modele"
 
-#: ../ankiqt/ankiqt/forms/main.py:1458
+#: ../ankiqt/ankiqt/forms/main.py:1461
 msgid "Customize fonts, colours and alignment"
 msgstr "Personalizare fonturi, culori și aliniere"
 
-#: ../ankiqt/ankiqt/forms/main.py:1450
+#: ../ankiqt/ankiqt/forms/main.py:1453
 msgid "Customize syncing, scheduling, priorities and models"
 msgstr "Personalizare sincronizare, planificare, priorități și modele"
 
-#: ../ankiqt/ankiqt/ui/preferences.py:33
-msgid "Czech"
-msgstr "Cehă"
-
-#: ../ankiqt/ankiqt/ui/main.py:2654
+#: ../ankiqt/ankiqt/ui/main.py:2642
 #, python-format
 msgid ""
 "Database optimized.\n"
@@ -1563,7 +1559,7 @@ msgid "Deck is already open."
 msgstr "Pachet deja deschis."
 
 #: ../ankiqt/ankiqt/ui/main.py:1210 ../ankiqt/ankiqt/ui/main.py:1702
-#: ../ankiqt/ankiqt/forms/cardlist.py:266
+#: ../ankiqt/ankiqt/forms/cardlist.py:273
 msgid "Delete"
 msgstr "Șterge"
 
@@ -1572,47 +1568,51 @@ msgstr "Șterge"
 msgid "Delete %s?"
 msgstr "Șterg %s?"
 
-#: ../ankiqt/ankiqt/ui/cardlist.py:773
+#: ../ankiqt/ankiqt/ui/cardlist.py:774
 msgid "Delete Cards"
 msgstr "Șterge cartele"
 
-#: ../ankiqt/ankiqt/ui/main.py:2675
+#: ../ankiqt/ankiqt/ui/main.py:2663
 msgid "Delete Refs"
-msgstr ""
+msgstr "Șterge referințe"
 
-#: ../ankiqt/ankiqt/ui/cardlist.py:798
+#: ../ankiqt/ankiqt/ui/cardlist.py:799
 msgid "Delete Tags"
 msgstr "Șterge etichete"
 
 #: ../ankiqt/ankiqt/forms/preferences.py:368
 msgid "Delete original media on add"
-msgstr ""
+msgstr "Șterge fișierul multimedia original la adăugare"
 
-#: ../ankiqt/ankiqt/forms/main.py:1492
+#: ../ankiqt/ankiqt/forms/main.py:1495
 msgid "Delete the currently displayed card"
-msgstr ""
+msgstr "Șterge cartela afișată."
 
 #: ../ankiqt/ankiqt/ui/sync.py:133
 msgid "Determining differences..."
 msgstr "Se determină diferențele"
 
+#: ../ankiqt/ankiqt/forms/infodialog.py:36
+msgid "Dialog"
+msgstr "Dialog"
+
 #: ../ankiqt/ankiqt/ui/modelproperties.py:326
 msgid "Disa&ble"
-msgstr ""
+msgstr "De&zactivează"
 
 #: ../ankiqt/ankiqt/ui/importing.py:31
 msgid "Discard field"
-msgstr ""
+msgstr "Elimină câmp"
 
 #: ../ankiqt/ankiqt/forms/preferences.py:335
 msgid "Display"
 msgstr "Afișare"
 
-#: ../ankiqt/ankiqt/forms/main.py:1480
+#: ../ankiqt/ankiqt/forms/main.py:1483
 msgid "Do an extra review of specified cards before a test"
-msgstr ""
+msgstr "Faceți o recapitulare suplimentară înaintea unui examen"
 
-#: ../ankiqt/ankiqt/forms/main.py:1442
+#: ../ankiqt/ankiqt/forms/main.py:1445
 msgid "Documentation"
 msgstr "Documentație"
 
@@ -1620,31 +1620,31 @@ msgstr "Documentație"
 msgid "Don't ask me to type in the answer"
 msgstr "Nu mă pune să scriu răspunsul"
 
-#: ../ankiqt/ankiqt/forms/main.py:1394
+#: ../ankiqt/ankiqt/forms/main.py:1397
 msgid "Download"
 msgstr "Descarcă"
 
-#: ../ankiqt/ankiqt/forms/main.py:1515
+#: ../ankiqt/ankiqt/forms/main.py:1518
 msgid "Download Missing Media"
 msgstr "Descarcă multimedia lipsă"
 
 #: ../ankiqt/ankiqt/ui/getshared.py:36
 msgid "Download Shared Deck"
-msgstr ""
+msgstr "Descarcă pachet comun"
 
 #: ../ankiqt/ankiqt/ui/getshared.py:38
 msgid "Download Shared Plugin"
-msgstr ""
+msgstr "Descarcă modul comun"
 
-#: ../ankiqt/ankiqt/forms/main.py:1506
+#: ../ankiqt/ankiqt/forms/main.py:1509
 msgid "Download a deck that people have shared publicly"
 msgstr "Descarcă un pachet pus la dispoziție de alții"
 
-#: ../ankiqt/ankiqt/forms/main.py:1504
+#: ../ankiqt/ankiqt/forms/main.py:1507
 msgid "Download a deck that you synced from another computer"
-msgstr ""
+msgstr "Descarcă un pachet sincronizat pe un alt computer"
 
-#: ../ankiqt/ankiqt/forms/main.py:1508
+#: ../ankiqt/ankiqt/forms/main.py:1511
 msgid "Download a plugin to add new features or change Anki's behaviour"
 msgstr ""
 "Descarcă un modul pentru noi funcționalități sau modificarea "
@@ -1655,7 +1655,7 @@ msgstr ""
 msgid "Downloaded %dKB"
 msgstr "S-au descărcat %dKO"
 
-#: ../ankiqt/ankiqt/ui/main.py:2159
+#: ../ankiqt/ankiqt/ui/main.py:2160
 #, python-format
 msgid "Downloaded %dKB from server..."
 msgstr "S-au descărcat %dKO de pe server"
@@ -1672,16 +1672,16 @@ msgstr "Descărcări"
 #: ../ankiqt/ankiqt/ui/cardlist.py:391 ../ankiqt/ankiqt/ui/cardlist.py:436
 #: ../ankiqt/ankiqt/ui/graphs.py:148
 msgid "Due"
-msgstr "Plănuită"
+msgstr "Plănuite"
 
-#: ../ankiqt/ankiqt/forms/main.py:1416
+#: ../ankiqt/ankiqt/forms/main.py:1419
 msgid "E&xit"
-msgstr ""
+msgstr "Ieși&re"
 
 #: ../ankiqt/ankiqt/ui/status.py:216
 #, python-format
 msgid "ETA: <b>%(timeLeft)s</b>"
-msgstr ""
+msgstr "Timp rămas (estimat): <b>%(timeLeft)s</b>"
 
 #: ../ankiqt/ankiqt/ui/cardlist.py:242 ../ankiqt/ankiqt/ui/cardlist.py:439
 msgid "Ease"
@@ -1689,69 +1689,65 @@ msgstr "Ușurință"
 
 #: ../ankiqt/ankiqt/ui/graphs.py:153
 msgid "Eases"
-msgstr ""
+msgstr "Nivel dificultate"
 
-#: ../ankiqt/ankiqt/forms/main.py:1406
+#: ../ankiqt/ankiqt/forms/main.py:1409
 msgid "Easy"
 msgstr "Ușor"
 
-#: ../ankiqt/ankiqt/ui/facteditor.py:468
+#: ../ankiqt/ankiqt/ui/facteditor.py:471
 msgid "Edit"
 msgstr "Editează"
 
-#: ../ankiqt/ankiqt/forms/main.py:1487
+#: ../ankiqt/ankiqt/forms/main.py:1490
 msgid "Edit &Current..."
-msgstr ""
+msgstr "Editează &cartela curentă"
 
-#: ../ankiqt/ankiqt/forms/main.py:1488
+#: ../ankiqt/ankiqt/forms/main.py:1491
 msgid "Edit the currently displayed item"
-msgstr ""
+msgstr "Editează elementul afișat acum"
 
 #: ../ankiqt/ankiqt/ui/modelproperties.py:328
 msgid "Ena&ble"
-msgstr ""
+msgstr "A&ctivează"
 
-#: ../ankiqt/ankiqt/ui/main.py:2000
+#: ../ankiqt/ankiqt/ui/main.py:2001
 msgid "Enable syncing, choose a name, then sync again."
-msgstr ""
+msgstr "Activați sincronizarea, alegeți un nume și resoncronizați."
 
-#: ../ankiqt/ankiqt/ui/preferences.py:29
-msgid "English"
-msgstr "Engleză"
-
-#: ../ankiqt/ankiqt/ui/cardlist.py:785
+#: ../ankiqt/ankiqt/ui/cardlist.py:786
 msgid "Enter tags to add:"
-msgstr ""
+msgstr "Scrieți etichetele de adăugat:"
 
-#: ../ankiqt/ankiqt/ui/cardlist.py:796
+#: ../ankiqt/ankiqt/ui/cardlist.py:797
 msgid "Enter tags to delete:"
-msgstr ""
+msgstr "Scrieți etichetele de șters:"
 
-#: ../ankiqt/ankiqt/ui/preferences.py:34
-msgid "Estonian"
-msgstr "Estonă"
-
-#: ../ankiqt/ankiqt/forms/main.py:1455
+#: ../ankiqt/ankiqt/forms/main.py:1458
 msgid "Expor&t..."
-msgstr ""
+msgstr "Expor&tă..."
 
 #: ../ankiqt/ankiqt/forms/exporting.py:54
 msgid "Export"
 msgstr "Exportă"
 
+#: ../ankiqt/ankiqt/forms/main.py:1519
+msgid "Export Original Files"
+msgstr "Exportă fișiere în original"
+
 #: ../ankiqt/ankiqt/ui/exporting.py:48
 msgid "Export..."
 msgstr "Exportă..."
 
-#: ../ankiqt/ankiqt/forms/cardlist.py:278
+#: ../ankiqt/ankiqt/forms/cardlist.py:285
 msgid "F&act"
-msgstr ""
+msgstr "F&apt"
 
-#: ../ankiqt/ankiqt/forms/cardlist.py:284
+#: ../ankiqt/ankiqt/forms/cardlist.py:291
 msgid "F&irst Card"
-msgstr ""
+msgstr "Pr&ima cartelă"
 
-#: ../ankiqt/ankiqt/forms/cardlist.py:290 ../ankiqt/ankiqt/forms/main.py:1443
+#: ../ankiqt/ankiqt/forms/cardlist.py:297 ../ankiqt/ankiqt/forms/main.py:1446
 msgid "F1"
 msgstr "F1"
 
@@ -1768,7 +1764,7 @@ msgid "F4"
 msgstr "F4"
 
 #: ../ankiqt/ankiqt/ui/facteditor.py:252 ../ankiqt/ankiqt/ui/main.py:1218
-#: ../ankiqt/ankiqt/forms/main.py:1467
+#: ../ankiqt/ankiqt/forms/main.py:1470
 msgid "F5"
 msgstr "F5"
 
@@ -1794,33 +1790,33 @@ msgstr "F9"
 
 #: ../ankiqt/ankiqt/ui/cardlist.py:440
 msgid "Fact Created"
-msgstr ""
+msgstr "Creare fapt"
 
 #: ../ankiqt/ankiqt/ui/getshared.py:142
 msgid "Facts"
-msgstr ""
+msgstr "Fapte"
 
-#: ../ankiqt/ankiqt/ui/main.py:2146
+#: ../ankiqt/ankiqt/ui/main.py:2147
 msgid "Failed to upload media. Please run 'check media db'."
-msgstr ""
+msgstr "Multimedia nu s-a putut încărca. Verificați baza de date multimedia."
 
 #: ../ankiqt/ankiqt/ui/sync.py:119
 msgid "Fetching summary from server..."
-msgstr ""
+msgstr "Se aduce sumarul de pe server..."
 
-#: ../ankiqt/ankiqt/forms/main.py:1392
+#: ../ankiqt/ankiqt/forms/main.py:1395
 msgid "Fi&nish"
-msgstr ""
+msgstr "Î&ncheiați"
 
 #: ../ankiqt/ankiqt/ui/displayproperties.py:192
 #, python-format
 msgid "Field %(num)d: %(name)s"
-msgstr ""
+msgstr "Câmpul %(num)d: %(name)s"
 
 #: ../ankiqt/ankiqt/ui/modelproperties.py:78
 #, python-format
 msgid "Field %(num)d: %(name)s [%(cards)s non-empty]"
-msgstr ""
+msgstr "Câmpul %(num)d: %(name)s [%(cards)s cu conținut]"
 
 #: ../ankiqt/ankiqt/ui/modelproperties.py:134
 #: ../ankiqt/ankiqt/ui/modelproperties.py:152
@@ -1831,39 +1827,35 @@ msgstr "Câmp %d"
 #: ../ankiqt/ankiqt/ui/importing.py:247
 #, python-format
 msgid "Field <b>%d</b> of file is:"
-msgstr ""
+msgstr "Câmpul <b>%d</b> al fișierului este:"
 
 #: ../ankiqt/ankiqt/forms/importing.py:104
 msgid "Field mapping"
-msgstr ""
+msgstr "Transformare câmpuri"
 
 #: ../ankiqt/ankiqt/forms/changemodel.py:78
 #: ../ankiqt/ankiqt/forms/displayproperties.py:373
 msgid "Fields"
 msgstr "Câmpuri"
 
-#: ../ankiqt/ankiqt/forms/cardlist.py:298
+#: ../ankiqt/ankiqt/forms/cardlist.py:305
 msgid "Fil&ters"
 msgstr "Fil&tre"
 
-#: ../ankiqt/ankiqt/forms/cardlist.py:293
+#: ../ankiqt/ankiqt/forms/cardlist.py:300
 msgid "Find and Re&place..."
-msgstr ""
+msgstr "Caută și î&nlocuiește"
 
-#: ../ankiqt/ankiqt/ui/cardlist.py:1011
+#: ../ankiqt/ankiqt/ui/cardlist.py:1017
 #: ../ankiqt/ankiqt/forms/findreplace.py:60
 msgid "Find and Replace"
-msgstr ""
-
-#: ../ankiqt/ankiqt/ui/preferences.py:35
-msgid "Finnish"
-msgstr "Finlandeză"
+msgstr "Caută și înlocuiește"
 
 #: ../ankiqt/ankiqt/ui/graphs.py:152
 msgid "First Answered"
-msgstr ""
+msgstr "Răspuns dat prima oară"
 
-#: ../ankiqt/ankiqt/forms/cardlist.py:295
+#: ../ankiqt/ankiqt/forms/cardlist.py:302
 msgid "Font..."
 msgstr "Fonturi..."
 
@@ -1884,36 +1876,28 @@ msgstr "Uit %s?"
 msgid "Forget removes the deck from the list without deleting."
 msgstr ",,Uită'' elimină pachetul din listă, fără a-l șterge."
 
-#: ../ankiqt/ankiqt/ui/preferences.py:36
-msgid "French"
-msgstr "Franceză"
-
-#: ../ankiqt/ankiqt/forms/main.py:1512
+#: ../ankiqt/ankiqt/forms/main.py:1515
 msgid "Full Database Check..."
 msgstr "Verifică baza de date complet..."
 
 #: ../ankiqt/ankiqt/forms/modelproperties.py:311
 msgid "General && Fields"
-msgstr ""
+msgstr "General && Câmpuri"
 
-#: ../ankiqt/ankiqt/ui/cardlist.py:870
+#: ../ankiqt/ankiqt/ui/cardlist.py:871
 #: ../ankiqt/ankiqt/forms/addcardmodels.py:34
 msgid "Generate Cards"
 msgstr "Generează cartele"
 
-#: ../ankiqt/ankiqt/ui/cardlist.py:876
+#: ../ankiqt/ankiqt/ui/cardlist.py:877
 msgid "Generating Cards..."
 msgstr "Se generează cartele..."
 
-#: ../ankiqt/ankiqt/ui/preferences.py:37
-msgid "German"
-msgstr "Germană"
-
 #: ../ankiqt/ankiqt/forms/share.py:73
 msgid "Get Shared Decks/Plugins"
-msgstr ""
+msgstr "Obține pachete/module comune"
 
-#: ../ankiqt/ankiqt/forms/main.py:1404
+#: ../ankiqt/ankiqt/forms/main.py:1407
 msgid "Good"
 msgstr "Bine"
 
@@ -1925,13 +1909,13 @@ msgstr "Editor HTML"
 msgid "HTML Editor (Ctrl+F9)"
 msgstr "Editor HTML (Ctrl+F9)"
 
-#: ../ankiqt/ankiqt/forms/main.py:1402
+#: ../ankiqt/ankiqt/forms/main.py:1405
 msgid "Hard"
 msgstr "Dificil"
 
 #: ../ankiqt/ankiqt/ui/addcards.py:80
 #: ../ankiqt/ankiqt/forms/displayproperties.py:374
-#: ../ankiqt/ankiqt/forms/main.py:1389
+#: ../ankiqt/ankiqt/forms/main.py:1392
 msgid "Help"
 msgstr "Ajutor"
 
@@ -1945,7 +1929,7 @@ msgstr "Gazdă"
 
 #: ../ankiqt/ankiqt/ui/deckproperties.py:84
 msgid "ID"
-msgstr ""
+msgstr "ID"
 
 #: ../ankiqt/ankiqt/ui/about.py:31
 msgid ""
@@ -1956,17 +1940,17 @@ msgstr "Dacă ați contribuit dar nu sunteți pe listă, contactați-ne."
 msgid "Ignore this update"
 msgstr "Ignoră această actualizare"
 
-#: ../ankiqt/ankiqt/ui/facteditor.py:844
+#: ../ankiqt/ankiqt/ui/facteditor.py:847
 msgid "Images (*.jpg *.png *.gif *.tiff *.svg *.tif *.jpeg)"
 msgstr "Imagini (*.jpg *.png *.gif *.tiff *.svg *.tif *.jpeg)"
 
 #: ../ankiqt/ankiqt/ui/importing.py:89 ../ankiqt/ankiqt/ui/importing.py:169
 #: ../ankiqt/ankiqt/forms/changemap.py:39
-#: ../ankiqt/ankiqt/forms/importing.py:99 ../ankiqt/ankiqt/forms/main.py:1396
+#: ../ankiqt/ankiqt/forms/importing.py:99 ../ankiqt/ankiqt/forms/main.py:1399
 msgid "Import"
 msgstr "Importă"
 
-#: ../ankiqt/ankiqt/forms/main.py:1452
+#: ../ankiqt/ankiqt/forms/main.py:1455
 msgid "Import cards from text files, Anki files and more"
 msgstr "Importă cartele din fișiere text, Anki sau altele"
 
@@ -1991,13 +1975,17 @@ msgstr "Import eșuat.\n"
 msgid "Importing..."
 msgstr "Se importă..."
 
-#: ../ankiqt/ankiqt/forms/main.py:1485
+#: ../ankiqt/ankiqt/forms/main.py:1488
 msgid "Inactive &Tags..."
 msgstr "E&tichete inactive..."
 
+#: ../ankiqt/ankiqt/forms/activetags.py:41
+msgid "Inactive Tags"
+msgstr "Etichete inactive"
+
 #: ../ankiqt/ankiqt/forms/exporting.py:57
 msgid "Include scheduling information"
-msgstr ""
+msgstr "Include planificarea"
 
 #: ../ankiqt/ankiqt/forms/exporting.py:58
 msgid "Include tags"
@@ -2008,7 +1996,7 @@ msgstr "Include etichete"
 msgid "Interval"
 msgstr "Interval"
 
-#: ../ankiqt/ankiqt/ui/cardlist.py:1029
+#: ../ankiqt/ankiqt/ui/cardlist.py:1035
 msgid "Invalid regular expression."
 msgstr "Expresie regulată eronată."
 
@@ -2016,14 +2004,15 @@ msgstr "Expresie regulată eronată."
 msgid "Invert"
 msgstr "Inversează"
 
-#: ../ankiqt/ankiqt/ui/main.py:2347
+#: ../ankiqt/ankiqt/ui/main.py:2350
 #, python-format
 msgid "It is %(sec)d second %(type)s.\n"
 msgid_plural "It is %(sec)d seconds %(type)s.\n"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Este %(sec)d secundă %(type)s.\n"
+msgstr[1] "Este %(sec)d secunde %(type)s.\n"
+msgstr[2] "Este %(sec)d de secunde %(type)s.\n"
 
-#: ../ankiqt/ankiqt/ui/main.py:2102
+#: ../ankiqt/ankiqt/ui/main.py:2103
 #, python-format
 msgid ""
 "It is off by %d second.\n"
@@ -2032,31 +2021,26 @@ msgid_plural ""
 "It is off by %d seconds.\n"
 "\n"
 msgstr[0] ""
+"Este dereglat cu %d secundă.\n"
+"\n"
 msgstr[1] ""
-
-#: ../ankiqt/ankiqt/ui/preferences.py:38
-msgid "Italian"
-msgstr "Italiană"
+"Este dereglat cu %d secunde.\n"
+"\n"
+msgstr[2] ""
+"Este dereglat cu %d de secunde.\n"
+"\n"
 
 #: ../ankiqt/ankiqt/ui/facteditor.py:150
 msgid "Italic text (Ctrl+i)"
 msgstr "Text cursiv (Ctrl+i)"
 
-#: ../ankiqt/ankiqt/ui/preferences.py:39
-msgid "Japanese"
-msgstr "Japoneză"
-
 #: ../ankiqt/ankiqt/forms/preferences.py:355
 msgid "Keep"
 msgstr "Păstrează"
 
-#: ../ankiqt/ankiqt/ui/preferences.py:40
-msgid "Korean"
-msgstr "Coreeană"
-
 #: ../ankiqt/ankiqt/ui/cardlist.py:244 ../ankiqt/ankiqt/ui/cardlist.py:441
 msgid "Lapses"
-msgstr ""
+msgstr "Rateuri"
 
 #: ../ankiqt/ankiqt/ui/facteditor.py:304
 msgid "Latex (Ctrl+l then l)"
@@ -2064,11 +2048,11 @@ msgstr "Latex (Ctrl+l, apoi l)"
 
 #: ../ankiqt/ankiqt/ui/facteditor.py:315
 msgid "Latex equation (Ctrl+l then e)"
-msgstr "ecuație Latex (Ctrl+l, apoi e)"
+msgstr "Ecuație Latex (Ctrl+l, apoi e)"
 
 #: ../ankiqt/ankiqt/ui/facteditor.py:326
 msgid "Latex math environment (Ctrl+l then m)"
-msgstr ""
+msgstr "Mediu matematic Latex (Ctrl+l, apoi m)"
 
 #: ../ankiqt/ankiqt/ui/cardlist.py:393
 msgid "Leech"
@@ -2093,20 +2077,20 @@ msgstr "Jurnal import:\n"
 #: ../ankiqt/ankiqt/ui/importing.py:157
 #, python-format
 msgid "Manual &delimiter: %s"
-msgstr ""
+msgstr "&Delimitare manuală: %s"
 
 #: ../ankiqt/ankiqt/ui/importing.py:24
 #, python-format
 msgid "Map to %s"
-msgstr ""
+msgstr "Transformă în %s"
 
 #: ../ankiqt/ankiqt/ui/importing.py:30
 msgid "Map to Tags"
-msgstr ""
+msgstr "Transformă în etichete"
 
 #: ../ankiqt/ankiqt/ui/cardlist.py:387
 msgid "Marked"
-msgstr ""
+msgstr "Marcate"
 
 #: ../ankiqt/ankiqt/forms/deckproperties.py:359
 #: ../ankiqt/ankiqt/forms/deckproperties.py:360
@@ -2117,7 +2101,7 @@ msgstr "Max"
 
 #: ../ankiqt/ankiqt/forms/preferences.py:369
 msgid "Max deck name length in deck browser:"
-msgstr ""
+msgstr "Lungime maximă a numelui pachetului în navigator:"
 
 #: ../ankiqt/ankiqt/forms/deckproperties.py:355
 #: ../ankiqt/ankiqt/forms/deckproperties.py:356
@@ -2142,45 +2126,41 @@ msgstr "Modele && Priorități"
 #: ../ankiqt/ankiqt/ui/cardlist.py:236 ../ankiqt/ankiqt/ui/cardlist.py:435
 #: ../ankiqt/ankiqt/ui/getshared.py:142 ../ankiqt/ankiqt/ui/getshared.py:146
 msgid "Modified"
-msgstr ""
+msgstr "Modificată"
 
-#: ../ankiqt/ankiqt/ui/preferences.py:41
-msgid "Mongolian"
-msgstr "Mongolă"
-
-#: ../ankiqt/ankiqt/ui/main.py:1208 ../ankiqt/ankiqt/forms/main.py:1388
+#: ../ankiqt/ankiqt/ui/main.py:1208 ../ankiqt/ankiqt/forms/main.py:1391
 msgid "More"
 msgstr "Mai mult"
 
 #: ../ankiqt/ankiqt/forms/modelproperties.py:302
 #: ../ankiqt/ankiqt/forms/modelproperties.py:315
 msgid "Move &Up"
-msgstr ""
+msgstr "&Urcă"
 
 #: ../ankiqt/ankiqt/forms/modelproperties.py:305
 #: ../ankiqt/ankiqt/forms/modelproperties.py:317
 msgid "Move Dow&n"
-msgstr ""
+msgstr "Co&boară"
 
 #: ../ankiqt/ankiqt/forms/modelproperties.py:316
 msgid "Move selected card model down"
-msgstr ""
+msgstr "Coboară modelul selectat"
 
 #: ../ankiqt/ankiqt/forms/modelproperties.py:314
 msgid "Move selected card model up"
-msgstr ""
+msgstr "Urcă  modelul selectat"
 
 #: ../ankiqt/ankiqt/forms/modelproperties.py:304
 msgid "Move selected field down"
-msgstr ""
+msgstr "Coboară câmpul selectat"
 
 #: ../ankiqt/ankiqt/forms/modelproperties.py:301
 msgid "Move selected field up"
-msgstr ""
+msgstr "Urcă câmpul selectat"
 
-#: ../ankiqt/ankiqt/ui/cardlist.py:1292
+#: ../ankiqt/ankiqt/ui/cardlist.py:1303
 msgid "Must map at least one template."
-msgstr ""
+msgstr "Trebuie transformat cel puțin un șablon."
 
 #: ../ankiqt/ankiqt/ui/deckproperties.py:85
 msgid "Name"
@@ -2206,15 +2186,15 @@ msgstr "Total noi:"
 msgid "Next colour (F7 then F8)"
 msgstr "Următoarea culoare (F7, apoi F8)"
 
-#: ../ankiqt/ankiqt/ui/facteditor.py:790
+#: ../ankiqt/ankiqt/ui/facteditor.py:793
 msgid "Next field must be blank."
 msgstr "Următorul cîmp trebuie să fie gol."
 
-#: ../ankiqt/ankiqt/ui/main.py:1830 ../ankiqt/ankiqt/ui/main.py:1867
+#: ../ankiqt/ankiqt/ui/main.py:1830 ../ankiqt/ankiqt/ui/main.py:1868
 msgid "No cards matched the provided tags."
 msgstr "Nici o cartelă nu are etichetele selectate"
 
-#: ../ankiqt/ankiqt/ui/facteditor.py:1046
+#: ../ankiqt/ankiqt/ui/facteditor.py:1049
 msgid "No cards to preview."
 msgstr "Nu există cartele pentru previzualizare"
 
@@ -2224,27 +2204,23 @@ msgstr "Nu s-au găsit modificări."
 
 #: ../ankiqt/ankiqt/ui/main.py:1648
 msgid "No current card or last card."
-msgstr ""
+msgstr "Nu există cartelă curentă sau precedentă."
 
 #: ../ankiqt/ankiqt/ui/cardlist.py:395
 msgid "No fact tags"
-msgstr "Nu există etichete pentru fapt"
+msgstr "Fără etichete pentru fapt"
 
-#: ../ankiqt/ankiqt/ui/main.py:2695
+#: ../ankiqt/ankiqt/ui/main.py:2683
 msgid "No media URLs defined for this deck."
-msgstr ""
+msgstr "Pentru acest pachet nu s-a definit nici un URL multimedia."
 
-#: ../ankiqt/ankiqt/ui/preferences.py:42
-msgid "Norwegian"
-msgstr "Norvegiană"
-
-#: ../ankiqt/ankiqt/ui/cardlist.py:1207
+#: ../ankiqt/ankiqt/ui/cardlist.py:1213
 msgid "Nothing"
 msgstr "Nimic"
 
 #: ../ankiqt/ankiqt/ui/getshared.py:110
 msgid "Nothing selected."
-msgstr ""
+msgstr "Nu e selectat nimic."
 
 #: ../ankiqt/ankiqt/ui/main.py:1184
 msgid "Open"
@@ -2254,43 +2230,43 @@ msgstr "Deschide"
 msgid "Open Recent Deck"
 msgstr "Deschide pachet recent"
 
-#: ../ankiqt/ankiqt/forms/main.py:1513
+#: ../ankiqt/ankiqt/forms/main.py:1516
 msgid "Open Recent..."
-msgstr ""
+msgstr "Deschide fișiere recente..."
 
 #: ../ankiqt/ankiqt/ui/main.py:937
 msgid "Open deck"
 msgstr "Deschide pachet"
 
-#: ../ankiqt/ankiqt/forms/main.py:1445
+#: ../ankiqt/ankiqt/forms/main.py:1448
 msgid "Open the bug tracker"
-msgstr ""
+msgstr "Raportați o problemă"
 
 #: ../ankiqt/ankiqt/ui/main.py:1194
 #, python-format
 msgid "Open this deck%s"
 msgstr "Deschide acest pachet %s"
 
-#: ../ankiqt/ankiqt/forms/main.py:1475
+#: ../ankiqt/ankiqt/forms/main.py:1478
 msgid "Optimize Database"
 msgstr "Optimizează baza de date"
 
 #: ../ankiqt/ankiqt/ui/main.py:1570
 msgid "Ordering..."
-msgstr ""
+msgstr "Se ordonează..."
 
 #: ../ankiqt/ankiqt/ui/sync.py:217
 #, python-format
 msgid "Overwrite '%s' on server"
-msgstr ""
+msgstr "Suprascrie '%s' pe server"
 
-#: ../ankiqt/ankiqt/forms/main.py:1414
+#: ../ankiqt/ankiqt/forms/main.py:1417
 msgid "P&lugins"
 msgstr "Modu&le"
 
 #: ../ankiqt/ankiqt/ui/exporting.py:17
 msgid "Packaged Anki Deck (*.zip)"
-msgstr ""
+msgstr "Pachet Anki arhivat (*.zip)"
 
 #: ../ankiqt/ankiqt/forms/preferences.py:337
 #: ../ankiqt/ankiqt/forms/preferences.py:344
@@ -2303,117 +2279,118 @@ msgstr "Parolă:"
 
 #: ../ankiqt/ankiqt/ui/status.py:227
 msgid "Performance"
-msgstr ""
+msgstr "Performanță"
 
-#: ../ankiqt/ankiqt/forms/main.py:1503
+#: ../ankiqt/ankiqt/forms/main.py:1506
 msgid "Personal Deck..."
 msgstr "Pachet personal..."
 
-#: ../ankiqt/ankiqt/forms/main.py:1466
+#: ../ankiqt/ankiqt/forms/main.py:1469
 msgid "Play the last-played audio again"
-msgstr ""
+msgstr "Redă din nou ultimul sunet redat"
 
 #: ../ankiqt/ankiqt/ui/modelproperties.py:165
 msgid "Please add a new field first."
-msgstr ""
+msgstr "Adăugați întâi un nou câmp."
 
 #: ../ankiqt/ankiqt/ui/modelproperties.py:380
 msgid "Please add a new template first."
-msgstr ""
+msgstr "Adăugați întâi un nou șablon."
 
 #: ../ankiqt/ankiqt/ui/deckproperties.py:149
 msgid "Please add another model first."
-msgstr ""
+msgstr "Adăugați întâi un alt model."
 
 #: ../ankiqt/ankiqt/forms/sort.py:46
 msgid "Please choose a field to sort by."
-msgstr ""
+msgstr "Selectați un câmp după care să sortez"
 
 #: ../ankiqt/ankiqt/ui/sync.py:70
 msgid "Please double-check your username/password."
-msgstr ""
+msgstr "Verificați-vă parola și numele de utilizator"
 
 #: ../ankiqt/ankiqt/ui/modelproperties.py:408
 msgid "Please enable a different template first."
-msgstr ""
+msgstr "Activați un șablon diferit întâi."
 
-#: ../ankiqt/ankiqt/ui/cardlist.py:841
+#: ../ankiqt/ankiqt/ui/cardlist.py:842
 msgid "Please enter a valid start and end range."
-msgstr ""
+msgstr "Scrieți un interval valid de început și sfârșit."
 
-#: ../ankiqt/ankiqt/ui/facteditor.py:908
+#: ../ankiqt/ankiqt/ui/facteditor.py:911
 msgid ""
 "Please install <a href=\"http://www.thalictrum.com/software/lame-"
 "3.97.dmg.gz\">lame</a>\n"
 "to enable recording."
 msgstr ""
+"Instalați <a href=\"http://www.thalictrum.com/software/lame-"
+"3.97.dmg.gz\">lame</a>\n"
+"pentru a permite înregistrarea."
 
 #: ../ankiqt/ankiqt/ui/main.py:1674
 msgid "Please install python-matplotlib to access graphs."
-msgstr ""
+msgstr "Instalați python-matplotlib pentru grafice."
 
-#: ../ankiqt/ankiqt/ui/main.py:2620
+#: ../ankiqt/ankiqt/ui/main.py:2608
 msgid "Please restart Anki before checking the DB."
-msgstr ""
+msgstr "Reporniți Anki înainte de verificarea bazei de date."
 
 #: ../ankiqt/ankiqt/ui/getshared.py:229
 msgid "Plugin downloaded. Please restart Anki."
-msgstr ""
-
-#: ../ankiqt/ankiqt/ui/preferences.py:43
-msgid "Polish"
-msgstr ""
+msgstr "Modul descărcat. Reporniți Anki."
 
 #: ../ankiqt/ankiqt/forms/preferences.py:345
 msgid "Port"
-msgstr ""
+msgstr "Port"
 
-#: ../ankiqt/ankiqt/forms/main.py:1495
+#: ../ankiqt/ankiqt/forms/main.py:1498
 msgid "Pre-generate PNG images of LaTeX cards"
-msgstr ""
+msgstr "Pre-generează imagini PNG din cartele LaTeX"
 
 #: ../ankiqt/ankiqt/forms/preferences.py:326
 msgid "Preferences"
-msgstr ""
+msgstr "Preferințe"
 
 #: ../ankiqt/ankiqt/ui/sync.py:122
 msgid "Preparing full sync..."
-msgstr ""
+msgstr "Se pregătește sincronizarea completă..."
 
 #: ../ankiqt/ankiqt/forms/modelproperties.py:307
 msgid "Prevent duplicates"
-msgstr ""
+msgstr "Blochează dublurile"
 
 #: ../ankiqt/ankiqt/forms/preferences.py:333
 msgid "Prevent edits until answer shown"
-msgstr ""
+msgstr "Blochează editarea pînă cînd răspunsul estre afișat"
 
 #: ../ankiqt/ankiqt/forms/modelproperties.py:309
 msgid "Prevent empty entries"
-msgstr ""
+msgstr "Blochează elemente goale"
 
 #: ../ankiqt/ankiqt/forms/displayproperties.py:377
 msgid "Preview"
-msgstr ""
+msgstr "Previzualizare"
 
 #: ../ankiqt/ankiqt/ui/facteditor.py:279
 msgid "Preview (F2)"
-msgstr ""
+msgstr "Previzualizare (F2)"
 
 #: ../ankiqt/ankiqt/forms/previewcards.py:37
 msgid "Preview Cards"
-msgstr ""
+msgstr "Previzualizare cartele"
 
 #: ../ankiqt/ankiqt/ui/facteditor.py:193
 msgid "Previous colour (F7 then F6)"
-msgstr ""
+msgstr "Culoarea anterioară (F7, apoi F6)"
 
-#: ../ankiqt/ankiqt/ui/main.py:2635
+#: ../ankiqt/ankiqt/ui/main.py:2623
 #, python-format
 msgid ""
 "Problems found:\n"
 "%s"
 msgstr ""
+"Probleme găsite:\n"
+"%s"
 
 #: ../ankiqt/ankiqt/ui/graphs.py:253 ../ankiqt/ankiqt/ui/graphs.py:284
 #: ../ankiqt/ankiqt/ui/utils.py:223
@@ -2422,498 +2399,518 @@ msgstr "Se procesează..."
 
 #: ../ankiqt/ankiqt/forms/preferences.py:330
 msgid "Put space between question and answer"
-msgstr ""
+msgstr "Pune spațiu între întrebare și răspuns"
 
 #: ../ankiqt/ankiqt/ui/cardlist.py:48 ../ankiqt/ankiqt/ui/cardlist.py:432
 msgid "Question"
-msgstr ""
+msgstr "Întrebare"
 
 #: ../ankiqt/ankiqt/forms/displayproperties.py:360
 msgid "Question alignment"
-msgstr ""
+msgstr "Aliniere întrebare"
 
 #: ../ankiqt/ankiqt/forms/displayproperties.py:362
 msgid "Question colour"
-msgstr ""
+msgstr "Culoare întrebare"
 
 #: ../ankiqt/ankiqt/forms/displayproperties.py:356
 msgid "Question font"
-msgstr ""
+msgstr "Font întrebare"
 
 #: ../ankiqt/ankiqt/forms/displayproperties.py:361
 msgid "Question size"
-msgstr ""
+msgstr "Dimensiune întrebare"
 
-#: ../ankiqt/ankiqt/forms/main.py:1473
+#: ../ankiqt/ankiqt/forms/main.py:1476
 msgid "Quick Database Check"
-msgstr ""
+msgstr "Verifică rapid baza de date"
 
-#: ../ankiqt/ankiqt/ui/main.py:1576 ../ankiqt/ankiqt/ui/main.py:1857
+#: ../ankiqt/ankiqt/ui/main.py:1576 ../ankiqt/ankiqt/ui/main.py:1858
 msgid "Randomizing..."
-msgstr ""
+msgstr "Se amestecă..."
 
-#: ../ankiqt/ankiqt/forms/main.py:1391
+#: ../ankiqt/ankiqt/forms/main.py:1394
 msgid "Re&view Early"
-msgstr ""
+msgstr "Re&capitulați devreme"
 
-#: ../ankiqt/ankiqt/forms/main.py:1502
+#: ../ankiqt/ankiqt/forms/main.py:1505
 msgid ""
 "Record 10 seconds of silence so that the record function can cancel noise"
 msgstr ""
+"Înregistrați 10 secunde de liniște astfel încât la înregistrări viitoare să "
+"se elimine zgomotul"
 
 #: ../ankiqt/ankiqt/ui/facteditor.py:255
 msgid "Record audio (F5)"
-msgstr ""
+msgstr "Înregistrează audio (F5)"
 
 #: ../ankiqt/ankiqt/ui/sound.py:27
 #, python-format
 msgid "Recording...<br>Time: %0.1f"
-msgstr ""
+msgstr "Se înregistrează...<br>Timp: %0.1f"
 
-#: ../ankiqt/ankiqt/ui/cardlist.py:545 ../ankiqt/ankiqt/ui/main.py:2321
+#: ../ankiqt/ankiqt/ui/cardlist.py:545 ../ankiqt/ankiqt/ui/main.py:2324
 #, python-format
 msgid "Redo %s"
-msgstr ""
+msgstr "Repetă %s"
 
 #: ../ankiqt/ankiqt/ui/graphs.py:236 ../ankiqt/ankiqt/ui/main.py:1216
 msgid "Refresh"
-msgstr ""
+msgstr "Împrospătează"
 
-#: ../ankiqt/ankiqt/forms/main.py:1481
+#: ../ankiqt/ankiqt/forms/main.py:1484
 msgid "Release Notes..."
-msgstr ""
+msgstr "Note de publicare..."
 
 #: ../ankiqt/ankiqt/ui/status.py:199
 msgid "Remaining cards"
-msgstr ""
+msgstr "Cartele rămase"
 
 #: ../ankiqt/ankiqt/ui/status.py:162
 msgid "Remaining: "
-msgstr ""
+msgstr "Mai rămân: "
 
-#: ../ankiqt/ankiqt/forms/main.py:1497
+#: ../ankiqt/ankiqt/forms/main.py:1500
 msgid "Remove generated PNG images of LaTeX cards"
-msgstr ""
+msgstr "Șterge imaginile PNG generate din cartele LaTeX"
 
-#: ../ankiqt/ankiqt/forms/main.py:1476
+#: ../ankiqt/ankiqt/forms/main.py:1479
 msgid "Remove unused space, making the database file smaller"
-msgstr ""
+msgstr "Elimină spațiul nefolosit, făcând baza de date mai mică"
 
-#: ../ankiqt/ankiqt/forms/main.py:1465
+#: ../ankiqt/ankiqt/forms/main.py:1468
 msgid "Repeat &Audio"
-msgstr ""
+msgstr "Repetă &audio"
 
-#: ../ankiqt/ankiqt/ui/cardlist.py:1014
+#: ../ankiqt/ankiqt/ui/cardlist.py:1020
 msgid "Replacing..."
-msgstr ""
+msgstr "Se înlocuiește..."
 
 #: ../ankiqt/ankiqt/ui/cardlist.py:240 ../ankiqt/ankiqt/ui/cardlist.py:438
 #: ../ankiqt/ankiqt/ui/graphs.py:154
 msgid "Reps"
-msgstr ""
+msgstr "Reprize"
 
-#: ../ankiqt/ankiqt/ui/cardlist.py:825 ../ankiqt/ankiqt/forms/reschedule.py:79
+#: ../ankiqt/ankiqt/ui/cardlist.py:826 ../ankiqt/ankiqt/forms/reschedule.py:79
 msgid "Reschedule"
-msgstr ""
+msgstr "Re-planifică"
 
 #: ../ankiqt/ankiqt/forms/reschedule.py:80
 msgid "Reschedule as new cards"
-msgstr ""
+msgstr "Re-planifică drept cartelă nouă"
 
 #: ../ankiqt/ankiqt/forms/reschedule.py:81
 msgid "Reschedule with initial interval in range:"
-msgstr ""
+msgstr "Re-planifică într-un interval cuprins:"
 
-#: ../ankiqt/ankiqt/forms/cardlist.py:288
+#: ../ankiqt/ankiqt/forms/cardlist.py:295
 msgid "Reverse &Order"
-msgstr ""
+msgstr "&Ordine inversă"
 
-#: ../ankiqt/ankiqt/forms/main.py:1387
+#: ../ankiqt/ankiqt/forms/main.py:1390
 msgid "Review"
-msgstr ""
+msgstr "Recapitulare"
 
 #: ../ankiqt/ankiqt/ui/graphs.py:155
 msgid "Review Time"
-msgstr ""
+msgstr "Timp pentru recapitulare"
 
 #: ../ankiqt/ankiqt/ui/main.py:1458
 msgid "Reviews due:"
-msgstr ""
+msgstr "Recapitulări planificate:"
 
 #: ../ankiqt/ankiqt/ui/status.py:229
 msgid "Reviews today"
-msgstr ""
+msgstr "Recapitulări azi"
 
-#: ../ankiqt/ankiqt/forms/main.py:1428
+#: ../ankiqt/ankiqt/forms/main.py:1431
 msgid "S&ync"
-msgstr ""
+msgstr "Sincroni&zare"
 
 #: ../ankiqt/ankiqt/ui/sound.py:50
 #, python-format
 msgid "Sampling silence...<br>Time: %0.1f"
-msgstr ""
+msgstr "Eșantionez liniște...<br>Timp: %0.1f"
 
-#: ../ankiqt/ankiqt/forms/main.py:1471
+#: ../ankiqt/ankiqt/forms/main.py:1474
 msgid "Save &As..."
-msgstr ""
+msgstr "S&alvează ca..."
 
 #: ../ankiqt/ankiqt/ui/main.py:994
 msgid "Save Deck As"
-msgstr ""
+msgstr "Salvează pachetul ca"
 
 #: ../ankiqt/ankiqt/forms/preferences.py:350
 msgid "Save after adding"
-msgstr ""
+msgstr "Salvează după fiecare"
 
 #: ../ankiqt/ankiqt/forms/preferences.py:349
 msgid "Save after answering"
-msgstr ""
+msgstr "Salvează după fiecare"
 
-#: ../ankiqt/ankiqt/forms/main.py:1456
+#: ../ankiqt/ankiqt/forms/main.py:1459
 msgid "Save cards in a new deck or text file for sharing with others"
 msgstr ""
+"Salvează cartele într-un pachet nou, pentru a-l putea împărți cu altcineva"
 
-#: ../ankiqt/ankiqt/forms/main.py:1426
+#: ../ankiqt/ankiqt/forms/main.py:1520
+msgid "Save media files using original file names"
+msgstr "Salvează fișiere multimedia cu numele originale"
+
+#: ../ankiqt/ankiqt/forms/main.py:1429
 msgid "Save this deck now"
-msgstr ""
+msgstr "Salvează pachetul acum"
 
-#: ../ankiqt/ankiqt/forms/main.py:1472
+#: ../ankiqt/ankiqt/forms/main.py:1475
 msgid "Save this deck, giving it a new name"
-msgstr ""
+msgstr "Salvează pachetul, dându-i un nume nou"
 
 #: ../ankiqt/ankiqt/forms/preferences.py:351
 msgid "Save when closing"
-msgstr ""
+msgstr "Salvează la închidere"
 
 #: ../ankiqt/ankiqt/forms/preferences.py:359
 msgid "Saving"
-msgstr ""
+msgstr "Salvare"
 
 #: ../ankiqt/ankiqt/forms/getshared.py:90 ../ankiqt/ankiqt/forms/share.py:74
 msgid "Search:"
-msgstr ""
+msgstr "Caută:"
 
-#: ../ankiqt/ankiqt/forms/cardlist.py:272
+#: ../ankiqt/ankiqt/forms/cardlist.py:279
 msgid "Select &All"
-msgstr ""
+msgstr "Selecte&ază tot"
 
-#: ../ankiqt/ankiqt/forms/cardlist.py:292
+#: ../ankiqt/ankiqt/forms/cardlist.py:299
 msgid "Select &Facts"
-msgstr ""
+msgstr "Selectează &fapte"
 
 #: ../ankiqt/ankiqt/ui/activetags.py:18
 msgid "Select All"
-msgstr ""
+msgstr "Selectează tot"
 
 #: ../ankiqt/ankiqt/ui/activetags.py:22
 msgid "Select None"
-msgstr ""
+msgstr "Nu alege nimic"
 
 #: ../ankiqt/ankiqt/ui/main.py:1488
 msgid "Session Statistics"
-msgstr ""
+msgstr "Statistici sesiune"
 
 #: ../ankiqt/ankiqt/ui/facteditor.py:170
 msgid "Set colour (F7 then F7)"
-msgstr ""
+msgstr "Definește culoarea (F7, apoi F7)"
 
-#: ../ankiqt/ankiqt/forms/main.py:1505
+#: ../ankiqt/ankiqt/forms/main.py:1508
 msgid "Shared Deck..."
-msgstr ""
+msgstr "Pachet comun..."
 
-#: ../ankiqt/ankiqt/forms/main.py:1507
+#: ../ankiqt/ankiqt/forms/main.py:1510
 msgid "Shared Plugin..."
-msgstr ""
+msgstr "Modul comun..."
 
 #: ../ankiqt/ankiqt/ui/modelchooser.py:42
 msgid "Shift+Alt+e"
-msgstr ""
+msgstr "Shift+Alt+e"
 
 #: ../ankiqt/ankiqt/ui/modelchooser.py:29
 msgid "Shift+Alt+m"
-msgstr ""
+msgstr "Shift+Alt+m"
 
-#: ../ankiqt/ankiqt/ui/main.py:600 ../ankiqt/ankiqt/forms/main.py:1398
+#: ../ankiqt/ankiqt/ui/main.py:600 ../ankiqt/ankiqt/forms/main.py:1401
 msgid "Show Answer"
-msgstr ""
+msgstr "Arată răspuns"
 
 #: ../ankiqt/ankiqt/ui/facteditor.py:262
 msgid "Show advanced options"
-msgstr ""
+msgstr "Arată opțiuni avansate"
 
 #: ../ankiqt/ankiqt/forms/preferences.py:367
 msgid "Show decks with cards due first in browser"
-msgstr ""
+msgstr "Arată întâi pachetele cu cartele planificate în navigator"
 
 #: ../ankiqt/ankiqt/forms/preferences.py:329
 msgid "Show divider between question and answer"
-msgstr ""
+msgstr "Pune separator între întrebare și răspuns"
 
 #: ../ankiqt/ankiqt/forms/preferences.py:332
 msgid "Show due count and progress during review"
-msgstr ""
+msgstr "Arată total planificate și progresul în timpul recapitulării"
 
-#: ../ankiqt/ankiqt/forms/main.py:1454
+#: ../ankiqt/ankiqt/forms/main.py:1457
 msgid "Show graphical statistics about your deck"
-msgstr ""
+msgstr "Arată statistici (grafice) despre pachetul dumneavoastră"
 
 #: ../ankiqt/ankiqt/forms/preferences.py:331
 msgid "Show next time before answer"
-msgstr ""
+msgstr "Arată intervalul deasupra răspunsului"
 
 #: ../ankiqt/ankiqt/forms/displayproperties.py:375
 msgid "Show preview"
-msgstr ""
+msgstr "Arată previzualizare"
 
-#: ../ankiqt/ankiqt/forms/main.py:1441
+#: ../ankiqt/ankiqt/forms/main.py:1444
 msgid "Show some textual statistics about your deck"
-msgstr ""
+msgstr "Arată statistici (text) despre pachetul dumneavoastră"
 
-#: ../ankiqt/ankiqt/forms/main.py:1448
+#: ../ankiqt/ankiqt/forms/main.py:1451
 msgid "Show statistics about the current card and last card"
-msgstr ""
+msgstr "Arată statistici despre cartela curentă și cea precedentă"
 
 #: ../ankiqt/ankiqt/forms/preferences.py:363
 msgid "Show study options on deck load"
-msgstr ""
+msgstr "Arată opțiuni de studiu la încărcarea pachetului"
 
-#: ../ankiqt/ankiqt/forms/main.py:1397
+#: ../ankiqt/ankiqt/forms/main.py:1400
 msgid "Show the answer (shortcut key: space or enter)"
-msgstr ""
+msgstr "Arată răspuns (tastă rapidă: spațiu sau enter)"
 
-#: ../ankiqt/ankiqt/forms/main.py:1399
+#: ../ankiqt/ankiqt/forms/main.py:1402
 msgid "Show this card again soon (shortcut key: 1)"
-msgstr ""
+msgstr "Arată cartela în curînd (tastă rapidă: 1)"
 
 #: ../ankiqt/ankiqt/forms/preferences.py:361
 msgid "Show timer"
-msgstr ""
+msgstr "Arată cronometru"
 
 #: ../ankiqt/ankiqt/forms/preferences.py:364
 msgid "Show tray icon"
-msgstr ""
+msgstr "Arată pictogramă în zona de notificare"
 
 #: ../ankiqt/ankiqt/ui/graphs.py:232
 msgid "Show/Hide"
-msgstr ""
+msgstr "Arată/ascunde"
 
-#: ../ankiqt/ankiqt/ui/main.py:2104
+#: ../ankiqt/ankiqt/ui/main.py:2105
 msgid ""
 "Since this can cause many problems with syncing,\n"
 "syncing is disabled until you fix the problem."
 msgstr ""
+"Aceasta poate crea multe probleme cu sincronizarea.\n"
+"Sincronizarea dezactivată până remediați problema."
 
-#: ../ankiqt/ankiqt/ui/addcards.py:134 ../ankiqt/ankiqt/ui/cardlist.py:660
+#: ../ankiqt/ankiqt/ui/addcards.py:134 ../ankiqt/ankiqt/ui/cardlist.py:661
 msgid "Some fields are missing or not unique."
-msgstr ""
+msgstr "Unele câmpuri lipsesc sau nu sunt unice."
 
 #: ../ankiqt/ankiqt/forms/preferences.py:334
 #: ../ankiqt/ankiqt/forms/preferences.py:346
 #: ../ankiqt/ankiqt/forms/preferences.py:358
 #: ../ankiqt/ankiqt/forms/preferences.py:370
 msgid "Some settings will take effect after you restart Anki."
-msgstr ""
+msgstr "Unele configurări vor intra în vigoare după ce reporniți Anki"
 
 #: ../ankiqt/ankiqt/ui/main.py:648
 msgid "Soon"
-msgstr ""
+msgstr "Curând"
 
 #: ../ankiqt/ankiqt/forms/modelproperties.py:310
 msgid "Sort as numbers"
-msgstr ""
+msgstr "Sortează ca pe numere"
 
-#: ../ankiqt/ankiqt/ui/facteditor.py:874
+#: ../ankiqt/ankiqt/ui/facteditor.py:877
 msgid "Sounds/Videos (*.mp3 *.ogg *.wav *.avi *.ogv *.mpg *.mpeg *.mov)"
-msgstr ""
+msgstr "Audio/Video (*.mp3 *.ogg *.wav *.avi *.ogv *.mpg *.mpeg *.mov)"
 
 #: ../ankiqt/ankiqt/ui/deckproperties.py:189
 msgid "Source ID:"
-msgstr ""
-
-#: ../ankiqt/ankiqt/ui/preferences.py:44
-msgid "Spanish"
-msgstr ""
+msgstr "ID sursă:"
 
 #: ../ankiqt/ankiqt/ui/main.py:1522
 msgid "Start &Reviewing"
-msgstr ""
+msgstr "Începeți &Recapitularea"
 
 #: ../ankiqt/ankiqt/ui/view.py:291
 msgid "Start adding your own material."
-msgstr ""
+msgstr "Adăugați propriul dumneavoastră material"
 
-#: ../ankiqt/ankiqt/forms/main.py:1415
+#: ../ankiqt/ankiqt/forms/main.py:1418
 msgid "Startup"
-msgstr ""
+msgstr "La pornire"
 
 #: ../ankiqt/ankiqt/forms/importing.py:106
 msgid "Status"
-msgstr ""
+msgstr "Stare"
 
-#: ../ankiqt/ankiqt/forms/main.py:1463
+#: ../ankiqt/ankiqt/forms/main.py:1466
 msgid "Stop reviewing this card until it's unsuspended in the browser"
 msgstr ""
+"Nu mai recapitulați această cartelă până nu va fi de-suspendată în navigator."
 
 #: ../ankiqt/ankiqt/ui/main.py:1234
 #, python-format
 msgid "Studied <b>%(reps)d card</b> in <b>%(time)s</b> today."
 msgid_plural "Studied <b>%(reps)d cards</b> in <b>%(time)s</b> today."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Azi ați studiat <b>%(reps)d cartelă</b> în <b>%(time)s</b>."
+msgstr[1] "Azi ați studiat <b>%(reps)d cartele</b> în <b>%(time)s</b>."
+msgstr[2] "Azi ați studiat <b>%(reps)d de cartele</b> în <b>%(time)s</b>."
 
-#: ../ankiqt/ankiqt/ui/cardlist.py:807 ../ankiqt/ankiqt/ui/main.py:1693
+#: ../ankiqt/ankiqt/ui/cardlist.py:808 ../ankiqt/ankiqt/ui/main.py:1693
 msgid "Suspend"
-msgstr ""
+msgstr "Suspendă"
 
-#: ../ankiqt/ankiqt/forms/main.py:1510
+#: ../ankiqt/ankiqt/forms/main.py:1513
 msgid "Suspend the current fact until the deck is closed and opened again"
 msgstr ""
+"Suspendă faptul curent până când pachetul este închis și deschis din nou"
 
 #: ../ankiqt/ankiqt/ui/cardlist.py:389
 msgid "Suspended"
-msgstr ""
+msgstr "Suspendate"
 
-#: ../ankiqt/ankiqt/ui/preferences.py:45
-msgid "Swedish"
-msgstr ""
-
-#: ../ankiqt/ankiqt/ui/main.py:2118
+#: ../ankiqt/ankiqt/ui/main.py:2119
 msgid "Sync Failed. Please check your internet connection."
-msgstr ""
+msgstr "Sincronizare nereușită. Verificați conexiunea le Internet"
 
 #: ../ankiqt/ankiqt/ui/sync.py:130 ../ankiqt/ankiqt/ui/sync.py:144
 msgid "Sync complete."
-msgstr ""
+msgstr "Sincronizare completă"
 
 #: ../ankiqt/ankiqt/forms/preferences.py:339
 msgid "Sync on close"
-msgstr ""
+msgstr "Sincronizează la închidere"
 
 #: ../ankiqt/ankiqt/forms/preferences.py:340
 msgid "Sync on open"
-msgstr ""
+msgstr "Sincronizează la deschidere"
 
 #: ../ankiqt/ankiqt/forms/deckproperties.py:353
 msgid "Synchronisation"
-msgstr ""
+msgstr "Sincronizare"
 
 #: ../ankiqt/ankiqt/forms/deckproperties.py:347
 msgid "Synchronize this deck"
-msgstr ""
+msgstr "Sincronizează pachetul"
 
-#: ../ankiqt/ankiqt/forms/main.py:1429
+#: ../ankiqt/ankiqt/forms/main.py:1432
 msgid "Synchronize this deck with Anki Online"
-msgstr ""
+msgstr "Sincronizează pachetul cu Anki Online"
 
-#: ../ankiqt/ankiqt/ui/main.py:2124 ../ankiqt/ankiqt/ui/main.py:2126
+#: ../ankiqt/ankiqt/ui/main.py:2125 ../ankiqt/ankiqt/ui/main.py:2127
 msgid "Syncing Media..."
-msgstr ""
+msgstr "Se sincronizează multimedia..."
 
 #: ../ankiqt/ankiqt/ui/sync.py:190
 #, python-format
 msgid "Syncing failed: %(a)s"
-msgstr ""
+msgstr "Sincronizare eșuată: %(a)s"
 
-#: ../ankiqt/ankiqt/ui/main.py:2673
+#: ../ankiqt/ankiqt/ui/main.py:2661
 msgid "Tag Cards"
-msgstr ""
+msgstr "Etichetează cartele"
 
 #: ../ankiqt/ankiqt/forms/importing.py:102
 msgid "Tag facts with duplicate fields instead of deleting"
-msgstr ""
+msgstr "Nu șterge fapte cu câmpuri în duplicat, ci etichetează-le"
 
 #: ../ankiqt/ankiqt/ui/facteditor.py:118
 msgid "Tags"
-msgstr ""
+msgstr "Etichete"
 
 #: ../ankiqt/ankiqt/ui/main.py:1820
 msgid "Tags to cram:"
-msgstr ""
+msgstr "Etichete pentru tocit:"
 
-#: ../ankiqt/ankiqt/ui/cardlist.py:1289
+#: ../ankiqt/ankiqt/ui/cardlist.py:1300
 msgid "Targets must be unique."
-msgstr ""
+msgstr "Destinațiile trebuie să fie unice"
 
 #: ../ankiqt/ankiqt/forms/changemodel.py:77
 msgid "Templates"
-msgstr ""
+msgstr "Șabloane"
 
-#: ../ankiqt/ankiqt/forms/main.py:1381
+#: ../ankiqt/ankiqt/forms/main.py:1384
 msgid ""
 "The <b>number of minutes in a session</b>. When a session is finished, this "
 "screen will be shown again, allowing you to start another session. Choose 0 "
 "for no limit."
 msgstr ""
+"<b>Numărul de minute pe sesiune</b>. La finalul unei sesiuni, acest ecran va "
+"apărea din nou, permițându-vă să începeți o nouă sesiune. Selectați 0 pentru "
+"a nu avea limită."
 
-#: ../ankiqt/ankiqt/forms/main.py:1385
+#: ../ankiqt/ankiqt/forms/main.py:1388
 msgid ""
 "The <b>number of questions in a session</b>. When a session is finished, "
 "this screen will be shown again, allowing you to start another session. "
 "Choose 0 for no limit."
 msgstr ""
+"<b>Numărul de întrebări pe sesiune</b>. La finalui unei sesiuni, acest ecran "
+"va apărea din nou, permițându-vă să începeți o nouă sesiune. Selectați 0 "
+"pentru a nu avea limită."
 
 #: ../ankiqt/ankiqt/ui/addcards.py:138
 msgid ""
 "The input you have provided would make an empty\n"
 "question or answer on all cards."
 msgstr ""
+"Din ce ați scris, rezultă întrebări sau răspunsuri\n"
+"goale pe toate cartele."
 
-#: ../ankiqt/ankiqt/forms/main.py:1383
+#: ../ankiqt/ankiqt/forms/main.py:1386
 msgid ""
 "The maximum number of <b>new cards shown per day</b>. The default is 20, to "
 "ensure you don't get overwhelmed with reviews after a few days."
 msgstr ""
+"Numărul maxim de <b>cartele noi pe zi</b>. Valoarea implicită este de 20, "
+"pentru a nu fi copleșit(ă) cu recapitulări în cîteva zile."
 
 #: ../ankiqt/ankiqt/ui/main.py:1495
 msgid "The number of cards that are waiting to be reviewed today"
-msgstr ""
+msgstr "Numărul de cartele ce urmează a fi recapitulate azi"
 
 #: ../ankiqt/ankiqt/ui/main.py:1489
 msgid ""
 "The number of cards you studied in the current session (blue) and previous "
 "session (black)"
 msgstr ""
+"Numărul de cartele pe care le-ați studiat în sesiunea curentă (albastru) și "
+"în cea precedentă (negru)"
 
 #: ../ankiqt/ankiqt/ui/main.py:1491
 msgid "The number of cards you studied today (blue) and yesterday (black)"
 msgstr ""
+"Numărul de cartele pe care le-ați studiat azi (albastru) și ieri (negru)"
 
 #: ../ankiqt/ankiqt/ui/main.py:1493
 msgid "The number of minutes you studied today (blue) and yesterday (black)"
-msgstr ""
+msgstr "Numărul de minute în care ați studiat azi (albastru) și ieri (negru)"
 
 #: ../ankiqt/ankiqt/ui/main.py:1497
 msgid "The number of new cards that are waiting to be learnt today"
-msgstr ""
+msgstr "Numărul de cartele noi pe care urmează să le învațați azi"
 
 #: ../ankiqt/ankiqt/ui/sync.py:73
 msgid "The sync protocol has changed. Please upgrade."
-msgstr ""
+msgstr "Protocolul de sincronizare s-a schimbat. Actualizați programul."
 
 #: ../ankiqt/ankiqt/ui/main.py:1499
 msgid "The total number of new cards in the deck"
-msgstr ""
+msgstr "Numărul total de cartele noi din pachet"
 
 #: ../ankiqt/ankiqt/ui/status.py:203
 #, python-format
 msgid "There is <b>%d</b> card awaiting review."
 msgid_plural "There are <b>%d</b> cards awaiting review."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Există <b>%d</b> cartelă de recapitulat."
+msgstr[1] "Există <b>%d</b> cartele de recapitulat."
+msgstr[2] "Există <b>%d</b> de cartele de recapitulat."
 
 #: ../ankiqt/ankiqt/ui/status.py:212
 #, python-format
 msgid "There is <b>%d</b> delayed card."
 msgid_plural "There are <b>%d</b> delayed cards."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Există <b>%d</b> cartelă întârziată."
+msgstr[1] "Există <b>%d</b> cartele întârziate."
+msgstr[2] "Există <b>%d</b> de cartele întârziate."
 
 #: ../ankiqt/ankiqt/ui/status.py:200
 #, python-format
 msgid "There is <b>%d</b> failed card due soon."
 msgid_plural "There are <b>%d</b> failed cards due soon."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Există <b>%d</b> cartelă greșită planificată în curând."
+msgstr[1] "Există <b>%d</b> cartele greșite planificate în curând."
+msgstr[2] "Există <b>%d</b> de cartele greșite planificate în curând."
 
 #: ../ankiqt/ankiqt/ui/status.py:206
 #, python-format
@@ -2927,8 +2924,9 @@ msgstr[2] "Există <b>%d</b> de cartele noi planificate azi."
 #, python-format
 msgid "There is <b>%d</b> new card in total."
 msgid_plural "There are <b>%d</b> new cards in total."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Există <b>%d</b> cartelă nouă în total."
+msgstr[1] "Există <b>%d</b> cartele noi în total."
+msgstr[2] "Există <b>%d</b> de cartele noi în total."
 
 #: ../ankiqt/ankiqt/ui/view.py:228
 #, python-format
@@ -2937,7 +2935,7 @@ msgstr "Această cartelă era planificată în %s."
 
 #: ../ankiqt/ankiqt/ui/view.py:255
 msgid "This card will appear again later."
-msgstr ""
+msgstr "Această cartelă va reapărea mai târziu"
 
 #: ../ankiqt/ankiqt/ui/modelproperties.py:172
 #, python-format
@@ -2947,6 +2945,10 @@ msgid ""
 "\n"
 "Really delete this field?"
 msgstr ""
+"Acest câmp este folosit de  %d cartele. Dacă îl ștergeți,\n"
+"pierdeți toate informațiile din acest câmp.\n"
+"\n"
+"Șterg acest câmp?"
 
 #: ../ankiqt/ankiqt/ui/utils.py:155
 msgid "This file exists. Are you sure you want to overwrite it?"
@@ -2959,6 +2961,9 @@ msgid ""
 "Are you sure you want to delete it?\n"
 "If you delete it, these cards will be lost."
 msgstr ""
+"Acest model este folosit de %d fapte.\n"
+"Sunteți sigur(ă) că vreți să îl stergeți?\n"
+"Dacă îl ștergeți, cartelele vor fi pierdute."
 
 #: ../ankiqt/ankiqt/ui/deckproperties.py:154
 #, python-format
@@ -2967,8 +2972,11 @@ msgid ""
 "%s\n"
 "You will need to remove the source first."
 msgstr ""
+"Acest model este folosit de sursa de model:\n"
+"%s\n"
+"Trebuie să ștergeți sursa întâi."
 
-#: ../ankiqt/ankiqt/ui/main.py:2622
+#: ../ankiqt/ankiqt/ui/main.py:2610
 msgid ""
 "This operation will find and fix some common problems.<br>\n"
 "<br>\n"
@@ -2978,8 +2986,16 @@ msgid ""
 "<b>This operation is not undoable.</b><br>\n"
 "Proceed?"
 msgstr ""
+"Această operațiune va găsi și repara unele probleme obișnuite.<br>\n"
+"<br>\n"
+"La următoarea sincronizare, toate cartelele vor fi trimise pe server<br>\n"
+"Va fi pierdută orice schimbare pe server făcută de la ultima "
+"sincronizare<br>\n"
+"<br>\n"
+"<b>Această operațiune nu poate fi refăcută.</b><br>\n"
+"Continuu?"
 
-#: ../ankiqt/ankiqt/ui/main.py:2664
+#: ../ankiqt/ankiqt/ui/main.py:2652
 msgid ""
 "This operation:<br>\n"
 " - deletes files not referenced by cards<br>\n"
@@ -2990,6 +3006,15 @@ msgid ""
 "<b>This operation is not undoable.</b><br>\n"
 "Consider backing up your media directory first."
 msgstr ""
+"Această operație:<br>\n"
+" - șterge fișiere la care nu se leagă nici o cartelă<br>\n"
+" - fie etichetează cartelele, fie sterge referințele către fișierele "
+"lipsă<br>\n"
+" - redenumește fișierele într-un șir alfanumeric.<br>\n"
+" - actualizează sumele de control pentru fișierele modificate<br>\n"
+"<br>\n"
+"<b>Această operație nu poate fi refăcută.</b><br>\n"
+"Se recomandă să faceți înainte o copie de siguranță a dosarului multimedia."
 
 #: ../ankiqt/ankiqt/ui/modelproperties.py:387
 #, python-format
@@ -3002,6 +3027,12 @@ msgid ""
 "\n"
 "Really delete these cards?"
 msgstr ""
+"Acest șablon este folosit de  %d cartele. Dacă îl ștergeți,\n"
+"și toate cartelele vor fi șterse. Dacă nu doriți decât\n"
+"să blocați crearea de alte cartele cu acest\n"
+"șablon, folosiți butonul ,,dezactivează.''\n"
+"\n"
+"Șterg aceste cartele?"
 
 #: ../ankiqt/ankiqt/ui/main.py:1457
 msgid "Time/day:"
@@ -3029,7 +3060,7 @@ msgstr "Comută bară  unelte"
 
 #: ../ankiqt/ankiqt/ui/status.py:245
 msgid "Total correct: "
-msgstr ""
+msgstr "Total corecte: "
 
 #: ../ankiqt/ankiqt/ui/status.py:235 ../ankiqt/ankiqt/ui/status.py:240
 msgid "Total review time: "
@@ -3037,11 +3068,11 @@ msgstr "Timp total recapitulare: "
 
 #: ../ankiqt/ankiqt/ui/sync.py:138
 msgid "Transferring payload..."
-msgstr ""
+msgstr "Se transferă sarcina..."
 
 #: ../ankiqt/ankiqt/forms/findreplace.py:63
 msgid "Treat input as regular expression"
-msgstr ""
+msgstr "Șirul este expresie regulată"
 
 #: ../ankiqt/ankiqt/forms/share.py:75
 msgid "Type:"
@@ -3094,17 +3125,17 @@ msgstr ""
 
 #: ../ankiqt/ankiqt/ui/main.py:720
 msgid "Unable to recover. Deck load failed."
-msgstr ""
+msgstr "Recuperare imposibilă. Pachetul nu a putut fi încărcat"
 
-#: ../ankiqt/ankiqt/forms/main.py:1496
+#: ../ankiqt/ankiqt/forms/main.py:1499
 msgid "Uncache LaTeX"
-msgstr ""
+msgstr "De-cache LaTeX"
 
 #: ../ankiqt/ankiqt/ui/facteditor.py:161
 msgid "Underline text (Ctrl+u)"
-msgstr "Subliniază text (Ctrl+u)"
+msgstr "Text subliniat(Ctrl+u)"
 
-#: ../ankiqt/ankiqt/ui/cardlist.py:539 ../ankiqt/ankiqt/ui/main.py:2315
+#: ../ankiqt/ankiqt/ui/cardlist.py:539 ../ankiqt/ankiqt/ui/main.py:2318
 #, python-format
 msgid "Undo %s"
 msgstr "Refă %s"
@@ -3114,11 +3145,11 @@ msgstr "Refă %s"
 msgid "Unknown error: %s"
 msgstr "Eroare necunoscută: %s"
 
-#: ../ankiqt/ankiqt/ui/cardlist.py:816
+#: ../ankiqt/ankiqt/ui/cardlist.py:817
 msgid "Unsuspend"
-msgstr ""
+msgstr "De-suspendă"
 
-#: ../ankiqt/ankiqt/ui/main.py:2355
+#: ../ankiqt/ankiqt/ui/main.py:2358
 msgid ""
 "Updating Anki...\n"
 " - you can keep studying\n"
@@ -3128,7 +3159,7 @@ msgstr ""
 " - puteți studia în continuare\n"
 " - nu închideți acest dialog"
 
-#: ../ankiqt/ankiqt/ui/main.py:2156
+#: ../ankiqt/ankiqt/ui/main.py:2157
 #, python-format
 msgid "Uploaded %dKB to server..."
 msgstr "S-au încărcat %dKO pe server..."
@@ -3139,17 +3170,17 @@ msgstr "Se încarcă..."
 
 #: ../ankiqt/ankiqt/forms/displayproperties.py:369
 msgid "Use custom colour"
-msgstr "Folosește culori personalizate"
+msgstr "Culori personalizate"
 
 #: ../ankiqt/ankiqt/forms/displayproperties.py:368
 #: ../ankiqt/ankiqt/forms/displayproperties.py:372
 msgid "Use custom font"
-msgstr "Folosește fonturi personalizate"
+msgstr "Fonturi personalizate"
 
 #: ../ankiqt/ankiqt/forms/displayproperties.py:367
 #: ../ankiqt/ankiqt/forms/displayproperties.py:371
 msgid "Use custom size"
-msgstr "Folosește dimensiuni personalizate"
+msgstr "Dimensiuni personalizate"
 
 #: ../ankiqt/ankiqt/forms/preferences.py:338
 #: ../ankiqt/ankiqt/forms/preferences.py:343
@@ -3165,15 +3196,15 @@ msgstr "Nume utilizator:"
 msgid "Version %s"
 msgstr "Versiunea %s"
 
-#: ../ankiqt/ankiqt/forms/main.py:1401
+#: ../ankiqt/ankiqt/forms/main.py:1404
 msgid "Wait a little longer next time (shortcut key: 2)"
 msgstr "Așteaptă puțin mai mult până data viitoare (tastă rapidă: 2)"
 
-#: ../ankiqt/ankiqt/forms/main.py:1405
+#: ../ankiqt/ankiqt/forms/main.py:1408
 msgid "Wait a lot longer next time (shortcut key: 4)"
 msgstr "Așteaptă mult mai mult până data viitoare (tastă rapidă: 4)"
 
-#: ../ankiqt/ankiqt/forms/main.py:1403
+#: ../ankiqt/ankiqt/forms/main.py:1406
 msgid "Wait longer next time (shortcut key: 3)"
 msgstr "Așteaptă mai mult până data viitoare (tastă rapidă: 3)"
 
@@ -3199,16 +3230,16 @@ msgstr ""
 "Scris de Damien Elmes, cu îmbunătățiri, traduceri, testare și design din "
 "partea:<p>%(cont)s"
 
-#: ../ankiqt/ankiqt/forms/main.py:1379
+#: ../ankiqt/ankiqt/forms/main.py:1382
 msgid "X"
 msgstr "X"
 
 #: ../ankiqt/ankiqt/ui/main.py:1734 ../ankiqt/ankiqt/ui/main.py:1782
-#: ../ankiqt/ankiqt/ui/main.py:2658
+#: ../ankiqt/ankiqt/ui/main.py:2646
 msgid "You are currently cramming. Please close this deck first."
 msgstr "Sînteți în modul ,,Toceală''. Închideți pachetul înainte."
 
-#: ../ankiqt/ankiqt/ui/main.py:2101 ../ankiqt/ankiqt/ui/main.py:2346
+#: ../ankiqt/ankiqt/ui/main.py:2102 ../ankiqt/ankiqt/ui/main.py:2349
 msgid "Your computer clock is not set to the correct time.\n"
 msgstr "Ceasul computerului dumneavoastră nu este configurat corect.\n"
 
@@ -3226,7 +3257,7 @@ msgstr "copii de siguranță pentru fiecare pachet"
 
 #: ../ankiqt/ankiqt/forms/preferences.py:352
 msgid "cards"
-msgstr "cartele"
+msgstr "răspunsuri"
 
 #: ../ankiqt/ankiqt/forms/deckproperties.py:369
 #: ../ankiqt/ankiqt/forms/deckproperties.py:370
@@ -3236,13 +3267,13 @@ msgstr "cartele"
 msgid "days"
 msgstr "zile"
 
-#: ../ankiqt/ankiqt/ui/main.py:2344
+#: ../ankiqt/ankiqt/ui/main.py:2347
 msgid "early"
-msgstr "devreme"
+msgstr "înainte"
 
 #: ../ankiqt/ankiqt/forms/preferences.py:353
 msgid "facts"
-msgstr "fapte"
+msgstr "fapte adăudate"
 
 #: ../ankiqt/ankiqt/ui/cardlist.py:214
 #, python-format
@@ -3253,18 +3284,18 @@ msgstr "în %s"
 msgid "label"
 msgstr "etichetă"
 
-#: ../ankiqt/ankiqt/ui/main.py:2342
+#: ../ankiqt/ankiqt/ui/main.py:2345
 msgid "late"
-msgstr ""
+msgstr "în urmă"
 
 #: ../ankiqt/ankiqt/ui/importing.py:250
 #, python-format
 msgid "mapped to <b>%s</b>"
-msgstr ""
+msgstr "transformat în <b>%s</b>"
 
 #: ../ankiqt/ankiqt/ui/importing.py:252
 msgid "mapped to <b>Tags</b>"
-msgstr ""
+msgstr "transformat în <b>etichete</b>"
 
 #: ../ankiqt/ankiqt/forms/deckproperties.py:367
 #: ../ankiqt/ankiqt/forms/deckproperties.py:368
@@ -3274,3 +3305,68 @@ msgstr "min"
 #: ../ankiqt/ankiqt/forms/deckproperties.py:352
 msgid "option"
 msgstr "opțiune"
+
+#~ msgid "<b>Session limit (questions):"
+#~ msgstr "<b>Limită pe sesiune (întrebări):"
+
+#~ msgid "Active Tags"
+#~ msgstr "Etichete active"
+
+#~ msgid ""
+#~ "An error occurred. Please:<p>\n"
+#~ "<ol>\n"
+#~ "<li><b>Restart Anki</b>.\n"
+#~ "<li><b>Tools > Advanced > Check DB</b>.\n"
+#~ "</ol>\n"
+#~ "If it does not fix the problem, please copy the following<br>\n"
+#~ "into a bug report:<br>\n"
+#~ msgstr ""
+#~ "A apărut o eroare. Încercați să:<p>\n"
+#~ "<ol>\n"
+#~ "<li><b>Reporniți Anki</b>.\n"
+#~ "<li><b>Accesați Unelte > Advansat > Verifică baza de date</b>.\n"
+#~ "</ol>\n"
+#~ "Dacă problema nu se rezolvă, copiați următoarele și trimiteți<br>\n"
+#~ "un raport de defecțiune:<br>\n"
+
+#~ msgid "Brazillian Portuguese"
+#~ msgstr "Portugheză braziliană"
+
+#~ msgid "Chinese - Simplified"
+#~ msgstr "Chineză - simplificată"
+
+#~ msgid "Chinese - Traditional"
+#~ msgstr "Chineză - tradițională"
+
+#~ msgid "Czech"
+#~ msgstr "Cehă"
+
+#~ msgid "English"
+#~ msgstr "Engleză"
+
+#~ msgid "Estonian"
+#~ msgstr "Estonă"
+
+#~ msgid "Finnish"
+#~ msgstr "Finlandeză"
+
+#~ msgid "French"
+#~ msgstr "Franceză"
+
+#~ msgid "German"
+#~ msgstr "Germană"
+
+#~ msgid "Italian"
+#~ msgstr "Italiană"
+
+#~ msgid "Japanese"
+#~ msgstr "Japoneză"
+
+#~ msgid "Korean"
+#~ msgstr "Coreeană"
+
+#~ msgid "Mongolian"
+#~ msgstr "Mongolă"
+
+#~ msgid "Norwegian"
+#~ msgstr "Norvegiană"
