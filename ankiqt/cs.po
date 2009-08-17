@@ -7,15 +7,15 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2009-07-08 14:06+0900\n"
-"PO-Revision-Date: 2009-07-04 09:59+0000\n"
-"Last-Translator: Damien Elmes <Unknown>\n"
+"POT-Creation-Date: 2009-07-09 23:41+0900\n"
+"PO-Revision-Date: 2009-08-01 08:40+0000\n"
+"Last-Translator: Radek Šprta <Unknown>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
-"X-Launchpad-Export-Date: 2009-07-09 14:16+0000\n"
+"X-Launchpad-Export-Date: 2009-08-17 03:37+0000\n"
 "X-Generator: Launchpad (build Unknown)\n"
 
 #: ../ankiqt/ankiqt/ui/status.py:250
@@ -28,6 +28,13 @@ msgid ""
 "You should aim to answer each question within<br>\n"
 "10 seconds. Click the timer to learn more."
 msgstr ""
+"\n"
+"<h1>Čas</h1>\n"
+"Anki sleduje kolik času trávíte opakováním karty.<br>\n"
+"To používá k výpočtu zbývajícího času, ale ne<br>\n"
+"pro plánování.<br><br>\n"
+"Měli byste se snažit zodpovědět karty do 10 sekund.<br>\n"
+"Klikněte na časoměřič pro další informace."
 
 #: ../ankiqt/ankiqt/ui/sound.py:19
 msgid "  Stop"
@@ -41,61 +48,62 @@ msgstr " (Alt+%d)"
 #: ../ankiqt/ankiqt/ui/main.py:1188
 #, python-format
 msgid " (Command+Option+%d)"
-msgstr " (Příkaz+Volba+%d)"
+msgstr " (Command+Option+%d)"
 
-#: ../ankiqt/ankiqt/ui/main.py:2132
+#: ../ankiqt/ankiqt/ui/main.py:2135
 msgid " (and proxy settings)"
 msgstr " (a nastavení proxy)"
 
 #: ../ankiqt/ankiqt/ui/sync.py:167
 #, python-format
 msgid " * %s fetching payload..."
-msgstr ""
+msgstr " * %s přenáším změny..."
 
 #: ../ankiqt/ankiqt/ui/sync.py:164
 #, python-format
 msgid " * %s no changes found."
-msgstr " * %s nebyli nalezeny žádné změny."
+msgstr " * %s nebyly nalezeny žádné změny."
 
 #: ../ankiqt/ankiqt/ui/sync.py:161
 #, python-format
 msgid " * %s no longer exists."
-msgstr ""
+msgstr " * %s již neexistuje."
 
 #: ../ankiqt/ankiqt/forms/displayproperties.py:372
 msgid " <b>When editing (overrides above):</b>"
-msgstr ""
+msgstr " <b>Během úpravy (přepíše výše uvedené):</b>"
 
 #: ../ankiqt/ankiqt/forms/displayproperties.py:368
 msgid " <b>When reviewing and editing:</b>"
-msgstr " <b>Během opakování a editace:</b>"
+msgstr " <b>Během opakování a úpravy:</b>"
 
 #: ../ankiqt/ankiqt/ui/main.py:459
 msgid " It has been suspended."
-msgstr ""
+msgstr " Byla odložena."
 
-#: ../ankiqt/ankiqt/ui/main.py:2364
+#: ../ankiqt/ankiqt/ui/main.py:2367
 msgid " Please ensure it is set correctly and then restart Anki."
 msgstr " Prosím zkontrolujte správné nastavení a potom restartujte Anki."
 
 #: ../ankiqt/ankiqt/ui/sync.py:169
 #, python-format
 msgid " applied %d modified cards."
-msgstr ""
+msgstr " použito na %d změněných karet."
 
-#: ../ankiqt/ankiqt/ui/main.py:2724
+#: ../ankiqt/ankiqt/ui/main.py:2727
 #, python-format
 msgid "%(a)d file exported to %(b)s.originals folder."
 msgid_plural "%(a)d files exported to %(b)s.originals folder."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%(a)d soubor exportován do složky %(b)s.originals."
+msgstr[1] "%(a)d soubory exportovány do složky %(b)s.originals."
+msgstr[2] "%(a)d souborů exportováno do složky %(b)s.originals."
 
-#: ../ankiqt/ankiqt/ui/cardlist.py:1098
+#: ../ankiqt/ankiqt/ui/cardlist.py:1103
 #, python-format
 msgid "%(a)d of %(b)d fact updated"
 msgid_plural "%(a)d of %(b)d facts updated"
 msgstr[0] "%(a)d z %(b)d fakt aktualizován"
-msgstr[1] "%(a)d z %(b)d fakt aktualizováno"
+msgstr[1] "%(a)d ze %(b)d faktů aktualizováno"
 msgstr[2] "%(a)d z %(b)d fakt aktualizováno"
 
 #: ../ankiqt/ankiqt/ui/deckproperties.py:108
@@ -103,7 +111,7 @@ msgstr[2] "%(a)d z %(b)d fakt aktualizováno"
 msgid "%(name)s [%(facts)d fact]"
 msgid_plural "%(name)s [%(facts)d facts]"
 msgstr[0] "%(name)s [%(facts)d fakt]"
-msgstr[1] "%(name)s [%(facts)d faktů]"
+msgstr[1] "%(name)s [%(facts)d fakty]"
 msgstr[2] "%(name)s [%(facts)d faktů]"
 
 #: ../ankiqt/ankiqt/ui/status.py:231 ../ankiqt/ankiqt/ui/status.py:233
@@ -111,57 +119,62 @@ msgstr[2] "%(name)s [%(facts)d faktů]"
 #: ../ankiqt/ankiqt/ui/status.py:244 ../ankiqt/ankiqt/ui/status.py:246
 #, python-format
 msgid "%(partOf)d of %(totalSum)d"
-msgstr ""
+msgstr "%(partOf)d z %(totalSum)d"
 
-#: ../ankiqt/ankiqt/ui/main.py:2278
+#: ../ankiqt/ankiqt/ui/main.py:2281
 #, python-format
 msgid "%(path)s (%(due)d of %(cards)d due) - %(title)s"
-msgstr ""
+msgstr "%(path)s (%(due)d z %(cards)d k opakování) - %(title)s"
 
 #: ../ankiqt/ankiqt/ui/getshared.py:92
 #, python-format
 msgid "%6d day ago"
 msgid_plural "%6d days ago"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "před %6d dnem"
+msgstr[1] "před %6d dny"
+msgstr[2] "před %6d dny"
 
 #: ../ankiqt/ankiqt/ui/exporting.py:76
 #, python-format
 msgid "%d exported."
-msgstr "%d exportováno"
+msgstr "%d exportováno."
 
-#: ../ankiqt/ankiqt/ui/main.py:2707
+#: ../ankiqt/ankiqt/ui/main.py:2710
 #, python-format
 msgid "%d missing file found.<br>"
 msgid_plural "%d missing files found.<br>"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d chybějící soubor nalezen.<br>"
+msgstr[1] "%d chybějící soubory nalezeny.<br>"
+msgstr[2] "%d chybějících souborů nalezeno.<br>"
 
-#: ../ankiqt/ankiqt/ui/main.py:2696
+#: ../ankiqt/ankiqt/ui/main.py:2699
 #, python-format
 msgid "%d missing reference."
 msgid_plural "%d missing references."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d chybějící odkaz."
+msgstr[1] "%d chybějící odkazy."
+msgstr[2] "%d chybějících odkazů."
 
-#: ../ankiqt/ankiqt/ui/cardlist.py:555
+#: ../ankiqt/ankiqt/ui/cardlist.py:559
 #, python-format
 msgid "%d selected"
 msgid_plural "%d selected"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d vybrána."
+msgstr[1] "%d vybrány."
+msgstr[2] "%d vybráno."
 
-#: ../ankiqt/ankiqt/ui/main.py:2709
+#: ../ankiqt/ankiqt/ui/main.py:2712
 #, python-format
 msgid "%d successfully retrieved."
-msgstr ""
+msgstr "%d úspěšně přijato."
 
-#: ../ankiqt/ankiqt/ui/main.py:2698
+#: ../ankiqt/ankiqt/ui/main.py:2701
 #, python-format
 msgid "%d unused file removed."
 msgid_plural "%d unused files removed."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d nepoužívaný soubor odstraněn."
+msgstr[1] "%d nepoužívané soubory odstraněny."
+msgstr[2] "%d nepoužívaných souborů odstraněno."
 
 #: ../ankiqt/ankiqt/ui/cardlist.py:214 ../ankiqt/ankiqt/ui/main.py:1160
 #, python-format
@@ -170,11 +183,11 @@ msgstr "před %s"
 
 #: ../ankiqt/ankiqt/forms/main.py:1449
 msgid "&About..."
-msgstr ""
+msgstr "&O Anki..."
 
 #: ../ankiqt/ankiqt/forms/cardlist.py:294
 msgid "&Actions"
-msgstr ""
+msgstr "&Akce"
 
 #: ../ankiqt/ankiqt/forms/deckproperties.py:341
 #: ../ankiqt/ankiqt/forms/modelproperties.py:300
@@ -184,23 +197,23 @@ msgstr "&Přidat"
 
 #: ../ankiqt/ankiqt/forms/main.py:1434
 msgid "&Add Items..."
-msgstr ""
+msgstr "&Přidat položky..."
 
 #: ../ankiqt/ankiqt/forms/deckproperties.py:349
 msgid "&Add Source"
-msgstr ""
+msgstr "&Přidat zdroj"
 
 #: ../ankiqt/ankiqt/forms/cardlist.py:300
 msgid "&Add Tags..."
-msgstr ""
+msgstr "&Přidat štítky"
 
 #: ../ankiqt/ankiqt/forms/main.py:1512
 msgid "&Bury Fact"
-msgstr ""
+msgstr "&Přeskočit fakt"
 
 #: ../ankiqt/ankiqt/forms/main.py:1450
 msgid "&Card Statistics"
-msgstr ""
+msgstr "&Statistiky karet"
 
 #: ../ankiqt/ankiqt/forms/main.py:1425
 msgid "&Close"
@@ -208,15 +221,15 @@ msgstr "&Zavřít"
 
 #: ../ankiqt/ankiqt/forms/cardlist.py:326
 msgid "&Cram..."
-msgstr ""
+msgstr "&Biflovat..."
 
 #: ../ankiqt/ankiqt/forms/main.py:1452
 msgid "&Deck Properties..."
-msgstr ""
+msgstr "Vlastnosti &Balíku..."
 
 #: ../ankiqt/ankiqt/forms/main.py:1443
 msgid "&Deck Statistics"
-msgstr ""
+msgstr "Statistiky &Balíku"
 
 #: ../ankiqt/ankiqt/forms/deckproperties.py:343
 #: ../ankiqt/ankiqt/forms/modelproperties.py:303
@@ -226,31 +239,31 @@ msgstr "&Smazat"
 
 #: ../ankiqt/ankiqt/forms/main.py:1494
 msgid "&Delete Card"
-msgstr ""
+msgstr "&Smazat kartu"
 
 #: ../ankiqt/ankiqt/forms/deckproperties.py:350
 msgid "&Delete Source"
-msgstr ""
+msgstr "&Smazat zdroj"
 
 #: ../ankiqt/ankiqt/forms/cardlist.py:301
 msgid "&Delete Tags..."
-msgstr ""
+msgstr "&Smazat štítky"
 
 #: ../ankiqt/ankiqt/forms/main.py:1487
 msgid "&Disable All Plugins"
-msgstr ""
+msgstr "&Zakázat všechny zásuvné moduly"
 
 #: ../ankiqt/ankiqt/forms/cardlist.py:321
 msgid "&Documentation"
-msgstr ""
+msgstr "&Dokumentace"
 
 #: ../ankiqt/ankiqt/forms/main.py:1503
 msgid "&Donate..."
-msgstr ""
+msgstr "&Přispějte..."
 
 #: ../ankiqt/ankiqt/forms/main.py:1413
 msgid "&Download"
-msgstr ""
+msgstr "&Stáhnout"
 
 #: ../ankiqt/ankiqt/forms/cardlist.py:293
 #: ../ankiqt/ankiqt/forms/deckproperties.py:342
@@ -260,35 +273,35 @@ msgstr "&Upravit"
 
 #: ../ankiqt/ankiqt/forms/main.py:1486
 msgid "&Enable All Plugins"
-msgstr ""
+msgstr "&Povolit všechny zásuvné moduly"
 
 #: ../ankiqt/ankiqt/forms/main.py:1412
 msgid "&File"
-msgstr ""
+msgstr "&Soubor"
 
 #: ../ankiqt/ankiqt/forms/cardlist.py:308
 msgid "&Find"
-msgstr ""
+msgstr "&Najít"
 
 #: ../ankiqt/ankiqt/forms/main.py:1460
 msgid "&Fonts and Colours..."
-msgstr ""
+msgstr "&Písma a barvy..."
 
 #: ../ankiqt/ankiqt/forms/main.py:1473
 msgid "&Forum..."
-msgstr ""
+msgstr "&Fórum..."
 
 #: ../ankiqt/ankiqt/forms/cardlist.py:302
 msgid "&Generate Cards..."
-msgstr ""
+msgstr "&Generuj karty..."
 
 #: ../ankiqt/ankiqt/forms/cardlist.py:295
 msgid "&Go"
-msgstr ""
+msgstr "&Jdi na"
 
 #: ../ankiqt/ankiqt/forms/main.py:1456
 msgid "&Graphs..."
-msgstr ""
+msgstr "&Grafy..."
 
 #: ../ankiqt/ankiqt/forms/cardlist.py:296 ../ankiqt/ankiqt/forms/main.py:1410
 msgid "&Help"
@@ -296,67 +309,67 @@ msgstr "&Nápověda"
 
 #: ../ankiqt/ankiqt/forms/importing.py:105
 msgid "&Import"
-msgstr ""
+msgstr "&Importovat"
 
 #: ../ankiqt/ankiqt/forms/main.py:1454
 msgid "&Import..."
-msgstr ""
+msgstr "&Importovat..."
 
 #: ../ankiqt/ankiqt/forms/cardlist.py:307
 msgid "&Invert Selection"
-msgstr ""
+msgstr "&Invertovat výběr"
 
 #: ../ankiqt/ankiqt/forms/cardlist.py:318
 msgid "&Last Card"
-msgstr ""
+msgstr "&Poslední karta"
 
 #: ../ankiqt/ankiqt/forms/main.py:1393
 msgid "&Learn More"
-msgstr ""
+msgstr "&Více"
 
 #: ../ankiqt/ankiqt/forms/main.py:1462
 msgid "&Mark Fact"
-msgstr ""
+msgstr "&Označ fakt"
 
 #: ../ankiqt/ankiqt/forms/main.py:1421
 msgid "&New"
-msgstr ""
+msgstr "&Nový"
 
 #: ../ankiqt/ankiqt/forms/cardlist.py:312
 msgid "&Next Card"
-msgstr ""
+msgstr "&Následující karta"
 
 #: ../ankiqt/ankiqt/forms/main.py:1485
 msgid "&Open Plugin Folder..."
-msgstr ""
+msgstr "&Otevřít složku zásuvných modulů"
 
 #: ../ankiqt/ankiqt/forms/main.py:1423
 msgid "&Open..."
-msgstr ""
+msgstr "&Otevřít..."
 
 #: ../ankiqt/ankiqt/forms/main.py:1440
 msgid "&Preferences"
-msgstr ""
+msgstr "&Možnosti"
 
 #: ../ankiqt/ankiqt/forms/cardlist.py:314
 msgid "&Previous Card"
-msgstr ""
+msgstr "&Předchozí karta"
 
 #: ../ankiqt/ankiqt/forms/main.py:1504
 msgid "&Record Noise Profile..."
-msgstr ""
+msgstr "&Nahraj profil šumu..."
 
 #: ../ankiqt/ankiqt/forms/cardlist.py:306 ../ankiqt/ankiqt/forms/main.py:1493
 msgid "&Redo"
-msgstr ""
+msgstr "&Vpřed"
 
 #: ../ankiqt/ankiqt/forms/main.py:1447
 msgid "&Report Bug..."
-msgstr ""
+msgstr "Nahlásit &chybu..."
 
 #: ../ankiqt/ankiqt/forms/cardlist.py:303
 msgid "&Reschedule..."
-msgstr ""
+msgstr "&Přeplánovat..."
 
 #: ../ankiqt/ankiqt/forms/main.py:1428
 msgid "&Save"
@@ -364,23 +377,23 @@ msgstr "&Uložit"
 
 #: ../ankiqt/ankiqt/forms/main.py:1416
 msgid "&Settings"
-msgstr ""
+msgstr "&Nastavení"
 
 #: ../ankiqt/ankiqt/forms/cardlist.py:332
 msgid "&Sort"
-msgstr ""
+msgstr "&Setřídit"
 
 #: ../ankiqt/ankiqt/forms/main.py:1501
 msgid "&Study Options..."
-msgstr ""
+msgstr "Možnosti &studia..."
 
 #: ../ankiqt/ankiqt/forms/main.py:1465
 msgid "&Suspend Card"
-msgstr ""
+msgstr "&Odlož kartu"
 
 #: ../ankiqt/ankiqt/forms/cardlist.py:328
 msgid "&Suspend Cards"
-msgstr ""
+msgstr "&Odlož karty"
 
 #: ../ankiqt/ankiqt/forms/main.py:1414
 msgid "&Tools"
@@ -388,16 +401,16 @@ msgstr "&Nástroje"
 
 #: ../ankiqt/ankiqt/forms/cardlist.py:305 ../ankiqt/ankiqt/forms/main.py:1471
 msgid "&Undo"
-msgstr ""
+msgstr "&Zpět"
 
 #: ../ankiqt/ankiqt/forms/cardlist.py:329
 msgid "&Unsuspend Cards"
-msgstr ""
+msgstr "&Vrátit odložené karty"
 
-#: ../ankiqt/ankiqt/ui/cardlist.py:465
+#: ../ankiqt/ankiqt/ui/cardlist.py:469
 #, python-format
 msgid "'%s'"
-msgstr ""
+msgstr "'%s'"
 
 #: ../ankiqt/ankiqt/ui/cardlist.py:212
 msgid "(new card)"
@@ -407,37 +420,41 @@ msgstr "(nová karta)"
 msgid "; disabled"
 msgstr "; neaktivní"
 
-#: ../ankiqt/ankiqt/ui/cardlist.py:406
+#: ../ankiqt/ankiqt/ui/cardlist.py:410
 msgid "<Filter>"
-msgstr ""
+msgstr "<Filtr>"
 
 #: ../ankiqt/ankiqt/forms/preferences.py:357
 msgid "<a href=\"backups\">Open backup folder</a>"
-msgstr ""
+msgstr "<a href=\"backups\">Otevři složku záloh</a>"
 
 #: ../ankiqt/ankiqt/forms/deckproperties.py:335
 msgid ""
 "<a "
 "href=\"http://ichi2.net/anki/wiki/DeckProperties#Synchronization\">Help</a>"
 msgstr ""
+"<a "
+"href=\"http://ichi2.net/anki/wiki/DeckProperties#Synchronization\">Nápověda</"
+"a>"
 
 #: ../ankiqt/ankiqt/ui/about.py:17
 msgid "<a href='http://ichi2.net/anki/'>Visit website</a>"
-msgstr ""
+msgstr "<a href='http://ichi2.net/anki/'>Navštívit web</a>"
 
 #: ../ankiqt/ankiqt/ui/main.py:454
 #, python-format
 msgid ""
 "<b>%s</b>... is a <a href=\"http://ichi2.net/anki/wiki/Leeches\">leech</a>."
 msgstr ""
+"<b>%s</b>... je <a href=\"http://ichi2.net/anki/wiki/Leeches\">pijavice</a>."
 
 #: ../ankiqt/ankiqt/forms/deckproperties.py:364
 msgid "<b>1: Again (Mature)</b>"
-msgstr ""
+msgstr "<b>1: Znovu (Zralé)</b>"
 
 #: ../ankiqt/ankiqt/forms/deckproperties.py:366
 msgid "<b>1: Again (Young)</b>"
-msgstr ""
+msgstr "<b>1: Znovu (Mladé)</b>"
 
 #: ../ankiqt/ankiqt/forms/deckproperties.py:365
 msgid "<b>1: Failure Multiplier</b>"
@@ -445,87 +462,87 @@ msgstr ""
 
 #: ../ankiqt/ankiqt/forms/deckproperties.py:363
 msgid "<b>2: Initial Hard Interval</b>"
-msgstr ""
+msgstr "<b>2: Interval pro těžké</b>"
 
 #: ../ankiqt/ankiqt/forms/deckproperties.py:358
 msgid "<b>3: Initial Good Interval</b>"
-msgstr ""
+msgstr "<b>3: Interval pro dobré</b>"
 
 #: ../ankiqt/ankiqt/forms/deckproperties.py:357
 msgid "<b>4: Initial Easy Interval</b>"
-msgstr ""
+msgstr "<b>4: Interval pro lehké</b>"
 
 #: ../ankiqt/ankiqt/forms/modelproperties.py:320
 msgid "<b>Answer</b>"
-msgstr ""
+msgstr "<b>Odpověď</b>"
 
 #: ../ankiqt/ankiqt/ui/modelchooser.py:51
 msgid "<b>Cards</b>:"
-msgstr ""
+msgstr "<b>Karty</b>:"
 
 #: ../ankiqt/ankiqt/ui/main.py:1144
 msgid "<b>Deck</b>"
-msgstr ""
+msgstr "<b>Balík</b>"
 
 #: ../ankiqt/ankiqt/ui/main.py:1146
 msgid "<b>Due<br>Today</b>"
-msgstr ""
+msgstr "<b>Dnes<br>k opakování</b>"
 
 #: ../ankiqt/ankiqt/forms/exporting.py:55
 msgid "<b>Export format</b>:"
-msgstr "<b>Formát exportu</b>"
+msgstr "<b>Formát exportu</b>:"
 
 #: ../ankiqt/ankiqt/forms/findreplace.py:61
 msgid "<b>Find</b>:"
-msgstr ""
+msgstr "<b>Najít</b>:"
 
 #: ../ankiqt/ankiqt/forms/editfont.py:61
 msgid "<b>Font Size</b>:"
-msgstr ""
+msgstr "<b>Velikost písma</b>:"
 
 #: ../ankiqt/ankiqt/forms/editfont.py:60
 msgid "<b>Font</b>:"
-msgstr ""
+msgstr "<b>Písmo</b>:"
 
 #: ../ankiqt/ankiqt/forms/deckproperties.py:338
 msgid "<b>High Priority</b>"
-msgstr ""
+msgstr "<b>Vysoká priorita</b>"
 
 #: ../ankiqt/ankiqt/forms/findreplace.py:64
 msgid "<b>In</b>:"
-msgstr ""
+msgstr "<b>Za</b>:"
 
 #: ../ankiqt/ankiqt/forms/deckproperties.py:376
 msgid "<b>Leech failure threshold</b>"
-msgstr ""
+msgstr "<b>Počet selhání pro pijavice</b>"
 
 #: ../ankiqt/ankiqt/forms/exporting.py:56
 msgid "<b>Limit to tags</b>:"
-msgstr "<b>Limit štítků</b>"
+msgstr "<b>Pouze štítky</b>:"
 
 #: ../ankiqt/ankiqt/forms/editfont.py:62
 msgid "<b>Line Size</b>:"
-msgstr ""
+msgstr "<b>Velikost řádku</b>:"
 
 #: ../ankiqt/ankiqt/forms/deckproperties.py:339
 msgid "<b>Low Priority</b>"
-msgstr ""
+msgstr "<b>Nízká priorita</b>"
 
 #: ../ankiqt/ankiqt/forms/deckproperties.py:372
 msgid "<b>Maximum failed cards</b>"
-msgstr ""
+msgstr "<b>Maximálně nezvládnutých karet</b>"
 
 #: ../ankiqt/ankiqt/forms/modelproperties.py:298
 msgid "<b>Media URL</B>"
-msgstr ""
+msgstr "<b>Media URL</B>"
 
 #: ../ankiqt/ankiqt/forms/modelproperties.py:296
 msgid "<b>Minimum spacing</b>"
-msgstr ""
+msgstr "<b>Minimální prodleva</b>"
 
 #: ../ankiqt/ankiqt/ui/modelchooser.py:26
 msgid "<b>Model</b>:"
-msgstr ""
+msgstr "<b>Model</b>:"
 
 #: ../ankiqt/ankiqt/forms/modelproperties.py:294
 #: ../ankiqt/ankiqt/forms/modelproperties.py:308
@@ -535,48 +552,48 @@ msgstr "<b>Název</b>"
 
 #: ../ankiqt/ankiqt/forms/changemodel.py:76
 msgid "<b>New Model</b>:"
-msgstr ""
+msgstr "<b>Nový model</b>:"
 
 #: ../ankiqt/ankiqt/forms/main.py:1387
 msgid "<b>New cards per day:</b>"
-msgstr ""
+msgstr "<b>Nových karet na den</b>:"
 
 #: ../ankiqt/ankiqt/forms/deckproperties.py:373
 msgid "<b>New day starts at</b>"
-msgstr ""
+msgstr "<b>Nový den začíná v</b>"
 
 #: ../ankiqt/ankiqt/ui/main.py:1150
 msgid "<b>New<br>Today</b>"
-msgstr ""
+msgstr "<b>Nových<br>pro dnešek</b>"
 
 #: ../ankiqt/ankiqt/forms/changemodel.py:75
 msgid "<b>Old Model</b>:"
-msgstr ""
+msgstr "<b>Starý model</b>:"
 
 #: ../ankiqt/ankiqt/forms/modelproperties.py:306
 #: ../ankiqt/ankiqt/forms/modelproperties.py:319
 msgid "<b>Options</b>"
-msgstr ""
+msgstr "<b>Volby</b>"
 
 #: ../ankiqt/ankiqt/forms/modelproperties.py:322
 msgid "<b>Question</b>"
-msgstr ""
+msgstr "<b>Otázka</b>"
 
 #: ../ankiqt/ankiqt/forms/findreplace.py:62
 msgid "<b>Replace With</b>:"
-msgstr ""
+msgstr "<b>Nahraď</b>:"
 
 #: ../ankiqt/ankiqt/forms/main.py:1385
 msgid "<b>Session limit (minutes):</b>"
-msgstr ""
+msgstr "<b>Limit na sezení (minuty):</b>"
 
 #: ../ankiqt/ankiqt/forms/main.py:1389
 msgid "<b>Session limit (questions)</b>:"
-msgstr ""
+msgstr "<b>Limit na sezení (otázky):</b>"
 
 #: ../ankiqt/ankiqt/forms/deckproperties.py:374
 msgid "<b>Show failed cards early</b>"
-msgstr ""
+msgstr "<b>Zobrazuj nejdříve nezvládnuté karty</b>"
 
 #: ../ankiqt/ankiqt/forms/modelproperties.py:297
 msgid "<b>Spacing multipler</b>"
@@ -584,11 +601,11 @@ msgstr ""
 
 #: ../ankiqt/ankiqt/forms/deckproperties.py:375
 msgid "<b>Suspend leeches</b>"
-msgstr ""
+msgstr "<b>Odložit pijavice</b>"
 
 #: ../ankiqt/ankiqt/forms/importing.py:101
 msgid "<b>Tags to append</b>:"
-msgstr ""
+msgstr "<b>Štítky k přiložení</b>:"
 
 #: ../ankiqt/ankiqt/forms/modelproperties.py:295
 msgid "<b>Tags</b>"
@@ -605,10 +622,17 @@ msgid ""
 "<b>Modified</b>: %(mod)s ago<br>\n"
 "<br>%(description)s"
 msgstr ""
+"<b>Název</b>: %(title)s<br>\n"
+"<b>Štítky</b>: %(tags)s<br>\n"
+"<b>Velikost</b>: %(size)0.2fKB<br>\n"
+"<b>Autor</b>: %(author)s<br>\n"
+"<b>Stáhnutí</b>: %(count)s<br>\n"
+"<b>Upraveno</b>: před %(mod)s<br>\n"
+"<br>%(description)s"
 
 #: ../ankiqt/ankiqt/forms/deckproperties.py:337
 msgid "<b>Very High Priority</b>"
-msgstr ""
+msgstr "<b>Velmi vysoká priorita</b>"
 
 #: ../ankiqt/ankiqt/ui/main.py:1242
 msgid ""
@@ -620,22 +644,28 @@ msgid ""
 "</font>\n"
 "<br>\n"
 msgstr ""
+"<br>\n"
+"<font size=+1>\n"
+"Vítá Vás Anki! Pro začátek klikněte na <b>stáhnout balík</b>. Můžete se sem\n"
+"vrátit později přes Soubor -> Zavřít.\n"
+"</font>\n"
+"<br>\n"
 
 #: ../ankiqt/ankiqt/ui/sync.py:155
 msgid "<br><br>Checking deck subscriptions..."
-msgstr ""
+msgstr "<br><br>Kontroluji odebírané balíky..."
 
 #: ../ankiqt/ankiqt/ui/graphs.py:206
 msgid "<h1>Added</h1>"
-msgstr ""
+msgstr "<h1>Přidáno</h1>"
 
 #: ../ankiqt/ankiqt/forms/preferences.py:360
 msgid "<h1>Advanced settings</h1>"
-msgstr ""
+msgstr "<h1>Pokročilá nastavení</h1>"
 
 #: ../ankiqt/ankiqt/forms/deckproperties.py:354
 msgid "<h1>Advanced</h1>"
-msgstr ""
+msgstr "<h1>Pokročilé</h1>"
 
 #: ../ankiqt/ankiqt/ui/update.py:70
 #, python-format
@@ -645,47 +675,56 @@ msgid ""
 "<a href=\"http://ichi2.net/anki/download/index.html#changes\">here</a>.\n"
 "<br><br>"
 msgstr ""
+"<h1>Anki aktualizováno</h1>Byla vydána nová verze Anki %s.<br>\n"
+"Poznámky k vydání naleznete\n"
+"<a href=\"http://ichi2.net/anki/download/index.html#changes\">zde</a>.\n"
+"<br><br>"
 
 #: ../ankiqt/ankiqt/forms/preferences.py:348
 msgid "<h1>Autosaving</h1>"
-msgstr ""
+msgstr "<h1>Automatické ukládání</h1>"
 
 #: ../ankiqt/ankiqt/forms/preferences.py:354
 msgid ""
 "<h1>Backups</h1>Decks are backed up when they are opened, and only if they "
 "have been modified since the last backup."
 msgstr ""
+"<h1>Zálohy</h1>Balíky jsou zálohovány při otevření, pokud byly změněny od "
+"poslední zálohy."
 
 #: ../ankiqt/ankiqt/forms/modelproperties.py:312
 msgid "<h1>Card Templates</h1>"
-msgstr ""
+msgstr "<h1>Šablony karet</h1>"
 
-#: ../ankiqt/ankiqt/ui/main.py:1749
+#: ../ankiqt/ankiqt/ui/main.py:1750
 msgid ""
 "<h1>Cramming</h1>\n"
 "You are currently cramming. Any edits you make to this deck\n"
 "will be lost when you close the deck."
 msgstr ""
+"<h1>Biflování</h1>\n"
+"Momentálně biflujete. Veškeré provedené změny\n"
+"budou po zavření balíku ztraceny."
 
 #: ../ankiqt/ankiqt/ui/graphs.py:217
 msgid "<h1>Cumulative Due</h1>"
-msgstr ""
+msgstr "<h1>Nárůst karet k opakování</h1>"
 
-#: ../ankiqt/ankiqt/ui/main.py:1649
+#: ../ankiqt/ankiqt/ui/main.py:1650
 msgid "<h1>Current card</h1>"
-msgstr "<h1>Tato kartička</h1>"
+msgstr "<h1>Tato karta</h1>"
 
 #: ../ankiqt/ankiqt/forms/main.py:1396
 msgid "<h1>Decks</h1>"
-msgstr ""
+msgstr "<h1>Balíky</h1>"
 
 #: ../ankiqt/ankiqt/ui/graphs.py:191
 msgid "<h1>Due</h1>"
-msgstr ""
+msgstr "<h1>K opakování</h1>"
 
 #: ../ankiqt/ankiqt/ui/graphs.py:227
 msgid "<h1>Eases</h1>"
-msgstr ""
+msgstr "<h1>Obtížnosti</h1>"
 
 #: ../ankiqt/ankiqt/ui/status.py:106
 msgid ""
@@ -693,39 +732,40 @@ msgid ""
 "mode at your current pace."
 msgstr ""
 "<h1>Odhadnutý čas</h1>Ukazuje, jaká doba zbývá do dokončení současného módu "
-"při současném tempu."
+"při daném tempu."
 
 #: ../ankiqt/ankiqt/forms/modelproperties.py:299
 msgid "<h1>Fields</h1>"
-msgstr ""
+msgstr "<h1>Pole</h1>"
 
 #: ../ankiqt/ankiqt/ui/graphs.py:212
 msgid "<h1>First Answered</h1>"
-msgstr ""
+msgstr "<h1>Prvně zodpovězeny</h1>"
 
 #: ../ankiqt/ankiqt/forms/modelproperties.py:293
 msgid "<h1>General</h1>"
-msgstr ""
+msgstr "<h1>Obecné</h1>"
 
 #: ../ankiqt/ankiqt/ui/graphs.py:222
 msgid "<h1>Intervals</h1>"
-msgstr ""
+msgstr "<h1>Intervaly</h1>"
 
 #: ../ankiqt/ankiqt/forms/preferences.py:327
 msgid "<h1>Language</h1>"
-msgstr ""
+msgstr "<h1>Jazyk</h1>"
 
-#: ../ankiqt/ankiqt/ui/main.py:1652
+#: ../ankiqt/ankiqt/ui/main.py:1653
 msgid "<h1>Last card</h1>"
-msgstr "<h1>Poslední kartička</h1>"
+msgstr "<h1>Poslední karta</h1>"
 
-#: ../ankiqt/ankiqt/ui/main.py:1951
+#: ../ankiqt/ankiqt/ui/main.py:1952
 msgid "<h1>Learning More</h1>Click the clock in the toolbar to finish."
 msgstr ""
+"<h1>Studujete dopředu</h1>Klikněte na hodiny v nástrojové liště pro ukončení."
 
 #: ../ankiqt/ankiqt/forms/deckproperties.py:340
 msgid "<h1>Models</h1>"
-msgstr ""
+msgstr "<h1>Modely</h1>"
 
 #: ../ankiqt/ankiqt/ui/main.py:878
 msgid ""
@@ -734,60 +774,67 @@ msgid ""
 "details below.<br><br>You can change your details later with<br>Settings-"
 ">Preferences->Sync<br>"
 msgstr ""
+"<h1>Online účet</h1>Abyste mohli používat <a "
+"href=\"http://anki.ichi2.net/\">online účet</a>,<br>vyplňte níže uvedené "
+"údaje.<br><br>Můžete je později změnit přes <br>Nastavení -> Možnosti -> "
+"Synchronizace<br>"
 
 #: ../ankiqt/ankiqt/ui/sync.py:209
 msgid "<h1>Open Online Deck</h1>"
-msgstr ""
+msgstr "<h1>Otevřit online balík</h1>"
 
 #: ../ankiqt/ankiqt/forms/deckproperties.py:336
 msgid "<h1>Priorities</h1>"
-msgstr ""
+msgstr "<h1>Priority</h1>"
 
 #: ../ankiqt/ankiqt/forms/preferences.py:341
 msgid "<h1>Proxy</h1>"
-msgstr ""
+msgstr "<h1>Proxy</h1>"
 
 #: ../ankiqt/ankiqt/ui/graphs.py:196
 msgid "<h1>Reps</h1>"
-msgstr ""
+msgstr "<h1>Opakování</h1>"
 
 #: ../ankiqt/ankiqt/ui/graphs.py:201
 msgid "<h1>Review Time</h1>"
-msgstr ""
+msgstr "<h1>Čas opakování</h1>"
 
-#: ../ankiqt/ankiqt/ui/main.py:1957
+#: ../ankiqt/ankiqt/ui/main.py:1958
 msgid "<h1>Reviewing Early</h1>Click the clock in the toolbar to finish."
 msgstr ""
+"<h1>Opakujete dopředu</h1>Klikněte na hodiny v panelu nástrojů pro ukončení."
 
 #: ../ankiqt/ankiqt/forms/preferences.py:328
 msgid "<h1>Reviewing</h1>"
-msgstr ""
+msgstr "<h1>Opakování</h1>"
 
 #: ../ankiqt/ankiqt/forms/changemap.py:40
 msgid "<h1>Select Target Field</h1>"
-msgstr ""
+msgstr "<h1>Vyberte cílové pole</h1>"
 
 #: ../ankiqt/ankiqt/forms/deckproperties.py:348
 msgid "<h1>Sources</h1>"
-msgstr ""
+msgstr "<h1>Zdroje</h1>"
 
-#: ../ankiqt/ankiqt/ui/main.py:1440
+#: ../ankiqt/ankiqt/ui/main.py:1441
 msgid "<h1>Study Options</h1>"
-msgstr ""
+msgstr "<h1>Možnosti studia</h1>"
 
 #: ../ankiqt/ankiqt/forms/deckproperties.py:346
 msgid "<h1>Synchronisation</h1>"
-msgstr ""
+msgstr "<h1>Synchronizace</h1>"
 
 #: ../ankiqt/ankiqt/forms/preferences.py:336
 msgid ""
 "<h1>Synchronisation</h1><a href=\"http://anki.ichi2.net/\">Create a free "
 "account</a>."
 msgstr ""
+"<h1>Synchronizace</h1><a href=\"http://anki.ichi2.net/\">Vytvořit zdarma "
+"účet</a>."
 
 #: ../ankiqt/ankiqt/ui/sync.py:207
 msgid "<h1>Synchronize</h1>"
-msgstr ""
+msgstr "<h1>Synchronizovat</h1>"
 
 #: ../ankiqt/ankiqt/ui/main.py:978
 msgid ""
@@ -796,6 +843,10 @@ msgid ""
 "Choose File -> Save to start autosaving<br>\n"
 "your deck."
 msgstr ""
+"<h1>Neuložený balík</h1>\n"
+"Pozor, upravujete neuložený balík.<br>\n"
+"Zvolte Soubor -> Uložit, aby se<br>\n"
+"automaticky ukládal."
 
 #: ../ankiqt/ankiqt/ui/unsaved.py:13
 msgid ""
@@ -803,24 +854,29 @@ msgid ""
 "        changes. Would you like to save them, discard your\n"
 "        changes, or cancel?"
 msgstr ""
+"<h1>Neuložené změny</h1>Některé změny\n"
+"        nejsou uloženy. Chcete je uložit, zahodit, nebo\n"
+"        zrušit akci?"
 
-#: ../ankiqt/ankiqt/ui/main.py:1442
+#: ../ankiqt/ankiqt/ui/main.py:1443
 msgid "<h1>Well done!</h1>"
-msgstr ""
+msgstr "<h1>Výborně!</h1>"
 
 #: ../ankiqt/ankiqt/ui/importing.py:254
 msgid "<ignored>"
-msgstr ""
+msgstr "<ignorováno>"
 
 #: ../ankiqt/ankiqt/ui/help.py:66
 msgid "<p><a href=hide:>Hide this</a>"
-msgstr "<p><a href=hide:>Toto schovejte</a>"
+msgstr "<p><a href=hide:>Schovat</a>"
 
-#: ../ankiqt/ankiqt/ui/about.py:33
+#: ../ankiqt/ankiqt/ui/about.py:35
 msgid ""
 "A big thanks to all the people who have provided suggestions, bug reports "
 "and donations."
 msgstr ""
+"Velký dík všem lidem, kteří dodávali nápady, hlásili chyby a darovali "
+"finanční prostředky."
 
 #: ../ankiqt/ankiqt/forms/about.py:41
 msgid "About Anki"
@@ -828,135 +884,137 @@ msgstr "O Anki..."
 
 #: ../ankiqt/ankiqt/forms/main.py:1415
 msgid "Ad&vanced"
-msgstr ""
+msgstr "&Pokročilé"
 
 #: ../ankiqt/ankiqt/ui/addcards.py:65 ../ankiqt/ankiqt/ui/addcards.py:128
 msgid "Add"
-msgstr ""
+msgstr "Přidat"
 
 #: ../ankiqt/ankiqt/forms/cardlist.py:334
 msgid "Add &Items"
-msgstr ""
+msgstr "&Přidat položky"
 
 #: ../ankiqt/ankiqt/ui/addcards.py:70
 msgid "Add (shortcut: command+return)"
-msgstr ""
+msgstr "Přidat (zkratka: Command+Return)"
 
 #: ../ankiqt/ankiqt/ui/addcards.py:72
 msgid "Add (shortcut: ctrl+return)"
-msgstr ""
+msgstr "Přidat (zkratka: Ctrl+Return)"
 
 #: ../ankiqt/ankiqt/forms/addcards.py:87
 msgid "Add Items"
-msgstr ""
+msgstr "Přidat položky"
 
 #: ../ankiqt/ankiqt/ui/addcards.py:35
 #, python-format
 msgid "Add Items - %s"
-msgstr ""
+msgstr "Přidat položky - %s"
 
 #: ../ankiqt/ankiqt/ui/view.py:290
 msgid "Add Material"
-msgstr ""
+msgstr "Přidat materiál"
 
 #: ../ankiqt/ankiqt/forms/addmodel.py:43
 msgid "Add Model"
-msgstr ""
+msgstr "Přidat model"
 
-#: ../ankiqt/ankiqt/ui/cardlist.py:811
+#: ../ankiqt/ankiqt/ui/cardlist.py:816
 msgid "Add Tags"
-msgstr ""
+msgstr "Přidat štítky"
 
 #: ../ankiqt/ankiqt/ui/facteditor.py:235
 msgid "Add a picture (F3)"
-msgstr ""
+msgstr "Přidat obrázek (F3)"
 
 #: ../ankiqt/ankiqt/ui/facteditor.py:852
 msgid "Add an image"
-msgstr "Přidat kresbu"
+msgstr "Přidat obrázek"
 
 #: ../ankiqt/ankiqt/ui/facteditor.py:882
 msgid "Add audio"
-msgstr "Přidat audio"
+msgstr "Přidat zvuk"
 
 #: ../ankiqt/ankiqt/ui/facteditor.py:245
 msgid "Add audio/video (F4)"
-msgstr ""
+msgstr "Přidat zvuk/video (F4)"
 
 #: ../ankiqt/ankiqt/forms/preferences.py:365
 msgid "Add hidden char to text (fixes Thai on OSX)"
-msgstr ""
+msgstr "Přidat skrytý znak do textu (opravuje thajštinu na Mac OS X)"
 
 #: ../ankiqt/ankiqt/forms/main.py:1435
 msgid "Add new items to Anki by typing them in"
-msgstr ""
+msgstr "Přidat nové položky"
 
 #: ../ankiqt/ankiqt/ui/modelchooser.py:179
 #, python-format
 msgid "Add: %s"
-msgstr ""
+msgstr "Přidat: %s"
 
 #: ../ankiqt/ankiqt/ui/graphs.py:151
 msgid "Added"
-msgstr ""
+msgstr "Přidáno"
 
 #: ../ankiqt/ankiqt/ui/addcards.py:143
 #, python-format
 msgid "Added %(num)d card(s) for <a href=\"%(id)d\">%(str)s</a>."
-msgstr ""
+msgstr "Přidáno %(num)d karet pro <a href=\"%(id)d\">%(str)s</a>."
 
 #: ../ankiqt/ankiqt/forms/deckproperties.py:377
 #: ../ankiqt/ankiqt/forms/preferences.py:371
 msgid "Advanced"
-msgstr ""
+msgstr "Pokročilé"
 
 #: ../ankiqt/ankiqt/forms/main.py:1403
 msgid "Again"
-msgstr ""
+msgstr "Znovu"
 
-#: ../ankiqt/ankiqt/ui/cardlist.py:1066
+#: ../ankiqt/ankiqt/ui/cardlist.py:1071
 msgid "All Fields"
-msgstr ""
+msgstr "Všechna pole"
 
 #: ../ankiqt/ankiqt/ui/status.py:236
 msgid "All Reviews"
-msgstr ""
+msgstr "Všechna opakování"
 
 #: ../ankiqt/ankiqt/forms/modelproperties.py:324
 msgid "Allow the answer to be blank"
-msgstr ""
+msgstr "Povol prázdné odpovědi"
 
-#: ../ankiqt/ankiqt/ui/main.py:1822
+#: ../ankiqt/ankiqt/ui/main.py:1823
 msgid "Already cramming. Please close this deck first."
-msgstr ""
+msgstr "Již biflujete. Zavřete prosím nejdříve tento balík."
 
 #: ../ankiqt/ankiqt/ui/main.py:1192
 #, python-format
 msgid "Alt+%d"
-msgstr ""
+msgstr "Alt+%d"
 
-#: ../ankiqt/ankiqt/ui/main.py:2737
+#: ../ankiqt/ankiqt/ui/main.py:2740
 msgid "Alt+m"
-msgstr ""
+msgstr "Alt+M"
 
 #: ../ankiqt/ankiqt/forms/preferences.py:362
 msgid "Alternative theme"
-msgstr ""
+msgstr "Alternativní téma"
 
 #: ../ankiqt/ankiqt/forms/preferences.py:366
 msgid "Always open last deck on startup"
-msgstr ""
+msgstr "Pří spuštění vždy otvírat poslední balík."
 
 #: ../ankiqt/ankiqt/ui/facteditor.py:938
 #, python-format
 msgid "An error occured while opening %s"
-msgstr ""
+msgstr "Při otevírání %s nastala chyba."
 
 #: ../ankiqt/ankiqt/ui/main.py:202
 msgid ""
 "An error occurred in a plugin. Please contact the plugin author.<br>\n"
 "Please do not file a bug report with Anki.<br>"
 msgstr ""
+"V zásuvném modulu nastala chyba. Prosím kontaktujte autora.<br>\n"
+"Nenahlašujte chybu Anki.<br>"
 
 #: ../ankiqt/ankiqt/ui/main.py:712
 msgid ""
@@ -964,6 +1022,9 @@ msgid ""
 "Would you like to try check the deck for errors?\n"
 "This may take some time."
 msgstr ""
+"Nastala chyba při budování fronty.\n"
+"Chcete zkontrolovat jestli balík neobsahuje chyby?\n"
+"Může to nějakou chvíli trvat."
 
 #: ../ankiqt/ankiqt/ui/main.py:193
 msgid ""
@@ -975,18 +1036,27 @@ msgid ""
 "If it does not fix the problem, please copy the following<br>\n"
 "into a bug report:<br>\n"
 msgstr ""
+"Nastala chyba. Prosím:<p>\n"
+"<ol>\n"
+"<li><b>Restartujte Anki</b>.\n"
+"<li><b>Nástroje -> Pokročilé -> Úplná kontrola databáze</b>.\n"
+"</ol>\n"
+"Pokud to nevyřeší Váš problém, vložte do chybového<br>\n"
+"hlášení následující:<br>\n"
 
-#: ../ankiqt/ankiqt/ui/deckproperties.py:188 ../ankiqt/ankiqt/ui/main.py:2671
+#: ../ankiqt/ankiqt/ui/deckproperties.py:188 ../ankiqt/ankiqt/ui/main.py:2674
 #: ../ankiqt/ankiqt/forms/main.py:1381 ../ankiqt/ankiqt/forms/sort.py:45
 #: ../ankiqt/ankiqt/forms/syncdeck.py:42
 msgid "Anki"
-msgstr ""
+msgstr "Anki"
 
 #: ../ankiqt/ankiqt/ui/about.py:14
 msgid ""
 "Anki is a friendly, intelligent spaced learning system. It's free and open "
 "source."
 msgstr ""
+"Anki je přátelský, inteligentní systém pro opakování s prodlevami. Je zdarma "
+"a má otevřené zdrojové kódy."
 
 #: ../ankiqt/ankiqt/ui/main.py:1289
 #, python-format
@@ -997,7 +1067,7 @@ msgstr ""
 "Nelze uložit konfigurační soubor:\n"
 "%s"
 
-#: ../ankiqt/ankiqt/ui/cardlist.py:50 ../ankiqt/ankiqt/ui/cardlist.py:454
+#: ../ankiqt/ankiqt/ui/cardlist.py:50 ../ankiqt/ankiqt/ui/cardlist.py:458
 msgid "Answer"
 msgstr "Odpověď"
 
@@ -1020,28 +1090,28 @@ msgstr "Velikost odpovědi"
 #: ../ankiqt/ankiqt/forms/main.py:1463
 msgid ""
 "Apply the 'marked' tag to this fact, so you find it later in the browser"
-msgstr ""
+msgstr "Označí tento výraz, abyste jej později snadno našli v prohlížeči"
 
 #: ../ankiqt/ankiqt/ui/sync.py:141
 msgid "Applying reply..."
-msgstr ""
+msgstr "Aplikuji změny na serveru..."
 
 #: ../ankiqt/ankiqt/forms/importing.py:103
 msgid "Auto-detect file format"
-msgstr ""
+msgstr "Automaticky detekovat formát souboru"
 
 #: ../ankiqt/ankiqt/ui/importing.py:159
 #, python-format
 msgid "Auto-detected &delimiter: %s"
-msgstr ""
+msgstr "Automaticky detekovat &oddělovač: %s"
 
 #: ../ankiqt/ankiqt/ui/status.py:234 ../ankiqt/ankiqt/ui/status.py:239
 msgid "Average time per answer: "
-msgstr ""
+msgstr "Průměrný čas na odpověď: "
 
 #: ../ankiqt/ankiqt/ui/view.py:292
 msgid "Back to Deck Browser"
-msgstr ""
+msgstr "Zpět do prohlížeče balíku"
 
 #: ../ankiqt/ankiqt/forms/displayproperties.py:366
 msgid "Background colour"
@@ -1049,7 +1119,7 @@ msgstr "Barva pozadí"
 
 #: ../ankiqt/ankiqt/ui/facteditor.py:139
 msgid "Bold text (Ctrl+b)"
-msgstr ""
+msgstr "Tučný text (Ctrl+B)"
 
 #: ../ankiqt/ankiqt/ui/main.py:90
 #, python-format
@@ -1058,37 +1128,41 @@ msgid ""
 "\n"
 "%s"
 msgstr ""
+"Rozbitý zásuvný modul:\n"
+"\n"
+"%s"
 
 #: ../ankiqt/ankiqt/forms/main.py:1437
 msgid "Brows&e Items..."
-msgstr ""
+msgstr "P&rohlížet položky..."
 
 #: ../ankiqt/ankiqt/forms/cardlist.py:291
 msgid "Browse Items"
-msgstr ""
+msgstr "Prohlížet položky"
 
 #: ../ankiqt/ankiqt/forms/main.py:1438
 msgid "Browse and edit all items"
-msgstr ""
+msgstr "Prohlížet a upravovat všechny položky"
 
-#: ../ankiqt/ankiqt/ui/cardlist.py:549
+#: ../ankiqt/ankiqt/ui/cardlist.py:553
 #, python-format
 msgid "Browser (%(cur)d of %(tot)d card shown; %(sel)s)"
 msgid_plural "Browser (%(cur)d of %(tot)d cards shown; %(sel)s)"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Prohlížeč (%(cur)d z %(tot)d karty ukázána; %(sel)s)"
+msgstr[1] "Prohlížeč (%(cur)d ze %(tot)d karet ukázáno; %(sel)s)"
+msgstr[2] "Prohlížeč (%(cur)d z %(tot)d karet ukázáno; %(sel)s)"
 
 #: ../ankiqt/ankiqt/forms/editfont.py:59
 msgid "Browser Font"
-msgstr ""
+msgstr "Písmo prohlížeče"
 
-#: ../ankiqt/ankiqt/ui/cardlist.py:517
+#: ../ankiqt/ankiqt/ui/cardlist.py:521
 msgid "Building Index..."
-msgstr ""
+msgstr "Vytvářím index..."
 
-#: ../ankiqt/ankiqt/ui/main.py:1719
+#: ../ankiqt/ankiqt/ui/main.py:1720
 msgid "Bury"
-msgstr ""
+msgstr "Přeskočit"
 
 #: ../ankiqt/ankiqt/ui/importing.py:124
 msgid ""
@@ -1096,116 +1170,119 @@ msgid ""
 "a tab, comma, and so on. If Anki is detecting the character incorrectly,\n"
 "you can enter it here. Use \\t to represent tab."
 msgstr ""
+"Anki implicitně detekuje znak oddělující pole,\n"
+"jako je tabulátor či čárka. Pokud ho Anki detekuje špatně,\n"
+"můžete ho vložit sem. \\t představuje tabulátor."
 
 #: ../ankiqt/ankiqt/forms/main.py:1482
 msgid "C&ram..."
-msgstr ""
+msgstr "&Biflovat..."
 
 #: ../ankiqt/ankiqt/forms/main.py:1497
 msgid "Cache LaTeX"
-msgstr ""
+msgstr "Cache LaTeX"
 
-#: ../ankiqt/ankiqt/ui/cardlist.py:959
+#: ../ankiqt/ankiqt/ui/cardlist.py:964
 msgid "Can only change one model at a time."
-msgstr ""
+msgstr "Můžete současně měnit pouze jeden model."
 
-#: ../ankiqt/ankiqt/ui/cardlist.py:915 ../ankiqt/ankiqt/ui/cardlist.py:1058
+#: ../ankiqt/ankiqt/ui/cardlist.py:920 ../ankiqt/ankiqt/ui/cardlist.py:1063
 msgid "Can only operate on one model at a time."
-msgstr ""
+msgstr "Můžete současně pracovat jen na jednom modelu."
 
-#: ../ankiqt/ankiqt/ui/main.py:2686
+#: ../ankiqt/ankiqt/ui/main.py:2689
 msgid "Cancel"
-msgstr ""
+msgstr "Zrušit"
 
 #: ../ankiqt/ankiqt/ui/modelproperties.py:254
 #, python-format
 msgid "Card %(num)d (%(name)s): used %(cards)d times%(status)s"
-msgstr "Kartička %(num)d (%(name)s): použita %(cards)d krát%(status)s"
+msgstr "Karta %(num)d (%(name)s): použita %(cards)d-krát%(status)s"
 
 #: ../ankiqt/ankiqt/ui/modelproperties.py:366
 #, python-format
 msgid "Card %d"
-msgstr "Kartička %d"
+msgstr "Karta %d"
 
 #: ../ankiqt/ankiqt/forms/modelproperties.py:325
 msgid "Card Templates"
-msgstr ""
+msgstr "Šablony karet"
 
 #: ../ankiqt/ankiqt/ui/modelproperties.py:336
 #, python-format
 msgid "Card-%d"
-msgstr ""
+msgstr "Karta-%d"
 
 #: ../ankiqt/ankiqt/forms/displayproperties.py:357
 msgid "Card:"
-msgstr "Kartička:"
+msgstr "Karta:"
 
 #: ../ankiqt/ankiqt/forms/displayproperties.py:367
 msgid "Cards"
-msgstr ""
+msgstr "Karty"
 
 #: ../ankiqt/ankiqt/ui/tray.py:93
 msgid "Cards are waiting"
-msgstr ""
+msgstr "Čekající karty"
 
 #: ../ankiqt/ankiqt/forms/activetags.py:42
 msgid "Cards with any of the selected tags below will not be shown."
-msgstr ""
+msgstr "Karty obsahující kterýkoliv z vybraných štítků nebudou zobrazeny."
+
+#: ../ankiqt/ankiqt/ui/main.py:1479
+msgid "Cards/day:"
+msgstr "Karet/den:"
 
 #: ../ankiqt/ankiqt/ui/main.py:1478
-msgid "Cards/day:"
-msgstr ""
-
-#: ../ankiqt/ankiqt/ui/main.py:1477
 msgid "Cards/session:"
-msgstr ""
+msgstr "Karet/sezení:"
 
 #: ../ankiqt/ankiqt/ui/importing.py:256
 msgid "Change"
-msgstr "Změna"
+msgstr "Změnit"
 
-#: ../ankiqt/ankiqt/ui/cardlist.py:1271
+#: ../ankiqt/ankiqt/ui/cardlist.py:1276
 #, python-format
 msgid "Change %s to:"
-msgstr ""
+msgstr "Změnit %s na:"
 
 #: ../ankiqt/ankiqt/forms/cardlist.py:323
 msgid "Change &Model..."
-msgstr ""
+msgstr "Změnit &Model..."
 
-#: ../ankiqt/ankiqt/ui/cardlist.py:966
+#: ../ankiqt/ankiqt/ui/cardlist.py:971
 #: ../ankiqt/ankiqt/forms/changemodel.py:74
 msgid "Change Model"
-msgstr ""
+msgstr "Změnit Model"
 
 #: ../ankiqt/ankiqt/forms/main.py:1480
 msgid "Check Media Database..."
-msgstr ""
+msgstr "Zkontroluj databázi médií"
 
 #: ../ankiqt/ankiqt/ui/sync.py:172
 msgid "Check complete."
-msgstr ""
+msgstr "Kontrola ukončena."
 
 #: ../ankiqt/ankiqt/ui/main.py:1218
 msgid "Check due counts again (F5)"
-msgstr ""
+msgstr "Přepočítej znovu termíny (F5)"
 
 #: ../ankiqt/ankiqt/forms/main.py:1477
 msgid "Check the database for errors"
-msgstr ""
+msgstr "Opravit chyby v databázi"
 
 #: ../ankiqt/ankiqt/forms/main.py:1481
 msgid "Check the files in the media directory"
-msgstr ""
+msgstr "Zkontroluj soubory v adresáři médií"
 
 #: ../ankiqt/ankiqt/ui/main.py:1064
 #, python-format
 msgid "Checking deck %(x)d of %(y)d..."
-msgstr ""
+msgstr "Kontroluji balík %(x)d z %(y)d..."
 
 #: ../ankiqt/ankiqt/ui/facteditor.py:216
 msgid "Choose colour (F7 then F5)"
-msgstr ""
+msgstr "Vybrat barvu (F7, pak F5)"
 
 #: ../ankiqt/ankiqt/ui/exporting.py:66
 msgid "Choose file to export to"
@@ -1213,19 +1290,19 @@ msgstr "Zvolte soubor pro export"
 
 #: ../ankiqt/ankiqt/forms/main.py:1489
 msgid "Choose the categories to show during review"
-msgstr ""
+msgstr "Vyberte štítky, ze kterých si přejete opakovat"
 
 #: ../ankiqt/ankiqt/ui/status.py:228
 msgid "Click the bars to learn more."
-msgstr ""
+msgstr "Klikněte na lištu pro více informací"
 
 #: ../ankiqt/ankiqt/ui/tray.py:96
 msgid "Click to hide Anki"
-msgstr ""
+msgstr "Klikněte pro skrytí Anki"
 
 #: ../ankiqt/ankiqt/ui/tray.py:98
 msgid "Click to show Anki"
-msgstr ""
+msgstr "Klikněte pro zobrazení Anki"
 
 #: ../ankiqt/ankiqt/ui/addcards.py:76
 #: ../ankiqt/ankiqt/forms/displayproperties.py:379
@@ -1238,281 +1315,283 @@ msgstr "Zavřít a zrušit momentálně vkládaná data?"
 
 #: ../ankiqt/ankiqt/forms/main.py:1426
 msgid "Close this deck and return to the deck browser"
-msgstr ""
+msgstr "Zavřít tento balík a vrátit se zpět do přehledu balíků"
 
 #: ../ankiqt/ankiqt/ui/facteditor.py:292
 msgid "Cloze (F9)"
-msgstr ""
+msgstr "Zavřít (F9)"
 
 #: ../ankiqt/ankiqt/ui/modelproperties.py:304
 #, python-format
 msgid "Compare with field '%s'"
-msgstr ""
+msgstr "Porovnej s polem '%s'"
 
 #: ../ankiqt/ankiqt/forms/main.py:1441
 msgid "Configure interface language and options"
-msgstr ""
+msgstr "Nastavit jazyk a volby"
 
 #: ../ankiqt/ankiqt/forms/main.py:1502
 msgid "Configure review options"
-msgstr ""
+msgstr "Nastavit volby opakování"
 
 #: ../ankiqt/ankiqt/ui/sync.py:86
 msgid "Connecting..."
-msgstr ""
+msgstr "Připojuji se..."
 
-#: ../ankiqt/ankiqt/ui/main.py:1542
+#: ../ankiqt/ankiqt/ui/main.py:1543
 msgid "Continue &Reviewing"
-msgstr ""
+msgstr "&Pokračovat v opakování"
 
 #: ../ankiqt/ankiqt/forms/main.py:1383
 msgid "Continue Reviewing"
-msgstr ""
+msgstr "Pokračovat v opakování"
 
 #: ../ankiqt/ankiqt/ui/modelchooser.py:185
 #, python-format
 msgid "Copy: %s"
-msgstr ""
+msgstr "Kopie: %s"
 
 #: ../ankiqt/ankiqt/ui/status.py:243
 msgid "Correct first time: "
-msgstr ""
+msgstr "Správně při prvním opakování: "
 
 #: ../ankiqt/ankiqt/ui/status.py:232 ../ankiqt/ankiqt/ui/status.py:237
 msgid "Correct mature: "
-msgstr ""
+msgstr "Správně zralých: "
 
 #: ../ankiqt/ankiqt/ui/status.py:230
 msgid "Correct today: "
-msgstr ""
+msgstr "Správně pro dnešek: "
 
 #: ../ankiqt/ankiqt/ui/status.py:241
 msgid "Correct young: "
-msgstr ""
+msgstr "Správně mladých: "
 
 #: ../ankiqt/ankiqt/ui/main.py:191
 msgid "Couldn't play sound. Please install mplayer."
-msgstr ""
+msgstr "Nemohu přehrát zvuk. Nainstalujte prosím mplayer."
 
-#: ../ankiqt/ankiqt/ui/main.py:1843
+#: ../ankiqt/ankiqt/ui/main.py:1844
 msgid "Cram"
-msgstr ""
+msgstr "Biflovat"
 
-#: ../ankiqt/ankiqt/ui/cardlist.py:946
+#: ../ankiqt/ankiqt/ui/cardlist.py:951
 msgid "Cram selected cards in new deck?"
-msgstr ""
+msgstr "Biflovat označené karty v novém balíku?"
 
 #: ../ankiqt/ankiqt/forms/main.py:1398
 msgid "Create"
-msgstr ""
+msgstr "Vytvořit"
 
 #: ../ankiqt/ankiqt/ui/sync.py:212
 #, python-format
 msgid "Create '%s' on server"
 msgstr "Vytvořit '%s' na serveru"
 
-#: ../ankiqt/ankiqt/ui/cardlist.py:236 ../ankiqt/ankiqt/ui/cardlist.py:455
+#: ../ankiqt/ankiqt/ui/cardlist.py:236 ../ankiqt/ankiqt/ui/cardlist.py:459
 msgid "Created"
-msgstr ""
+msgstr "Vytvořeno"
 
 #: ../ankiqt/ankiqt/ui/main.py:1189
 #, python-format
 msgid "Ctrl+Alt+%d"
-msgstr ""
+msgstr "Ctrl+Alt+%d"
 
 #: ../ankiqt/ankiqt/forms/cardlist.py:335 ../ankiqt/ankiqt/forms/main.py:1436
 msgid "Ctrl+D"
-msgstr ""
+msgstr "Ctrl+D"
 
 #: ../ankiqt/ankiqt/forms/cardlist.py:299 ../ankiqt/ankiqt/forms/main.py:1496
 msgid "Ctrl+Del"
-msgstr ""
+msgstr "Ctrl+Del"
 
 #: ../ankiqt/ankiqt/forms/main.py:1492
 msgid "Ctrl+E"
-msgstr ""
+msgstr "Ctrl+E"
 
 #: ../ankiqt/ankiqt/forms/cardlist.py:319
 msgid "Ctrl+End"
-msgstr ""
+msgstr "Ctrl+End"
 
 #: ../ankiqt/ankiqt/ui/addcards.py:73
 msgid "Ctrl+Enter"
-msgstr ""
+msgstr "Ctrl+Enter"
 
 #: ../ankiqt/ankiqt/forms/cardlist.py:309 ../ankiqt/ankiqt/forms/main.py:1439
 msgid "Ctrl+F"
-msgstr ""
+msgstr "Ctrl+F"
 
 #: ../ankiqt/ankiqt/ui/facteditor.py:340
 msgid "Ctrl+F9"
-msgstr ""
+msgstr "Ctrl+F9"
 
 #: ../ankiqt/ankiqt/forms/cardlist.py:317
 msgid "Ctrl+Home"
-msgstr ""
+msgstr "Ctrl+Home"
 
 #: ../ankiqt/ankiqt/forms/main.py:1464
 msgid "Ctrl+M"
-msgstr ""
+msgstr "Ctrl+M"
 
 #: ../ankiqt/ankiqt/forms/cardlist.py:313 ../ankiqt/ankiqt/forms/main.py:1422
 msgid "Ctrl+N"
-msgstr ""
+msgstr "Ctrl+N"
 
 #: ../ankiqt/ankiqt/forms/main.py:1424
 msgid "Ctrl+O"
-msgstr ""
+msgstr "Ctrl+O"
 
 #: ../ankiqt/ankiqt/forms/cardlist.py:315 ../ankiqt/ankiqt/forms/main.py:1442
 msgid "Ctrl+P"
-msgstr ""
+msgstr "Ctrl+P"
 
 #: ../ankiqt/ankiqt/forms/main.py:1420
 msgid "Ctrl+Q"
-msgstr ""
+msgstr "Ctrl+Q"
 
 #: ../ankiqt/ankiqt/forms/main.py:1517
 msgid "Ctrl+R"
-msgstr ""
+msgstr "Ctrl+R"
 
 #: ../ankiqt/ankiqt/ui/addcards.py:68
 msgid "Ctrl+Return"
-msgstr ""
+msgstr "Ctrl+Return"
 
 #: ../ankiqt/ankiqt/forms/main.py:1430
 msgid "Ctrl+S"
-msgstr ""
+msgstr "Ctrl+S"
 
 #: ../ankiqt/ankiqt/forms/main.py:1514
 msgid "Ctrl+Shift+B"
-msgstr ""
+msgstr "Ctrl+Shift+B"
 
 #: ../ankiqt/ankiqt/forms/cardlist.py:311
 msgid "Ctrl+Shift+F"
-msgstr ""
+msgstr "Ctrl+Shift+F"
 
 #: ../ankiqt/ankiqt/forms/cardlist.py:333 ../ankiqt/ankiqt/forms/main.py:1467
 msgid "Ctrl+Shift+S"
-msgstr ""
+msgstr "Ctrl+Shift+S"
 
 #: ../ankiqt/ankiqt/forms/cardlist.py:331
 msgid "Ctrl+T"
-msgstr ""
+msgstr "Ctrl+T"
 
 #: ../ankiqt/ankiqt/forms/main.py:1427
 msgid "Ctrl+W"
-msgstr ""
+msgstr "Ctrl+W"
 
 #: ../ankiqt/ankiqt/forms/main.py:1433
 msgid "Ctrl+Y"
-msgstr ""
+msgstr "Ctrl+Y"
 
 #: ../ankiqt/ankiqt/forms/main.py:1472
 msgid "Ctrl+Z"
-msgstr ""
+msgstr "Ctrl+Z"
 
 #: ../ankiqt/ankiqt/ui/facteditor.py:140
 msgid "Ctrl+b"
-msgstr ""
+msgstr "Ctrl+B"
 
 #: ../ankiqt/ankiqt/ui/facteditor.py:151
 msgid "Ctrl+i"
-msgstr ""
+msgstr "Ctrl+I"
 
 #: ../ankiqt/ankiqt/ui/facteditor.py:316
 msgid "Ctrl+l, e"
-msgstr ""
+msgstr "Ctrl+l, E"
 
 #: ../ankiqt/ankiqt/ui/facteditor.py:305
 msgid "Ctrl+l, l"
-msgstr ""
+msgstr "Ctrl+l, l"
 
 #: ../ankiqt/ankiqt/ui/facteditor.py:327
 msgid "Ctrl+l, m"
-msgstr ""
+msgstr "Ctrl+l, M"
 
 #: ../ankiqt/ankiqt/ui/facteditor.py:162
 msgid "Ctrl+u"
-msgstr ""
+msgstr "Ctrl+U"
 
 #: ../ankiqt/ankiqt/ui/graphs.py:149
 msgid "Cumulative"
-msgstr ""
+msgstr "Souhrnně"
 
 #: ../ankiqt/ankiqt/forms/cardlist.py:292
 msgid "Current Card"
-msgstr ""
+msgstr "Tato karta"
 
 #: ../ankiqt/ankiqt/ui/modelchooser.py:43
 msgid "Customize Models"
-msgstr ""
+msgstr "Přizpůsobit modely"
 
 #: ../ankiqt/ankiqt/forms/main.py:1461
 msgid "Customize fonts, colours and alignment"
-msgstr ""
+msgstr "Přizpůsobit písma, barvy a zarovnání"
 
 #: ../ankiqt/ankiqt/forms/main.py:1453
 msgid "Customize syncing, scheduling, priorities and models"
-msgstr ""
+msgstr "Přizpůsobit synchronizaci, plánování, priority a modely"
 
-#: ../ankiqt/ankiqt/ui/main.py:2663
+#: ../ankiqt/ankiqt/ui/main.py:2666
 #, python-format
 msgid ""
 "Database optimized.\n"
 "Shrunk by %dKB"
 msgstr ""
+"Databáze optimalizována.\n"
+"Zmenšena o %dKB"
 
 #: ../ankiqt/ankiqt/ui/graphs.py:164
 msgid "Deck Graphs"
-msgstr ""
+msgstr "Statistiky balíku"
 
 #: ../ankiqt/ankiqt/ui/deckproperties.py:211
 #: ../ankiqt/ankiqt/forms/deckproperties.py:334
 msgid "Deck Properties"
-msgstr ""
+msgstr "Vlastnosti balíku"
 
 #: ../ankiqt/ankiqt/ui/main.py:936 ../ankiqt/ankiqt/ui/main.py:1002
 msgid "Deck files (*.anki)"
-msgstr "Soubory balíku (*.anki)"
+msgstr "Soubory balíků (*.anki)"
 
 #: ../ankiqt/ankiqt/ui/main.py:680
 msgid "Deck is already open."
-msgstr ""
+msgstr "Balík je již otevřen."
 
-#: ../ankiqt/ankiqt/ui/main.py:1211 ../ankiqt/ankiqt/ui/main.py:1709
+#: ../ankiqt/ankiqt/ui/main.py:1211 ../ankiqt/ankiqt/ui/main.py:1710
 #: ../ankiqt/ankiqt/forms/cardlist.py:298
 msgid "Delete"
-msgstr ""
+msgstr "Smazat"
 
 #: ../ankiqt/ankiqt/ui/main.py:1270
 #, python-format
 msgid "Delete %s?"
-msgstr ""
+msgstr "Smazat %s?"
 
-#: ../ankiqt/ankiqt/ui/cardlist.py:796
+#: ../ankiqt/ankiqt/ui/cardlist.py:801
 msgid "Delete Cards"
-msgstr ""
+msgstr "Smazat karty"
 
-#: ../ankiqt/ankiqt/ui/main.py:2684
+#: ../ankiqt/ankiqt/ui/main.py:2687
 msgid "Delete Refs"
-msgstr ""
+msgstr "Smazat odkazy"
 
-#: ../ankiqt/ankiqt/ui/cardlist.py:824
+#: ../ankiqt/ankiqt/ui/cardlist.py:829
 msgid "Delete Tags"
-msgstr ""
+msgstr "Smazat štítky"
 
 #: ../ankiqt/ankiqt/forms/preferences.py:368
 msgid "Delete original media on add"
-msgstr ""
+msgstr "Smazat původní média při přidání"
 
 #: ../ankiqt/ankiqt/forms/main.py:1495
 msgid "Delete the currently displayed card"
-msgstr ""
+msgstr "Smazat právě zobrazenou kartu"
 
 #: ../ankiqt/ankiqt/ui/sync.py:133
 msgid "Determining differences..."
-msgstr ""
+msgstr "Zjišťuji odlišnosti..."
 
 #: ../ankiqt/ankiqt/forms/infodialog.py:36
 msgid "Dialog"
@@ -1520,7 +1599,7 @@ msgstr "Dialog"
 
 #: ../ankiqt/ankiqt/ui/modelproperties.py:326
 msgid "Disa&ble"
-msgstr "Deak&tivovat"
+msgstr "Za&kázat"
 
 #: ../ankiqt/ankiqt/ui/importing.py:31
 msgid "Discard field"
@@ -1528,71 +1607,72 @@ msgstr "Zrušit pole"
 
 #: ../ankiqt/ankiqt/forms/preferences.py:335
 msgid "Display"
-msgstr ""
+msgstr "Zobrazit"
 
 #: ../ankiqt/ankiqt/forms/main.py:1483
 msgid "Do an extra review of specified cards before a test"
-msgstr ""
+msgstr "Extra opakování zadaných karet před testem"
 
 #: ../ankiqt/ankiqt/forms/main.py:1445
 msgid "Documentation"
-msgstr ""
+msgstr "Dokumentace"
 
 #: ../ankiqt/ankiqt/ui/modelproperties.py:303
 msgid "Don't ask me to type in the answer"
-msgstr ""
+msgstr "Nevyžadovat psaní odpovědi"
 
 #: ../ankiqt/ankiqt/forms/main.py:1397
 msgid "Download"
-msgstr ""
+msgstr "Stáhnout"
 
 #: ../ankiqt/ankiqt/forms/main.py:1518
 msgid "Download Missing Media"
-msgstr ""
+msgstr "Stáhnout chybějící média"
 
 #: ../ankiqt/ankiqt/ui/getshared.py:36
 msgid "Download Shared Deck"
-msgstr ""
+msgstr "Stáhnout sdílený balík"
 
 #: ../ankiqt/ankiqt/ui/getshared.py:38
 msgid "Download Shared Plugin"
-msgstr ""
+msgstr "Stáhnout sdílený zásuvný modul"
 
 #: ../ankiqt/ankiqt/forms/main.py:1509
 msgid "Download a deck that people have shared publicly"
-msgstr ""
+msgstr "Stáhnout veřejně sdílený balík"
 
 #: ../ankiqt/ankiqt/forms/main.py:1507
 msgid "Download a deck that you synced from another computer"
-msgstr ""
+msgstr "Stáhnout balík synchronizovaný s jiným počítačem"
 
 #: ../ankiqt/ankiqt/forms/main.py:1511
 msgid "Download a plugin to add new features or change Anki's behaviour"
 msgstr ""
+"Stáhnout zásuvný modul pro přídání nových vlastností či změnu v chování Anki."
 
 #: ../ankiqt/ankiqt/ui/getshared.py:172
 #, python-format
 msgid "Downloaded %dKB"
-msgstr ""
+msgstr "Staženo %dKB"
 
-#: ../ankiqt/ankiqt/ui/main.py:2171
+#: ../ankiqt/ankiqt/ui/main.py:2174
 #, python-format
 msgid "Downloaded %dKB from server..."
-msgstr ""
+msgstr "Staženo %dKB ze serveru..."
 
 #: ../ankiqt/ankiqt/ui/sync.py:128
 msgid "Downloading..."
-msgstr ""
+msgstr "Stahuji..."
 
 #: ../ankiqt/ankiqt/ui/getshared.py:142 ../ankiqt/ankiqt/ui/getshared.py:146
 msgid "Downloads"
-msgstr ""
+msgstr "Stažené soubory"
 
 #: ../ankiqt/ankiqt/ui/cardlist.py:51 ../ankiqt/ankiqt/ui/cardlist.py:248
-#: ../ankiqt/ankiqt/ui/cardlist.py:412 ../ankiqt/ankiqt/ui/cardlist.py:457
+#: ../ankiqt/ankiqt/ui/cardlist.py:416 ../ankiqt/ankiqt/ui/cardlist.py:461
 #: ../ankiqt/ankiqt/ui/graphs.py:148
 msgid "Due"
-msgstr ""
+msgstr "K opakování"
 
 #: ../ankiqt/ankiqt/forms/main.py:1419
 msgid "E&xit"
@@ -1603,130 +1683,131 @@ msgstr "&Ukončit"
 msgid "ETA: <b>%(timeLeft)s</b>"
 msgstr "Zbývající čas: <b>%(timeLeft)s</b>"
 
-#: ../ankiqt/ankiqt/ui/cardlist.py:244 ../ankiqt/ankiqt/ui/cardlist.py:460
+#: ../ankiqt/ankiqt/ui/cardlist.py:244 ../ankiqt/ankiqt/ui/cardlist.py:464
 msgid "Ease"
-msgstr ""
+msgstr "Obtížnost"
 
 #: ../ankiqt/ankiqt/ui/graphs.py:153
 msgid "Eases"
-msgstr ""
+msgstr "Obtížnosti"
 
 #: ../ankiqt/ankiqt/forms/main.py:1409
 msgid "Easy"
-msgstr ""
+msgstr "Jednoduché"
 
 #: ../ankiqt/ankiqt/ui/facteditor.py:475
 msgid "Edit"
-msgstr ""
+msgstr "Upravit"
 
 #: ../ankiqt/ankiqt/forms/main.py:1490
 msgid "Edit &Current..."
-msgstr ""
+msgstr "Upravit &tuto"
 
 #: ../ankiqt/ankiqt/forms/main.py:1491
 msgid "Edit the currently displayed item"
-msgstr ""
+msgstr "Upravit právě zobrazenou položku"
 
 #: ../ankiqt/ankiqt/ui/modelproperties.py:328
 msgid "Ena&ble"
-msgstr "&Aktivovat"
+msgstr "Povo&lit"
 
-#: ../ankiqt/ankiqt/ui/main.py:2012
+#: ../ankiqt/ankiqt/ui/main.py:2015
 msgid "Enable syncing, choose a name, then sync again."
-msgstr ""
+msgstr "Povolit synchronizování - vyberte jméno a synchronizujte znovu."
 
-#: ../ankiqt/ankiqt/ui/cardlist.py:809
+#: ../ankiqt/ankiqt/ui/cardlist.py:814
 msgid "Enter tags to add:"
-msgstr ""
+msgstr "Zadejte štítky k přidání:"
 
-#: ../ankiqt/ankiqt/ui/cardlist.py:822
+#: ../ankiqt/ankiqt/ui/cardlist.py:827
 msgid "Enter tags to delete:"
-msgstr ""
+msgstr "Zadejte štítky k odstranění:"
 
 #: ../ankiqt/ankiqt/forms/main.py:1458
 msgid "Expor&t..."
-msgstr "Expor&t..."
+msgstr "&Exportovat..."
 
 #: ../ankiqt/ankiqt/forms/exporting.py:54
 msgid "Export"
-msgstr "Export"
+msgstr "Exportovat"
 
 #: ../ankiqt/ankiqt/forms/main.py:1519
 msgid "Export Original Files"
-msgstr ""
+msgstr "Exportovat původní soubory"
 
 #: ../ankiqt/ankiqt/ui/exporting.py:48
 msgid "Export..."
-msgstr ""
+msgstr "Exportovat..."
 
 #: ../ankiqt/ankiqt/forms/cardlist.py:310
 msgid "F&act"
-msgstr ""
+msgstr "&Fakt"
 
 #: ../ankiqt/ankiqt/forms/cardlist.py:316
 msgid "F&irst Card"
-msgstr ""
+msgstr "Pr&vní karta"
 
 #: ../ankiqt/ankiqt/forms/cardlist.py:322 ../ankiqt/ankiqt/forms/main.py:1446
 msgid "F1"
-msgstr ""
+msgstr "F1"
 
 #: ../ankiqt/ankiqt/ui/facteditor.py:274
 msgid "F2"
-msgstr ""
+msgstr "F2"
 
 #: ../ankiqt/ankiqt/ui/facteditor.py:232
 msgid "F3"
-msgstr ""
+msgstr "F3"
 
 #: ../ankiqt/ankiqt/ui/facteditor.py:242
 msgid "F4"
-msgstr ""
+msgstr "F4"
 
 #: ../ankiqt/ankiqt/ui/facteditor.py:252 ../ankiqt/ankiqt/ui/main.py:1219
 #: ../ankiqt/ankiqt/forms/main.py:1470
 msgid "F5"
-msgstr ""
+msgstr "F5"
 
 #: ../ankiqt/ankiqt/ui/facteditor.py:218
 msgid "F7, F5"
-msgstr ""
+msgstr "F7, F5"
 
 #: ../ankiqt/ankiqt/ui/facteditor.py:195
 msgid "F7, F6"
-msgstr ""
+msgstr "F7, F6"
 
 #: ../ankiqt/ankiqt/ui/facteditor.py:171
 msgid "F7, F7"
-msgstr ""
+msgstr "F7, F7"
 
 #: ../ankiqt/ankiqt/ui/facteditor.py:206
 msgid "F7, F8"
-msgstr ""
+msgstr "F7, F8"
 
 #: ../ankiqt/ankiqt/ui/facteditor.py:287
 msgid "F9"
-msgstr ""
+msgstr "F9"
 
-#: ../ankiqt/ankiqt/ui/cardlist.py:461
+#: ../ankiqt/ankiqt/ui/cardlist.py:465
 msgid "Fact Created"
-msgstr ""
+msgstr "Fakt vytvořen"
 
 #: ../ankiqt/ankiqt/ui/getshared.py:142
 msgid "Facts"
-msgstr ""
+msgstr "Fakty"
 
-#: ../ankiqt/ankiqt/ui/main.py:2158
+#: ../ankiqt/ankiqt/ui/main.py:2161
 msgid "Failed to upload media. Please run 'check media db'."
 msgstr ""
+"Nepodařilo se uploadovat média. Prosím spusťte kontrolu databáze médií."
 
 #: ../ankiqt/ankiqt/ui/sync.py:119
 msgid "Fetching summary from server..."
-msgstr ""
+msgstr "Stahuji souhrn ze serveru..."
 
 #: ../ankiqt/ankiqt/forms/main.py:1395
 msgid "Fi&nish"
-msgstr ""
+msgstr "&Dokončit"
 
 #: ../ankiqt/ankiqt/ui/displayproperties.py:196
 #, python-format
@@ -1747,11 +1828,11 @@ msgstr "Pole %d"
 #: ../ankiqt/ankiqt/ui/importing.py:247
 #, python-format
 msgid "Field <b>%d</b> of file is:"
-msgstr ""
+msgstr "<b>%d</b>. pole souboru je:"
 
 #: ../ankiqt/ankiqt/forms/importing.py:104
 msgid "Field mapping"
-msgstr "Přidružení pole"
+msgstr "Přiřazení polí"
 
 #: ../ankiqt/ankiqt/forms/changemodel.py:78
 #: ../ankiqt/ankiqt/forms/displayproperties.py:376
@@ -1760,84 +1841,84 @@ msgstr "Pole"
 
 #: ../ankiqt/ankiqt/forms/cardlist.py:330
 msgid "Fil&ters"
-msgstr ""
+msgstr "&Filtery"
 
 #: ../ankiqt/ankiqt/forms/cardlist.py:325
 msgid "Find and Re&place..."
-msgstr ""
+msgstr "Najít a na&hradit..."
 
-#: ../ankiqt/ankiqt/ui/cardlist.py:1071
+#: ../ankiqt/ankiqt/ui/cardlist.py:1076
 #: ../ankiqt/ankiqt/forms/findreplace.py:60
 msgid "Find and Replace"
-msgstr ""
+msgstr "Najít a nahradit"
 
 #: ../ankiqt/ankiqt/ui/graphs.py:152
 msgid "First Answered"
-msgstr ""
+msgstr "Prvně zodpovězené"
 
 #: ../ankiqt/ankiqt/forms/cardlist.py:327
 msgid "Font..."
-msgstr ""
+msgstr "Písmo..."
 
 #: ../ankiqt/ankiqt/forms/displayproperties.py:356
 msgid "Fonts & Colours"
-msgstr ""
+msgstr "Písma a barvy"
 
 #: ../ankiqt/ankiqt/ui/main.py:1210
 msgid "Forget"
-msgstr ""
+msgstr "Zapomenout"
 
 #: ../ankiqt/ankiqt/ui/main.py:1263
 #, python-format
 msgid "Forget %s?"
-msgstr ""
+msgstr "Zapomenout %s?"
 
 #: ../ankiqt/ankiqt/ui/main.py:1213
 msgid "Forget removes the deck from the list without deleting."
-msgstr ""
+msgstr "Zapomenutí odstraní balík ze seznamu, aniž by byl smazán."
 
 #: ../ankiqt/ankiqt/forms/main.py:1515
 msgid "Full Database Check..."
-msgstr ""
+msgstr "Celková kontrola databáze..."
 
 #: ../ankiqt/ankiqt/forms/modelproperties.py:311
 msgid "General && Fields"
-msgstr ""
+msgstr "Obecné && Pole"
 
-#: ../ankiqt/ankiqt/ui/cardlist.py:925
+#: ../ankiqt/ankiqt/ui/cardlist.py:930
 #: ../ankiqt/ankiqt/forms/addcardmodels.py:34
 msgid "Generate Cards"
-msgstr ""
+msgstr "Generovat karty"
 
-#: ../ankiqt/ankiqt/ui/cardlist.py:931
+#: ../ankiqt/ankiqt/ui/cardlist.py:936
 msgid "Generating Cards..."
-msgstr ""
+msgstr "Generuji karty..."
 
 #: ../ankiqt/ankiqt/forms/share.py:73
 msgid "Get Shared Decks/Plugins"
-msgstr ""
+msgstr "Stáhnout sdílené balíky a zásuvné moduly"
 
 #: ../ankiqt/ankiqt/forms/main.py:1407
 msgid "Good"
-msgstr ""
+msgstr "Dobré"
 
 #: ../ankiqt/ankiqt/forms/edithtml.py:34
 msgid "HTML Editor"
-msgstr ""
+msgstr "HTML editor"
 
 #: ../ankiqt/ankiqt/ui/facteditor.py:339
 msgid "HTML Editor (Ctrl+F9)"
-msgstr ""
+msgstr "HTML editor (Ctrl+F9)"
 
 #: ../ankiqt/ankiqt/forms/main.py:1405
 msgid "Hard"
-msgstr ""
+msgstr "Těžké"
 
 #: ../ankiqt/ankiqt/ui/addcards.py:80
 #: ../ankiqt/ankiqt/forms/displayproperties.py:377
 #: ../ankiqt/ankiqt/forms/main.py:1392
 msgid "Help"
-msgstr ""
+msgstr "Nápověda"
 
 #: ../ankiqt/ankiqt/forms/modelproperties.py:323
 msgid "Hide the question when showing answer"
@@ -1845,38 +1926,38 @@ msgstr "Skrýt otázku při zobrazení odpovědi"
 
 #: ../ankiqt/ankiqt/forms/preferences.py:342
 msgid "Host"
-msgstr ""
+msgstr "Server"
 
 #: ../ankiqt/ankiqt/ui/deckproperties.py:84
 msgid "ID"
-msgstr ""
+msgstr "ID"
 
-#: ../ankiqt/ankiqt/ui/about.py:31
+#: ../ankiqt/ankiqt/ui/about.py:33
 msgid ""
 "If you have contributed and are not on this list, please get in touch."
-msgstr ""
+msgstr "Pokud jste přispěli a nejste na seznamu, ozvěte se prosím."
 
 #: ../ankiqt/ankiqt/ui/update.py:79
 msgid "Ignore this update"
-msgstr ""
+msgstr "Ignorovat aktualizaci"
 
 #: ../ankiqt/ankiqt/ui/facteditor.py:851
 msgid "Images (*.jpg *.png *.gif *.tiff *.svg *.tif *.jpeg)"
-msgstr ""
+msgstr "Obrázky (*.jpg *.png *.gif *.tiff *.svg *.tif *.jpeg)"
 
 #: ../ankiqt/ankiqt/ui/importing.py:89 ../ankiqt/ankiqt/ui/importing.py:169
 #: ../ankiqt/ankiqt/forms/changemap.py:39
 #: ../ankiqt/ankiqt/forms/importing.py:99 ../ankiqt/ankiqt/forms/main.py:1399
 msgid "Import"
-msgstr "Import"
+msgstr "Importovat"
 
 #: ../ankiqt/ankiqt/forms/main.py:1455
 msgid "Import cards from text files, Anki files and more"
-msgstr ""
+msgstr "Importovat karty z textových souborů, souborů Anki a dalších"
 
 #: ../ankiqt/ankiqt/ui/importing.py:179
 msgid "Import failed.\n"
-msgstr ""
+msgstr "Import selhal.\n"
 
 #: ../ankiqt/ankiqt/forms/importing.py:100
 msgid "Import options"
@@ -1885,23 +1966,23 @@ msgstr "Importovat nastavení"
 #: ../ankiqt/ankiqt/ui/importing.py:187
 #, python-format
 msgid "Importing complete. %(num)d facts imported from %(file)s.\n"
-msgstr ""
+msgstr "Import kompletní. Importováno %(num)d faktů z %(file)s souborů.\n"
 
 #: ../ankiqt/ankiqt/ui/importing.py:174
 msgid "Importing failed.\n"
-msgstr ""
+msgstr "Import selhal.\n"
 
 #: ../ankiqt/ankiqt/ui/importing.py:163
 msgid "Importing..."
-msgstr ""
+msgstr "Importuji..."
 
 #: ../ankiqt/ankiqt/forms/main.py:1488
 msgid "Inactive &Tags..."
-msgstr ""
+msgstr "&Neaktivní štítky..."
 
 #: ../ankiqt/ankiqt/forms/activetags.py:41
 msgid "Inactive Tags"
-msgstr ""
+msgstr "Neaktivní štítky"
 
 #: ../ankiqt/ankiqt/forms/exporting.py:57
 msgid "Include scheduling information"
@@ -1909,29 +1990,30 @@ msgstr "Vložit informaci o plánování"
 
 #: ../ankiqt/ankiqt/forms/exporting.py:58
 msgid "Include tags"
-msgstr ""
+msgstr "Zahrnout štítky"
 
-#: ../ankiqt/ankiqt/ui/cardlist.py:240 ../ankiqt/ankiqt/ui/cardlist.py:458
+#: ../ankiqt/ankiqt/ui/cardlist.py:240 ../ankiqt/ankiqt/ui/cardlist.py:462
 #: ../ankiqt/ankiqt/ui/graphs.py:150
 msgid "Interval"
-msgstr ""
+msgstr "Interval"
 
-#: ../ankiqt/ankiqt/ui/cardlist.py:1089
+#: ../ankiqt/ankiqt/ui/cardlist.py:1094
 msgid "Invalid regular expression."
-msgstr ""
+msgstr "Neplatný regulární výraz."
 
 #: ../ankiqt/ankiqt/ui/activetags.py:26
 msgid "Invert"
-msgstr ""
+msgstr "Invertovat"
 
-#: ../ankiqt/ankiqt/ui/main.py:2361
+#: ../ankiqt/ankiqt/ui/main.py:2364
 #, python-format
 msgid "It is %(sec)d second %(type)s.\n"
 msgid_plural "It is %(sec)d seconds %(type)s.\n"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Je %(sec)d sekunda %(type)s.\n"
+msgstr[1] "Jsou %(sec)d sekundy %(type)s.\n"
+msgstr[2] "Je %(sec)d sekund %(type)s.\n"
 
-#: ../ankiqt/ankiqt/ui/main.py:2114
+#: ../ankiqt/ankiqt/ui/main.py:2117
 #, python-format
 msgid ""
 "It is off by %d second.\n"
@@ -1940,47 +2022,54 @@ msgid_plural ""
 "It is off by %d seconds.\n"
 "\n"
 msgstr[0] ""
+"Mimo o %d sekundu.\n"
+"\n"
 msgstr[1] ""
+"Mimo o %d sekundy.\n"
+"\n"
+msgstr[2] ""
+"Mimo o %d sekund.\n"
+"\n"
 
 #: ../ankiqt/ankiqt/ui/facteditor.py:150
 msgid "Italic text (Ctrl+i)"
-msgstr ""
+msgstr "Kurzíva (Ctrl+I)"
 
 #: ../ankiqt/ankiqt/forms/preferences.py:355
 msgid "Keep"
-msgstr ""
+msgstr "Ponechat"
 
-#: ../ankiqt/ankiqt/ui/cardlist.py:246 ../ankiqt/ankiqt/ui/cardlist.py:462
+#: ../ankiqt/ankiqt/ui/cardlist.py:246 ../ankiqt/ankiqt/ui/cardlist.py:466
 msgid "Lapses"
-msgstr ""
+msgstr "Výpadky"
 
 #: ../ankiqt/ankiqt/ui/facteditor.py:304
 msgid "Latex (Ctrl+l then l)"
-msgstr ""
+msgstr "Latex (Ctrl+l, pak l)"
 
 #: ../ankiqt/ankiqt/ui/facteditor.py:315
 msgid "Latex equation (Ctrl+l then e)"
-msgstr ""
+msgstr "Latexová rovnice (Ctrl+l, pak E)"
 
 #: ../ankiqt/ankiqt/ui/facteditor.py:326
 msgid "Latex math environment (Ctrl+l then m)"
-msgstr ""
+msgstr "Matematické prostředí latexu (Ctrl+l, pak M)"
 
-#: ../ankiqt/ankiqt/ui/cardlist.py:414
+#: ../ankiqt/ankiqt/ui/cardlist.py:418
 msgid "Leech"
-msgstr ""
+msgstr "Pijavice"
 
-#: ../ankiqt/ankiqt/ui/main.py:1844
+#: ../ankiqt/ankiqt/ui/main.py:1845
 msgid "Loading deck..."
-msgstr ""
+msgstr "Nahrávám balík"
 
-#: ../ankiqt/ankiqt/ui/main.py:1663
+#: ../ankiqt/ankiqt/ui/main.py:1664
 msgid "Loading graphs (may take time)..."
-msgstr ""
+msgstr "Propočítávám grafy (to může chvíli trvat)..."
 
 #: ../ankiqt/ankiqt/forms/getshared.py:91
 msgid "Loading..."
-msgstr ""
+msgstr "Nahrávám..."
 
 #: ../ankiqt/ankiqt/ui/importing.py:192
 msgid "Log of import:\n"
@@ -1989,42 +2078,42 @@ msgstr "Log importu:\n"
 #: ../ankiqt/ankiqt/ui/importing.py:157
 #, python-format
 msgid "Manual &delimiter: %s"
-msgstr ""
+msgstr "&Oddělovač ručně: %s"
 
 #: ../ankiqt/ankiqt/ui/importing.py:24
 #, python-format
 msgid "Map to %s"
-msgstr "Napojit na %s"
+msgstr "Přiřadit na %s"
 
 #: ../ankiqt/ankiqt/ui/importing.py:30
 msgid "Map to Tags"
-msgstr ""
+msgstr "Přiřadit ke štítkům"
 
-#: ../ankiqt/ankiqt/ui/cardlist.py:408
+#: ../ankiqt/ankiqt/ui/cardlist.py:412
 msgid "Marked"
-msgstr ""
+msgstr "Označená"
 
 #: ../ankiqt/ankiqt/forms/deckproperties.py:359
 #: ../ankiqt/ankiqt/forms/deckproperties.py:360
 #: ../ankiqt/ankiqt/forms/deckproperties.py:362
 #: ../ankiqt/ankiqt/forms/reschedule.py:77
 msgid "Max"
-msgstr ""
+msgstr "Max"
 
 #: ../ankiqt/ankiqt/forms/preferences.py:369
 msgid "Max deck name length in deck browser:"
-msgstr ""
+msgstr "Maximální délka názvu balíku v prohlížeči:"
 
 #: ../ankiqt/ankiqt/forms/deckproperties.py:355
 #: ../ankiqt/ankiqt/forms/deckproperties.py:356
 #: ../ankiqt/ankiqt/forms/deckproperties.py:361
 #: ../ankiqt/ankiqt/forms/reschedule.py:75
 msgid "Min"
-msgstr ""
+msgstr "Min"
 
 #: ../ankiqt/ankiqt/ui/modelproperties.py:468
 msgid "Model"
-msgstr ""
+msgstr "Model"
 
 #: ../ankiqt/ankiqt/ui/modelproperties.py:35
 #: ../ankiqt/ankiqt/forms/modelproperties.py:292
@@ -2033,118 +2122,118 @@ msgstr "Vlastnosti modelu"
 
 #: ../ankiqt/ankiqt/forms/deckproperties.py:344
 msgid "Models && Priorities"
-msgstr ""
+msgstr "Modely && Priority"
 
-#: ../ankiqt/ankiqt/ui/cardlist.py:238 ../ankiqt/ankiqt/ui/cardlist.py:456
+#: ../ankiqt/ankiqt/ui/cardlist.py:238 ../ankiqt/ankiqt/ui/cardlist.py:460
 #: ../ankiqt/ankiqt/ui/getshared.py:142 ../ankiqt/ankiqt/ui/getshared.py:146
 msgid "Modified"
-msgstr ""
+msgstr "Změněno"
 
 #: ../ankiqt/ankiqt/ui/main.py:1209 ../ankiqt/ankiqt/forms/main.py:1391
 msgid "More"
-msgstr ""
+msgstr "Více"
 
 #: ../ankiqt/ankiqt/forms/modelproperties.py:302
 #: ../ankiqt/ankiqt/forms/modelproperties.py:315
 msgid "Move &Up"
-msgstr ""
+msgstr "Posunout nahor&u"
 
 #: ../ankiqt/ankiqt/forms/modelproperties.py:305
 #: ../ankiqt/ankiqt/forms/modelproperties.py:317
 msgid "Move Dow&n"
-msgstr ""
+msgstr "Posunout &dolů"
 
 #: ../ankiqt/ankiqt/forms/modelproperties.py:316
 msgid "Move selected card model down"
-msgstr ""
+msgstr "Posunout vybraný model dolů"
 
 #: ../ankiqt/ankiqt/forms/modelproperties.py:314
 msgid "Move selected card model up"
-msgstr ""
+msgstr "Posunout vybraný model nahoru"
 
 #: ../ankiqt/ankiqt/forms/modelproperties.py:304
 msgid "Move selected field down"
-msgstr ""
+msgstr "Posunout vybrané pole dolů"
 
 #: ../ankiqt/ankiqt/forms/modelproperties.py:301
 msgid "Move selected field up"
-msgstr ""
+msgstr "Posunout vybrané pole nahoru"
 
-#: ../ankiqt/ankiqt/ui/cardlist.py:1357
+#: ../ankiqt/ankiqt/ui/cardlist.py:1362
 msgid "Must map at least one template."
-msgstr ""
+msgstr "Musíte přiřadit alespoň jednu šablonu."
 
 #: ../ankiqt/ankiqt/ui/deckproperties.py:85
 msgid "Name"
-msgstr ""
+msgstr "Jméno"
 
 #: ../ankiqt/ankiqt/forms/deckproperties.py:351
 msgid "Name on server: "
-msgstr ""
+msgstr "Jméno na serveru: "
 
 #: ../ankiqt/ankiqt/forms/preferences.py:347
 msgid "Network"
-msgstr ""
-
-#: ../ankiqt/ankiqt/ui/main.py:1481
-msgid "New today:"
-msgstr ""
+msgstr "Síť"
 
 #: ../ankiqt/ankiqt/ui/main.py:1482
+msgid "New today:"
+msgstr "Nových pro dnešek:"
+
+#: ../ankiqt/ankiqt/ui/main.py:1483
 msgid "New total:"
-msgstr ""
+msgstr "Celkově nových:"
 
 #: ../ankiqt/ankiqt/ui/facteditor.py:204
 msgid "Next colour (F7 then F8)"
-msgstr ""
+msgstr "Další barva (F7, pak F8)"
 
 #: ../ankiqt/ankiqt/ui/facteditor.py:797
 msgid "Next field must be blank."
-msgstr ""
+msgstr "Následující pole musí být prázdné."
 
-#: ../ankiqt/ankiqt/ui/main.py:1837 ../ankiqt/ankiqt/ui/main.py:1875
+#: ../ankiqt/ankiqt/ui/main.py:1838 ../ankiqt/ankiqt/ui/main.py:1876
 msgid "No cards matched the provided tags."
-msgstr ""
+msgstr "Žádné karty neodpovídají daným štítkům."
 
-#: ../ankiqt/ankiqt/ui/facteditor.py:1053
+#: ../ankiqt/ankiqt/ui/facteditor.py:1056
 msgid "No cards to preview."
-msgstr ""
+msgstr "Žádné karty k náhledu."
 
 #: ../ankiqt/ankiqt/ui/sync.py:150
 msgid "No changes found."
-msgstr ""
+msgstr "Nenalezeny žádné změny."
 
-#: ../ankiqt/ankiqt/ui/main.py:1655
+#: ../ankiqt/ankiqt/ui/main.py:1656
 msgid "No current card or last card."
-msgstr "Žádná aktivní nebo poslední kartička."
+msgstr "Žádná současná ani poslední karta."
 
-#: ../ankiqt/ankiqt/ui/cardlist.py:416
+#: ../ankiqt/ankiqt/ui/cardlist.py:420
 msgid "No fact tags"
-msgstr ""
+msgstr "Žádné štítky faktu"
 
-#: ../ankiqt/ankiqt/ui/main.py:2704
+#: ../ankiqt/ankiqt/ui/main.py:2707
 msgid "No media URLs defined for this deck."
-msgstr ""
+msgstr "Žádná URL médií nejsou pro tento balík definována."
 
-#: ../ankiqt/ankiqt/ui/cardlist.py:1267
+#: ../ankiqt/ankiqt/ui/cardlist.py:1272
 msgid "Nothing"
-msgstr ""
+msgstr "Nic"
 
 #: ../ankiqt/ankiqt/ui/getshared.py:110
 msgid "Nothing selected."
-msgstr ""
+msgstr "Nic nevybráno."
 
 #: ../ankiqt/ankiqt/ui/main.py:1185
 msgid "Open"
-msgstr ""
+msgstr "Otevřít"
 
 #: ../ankiqt/ankiqt/ui/main.py:764
 msgid "Open Recent Deck"
-msgstr ""
+msgstr "Otevřít některý z posledních balíků"
 
 #: ../ankiqt/ankiqt/forms/main.py:1516
 msgid "Open Recent..."
-msgstr ""
+msgstr "Poslední balíky..."
 
 #: ../ankiqt/ankiqt/ui/main.py:938
 msgid "Open deck"
@@ -2152,33 +2241,33 @@ msgstr "Otevřít balík"
 
 #: ../ankiqt/ankiqt/forms/main.py:1448
 msgid "Open the bug tracker"
-msgstr ""
+msgstr "Otevřít systém pro sledování chyb"
 
 #: ../ankiqt/ankiqt/ui/main.py:1195
 #, python-format
 msgid "Open this deck%s"
-msgstr ""
+msgstr "Otevřít tento balík%s"
 
 #: ../ankiqt/ankiqt/forms/main.py:1478
 msgid "Optimize Database"
-msgstr ""
+msgstr "Optimalizovat databázi"
 
 #: ../ankiqt/ankiqt/ui/main.py:1424
 msgid "Ordering..."
-msgstr ""
+msgstr "Seřazuji..."
 
 #: ../ankiqt/ankiqt/ui/sync.py:217
 #, python-format
 msgid "Overwrite '%s' on server"
-msgstr ""
+msgstr "Přepsat '%s' na serveru"
 
 #: ../ankiqt/ankiqt/forms/main.py:1417
 msgid "P&lugins"
-msgstr ""
+msgstr "&Zásuvné moduly"
 
 #: ../ankiqt/ankiqt/ui/exporting.py:17
 msgid "Packaged Anki Deck (*.zip)"
-msgstr ""
+msgstr "Zabalený balík Anki (*.zip)"
 
 #: ../ankiqt/ankiqt/forms/preferences.py:337
 #: ../ankiqt/ankiqt/forms/preferences.py:344
@@ -2187,47 +2276,47 @@ msgstr "Heslo"
 
 #: ../ankiqt/ankiqt/ui/main.py:890
 msgid "Password:"
-msgstr ""
+msgstr "Heslo:"
 
 #: ../ankiqt/ankiqt/ui/status.py:227
 msgid "Performance"
-msgstr ""
+msgstr "Výkonnost"
 
 #: ../ankiqt/ankiqt/forms/main.py:1506
 msgid "Personal Deck..."
-msgstr ""
+msgstr "Osobní balík..."
 
 #: ../ankiqt/ankiqt/forms/main.py:1469
 msgid "Play the last-played audio again"
-msgstr ""
+msgstr "Znovu přehraj poslední audio nahrávku"
 
 #: ../ankiqt/ankiqt/ui/modelproperties.py:165
 msgid "Please add a new field first."
-msgstr ""
+msgstr "Nejdříve prosím přidejte nové pole."
 
 #: ../ankiqt/ankiqt/ui/modelproperties.py:380
 msgid "Please add a new template first."
-msgstr ""
+msgstr "Nejdříve prosím přidejte šablonu."
 
 #: ../ankiqt/ankiqt/ui/deckproperties.py:149
 msgid "Please add another model first."
-msgstr ""
+msgstr "Nejdříve prosím přidejte další model."
 
 #: ../ankiqt/ankiqt/forms/sort.py:46
 msgid "Please choose a field to sort by."
-msgstr "Prosím zvolte pole třídění"
+msgstr "Zvolte prosím podle kterého pole setřídit."
 
 #: ../ankiqt/ankiqt/ui/sync.py:70
 msgid "Please double-check your username/password."
-msgstr ""
+msgstr "Ješte jednou si prosím zkontrolujte uživatelské jméno a heslo."
 
 #: ../ankiqt/ankiqt/ui/modelproperties.py:408
 msgid "Please enable a different template first."
-msgstr ""
+msgstr "Nejdříve prosím povolte jinou šablonu."
 
-#: ../ankiqt/ankiqt/ui/cardlist.py:896
+#: ../ankiqt/ankiqt/ui/cardlist.py:901
 msgid "Please enter a valid start and end range."
-msgstr ""
+msgstr "Vložte prosím platná počáteční a koncový rozsah."
 
 #: ../ankiqt/ankiqt/ui/facteditor.py:915
 msgid ""
@@ -2235,46 +2324,49 @@ msgid ""
 "3.97.dmg.gz\">lame</a>\n"
 "to enable recording."
 msgstr ""
+"K povolení nahrávání\n"
+"prosím nainstalujte <a href=\"http://www.thalictrum.com/software/lame-"
+"3.97.dmg.gz\">lame</a>."
 
-#: ../ankiqt/ankiqt/ui/main.py:1681
+#: ../ankiqt/ankiqt/ui/main.py:1682
 msgid "Please install python-matplotlib to access graphs."
-msgstr "Prosím nainstalujte python-mathplotlib pro přístup ke grafům."
+msgstr "Pro přístup ke grafům nainstalujte prosím python-mathplotlib."
 
-#: ../ankiqt/ankiqt/ui/main.py:2629
+#: ../ankiqt/ankiqt/ui/main.py:2632
 msgid "Please restart Anki before checking the DB."
-msgstr ""
+msgstr "Restartujte prosím Anki před kontrolou databáze."
 
 #: ../ankiqt/ankiqt/ui/getshared.py:229
 msgid "Plugin downloaded. Please restart Anki."
-msgstr ""
+msgstr "Zásuvný modul stažen. Restartujte prosím Anki."
 
 #: ../ankiqt/ankiqt/forms/preferences.py:345
 msgid "Port"
-msgstr ""
+msgstr "Port"
 
 #: ../ankiqt/ankiqt/forms/main.py:1498
 msgid "Pre-generate PNG images of LaTeX cards"
-msgstr ""
+msgstr "Předgenerovat PNG obrázky karet LaTeXu."
 
 #: ../ankiqt/ankiqt/forms/preferences.py:326
 msgid "Preferences"
-msgstr "Nastavení"
+msgstr "Možnosti"
 
 #: ../ankiqt/ankiqt/ui/sync.py:122
 msgid "Preparing full sync..."
-msgstr ""
+msgstr "Připravuji celkovou synchronizaci..."
 
 #: ../ankiqt/ankiqt/forms/modelproperties.py:307
 msgid "Prevent duplicates"
-msgstr ""
+msgstr "Zakázat duplikáty"
 
 #: ../ankiqt/ankiqt/forms/preferences.py:333
 msgid "Prevent edits until answer shown"
-msgstr ""
+msgstr "Zakázat úpravy před zobrazením odpovědi"
 
 #: ../ankiqt/ankiqt/forms/modelproperties.py:309
 msgid "Prevent empty entries"
-msgstr ""
+msgstr "Zakázat prázné záznamy"
 
 #: ../ankiqt/ankiqt/forms/displayproperties.py:380
 msgid "Preview"
@@ -2282,33 +2374,35 @@ msgstr "Náhled"
 
 #: ../ankiqt/ankiqt/ui/facteditor.py:279
 msgid "Preview (F2)"
-msgstr ""
+msgstr "Náhled (F2)"
 
 #: ../ankiqt/ankiqt/forms/previewcards.py:37
 msgid "Preview Cards"
-msgstr ""
+msgstr "Náhled karet"
 
 #: ../ankiqt/ankiqt/ui/facteditor.py:193
 msgid "Previous colour (F7 then F6)"
-msgstr ""
+msgstr "Předcházející barva (F7, pak F6)"
 
-#: ../ankiqt/ankiqt/ui/main.py:2644
+#: ../ankiqt/ankiqt/ui/main.py:2647
 #, python-format
 msgid ""
 "Problems found:\n"
 "%s"
 msgstr ""
+"Nalezeny problémy:\n"
+"%s"
 
 #: ../ankiqt/ankiqt/ui/graphs.py:253 ../ankiqt/ankiqt/ui/graphs.py:284
-#: ../ankiqt/ankiqt/ui/utils.py:223
+#: ../ankiqt/ankiqt/ui/utils.py:232
 msgid "Processing..."
-msgstr ""
+msgstr "Pracuji..."
 
 #: ../ankiqt/ankiqt/forms/preferences.py:330
 msgid "Put space between question and answer"
-msgstr ""
+msgstr "Vložit mezeru mezi otázku a odpověď"
 
-#: ../ankiqt/ankiqt/ui/cardlist.py:49 ../ankiqt/ankiqt/ui/cardlist.py:453
+#: ../ankiqt/ankiqt/ui/cardlist.py:49 ../ankiqt/ankiqt/ui/cardlist.py:457
 msgid "Question"
 msgstr "Otázka"
 
@@ -2330,46 +2424,46 @@ msgstr "Velikost odpovědi"
 
 #: ../ankiqt/ankiqt/forms/main.py:1476
 msgid "Quick Database Check"
-msgstr ""
+msgstr "Rychlá kontrola databáze"
 
-#: ../ankiqt/ankiqt/ui/main.py:1431 ../ankiqt/ankiqt/ui/main.py:1865
+#: ../ankiqt/ankiqt/ui/main.py:1431 ../ankiqt/ankiqt/ui/main.py:1866
 msgid "Randomizing..."
-msgstr ""
+msgstr "Připravuji náhodné pořadí..."
 
 #: ../ankiqt/ankiqt/forms/main.py:1394
 msgid "Re&view Early"
-msgstr ""
+msgstr "&Opakovat dopředu"
 
 #: ../ankiqt/ankiqt/forms/main.py:1505
 msgid ""
 "Record 10 seconds of silence so that the record function can cancel noise"
-msgstr ""
+msgstr "Nahrát 10 sekund ticha, aby byl při nahrávání potlačen šum."
 
 #: ../ankiqt/ankiqt/ui/facteditor.py:255
 msgid "Record audio (F5)"
-msgstr ""
+msgstr "Nahrát zvuk (F5)"
 
 #: ../ankiqt/ankiqt/ui/sound.py:27
 #, python-format
 msgid "Recording...<br>Time: %0.1f"
-msgstr ""
+msgstr "Nahrávám...<br>Čas: %0.1f"
 
-#: ../ankiqt/ankiqt/ui/cardlist.py:566 ../ankiqt/ankiqt/ui/main.py:2335
+#: ../ankiqt/ankiqt/ui/cardlist.py:570 ../ankiqt/ankiqt/ui/main.py:2338
 #, python-format
 msgid "Redo %s"
-msgstr ""
+msgstr "Vpřed %s"
 
 #: ../ankiqt/ankiqt/ui/graphs.py:236 ../ankiqt/ankiqt/ui/main.py:1217
 msgid "Refresh"
-msgstr ""
+msgstr "Obnovit"
 
 #: ../ankiqt/ankiqt/forms/main.py:1484
 msgid "Release Notes..."
-msgstr ""
+msgstr "Poznámky k vydání..."
 
 #: ../ankiqt/ankiqt/ui/status.py:199
 msgid "Remaining cards"
-msgstr ""
+msgstr "Zbývající karty"
 
 #: ../ankiqt/ankiqt/ui/status.py:162
 msgid "Remaining: "
@@ -2377,60 +2471,60 @@ msgstr "Zbývá: "
 
 #: ../ankiqt/ankiqt/forms/main.py:1500
 msgid "Remove generated PNG images of LaTeX cards"
-msgstr ""
+msgstr "Odstranit nagenerované PNG obrázky karet LaTeXu"
 
 #: ../ankiqt/ankiqt/forms/main.py:1479
 msgid "Remove unused space, making the database file smaller"
-msgstr ""
+msgstr "Odstranit nepoužité místo, čímž se databáze zmenší."
 
 #: ../ankiqt/ankiqt/forms/main.py:1468
 msgid "Repeat &Audio"
-msgstr ""
+msgstr "Zopakovat &nahrávku"
 
-#: ../ankiqt/ankiqt/ui/cardlist.py:1074
+#: ../ankiqt/ankiqt/ui/cardlist.py:1079
 msgid "Replacing..."
-msgstr ""
+msgstr "Nahrazuji..."
 
-#: ../ankiqt/ankiqt/ui/cardlist.py:242 ../ankiqt/ankiqt/ui/cardlist.py:459
+#: ../ankiqt/ankiqt/ui/cardlist.py:242 ../ankiqt/ankiqt/ui/cardlist.py:463
 #: ../ankiqt/ankiqt/ui/graphs.py:154
 msgid "Reps"
-msgstr ""
+msgstr "Opakování"
 
-#: ../ankiqt/ankiqt/ui/cardlist.py:880 ../ankiqt/ankiqt/forms/reschedule.py:72
+#: ../ankiqt/ankiqt/ui/cardlist.py:885 ../ankiqt/ankiqt/forms/reschedule.py:72
 msgid "Reschedule"
-msgstr ""
+msgstr "Přeplánovat"
 
 #: ../ankiqt/ankiqt/forms/reschedule.py:73
 msgid "Reschedule as new cards"
-msgstr ""
+msgstr "Přeplánovat jako nové karty"
 
 #: ../ankiqt/ankiqt/forms/reschedule.py:74
 msgid "Reschedule with initial interval in range:"
-msgstr ""
+msgstr "Přeplánovat s počátečním intervalem v rozsahu:"
 
 #: ../ankiqt/ankiqt/forms/cardlist.py:320
 msgid "Reverse &Order"
-msgstr ""
+msgstr "&Obrátit pořadí"
 
 #: ../ankiqt/ankiqt/forms/displayproperties.py:375
 msgid "Reverse text (RTL)"
-msgstr ""
+msgstr "Převrátit text"
 
 #: ../ankiqt/ankiqt/forms/main.py:1390
 msgid "Review"
-msgstr ""
+msgstr "Opakování"
 
 #: ../ankiqt/ankiqt/ui/graphs.py:155
 msgid "Review Time"
-msgstr ""
+msgstr "Čas opakování"
 
-#: ../ankiqt/ankiqt/ui/main.py:1480
+#: ../ankiqt/ankiqt/ui/main.py:1481
 msgid "Reviews due:"
-msgstr ""
+msgstr "K opakování:"
 
 #: ../ankiqt/ankiqt/ui/status.py:229
 msgid "Reviews today"
-msgstr ""
+msgstr "Opakování pro dnešek"
 
 #: ../ankiqt/ankiqt/forms/main.py:1431
 msgid "S&ync"
@@ -2439,15 +2533,15 @@ msgstr "S&ynchronizovat"
 #: ../ankiqt/ankiqt/ui/sound.py:50
 #, python-format
 msgid "Sampling silence...<br>Time: %0.1f"
-msgstr ""
+msgstr "Vzorkuji ticho...<br>Čas: %0.1f"
 
 #: ../ankiqt/ankiqt/forms/main.py:1474
 msgid "Save &As..."
-msgstr ""
+msgstr "Uložit &jako..."
 
 #: ../ankiqt/ankiqt/ui/main.py:995
 msgid "Save Deck As"
-msgstr ""
+msgstr "Uložit balík jako"
 
 #: ../ankiqt/ankiqt/forms/preferences.py:350
 msgid "Save after adding"
@@ -2460,18 +2554,19 @@ msgstr "Uložit po zodpovězení"
 #: ../ankiqt/ankiqt/forms/main.py:1459
 msgid "Save cards in a new deck or text file for sharing with others"
 msgstr ""
+"Uložit karty do nového balíku nebo textového souboru pro sdílení s ostatními"
 
 #: ../ankiqt/ankiqt/forms/main.py:1520
 msgid "Save media files using original file names"
-msgstr ""
+msgstr "Uložit média za použití původních názvů souborů"
 
 #: ../ankiqt/ankiqt/forms/main.py:1429
 msgid "Save this deck now"
-msgstr ""
+msgstr "Uložit tento balík"
 
 #: ../ankiqt/ankiqt/forms/main.py:1475
 msgid "Save this deck, giving it a new name"
-msgstr ""
+msgstr "Uložit tento balík pod novým jménem"
 
 #: ../ankiqt/ankiqt/forms/preferences.py:351
 msgid "Save when closing"
@@ -2479,79 +2574,79 @@ msgstr "Uložit při zavírání"
 
 #: ../ankiqt/ankiqt/forms/preferences.py:359
 msgid "Saving"
-msgstr ""
+msgstr "Ukládání"
 
 #: ../ankiqt/ankiqt/forms/getshared.py:90 ../ankiqt/ankiqt/forms/share.py:74
 msgid "Search:"
-msgstr ""
+msgstr "Najít:"
 
 #: ../ankiqt/ankiqt/forms/cardlist.py:304
 msgid "Select &All"
-msgstr ""
+msgstr "Vybrat &vše"
 
 #: ../ankiqt/ankiqt/forms/cardlist.py:324
 msgid "Select &Facts"
-msgstr ""
+msgstr "Vybrat &fakty"
 
 #: ../ankiqt/ankiqt/ui/activetags.py:18
 msgid "Select All"
-msgstr ""
+msgstr "Vybrat vše"
 
 #: ../ankiqt/ankiqt/ui/activetags.py:22
 msgid "Select None"
-msgstr ""
+msgstr "Zrušit výběr"
 
-#: ../ankiqt/ankiqt/ui/main.py:1510
+#: ../ankiqt/ankiqt/ui/main.py:1511
 msgid "Session Statistics"
-msgstr ""
+msgstr "Statistiky sezení"
 
 #: ../ankiqt/ankiqt/ui/facteditor.py:170
 msgid "Set colour (F7 then F7)"
-msgstr ""
+msgstr "Vybrat barvu (dvakrát F7)"
 
 #: ../ankiqt/ankiqt/forms/main.py:1508
 msgid "Shared Deck..."
-msgstr ""
+msgstr "Sdílený balik..."
 
 #: ../ankiqt/ankiqt/forms/main.py:1510
 msgid "Shared Plugin..."
-msgstr ""
+msgstr "Sdílený zásuvný modul..."
 
 #: ../ankiqt/ankiqt/ui/modelchooser.py:42
 msgid "Shift+Alt+e"
-msgstr ""
+msgstr "Shift+Alt+E"
 
 #: ../ankiqt/ankiqt/ui/modelchooser.py:29
 msgid "Shift+Alt+m"
-msgstr ""
+msgstr "Shift+Alt+M"
 
 #: ../ankiqt/ankiqt/ui/main.py:600 ../ankiqt/ankiqt/forms/main.py:1401
 msgid "Show Answer"
-msgstr ""
+msgstr "Zobrazit odpověď"
 
 #: ../ankiqt/ankiqt/ui/facteditor.py:262
 msgid "Show advanced options"
-msgstr ""
+msgstr "Zobrazit pokročilé volby"
 
 #: ../ankiqt/ankiqt/forms/preferences.py:367
 msgid "Show decks with cards due first in browser"
-msgstr ""
+msgstr "Nejvýše v prohlížeči zobrazit balíky s kartami k opakování"
 
 #: ../ankiqt/ankiqt/forms/preferences.py:329
 msgid "Show divider between question and answer"
-msgstr ""
+msgstr "Zobrazit oddělovač mezi otázkou a odpovědí"
 
 #: ../ankiqt/ankiqt/forms/preferences.py:332
 msgid "Show due count and progress during review"
-msgstr ""
+msgstr "Během opakování zobrazit počet zbývajících karet a postup"
 
 #: ../ankiqt/ankiqt/forms/main.py:1457
 msgid "Show graphical statistics about your deck"
-msgstr ""
+msgstr "Zobrazit grafem statistiky balíku"
 
 #: ../ankiqt/ankiqt/forms/preferences.py:331
 msgid "Show next time before answer"
-msgstr ""
+msgstr "Zobrazit příště před odpovědí"
 
 #: ../ankiqt/ankiqt/forms/displayproperties.py:378
 msgid "Show preview"
@@ -2559,80 +2654,82 @@ msgstr "Zobrazit náhled"
 
 #: ../ankiqt/ankiqt/forms/main.py:1444
 msgid "Show some textual statistics about your deck"
-msgstr ""
+msgstr "Zobrazit textově statistiky balíku"
 
 #: ../ankiqt/ankiqt/forms/main.py:1451
 msgid "Show statistics about the current card and last card"
-msgstr ""
+msgstr "Zobrazit statistiky současné a poslední karty"
 
 #: ../ankiqt/ankiqt/forms/preferences.py:363
 msgid "Show study options on deck load"
-msgstr ""
+msgstr "Zobrazit možnosti studia při otevření balíku"
 
 #: ../ankiqt/ankiqt/forms/main.py:1400
 msgid "Show the answer (shortcut key: space or enter)"
-msgstr ""
+msgstr "Zobrazit odpověď (zkratka: Mezerník nebo Enter)"
 
 #: ../ankiqt/ankiqt/forms/main.py:1402
 msgid "Show this card again soon (shortcut key: 1)"
-msgstr ""
+msgstr "Zobrazit tuto kartu znova dříve (zkratka: 1)"
 
 #: ../ankiqt/ankiqt/forms/preferences.py:361
 msgid "Show timer"
-msgstr ""
+msgstr "Zobrazit časoměřič"
 
 #: ../ankiqt/ankiqt/forms/preferences.py:364
 msgid "Show tray icon"
-msgstr ""
+msgstr "Zobrazovat ikonu v oznamovací oblasti"
 
 #: ../ankiqt/ankiqt/ui/graphs.py:232
 msgid "Show/Hide"
-msgstr ""
+msgstr "Zobrazit/Skrýt"
 
-#: ../ankiqt/ankiqt/ui/main.py:2116
+#: ../ankiqt/ankiqt/ui/main.py:2119
 msgid ""
 "Since this can cause many problems with syncing,\n"
 "syncing is disabled until you fix the problem."
 msgstr ""
+"Protože toto může při synchronizaci způsobit\n"
+"problémy, je zákázána, než závadu vyřešíte."
 
-#: ../ankiqt/ankiqt/ui/addcards.py:134 ../ankiqt/ankiqt/ui/cardlist.py:682
+#: ../ankiqt/ankiqt/ui/addcards.py:134 ../ankiqt/ankiqt/ui/cardlist.py:686
 msgid "Some fields are missing or not unique."
-msgstr ""
+msgstr "Některá pole chybí nebo nejsou jedinečná."
 
 #: ../ankiqt/ankiqt/forms/preferences.py:334
 #: ../ankiqt/ankiqt/forms/preferences.py:346
 #: ../ankiqt/ankiqt/forms/preferences.py:358
 #: ../ankiqt/ankiqt/forms/preferences.py:370
 msgid "Some settings will take effect after you restart Anki."
-msgstr ""
+msgstr "Některá nastavení se projeví až po restartu Anki."
 
 #: ../ankiqt/ankiqt/ui/main.py:649
 msgid "Soon"
-msgstr ""
+msgstr "Brzy"
 
 #: ../ankiqt/ankiqt/forms/modelproperties.py:310
 msgid "Sort as numbers"
-msgstr ""
+msgstr "Setřídit jako čísla"
 
 #: ../ankiqt/ankiqt/ui/facteditor.py:881
 msgid "Sounds/Videos (*.mp3 *.ogg *.wav *.avi *.ogv *.mpg *.mpeg *.mov)"
-msgstr ""
+msgstr "Zvuky a videa (*.mp3 *.ogg *.wav *.avi *.ogv *.mpg *.mpeg *.mov)"
 
 #: ../ankiqt/ankiqt/ui/deckproperties.py:189
 msgid "Source ID:"
-msgstr ""
+msgstr "ID zdroje:"
 
-#: ../ankiqt/ankiqt/ui/main.py:1544
+#: ../ankiqt/ankiqt/ui/main.py:1545
 msgid "Start &Reviewing"
-msgstr ""
+msgstr "&Začít opakování"
 
 #: ../ankiqt/ankiqt/ui/view.py:291
 msgid "Start adding your own material."
-msgstr ""
+msgstr "Přidejte materiály k opakování."
 
 #: ../ankiqt/ankiqt/forms/main.py:1418
 msgid "Startup"
-msgstr ""
+msgstr "Spuštění"
 
 #: ../ankiqt/ankiqt/forms/importing.py:106
 msgid "Status"
@@ -2640,34 +2737,36 @@ msgstr "Stav"
 
 #: ../ankiqt/ankiqt/forms/main.py:1466
 msgid "Stop reviewing this card until it's unsuspended in the browser"
-msgstr ""
+msgstr "Neopakovat tuto kartu, než bude v prohlížeči vrácena z odložených."
 
 #: ../ankiqt/ankiqt/ui/main.py:1235
 #, python-format
 msgid "Studied <b>%(reps)d card</b> in <b>%(time)s</b> today."
 msgid_plural "Studied <b>%(reps)d cards</b> in <b>%(time)s</b> today."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Dnes zopakována <b>%(reps)d karta</b> za <b>%(time)s</b>."
+msgstr[1] "Dnes zopakovány <b>%(reps)d karty</b> za <b>%(time)s</b>."
+msgstr[2] "Dnes zopakováno <b>%(reps)d karet</b> za <b>%(time)s</b>."
 
-#: ../ankiqt/ankiqt/ui/cardlist.py:847 ../ankiqt/ankiqt/ui/main.py:1700
+#: ../ankiqt/ankiqt/ui/cardlist.py:852 ../ankiqt/ankiqt/ui/main.py:1701
 msgid "Suspend"
-msgstr ""
+msgstr "Odložit"
 
 #: ../ankiqt/ankiqt/forms/main.py:1513
 msgid "Suspend the current fact until the deck is closed and opened again"
-msgstr ""
+msgstr "Odložit fakt než bude balík znovu otevřený."
 
-#: ../ankiqt/ankiqt/ui/cardlist.py:410
+#: ../ankiqt/ankiqt/ui/cardlist.py:414
 msgid "Suspended"
-msgstr ""
+msgstr "Odložena."
 
-#: ../ankiqt/ankiqt/ui/main.py:2130
+#: ../ankiqt/ankiqt/ui/main.py:2133
 msgid "Sync Failed. Please check your internet connection."
 msgstr ""
+"Synchronizace selhala. Zkontrolujte prosím své internetové připojení."
 
 #: ../ankiqt/ankiqt/ui/sync.py:130 ../ankiqt/ankiqt/ui/sync.py:144
 msgid "Sync complete."
-msgstr ""
+msgstr "Synchronizace dokončena."
 
 #: ../ankiqt/ankiqt/forms/preferences.py:339
 msgid "Sync on close"
@@ -2679,48 +2778,48 @@ msgstr "Synchronizovat při otevření"
 
 #: ../ankiqt/ankiqt/forms/deckproperties.py:353
 msgid "Synchronisation"
-msgstr ""
+msgstr "Synchronizace"
 
 #: ../ankiqt/ankiqt/forms/deckproperties.py:347
 msgid "Synchronize this deck"
-msgstr ""
+msgstr "Synchronizovat balík"
 
 #: ../ankiqt/ankiqt/forms/main.py:1432
 msgid "Synchronize this deck with Anki Online"
-msgstr ""
+msgstr "Synchronizovat balík s Anki Online"
 
-#: ../ankiqt/ankiqt/ui/main.py:2136 ../ankiqt/ankiqt/ui/main.py:2138
+#: ../ankiqt/ankiqt/ui/main.py:2139 ../ankiqt/ankiqt/ui/main.py:2141
 msgid "Syncing Media..."
-msgstr ""
+msgstr "Synchronizovat média..."
 
 #: ../ankiqt/ankiqt/ui/sync.py:190
 #, python-format
 msgid "Syncing failed: %(a)s"
-msgstr ""
+msgstr "Synchronizace selhala: %(a)s"
 
-#: ../ankiqt/ankiqt/ui/main.py:2682
+#: ../ankiqt/ankiqt/ui/main.py:2685
 msgid "Tag Cards"
-msgstr ""
+msgstr "Přidat kartám štítky"
 
 #: ../ankiqt/ankiqt/forms/importing.py:102
 msgid "Tag facts with duplicate fields instead of deleting"
-msgstr ""
+msgstr "Karty se stejnými poli označit štítkem místo smazání"
 
 #: ../ankiqt/ankiqt/ui/facteditor.py:118
 msgid "Tags"
 msgstr "Štítky"
 
-#: ../ankiqt/ankiqt/ui/main.py:1827
+#: ../ankiqt/ankiqt/ui/main.py:1828
 msgid "Tags to cram:"
-msgstr ""
+msgstr "Štítky k biflování:"
 
-#: ../ankiqt/ankiqt/ui/cardlist.py:1354
+#: ../ankiqt/ankiqt/ui/cardlist.py:1359
 msgid "Targets must be unique."
-msgstr ""
+msgstr "Cíl musí být jednoznačný."
 
 #: ../ankiqt/ankiqt/forms/changemodel.py:77
 msgid "Templates"
-msgstr ""
+msgstr "Šablony"
 
 #: ../ankiqt/ankiqt/forms/main.py:1384
 msgid ""
@@ -2728,6 +2827,9 @@ msgid ""
 "screen will be shown again, allowing you to start another session. Choose 0 "
 "for no limit."
 msgstr ""
+"<b>Počet minut na jedno sezení</b>. Po skončení sezení bude znovu zobrazena "
+"tato nabídka a z ní budete moci začít další sezení. Zvolte nulu pro zrušení "
+"limitu."
 
 #: ../ankiqt/ankiqt/forms/main.py:1388
 msgid ""
@@ -2735,92 +2837,106 @@ msgid ""
 "this screen will be shown again, allowing you to start another session. "
 "Choose 0 for no limit."
 msgstr ""
+"<b>Počet otázek na jedno sezení</b>. Po skončení sezení bude znovu zobrazena "
+"tato nabídka a z ní budete moci začít další sezení. Zvolte nulu pro zrušení "
+"limitu."
 
 #: ../ankiqt/ankiqt/ui/addcards.py:138
 msgid ""
 "The input you have provided would make an empty\n"
 "question or answer on all cards."
 msgstr ""
+"Zadaný vstup by vytvořil u všech karet\n"
+"prázdnou otázku či odpověd."
 
 #: ../ankiqt/ankiqt/forms/main.py:1386
 msgid ""
 "The maximum number of <b>new cards shown per day</b>. The default is 20, to "
 "ensure you don't get overwhelmed with reviews after a few days."
 msgstr ""
+"<b>Maximum nových karet na den</b>. Výchozí nastavení je 20, abyste nebyli "
+"po pár dnech zahlceni opakováním."
 
-#: ../ankiqt/ankiqt/ui/main.py:1517
+#: ../ankiqt/ankiqt/ui/main.py:1518
 msgid "The number of cards that are waiting to be reviewed today"
-msgstr ""
+msgstr "Počet karet, které jsou pro dnešek přichystány k opakování"
 
-#: ../ankiqt/ankiqt/ui/main.py:1511
+#: ../ankiqt/ankiqt/ui/main.py:1512
 msgid ""
 "The number of cards you studied in the current session (blue) and previous "
 "session (black)"
 msgstr ""
+"Počet karet zopakovaných v současném sezení (modře) a v předcházejícím "
+"(černě)"
 
-#: ../ankiqt/ankiqt/ui/main.py:1513
+#: ../ankiqt/ankiqt/ui/main.py:1514
 msgid "The number of cards you studied today (blue) and yesterday (black)"
-msgstr ""
+msgstr "Počet karet zopakovaných dnes (modře) a včera (černě)"
 
-#: ../ankiqt/ankiqt/ui/main.py:1515
+#: ../ankiqt/ankiqt/ui/main.py:1516
 msgid "The number of minutes you studied today (blue) and yesterday (black)"
-msgstr ""
+msgstr "Odstudováno minut dnes (modře) a včera (černě)"
 
-#: ../ankiqt/ankiqt/ui/main.py:1519
+#: ../ankiqt/ankiqt/ui/main.py:1520
 msgid "The number of new cards that are waiting to be learnt today"
-msgstr ""
+msgstr "Počet nových karet, přichystaných pro dnešek"
 
 #: ../ankiqt/ankiqt/ui/sync.py:73
 msgid "The sync protocol has changed. Please upgrade."
 msgstr "Protokol pro synchronizaci se změnil. Aktualizujte Anki."
 
-#: ../ankiqt/ankiqt/ui/main.py:1521
+#: ../ankiqt/ankiqt/ui/main.py:1522
 msgid "The total number of new cards in the deck"
-msgstr ""
+msgstr "Celkový počet karet v balíku"
 
 #: ../ankiqt/ankiqt/ui/status.py:203
 #, python-format
 msgid "There is <b>%d</b> card awaiting review."
 msgid_plural "There are <b>%d</b> cards awaiting review."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "<b>%d</b> karta k opakování."
+msgstr[1] "<b>%d</b> karty k opakování."
+msgstr[2] "<b>%d</b> karet k opakování."
 
 #: ../ankiqt/ankiqt/ui/status.py:212
 #, python-format
 msgid "There is <b>%d</b> delayed card."
 msgid_plural "There are <b>%d</b> delayed cards."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "<b>%d</b> posunutá karta."
+msgstr[1] "<b>%d</b> posunuté karty."
+msgstr[2] "<b>%d</b> posunutých karet."
 
 #: ../ankiqt/ankiqt/ui/status.py:200
 #, python-format
 msgid "There is <b>%d</b> failed card due soon."
 msgid_plural "There are <b>%d</b> failed cards due soon."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "<b>%d</b> nesprávně zodpovězená karta k opakování."
+msgstr[1] "<b>%d</b> nesprávně zodpovězené karty k opakování."
+msgstr[2] "<b>%d</b> nesprávně zodpovězených karet k opakování."
 
 #: ../ankiqt/ankiqt/ui/status.py:206
 #, python-format
 msgid "There is <b>%d</b> new card due today."
 msgid_plural "There are <b>%d</b> new cards due today."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Pro dnešek <b>%d</b> nová karta."
+msgstr[1] "Pro dnešek <b>%d</b> nové karty."
+msgstr[2] "Pro dnešek <b>%d</b> nových karet."
 
 #: ../ankiqt/ankiqt/ui/status.py:209
 #, python-format
 msgid "There is <b>%d</b> new card in total."
 msgid_plural "There are <b>%d</b> new cards in total."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Celkem <b>%d</b> nová karta."
+msgstr[1] "Celkem <b>%d</b> nové karty."
+msgstr[2] "Celkem <b>%d</b> nových karet."
 
 #: ../ankiqt/ankiqt/ui/view.py:228
 #, python-format
 msgid "This card was due in %s."
-msgstr ""
+msgstr "Tato karta byla opakována před %s."
 
 #: ../ankiqt/ankiqt/ui/view.py:255
 msgid "This card will appear again later."
-msgstr ""
+msgstr "Tato karta bude později zobrazena znovu."
 
 #: ../ankiqt/ankiqt/ui/modelproperties.py:172
 #, python-format
@@ -2830,14 +2946,14 @@ msgid ""
 "\n"
 "Really delete this field?"
 msgstr ""
-"Toto pole je použibé u %d kartiček. Pokud ho smažete,\n"
-"všechny informace u tohoto pole budou ztraceny.\n"
+"Toto pole je použité u %d karet. Pokud ho smažete,\n"
+"všechny informace v tomto poli budou ztraceny.\n"
 "\n"
-"Opravdu chcete smazat toto pole?"
+"Opravdu chcete toto pole smazat?"
 
 #: ../ankiqt/ankiqt/ui/utils.py:155
 msgid "This file exists. Are you sure you want to overwrite it?"
-msgstr "Soubor existuje. Určitě ho chcete přepsat?"
+msgstr "Soubor již existuje. Opravdu ho chcete přepsat?"
 
 #: ../ankiqt/ankiqt/ui/deckproperties.py:161
 #, python-format
@@ -2846,6 +2962,9 @@ msgid ""
 "Are you sure you want to delete it?\n"
 "If you delete it, these cards will be lost."
 msgstr ""
+"Tento model je používán %d fakty.\n"
+"Opravdu ho chcete smazat?\n"
+"Pokud ho smažete, tyto karty budou ztraceny"
 
 #: ../ankiqt/ankiqt/ui/deckproperties.py:154
 #, python-format
@@ -2854,8 +2973,11 @@ msgid ""
 "%s\n"
 "You will need to remove the source first."
 msgstr ""
+"Tento model je používán zdrojovým balíkem:\n"
+"%s\n"
+"Nejdříve jej musíte odstranit ze zdrojů."
 
-#: ../ankiqt/ankiqt/ui/main.py:2631
+#: ../ankiqt/ankiqt/ui/main.py:2634
 msgid ""
 "This operation will find and fix some common problems.<br>\n"
 "<br>\n"
@@ -2865,8 +2987,15 @@ msgid ""
 "<b>This operation is not undoable.</b><br>\n"
 "Proceed?"
 msgstr ""
+"Tato operace najde a opraví některé běžné chyby.<br>\n"
+"<br>\n"
+"Při příští synchronizaci budou na server nahrány všechny karty.<br>\n"
+"Všechny změny na serveru od poslední synchronizace budou ztraceny.<br>\n"
+"<br>\n"
+"<b>Tato operace je nevratná.</b><br>\n"
+"Pokračovat?"
 
-#: ../ankiqt/ankiqt/ui/main.py:2673
+#: ../ankiqt/ankiqt/ui/main.py:2676
 msgid ""
 "This operation:<br>\n"
 " - deletes files not referenced by cards<br>\n"
@@ -2877,6 +3006,14 @@ msgid ""
 "<b>This operation is not undoable.</b><br>\n"
 "Consider backing up your media directory first."
 msgstr ""
+"Tato operace:<br>\n"
+" - smaže soubory, na které neexistují odkazy<br>\n"
+" - označí štítkem nebo smaže odkazy na chybějící soubory<br>\n"
+" - přejmenuje soubory na řetězce písmen a čísel<br>\n"
+" - aktualizuje kontrolní součty pro zmeněné soubory<br>\n"
+"<br>\n"
+"<b>Tato operace je nevratná.</b><br>\n"
+"Raději si nejdříve zálohujte složku s médii."
 
 #: ../ankiqt/ankiqt/ui/modelproperties.py:387
 #, python-format
@@ -2889,65 +3026,73 @@ msgid ""
 "\n"
 "Really delete these cards?"
 msgstr ""
+"Tato šablona je používána %d kartami. Pokud ji smažete,\n"
+"budou smazány i všechny tyto karty. Pokud chcete\n"
+"pouze zákazat vytváření nových karet této šablony,\n"
+"použijte tlačítko \"zakázat\".\n"
+"\n"
+"Opravdu chcete smazat tyto karty?"
 
-#: ../ankiqt/ankiqt/ui/main.py:1479
+#: ../ankiqt/ankiqt/ui/main.py:1480
 msgid "Time/day:"
-msgstr ""
+msgstr "Čas/den:"
 
 #: ../ankiqt/ankiqt/ui/getshared.py:142 ../ankiqt/ankiqt/ui/getshared.py:146
 msgid "Title"
-msgstr ""
+msgstr "Název"
 
-#: ../ankiqt/ankiqt/ui/main.py:1673
+#: ../ankiqt/ankiqt/ui/main.py:1674
 msgid ""
 "To display graphs, Anki needs a .dll file which\n"
 "you don't have. Please install:\n"
 msgstr ""
-"Pro zobrazení grafů optřebuje Anki knihovnu .dll, která\n"
+"Pro zobrazení grafů potřebuje Anki knihovnu .dll, která\n"
 "není k dispozici. Prosím, nainstalujte:\n"
 
 #: ../ankiqt/ankiqt/ui/tray.py:91
 msgid "Today's reviews are finished"
-msgstr ""
+msgstr "Pro dnešek jste s opakováním hotovi"
 
-#: ../ankiqt/ankiqt/ui/cardlist.py:874 ../ankiqt/ankiqt/ui/cardlist.py:877
+#: ../ankiqt/ankiqt/ui/cardlist.py:879 ../ankiqt/ankiqt/ui/cardlist.py:882
 #: ../ankiqt/ankiqt/forms/cardlist.py:337
 msgid "Toggle Mark"
-msgstr ""
+msgstr "Označit"
 
 #: ../ankiqt/ankiqt/forms/cardlist.py:336
 msgid "Toggle Suspend"
-msgstr ""
+msgstr "Odložit"
 
-#: ../ankiqt/ankiqt/ui/main.py:1628
+#: ../ankiqt/ankiqt/ui/cardlist.py:334 ../ankiqt/ankiqt/ui/main.py:1629
 msgid "Toggle Toolbar"
-msgstr ""
+msgstr "Zobrazit nástrojovou lištu"
 
 #: ../ankiqt/ankiqt/ui/status.py:245
 msgid "Total correct: "
-msgstr ""
+msgstr "Celkem správně: "
 
 #: ../ankiqt/ankiqt/ui/status.py:235 ../ankiqt/ankiqt/ui/status.py:240
 msgid "Total review time: "
-msgstr ""
+msgstr "Celkový čas opakování: "
 
 #: ../ankiqt/ankiqt/ui/sync.py:138
 msgid "Transferring payload..."
-msgstr ""
+msgstr "Přenáším změny..."
 
 #: ../ankiqt/ankiqt/forms/findreplace.py:63
 msgid "Treat input as regular expression"
-msgstr ""
+msgstr "Pokládat vstup za regulární výraz"
 
 #: ../ankiqt/ankiqt/forms/share.py:75
 msgid "Type:"
-msgstr ""
+msgstr "Typ:"
 
 #: ../ankiqt/ankiqt/ui/getshared.py:57 ../ankiqt/ankiqt/ui/getshared.py:174
 msgid ""
 "Unable to connect to server.\n"
 "\n"
 msgstr ""
+"Spojení se serverem se nezdařilo.\n"
+"\n"
 
 #: ../ankiqt/ankiqt/ui/main.py:685
 msgid ""
@@ -2961,10 +3106,19 @@ msgid ""
 "\n"
 "To upgrade an old deck, download Anki 0.9.8.7."
 msgstr ""
+"Nelze načíst balík.\n"
+"\n"
+"Možné příčiny:\n"
+" - soubor není balík Anki\n"
+" - soubor je pouze ke čtení\n"
+" - adresář je pouze ke čtení\n"
+" - balík byl vytvořen v Anki verze < 0.9\n"
+"\n"
+"Pro aktulazaci starého balíku stáhněte Anki verze 0.9.8.7."
 
 #: ../ankiqt/ankiqt/ui/main.py:946
 msgid "Unable to load file."
-msgstr "Nelze načíst soubor"
+msgstr "Nelze načíst soubor."
 
 #: ../ankiqt/ankiqt/ui/importing.py:222
 #, python-format
@@ -2979,7 +3133,7 @@ msgstr ""
 
 #: ../ankiqt/ankiqt/ui/main.py:721
 msgid "Unable to recover. Deck load failed."
-msgstr ""
+msgstr "Obnova se nezdařila. Načtení balíku selhalo."
 
 #: ../ankiqt/ankiqt/forms/main.py:1499
 msgid "Uncache LaTeX"
@@ -2987,37 +3141,40 @@ msgstr ""
 
 #: ../ankiqt/ankiqt/ui/facteditor.py:161
 msgid "Underline text (Ctrl+u)"
-msgstr ""
+msgstr "Podtržený text (Ctrl+U)"
 
-#: ../ankiqt/ankiqt/ui/cardlist.py:560 ../ankiqt/ankiqt/ui/main.py:2329
+#: ../ankiqt/ankiqt/ui/cardlist.py:564 ../ankiqt/ankiqt/ui/main.py:2332
 #, python-format
 msgid "Undo %s"
-msgstr ""
+msgstr "Zpět %s"
 
 #: ../ankiqt/ankiqt/ui/sync.py:75
 #, python-format
 msgid "Unknown error: %s"
 msgstr "Neznámá chyba: %s"
 
-#: ../ankiqt/ankiqt/ui/cardlist.py:856
+#: ../ankiqt/ankiqt/ui/cardlist.py:861
 msgid "Unsuspend"
-msgstr ""
+msgstr "Vrátit z odložených"
 
-#: ../ankiqt/ankiqt/ui/main.py:2369
+#: ../ankiqt/ankiqt/ui/main.py:2372
 msgid ""
 "Updating Anki...\n"
 " - you can keep studying\n"
 " - please don't close this"
 msgstr ""
+"Aktualizuji Anki...\n"
+" - můžete dál studovat\n"
+" - prosím, nezavirejte toto okno"
 
-#: ../ankiqt/ankiqt/ui/main.py:2168
+#: ../ankiqt/ankiqt/ui/main.py:2171
 #, python-format
 msgid "Uploaded %dKB to server..."
-msgstr ""
+msgstr "Na server nahráno %dKB"
 
 #: ../ankiqt/ankiqt/ui/sync.py:125
 msgid "Uploading..."
-msgstr ""
+msgstr "Odesílám..."
 
 #: ../ankiqt/ankiqt/forms/displayproperties.py:371
 msgid "Use custom colour"
@@ -3036,75 +3193,77 @@ msgstr "Použít vlastní velikost"
 #: ../ankiqt/ankiqt/forms/preferences.py:338
 #: ../ankiqt/ankiqt/forms/preferences.py:343
 msgid "Username"
-msgstr "Přihlašovací jméno"
+msgstr "Uživatelské jméno"
 
 #: ../ankiqt/ankiqt/ui/main.py:886
 msgid "Username:"
-msgstr ""
+msgstr "Uživatelské jméno:"
 
 #: ../ankiqt/ankiqt/ui/about.py:16
 #, python-format
 msgid "Version %s"
-msgstr ""
+msgstr "Verze %s"
 
 #: ../ankiqt/ankiqt/forms/main.py:1404
 msgid "Wait a little longer next time (shortcut key: 2)"
-msgstr ""
+msgstr "Příště vyčkat o něco déle (zkratka: 2)"
 
 #: ../ankiqt/ankiqt/forms/main.py:1408
 msgid "Wait a lot longer next time (shortcut key: 4)"
-msgstr ""
+msgstr "Příště vyčkat mnohem déle (zkratka: 4)"
 
 #: ../ankiqt/ankiqt/forms/main.py:1406
 msgid "Wait longer next time (shortcut key: 3)"
-msgstr ""
+msgstr "Příště vyčkat déle (zkratka: 3)"
 
 #: ../ankiqt/ankiqt/ui/view.py:289
 msgid "Welcome to Anki!"
-msgstr ""
+msgstr "Vítá vás Anki!"
 
 #: ../ankiqt/ankiqt/ui/view.py:251
 #, python-format
 msgid "Well done! This card will appear again in <b>%(next)s</b>."
-msgstr "Výborně! Tato kartička se objeví znovu za <b>%(next)s</b>"
+msgstr "Výborně! Tato karta se objeví znovu za <b>%(next)s</b>"
 
 #: ../ankiqt/ankiqt/ui/update.py:78
 msgid "Would you like to download it now?"
-msgstr "Chcete nyní stáhnout aktualizaci?"
+msgstr "Chcete ji stáhnout nyní?"
 
 #: ../ankiqt/ankiqt/ui/about.py:19
 #, python-format
 msgid ""
 "Written by Damien Elmes, with patches, translation, testing and design "
 "from:<p>%(cont)s"
-msgstr ""
+msgstr "Napsal Damien Elmes, s patchi, překlady a návrhy od:<p>%(cont)s"
 
 #: ../ankiqt/ankiqt/forms/main.py:1382
 msgid "X"
-msgstr ""
+msgstr "X"
 
-#: ../ankiqt/ankiqt/ui/main.py:1741 ../ankiqt/ankiqt/ui/main.py:1789
-#: ../ankiqt/ankiqt/ui/main.py:2667
+#: ../ankiqt/ankiqt/ui/main.py:1742 ../ankiqt/ankiqt/ui/main.py:1790
+#: ../ankiqt/ankiqt/ui/main.py:2670
 msgid "You are currently cramming. Please close this deck first."
-msgstr ""
+msgstr "Již biflujete. Nejdříve prosím zavřete tento balík."
 
-#: ../ankiqt/ankiqt/ui/main.py:2113 ../ankiqt/ankiqt/ui/main.py:2360
+#: ../ankiqt/ankiqt/ui/main.py:2116 ../ankiqt/ankiqt/ui/main.py:2363
 msgid "Your computer clock is not set to the correct time.\n"
-msgstr ""
+msgstr "Váš systémový čas není nastaven správně.\n"
 
-#: ../ankiqt/ankiqt/ui/main.py:1678
+#: ../ankiqt/ankiqt/ui/main.py:1679
 msgid ""
 "Your version of Matplotlib is broken.\n"
 "Please see http://ichi2.net/anki/wiki/MatplotlibBroken"
 msgstr ""
+"Máte špatnou verzi Matplotlib.\n"
+"Více na: http://ichi2.net/anki/wiki/MatplotlibBroken"
 
 #: ../ankiqt/ankiqt/forms/preferences.py:356
 msgid "backups of each deck"
-msgstr ""
+msgstr "zálohy všech balíků"
 
 #: ../ankiqt/ankiqt/forms/preferences.py:352
 msgid "cards"
-msgstr "kartičky"
+msgstr "karty"
 
 #: ../ankiqt/ankiqt/forms/deckproperties.py:369
 #: ../ankiqt/ankiqt/forms/deckproperties.py:370
@@ -3112,50 +3271,50 @@ msgstr "kartičky"
 #: ../ankiqt/ankiqt/forms/reschedule.py:76
 #: ../ankiqt/ankiqt/forms/reschedule.py:78
 msgid "days"
-msgstr ""
+msgstr "dny/dní"
 
-#: ../ankiqt/ankiqt/ui/main.py:2358
+#: ../ankiqt/ankiqt/ui/main.py:2361
 msgid "early"
-msgstr ""
+msgstr "brzy"
 
 #: ../ankiqt/ankiqt/forms/preferences.py:353
 msgid "facts"
-msgstr "výrazy"
+msgstr "fakty"
 
 #: ../ankiqt/ankiqt/ui/cardlist.py:216
 #, python-format
 msgid "in %s"
-msgstr "v %s"
+msgstr "za %s"
 
 #: ../ankiqt/ankiqt/forms/deckproperties.py:345
 msgid "label"
-msgstr ""
+msgstr "popisek"
 
-#: ../ankiqt/ankiqt/ui/main.py:2356
+#: ../ankiqt/ankiqt/ui/main.py:2359
 msgid "late"
-msgstr ""
+msgstr "pozdě"
 
 #: ../ankiqt/ankiqt/ui/importing.py:250
 #, python-format
 msgid "mapped to <b>%s</b>"
-msgstr ""
+msgstr "přiřazeno na <b>%s</b>"
 
 #: ../ankiqt/ankiqt/ui/importing.py:252
 msgid "mapped to <b>Tags</b>"
-msgstr ""
+msgstr "přiřazeno na <b>Štítky</b>"
 
 #: ../ankiqt/ankiqt/forms/deckproperties.py:367
 #: ../ankiqt/ankiqt/forms/deckproperties.py:368
 msgid "mins"
-msgstr ""
+msgstr "minut"
 
 #: ../ankiqt/ankiqt/forms/deckproperties.py:352
 msgid "option"
-msgstr ""
+msgstr "volba"
 
 #: ../ankiqt/ankiqt/forms/cardlist.py:297
 msgid "toolBar"
-msgstr ""
+msgstr "Nástrojová lišta"
 
 #~ msgid "English"
 #~ msgstr "Anglicky"
@@ -3172,8 +3331,106 @@ msgstr ""
 #~ msgid "Spanish"
 #~ msgstr "Španělština"
 
+#~ msgid ""
+#~ "\n"
+#~ "<h1>Congratulations!</h1>You have successfully reviewed all your previously\n"
+#~ "seen cards. You can continue practicing new cards, or come back another\n"
+#~ "time.<p>"
+#~ msgstr ""
+#~ "\n"
+#~ "<h1>Výborně!</h1>Úspěšně jste zopakoval(a) všechny doposud zobrazené\n"
+#~ "kartičky. Můžete pokračovat ve studiu nových kartiček nebo se někdy později\n"
+#~ "vrátit.<p>"
+
+#~ msgid ""
+#~ "\n"
+#~ "<h1>Empty deck</h1>The current deck has no cards in it. Please select 'Add\n"
+#~ "card' from the Edit menu."
+#~ msgstr ""
+#~ "\n"
+#~ "<h1>Prázdný balík</h1>Tento balík neobsahuje žádné kartičky. Prosím vyberte\n"
+#~ "'Přidat kartičku' z menu 'Úpravy'."
+
+#~ msgid ""
+#~ "\n"
+#~ "<h1>Final review</h1>You have finished all the cards in your deck, and are\n"
+#~ "currently being asked questions you failed recently.<p>You can continue\n"
+#~ "practicing these questions until you are able to remember them, or you can\n"
+#~ "close Anki and return to them tomorrow - it's up to you."
+#~ msgstr ""
+#~ "\n"
+#~ "<h1>Poslední opakování</h1>Právě jste dokončil(a) všechny kartičky v balíku "
+#~ "a\n"
+#~ "procházíte položky, které jste nedávno neznal(a).<p>Můžete pokračovat\n"
+#~ "v procvičování těchto položek, dokud si je nebudete pamatovat. Nebo můžete\n"
+#~ "ukončit program a vrátit se k nim zítra - je to na Vás."
+
+#~ msgid ""
+#~ "\n"
+#~ "<h1>Reviewing</h1>You are currently looking at a card you have seen before.\n"
+#~ "Unlike new cards, it's important to try and review previously seen cards as\n"
+#~ "promptly as possible, in order to ensure your previous effort spent\n"
+#~ "remembering the cards is not wasted.<p> At the bottom of the main window, "
+#~ "the\n"
+#~ "\"Remaining\" figure indicates how many previously reviewed words are "
+#~ "waiting\n"
+#~ "for you today. Once this number reaches 0, you can close Anki, or continue\n"
+#~ "studying new cards."
+#~ msgstr ""
+#~ "\n"
+#~ "<h1>Opakování</h1>Právě vidíte kartičku, kterou jste se už dříve učil(a).\n"
+#~ "Na rozdíl od nových kartiček je důležité zkoušet a opakovat už viděné "
+#~ "kartičky\n"
+#~ "co nejdříve, aby čas strávený úsilím naučit se kartičky, nepřišel "
+#~ "nazmar.<p>\n"
+#~ "Ve stavovém řádku hlavního okna udává číslo u \"Zbývá\" počet dříve "
+#~ "opakovaných\n"
+#~ "slovíček, která čekají v dnešní frontě. Jakmile údaj dosáhne 0, můžete "
+#~ "zavřít Anki\n"
+#~ "nebo pokračovat ve studiu nových kartiček."
+
+#~ msgid ""
+#~ "\n"
+#~ "<h1>Welcome to Anki!</h1>If this is your first time using Anki, you may\n"
+#~ "want to try one of the example decks, available from the Deck menu.\n"
+#~ "<p/>\n"
+#~ "To start your own deck, click the leftmost icon on the toolbar above.\n"
+#~ msgstr ""
+#~ "\n"
+#~ "<h1>Vítejte v Anki!</h1>Pokud je toto Vaše první použíti programu, můžete\n"
+#~ "zkusit otevřít jeden ze vzorových balíků, které jsou k dispozici v menu "
+#~ "Balík.\n"
+#~ "<p/>\n"
+#~ "Pro vytvoření vlastního balíku klikněte na ikonu zcela vlevo na nástrojové "
+#~ "liště.\n"
+
+#~ msgid ""
+#~ "\n"
+#~ "The last operation was '%s'."
+#~ msgstr ""
+#~ "\n"
+#~ "Poslední operace byla '%s'."
+
+#~ msgid " <b>When quizzing/adding/editing</b>"
+#~ msgstr " <b>Při testování/vkládání/úpravě</b>"
+
+#~ msgid "%d duplicates were found. They are tagged as 'duplicate'.\n"
+#~ msgstr "nalezeno %d stejných kartiček. Jsou označeny štítkem 'duplikát'.\n"
+
+#~ msgid "&Add cards"
+#~ msgstr "&Přidat kartičky"
+
+#~ msgid "&Deck"
+#~ msgstr "&Balík"
+
 #~ msgid "&Lookup"
 #~ msgstr "&Vyhledat"
+
+#~ msgid "&Undo last answer"
+#~ msgstr "&Vrátit poslední odpověď"
+
+#~ msgid "'%s' must not be empty"
+#~ msgstr "'%s' nesmí být prázdné"
 
 #~ msgid "...&expression on ALC"
 #~ msgstr "...&výraz na ALC"
@@ -3190,81 +3447,8 @@ msgstr ""
 #~ msgid "...&word selection on Edict"
 #~ msgstr "...&výběr slova na Edict"
 
-#~ msgid "<b>File to import</b>:"
-#~ msgstr "<b>Soubor pro import</b>"
-
-#~ msgid "<b>Type of file</b>:"
-#~ msgstr "<b>Typ souboru</b>:"
-
-#~ msgid "Application-wide preferences."
-#~ msgstr "Nastavení programu"
-
-#~ msgid "Can't look up a selection with a newline."
-#~ msgstr "Nelze vyhledat výběr obsahující zlom řádku."
-
-#~ msgid "Choose file..."
-#~ msgstr "Zvolte soubor..."
-
-#~ msgid ""
-#~ "Click the close button or import another file.\n"
-#~ "\n"
-#~ msgstr ""
-#~ "Klikněte na tlačítko 'Zavřít' nebo importujte další soubor.\n"
-#~ "\n"
-
-#~ msgid "Empty selection."
-#~ msgstr "Prázdný výběr"
-
-#~ msgid "Export to..."
-#~ msgstr "Exportuji do..."
-
-#~ msgid "Field '%s'"
-#~ msgstr "Pole '%s'"
-
-#~ msgid "No expression in current card."
-#~ msgstr "Chybí výraz v aktivní kartičce."
-
-#~ msgid "No meaning in current card."
-#~ msgstr "Chybí význam v aktivní kartičce"
-
-#~ msgid "Open Sa&mple..."
-#~ msgstr "Otevřít vzorový soubor..."
-
-#~ msgid "Server is down or operation failed."
-#~ msgstr "Server je mimo provoz nebo operace selhala"
-
-#~ msgid "Unable to open file"
-#~ msgstr "Nelze otevřít soubor"
-
-#~ msgid "Unable to reach server"
-#~ msgstr "Nelze se spojit se serverem"
-
-#~ msgid "Update complete. Please restart Anki."
-#~ msgstr "Aktualizace hotova. Prosím, restartujte Anki."
-
-#~ msgid ""
-#~ "\n"
-#~ "<h1>Empty deck</h1>The current deck has no cards in it. Please select 'Add\n"
-#~ "card' from the Edit menu."
-#~ msgstr ""
-#~ "\n"
-#~ "<h1>Prázdný balík</h1>Tento balík neobsahuje žádné kartičky. Prosím vyberte\n"
-#~ "'Přidat kartičku' z menu 'Úpravy'."
-
-#~ msgid " <b>When quizzing/adding/editing</b>"
-#~ msgstr " <b>Při testování/vkládání/úpravě</b>"
-
-#~ msgid "&Add cards"
-#~ msgstr "&Přidat kartičky"
-
-#~ msgid "&Deck"
-#~ msgstr "&Balík"
-
-#~ msgid "&Undo last answer"
-#~ msgstr "&Vrátit poslední odpověď"
-
-#~ msgid "'%s' must not be empty"
-#~ msgstr "'%s' nesmí být prázdné"
+#~ msgid "<a href=py:occur>Kanji report</a>"
+#~ msgstr "<a href=py:occur>zpráva o kanji</a>"
 
 #~ msgid "<b>%(ease0)s</b>"
 #~ msgstr "<b>%(ease0)s</b>"
@@ -3281,8 +3465,14 @@ msgstr ""
 #~ msgid "<b>%(ease4)s</b>"
 #~ msgstr "<b>%(ease4)s</b>"
 
+#~ msgid "<b>%s</b> in model"
+#~ msgstr "<b>%s</b> v modelu"
+
 #~ msgid "<b><u>C</u>ards</b>:"
 #~ msgstr "<b><u>K</u>artiček</b>:"
+
+#~ msgid "<b>Card-specific tags</b>"
+#~ msgstr "<b>Štítky ke kartičce</b>"
 
 #~ msgid "<b>Description</b>:"
 #~ msgstr "<b>Popis</b>"
@@ -3293,14 +3483,26 @@ msgstr ""
 #~ msgid "<b>Features</b>:"
 #~ msgstr "<b>Vlastnosti</b>"
 
+#~ msgid "<b>File to import</b>:"
+#~ msgstr "<b>Soubor pro import</b>"
+
 #~ msgid "<b>How well did you remember?</b>"
 #~ msgstr "<b>Jak dobře jste si zapamatoval(a)?</b>"
+
+#~ msgid "<b>Interval cap</b>"
+#~ msgstr "<b>Horní limit intervalu</b>"
 
 #~ msgid "<b>Required?</b>"
 #~ msgstr "<b>Požadováno?</b>"
 
 #~ msgid "<b>Statistics</b>"
 #~ msgstr "<b>Statistika</b>"
+
+#~ msgid "<b>Tag</b>"
+#~ msgstr "<b>Štítek</b>"
+
+#~ msgid "<b>Type of file</b>:"
+#~ msgstr "<b>Typ souboru</b>:"
 
 #~ msgid "<b>Unique?"
 #~ msgstr "<b>Jedinečný?</b>"
@@ -3309,14 +3511,55 @@ msgstr ""
 #~ msgstr ""
 #~ "<h1>Automatické ukládání</h1>Anki může postup učení automaticky ukládat."
 
+#~ msgid ""
+#~ "<h1>Available fields</h1>Please choose which field you would like to import "
+#~ "into. If you select \"Discard field\", all data from this field will be lost."
+#~ msgstr ""
+#~ "<h1>Pole k dispozici</h1>Prosím zvolte, která pole budete importovat. Pokud "
+#~ "zvolíte \"Zrušit pole\", všechna data z pole budou ztracena."
+
 #~ msgid "<h1>Deck description</h1>"
 #~ msgstr "<h1>Popis balíku</h1>"
+
+#~ msgid ""
+#~ "<h1>Delay on mistake</h1>The time until Anki shows you a card you got wrong. "
+#~ "The default is 10 minutes."
+#~ msgstr ""
+#~ "<h1>Znovu zobrazit po chybě</h1>Doba, po které je karta znovu zobrazena při "
+#~ "chybné odpovědi. Výchozí nastavení je 10 minut."
 
 #~ msgid "<h1>Empty deck</h1>Your deck is empty. Please add some cards."
 #~ msgstr "<h1>Prázdný balík</h1>Váš balík je prázdný. Vložte nějaké kartičky."
 
+#~ msgid ""
+#~ "<h1>Final review</h1>You are viewing recently failed cards. You can skip "
+#~ "this step if you wish."
+#~ msgstr ""
+#~ "<h1>Poslední opakování</h1>Prohlížíte naposledy nezvládnuté kartičky. Tento "
+#~ "krok můžete vynechat."
+
 #~ msgid "<h1>Finished</h1>You have finished the deck for now."
 #~ msgstr "<h1>Ukončeno</h1>Prozatím je procvičování balíčku ukončeno."
+
+#~ msgid ""
+#~ "<h1>High priority</h1>Matching previously seen cards will be shown before "
+#~ "other previously seen cards. Matching new cards will be displayed before "
+#~ "other new cards."
+#~ msgstr ""
+#~ "<h1>Vysoká priorita</h1>Tyto kartičky budou zobrazeny před ostatními. Mezi "
+#~ "již probíranými, resp. novými"
+
+#~ msgid ""
+#~ "<h1>Initial intervals</h1>The delay Anki uses for the first interval is "
+#~ "adjustable. One reason to change it (temporarily) is if you're about to add "
+#~ "a large amount of previously known material. Anki will pick a random time "
+#~ "between min and max for scheduling items. All times are in days."
+#~ msgstr ""
+#~ "<h1>Počáteční intervaly</h1>Zpoždění, které Anki používá při prvním "
+#~ "intervalu je nastavitelné. Jedním z důvodu pro změnu je (dočasně), pokud se "
+#~ "chystáte přidat velké množství již dříve probíraného materiálu. Anki zvolí "
+#~ "náhodný čas mezi minimem a maximem pro plánované položky. Všechny časy jsou "
+#~ "ve dnech."
 
 #~ msgid ""
 #~ "<h1>Interface language</h1>The language for the user interface: dialogs, "
@@ -3326,6 +3569,13 @@ msgstr ""
 
 #~ msgid "<h1>Learning</h1>You are currently learning new cards."
 #~ msgstr "<h1>Učení</h1>Momentálně se učíte nové kartičky."
+
+#~ msgid ""
+#~ "<h1>Maximum repetition interval</h1>By default Anki will prevent cards from "
+#~ "being scheduled more than 5 years into the future."
+#~ msgstr ""
+#~ "<h1>Maximální interval opakování</h1>Ve výchozím nastavení Anki nebude "
+#~ "nastavovat interval delší než 5 let dopředu."
 
 #~ msgid ""
 #~ "<h1>Models</h1>Models define what sort of information you're studying, and "
@@ -3375,6 +3625,22 @@ msgstr ""
 #~ "doma. Také můžete použít mobilní telefon, pokud disponuje připojením k "
 #~ "internetu."
 
+#~ msgid ""
+#~ "<h1>Update Anki manually</h1>Usually there is no need to do this. You will "
+#~ "be notified automatically when a new version of Anki is available. "
+#~ msgstr ""
+#~ "<h1>Ručně aktualizovat Anki</h1>Obvykle to není potřeba. Automaticky budete "
+#~ "upozorněn(a), kdykoli bude k dispozici nová verze programu. "
+
+#~ msgid ""
+#~ "<h1>Very high priority</h1>A comma-separated list of tags to prioritize. Any "
+#~ "matching cards will be displayed before anything else, regardless of whether "
+#~ "they have been seen before."
+#~ msgstr ""
+#~ "<h1>Velmi vysoká priorita</h1>Čárkami oddělený seznam štítků s vysokou "
+#~ "prioritou. Všechny kartičky s těmito štítky budou zobrazeny dříve než "
+#~ "všechny ostatní, bez ohledu na to, zda už byly viděny."
+
 #~ msgid "<h1>What would you like to study?</h1>"
 #~ msgstr "<h1>Co chcete studovat?</h1>"
 
@@ -3386,6 +3652,9 @@ msgstr ""
 #~ "etc."
 #~ msgstr ""
 #~ "Učící kartička je tvořena několika poli jako \"význam\", \"poznámky\", atd."
+
+#~ msgid "A pre-made quiz style."
+#~ msgstr "Přednastavený styl kvízu"
 
 #~ msgid "A simple front-to-back quiz style."
 #~ msgstr "Jednoduchý styl kvízu z přední strany kartičky na zadní"
@@ -3399,8 +3668,41 @@ msgstr ""
 #~ msgid "Add a new model"
 #~ msgstr "Přidat nový model"
 
+#~ msgid ""
+#~ "An Anki lock file exists, which indicates that\n"
+#~ "another copy of Anki is running. If Anki or your\n"
+#~ "computer crashed last time, you can ignore this.\n"
+#~ "\n"
+#~ "Would you like to ignore the lock file and start\n"
+#~ "Anki anyway?"
+#~ msgstr ""
+#~ "Byl nalezen zamčený soubor, což zřejmě znamená, že\n"
+#~ "běží další instance programu. Pokud naposledy Anki neskončilo\n"
+#~ "zavřením programu nebo spadnul systém, můžete tuto zprávu ingorovat.\n"
+#~ "\n"
+#~ "Chcete zamčení ingorovat a přesto spustit Anki?"
+
+#~ msgid "An existing online deck."
+#~ msgstr "Stávající balík na webu"
+
+#~ msgid "Application-wide preferences."
+#~ msgstr "Nastavení programu"
+
+#~ msgid "Are you sure you wish to lose all progress on the selected cards?"
+#~ msgstr ""
+#~ "Jste si jist(a), že chcete ztratit data o postupu učení u vybraných kartiček?"
+
+#~ msgid ""
+#~ "Are you sure you wish to reset the last iteration on the selected cards?"
+#~ msgstr ""
+#~ "Jste si jist(a), že chcete vymazat data z posledního opakování vybraných "
+#~ "kartiček?"
+
 #~ msgid "Barely remembered. Back one step."
 #~ msgstr "Sotva jsem si vzpomněl(a). O stupeň dolů"
+
+#~ msgid "Can't look up a selection with a newline."
+#~ msgstr "Nelze vyhledat výběr obsahující zlom řádku."
 
 #~ msgid "Card editor"
 #~ msgstr "Editor kartiček"
@@ -3410,6 +3712,19 @@ msgstr ""
 
 #~ msgid "Card properties"
 #~ msgstr "Vlastnosti kartičky"
+
+#~ msgid "Change field mapping"
+#~ msgstr "Změnit vlastnosti polí"
+
+#~ msgid "Choose file..."
+#~ msgstr "Zvolte soubor..."
+
+#~ msgid ""
+#~ "Click the close button or import another file.\n"
+#~ "\n"
+#~ msgstr ""
+#~ "Klikněte na tlačítko 'Zavřít' nebo importujte další soubor.\n"
+#~ "\n"
 
 #~ msgid "Completely forgot. Reset progress."
 #~ msgstr "Zcela zapomněl(a). Vymazat pokrok v učení."
@@ -3435,6 +3750,9 @@ msgstr ""
 #~ msgid "Due date"
 #~ msgstr "Další opakování"
 
+#~ msgid "Dutch (the Netherlands)"
+#~ msgstr "Holandsky (Nizozemí)"
+
 #~ msgid "Edit card"
 #~ msgstr "Upravit kartičku"
 
@@ -3444,11 +3762,47 @@ msgstr ""
 #~ msgid "Empty"
 #~ msgstr "Prázdný"
 
+#~ msgid "Empty selection."
+#~ msgstr "Prázdný výběr"
+
+#~ msgid ""
+#~ "Even non-selected cards will be deleted if they share the\n"
+#~ "same fact as a selected card. Are you sure?"
+#~ msgstr ""
+#~ "I kartičky, které nejsou vybrané, budou smazány, pokud\n"
+#~ "sdílejí výraz s vybranou kartičkou. Jste si jist(a)?"
+
 #~ msgid "Example added card:\n"
 #~ msgstr "Příklad vložené kartičky:\n"
 
+#~ msgid "Export to..."
+#~ msgstr "Exportuji do..."
+
+#~ msgid "Fact <b>suspended</b>. You can list suspended cards in the editor."
+#~ msgstr "Výraz <b>zmrazen</b>. Můžete zobrazit zmrazené výrazy v editoru."
+
+#~ msgid "Field '%s'"
+#~ msgstr "Pole '%s'"
+
 #~ msgid "Field properties"
 #~ msgstr "Vlastnosti pole"
+
+#~ msgid "For each fact..."
+#~ msgstr "Pro každý výraz..."
+
+#~ msgid ""
+#~ "If you delete all the card models, you won't be able to\n"
+#~ "add any cards. Please add a new model first."
+#~ msgstr ""
+#~ "Pokud smažete všechny modely kartiček, nebudete moci\n"
+#~ "přidávat další kartičky. Nejprve vložte model."
+
+#~ msgid ""
+#~ "If you disable all the card models, you won't be able to\n"
+#~ "add any cards. Please enable a different model first."
+#~ msgstr ""
+#~ "Pokud deaktivujete všechny modely kartiček, nebudete moci\n"
+#~ "přidávat další kartičky. Nejprve aktivujte nějaký jiný model."
 
 #~ msgid "Images (*.jpg *.png)"
 #~ msgstr "Obrázky (*.jpg *.png"
@@ -3495,8 +3849,31 @@ msgstr ""
 #~ msgid "Next in <b>%(ease4)s</b>"
 #~ msgstr "Další za <b>%(ease4)s</b>"
 
+#~ msgid "No expression in current card."
+#~ msgstr "Chybí výraz v aktivní kartičce."
+
+#~ msgid "No meaning in current card."
+#~ msgstr "Chybí význam v aktivní kartičce"
+
 #~ msgid "Not syncing, username or password unset."
 #~ msgstr "Nelze synchronizovat, není nastaveno jméno a heslo"
+
+#~ msgid "Number of hours to space this card apart from others."
+#~ msgstr "Počet hodin, kterými oddělit opakování této kartičky od ostatních."
+
+#~ msgid ""
+#~ "One or more cards are generated for each piece of information you enter into "
+#~ "Anki. Here you can control how many cards are generated, and what they look "
+#~ "like. Spacing is the amount of time before showing a different card for the "
+#~ "same piece of information."
+#~ msgstr ""
+#~ "Pro každý typ informace, kterou vložíte do Anki, je generována jedna nebo "
+#~ "více kartiček. Zde můžete nastavit, kolik kartiček bude generováno a jak "
+#~ "vypadají. Odložení je doba po které se zobrazí další kartička pro stejnou "
+#~ "informaci."
+
+#~ msgid "Open Sa&mple..."
+#~ msgstr "Otevřít vzorový soubor..."
 
 #~ msgid "Please double-check your username."
 #~ msgstr "Prosím dvakrát zkontrolujte přihlašovací jméno"
@@ -3519,6 +3896,9 @@ msgstr ""
 #~ msgid "Question/Answer:"
 #~ msgstr "Otázka/odpověď"
 
+#~ msgid "Read-only. Please use Deck -> Save As"
+#~ msgstr "Pouze ke čtení. Použijte Balík -> Uložit jako"
+
 #~ msgid "Remembered after thinking for a while."
 #~ msgstr "Vpomněl(a) jsem si po chvíli přemýšlení"
 
@@ -3527,6 +3907,9 @@ msgstr ""
 
 #~ msgid "Remembered easily."
 #~ msgstr "Vzpomněl jsem si snadno."
+
+#~ msgid "Server is down or operation failed."
+#~ msgstr "Server je mimo provoz nebo operace selhala"
 
 #~ msgid "Special features used by the field."
 #~ msgstr "Zvláštní vlastnosti použité polem."
@@ -3591,12 +3974,24 @@ msgstr ""
 #~ msgid "This card has been scheduled for review in <b>%s</b>."
 #~ msgstr "Tato kartička byla naplánována pro opakování za <b>%s</b>."
 
+#~ msgid "Unable to open file"
+#~ msgstr "Nelze otevřít soubor"
+
+#~ msgid "Unable to reach server"
+#~ msgstr "Nelze se spojit se serverem"
+
 #~ msgid ""
 #~ "Unable to save file!\n"
 #~ "%s"
 #~ msgstr ""
 #~ "Nelze uložit soubor\n"
 #~ "%s"
+
+#~ msgid "Undo &last answer"
+#~ msgstr "Vrátit pos&lední podpověď"
+
+#~ msgid "Update complete. Please restart Anki."
+#~ msgstr "Aktualizace hotova. Prosím, restartujte Anki."
 
 #~ msgid "Updating.."
 #~ msgstr "Aktualizuje se..."
@@ -3616,239 +4011,3 @@ msgstr ""
 #~ msgstr ""
 #~ "Můžete zobrazovat nové výrazy v náhodném pořadí nebo v pořadí, v jakém byla "
 #~ "vložena.<br>Po prvním opakování se budou zobrazovat podle jejich priority."
-
-#~ msgid ""
-#~ "\n"
-#~ "<h1>Reviewing</h1>You are currently looking at a card you have seen before.\n"
-#~ "Unlike new cards, it's important to try and review previously seen cards as\n"
-#~ "promptly as possible, in order to ensure your previous effort spent\n"
-#~ "remembering the cards is not wasted.<p> At the bottom of the main window, "
-#~ "the\n"
-#~ "\"Remaining\" figure indicates how many previously reviewed words are "
-#~ "waiting\n"
-#~ "for you today. Once this number reaches 0, you can close Anki, or continue\n"
-#~ "studying new cards."
-#~ msgstr ""
-#~ "\n"
-#~ "<h1>Opakování</h1>Právě vidíte kartičku, kterou jste se už dříve učil(a).\n"
-#~ "Na rozdíl od nových kartiček je důležité zkoušet a opakovat už viděné "
-#~ "kartičky\n"
-#~ "co nejdříve, aby čas strávený úsilím naučit se kartičky, nepřišel "
-#~ "nazmar.<p>\n"
-#~ "Ve stavovém řádku hlavního okna udává číslo u \"Zbývá\" počet dříve "
-#~ "opakovaných\n"
-#~ "slovíček, která čekají v dnešní frontě. Jakmile údaj dosáhne 0, můžete "
-#~ "zavřít Anki\n"
-#~ "nebo pokračovat ve studiu nových kartiček."
-
-#~ msgid "<b>Card-specific tags</b>"
-#~ msgstr "<b>Štítky ke kartičce</b>"
-
-#~ msgid ""
-#~ "<h1>Available fields</h1>Please choose which field you would like to import "
-#~ "into. If you select \"Discard field\", all data from this field will be lost."
-#~ msgstr ""
-#~ "<h1>Pole k dispozici</h1>Prosím zvolte, která pole budete importovat. Pokud "
-#~ "zvolíte \"Zrušit pole\", všechna data z pole budou ztracena."
-
-#~ msgid ""
-#~ "<h1>Delay on mistake</h1>The time until Anki shows you a card you got wrong. "
-#~ "The default is 10 minutes."
-#~ msgstr ""
-#~ "<h1>Znovu zobrazit po chybě</h1>Doba, po které je karta znovu zobrazena při "
-#~ "chybné odpovědi. Výchozí nastavení je 10 minut."
-
-#~ msgid ""
-#~ "<h1>Update Anki manually</h1>Usually there is no need to do this. You will "
-#~ "be notified automatically when a new version of Anki is available. "
-#~ msgstr ""
-#~ "<h1>Ručně aktualizovat Anki</h1>Obvykle to není potřeba. Automaticky budete "
-#~ "upozorněn(a), kdykoli bude k dispozici nová verze programu. "
-
-#~ msgid "A pre-made quiz style."
-#~ msgstr "Přednastavený styl kvízu"
-
-#~ msgid "An existing online deck."
-#~ msgstr "Stávající balík na webu"
-
-#~ msgid "Change field mapping"
-#~ msgstr "Změnit vlastnosti polí"
-
-#~ msgid ""
-#~ "One or more cards are generated for each piece of information you enter into "
-#~ "Anki. Here you can control how many cards are generated, and what they look "
-#~ "like. Spacing is the amount of time before showing a different card for the "
-#~ "same piece of information."
-#~ msgstr ""
-#~ "Pro každý typ informace, kterou vložíte do Anki, je generována jedna nebo "
-#~ "více kartiček. Zde můžete nastavit, kolik kartiček bude generováno a jak "
-#~ "vypadají. Odložení je doba po které se zobrazí další kartička pro stejnou "
-#~ "informaci."
-
-#~ msgid ""
-#~ "\n"
-#~ "<h1>Congratulations!</h1>You have successfully reviewed all your previously\n"
-#~ "seen cards. You can continue practicing new cards, or come back another\n"
-#~ "time.<p>"
-#~ msgstr ""
-#~ "\n"
-#~ "<h1>Výborně!</h1>Úspěšně jste zopakoval(a) všechny doposud zobrazené\n"
-#~ "kartičky. Můžete pokračovat ve studiu nových kartiček nebo se někdy později\n"
-#~ "vrátit.<p>"
-
-#~ msgid ""
-#~ "\n"
-#~ "<h1>Welcome to Anki!</h1>If this is your first time using Anki, you may\n"
-#~ "want to try one of the example decks, available from the Deck menu.\n"
-#~ "<p/>\n"
-#~ "To start your own deck, click the leftmost icon on the toolbar above.\n"
-#~ msgstr ""
-#~ "\n"
-#~ "<h1>Vítejte v Anki!</h1>Pokud je toto Vaše první použíti programu, můžete\n"
-#~ "zkusit otevřít jeden ze vzorových balíků, které jsou k dispozici v menu "
-#~ "Balík.\n"
-#~ "<p/>\n"
-#~ "Pro vytvoření vlastního balíku klikněte na ikonu zcela vlevo na nástrojové "
-#~ "liště.\n"
-
-#~ msgid ""
-#~ "\n"
-#~ "The last operation was '%s'."
-#~ msgstr ""
-#~ "\n"
-#~ "Poslední operace byla '%s'."
-
-#~ msgid "%d duplicates were found. They are tagged as 'duplicate'.\n"
-#~ msgstr "nalezeno %d stejných kartiček. Jsou označeny štítkem 'duplikát'.\n"
-
-#~ msgid "<a href=py:occur>Kanji report</a>"
-#~ msgstr "<a href=py:occur>zpráva o kanji</a>"
-
-#~ msgid "<b>%s</b> in model"
-#~ msgstr "<b>%s</b> v modelu"
-
-#~ msgid "<b>Interval cap</b>"
-#~ msgstr "<b>Horní limit intervalu</b>"
-
-#~ msgid "<b>Tag</b>"
-#~ msgstr "<b>Štítek</b>"
-
-#~ msgid ""
-#~ "<h1>High priority</h1>Matching previously seen cards will be shown before "
-#~ "other previously seen cards. Matching new cards will be displayed before "
-#~ "other new cards."
-#~ msgstr ""
-#~ "<h1>Vysoká priorita</h1>Tyto kartičky budou zobrazeny před ostatními. Mezi "
-#~ "již probíranými, resp. novými"
-
-#~ msgid ""
-#~ "<h1>Initial intervals</h1>The delay Anki uses for the first interval is "
-#~ "adjustable. One reason to change it (temporarily) is if you're about to add "
-#~ "a large amount of previously known material. Anki will pick a random time "
-#~ "between min and max for scheduling items. All times are in days."
-#~ msgstr ""
-#~ "<h1>Počáteční intervaly</h1>Zpoždění, které Anki používá při prvním "
-#~ "intervalu je nastavitelné. Jedním z důvodu pro změnu je (dočasně), pokud se "
-#~ "chystáte přidat velké množství již dříve probíraného materiálu. Anki zvolí "
-#~ "náhodný čas mezi minimem a maximem pro plánované položky. Všechny časy jsou "
-#~ "ve dnech."
-
-#~ msgid ""
-#~ "<h1>Maximum repetition interval</h1>By default Anki will prevent cards from "
-#~ "being scheduled more than 5 years into the future."
-#~ msgstr ""
-#~ "<h1>Maximální interval opakování</h1>Ve výchozím nastavení Anki nebude "
-#~ "nastavovat interval delší než 5 let dopředu."
-
-#~ msgid ""
-#~ "<h1>Very high priority</h1>A comma-separated list of tags to prioritize. Any "
-#~ "matching cards will be displayed before anything else, regardless of whether "
-#~ "they have been seen before."
-#~ msgstr ""
-#~ "<h1>Velmi vysoká priorita</h1>Čárkami oddělený seznam štítků s vysokou "
-#~ "prioritou. Všechny kartičky s těmito štítky budou zobrazeny dříve než "
-#~ "všechny ostatní, bez ohledu na to, zda už byly viděny."
-
-#~ msgid ""
-#~ "An Anki lock file exists, which indicates that\n"
-#~ "another copy of Anki is running. If Anki or your\n"
-#~ "computer crashed last time, you can ignore this.\n"
-#~ "\n"
-#~ "Would you like to ignore the lock file and start\n"
-#~ "Anki anyway?"
-#~ msgstr ""
-#~ "Byl nalezen zamčený soubor, což zřejmě znamená, že\n"
-#~ "běží další instance programu. Pokud naposledy Anki neskončilo\n"
-#~ "zavřením programu nebo spadnul systém, můžete tuto zprávu ingorovat.\n"
-#~ "\n"
-#~ "Chcete zamčení ingorovat a přesto spustit Anki?"
-
-#~ msgid "Are you sure you wish to lose all progress on the selected cards?"
-#~ msgstr ""
-#~ "Jste si jist(a), že chcete ztratit data o postupu učení u vybraných kartiček?"
-
-#~ msgid ""
-#~ "Are you sure you wish to reset the last iteration on the selected cards?"
-#~ msgstr ""
-#~ "Jste si jist(a), že chcete vymazat data z posledního opakování vybraných "
-#~ "kartiček?"
-
-#~ msgid "Dutch (the Netherlands)"
-#~ msgstr "Holandsky (Nizozemí)"
-
-#~ msgid ""
-#~ "Even non-selected cards will be deleted if they share the\n"
-#~ "same fact as a selected card. Are you sure?"
-#~ msgstr ""
-#~ "I kartičky, které nejsou vybrané, budou smazány, pokud\n"
-#~ "sdílejí výraz s vybranou kartičkou. Jste si jist(a)?"
-
-#~ msgid "Fact <b>suspended</b>. You can list suspended cards in the editor."
-#~ msgstr "Výraz <b>zmrazen</b>. Můžete zobrazit zmrazené výrazy v editoru."
-
-#~ msgid "For each fact..."
-#~ msgstr "Pro každý výraz..."
-
-#~ msgid ""
-#~ "If you delete all the card models, you won't be able to\n"
-#~ "add any cards. Please add a new model first."
-#~ msgstr ""
-#~ "Pokud smažete všechny modely kartiček, nebudete moci\n"
-#~ "přidávat další kartičky. Nejprve vložte model."
-
-#~ msgid ""
-#~ "If you disable all the card models, you won't be able to\n"
-#~ "add any cards. Please enable a different model first."
-#~ msgstr ""
-#~ "Pokud deaktivujete všechny modely kartiček, nebudete moci\n"
-#~ "přidávat další kartičky. Nejprve aktivujte nějaký jiný model."
-
-#~ msgid "Number of hours to space this card apart from others."
-#~ msgstr "Počet hodin, kterými oddělit opakování této kartičky od ostatních."
-
-#~ msgid "Read-only. Please use Deck -> Save As"
-#~ msgstr "Pouze ke čtení. Použijte Balík -> Uložit jako"
-
-#~ msgid ""
-#~ "\n"
-#~ "<h1>Final review</h1>You have finished all the cards in your deck, and are\n"
-#~ "currently being asked questions you failed recently.<p>You can continue\n"
-#~ "practicing these questions until you are able to remember them, or you can\n"
-#~ "close Anki and return to them tomorrow - it's up to you."
-#~ msgstr ""
-#~ "\n"
-#~ "<h1>Poslední opakování</h1>Právě jste dokončil(a) všechny kartičky v balíku "
-#~ "a\n"
-#~ "procházíte položky, které jste nedávno neznal(a).<p>Můžete pokračovat\n"
-#~ "v procvičování těchto položek, dokud si je nebudete pamatovat. Nebo můžete\n"
-#~ "ukončit program a vrátit se k nim zítra - je to na Vás."
-
-#~ msgid ""
-#~ "<h1>Final review</h1>You are viewing recently failed cards. You can skip "
-#~ "this step if you wish."
-#~ msgstr ""
-#~ "<h1>Poslední opakování</h1>Prohlížíte naposledy nezvládnuté kartičky. Tento "
-#~ "krok můžete vynechat."
-
-#~ msgid "Undo &last answer"
-#~ msgstr "Vrátit pos&lední podpověď"

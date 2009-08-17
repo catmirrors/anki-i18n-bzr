@@ -8,15 +8,15 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2009-07-08 14:06+0900\n"
-"PO-Revision-Date: 2009-07-08 06:16+0000\n"
-"Last-Translator: Damien Elmes <Unknown>\n"
+"POT-Creation-Date: 2009-07-09 23:41+0900\n"
+"PO-Revision-Date: 2009-07-20 09:23+0000\n"
+"Last-Translator: yanq.wang <nile.wangyq@gmail.com>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Launchpad-Export-Date: 2009-07-09 14:17+0000\n"
+"X-Launchpad-Export-Date: 2009-08-17 03:39+0000\n"
 "X-Generator: Launchpad (build Unknown)\n"
 
 #: ../libanki/anki/sound.py:250
@@ -29,6 +29,13 @@ msgid ""
 "\n"
 "Command was:\n"
 msgstr ""
+"\n"
+"处理音频时出错。\n"
+"\n"
+"如果你使用的是Linux系统但是没有安装sox 14.1+，你\n"
+"需要禁用“常规化”功能。请参考wiki。\n"
+"\n"
+"命令为：\n"
 
 #: ../libanki/anki/importing/__init__.py:125
 msgid ""
@@ -37,6 +44,9 @@ msgid ""
 "disable\n"
 "all but one card template."
 msgstr ""
+"\n"
+"当前导入程序只支持一个活跃的卡片模板。请禁用\n"
+"所有其他的卡片模板。"
 
 #: ../libanki/anki/stats.py:272 ../libanki/anki/stats.py:279
 #: ../libanki/anki/stats.py:302
@@ -199,7 +209,7 @@ msgid "Added"
 msgstr "加入日期"
 
 #: ../libanki/anki/exporting.py:55 ../libanki/anki/exporting.py:242
-#: ../libanki/anki/importing/__init__.py:266
+#: ../libanki/anki/importing/__init__.py:267
 msgid "Anki Deck (*.anki)"
 msgstr ""
 
@@ -242,11 +252,11 @@ msgstr ""
 
 #: ../libanki/anki/stats.py:335
 msgid "Card Maturity"
-msgstr ""
+msgstr "卡片成熟度"
 
 #: ../libanki/anki/stats.py:353
 msgid "Card State"
-msgstr ""
+msgstr "卡片状态"
 
 #: ../libanki/anki/stats.py:293
 msgid "Card Template"
@@ -254,7 +264,7 @@ msgstr "卡片模板"
 
 #: ../libanki/anki/exporting.py:243
 msgid "Cards in tab-separated text file (*.txt)"
-msgstr ""
+msgstr "用制表符分隔的文本文件里的卡片(*.txt)"
 
 #: ../libanki/anki/models.py:27
 msgid "Center"
@@ -266,11 +276,11 @@ msgstr "变更日期"
 
 #: ../libanki/anki/deck.py:1380
 msgid "Changing cards..."
-msgstr ""
+msgstr "更改卡片..."
 
 #: ../libanki/anki/deck.py:1340
 msgid "Changing fields..."
-msgstr ""
+msgstr "更改字段..."
 
 #: ../libanki/anki/media.py:138
 msgid "Check Media DB"
@@ -278,7 +288,7 @@ msgstr ""
 
 #: ../libanki/anki/deck.py:2301
 msgid "Checking integrity..."
-msgstr ""
+msgstr "检查一致性..."
 
 #: ../libanki/anki/deck.py:2311
 msgid "Checking schema..."
@@ -290,13 +300,13 @@ msgstr ""
 
 #: ../libanki/anki/stats.py:360
 msgid "Correct Answers"
-msgstr ""
+msgstr "正确答案"
 
 #: ../libanki/anki/importing/csvfile.py:83
 msgid "Couldn't determine format of file."
-msgstr ""
+msgstr "无法确定文件格式。"
 
-#: ../libanki/anki/importing/__init__.py:268
+#: ../libanki/anki/importing/__init__.py:269
 msgid "CueCard Deck (*.wcu)"
 msgstr ""
 
@@ -309,6 +319,8 @@ msgid ""
 "Database file is damaged.\n"
 "Please restore from automatic backup (see FAQ)."
 msgstr ""
+"数据库文件损坏。\n"
+"请从自动备份文件还原（参考FAQ）。"
 
 #: ../libanki/anki/stats.py:319
 msgid "Deck Statistics"
@@ -337,7 +349,7 @@ msgstr ""
 
 #: ../libanki/anki/media.py:199
 msgid "Delete unused files..."
-msgstr ""
+msgstr "删除无用文件..."
 
 #: ../libanki/anki/deck.py:2349
 #, python-format
@@ -416,11 +428,11 @@ msgstr ""
 
 #: ../libanki/anki/deck.py:2746
 msgid "File is in use by another process"
-msgstr ""
+msgstr "其他程序正在使用该文件"
 
 #: ../libanki/anki/importing/csvfile.py:113
 msgid "File is not encoded in UTF-8"
-msgstr ""
+msgstr "该文件不是UTF-8编码"
 
 #: ../libanki/anki/stats.py:267
 msgid "First Review"
@@ -428,7 +440,7 @@ msgstr "首次复习日期"
 
 #: ../libanki/anki/stats.py:369
 msgid "First-seen cards:"
-msgstr ""
+msgstr "最初见到的卡片："
 
 #: ../libanki/anki/stats.py:429
 #, python-format
@@ -443,24 +455,24 @@ msgstr ""
 #: ../libanki/anki/stats.py:392 ../libanki/anki/stats.py:407
 #: ../libanki/anki/stats.py:420
 msgid "In last month"
-msgstr ""
+msgstr "在最后一个月"
 
 #: ../libanki/anki/stats.py:390 ../libanki/anki/stats.py:404
 #: ../libanki/anki/stats.py:417
 msgid "In last week"
-msgstr ""
+msgstr "在最后一个星期"
 
 #: ../libanki/anki/stats.py:388
 msgid "In next month"
-msgstr ""
+msgstr "在下一个月"
 
 #: ../libanki/anki/stats.py:386
 msgid "In next week"
-msgstr ""
+msgstr "在下一个星期"
 
 #: ../libanki/anki/stats.py:356
 msgid "Inactive cards:"
-msgstr ""
+msgstr "非活跃卡片："
 
 #: ../libanki/anki/stats.py:276
 msgid "Interval"
@@ -490,7 +502,7 @@ msgstr ""
 #: ../libanki/anki/graphs.py:151 ../libanki/anki/graphs.py:177
 #: ../libanki/anki/graphs.py:335
 msgid "Mature"
-msgstr ""
+msgstr "成熟"
 
 #: ../libanki/anki/stats.py:336
 msgid "Mature cards: <!--card count-->"
@@ -510,7 +522,7 @@ msgstr ""
 msgid "Missing required/unique field '%(field)s'"
 msgstr ""
 
-#: ../libanki/anki/importing/__init__.py:267
+#: ../libanki/anki/importing/__init__.py:268
 msgid "Mnemosyne Deck (*.mem)"
 msgstr ""
 
@@ -520,7 +532,7 @@ msgstr "模型标签"
 
 #: ../libanki/anki/media.py:187
 msgid "Modify fields..."
-msgstr ""
+msgstr "修改字段..."
 
 #: ../libanki/anki/graphs.py:175 ../libanki/anki/graphs.py:333
 msgid "New"
@@ -528,11 +540,11 @@ msgstr ""
 
 #: ../libanki/anki/deck.py:746
 msgid "No cards are due."
-msgstr ""
+msgstr "没有预定的卡片。"
 
 #: ../libanki/anki/stats.py:317
 msgid "Please add some cards first."
-msgstr ""
+msgstr "请先添加一些卡片。"
 
 #: ../libanki/anki/deck.py:2558
 msgid "Processing..."
@@ -540,7 +552,7 @@ msgstr ""
 
 #: ../libanki/anki/deck.py:2398
 msgid "Rebuilding QA cache..."
-msgstr ""
+msgstr "正在重建QA缓存..."
 
 #: ../libanki/anki/deck.py:2414
 msgid "Rebuilding counts..."
@@ -548,7 +560,7 @@ msgstr ""
 
 #: ../libanki/anki/deck.py:2392
 msgid "Rebuilding tag cache..."
-msgstr ""
+msgstr "正在重建标签缓存..."
 
 #: ../libanki/anki/deck.py:2412
 msgid "Rebuilding types..."
@@ -626,6 +638,10 @@ msgstr "按与创建相反的顺序学习新卡片"
 msgid "Spread new cards out through reviews"
 msgstr "将学习与复习穿插进行"
 
+#: ../libanki/anki/importing/__init__.py:270
+msgid "Supermemo XML export (*.xml)"
+msgstr ""
+
 #: ../libanki/anki/stats.py:358
 msgid "Suspended cards:"
 msgstr ""
@@ -634,29 +650,28 @@ msgstr ""
 msgid "Text files (*.txt)"
 msgstr "文本文件 (*.txt)"
 
-#: ../libanki/anki/importing/__init__.py:265
+#: ../libanki/anki/importing/__init__.py:266
 msgid "Text separated by tabs or semicolons (*)"
 msgstr "用制表符或分号分割的文本文件 (*)"
 
 #: ../libanki/anki/deck.py:2320
 msgid "The current model didn't exist"
-msgstr ""
+msgstr "当前模型不存在"
 
 #: ../libanki/anki/importing/csvfile.py:45 ../libanki/anki/importing/wcu.py:29
 msgid "The file was not in UTF8 format."
-msgstr ""
+msgstr "该文件不是UTF8编码格式。"
 
 #: ../libanki/anki/deck.py:743
 #, python-format
 msgid "The next review is in <b>%s</b>."
-msgstr ""
+msgstr "下一个复习在<b>%s</b>."
 
 #: ../libanki/anki/deck.py:778
 #, python-format
 msgid "There is %d delayed new card."
 msgid_plural "There are %d delayed new cards."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "还有%d个延迟的新卡片。"
 
 #: ../libanki/anki/deck.py:792
 #, python-format
@@ -697,7 +712,7 @@ msgstr "总共用时"
 
 #: ../libanki/anki/stats.py:332
 msgid "Total number of cards:"
-msgstr ""
+msgstr "总卡片数"
 
 #: ../libanki/anki/stats.py:333
 msgid "Total number of facts:"
@@ -713,11 +728,11 @@ msgstr ""
 
 #: ../libanki/anki/media.py:191
 msgid "Update tags..."
-msgstr ""
+msgstr "正在更新标签..."
 
 #: ../libanki/anki/deck.py:2395
 msgid "Updating priorities..."
-msgstr ""
+msgstr "正在更新属性..."
 
 #: ../libanki/anki/deck.py:2912
 msgid "Upgrading Deck..."

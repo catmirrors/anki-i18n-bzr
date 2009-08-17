@@ -7,15 +7,15 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2009-07-08 14:06+0900\n"
-"PO-Revision-Date: 2009-07-08 06:13+0000\n"
-"Last-Translator: Damien Elmes <Unknown>\n"
+"POT-Creation-Date: 2009-07-09 23:41+0900\n"
+"PO-Revision-Date: 2009-08-03 16:30+0000\n"
+"Last-Translator: Simona D. <Unknown>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Launchpad-Export-Date: 2009-07-09 14:17+0000\n"
+"X-Launchpad-Export-Date: 2009-08-17 03:39+0000\n"
 "X-Generator: Launchpad (build Unknown)\n"
 
 #: ../libanki/anki/sound.py:250
@@ -28,6 +28,14 @@ msgid ""
 "\n"
 "Command was:\n"
 msgstr ""
+"\n"
+"Errore nella gestione dell'audio.\n"
+"\n"
+"Se stai usando Linux e non hai installato sox 14.1 o una versione più "
+"recente, \n"
+"devi disabilitare la normalizzazione. Per informazioni consulta la wiki.\n"
+"\n"
+"Il comando era:\n"
 
 #: ../libanki/anki/importing/__init__.py:125
 msgid ""
@@ -36,6 +44,11 @@ msgid ""
 "disable\n"
 "all but one card template."
 msgstr ""
+"\n"
+"Il processo di importazione per il momento permette di utilizzare un solo "
+"template \n"
+"attivo per le carte. Per piacere disabilita tutti i template attivi tranne "
+"uno."
 
 #: ../libanki/anki/stats.py:272 ../libanki/anki/stats.py:279
 #: ../libanki/anki/stats.py:302
@@ -46,7 +59,7 @@ msgstr "%s fa"
 #: ../libanki/anki/deck.py:1317
 #, python-format
 msgid "%s copy"
-msgstr "%s copia"
+msgstr "%s-copia"
 
 #: ../libanki/anki/utils.py:35
 #, python-format
@@ -135,24 +148,24 @@ msgstr[1] "%s anni"
 #: ../libanki/anki/importing/csvfile.py:48
 #, python-format
 msgid "'%(row)s' had %(num1)d fields, expected %(num2)d"
-msgstr ""
+msgstr "'%(row)s' possiedono %(num1)d campi, mentre ci si aspettava %(num2)d"
 
 #: ../libanki/anki/stats.py:362 ../libanki/anki/stats.py:366
 #: ../libanki/anki/stats.py:370
 #, python-format
 msgid "(%(partOf)d of %(totalSum)d)"
-msgstr ""
+msgstr "(%(partOf)d di %(totalSum)d)"
 
 #: ../libanki/anki/stats.py:404 ../libanki/anki/stats.py:407
 #: ../libanki/anki/stats.py:417 ../libanki/anki/stats.py:420
 #, python-format
 msgid "<b>%(a)d</b> (<b>%(b)s</b>/day)"
-msgstr ""
+msgstr "<b>%(a)d</b> (<b>%(b)s</b>/giorno)"
 
 #: ../libanki/anki/stats.py:401
 #, python-format
 msgid "<b>%(a)s</b>/day, <b>%(b)s</b>/mon"
-msgstr ""
+msgstr "<b>%(a)s</b>/giorno, <b>%(b)s</b>/mese"
 
 #: ../libanki/anki/deck.py:804
 #, python-format
@@ -194,48 +207,56 @@ msgid ""
 "<tr><td>Stats</td><td>%(ls)s</td><td>%(rs)s</td></tr>\n"
 "</table>"
 msgstr ""
+"<table>\n"
+"<tr><td><b>Aggiunto/Modificato&nbsp;&nbsp;&nbsp;</b></td>\n"
+"<td><b>Qui&nbsp;&nbsp;&nbsp;</b></td><td><b>Server</b></td></tr>\n"
+"<tr><td>Carte</td><td>%(lc)d</td><td>%(rc)d</td></tr>\n"
+"<tr><td>Fatti</td><td>%(lf)d</td><td>%(rf)d</td></tr>\n"
+"<tr><td>Modelli</td><td>%(lm)d</td><td>%(rm)d</td></tr>\n"
+"<tr><td>Statistiche</td><td>%(ls)s</td><td>%(rs)s</td></tr>\n"
+"</table>"
 
 #: ../libanki/anki/stats.py:354
 msgid "Active cards:"
-msgstr ""
+msgstr "Carte attive:"
 
 #: ../libanki/anki/stats.py:265
 msgid "Added"
-msgstr "Aggiunto"
+msgstr "Aggiunta"
 
 #: ../libanki/anki/exporting.py:55 ../libanki/anki/exporting.py:242
-#: ../libanki/anki/importing/__init__.py:266
+#: ../libanki/anki/importing/__init__.py:267
 msgid "Anki Deck (*.anki)"
-msgstr ""
+msgstr "Mazzo Anki (*.anki)"
 
 #: ../libanki/anki/deck.py:337
 msgid "Answer Card"
-msgstr ""
+msgstr "Rispondi alla carta"
 
 #: ../libanki/anki/stats.py:396
 msgid "Average Added"
-msgstr ""
+msgstr "Media delle aggiunte"
 
 #: ../libanki/anki/stats.py:411
 msgid "Average New Seen"
-msgstr ""
+msgstr "Media delle carte nuove viste"
 
 #: ../libanki/anki/stats.py:379
 msgid "Average Reviews"
-msgstr ""
+msgstr "Media delle ripetizioni"
 
 #: ../libanki/anki/stats.py:289
 msgid "Average Time"
-msgstr ""
+msgstr "Durata media"
 
 #: ../libanki/anki/stats.py:427
 #, python-format
 msgid "Average factor: %.1fx"
-msgstr ""
+msgstr "Fattore medio: %.1fx"
 
 #: ../libanki/anki/stats.py:344
 msgid "Average interval: "
-msgstr ""
+msgstr "Intervallo medio: "
 
 #: ../libanki/anki/stdmodels.py:31
 msgid "Basic"
@@ -243,19 +264,19 @@ msgstr "Basilare"
 
 #: ../libanki/anki/stats.py:424
 msgid "Card Ease"
-msgstr ""
+msgstr "Facilità delle carte"
 
 #: ../libanki/anki/stats.py:335
 msgid "Card Maturity"
-msgstr ""
+msgstr "Maturità delle carte"
 
 #: ../libanki/anki/stats.py:353
 msgid "Card State"
-msgstr ""
+msgstr "Stato delle carte"
 
 #: ../libanki/anki/stats.py:293
 msgid "Card Template"
-msgstr ""
+msgstr "Template carta"
 
 #: ../libanki/anki/exporting.py:243
 msgid "Cards in tab-separated text file (*.txt)"
@@ -271,27 +292,27 @@ msgstr "Modificata"
 
 #: ../libanki/anki/deck.py:1380
 msgid "Changing cards..."
-msgstr ""
+msgstr "Modifico le carte..."
 
 #: ../libanki/anki/deck.py:1340
 msgid "Changing fields..."
-msgstr ""
+msgstr "Modifico i campi..."
 
 #: ../libanki/anki/media.py:138
 msgid "Check Media DB"
-msgstr ""
+msgstr "Controlla database multimediale"
 
 #: ../libanki/anki/deck.py:2301
 msgid "Checking integrity..."
-msgstr ""
+msgstr "Controllo l'integrità..."
 
 #: ../libanki/anki/deck.py:2311
 msgid "Checking schema..."
-msgstr ""
+msgstr "Controllo lo schema..."
 
 #: ../libanki/anki/media.py:140
 msgid "Checksum files..."
-msgstr ""
+msgstr "File checksum..."
 
 #: ../libanki/anki/stats.py:360
 msgid "Correct Answers"
@@ -301,19 +322,21 @@ msgstr "Risposte corrette"
 msgid "Couldn't determine format of file."
 msgstr "Non è stato possibile determinare il formato del file."
 
-#: ../libanki/anki/importing/__init__.py:268
+#: ../libanki/anki/importing/__init__.py:269
 msgid "CueCard Deck (*.wcu)"
-msgstr ""
+msgstr "Mazzo CueCard (*.wcu)"
 
 #: ../libanki/anki/deck.py:3376
 msgid "Custom failed cards handling"
-msgstr ""
+msgstr "Trattamento personalizzato delle carte fallite"
 
 #: ../libanki/anki/deck.py:2304
 msgid ""
 "Database file is damaged.\n"
 "Please restore from automatic backup (see FAQ)."
 msgstr ""
+"Il file del database è danneggiato.\n"
+"Ripristina dal backup automatico (vedi FAQ)."
 
 #: ../libanki/anki/stats.py:319
 msgid "Deck Statistics"
@@ -326,65 +349,65 @@ msgstr "Mazzo creato: <b>%s</b> fa<br>"
 
 #: ../libanki/anki/stats.py:384 ../libanki/anki/stats.py:401
 msgid "Deck life"
-msgstr "Vita del mazzo"
+msgstr "Finora"
 
 #: ../libanki/anki/deck.py:2696
 msgid "Deck missing core table"
-msgstr ""
+msgstr "Nel mazzo manca una tabella importante"
 
 #: ../libanki/anki/deck.py:2314
 msgid "Deck was missing a model"
-msgstr "Il mazzo aveva un modello mancante"
+msgstr "Nel mazzo mancava un modello"
 
 #: ../libanki/anki/media.py:216
 msgid "Delete stale references..."
-msgstr ""
+msgstr "Elimina riferimenti non validi..."
 
 #: ../libanki/anki/media.py:199
 msgid "Delete unused files..."
-msgstr "Cancella i file non utilizzati..."
+msgstr "Elimina i file non utilizzati..."
 
 #: ../libanki/anki/deck.py:2349
 #, python-format
 msgid "Deleted %d card with missing fact"
 msgid_plural "Deleted %d cards with missing fact"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Eliminato %d carta mancante di fatto"
+msgstr[1] "Eliminato %d carte mancanti di fatto"
 
 #: ../libanki/anki/deck.py:2361
 #, python-format
 msgid "Deleted %d card with no card template"
 msgid_plural "Deleted %d cards with no card template"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Eliminato %d carta mancante di template"
+msgstr[1] "Eliminato %d carte mancanti di template"
 
 #: ../libanki/anki/deck.py:2376
 #, python-format
 msgid "Deleted %d dangling field"
 msgid_plural "Deleted %d dangling fields"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Eliminato %d campo non utilizzato"
+msgstr[1] "Eliminato %d campi non utilizzati"
 
 #: ../libanki/anki/deck.py:2338
 #, python-format
 msgid "Deleted %d fact with missing fields"
 msgid_plural "Deleted %d facts with missing fields"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Eliminato %d fatto con campi mancanti"
+msgstr[1] "Eliminato %d fatti con campi mancanti"
 
 #: ../libanki/anki/deck.py:2367
 #, python-format
 msgid "Deleted %d fact with no cards"
 msgid_plural "Deleted %d facts with no cards"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Eliminato %d fatto senza carte"
+msgstr[1] "Eliminato %d fatti senza carte"
 
 #: ../libanki/anki/deck.py:2328
 #, python-format
 msgid "Deleted %d field with missing field model"
 msgid_plural "Deleted %d fields with missing field model"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Eliminato %d campo mancante di modello di campo"
+msgstr[1] "Eliminato %d campi mancanti di modello di campo"
 
 #: ../libanki/anki/deck.py:2380
 msgid "Deleted: "
@@ -393,15 +416,15 @@ msgstr "Eliminato: "
 #: ../libanki/anki/media.py:253
 #, python-format
 msgid "Downloading %(a)d of %(b)d..."
-msgstr ""
+msgstr "Scaricato %(a)d di %(b)d..."
 
 #: ../libanki/anki/stats.py:275
 msgid "Due"
-msgstr "Scaduto"
+msgstr "Scadenza"
 
 #: ../libanki/anki/stats.py:277
 msgid "Ease"
-msgstr ""
+msgstr "Facilità"
 
 #: ../libanki/anki/latex.py:134
 #, python-format
@@ -416,7 +439,7 @@ msgstr ""
 
 #: ../libanki/anki/exporting.py:68
 msgid "Exporting..."
-msgstr ""
+msgstr "Esportazione..."
 
 #: ../libanki/anki/exporting.py:244
 msgid "Facts in tab-separated text file (*.txt)"
@@ -428,20 +451,20 @@ msgstr "Il file è già utilizzato da un altro processo"
 
 #: ../libanki/anki/importing/csvfile.py:113
 msgid "File is not encoded in UTF-8"
-msgstr ""
+msgstr "Il file non è codificato in UTF-8"
 
 #: ../libanki/anki/stats.py:267
 msgid "First Review"
-msgstr ""
+msgstr "Prima ripetizione"
 
 #: ../libanki/anki/stats.py:369
 msgid "First-seen cards:"
-msgstr ""
+msgstr "Carte viste la prima volta:"
 
 #: ../libanki/anki/stats.py:429
 #, python-format
 msgid "Highest factor: %.1fx"
-msgstr ""
+msgstr "Fattore massimo: %.1fx"
 
 #: ../libanki/anki/importing/__init__.py:57
 #: ../libanki/anki/importing/anki10.py:30
@@ -451,24 +474,24 @@ msgstr "Importazione..."
 #: ../libanki/anki/stats.py:392 ../libanki/anki/stats.py:407
 #: ../libanki/anki/stats.py:420
 msgid "In last month"
-msgstr "L'ultimo mese"
+msgstr "Ultimo mese"
 
 #: ../libanki/anki/stats.py:390 ../libanki/anki/stats.py:404
 #: ../libanki/anki/stats.py:417
 msgid "In last week"
-msgstr "L'ultima settimana"
+msgstr "Ultima settimana"
 
 #: ../libanki/anki/stats.py:388
 msgid "In next month"
-msgstr "Il prossimo mese"
+msgstr "Prossimo mese"
 
 #: ../libanki/anki/stats.py:386
 msgid "In next week"
-msgstr "La prossima settimana"
+msgstr "Prossima settimana"
 
 #: ../libanki/anki/stats.py:356
 msgid "Inactive cards:"
-msgstr ""
+msgstr "Carte non attive:"
 
 #: ../libanki/anki/stats.py:276
 msgid "Interval"
@@ -476,15 +499,15 @@ msgstr "Intervallo"
 
 #: ../libanki/anki/stats.py:280
 msgid "Last Due"
-msgstr ""
+msgstr "Ultima scadenza"
 
 #: ../libanki/anki/stats.py:284
 msgid "Last Ease"
-msgstr ""
+msgstr "Ultima facilità"
 
 #: ../libanki/anki/stats.py:283
 msgid "Last Interval"
-msgstr ""
+msgstr "Ultimo intervallo"
 
 #: ../libanki/anki/models.py:28
 msgid "Left"
@@ -493,38 +516,38 @@ msgstr "Sinistra"
 #: ../libanki/anki/stats.py:425
 #, python-format
 msgid "Lowest factor: %.1fx"
-msgstr ""
+msgstr "Fattore minimo: %.1fx"
 
 #: ../libanki/anki/graphs.py:151 ../libanki/anki/graphs.py:177
 #: ../libanki/anki/graphs.py:335
 msgid "Mature"
-msgstr ""
+msgstr "Mature"
 
 #: ../libanki/anki/stats.py:336
 msgid "Mature cards: <!--card count-->"
-msgstr ""
+msgstr "Carte mature:"
 
 #: ../libanki/anki/stats.py:361
 msgid "Mature cards: <!--correct answers-->"
-msgstr ""
+msgstr "Carte mature:"
 
 #: ../libanki/anki/media.py:194 ../libanki/anki/media.py:196
 #: ../libanki/anki/media.py:197
 msgid "MediaMissing"
-msgstr ""
+msgstr "FileMultimedialiMancanti"
 
 #: ../libanki/anki/importing/__init__.py:118
 #, python-format
 msgid "Missing required/unique field '%(field)s'"
-msgstr ""
+msgstr "Manca il campo necessario/univoco '%(field)s'"
 
-#: ../libanki/anki/importing/__init__.py:267
+#: ../libanki/anki/importing/__init__.py:268
 msgid "Mnemosyne Deck (*.mem)"
 msgstr "Mazzo di Mnemosyne (*.mem)"
 
 #: ../libanki/anki/stats.py:292
 msgid "Model Tags"
-msgstr ""
+msgstr "Etichette del modello"
 
 #: ../libanki/anki/media.py:187
 msgid "Modify fields..."
@@ -532,11 +555,11 @@ msgstr "Modifico i campi..."
 
 #: ../libanki/anki/graphs.py:175 ../libanki/anki/graphs.py:333
 msgid "New"
-msgstr "Nuovo"
+msgstr "Nuove"
 
 #: ../libanki/anki/deck.py:746
 msgid "No cards are due."
-msgstr "Non ci sono carte pronte per la ripetizione."
+msgstr "Non ci sono carte da ripetere."
 
 #: ../libanki/anki/stats.py:317
 msgid "Please add some cards first."
@@ -548,35 +571,35 @@ msgstr "Elaborazione..."
 
 #: ../libanki/anki/deck.py:2398
 msgid "Rebuilding QA cache..."
-msgstr ""
+msgstr "Ricostruzione della cache delle domande/risposte"
 
 #: ../libanki/anki/deck.py:2414
 msgid "Rebuilding counts..."
-msgstr ""
+msgstr "Ricostruzione dei contatori..."
 
 #: ../libanki/anki/deck.py:2392
 msgid "Rebuilding tag cache..."
-msgstr ""
+msgstr "Ricostruzione della cache delle etichette..."
 
 #: ../libanki/anki/deck.py:2412
 msgid "Rebuilding types..."
-msgstr ""
+msgstr "Ricostruzione dei tipi..."
 
 #: ../libanki/anki/deck.py:3363
 msgid "Review cards from largest interval"
-msgstr ""
+msgstr "Ripeti a partire dalle carte con l'intervallo più lungo"
 
 #: ../libanki/anki/deck.py:3364
 msgid "Review cards from smallest interval"
-msgstr ""
+msgstr "Ripeti a partire dalle carte con l'intervallo più corto"
 
 #: ../libanki/anki/deck.py:3365
 msgid "Review cards in order due"
-msgstr ""
+msgstr "Ripeti le carte in ordine di scadenza"
 
 #: ../libanki/anki/deck.py:3366
 msgid "Review cards in random order"
-msgstr ""
+msgstr "Ripeti le carte in ordine casuale"
 
 #: ../libanki/anki/stats.py:286
 msgid "Reviews"
@@ -588,27 +611,27 @@ msgstr "Destra"
 
 #: ../libanki/anki/media.py:160
 msgid "Scan fields..."
-msgstr ""
+msgstr "Scansione dei campi..."
 
 #: ../libanki/anki/deck.py:3372
 msgid "Show failed cards at end"
-msgstr ""
+msgstr "Mostra le carte fallite alla fine"
 
 #: ../libanki/anki/deck.py:3373
 msgid "Show failed cards in 10 minutes"
-msgstr ""
+msgstr "Mostra le carte fallite tra 10 minuti"
 
 #: ../libanki/anki/deck.py:3375
 msgid "Show failed cards in 3 days"
-msgstr ""
+msgstr "Mostra le carte fallite tra 3 giorni"
 
 #: ../libanki/anki/deck.py:3374
 msgid "Show failed cards in 8 hours"
-msgstr ""
+msgstr "Mostra le carte fallite tra 8 ore"
 
 #: ../libanki/anki/deck.py:3371
 msgid "Show failed cards soon"
-msgstr ""
+msgstr "Mostra presto le carte fallite"
 
 #: ../libanki/anki/deck.py:3357
 msgid "Show new cards after all other cards"
@@ -620,7 +643,7 @@ msgstr "Mostra le carte nuove prima delle ripetizioni"
 
 #: ../libanki/anki/deck.py:3350
 msgid "Show new cards in order added"
-msgstr "Mostra le carte nuove nell'ordine come sono state aggiunte"
+msgstr "Mostra le carte nuove in ordine di aggiunta"
 
 #: ../libanki/anki/deck.py:3349
 msgid "Show new cards in random order"
@@ -628,21 +651,25 @@ msgstr "Mostra le carte nuove in ordine casuale"
 
 #: ../libanki/anki/deck.py:3351
 msgid "Show new cards in reverse order added"
-msgstr "Mostra le carte nuove nell'ordine inverso a come sono state aggiunte"
+msgstr "Mostra le carte nuove in ordine di aggiunta inverso"
 
 #: ../libanki/anki/deck.py:3356
 msgid "Spread new cards out through reviews"
-msgstr "Distribuisci le carte nuove su tutta la sequenza di ripetizione"
+msgstr "Distribuisci le carte nuove sulla sequenza di ripetizione"
+
+#: ../libanki/anki/importing/__init__.py:270
+msgid "Supermemo XML export (*.xml)"
+msgstr "Supermemo esportato in XML (*.xml)"
 
 #: ../libanki/anki/stats.py:358
 msgid "Suspended cards:"
-msgstr ""
+msgstr "Carte sospese:"
 
 #: ../libanki/anki/exporting.py:164 ../libanki/anki/exporting.py:198
 msgid "Text files (*.txt)"
 msgstr "File di testo (*.txt)"
 
-#: ../libanki/anki/importing/__init__.py:265
+#: ../libanki/anki/importing/__init__.py:266
 msgid "Text separated by tabs or semicolons (*)"
 msgstr "Testo separato da tabulatori o punto e virgola (*)"
 
@@ -663,36 +690,36 @@ msgstr "La prossima ripetizione è tra <b>%s</b>."
 #, python-format
 msgid "There is %d delayed new card."
 msgid_plural "There are %d delayed new cards."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "C'è %d carta nuova differita."
+msgstr[1] "Ci sono %d carte nuove differite."
 
 #: ../libanki/anki/deck.py:792
 #, python-format
 msgid "There is %d inactive card."
 msgid_plural "There are %d inactive cards."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "C'è %d carta non attiva."
+msgstr[1] "Ci sono %d carte non attive."
 
 #: ../libanki/anki/deck.py:799
 #, python-format
 msgid "There is %d leech."
 msgid_plural "There are %d leeches."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "C'è %d sanguisuga."
+msgstr[1] "Ci sono %d sanguisughe."
 
 #: ../libanki/anki/deck.py:785
 #, python-format
 msgid "There is %d suspended card."
 msgid_plural "There are %d suspended cards."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "C'è %d carta sospesa."
+msgstr[1] "Ci sono %d carte sospese."
 
 #: ../libanki/anki/deck.py:736
 #, python-format
 msgid "There will be <b>%d new</b> card."
 msgid_plural "There will be <b>%d new</b> cards."
-msgstr[0] "Ci sarà <b>%d nuova</b> carta."
-msgstr[1] "Ci saranno <b>%d nuove</b> carte."
+msgstr[0] "Ci sarà <b>%d carta nuova</b>."
+msgstr[1] "Ci saranno <b>%d carte nuove</b>."
 
 #: ../libanki/anki/deck.py:739
 #, python-format
@@ -703,7 +730,7 @@ msgstr[1] "Ci saranno <b>%s ripetizioni</b>."
 
 #: ../libanki/anki/stats.py:291
 msgid "Total Time"
-msgstr "Tempo totale"
+msgstr "Durata totale"
 
 #: ../libanki/anki/stats.py:332
 msgid "Total number of cards:"
@@ -719,24 +746,24 @@ msgstr "Sconosciuto"
 
 #: ../libanki/anki/stats.py:340
 msgid "Unseen cards:"
-msgstr ""
+msgstr "Carte mai viste:"
 
 #: ../libanki/anki/media.py:191
 msgid "Update tags..."
-msgstr ""
+msgstr "Aggiorna etichette..."
 
 #: ../libanki/anki/deck.py:2395
 msgid "Updating priorities..."
-msgstr ""
+msgstr "Aggiornamento priorità..."
 
 #: ../libanki/anki/deck.py:2912
 msgid "Upgrading Deck..."
-msgstr ""
+msgstr "Aggiornamento mazzo..."
 
 #: ../libanki/anki/graphs.py:150 ../libanki/anki/graphs.py:176
 #: ../libanki/anki/graphs.py:334
 msgid "Young"
-msgstr "Giovane"
+msgstr "Giovani"
 
 #: ../libanki/anki/stats.py:338
 msgid "Young cards: <!--card count-->"
@@ -748,7 +775,7 @@ msgstr "Carte giovani:"
 
 #: ../libanki/anki/models.py:155
 msgid "[invalid question/answer format]"
-msgstr ""
+msgstr "[formato domanda/risposta non valido]"
 
 #: ../libanki/anki/sync.py:231 ../libanki/anki/sync.py:235
 msgid "all"
@@ -802,84 +829,6 @@ msgstr "sconosciuto"
 
 #~ msgid "Reps next week"
 #~ msgstr "Ripetizioni prossima settimana"
-
-#~ msgid "%0.1f seconds"
-#~ msgstr "%0.1f secondi"
-
-#~ msgid "<li>%d total unique kanji.</li>"
-#~ msgstr "<li>%d kanji diversi in totale.</li>"
-
-#~ msgid "Back to front"
-#~ msgstr "Da retro a fronte"
-
-#~ msgid "Front to back"
-#~ msgstr "Da fronte a retro"
-
-#~ msgid "a short time"
-#~ msgstr "poco tempo"
-
-#~ msgid "<b>%0.0f</b> days"
-#~ msgstr "<b>%0.0f</b> giorni"
-
-#~ msgid "<b>%0.1f</b> cards/day"
-#~ msgstr "<b>%0.1f</b> carte/giorno"
-
-#~ msgid "<b>Averages</b><br>"
-#~ msgstr "<b>Medie</b><br>"
-
-#~ msgid "Anki deck (*.anki)"
-#~ msgstr "Mazzo Anki (*.anki)"
-
-#~ msgid "Anki decks (*.anki)"
-#~ msgstr "Mazzi Anki (*.anki)"
-
-#~ msgid ""
-#~ "First-seen cards: <b>%(gNewYes%)0.1f%%</b> (<b>%(gNewYes)d</b> of "
-#~ "<b>%(gNewTotal)d</b>)<br><br>"
-#~ msgstr ""
-#~ "Carte nuove: <b>%(gNewYes%)0.1f%%</b> (<b>%(gNewYes)d</b> su "
-#~ "<b>%(gNewTotal)d</b>)<br><br>"
-
-#~ msgid "Japanese"
-#~ msgstr "Giapponese"
-
-#~ msgid "Mandarin"
-#~ msgstr "Mandarino"
-
-#~ msgid ""
-#~ "Mature cards: <b>%(gMatureYes%)0.1f%%</b> (<b>%(gMatureYes)d</b> of "
-#~ "<b>%(gMatureTotal)d</b>)<br>"
-#~ msgstr ""
-#~ "Carte mature: <b>%(gMatureYes%)0.1f%%</b> (<b>%(gMatureYes)d</b> su "
-#~ "<b>%(gMatureTotal)d</b>)<br>"
-
-#~ msgid "Mature cards: <b>%(old)d</b> (<b>%(oldP)0.2f%%</b>)<br>"
-#~ msgstr "Carte mature: <b>%(old)d</b> (<b>%(oldP)0.2f%%</b>)<br>"
-
-#~ msgid "Unseen cards: <b>%(new)d</b> (<b>%(newP)0.2f%%</b>)<br><br>"
-#~ msgstr ""
-#~ "Carte non ancora viste: <b>%(new)d</b> (<b>%(newP)0.2f%%</b>)<br><br>"
-
-#~ msgid ""
-#~ "Young cards: <b>%(gYoungYes%)0.1f%%</b> (<b>%(gYoungYes)d</b> of "
-#~ "<b>%(gYoungTotal)d</b>)<br>"
-#~ msgstr ""
-#~ "Carte giovani: <b>%(gYoungYes%)0.1f%%</b> (<b>%(gYoungYes)d</b> su "
-#~ "<b>%(gYoungTotal)d</b>)<br>"
-
-#~ msgid "Young cards: <b>%(young)d</b> (<b>%(youngP)0.2f%%</b>)<br>"
-#~ msgstr "Carte giovani: <b>%(young)d</b> (<b>%(youngP)0.2f%%</b>)<br>"
-
-#~ msgid "%(gradename)s: %(count)s of %(total)s (%(percent)0.1f%%)."
-#~ msgstr "%(gradename)s: %(count)s su %(total)s (%(percent)0.1f%%)."
-
-#~ msgid "<h1>Kanji statistics</h1>The %d seen cards in this deck contain:"
-#~ msgstr ""
-#~ "<h1>Statistiche kanji</h1>Le %d carte già visualizzate di questo mazzo "
-#~ "contengono:"
-
-#~ msgid "Jouyou levels:"
-#~ msgstr "Livelli Jouyou"
 
 #~ msgid ""
 #~ "\n"
@@ -937,8 +886,31 @@ msgstr "sconosciuto"
 #~ "Nota che la pronuncia generata automaticamente non è\n"
 #~ "perfetta, e andrebbe controllata prima di aggiungere le carte."
 
+#~ msgid "%(gradename)s: %(count)s of %(total)s (%(percent)0.1f%%)."
+#~ msgstr "%(gradename)s: %(count)s su %(total)s (%(percent)0.1f%%)."
+
+#~ msgid "%0.1f seconds"
+#~ msgstr "%0.1f secondi"
+
+#~ msgid "<b>%0.0f</b> days"
+#~ msgstr "<b>%0.0f</b> giorni"
+
+#~ msgid "<b>%0.1f</b> cards/day"
+#~ msgstr "<b>%0.1f</b> carte/giorno"
+
+#~ msgid "<b>Averages</b><br>"
+#~ msgstr "<b>Medie</b><br>"
+
 #~ msgid "<b>Card counts</b><br>"
 #~ msgstr "<b>Conteggi carte</b><br>"
+
+#~ msgid "<h1>Kanji statistics</h1>The %d seen cards in this deck contain:"
+#~ msgstr ""
+#~ "<h1>Statistiche kanji</h1>Le %d carte già visualizzate di questo mazzo "
+#~ "contengono:"
+
+#~ msgid "<li>%d total unique kanji.</li>"
+#~ msgstr "<li>%d kanji diversi in totale.</li>"
 
 #~ msgid ""
 #~ "A basic flashcard with a front and a back.\n"
@@ -979,8 +951,17 @@ msgstr "sconosciuto"
 #~ msgstr ""
 #~ "Esercita attivamente la tua memoria producendo l'espressione in questione"
 
+#~ msgid "Anki deck (*.anki)"
+#~ msgstr "Mazzo Anki (*.anki)"
+
+#~ msgid "Anki decks (*.anki)"
+#~ msgstr "Mazzi Anki (*.anki)"
+
 #~ msgid "Automatically generated by default."
 #~ msgstr "Generato automaticamente, di default."
+
+#~ msgid "Back to front"
+#~ msgstr "Da retro a fronte"
 
 #~ msgid "Can't read/write deck"
 #~ msgstr "Impossibile leggere/scrivere il mazzo"
@@ -1006,6 +987,13 @@ msgstr "sconosciuto"
 #~ msgid "First time"
 #~ msgstr "Prima volta"
 
+#~ msgid ""
+#~ "First-seen cards: <b>%(gNewYes%)0.1f%%</b> (<b>%(gNewYes)d</b> of "
+#~ "<b>%(gNewTotal)d</b>)<br><br>"
+#~ msgstr ""
+#~ "Carte nuove: <b>%(gNewYes%)0.1f%%</b> (<b>%(gNewYes)d</b> su "
+#~ "<b>%(gNewTotal)d</b>)<br><br>"
+
 #~ msgid "From the English expression to the meaning."
 #~ msgstr "Da espressione in Inglese al suo significato"
 
@@ -1014,6 +1002,28 @@ msgstr "sconosciuto"
 
 #~ msgid "From the meaning to the English expression."
 #~ msgstr "Da significato a espressione in Inglese"
+
+#~ msgid "Front to back"
+#~ msgstr "Da fronte a retro"
+
+#~ msgid "Japanese"
+#~ msgstr "Giapponese"
+
+#~ msgid "Jouyou levels:"
+#~ msgstr "Livelli Jouyou"
+
+#~ msgid "Mandarin"
+#~ msgstr "Mandarino"
+
+#~ msgid ""
+#~ "Mature cards: <b>%(gMatureYes%)0.1f%%</b> (<b>%(gMatureYes)d</b> of "
+#~ "<b>%(gMatureTotal)d</b>)<br>"
+#~ msgstr ""
+#~ "Carte mature: <b>%(gMatureYes%)0.1f%%</b> (<b>%(gMatureYes)d</b> su "
+#~ "<b>%(gMatureTotal)d</b>)<br>"
+
+#~ msgid "Mature cards: <b>%(old)d</b> (<b>%(oldP)0.2f%%</b>)<br>"
+#~ msgstr "Carte mature: <b>%(old)d</b> (<b>%(oldP)0.2f%%</b>)<br>"
 
 #~ msgid "Next due"
 #~ msgstr "Prossima apparizione"
@@ -1030,8 +1040,25 @@ msgstr "sconosciuto"
 #~ msgid "The answer."
 #~ msgstr "La risposta."
 
+#~ msgid "Unseen cards: <b>%(new)d</b> (<b>%(newP)0.2f%%</b>)<br><br>"
+#~ msgstr ""
+#~ "Carte non ancora viste: <b>%(new)d</b> (<b>%(newP)0.2f%%</b>)<br><br>"
+
+#~ msgid ""
+#~ "Young cards: <b>%(gYoungYes%)0.1f%%</b> (<b>%(gYoungYes)d</b> of "
+#~ "<b>%(gYoungTotal)d</b>)<br>"
+#~ msgstr ""
+#~ "Carte giovani: <b>%(gYoungYes%)0.1f%%</b> (<b>%(gYoungYes)d</b> su "
+#~ "<b>%(gYoungTotal)d</b>)<br>"
+
+#~ msgid "Young cards: <b>%(young)d</b> (<b>%(youngP)0.2f%%</b>)<br>"
+#~ msgstr "Carte giovani: <b>%(young)d</b> (<b>%(youngP)0.2f%%</b>)<br>"
+
 #~ msgid "[empty]"
 #~ msgstr "[vuoto]"
 
 #~ msgid "[invalid format; see model properties]"
 #~ msgstr "[formato invalido; vedi proprietà modello]"
+
+#~ msgid "a short time"
+#~ msgstr "poco tempo"
