@@ -8,14 +8,14 @@ msgstr ""
 "Project-Id-Version: anki\n"
 "Report-Msgid-Bugs-To: FULL NAME <EMAIL@ADDRESS>\n"
 "POT-Creation-Date: 2009-07-09 23:41+0900\n"
-"PO-Revision-Date: 2009-09-02 17:18+0000\n"
-"Last-Translator: Ursus <akopika@gmail.com>\n"
+"PO-Revision-Date: 2009-09-03 13:11+0000\n"
+"Last-Translator: gyorokpeter <Unknown>\n"
 "Language-Team: Hungarian <hu@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Launchpad-Export-Date: 2009-09-03 10:28+0000\n"
+"X-Launchpad-Export-Date: 2009-09-04 10:25+0000\n"
 "X-Generator: Launchpad (build Unknown)\n"
 
 #: ../libanki/anki/sound.py:250
@@ -28,6 +28,13 @@ msgid ""
 "\n"
 "Command was:\n"
 msgstr ""
+"\n"
+"Audió feldolgozási hiba.\n"
+"\n"
+"Ha Linuxot használsz és nincs telepítve a sox 14.1+,\n"
+"le kell tiltanod a normalizációt. Lásd a wikit.\n"
+"\n"
+"Ez volt a parancs:\n"
 
 #: ../libanki/anki/importing/__init__.py:125
 msgid ""
@@ -36,6 +43,9 @@ msgid ""
 "disable\n"
 "all but one card template."
 msgstr ""
+"\n"
+"A jelenlegi importáló csak egy aktív kártyasablont támogat.\n"
+"Kérem, tilts le egy kivételével minden kártyasablont."
 
 #: ../libanki/anki/stats.py:272 ../libanki/anki/stats.py:279
 #: ../libanki/anki/stats.py:302
@@ -46,7 +56,7 @@ msgstr "%s"
 #: ../libanki/anki/deck.py:1317
 #, python-format
 msgid "%s copy"
-msgstr ""
+msgstr "%s másolata"
 
 #: ../libanki/anki/utils.py:35
 #, python-format
@@ -135,7 +145,7 @@ msgstr[1] "%s év<!--after>"
 #: ../libanki/anki/importing/csvfile.py:48
 #, python-format
 msgid "'%(row)s' had %(num1)d fields, expected %(num2)d"
-msgstr ""
+msgstr "'%(row)s' mezőinek száma %(num1)d, ennyinek kéne lennie: %(num2)d"
 
 #: ../libanki/anki/stats.py:362 ../libanki/anki/stats.py:366
 #: ../libanki/anki/stats.py:370
@@ -218,7 +228,7 @@ msgstr "Anki Csomag (*.anki)"
 
 #: ../libanki/anki/deck.py:337
 msgid "Answer Card"
-msgstr ""
+msgstr "Válaszkártya"
 
 #: ../libanki/anki/stats.py:396
 msgid "Average Added"
@@ -295,7 +305,7 @@ msgstr "Integritás vizsgálata..."
 
 #: ../libanki/anki/deck.py:2311
 msgid "Checking schema..."
-msgstr ""
+msgstr "Séma ellenőrzése..."
 
 #: ../libanki/anki/media.py:140
 msgid "Checksum files..."
@@ -307,7 +317,7 @@ msgstr "Helyes válaszok"
 
 #: ../libanki/anki/importing/csvfile.py:83
 msgid "Couldn't determine format of file."
-msgstr ""
+msgstr "Nem sikerült megállapítani a fájlformátumot."
 
 #: ../libanki/anki/importing/__init__.py:269
 msgid "CueCard Deck (*.wcu)"
@@ -340,7 +350,7 @@ msgstr "A kezdetektől"
 
 #: ../libanki/anki/deck.py:2696
 msgid "Deck missing core table"
-msgstr ""
+msgstr "A pakli központi táblája hiányzik"
 
 #: ../libanki/anki/deck.py:2314
 msgid "Deck was missing a model"
@@ -372,15 +382,15 @@ msgstr[1] "%d sablon nélküli kártya törölve"
 #, python-format
 msgid "Deleted %d dangling field"
 msgid_plural "Deleted %d dangling fields"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d csellengő mező törölve"
+msgstr[1] "%d csellengő mező törölve"
 
 #: ../libanki/anki/deck.py:2338
 #, python-format
 msgid "Deleted %d fact with missing fields"
 msgid_plural "Deleted %d facts with missing fields"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d tény törölve hiányzó mezők miatt"
+msgstr[1] "%d tény törölve hiányzó mezők miatt"
 
 #: ../libanki/anki/deck.py:2367
 #, python-format
@@ -521,7 +531,7 @@ msgstr "Veterán kártyák: <!--correct answers-->"
 #: ../libanki/anki/media.py:194 ../libanki/anki/media.py:196
 #: ../libanki/anki/media.py:197
 msgid "MediaMissing"
-msgstr ""
+msgstr "MediaMissing"
 
 #: ../libanki/anki/importing/__init__.py:118
 #, python-format
@@ -566,11 +576,11 @@ msgstr "Újraszámolás..."
 
 #: ../libanki/anki/deck.py:2392
 msgid "Rebuilding tag cache..."
-msgstr ""
+msgstr "Címkegyorsítótár újraépítése..."
 
 #: ../libanki/anki/deck.py:2412
 msgid "Rebuilding types..."
-msgstr ""
+msgstr "Típusok újraépítése..."
 
 #: ../libanki/anki/deck.py:3363
 msgid "Review cards from largest interval"
@@ -646,7 +656,7 @@ msgstr "Az új kártyákat keverje a leckébe"
 
 #: ../libanki/anki/importing/__init__.py:270
 msgid "Supermemo XML export (*.xml)"
-msgstr ""
+msgstr "Supermemo XML export (*.xml)"
 
 #: ../libanki/anki/stats.py:358
 msgid "Suspended cards:"
@@ -658,7 +668,7 @@ msgstr "Szövegfájlok (*.txt)"
 
 #: ../libanki/anki/importing/__init__.py:266
 msgid "Text separated by tabs or semicolons (*)"
-msgstr ""
+msgstr "Tabbal vagy pontosvesszővel elválasztott szöveg (*)"
 
 #: ../libanki/anki/deck.py:2320
 msgid "The current model didn't exist"
