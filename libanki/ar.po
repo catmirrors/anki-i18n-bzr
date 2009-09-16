@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: anki\n"
 "Report-Msgid-Bugs-To: FULL NAME <EMAIL@ADDRESS>\n"
 "POT-Creation-Date: 2009-07-09 23:41+0900\n"
-"PO-Revision-Date: 2009-09-15 05:42+0000\n"
+"PO-Revision-Date: 2009-09-16 08:20+0000\n"
 "Last-Translator: Damien Elmes <Unknown>\n"
 "Language-Team: Arabic <ar@li.org>\n"
 "MIME-Version: 1.0\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n % 100 >= "
 "3 && n % 100 <= 10 ? 3 : n % 100 >= 11 && n % 100 <= 99 ? 4 : 5;\n"
-"X-Launchpad-Export-Date: 2009-09-15 11:23+0000\n"
+"X-Launchpad-Export-Date: 2009-09-16 09:58+0000\n"
 "X-Generator: Launchpad (build Unknown)\n"
 
 #: ../libanki/anki/sound.py:250
@@ -29,6 +29,13 @@ msgid ""
 "\n"
 "Command was:\n"
 msgstr ""
+"\n"
+"خطأ في معالجة الصوت.\n"
+"\n"
+"اذا كنت تستخدم نظام لينوكس  و لا تملك برنامج sox 14.1+, تحتاج لتعطيل تسوية "
+"الصوت. انظر الويكي.\n"
+"\n"
+"الامر كان:\n"
 
 #: ../libanki/anki/importing/__init__.py:125
 msgid ""
@@ -54,63 +61,99 @@ msgstr "%s نسخ"
 msgid "%s day"
 msgid_plural "%s days"
 msgstr[0] "%s يوم"
-msgstr[1] "%s ايام"
+msgstr[1] "%s يوم"
+msgstr[2] "يومين (%s)"
+msgstr[3] "%s ايام"
+msgstr[4] "%s يوما"
+msgstr[5] "%s يوم"
 
 #: ../libanki/anki/utils.py:44
 #, python-format
 msgid "%s day<!--after>"
 msgid_plural "%s days<!--after>"
 msgstr[0] "%s يوم<!--after>"
-msgstr[1] "%s ايام<!--after>"
+msgstr[1] "%s يوم<!--after>"
+msgstr[2] "يومين (%s) <!--after>"
+msgstr[3] "%s ايام<!--after>"
+msgstr[4] "%s يوما<!--after>"
+msgstr[5] "%s يوم<!--after>"
 
 #: ../libanki/anki/utils.py:36
 #, python-format
 msgid "%s hour"
 msgid_plural "%s hours"
 msgstr[0] "%s ساعة"
-msgstr[1] "%s ساعات"
+msgstr[1] "%s ساعة"
+msgstr[2] "%s ساعة"
+msgstr[3] "%s ساعات"
+msgstr[4] "%s ساعة"
+msgstr[5] "%s ساعة"
 
 #: ../libanki/anki/utils.py:45
 #, python-format
 msgid "%s hour<!--after>"
 msgid_plural "%s hours<!--after>"
 msgstr[0] "%s ساعة<!--after>"
-msgstr[1] "%s ساعات<!--after>"
+msgstr[1] "%s ساعة<!--after>"
+msgstr[2] "%s ساعة<!--after>"
+msgstr[3] "%s ساعات<!--after>"
+msgstr[4] "%s ساعة<!--after>"
+msgstr[5] "%s ساعة<!--after>"
 
 #: ../libanki/anki/utils.py:37
 #, python-format
 msgid "%s minute"
 msgid_plural "%s minutes"
 msgstr[0] "%s دقيقة"
-msgstr[1] "%s دقائق"
+msgstr[1] "%s دقيقة"
+msgstr[2] "%s دقيقة"
+msgstr[3] "%s دقائق"
+msgstr[4] "%s دقيقة"
+msgstr[5] "%s دقيقة"
 
 #: ../libanki/anki/utils.py:46
 #, python-format
 msgid "%s minute<!--after>"
 msgid_plural "%s minutes<!--after>"
 msgstr[0] "%s دقيقة<!--after>"
-msgstr[1] "%s دقائق<!--after>"
+msgstr[1] "%s دقيقة<!--after>"
+msgstr[2] "%s دقيقة<!--after>"
+msgstr[3] "%s دقائق<!--after>"
+msgstr[4] "%s دقيقة<!--after>"
+msgstr[5] "%s دقيقة<!--after>"
 
 #: ../libanki/anki/utils.py:34
 #, python-format
 msgid "%s month"
 msgid_plural "%s months"
 msgstr[0] "%s شهر"
-msgstr[1] "%s اشهر"
+msgstr[1] "%s شهر"
+msgstr[2] "%s شهر"
+msgstr[3] ""
+msgstr[4] "%s شهرا"
+msgstr[5] "%s شهر"
 
 #: ../libanki/anki/utils.py:43
 #, python-format
 msgid "%s month<!--after>"
 msgid_plural "%s months<!--after>"
 msgstr[0] "%s شهر<!--after>"
-msgstr[1] "%s اشهر<!--after>"
+msgstr[1] "%s شهر<!--after>"
+msgstr[2] "%s شهر<!--after>"
+msgstr[3] "%s اشهر<!--after>"
+msgstr[4] "%s شهر<!--after>"
+msgstr[5] "%s شهر<!--after>"
 
 #: ../libanki/anki/utils.py:38
 #, python-format
 msgid "%s second"
 msgid_plural "%s seconds"
 msgstr[0] "%s ثانية"
-msgstr[1] "%s ثواني"
+msgstr[1] "%s ثانية"
+msgstr[2] "%s ثانية"
+msgstr[3] "%s ثواني"
+msgstr[4] "%s ثانية"
+msgstr[5] "%s ثانية"
 
 #: ../libanki/anki/utils.py:47
 #, python-format
@@ -124,14 +167,22 @@ msgstr[1] "%s ثواني<!--after>"
 msgid "%s year"
 msgid_plural "%s years"
 msgstr[0] "%s سنة"
-msgstr[1] "%s سنوات"
+msgstr[1] "%s سنة"
+msgstr[2] "%s سنة"
+msgstr[3] "%s سنوات"
+msgstr[4] "%s سنة"
+msgstr[5] "%s سنة"
 
 #: ../libanki/anki/utils.py:42
 #, python-format
 msgid "%s year<!--after>"
 msgid_plural "%s years<!--after>"
 msgstr[0] "%s سنة<!--after>"
-msgstr[1] "%s سنوات<!--after>"
+msgstr[1] "%s سنة<!--after>"
+msgstr[2] "%s سنة<!--after>"
+msgstr[3] "%s سنوات<!--after>"
+msgstr[4] "%s سنة<!--after>"
+msgstr[5] "%s سنة<!--after>"
 
 #: ../libanki/anki/importing/csvfile.py:48
 #, python-format
