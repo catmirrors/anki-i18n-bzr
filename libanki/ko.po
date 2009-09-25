@@ -7,15 +7,15 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2009-07-08 14:06+0900\n"
-"PO-Revision-Date: 2009-07-08 05:55+0000\n"
-"Last-Translator: Damien Elmes <Unknown>\n"
+"POT-Creation-Date: 2009-07-09 23:41+0900\n"
+"PO-Revision-Date: 2009-09-22 14:48+0000\n"
+"Last-Translator: Stephen_Deutsch <Unknown>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Launchpad-Export-Date: 2009-07-09 14:16+0000\n"
+"X-Launchpad-Export-Date: 2009-09-23 11:11+0000\n"
 "X-Generator: Launchpad (build Unknown)\n"
 
 #: ../libanki/anki/sound.py:250
@@ -46,7 +46,7 @@ msgstr "%s전"
 #: ../libanki/anki/deck.py:1317
 #, python-format
 msgid "%s copy"
-msgstr ""
+msgstr "%s 복사"
 
 #: ../libanki/anki/utils.py:35
 #, python-format
@@ -58,8 +58,7 @@ msgstr[0] "%s일"
 #, python-format
 msgid "%s day<!--after>"
 msgid_plural "%s days<!--after>"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%s일<!--after>"
 
 #: ../libanki/anki/utils.py:36
 #, python-format
@@ -71,8 +70,7 @@ msgstr[0] "%s시간"
 #, python-format
 msgid "%s hour<!--after>"
 msgid_plural "%s hours<!--after>"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%s시간<!--after>"
 
 #: ../libanki/anki/utils.py:37
 #, python-format
@@ -84,8 +82,7 @@ msgstr[0] "%s분"
 #, python-format
 msgid "%s minute<!--after>"
 msgid_plural "%s minutes<!--after>"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%s분<!--after>"
 
 #: ../libanki/anki/utils.py:34
 #, python-format
@@ -97,8 +94,7 @@ msgstr[0] "%s개월"
 #, python-format
 msgid "%s month<!--after>"
 msgid_plural "%s months<!--after>"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%s개월<!--after>"
 
 #: ../libanki/anki/utils.py:38
 #, python-format
@@ -110,8 +106,7 @@ msgstr[0] "%s초"
 #, python-format
 msgid "%s second<!--after>"
 msgid_plural "%s seconds<!--after>"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%s초<!--after>"
 
 #: ../libanki/anki/utils.py:33
 #, python-format
@@ -123,8 +118,7 @@ msgstr[0] "%s년"
 #, python-format
 msgid "%s year<!--after>"
 msgid_plural "%s years<!--after>"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%s년<!--after>"
 
 #: ../libanki/anki/importing/csvfile.py:48
 #, python-format
@@ -135,18 +129,18 @@ msgstr ""
 #: ../libanki/anki/stats.py:370
 #, python-format
 msgid "(%(partOf)d of %(totalSum)d)"
-msgstr ""
+msgstr "(%(partOf)d/%(totalSum)d)"
 
 #: ../libanki/anki/stats.py:404 ../libanki/anki/stats.py:407
 #: ../libanki/anki/stats.py:417 ../libanki/anki/stats.py:420
 #, python-format
 msgid "<b>%(a)d</b> (<b>%(b)s</b>/day)"
-msgstr ""
+msgstr "<b>%(a)d</b> (<b>%(b)s</b>/하루)"
 
 #: ../libanki/anki/stats.py:401
 #, python-format
 msgid "<b>%(a)s</b>/day, <b>%(b)s</b>/mon"
-msgstr ""
+msgstr "<b>%(a)s</b>/하루, <b>%(b)s</b>/달"
 
 #: ../libanki/anki/deck.py:804
 #, python-format
@@ -157,6 +151,11 @@ msgid ""
 "%(spaceSusp)s\n"
 "</div>"
 msgstr ""
+"<div style=\"white-space: normal;\">\n"
+"<h1>축하합니다!</h1>지금까지 예정된 공부를 모두 마쳤습니다.<br><br>\n"
+"%(next)s\n"
+"%(spaceSusp)s\n"
+"</div>"
 
 #: ../libanki/anki/deck.py:731
 #, python-format
@@ -166,6 +165,10 @@ msgid ""
 "%(wait)s<br>\n"
 "%(new)s"
 msgstr ""
+"<style>b { color: #00f; }</style>\n"
+"내일 이맘때 예정된 카드:<br>\n"
+"%(wait)s<br>\n"
+"%(new)s"
 
 #: ../libanki/anki/sync.py:240
 #, python-format
@@ -179,35 +182,43 @@ msgid ""
 "<tr><td>Stats</td><td>%(ls)s</td><td>%(rs)s</td></tr>\n"
 "</table>"
 msgstr ""
+"<table>\n"
+"<tr><td><b>추가/변경&nbsp;&nbsp;&nbsp;</b></td>\n"
+"<td><b>내 컴퓨터&nbsp;&nbsp;&nbsp;</b></td><td><b>서버</b></td></tr>\n"
+"<tr><td>카드</td><td>%(lc)d</td><td>%(rc)d</td></tr>\n"
+"<tr><td>지식</td><td>%(lf)d</td><td>%(rf)d</td></tr>\n"
+"<tr><td>모델</td><td>%(lm)d</td><td>%(rm)d</td></tr>\n"
+"<tr><td>통계</td><td>%(ls)s</td><td>%(rs)s</td></tr>\n"
+"</table>"
 
 #: ../libanki/anki/stats.py:354
 msgid "Active cards:"
-msgstr ""
+msgstr "활성 카드:"
 
 #: ../libanki/anki/stats.py:265
 msgid "Added"
-msgstr "추가한 날"
+msgstr "등록"
 
 #: ../libanki/anki/exporting.py:55 ../libanki/anki/exporting.py:242
-#: ../libanki/anki/importing/__init__.py:266
+#: ../libanki/anki/importing/__init__.py:267
 msgid "Anki Deck (*.anki)"
-msgstr ""
+msgstr "앙키 묶음(*.anki)"
 
 #: ../libanki/anki/deck.py:337
 msgid "Answer Card"
-msgstr ""
+msgstr "지난 답"
 
 #: ../libanki/anki/stats.py:396
 msgid "Average Added"
-msgstr ""
+msgstr "추가한 카드 개수 평균"
 
 #: ../libanki/anki/stats.py:411
 msgid "Average New Seen"
-msgstr ""
+msgstr "처음 본 카드 개수 평균"
 
 #: ../libanki/anki/stats.py:379
 msgid "Average Reviews"
-msgstr ""
+msgstr "복습 횟수 평균"
 
 #: ../libanki/anki/stats.py:289
 msgid "Average Time"
@@ -216,7 +227,7 @@ msgstr "평균 시간"
 #: ../libanki/anki/stats.py:427
 #, python-format
 msgid "Average factor: %.1fx"
-msgstr ""
+msgstr "평균 인수: %.1fx"
 
 #: ../libanki/anki/stats.py:344
 msgid "Average interval: "
@@ -224,11 +235,11 @@ msgstr "평균 간격: "
 
 #: ../libanki/anki/stdmodels.py:31
 msgid "Basic"
-msgstr "기본"
+msgstr "Basic"
 
 #: ../libanki/anki/stats.py:424
 msgid "Card Ease"
-msgstr ""
+msgstr "카드 난이도"
 
 #: ../libanki/anki/stats.py:335
 msgid "Card Maturity"
@@ -236,11 +247,11 @@ msgstr "카드 성숙도"
 
 #: ../libanki/anki/stats.py:353
 msgid "Card State"
-msgstr ""
+msgstr "카드 상태"
 
 #: ../libanki/anki/stats.py:293
 msgid "Card Template"
-msgstr ""
+msgstr "카드 서식"
 
 #: ../libanki/anki/exporting.py:243
 msgid "Cards in tab-separated text file (*.txt)"
@@ -256,11 +267,11 @@ msgstr "변경"
 
 #: ../libanki/anki/deck.py:1380
 msgid "Changing cards..."
-msgstr ""
+msgstr "카드 바꾸는 중..."
 
 #: ../libanki/anki/deck.py:1340
 msgid "Changing fields..."
-msgstr ""
+msgstr "필드 바꾸는 중..."
 
 #: ../libanki/anki/media.py:138
 msgid "Check Media DB"
@@ -276,19 +287,19 @@ msgstr ""
 
 #: ../libanki/anki/media.py:140
 msgid "Checksum files..."
-msgstr ""
+msgstr "파일 체크섬..."
 
 #: ../libanki/anki/stats.py:360
 msgid "Correct Answers"
-msgstr ""
+msgstr "정답률"
 
 #: ../libanki/anki/importing/csvfile.py:83
 msgid "Couldn't determine format of file."
-msgstr ""
+msgstr "파일 형식을 판단할 수 없습니다."
 
-#: ../libanki/anki/importing/__init__.py:268
+#: ../libanki/anki/importing/__init__.py:269
 msgid "CueCard Deck (*.wcu)"
-msgstr ""
+msgstr "CueCard 묶음 (*.wcu)"
 
 #: ../libanki/anki/deck.py:3376
 msgid "Custom failed cards handling"
@@ -299,6 +310,8 @@ msgid ""
 "Database file is damaged.\n"
 "Please restore from automatic backup (see FAQ)."
 msgstr ""
+"데이터베이스가 손상되었습니다.\n"
+"자동으로 백업해둔 이전 파일로 복구하세요. (FAQ 참고)."
 
 #: ../libanki/anki/stats.py:319
 msgid "Deck Statistics"
@@ -311,7 +324,7 @@ msgstr "묶음 생성: <b>%s</b> 전<br>"
 
 #: ../libanki/anki/stats.py:384 ../libanki/anki/stats.py:401
 msgid "Deck life"
-msgstr ""
+msgstr "만든 날부터"
 
 #: ../libanki/anki/deck.py:2696
 msgid "Deck missing core table"
@@ -339,7 +352,7 @@ msgstr[0] "지식이 없는 %d개의 카드 삭제 완료"
 #, python-format
 msgid "Deleted %d card with no card template"
 msgid_plural "Deleted %d cards with no card template"
-msgstr[0] "템플릿이 없는 %d개의 카드 삭제 완료"
+msgstr[0] "서식이 없는 %d개의 카드 삭제 완료"
 
 #: ../libanki/anki/deck.py:2376
 #, python-format
@@ -379,11 +392,11 @@ msgstr ""
 
 #: ../libanki/anki/stats.py:275
 msgid "Due"
-msgstr ""
+msgstr "예정"
 
 #: ../libanki/anki/stats.py:277
 msgid "Ease"
-msgstr ""
+msgstr "난이도"
 
 #: ../libanki/anki/latex.py:134
 #, python-format
@@ -395,7 +408,7 @@ msgstr ""
 
 #: ../libanki/anki/exporting.py:68
 msgid "Exporting..."
-msgstr ""
+msgstr "내보내는 중..."
 
 #: ../libanki/anki/exporting.py:244
 msgid "Facts in tab-separated text file (*.txt)"
@@ -407,51 +420,51 @@ msgstr "다른 프로세스가 파일을 사용하고 있습니다."
 
 #: ../libanki/anki/importing/csvfile.py:113
 msgid "File is not encoded in UTF-8"
-msgstr ""
+msgstr "UTF-8로 인코드한 파일이 아닙니다"
 
 #: ../libanki/anki/stats.py:267
 msgid "First Review"
-msgstr ""
+msgstr "최초 복습"
 
 #: ../libanki/anki/stats.py:369
 msgid "First-seen cards:"
-msgstr ""
+msgstr "처음 본 카드:"
 
 #: ../libanki/anki/stats.py:429
 #, python-format
 msgid "Highest factor: %.1fx"
-msgstr ""
+msgstr "최고 인수: %.1fx"
 
 #: ../libanki/anki/importing/__init__.py:57
 #: ../libanki/anki/importing/anki10.py:30
 msgid "Importing..."
-msgstr ""
+msgstr "가져오는 중..."
 
 #: ../libanki/anki/stats.py:392 ../libanki/anki/stats.py:407
 #: ../libanki/anki/stats.py:420
 msgid "In last month"
-msgstr ""
+msgstr "지난 한 달간"
 
 #: ../libanki/anki/stats.py:390 ../libanki/anki/stats.py:404
 #: ../libanki/anki/stats.py:417
 msgid "In last week"
-msgstr ""
+msgstr "지난 한 주간"
 
 #: ../libanki/anki/stats.py:388
 msgid "In next month"
-msgstr ""
+msgstr "다음 한 달간"
 
 #: ../libanki/anki/stats.py:386
 msgid "In next week"
-msgstr ""
+msgstr "다음 한 주간"
 
 #: ../libanki/anki/stats.py:356
 msgid "Inactive cards:"
-msgstr ""
+msgstr "비활성 카드:"
 
 #: ../libanki/anki/stats.py:276
 msgid "Interval"
-msgstr ""
+msgstr "간격"
 
 #: ../libanki/anki/stats.py:280
 msgid "Last Due"
@@ -459,11 +472,11 @@ msgstr ""
 
 #: ../libanki/anki/stats.py:284
 msgid "Last Ease"
-msgstr ""
+msgstr "지난 난이도"
 
 #: ../libanki/anki/stats.py:283
 msgid "Last Interval"
-msgstr ""
+msgstr "지난 간격"
 
 #: ../libanki/anki/models.py:28
 msgid "Left"
@@ -472,20 +485,20 @@ msgstr "왼쪽"
 #: ../libanki/anki/stats.py:425
 #, python-format
 msgid "Lowest factor: %.1fx"
-msgstr ""
+msgstr "최저 인수: %.1fx"
 
 #: ../libanki/anki/graphs.py:151 ../libanki/anki/graphs.py:177
 #: ../libanki/anki/graphs.py:335
 msgid "Mature"
-msgstr "성숙한 카드"
+msgstr ""
 
 #: ../libanki/anki/stats.py:336
 msgid "Mature cards: <!--card count-->"
-msgstr ""
+msgstr "성숙한 카드: <!--card count-->"
 
 #: ../libanki/anki/stats.py:361
 msgid "Mature cards: <!--correct answers-->"
-msgstr ""
+msgstr "성숙한 카드: <!--correct answers-->"
 
 #: ../libanki/anki/media.py:194 ../libanki/anki/media.py:196
 #: ../libanki/anki/media.py:197
@@ -495,15 +508,15 @@ msgstr ""
 #: ../libanki/anki/importing/__init__.py:118
 #, python-format
 msgid "Missing required/unique field '%(field)s'"
-msgstr ""
+msgstr "'%(field)s' 필드는 중복되거나 비어 있으면 안됩니다."
 
-#: ../libanki/anki/importing/__init__.py:267
+#: ../libanki/anki/importing/__init__.py:268
 msgid "Mnemosyne Deck (*.mem)"
-msgstr ""
+msgstr "Mnemosyne 묶음 (*.mem)"
 
 #: ../libanki/anki/stats.py:292
 msgid "Model Tags"
-msgstr ""
+msgstr "모델 꼬리표"
 
 #: ../libanki/anki/media.py:187
 msgid "Modify fields..."
@@ -515,51 +528,51 @@ msgstr ""
 
 #: ../libanki/anki/deck.py:746
 msgid "No cards are due."
-msgstr ""
+msgstr "예정된 카드가 없습니다."
 
 #: ../libanki/anki/stats.py:317
 msgid "Please add some cards first."
-msgstr ""
+msgstr "먼저 카드를 등록하세요."
 
 #: ../libanki/anki/deck.py:2558
 msgid "Processing..."
-msgstr ""
+msgstr "처리 중..."
 
 #: ../libanki/anki/deck.py:2398
 msgid "Rebuilding QA cache..."
-msgstr ""
+msgstr "QA 캐시 재구성 중..."
 
 #: ../libanki/anki/deck.py:2414
 msgid "Rebuilding counts..."
-msgstr ""
+msgstr "횟수 재구성 중..."
 
 #: ../libanki/anki/deck.py:2392
 msgid "Rebuilding tag cache..."
-msgstr ""
+msgstr "꼬리표 캐시 재구성 중..."
 
 #: ../libanki/anki/deck.py:2412
 msgid "Rebuilding types..."
-msgstr ""
+msgstr "형식 다시 재구성 중..."
 
 #: ../libanki/anki/deck.py:3363
 msgid "Review cards from largest interval"
-msgstr ""
+msgstr "복습하는 카드는 간격이 넓은 것부터"
 
 #: ../libanki/anki/deck.py:3364
 msgid "Review cards from smallest interval"
-msgstr ""
+msgstr "복습하는 카드는 간격이 좁은 것부터"
 
 #: ../libanki/anki/deck.py:3365
 msgid "Review cards in order due"
-msgstr ""
+msgstr "복습하는 카드는 예정된 순서대로"
 
 #: ../libanki/anki/deck.py:3366
 msgid "Review cards in random order"
-msgstr ""
+msgstr "복습하는 카드는 무작위로"
 
 #: ../libanki/anki/stats.py:286
 msgid "Reviews"
-msgstr ""
+msgstr "복습 횟수"
 
 #: ../libanki/anki/models.py:29
 msgid "Right"
@@ -567,130 +580,128 @@ msgstr "오른쪽"
 
 #: ../libanki/anki/media.py:160
 msgid "Scan fields..."
-msgstr ""
+msgstr "필드 검사..."
 
 #: ../libanki/anki/deck.py:3372
 msgid "Show failed cards at end"
-msgstr ""
+msgstr "틀린 카드는 마지막에 다시 보기"
 
 #: ../libanki/anki/deck.py:3373
 msgid "Show failed cards in 10 minutes"
-msgstr ""
+msgstr "틀린 카드는 10분 뒤에 보기"
 
 #: ../libanki/anki/deck.py:3375
 msgid "Show failed cards in 3 days"
-msgstr ""
+msgstr "틀린 카드는 3일 뒤에 보기"
 
 #: ../libanki/anki/deck.py:3374
 msgid "Show failed cards in 8 hours"
-msgstr ""
+msgstr "틀린 카드는 8시간 뒤에 보기"
 
 #: ../libanki/anki/deck.py:3371
 msgid "Show failed cards soon"
-msgstr ""
+msgstr "틀린 카드는 곧 다시 보기"
 
 #: ../libanki/anki/deck.py:3357
 msgid "Show new cards after all other cards"
-msgstr ""
+msgstr "새 카드는 복습할 카드 다음에"
 
 #: ../libanki/anki/deck.py:3358
 msgid "Show new cards before reviews"
-msgstr ""
+msgstr "새 카드는 복습할 카드보다 먼저"
 
 #: ../libanki/anki/deck.py:3350
 msgid "Show new cards in order added"
-msgstr ""
+msgstr "새 카드는 추가한 순서대로"
 
 #: ../libanki/anki/deck.py:3349
 msgid "Show new cards in random order"
-msgstr "무작위로 보여주기"
+msgstr "새 카드는 무작위로"
 
 #: ../libanki/anki/deck.py:3351
 msgid "Show new cards in reverse order added"
-msgstr ""
+msgstr "새 카드는 추가한 순서의 반대로"
 
 #: ../libanki/anki/deck.py:3356
 msgid "Spread new cards out through reviews"
-msgstr ""
+msgstr "새 카드를 복습할 카드와 섞기"
+
+#: ../libanki/anki/importing/__init__.py:270
+msgid "Supermemo XML export (*.xml)"
+msgstr "Supermemo XML (*.xml)"
 
 #: ../libanki/anki/stats.py:358
 msgid "Suspended cards:"
-msgstr ""
+msgstr "보류된 카드:"
 
 #: ../libanki/anki/exporting.py:164 ../libanki/anki/exporting.py:198
 msgid "Text files (*.txt)"
 msgstr "텍스트 파일 (*.txt)"
 
-#: ../libanki/anki/importing/__init__.py:265
+#: ../libanki/anki/importing/__init__.py:266
 msgid "Text separated by tabs or semicolons (*)"
-msgstr ""
+msgstr "탭이나 세미콜론으로 구분한 텍스트 파일 (*)"
 
 #: ../libanki/anki/deck.py:2320
 msgid "The current model didn't exist"
-msgstr ""
+msgstr "현재 모델은 존재하지 않습니다"
 
 #: ../libanki/anki/importing/csvfile.py:45 ../libanki/anki/importing/wcu.py:29
 msgid "The file was not in UTF8 format."
-msgstr ""
+msgstr "파일 포맷이 UTF8가 아닙니다."
 
 #: ../libanki/anki/deck.py:743
 #, python-format
 msgid "The next review is in <b>%s</b>."
-msgstr ""
+msgstr "다음 복습 예정일은 <b>%s</b> 뒤입니다."
 
 #: ../libanki/anki/deck.py:778
 #, python-format
 msgid "There is %d delayed new card."
 msgid_plural "There are %d delayed new cards."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "연기된 새 카드는 %d개입니다."
 
 #: ../libanki/anki/deck.py:792
 #, python-format
 msgid "There is %d inactive card."
 msgid_plural "There are %d inactive cards."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "비활성 카드 %d개."
 
 #: ../libanki/anki/deck.py:799
 #, python-format
 msgid "There is %d leech."
 msgid_plural "There are %d leeches."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "거머리 %d개."
 
 #: ../libanki/anki/deck.py:785
 #, python-format
 msgid "There is %d suspended card."
 msgid_plural "There are %d suspended cards."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "보류한 카드 %d개."
 
 #: ../libanki/anki/deck.py:736
 #, python-format
 msgid "There will be <b>%d new</b> card."
 msgid_plural "There will be <b>%d new</b> cards."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "새 카드 <b>%d개</b>."
 
 #: ../libanki/anki/deck.py:739
 #, python-format
 msgid "There will be <b>%s review</b>."
 msgid_plural "There will be <b>%s reviews</b>."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "복습할 카드 <b>%s개</b>."
 
 #: ../libanki/anki/stats.py:291
 msgid "Total Time"
-msgstr ""
+msgstr "전체 시간"
 
 #: ../libanki/anki/stats.py:332
 msgid "Total number of cards:"
-msgstr ""
+msgstr "전체 카드:"
 
 #: ../libanki/anki/stats.py:333
 msgid "Total number of facts:"
-msgstr ""
+msgstr "전체 지식:"
 
 #: ../libanki/anki/deck.py:1012
 msgid "Unknown"
@@ -698,50 +709,50 @@ msgstr "알 수 없음"
 
 #: ../libanki/anki/stats.py:340
 msgid "Unseen cards:"
-msgstr ""
+msgstr "한 번도 안 본 카드:"
 
 #: ../libanki/anki/media.py:191
 msgid "Update tags..."
-msgstr ""
+msgstr "꼬리표 업데이트..."
 
 #: ../libanki/anki/deck.py:2395
 msgid "Updating priorities..."
-msgstr ""
+msgstr "우선 순위 업데이트 중..."
 
 #: ../libanki/anki/deck.py:2912
 msgid "Upgrading Deck..."
-msgstr ""
+msgstr "묶음 업그레이드 중..."
 
 #: ../libanki/anki/graphs.py:150 ../libanki/anki/graphs.py:176
 #: ../libanki/anki/graphs.py:334
 msgid "Young"
-msgstr "어린 카드"
+msgstr ""
 
 #: ../libanki/anki/stats.py:338
 msgid "Young cards: <!--card count-->"
-msgstr ""
+msgstr "어린 카드: <!--card count-->"
 
 #: ../libanki/anki/stats.py:365
 msgid "Young cards: <!--correct answers-->"
-msgstr ""
+msgstr "어린 카드: <!--correct answers-->"
 
 #: ../libanki/anki/models.py:155
 msgid "[invalid question/answer format]"
-msgstr ""
+msgstr "[잘못된 질문/답 형식]"
 
 #: ../libanki/anki/sync.py:231 ../libanki/anki/sync.py:235
 msgid "all"
-msgstr ""
+msgstr "모두"
 
 #: ../libanki/anki/stats.py:385 ../libanki/anki/stats.py:387
 #: ../libanki/anki/stats.py:389 ../libanki/anki/stats.py:391
 #: ../libanki/anki/stats.py:393
 msgid "cards/day"
-msgstr ""
+msgstr "/하루"
 
 #: ../libanki/anki/stats.py:344
 msgid "days"
-msgstr ""
+msgstr "일"
 
 #: ../libanki/anki/stats.py:274
 #, python-format
@@ -751,81 +762,6 @@ msgstr "%s 안에"
 #: ../libanki/anki/deck.py:763
 msgid "unknown"
 msgstr "알 수 없음"
-
-#~ msgid "%0.1f seconds"
-#~ msgstr "%0.1f초"
-
-#~ msgid "<li>%d total unique kanji.</li>"
-#~ msgstr "<li>전체 한자 %d자</li>"
-
-#~ msgid "Back to front"
-#~ msgstr "뒷면에서 앞면으로"
-
-#~ msgid "Front to back"
-#~ msgstr "앞면에서 뒷면으로"
-
-#~ msgid "a short time"
-#~ msgstr "짧은 시간"
-
-#~ msgid "<b>Averages</b><br>"
-#~ msgstr "<b>평균</b><br>"
-
-#~ msgid "Anki deck (*.anki)"
-#~ msgstr "앙키 묶음 (*.anki)"
-
-#~ msgid "Anki decks (*.anki)"
-#~ msgstr "앙키 묶음 (*.anki)"
-
-#~ msgid "Cantonese"
-#~ msgstr "광동어"
-
-#~ msgid ""
-#~ "First-seen cards: <b>%(gNewYes%)0.1f%%</b> (<b>%(gNewYes)d</b> of "
-#~ "<b>%(gNewTotal)d</b>)<br><br>"
-#~ msgstr ""
-#~ "처음 본 카드: <b>%(gNewYes%)0.1f%%</b> (<b>%(gNewYes)d</b>개 중에 "
-#~ "<b>%(gNewTotal)d</b>개)<br><br>"
-
-#~ msgid "Japanese"
-#~ msgstr "일본어"
-
-#~ msgid "Mandarin"
-#~ msgstr "북경어"
-
-#~ msgid ""
-#~ "Mature cards: <b>%(gMatureYes%)0.1f%%</b> (<b>%(gMatureYes)d</b> of "
-#~ "<b>%(gMatureTotal)d</b>)<br>"
-#~ msgstr ""
-#~ "성숙한 카드: <b>%(gMatureYes%)0.1f%%</b> (<b>%(gMatureTotal)d</b>개 중에 "
-#~ "<b>%(gMatureYes)d</b>개)<br>"
-
-#~ msgid "Mature cards: <b>%(old)d</b> (<b>%(oldP)0.2f%%</b>)<br>"
-#~ msgstr "성숙한 카드: <b>%(old)d</b> (<b>%(oldP)0.2f%%</b>)<br>"
-
-#~ msgid "Unseen cards: <b>%(new)d</b> (<b>%(newP)0.2f%%</b>)<br><br>"
-#~ msgstr "시작하지 않은 카드: <b>%(new)d</b> (<b>%(newP)0.2f%%</b>)<br><br>"
-
-#~ msgid ""
-#~ "Young cards: <b>%(gYoungYes%)0.1f%%</b> (<b>%(gYoungYes)d</b> of "
-#~ "<b>%(gYoungTotal)d</b>)<br>"
-#~ msgstr ""
-#~ "어린 카드: <b>%(gYoungYes%)0.1f%%</b> (<b>%(gYoungTotal)d</b>개 중에 "
-#~ "<b>%(gYoungYes)d</b>개)<br>"
-
-#~ msgid "Young cards: <b>%(young)d</b> (<b>%(youngP)0.2f%%</b>)<br>"
-#~ msgstr "어린 카드: <b>%(young)d</b> (<b>%(youngP)0.2f%%</b>)<br>"
-
-#~ msgid "%(gradename)s: %(count)s of %(total)s (%(percent)0.1f%%)."
-#~ msgstr "%(gradename)s: %(total)s자 중에 %(count)s자 (%(percent)0.1f%%)."
-
-#~ msgid "<h1>Kanji statistics</h1>The %d seen cards in this deck contain:"
-#~ msgstr "<h1>일본 한자 통계</h1>현재 묶음에서 지금까지 본 %d개의 카드 중:"
-
-#~ msgid "Jouyou levels:"
-#~ msgstr "상용한자 수준"
-
-#~ msgid "%(count)s %(gradename)s kanji."
-#~ msgstr "%(count)s %(gradename)s kanji."
 
 #~ msgid ""
 #~ "\n"
@@ -880,8 +816,26 @@ msgstr "알 수 없음"
 #~ "자동 생성된 독음은 틀릴 수 있습니다.\n"
 #~ "카드를 추가하기 전에 다시 확인해 주세요."
 
+#~ msgid "%(count)s %(gradename)s kanji."
+#~ msgstr "%(count)s %(gradename)s kanji."
+
+#~ msgid "%(gradename)s: %(count)s of %(total)s (%(percent)0.1f%%)."
+#~ msgstr "%(gradename)s: %(total)s자 중에 %(count)s자 (%(percent)0.1f%%)."
+
+#~ msgid "%0.1f seconds"
+#~ msgstr "%0.1f초"
+
+#~ msgid "<b>Averages</b><br>"
+#~ msgstr "<b>평균</b><br>"
+
 #~ msgid "<b>Card counts</b><br>"
 #~ msgstr "<b>카드 개수</b><br>"
+
+#~ msgid "<h1>Kanji statistics</h1>The %d seen cards in this deck contain:"
+#~ msgstr "<h1>일본 한자 통계</h1>현재 묶음에서 지금까지 본 %d개의 카드 중:"
+
+#~ msgid "<li>%d total unique kanji.</li>"
+#~ msgstr "<li>전체 한자 %d자</li>"
 
 #~ msgid ""
 #~ "A basic flashcard with a front and a back.\n"
@@ -921,11 +875,26 @@ msgstr "알 수 없음"
 #~ msgid "Actively test your recall by producing the target expression"
 #~ msgstr "해당 표현을 만들어 보면서 능동적으로 기억 해보세요"
 
+#~ msgid "Anki deck (*.anki)"
+#~ msgstr "앙키 묶음 (*.anki)"
+
+#~ msgid "Anki decks (*.anki)"
+#~ msgstr "앙키 묶음 (*.anki)"
+
 #~ msgid "Automatically generated by default."
 #~ msgstr "자동으로 생성됨"
 
+#~ msgid "Back to front"
+#~ msgstr "뒷면에서 앞면으로"
+
 #~ msgid "Can't read/write deck"
 #~ msgstr "묶음을 읽고 쓸 수 없음"
+
+#~ msgid "Can't read/write directory"
+#~ msgstr "디렉토리를 읽고 쓸 수 없음"
+
+#~ msgid "Cantonese"
+#~ msgstr "광동어"
 
 #~ msgid "Correct count"
 #~ msgstr "맞춘 횟수"
@@ -942,6 +911,13 @@ msgstr "알 수 없음"
 #~ msgid "First time"
 #~ msgstr "처음"
 
+#~ msgid ""
+#~ "First-seen cards: <b>%(gNewYes%)0.1f%%</b> (<b>%(gNewYes)d</b> of "
+#~ "<b>%(gNewTotal)d</b>)<br><br>"
+#~ msgstr ""
+#~ "처음 본 카드: <b>%(gNewYes%)0.1f%%</b> (<b>%(gNewYes)d</b>개 중에 "
+#~ "<b>%(gNewTotal)d</b>개)<br><br>"
+
 #~ msgid "From the English expression to the meaning."
 #~ msgstr "영어 표현에서 뜻으로"
 
@@ -950,6 +926,31 @@ msgstr "알 수 없음"
 
 #~ msgid "From the meaning to the English expression."
 #~ msgstr "뜻에서 영어 표현으로"
+
+#~ msgid "Front to back"
+#~ msgstr "앞면에서 뒷면으로"
+
+#~ msgid "Heisig"
+#~ msgstr "Heisig"
+
+#~ msgid "Japanese"
+#~ msgstr "일본어"
+
+#~ msgid "Jouyou levels:"
+#~ msgstr "상용한자 수준"
+
+#~ msgid "Mandarin"
+#~ msgstr "북경어"
+
+#~ msgid ""
+#~ "Mature cards: <b>%(gMatureYes%)0.1f%%</b> (<b>%(gMatureYes)d</b> of "
+#~ "<b>%(gMatureTotal)d</b>)<br>"
+#~ msgstr ""
+#~ "성숙한 카드: <b>%(gMatureYes%)0.1f%%</b> (<b>%(gMatureTotal)d</b>개 중에 "
+#~ "<b>%(gMatureYes)d</b>개)<br>"
+
+#~ msgid "Mature cards: <b>%(old)d</b> (<b>%(oldP)0.2f%%</b>)<br>"
+#~ msgstr "성숙한 카드: <b>%(old)d</b> (<b>%(oldP)0.2f%%</b>)<br>"
 
 #~ msgid "Next due"
 #~ msgstr "복습 예정"
@@ -966,14 +967,24 @@ msgstr "알 수 없음"
 #~ msgid "The answer."
 #~ msgstr "답."
 
+#~ msgid "Unseen cards: <b>%(new)d</b> (<b>%(newP)0.2f%%</b>)<br><br>"
+#~ msgstr "시작하지 않은 카드: <b>%(new)d</b> (<b>%(newP)0.2f%%</b>)<br><br>"
+
+#~ msgid ""
+#~ "Young cards: <b>%(gYoungYes%)0.1f%%</b> (<b>%(gYoungYes)d</b> of "
+#~ "<b>%(gYoungTotal)d</b>)<br>"
+#~ msgstr ""
+#~ "어린 카드: <b>%(gYoungYes%)0.1f%%</b> (<b>%(gYoungTotal)d</b>개 중에 "
+#~ "<b>%(gYoungYes)d</b>개)<br>"
+
+#~ msgid "Young cards: <b>%(young)d</b> (<b>%(youngP)0.2f%%</b>)<br>"
+#~ msgstr "어린 카드: <b>%(young)d</b> (<b>%(youngP)0.2f%%</b>)<br>"
+
 #~ msgid "[empty]"
 #~ msgstr "[자료 없음]"
 
 #~ msgid "[invalid format; see model properties]"
 #~ msgstr "[잘못된 형식: 모델 속성 참조]"
 
-#~ msgid "Can't read/write directory"
-#~ msgstr "디렉토리를 읽고 쓸 수 없음"
-
-#~ msgid "Heisig"
-#~ msgstr "Heisig"
+#~ msgid "a short time"
+#~ msgstr "짧은 시간"

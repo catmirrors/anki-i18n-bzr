@@ -7,16 +7,16 @@ msgid ""
 msgstr ""
 "Project-Id-Version: libanki_pl_PL\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2009-07-08 14:06+0900\n"
-"PO-Revision-Date: 2009-07-04 10:01+0000\n"
-"Last-Translator: Damien Elmes <Unknown>\n"
+"POT-Creation-Date: 2009-07-09 23:41+0900\n"
+"PO-Revision-Date: 2009-08-17 05:13+0000\n"
+"Last-Translator: Piotr Kubowicz <derbeth@interia.pl>\n"
 "Language-Team: polski <pl@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=n==1 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 "
 "|| n%100>=20) ? 1 : 2;\n"
-"X-Launchpad-Export-Date: 2009-07-09 14:16+0000\n"
+"X-Launchpad-Export-Date: 2009-09-23 11:11+0000\n"
 "X-Generator: Launchpad (build Unknown)\n"
 
 #: ../libanki/anki/sound.py:250
@@ -158,13 +158,13 @@ msgstr[2] "%s lat"
 #: ../libanki/anki/importing/csvfile.py:48
 #, python-format
 msgid "'%(row)s' had %(num1)d fields, expected %(num2)d"
-msgstr ""
+msgstr "'%(row)s' ma %(num1)d pól, oczekiwano %(num2)d"
 
 #: ../libanki/anki/stats.py:362 ../libanki/anki/stats.py:366
 #: ../libanki/anki/stats.py:370
 #, python-format
 msgid "(%(partOf)d of %(totalSum)d)"
-msgstr ""
+msgstr "(%(partOf)d z %(totalSum)d)"
 
 #: ../libanki/anki/stats.py:404 ../libanki/anki/stats.py:407
 #: ../libanki/anki/stats.py:417 ../libanki/anki/stats.py:420
@@ -217,17 +217,25 @@ msgid ""
 "<tr><td>Stats</td><td>%(ls)s</td><td>%(rs)s</td></tr>\n"
 "</table>"
 msgstr ""
+"<table>\n"
+"<tr><td><b>Dodano/zmieniono&nbsp;&nbsp;&nbsp;</b></td>\n"
+"<td><b>Tutaj&nbsp;&nbsp;&nbsp;</b></td><td><b>Na serwerze</b></td></tr>\n"
+"<tr><td>Karty</td><td>%(lc)d</td><td>%(rc)d</td></tr>\n"
+"<tr><td>Fakty</td><td>%(lf)d</td><td>%(rf)d</td></tr>\n"
+"<tr><td>Modele</td><td>%(lm)d</td><td>%(rm)d</td></tr>\n"
+"<tr><td>Statystyki</td><td>%(ls)s</td><td>%(rs)s</td></tr>\n"
+"</table>"
 
 #: ../libanki/anki/stats.py:354
 msgid "Active cards:"
-msgstr ""
+msgstr "Aktywne karty:"
 
 #: ../libanki/anki/stats.py:265
 msgid "Added"
 msgstr "Dodana"
 
 #: ../libanki/anki/exporting.py:55 ../libanki/anki/exporting.py:242
-#: ../libanki/anki/importing/__init__.py:266
+#: ../libanki/anki/importing/__init__.py:267
 msgid "Anki Deck (*.anki)"
 msgstr "Talia Anki (*.anki)"
 
@@ -237,15 +245,15 @@ msgstr "Odpowiedź w karcie"
 
 #: ../libanki/anki/stats.py:396
 msgid "Average Added"
-msgstr ""
+msgstr "Średnio dodanych"
 
 #: ../libanki/anki/stats.py:411
 msgid "Average New Seen"
-msgstr ""
+msgstr "Średnio nowo widzianych"
 
 #: ../libanki/anki/stats.py:379
 msgid "Average Reviews"
-msgstr ""
+msgstr "Średnio powtórek"
 
 #: ../libanki/anki/stats.py:289
 msgid "Average Time"
@@ -254,11 +262,11 @@ msgstr "Średni czas"
 #: ../libanki/anki/stats.py:427
 #, python-format
 msgid "Average factor: %.1fx"
-msgstr ""
+msgstr "Średni współczynnik: %.1fx"
 
 #: ../libanki/anki/stats.py:344
 msgid "Average interval: "
-msgstr ""
+msgstr "Średnia przerwa: "
 
 #: ../libanki/anki/stdmodels.py:31
 msgid "Basic"
@@ -266,15 +274,15 @@ msgstr "Podstawowy"
 
 #: ../libanki/anki/stats.py:424
 msgid "Card Ease"
-msgstr ""
+msgstr "Łatwość karty"
 
 #: ../libanki/anki/stats.py:335
 msgid "Card Maturity"
-msgstr ""
+msgstr "Wiek karty"
 
 #: ../libanki/anki/stats.py:353
 msgid "Card State"
-msgstr ""
+msgstr "Stan karty"
 
 #: ../libanki/anki/stats.py:293
 msgid "Card Template"
@@ -318,13 +326,13 @@ msgstr "Suma kontrolna plików..."
 
 #: ../libanki/anki/stats.py:360
 msgid "Correct Answers"
-msgstr ""
+msgstr "Poprawne odpowiedzi"
 
 #: ../libanki/anki/importing/csvfile.py:83
 msgid "Couldn't determine format of file."
-msgstr ""
+msgstr "Nie udało się określić formatu pliku."
 
-#: ../libanki/anki/importing/__init__.py:268
+#: ../libanki/anki/importing/__init__.py:269
 msgid "CueCard Deck (*.wcu)"
 msgstr "Talia CueCard (*.wcu)"
 
@@ -351,11 +359,11 @@ msgstr "Talia stworzona: <b>%s</b> temu<br>"
 
 #: ../libanki/anki/stats.py:384 ../libanki/anki/stats.py:401
 msgid "Deck life"
-msgstr ""
+msgstr "Życie talii"
 
 #: ../libanki/anki/deck.py:2696
 msgid "Deck missing core table"
-msgstr ""
+msgstr "W talii brakuje podstawowej tabeli."
 
 #: ../libanki/anki/deck.py:2314
 msgid "Deck was missing a model"
@@ -413,8 +421,9 @@ msgstr[2] "Usunięto %d faktów bez karty"
 #, python-format
 msgid "Deleted %d field with missing field model"
 msgid_plural "Deleted %d fields with missing field model"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Usunięto %d pole z brakującym modelem pola"
+msgstr[1] "Usunięto %d pola z brakującym modelem pola"
+msgstr[2] "Usunięto %d pól z brakującym modelem pola"
 
 #: ../libanki/anki/deck.py:2380
 msgid "Deleted: "
@@ -423,7 +432,7 @@ msgstr "Usunięto: "
 #: ../libanki/anki/media.py:253
 #, python-format
 msgid "Downloading %(a)d of %(b)d..."
-msgstr ""
+msgstr "Pobieranie %(a)d z %(b)d..."
 
 #: ../libanki/anki/stats.py:275
 msgid "Due"
@@ -458,7 +467,7 @@ msgstr "Plik jest używany przez inny proces"
 
 #: ../libanki/anki/importing/csvfile.py:113
 msgid "File is not encoded in UTF-8"
-msgstr ""
+msgstr "Plik nie jest w kodowaniu UTF-8"
 
 #: ../libanki/anki/stats.py:267
 msgid "First Review"
@@ -471,7 +480,7 @@ msgstr "Karty widziane po raz pierwszy:"
 #: ../libanki/anki/stats.py:429
 #, python-format
 msgid "Highest factor: %.1fx"
-msgstr ""
+msgstr "Najwyższy współczynnik: %.1fx"
 
 #: ../libanki/anki/importing/__init__.py:57
 #: ../libanki/anki/importing/anki10.py:30
@@ -481,24 +490,24 @@ msgstr "Importowanie..."
 #: ../libanki/anki/stats.py:392 ../libanki/anki/stats.py:407
 #: ../libanki/anki/stats.py:420
 msgid "In last month"
-msgstr ""
+msgstr "W ostatnim miesiącu"
 
 #: ../libanki/anki/stats.py:390 ../libanki/anki/stats.py:404
 #: ../libanki/anki/stats.py:417
 msgid "In last week"
-msgstr ""
+msgstr "W ub. tygodniu"
 
 #: ../libanki/anki/stats.py:388
 msgid "In next month"
-msgstr ""
+msgstr "W nast. mies."
 
 #: ../libanki/anki/stats.py:386
 msgid "In next week"
-msgstr ""
+msgstr "W nast. tygodniu"
 
 #: ../libanki/anki/stats.py:356
 msgid "Inactive cards:"
-msgstr ""
+msgstr "Nieaktywne karty:"
 
 #: ../libanki/anki/stats.py:276
 msgid "Interval"
@@ -523,7 +532,7 @@ msgstr "Po lewej"
 #: ../libanki/anki/stats.py:425
 #, python-format
 msgid "Lowest factor: %.1fx"
-msgstr ""
+msgstr "Najniższy współczynnik: %.1fx"
 
 #: ../libanki/anki/graphs.py:151 ../libanki/anki/graphs.py:177
 #: ../libanki/anki/graphs.py:335
@@ -548,7 +557,7 @@ msgstr "BrakujePliku"
 msgid "Missing required/unique field '%(field)s'"
 msgstr "Brakuje wymaganego/unikalnego pola '%(field)s'"
 
-#: ../libanki/anki/importing/__init__.py:267
+#: ../libanki/anki/importing/__init__.py:268
 msgid "Mnemosyne Deck (*.mem)"
 msgstr "Talia Mnemosyne (*.mem)"
 
@@ -664,15 +673,19 @@ msgstr "Pokaż nowe karty w odwóconej kolejności dodania"
 msgid "Spread new cards out through reviews"
 msgstr "Rozprosz nowe karty między powtórkami"
 
+#: ../libanki/anki/importing/__init__.py:270
+msgid "Supermemo XML export (*.xml)"
+msgstr "Eksport XML Supermemo (*.xml)"
+
 #: ../libanki/anki/stats.py:358
 msgid "Suspended cards:"
-msgstr ""
+msgstr "Zawieszone karty:"
 
 #: ../libanki/anki/exporting.py:164 ../libanki/anki/exporting.py:198
 msgid "Text files (*.txt)"
 msgstr "Pliki tekstowe (*.txt)"
 
-#: ../libanki/anki/importing/__init__.py:265
+#: ../libanki/anki/importing/__init__.py:266
 msgid "Text separated by tabs or semicolons (*)"
 msgstr "Tekst rozdzielony tabulatorami lub średnikami (*)"
 
@@ -693,29 +706,33 @@ msgstr "Następna powtórka za <b>%s</b>."
 #, python-format
 msgid "There is %d delayed new card."
 msgid_plural "There are %d delayed new cards."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Jest %d odroczona nowa karta."
+msgstr[1] "Są %d odroczone nowe karty."
+msgstr[2] "Jest %d odroczonych nowych kart."
 
 #: ../libanki/anki/deck.py:792
 #, python-format
 msgid "There is %d inactive card."
 msgid_plural "There are %d inactive cards."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Jest %d nieaktywna karta."
+msgstr[1] "Są %d nieaktywne karty."
+msgstr[2] "Jest %d nieaktywnych kart."
 
 #: ../libanki/anki/deck.py:799
 #, python-format
 msgid "There is %d leech."
 msgid_plural "There are %d leeches."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Jest %d pijawka."
+msgstr[1] "Są %d pijawki."
+msgstr[2] "Jest %d pijawek."
 
 #: ../libanki/anki/deck.py:785
 #, python-format
 msgid "There is %d suspended card."
 msgid_plural "There are %d suspended cards."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Jest %d zawieszona karta."
+msgstr[1] "Są %d zawieszone karty."
+msgstr[2] "Jest %d zawieszonych kart."
 
 #: ../libanki/anki/deck.py:736
 #, python-format
@@ -848,29 +865,14 @@ msgstr "nieznane"
 #~ msgid "Reps next week"
 #~ msgstr "Powt. w nast. tyg."
 
-#~ msgid "<li>%d total unique kanji.</li>"
-#~ msgstr "<li>razem %d unikalnych kanji.</li>"
-
-#~ msgid "Cantonese"
-#~ msgstr "Kantoński"
-
-#~ msgid "Japanese"
-#~ msgstr "Japoński"
-
-#~ msgid "Mandarin"
-#~ msgstr "Mandaryński"
+#~ msgid "%(count)s %(gradename)s kanji."
+#~ msgstr "%(count)s %(gradename)s kanji."
 
 #~ msgid "%(gradename)s: %(count)s of %(total)s (%(percent)0.1f%%)."
 #~ msgstr "%(gradename)s: %(count)s z %(total)s (%(percent)0.1f%%)."
 
 #~ msgid "<h1>Kanji statistics</h1>The %d seen cards in this deck contain:"
 #~ msgstr "<h1>Statystyki kanji</h1>%d przejrzanych kart w tej talii zawiera:"
-
-#~ msgid "Jouyou levels:"
-#~ msgstr "Poziomy Jouyou:"
-
-#~ msgid "%(count)s %(gradename)s kanji."
-#~ msgstr "%(count)s %(gradename)s kanji."
 
 #~ msgid "<h1>Missing</h1>"
 #~ msgstr "<h1>Brakujące</h1>"
@@ -881,6 +883,12 @@ msgstr "nieznane"
 #~ msgid "<h1>Seen</h1>"
 #~ msgstr "<h1>Widziane</h1>"
 
+#~ msgid "<li>%d total unique kanji.</li>"
+#~ msgstr "<li>razem %d unikalnych kanji.</li>"
+
+#~ msgid "Cantonese"
+#~ msgstr "Kantoński"
+
 #~ msgid ""
 #~ "Couldn't find pattern. The file should be a series of lines separated by "
 #~ "tabs or semicolons."
@@ -888,8 +896,17 @@ msgstr "nieznane"
 #~ "Nie udało się znaleźć wzorca. Plik powinien być ciągiem linii podzielonych "
 #~ "tabulatorami lub średnikami."
 
+#~ msgid "Japanese"
+#~ msgstr "Japoński"
+
+#~ msgid "Jouyou levels:"
+#~ msgstr "Poziomy Jouyou:"
+
 #~ msgid "Line %(line)d doesn't match pattern '%(pat)s'"
 #~ msgstr "Linia %(line)d nie pasuje do wzorca '%(pat)s'"
+
+#~ msgid "Mandarin"
+#~ msgstr "Mandaryński"
 
 #~ msgid "The file had no non-empty lines."
 #~ msgstr "Plik nie miał niepustych linii."

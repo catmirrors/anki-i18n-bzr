@@ -8,15 +8,15 @@ msgid ""
 msgstr ""
 "Project-Id-Version: libanki_fi_FI\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2009-07-08 14:06+0900\n"
-"PO-Revision-Date: 2009-07-04 10:23+0000\n"
+"POT-Creation-Date: 2009-07-09 23:41+0900\n"
+"PO-Revision-Date: 2009-08-17 05:12+0000\n"
 "Last-Translator: Damien Elmes <Unknown>\n"
 "Language-Team: Finnish <>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Launchpad-Export-Date: 2009-07-09 14:16+0000\n"
+"X-Launchpad-Export-Date: 2009-09-23 11:11+0000\n"
 "X-Generator: Launchpad (build Unknown)\n"
 
 #: ../libanki/anki/sound.py:250
@@ -46,6 +46,10 @@ msgid ""
 "disable\n"
 "all but one card template."
 msgstr ""
+"\n"
+"Tällä hetkellä tuonnissa voi olla kerrallaan vain yksi aktiivinen "
+"korttimalli.\n"
+"Poista aktivointi muista korttimalleista."
 
 #: ../libanki/anki/stats.py:272 ../libanki/anki/stats.py:279
 #: ../libanki/anki/stats.py:302
@@ -69,8 +73,8 @@ msgstr[1] "%s päivää"
 #, python-format
 msgid "%s day<!--after>"
 msgid_plural "%s days<!--after>"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%s vrk <!--myöhemmin>"
+msgstr[1] "%s vrk <!--myöhemmin>"
 
 #: ../libanki/anki/utils.py:36
 #, python-format
@@ -83,8 +87,8 @@ msgstr[1] "%s tuntia"
 #, python-format
 msgid "%s hour<!--after>"
 msgid_plural "%s hours<!--after>"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%s tunti <!--myöhemmin>"
+msgstr[1] "%s tuntia <!--myöhemmin>"
 
 #: ../libanki/anki/utils.py:37
 #, python-format
@@ -97,8 +101,8 @@ msgstr[1] "%s minuuttia"
 #, python-format
 msgid "%s minute<!--after>"
 msgid_plural "%s minutes<!--after>"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%s minuutti <!--myöhemmin>"
+msgstr[1] "%s minuuttia <!--myöhemmin>"
 
 #: ../libanki/anki/utils.py:34
 #, python-format
@@ -111,8 +115,8 @@ msgstr[1] "%s kuukautta"
 #, python-format
 msgid "%s month<!--after>"
 msgid_plural "%s months<!--after>"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%s kuukausi <!--myöhemmin>"
+msgstr[1] "%s kuukautta <!--myöhemmin>"
 
 #: ../libanki/anki/utils.py:38
 #, python-format
@@ -125,8 +129,8 @@ msgstr[1] "%s sekuntia"
 #, python-format
 msgid "%s second<!--after>"
 msgid_plural "%s seconds<!--after>"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%s sekunti <!--myöhemmin>"
+msgstr[1] "%s sekuntia <!--myöhemmin>"
 
 #: ../libanki/anki/utils.py:33
 #, python-format
@@ -139,30 +143,30 @@ msgstr[1] "%s vuotta"
 #, python-format
 msgid "%s year<!--after>"
 msgid_plural "%s years<!--after>"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%s vuosi <!--myöhemmin>"
+msgstr[1] "%s vuotta <!--myöhemmin>"
 
 #: ../libanki/anki/importing/csvfile.py:48
 #, python-format
 msgid "'%(row)s' had %(num1)d fields, expected %(num2)d"
-msgstr ""
+msgstr "'%(row)s':ssa oli %(num1)d kenttää, pitäisi olla %(num2)d"
 
 #: ../libanki/anki/stats.py:362 ../libanki/anki/stats.py:366
 #: ../libanki/anki/stats.py:370
 #, python-format
 msgid "(%(partOf)d of %(totalSum)d)"
-msgstr ""
+msgstr "(%(partOf)d / %(totalSum)d)"
 
 #: ../libanki/anki/stats.py:404 ../libanki/anki/stats.py:407
 #: ../libanki/anki/stats.py:417 ../libanki/anki/stats.py:420
 #, python-format
 msgid "<b>%(a)d</b> (<b>%(b)s</b>/day)"
-msgstr ""
+msgstr "<b>%(a)d</b> (<b>%(b)s</b> päivässä)"
 
 #: ../libanki/anki/stats.py:401
 #, python-format
 msgid "<b>%(a)s</b>/day, <b>%(b)s</b>/mon"
-msgstr ""
+msgstr "<b>%(a)s</b> päivässä, <b>%(b)s</b> kuukaudessa"
 
 #: ../libanki/anki/deck.py:804
 #, python-format
@@ -187,6 +191,10 @@ msgid ""
 "%(wait)s<br>\n"
 "%(new)s"
 msgstr ""
+"<style>b { color: #00f; }</style>\n"
+"Huomenna tähän aikaan:<br>\n"
+"%(wait)s<br>\n"
+"%(new)s"
 
 #: ../libanki/anki/sync.py:240
 #, python-format
@@ -200,19 +208,27 @@ msgid ""
 "<tr><td>Stats</td><td>%(ls)s</td><td>%(rs)s</td></tr>\n"
 "</table>"
 msgstr ""
+"<table>\n"
+"<tr><td><b>Muutettu/lisätty&nbsp;&nbsp;&nbsp;</b></td>\n"
+"<td><b>Koneella&nbsp;&nbsp;&nbsp;</b></td><td><b>Palvelimella</b></td></tr>\n"
+"<tr><td>Kortteja</td><td>%(lc)d</td><td>%(rc)d</td></tr>\n"
+"<tr><td>Faktoja</td><td>%(lf)d</td><td>%(rf)d</td></tr>\n"
+"<tr><td>Malleja</td><td>%(lm)d</td><td>%(rm)d</td></tr>\n"
+"<tr><td>Tilastoja</td><td>%(ls)s</td><td>%(rs)s</td></tr>\n"
+"</table>"
 
 #: ../libanki/anki/stats.py:354
 msgid "Active cards:"
-msgstr ""
+msgstr "Aktiivisia kortteja:"
 
 #: ../libanki/anki/stats.py:265
 msgid "Added"
 msgstr "Lisätty"
 
 #: ../libanki/anki/exporting.py:55 ../libanki/anki/exporting.py:242
-#: ../libanki/anki/importing/__init__.py:266
+#: ../libanki/anki/importing/__init__.py:267
 msgid "Anki Deck (*.anki)"
-msgstr ""
+msgstr "Anki-pakka (*.anki)"
 
 #: ../libanki/anki/deck.py:337
 msgid "Answer Card"
@@ -220,15 +236,15 @@ msgstr "korttiin vastaaminen"
 
 #: ../libanki/anki/stats.py:396
 msgid "Average Added"
-msgstr ""
+msgstr "Keskimäärin lisätty"
 
 #: ../libanki/anki/stats.py:411
 msgid "Average New Seen"
-msgstr ""
+msgstr "Keskimäärin uusia nähty"
 
 #: ../libanki/anki/stats.py:379
 msgid "Average Reviews"
-msgstr ""
+msgstr "Keskimäärin katsottu"
 
 #: ../libanki/anki/stats.py:289
 msgid "Average Time"
@@ -237,11 +253,11 @@ msgstr "Vastausnopeus"
 #: ../libanki/anki/stats.py:427
 #, python-format
 msgid "Average factor: %.1fx"
-msgstr ""
+msgstr "Keskimääräinen kerroin: %.1fx"
 
 #: ../libanki/anki/stats.py:344
 msgid "Average interval: "
-msgstr ""
+msgstr "Keskimääräinen väli: "
 
 #: ../libanki/anki/stdmodels.py:31
 msgid "Basic"
@@ -249,15 +265,15 @@ msgstr "Perusmalli"
 
 #: ../libanki/anki/stats.py:424
 msgid "Card Ease"
-msgstr ""
+msgstr "Korttien helppous"
 
 #: ../libanki/anki/stats.py:335
 msgid "Card Maturity"
-msgstr ""
+msgstr "Korttien ikä"
 
 #: ../libanki/anki/stats.py:353
 msgid "Card State"
-msgstr ""
+msgstr "Korttien tila"
 
 #: ../libanki/anki/stats.py:293
 msgid "Card Template"
@@ -301,15 +317,15 @@ msgstr "Lasketaan tiedostojen tarkistuslukemia..."
 
 #: ../libanki/anki/stats.py:360
 msgid "Correct Answers"
-msgstr ""
+msgstr "Oikein"
 
 #: ../libanki/anki/importing/csvfile.py:83
 msgid "Couldn't determine format of file."
-msgstr ""
+msgstr "Tiedostomuodon päätteleminen ei onnistunut."
 
-#: ../libanki/anki/importing/__init__.py:268
+#: ../libanki/anki/importing/__init__.py:269
 msgid "CueCard Deck (*.wcu)"
-msgstr ""
+msgstr "CueCard-pakka (*.wcu)"
 
 #: ../libanki/anki/deck.py:3376
 msgid "Custom failed cards handling"
@@ -320,6 +336,8 @@ msgid ""
 "Database file is damaged.\n"
 "Please restore from automatic backup (see FAQ)."
 msgstr ""
+"Tietokantatiedosto on vahingoittunut.\n"
+"Palauta varmuuskopio (katso FAQ:sta ohjeita)."
 
 #: ../libanki/anki/stats.py:319
 msgid "Deck Statistics"
@@ -332,11 +350,11 @@ msgstr "Luotu: <b>%s</b> sitten<br>"
 
 #: ../libanki/anki/stats.py:384 ../libanki/anki/stats.py:401
 msgid "Deck life"
-msgstr ""
+msgstr "Ikä"
 
 #: ../libanki/anki/deck.py:2696
 msgid "Deck missing core table"
-msgstr ""
+msgstr "Pakasta puuttuu perustietoa"
 
 #: ../libanki/anki/deck.py:2314
 msgid "Deck was missing a model"
@@ -354,52 +372,52 @@ msgstr "Poistetaan käyttämättömiä tiedostoja..."
 #, python-format
 msgid "Deleted %d card with missing fact"
 msgid_plural "Deleted %d cards with missing fact"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d kortti poistettu, taustafakta puuttui"
+msgstr[1] "%d korttia poistettu, taustafakta puuttui"
 
 #: ../libanki/anki/deck.py:2361
 #, python-format
 msgid "Deleted %d card with no card template"
 msgid_plural "Deleted %d cards with no card template"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d kortti poistettu, korttimalli puuttui"
+msgstr[1] "%d korttia poistettu, korttimalli puuttui"
 
 #: ../libanki/anki/deck.py:2376
 #, python-format
 msgid "Deleted %d dangling field"
 msgid_plural "Deleted %d dangling fields"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d käyttämätön kenttä poistettu"
+msgstr[1] "%d käyttämätöntä kenttää poistettu"
 
 #: ../libanki/anki/deck.py:2338
 #, python-format
 msgid "Deleted %d fact with missing fields"
 msgid_plural "Deleted %d facts with missing fields"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d fakta poistettu, kenttiä puuttui"
+msgstr[1] "%d faktaa poistettu, kenttiä puuttui"
 
 #: ../libanki/anki/deck.py:2367
 #, python-format
 msgid "Deleted %d fact with no cards"
 msgid_plural "Deleted %d facts with no cards"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d fakta poistettu, kortti puuttui"
+msgstr[1] "%d faktaa poistettu, kortti puuttui"
 
 #: ../libanki/anki/deck.py:2328
 #, python-format
 msgid "Deleted %d field with missing field model"
 msgid_plural "Deleted %d fields with missing field model"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d kenttä poistettu, malli puuttui"
+msgstr[1] "%d kenttää poistettu, malli puuttui"
 
 #: ../libanki/anki/deck.py:2380
 msgid "Deleted: "
-msgstr ""
+msgstr "Poistettu: "
 
 #: ../libanki/anki/media.py:253
 #, python-format
 msgid "Downloading %(a)d of %(b)d..."
-msgstr ""
+msgstr "Ladataan (%(a)d / %(b)d)..."
 
 #: ../libanki/anki/stats.py:275
 msgid "Due"
@@ -434,7 +452,7 @@ msgstr "Tiedosto on toisen prosessin käytössä"
 
 #: ../libanki/anki/importing/csvfile.py:113
 msgid "File is not encoded in UTF-8"
-msgstr ""
+msgstr "Merkistökoodauksen pitää olla UTF-8"
 
 #: ../libanki/anki/stats.py:267
 msgid "First Review"
@@ -442,39 +460,39 @@ msgstr "Ensimmäinen kertaus"
 
 #: ../libanki/anki/stats.py:369
 msgid "First-seen cards:"
-msgstr ""
+msgstr "Ensi kertaa näkyviä:"
 
 #: ../libanki/anki/stats.py:429
 #, python-format
 msgid "Highest factor: %.1fx"
-msgstr ""
+msgstr "Korkein kerroin: %.1fx"
 
 #: ../libanki/anki/importing/__init__.py:57
 #: ../libanki/anki/importing/anki10.py:30
 msgid "Importing..."
-msgstr ""
+msgstr "Tuonti käynnissä..."
 
 #: ../libanki/anki/stats.py:392 ../libanki/anki/stats.py:407
 #: ../libanki/anki/stats.py:420
 msgid "In last month"
-msgstr ""
+msgstr "Viime kuussa"
 
 #: ../libanki/anki/stats.py:390 ../libanki/anki/stats.py:404
 #: ../libanki/anki/stats.py:417
 msgid "In last week"
-msgstr ""
+msgstr "Viime viikolla"
 
 #: ../libanki/anki/stats.py:388
 msgid "In next month"
-msgstr ""
+msgstr "Ensi kuussa"
 
 #: ../libanki/anki/stats.py:386
 msgid "In next week"
-msgstr ""
+msgstr "Ensi viikolla"
 
 #: ../libanki/anki/stats.py:356
 msgid "Inactive cards:"
-msgstr ""
+msgstr "Passiivisia kortteja:"
 
 #: ../libanki/anki/stats.py:276
 msgid "Interval"
@@ -499,7 +517,7 @@ msgstr "Vasen"
 #: ../libanki/anki/stats.py:425
 #, python-format
 msgid "Lowest factor: %.1fx"
-msgstr ""
+msgstr "Alin kerroin: %.1fx"
 
 #: ../libanki/anki/graphs.py:151 ../libanki/anki/graphs.py:177
 #: ../libanki/anki/graphs.py:335
@@ -508,11 +526,11 @@ msgstr "Varmat"
 
 #: ../libanki/anki/stats.py:336
 msgid "Mature cards: <!--card count-->"
-msgstr ""
+msgstr "Vanhoja kortteja: <!--lkm-->"
 
 #: ../libanki/anki/stats.py:361
 msgid "Mature cards: <!--correct answers-->"
-msgstr ""
+msgstr "Vanhoja kortteja: <!--oikein-->"
 
 #: ../libanki/anki/media.py:194 ../libanki/anki/media.py:196
 #: ../libanki/anki/media.py:197
@@ -522,11 +540,11 @@ msgstr "MediaPuuttuu"
 #: ../libanki/anki/importing/__init__.py:118
 #, python-format
 msgid "Missing required/unique field '%(field)s'"
-msgstr ""
+msgstr "Pakollinen kenttä '%(field)s' puuttuu"
 
-#: ../libanki/anki/importing/__init__.py:267
+#: ../libanki/anki/importing/__init__.py:268
 msgid "Mnemosyne Deck (*.mem)"
-msgstr ""
+msgstr "Mnemosyne-pakka (*.mem)"
 
 #: ../libanki/anki/stats.py:292
 msgid "Model Tags"
@@ -546,7 +564,7 @@ msgstr "Ei erääntyneitä kortteja."
 
 #: ../libanki/anki/stats.py:317
 msgid "Please add some cards first."
-msgstr ""
+msgstr "Käy lisäämässä kortteja ensin"
 
 #: ../libanki/anki/deck.py:2558
 msgid "Processing..."
@@ -640,17 +658,21 @@ msgstr "Näytä uudet kortit käänteisessä lisäysjärjestyksessä"
 msgid "Spread new cards out through reviews"
 msgstr "Levitä uudet kortit läpi koko kertausten"
 
+#: ../libanki/anki/importing/__init__.py:270
+msgid "Supermemo XML export (*.xml)"
+msgstr "Supermemo XML -vienti (*.xml)"
+
 #: ../libanki/anki/stats.py:358
 msgid "Suspended cards:"
-msgstr ""
+msgstr "Kortteja jäähyllä:"
 
 #: ../libanki/anki/exporting.py:164 ../libanki/anki/exporting.py:198
 msgid "Text files (*.txt)"
 msgstr "Tekstitiedostot (*.txt)"
 
-#: ../libanki/anki/importing/__init__.py:265
+#: ../libanki/anki/importing/__init__.py:266
 msgid "Text separated by tabs or semicolons (*)"
-msgstr ""
+msgstr "Tab- tai puolipiste-erotettu teksti (*)"
 
 #: ../libanki/anki/deck.py:2320
 msgid "The current model didn't exist"
@@ -658,7 +680,7 @@ msgstr "Nykyistä mallia ei ollut olemassa."
 
 #: ../libanki/anki/importing/csvfile.py:45 ../libanki/anki/importing/wcu.py:29
 msgid "The file was not in UTF8 format."
-msgstr ""
+msgstr "Merkistökoodauksen pitää olla UTF-8"
 
 #: ../libanki/anki/deck.py:743
 #, python-format
@@ -669,29 +691,29 @@ msgstr "Aikaa seuraavaan kertaukseen on vielä <b>%s</b>."
 #, python-format
 msgid "There is %d delayed new card."
 msgid_plural "There are %d delayed new cards."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d viivytetty uusi kortti"
+msgstr[1] "%d viivytettyä uutta korttia"
 
 #: ../libanki/anki/deck.py:792
 #, python-format
 msgid "There is %d inactive card."
 msgid_plural "There are %d inactive cards."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d epäaktiivinen kortti"
+msgstr[1] "%d epäaktiivista korttia"
 
 #: ../libanki/anki/deck.py:799
 #, python-format
 msgid "There is %d leech."
 msgid_plural "There are %d leeches."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d hankala kortti."
+msgstr[1] "%d hankalaa korttia."
 
 #: ../libanki/anki/deck.py:785
 #, python-format
 msgid "There is %d suspended card."
 msgid_plural "There are %d suspended cards."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d kortti jäähyllä."
+msgstr[1] "%d korttia jäähyllä."
 
 #: ../libanki/anki/deck.py:736
 #, python-format
@@ -713,11 +735,11 @@ msgstr "Aikaa yhteensä"
 
 #: ../libanki/anki/stats.py:332
 msgid "Total number of cards:"
-msgstr ""
+msgstr "Kortteja yhteensä:"
 
 #: ../libanki/anki/stats.py:333
 msgid "Total number of facts:"
-msgstr ""
+msgstr "Faktoja yhteensä:"
 
 #: ../libanki/anki/deck.py:1012
 msgid "Unknown"
@@ -725,7 +747,7 @@ msgstr "– –"
 
 #: ../libanki/anki/stats.py:340
 msgid "Unseen cards:"
-msgstr ""
+msgstr "Kortteja näkemättä:"
 
 #: ../libanki/anki/media.py:191
 msgid "Update tags..."
@@ -746,11 +768,11 @@ msgstr "Nuoret"
 
 #: ../libanki/anki/stats.py:338
 msgid "Young cards: <!--card count-->"
-msgstr ""
+msgstr "Uusia kortteja: <!--lkm-->"
 
 #: ../libanki/anki/stats.py:365
 msgid "Young cards: <!--correct answers-->"
-msgstr ""
+msgstr "Uusia kortteja: <!--oikein-->"
 
 #: ../libanki/anki/models.py:155
 msgid "[invalid question/answer format]"
@@ -758,17 +780,17 @@ msgstr "[kysymys- tai vastausmuoto on virheellinen]"
 
 #: ../libanki/anki/sync.py:231 ../libanki/anki/sync.py:235
 msgid "all"
-msgstr ""
+msgstr "kaikki"
 
 #: ../libanki/anki/stats.py:385 ../libanki/anki/stats.py:387
 #: ../libanki/anki/stats.py:389 ../libanki/anki/stats.py:391
 #: ../libanki/anki/stats.py:393
 msgid "cards/day"
-msgstr ""
+msgstr "kortteja päivässä"
 
 #: ../libanki/anki/stats.py:344
 msgid "days"
-msgstr ""
+msgstr "päiviä"
 
 # ei voi taivuttaa genetiiviin :<
 #: ../libanki/anki/stats.py:274
@@ -809,69 +831,6 @@ msgstr "tuntematon"
 
 #~ msgid "Reps next week"
 #~ msgstr "Kertauksia ensiviikolla"
-
-#~ msgid "%0.1f seconds"
-#~ msgstr "%0.1f sekuntia"
-
-#~ msgid "<li>%d total unique kanji.</li>"
-#~ msgstr "<li>Yhteensä %d eri kanjia.</li>"
-
-#~ msgid "<b>%0.0f</b> days"
-#~ msgstr "<b>%0.0f</b> päivää"
-
-#~ msgid "<b>%0.1f</b> cards/day"
-#~ msgstr "<b>%0.1f</b> korttia/päivä"
-
-#~ msgid "<b>Averages</b><br>"
-#~ msgstr "<b>Keskiarvot</b><br>"
-
-#~ msgid "Anki deck (*.anki)"
-#~ msgstr "Anki-pakka (*.anki)"
-
-#~ msgid "Anki decks (*.anki)"
-#~ msgstr "Anki-pakat (*.anki)"
-
-#~ msgid "Cantonese"
-#~ msgstr "Kantoni"
-
-#~ msgid ""
-#~ "First-seen cards: <b>%(gNewYes%)0.1f%%</b> (<b>%(gNewYes)d</b> of "
-#~ "<b>%(gNewTotal)d</b>)<br><br>"
-#~ msgstr ""
-#~ "Ensi kertaa nähdyt kortit: <b>%(gNewYes%)0.1f%%</b> "
-#~ "(<b>%(gNewYes)d</b>/<b>%(gNewTotal)d</b>)<br><br>"
-
-#~ msgid "Japanese"
-#~ msgstr "Japani"
-
-#~ msgid "Mandarin"
-#~ msgstr "Mandariini"
-
-#~ msgid ""
-#~ "Mature cards: <b>%(gMatureYes%)0.1f%%</b> (<b>%(gMatureYes)d</b> of "
-#~ "<b>%(gMatureTotal)d</b>)<br>"
-#~ msgstr ""
-#~ "Vanhat kortit: <b>%(gMatureYes%)0.1f%%</b> "
-#~ "(<b>%(gMatureYes)d</b>/<b>%(gMatureTotal)d</b>)<br>"
-
-#~ msgid "Mature cards: <b>%(old)d</b> (<b>%(oldP)0.2f%%</b>)<br>"
-#~ msgstr "Vanhoja kortteja: <b>%(old)d</b> (<b>%(oldP)0.2f%%</b>)<br>"
-
-#~ msgid "Spaced cards will be shown soon."
-#~ msgstr "Välitettyjä kortteja (korttipareja toiseen suuntaan) näytetään pian."
-
-#~ msgid "Unseen cards: <b>%(new)d</b> (<b>%(newP)0.2f%%</b>)<br><br>"
-#~ msgstr "Näkemättömiä kortteja: <b>%(new)d</b> (<b>%(newP)0.2f%%</b>)<br><br>"
-
-#~ msgid ""
-#~ "Young cards: <b>%(gYoungYes%)0.1f%%</b> (<b>%(gYoungYes)d</b> of "
-#~ "<b>%(gYoungTotal)d</b>)<br>"
-#~ msgstr ""
-#~ "Nuoret kortit: <b>%(gYoungYes%)0.1f%%</b> "
-#~ "(<b>%(gYoungYes)d</b>/<b>%(gYoungTotal)d</b>)<br>"
-
-#~ msgid "Young cards: <b>%(young)d</b> (<b>%(youngP)0.2f%%</b>)<br>"
-#~ msgstr "Nuoria kortteja: <b>%(young)d</b> (<b>%(youngP)0.2f%%</b>)<br>"
 
 #~ msgid ""
 #~ "\n"
@@ -923,14 +882,73 @@ msgstr "tuntematon"
 #~ "59a81e35b6afb23930005e943068945214d194b3\">\n"
 #~ "välitettyä</a> korttia."
 
+#~ msgid "%(count)s %(gradename)s kanji."
+#~ msgstr "%(count)s %(gradename)s-kanjia."
+
 #~ msgid "%(gradename)s: %(count)s of %(total)s (%(percent)0.1f%%)."
 #~ msgstr "%(gradename)s: %(count)s/%(total)s (%(percent)0.1f%%)."
+
+#~ msgid "%0.1f seconds"
+#~ msgstr "%0.1f sekuntia"
+
+#~ msgid "<b>%0.0f</b> days"
+#~ msgstr "<b>%0.0f</b> päivää"
+
+#~ msgid "<b>%0.1f</b> cards/day"
+#~ msgstr "<b>%0.1f</b> korttia/päivä"
+
+#~ msgid "<b>Averages</b><br>"
+#~ msgstr "<b>Keskiarvot</b><br>"
 
 #~ msgid "<h1>Kanji statistics</h1>The %d seen cards in this deck contain:"
 #~ msgstr "<h1>Kanji-tilastot</h1>Nähdyt %d korttia tässä pakassa sisältävät:"
 
+#~ msgid "<h1>Missing</h1>"
+#~ msgstr "<h1>Puuttuvat</h1>"
+
+#~ msgid "<h1>Non-Jouyou</h1>"
+#~ msgstr "<h1>Ei-Jouyou</h1>"
+
+#~ msgid "<h1>Seen</h1>"
+#~ msgstr "<h1>Nähdyt</h1>"
+
+#~ msgid "<li>%d total unique kanji.</li>"
+#~ msgstr "<li>Yhteensä %d eri kanjia.</li>"
+
+#~ msgid "Anki deck (*.anki)"
+#~ msgstr "Anki-pakka (*.anki)"
+
+#~ msgid "Anki decks (*.anki)"
+#~ msgstr "Anki-pakat (*.anki)"
+
+#~ msgid "Cantonese"
+#~ msgstr "Kantoni"
+
+#~ msgid ""
+#~ "First-seen cards: <b>%(gNewYes%)0.1f%%</b> (<b>%(gNewYes)d</b> of "
+#~ "<b>%(gNewTotal)d</b>)<br><br>"
+#~ msgstr ""
+#~ "Ensi kertaa nähdyt kortit: <b>%(gNewYes%)0.1f%%</b> "
+#~ "(<b>%(gNewYes)d</b>/<b>%(gNewTotal)d</b>)<br><br>"
+
+#~ msgid "Japanese"
+#~ msgstr "Japani"
+
 #~ msgid "Jouyou levels:"
 #~ msgstr "Jouyou-tasot:"
+
+#~ msgid "Mandarin"
+#~ msgstr "Mandariini"
+
+#~ msgid ""
+#~ "Mature cards: <b>%(gMatureYes%)0.1f%%</b> (<b>%(gMatureYes)d</b> of "
+#~ "<b>%(gMatureTotal)d</b>)<br>"
+#~ msgstr ""
+#~ "Vanhat kortit: <b>%(gMatureYes%)0.1f%%</b> "
+#~ "(<b>%(gMatureYes)d</b>/<b>%(gMatureTotal)d</b>)<br>"
+
+#~ msgid "Mature cards: <b>%(old)d</b> (<b>%(oldP)0.2f%%</b>)<br>"
+#~ msgstr "Vanhoja kortteja: <b>%(old)d</b> (<b>%(oldP)0.2f%%</b>)<br>"
 
 #~ msgid "Model '%s' has wrong card template count"
 #~ msgstr "Mallissa %s on väärä korttimallinelukema"
@@ -941,19 +959,23 @@ msgstr "tuntematon"
 #~ msgid "Rebuilding queue..."
 #~ msgstr "Alustetaan jonoa..."
 
+#~ msgid "Spaced cards will be shown soon."
+#~ msgstr "Välitettyjä kortteja (korttipareja toiseen suuntaan) näytetään pian."
+
 #~ msgid "There will be <b>%d</b> new card waiting for review."
 #~ msgid_plural "There will be <b>%d</b> new cards waiting for review."
 #~ msgstr[0] "Yksi uusi kortti odottaa kertausta."
 #~ msgstr[1] "<b>%d</b> uutta korttia odottaa kertausta."
 
-#~ msgid "%(count)s %(gradename)s kanji."
-#~ msgstr "%(count)s %(gradename)s-kanjia."
+#~ msgid "Unseen cards: <b>%(new)d</b> (<b>%(newP)0.2f%%</b>)<br><br>"
+#~ msgstr "Näkemättömiä kortteja: <b>%(new)d</b> (<b>%(newP)0.2f%%</b>)<br><br>"
 
-#~ msgid "<h1>Missing</h1>"
-#~ msgstr "<h1>Puuttuvat</h1>"
+#~ msgid ""
+#~ "Young cards: <b>%(gYoungYes%)0.1f%%</b> (<b>%(gYoungYes)d</b> of "
+#~ "<b>%(gYoungTotal)d</b>)<br>"
+#~ msgstr ""
+#~ "Nuoret kortit: <b>%(gYoungYes%)0.1f%%</b> "
+#~ "(<b>%(gYoungYes)d</b>/<b>%(gYoungTotal)d</b>)<br>"
 
-#~ msgid "<h1>Non-Jouyou</h1>"
-#~ msgstr "<h1>Ei-Jouyou</h1>"
-
-#~ msgid "<h1>Seen</h1>"
-#~ msgstr "<h1>Nähdyt</h1>"
+#~ msgid "Young cards: <b>%(young)d</b> (<b>%(youngP)0.2f%%</b>)<br>"
+#~ msgstr "Nuoria kortteja: <b>%(young)d</b> (<b>%(youngP)0.2f%%</b>)<br>"

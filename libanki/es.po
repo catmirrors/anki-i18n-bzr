@@ -6,15 +6,15 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Anki 0.9.7.7\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2009-07-08 14:06+0900\n"
-"PO-Revision-Date: 2009-07-04 10:24+0000\n"
-"Last-Translator: Damien Elmes <Unknown>\n"
+"POT-Creation-Date: 2009-07-09 23:41+0900\n"
+"PO-Revision-Date: 2009-08-17 05:12+0000\n"
+"Last-Translator: DiegoJ <diegojromerolopez@gmail.com>\n"
 "Language-Team: Spanish <pcsl88@gmail.com>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Launchpad-Export-Date: 2009-07-09 14:17+0000\n"
+"X-Launchpad-Export-Date: 2009-09-23 11:11+0000\n"
 "X-Generator: Launchpad (build Unknown)\n"
 "X-Poedit-Country: SPAIN\n"
 "X-Poedit-Language: Spanish\n"
@@ -71,8 +71,8 @@ msgstr[1] "%s días"
 #, python-format
 msgid "%s day<!--after>"
 msgid_plural "%s days<!--after>"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%s día<!--after>"
+msgstr[1] "%s días<!--after>"
 
 #: ../libanki/anki/utils.py:36
 #, python-format
@@ -85,8 +85,8 @@ msgstr[1] "%s horas"
 #, python-format
 msgid "%s hour<!--after>"
 msgid_plural "%s hours<!--after>"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%s hora<!--after>"
+msgstr[1] "%s horas<!--after>"
 
 #: ../libanki/anki/utils.py:37
 #, python-format
@@ -99,8 +99,8 @@ msgstr[1] "%s minutos"
 #, python-format
 msgid "%s minute<!--after>"
 msgid_plural "%s minutes<!--after>"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%s minuto<!--after>"
+msgstr[1] "%s minutos<!--after>"
 
 #: ../libanki/anki/utils.py:34
 #, python-format
@@ -113,8 +113,8 @@ msgstr[1] "%s meses"
 #, python-format
 msgid "%s month<!--after>"
 msgid_plural "%s months<!--after>"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%s mes<!--after>"
+msgstr[1] "%s meses<!--after>"
 
 #: ../libanki/anki/utils.py:38
 #, python-format
@@ -127,8 +127,8 @@ msgstr[1] "%s segundos"
 #, python-format
 msgid "%s second<!--after>"
 msgid_plural "%s seconds<!--after>"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%s segundo<!--after>"
+msgstr[1] "%s segundos<!--after>"
 
 #: ../libanki/anki/utils.py:33
 #, python-format
@@ -141,19 +141,19 @@ msgstr[1] "%s años"
 #, python-format
 msgid "%s year<!--after>"
 msgid_plural "%s years<!--after>"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%s año<!--after>"
+msgstr[1] "%s años<!--after>"
 
 #: ../libanki/anki/importing/csvfile.py:48
 #, python-format
 msgid "'%(row)s' had %(num1)d fields, expected %(num2)d"
-msgstr ""
+msgstr "'%(row)s' tenía %(num1)d campos, se esperaban %(num2)d"
 
 #: ../libanki/anki/stats.py:362 ../libanki/anki/stats.py:366
 #: ../libanki/anki/stats.py:370
 #, python-format
 msgid "(%(partOf)d of %(totalSum)d)"
-msgstr ""
+msgstr "(%(partOf)d de %(totalSum)d)"
 
 #: ../libanki/anki/stats.py:404 ../libanki/anki/stats.py:407
 #: ../libanki/anki/stats.py:417 ../libanki/anki/stats.py:420
@@ -206,17 +206,25 @@ msgid ""
 "<tr><td>Stats</td><td>%(ls)s</td><td>%(rs)s</td></tr>\n"
 "</table>"
 msgstr ""
+"<table>\n"
+"<tr><td><b>Adiciones/Cambios&nbsp;&nbsp;&nbsp;</b></td>\n"
+"<td><b>Aquí&nbsp;&nbsp;&nbsp;</b></td><td><b>Servidor</b></td></tr>\n"
+"<tr><td>Tarjetas</td><td>%(lc)d</td><td>%(rc)d</td></tr>\n"
+"<tr><td>Hechos</td><td>%(lf)d</td><td>%(rf)d</td></tr>\n"
+"<tr><td>Modelos</td><td>%(lm)d</td><td>%(rm)d</td></tr>\n"
+"<tr><td>Estadísticas</td><td>%(ls)s</td><td>%(rs)s</td></tr>\n"
+"</table>"
 
 #: ../libanki/anki/stats.py:354
 msgid "Active cards:"
-msgstr ""
+msgstr "Tarjetas activas:"
 
 #: ../libanki/anki/stats.py:265
 msgid "Added"
 msgstr "Añadida"
 
 #: ../libanki/anki/exporting.py:55 ../libanki/anki/exporting.py:242
-#: ../libanki/anki/importing/__init__.py:266
+#: ../libanki/anki/importing/__init__.py:267
 msgid "Anki Deck (*.anki)"
 msgstr "Mazo Anki (*.anki)"
 
@@ -226,15 +234,15 @@ msgstr "Tarjeta de Respuesta"
 
 #: ../libanki/anki/stats.py:396
 msgid "Average Added"
-msgstr ""
+msgstr "Promedio añadido"
 
 #: ../libanki/anki/stats.py:411
 msgid "Average New Seen"
-msgstr ""
+msgstr "Promedio vistas por primera vez"
 
 #: ../libanki/anki/stats.py:379
 msgid "Average Reviews"
-msgstr ""
+msgstr "Promedio revisiones"
 
 #: ../libanki/anki/stats.py:289
 msgid "Average Time"
@@ -243,11 +251,11 @@ msgstr "Tiempo Medio"
 #: ../libanki/anki/stats.py:427
 #, python-format
 msgid "Average factor: %.1fx"
-msgstr ""
+msgstr "Factor promedio: %.1fx"
 
 #: ../libanki/anki/stats.py:344
 msgid "Average interval: "
-msgstr ""
+msgstr "Intervalo promedio: "
 
 #: ../libanki/anki/stdmodels.py:31
 msgid "Basic"
@@ -255,15 +263,15 @@ msgstr "Básico"
 
 #: ../libanki/anki/stats.py:424
 msgid "Card Ease"
-msgstr ""
+msgstr "Facilidad de tarjetas"
 
 #: ../libanki/anki/stats.py:335
 msgid "Card Maturity"
-msgstr ""
+msgstr "Madurez de tarjetas"
 
 #: ../libanki/anki/stats.py:353
 msgid "Card State"
-msgstr ""
+msgstr "Estado de tarjetas"
 
 #: ../libanki/anki/stats.py:293
 msgid "Card Template"
@@ -307,13 +315,13 @@ msgstr "Comprobar la suma de verificación de los archivos..."
 
 #: ../libanki/anki/stats.py:360
 msgid "Correct Answers"
-msgstr ""
+msgstr "Respuestas correctas"
 
 #: ../libanki/anki/importing/csvfile.py:83
 msgid "Couldn't determine format of file."
-msgstr ""
+msgstr "No se pudo determinar el formato del archivo."
 
-#: ../libanki/anki/importing/__init__.py:268
+#: ../libanki/anki/importing/__init__.py:269
 msgid "CueCard Deck (*.wcu)"
 msgstr "Mazo CueCard (*.wcu)"
 
@@ -340,7 +348,7 @@ msgstr "Mazo creado: Hace <b>%s</b><br>"
 
 #: ../libanki/anki/stats.py:384 ../libanki/anki/stats.py:401
 msgid "Deck life"
-msgstr ""
+msgstr "Vida del mazo"
 
 #: ../libanki/anki/deck.py:2696
 msgid "Deck missing core table"
@@ -407,7 +415,7 @@ msgstr "Eliminadas: "
 #: ../libanki/anki/media.py:253
 #, python-format
 msgid "Downloading %(a)d of %(b)d..."
-msgstr ""
+msgstr "Descargando %(a)d de %(b)d..."
 
 #: ../libanki/anki/stats.py:275
 msgid "Due"
@@ -442,7 +450,7 @@ msgstr "El archivo está en uso por otro proceso"
 
 #: ../libanki/anki/importing/csvfile.py:113
 msgid "File is not encoded in UTF-8"
-msgstr ""
+msgstr "El archivo no está codificado en UTF-8"
 
 #: ../libanki/anki/stats.py:267
 msgid "First Review"
@@ -455,7 +463,7 @@ msgstr "Tarjetas vista por primera vez:"
 #: ../libanki/anki/stats.py:429
 #, python-format
 msgid "Highest factor: %.1fx"
-msgstr ""
+msgstr "Factor más alto: %.1fx"
 
 #: ../libanki/anki/importing/__init__.py:57
 #: ../libanki/anki/importing/anki10.py:30
@@ -465,24 +473,24 @@ msgstr "Importando..."
 #: ../libanki/anki/stats.py:392 ../libanki/anki/stats.py:407
 #: ../libanki/anki/stats.py:420
 msgid "In last month"
-msgstr ""
+msgstr "En el último mes"
 
 #: ../libanki/anki/stats.py:390 ../libanki/anki/stats.py:404
 #: ../libanki/anki/stats.py:417
 msgid "In last week"
-msgstr ""
+msgstr "En la última semana"
 
 #: ../libanki/anki/stats.py:388
 msgid "In next month"
-msgstr ""
+msgstr "En el próximo mes"
 
 #: ../libanki/anki/stats.py:386
 msgid "In next week"
-msgstr ""
+msgstr "En la próxima semana"
 
 #: ../libanki/anki/stats.py:356
 msgid "Inactive cards:"
-msgstr ""
+msgstr "Cartas inactivas:"
 
 #: ../libanki/anki/stats.py:276
 msgid "Interval"
@@ -507,7 +515,7 @@ msgstr "Izquierda"
 #: ../libanki/anki/stats.py:425
 #, python-format
 msgid "Lowest factor: %.1fx"
-msgstr ""
+msgstr "Factor más bajo: %.1fx"
 
 #: ../libanki/anki/graphs.py:151 ../libanki/anki/graphs.py:177
 #: ../libanki/anki/graphs.py:335
@@ -532,7 +540,7 @@ msgstr "MediaFaltante"
 msgid "Missing required/unique field '%(field)s'"
 msgstr "Ausente campo requerido/único '%(field)s'"
 
-#: ../libanki/anki/importing/__init__.py:267
+#: ../libanki/anki/importing/__init__.py:268
 msgid "Mnemosyne Deck (*.mem)"
 msgstr "Mazo Mnemosyne (*.mem)"
 
@@ -648,15 +656,19 @@ msgstr "Mostrar nuevas tarjetas en el orden añadido"
 msgid "Spread new cards out through reviews"
 msgstr "Distribuir tarjetas entre repasos"
 
+#: ../libanki/anki/importing/__init__.py:270
+msgid "Supermemo XML export (*.xml)"
+msgstr "Supermemo XML (*.xml)"
+
 #: ../libanki/anki/stats.py:358
 msgid "Suspended cards:"
-msgstr ""
+msgstr "Tarjetas suspendidas:"
 
 #: ../libanki/anki/exporting.py:164 ../libanki/anki/exporting.py:198
 msgid "Text files (*.txt)"
 msgstr "Archivos de texto (*.txt)"
 
-#: ../libanki/anki/importing/__init__.py:265
+#: ../libanki/anki/importing/__init__.py:266
 msgid "Text separated by tabs or semicolons (*)"
 msgstr "Texto separado por tabulador o punto y coma (*)"
 
@@ -677,29 +689,29 @@ msgstr "La siguiente tarjeta se programará en <b>%s</b>."
 #, python-format
 msgid "There is %d delayed new card."
 msgid_plural "There are %d delayed new cards."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Hay %d tarjeta nueva postergada."
+msgstr[1] "Hay %d tarjetas nuevas postergadas."
 
 #: ../libanki/anki/deck.py:792
 #, python-format
 msgid "There is %d inactive card."
 msgid_plural "There are %d inactive cards."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Hay %d tarjeta inactiva."
+msgstr[1] "Hay %d tarjetas inactivas."
 
 #: ../libanki/anki/deck.py:799
 #, python-format
 msgid "There is %d leech."
 msgid_plural "There are %d leeches."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Hay %d sanguijuela."
+msgstr[1] "Hay %d sanguijuelas."
 
 #: ../libanki/anki/deck.py:785
 #, python-format
 msgid "There is %d suspended card."
 msgid_plural "There are %d suspended cards."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Hay %d tarjeta suspendida."
+msgstr[1] "Hay %d tarjetas suspendidas."
 
 #: ../libanki/anki/deck.py:736
 #, python-format
@@ -712,8 +724,8 @@ msgstr[1] "Habrá <b>%d nuevas</b> tarjetas."
 #, python-format
 msgid "There will be <b>%s review</b>."
 msgid_plural "There will be <b>%s reviews</b>."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Habrá <b>%s repaso</b>."
+msgstr[1] "Habrá <b>%s repasos</b>."
 
 #: ../libanki/anki/stats.py:291
 msgid "Total Time"
@@ -830,125 +842,6 @@ msgstr "desconocido"
 #~ msgid "Reps next week"
 #~ msgstr "Repeticiones en la siguiente semana"
 
-#~ msgid "%0.1f seconds"
-#~ msgstr "%0.1f segundos"
-
-#~ msgid "<li>%d total unique kanji.</li>"
-#~ msgstr "<li>%d kanjis únicos totales.</li>"
-
-#~ msgid "Back to front"
-#~ msgstr "Desde el reverso a la cara"
-
-#~ msgid "Front to back"
-#~ msgstr "Desde la cara al reverso"
-
-#~ msgid "a short time"
-#~ msgstr "en poco tiempo"
-
-#~ msgid "<b>%0.0f</b> days"
-#~ msgstr "<b>%0.0f</b> días"
-
-#~ msgid "<b>%0.1f</b> cards/day"
-#~ msgstr "<b>%0.1f</b> tarjetas/día"
-
-#~ msgid "<b>Averages</b><br>"
-#~ msgstr "<b>Medias</b><br>"
-
-#~ msgid "Anki deck (*.anki)"
-#~ msgstr "Mazo Anki (*.anki)"
-
-#~ msgid "Anki decks (*.anki)"
-#~ msgstr "Mazos Anki (*.anki)"
-
-#~ msgid "Cantonese"
-#~ msgstr "Cantonés"
-
-#~ msgid ""
-#~ "First-seen cards: <b>%(gNewYes%)0.1f%%</b> (<b>%(gNewYes)d</b> of "
-#~ "<b>%(gNewTotal)d</b>)<br><br>"
-#~ msgstr ""
-#~ "Vistas por primera vez: <b>%(gNewYes%)0.1f%%</b> (<b>%(gNewYes)d</b> de "
-#~ "<b>%(gNewTotal)d</b>)<br><br>"
-
-#~ msgid "Japanese"
-#~ msgstr "Japonés"
-
-#~ msgid "Mandarin"
-#~ msgstr "Mandarín"
-
-#~ msgid ""
-#~ "Mature cards: <b>%(gMatureYes%)0.1f%%</b> (<b>%(gMatureYes)d</b> of "
-#~ "<b>%(gMatureTotal)d</b>)<br>"
-#~ msgstr ""
-#~ "Tarjetas maduras: <b>%(gMatureYes%)0.1f%%</b> (<b>%(gMatureYes)d</b> de "
-#~ "<b>%(gMatureTotal)d</b>)<br>"
-
-#~ msgid "Mature cards: <b>%(old)d</b> (<b>%(oldP)0.2f%%</b>)<br>"
-#~ msgstr "Tarjetas maduras: <b>%(old)d</b> (<b>%(oldP)0.2f%%</b>)<br>"
-
-#~ msgid "Spaced cards will be shown soon."
-#~ msgstr "Las tarjetas espaciadas se mostrarán proximamente"
-
-#~ msgid "Unseen cards: <b>%(new)d</b> (<b>%(newP)0.2f%%</b>)<br><br>"
-#~ msgstr "Tarjetas no mostradas: <b>%(new)d</b> (<b>%(newP)0.2f%%</b>)<br><br>"
-
-#~ msgid ""
-#~ "Young cards: <b>%(gYoungYes%)0.1f%%</b> (<b>%(gYoungYes)d</b> of "
-#~ "<b>%(gYoungTotal)d</b>)<br>"
-#~ msgstr ""
-#~ "Tarjetas jóvenes: <b>%(gYoungYes%)0.1f%%</b> (<b>%(gYoungYes)d</b> de "
-#~ "<b>%(gYoungTotal)d</b>)<br>"
-
-#~ msgid "Young cards: <b>%(young)d</b> (<b>%(youngP)0.2f%%</b>)<br>"
-#~ msgstr "Tarjetas jóvenes: <b>%(young)d</b> (<b>%(youngP)0.2f%%</b>)<br>"
-
-#~ msgid "%(gradename)s: %(count)s of %(total)s (%(percent)0.1f%%)."
-#~ msgstr "%(gradename)s: %(count)s de %(total)s (%(percent)0.1f%%)."
-
-#~ msgid "<h1>Kanji statistics</h1>The %d seen cards in this deck contain:"
-#~ msgstr ""
-#~ "<h1>Estadísticas de kanjis</h1>Las %d tarjetas vistas en este mazo contienen:"
-
-#~ msgid "Jouyou levels:"
-#~ msgstr "Niveles Jouyou:"
-
-#~ msgid "Model '%s' has wrong card template count"
-#~ msgstr "El modelo '%s' tenía un número incorrecto de plantillas de tarjeta"
-
-#~ msgid "Model '%s' has wrong field count"
-#~ msgstr "El modelo '%s' tenía un número incorrecto de campos"
-
-#~ msgid "Rebuilding queue..."
-#~ msgstr "Reconstruyendo cola..."
-
-#~ msgid "%(count)s %(gradename)s kanji."
-#~ msgstr "%(count)s %(gradename)s kanji.s"
-
-#~ msgid "<h1>Missing</h1>"
-#~ msgstr "<h1>Missing</h1>"
-
-#~ msgid "<h1>Non-Jouyou</h1>"
-#~ msgstr "<h1>No Jouyou</h1>"
-
-#~ msgid "<h1>Seen</h1>"
-#~ msgstr "<h1>Vistas</h1>"
-
-#~ msgid ""
-#~ "Couldn't find pattern. The file should be a series of lines separated by "
-#~ "tabs or semicolons."
-#~ msgstr ""
-#~ "No se puede encontrar el patrón. El archivo debe estar compuesto por una "
-#~ "serie de líneas separadas por coma y punto o tabulador."
-
-#~ msgid "Line %(line)d doesn't match pattern '%(pat)s'"
-#~ msgstr "La línea %(line)d no se ajusta a la plantilla '%(pat)s'"
-
-#~ msgid "The file had no non-empty lines."
-#~ msgstr "El archivo no tenía líneas vacías."
-
-#~ msgid "off"
-#~ msgstr "off"
-
 #~ msgid ""
 #~ "\n"
 #~ "A format suitable for Heisig's \"Remembering the Kanji\".\n"
@@ -1005,104 +898,6 @@ msgstr "desconocido"
 #~ "Dése cuenta de que la creación automática de significados no es\n"
 #~ "perfecta, y debe ser comprobado antes de añadir significados."
 
-#~ msgid "<b>Card counts</b><br>"
-#~ msgstr "<b>Número de tarjetas</b><br>"
-
-#~ msgid ""
-#~ "A basic flashcard with a front and a back.\n"
-#~ "Questions are asked from front to back by default.\n"
-#~ "\n"
-#~ "Please consider customizing this model, rather than\n"
-#~ "using it verbatim: field names like \"expression\" are\n"
-#~ "clearer than \"front\" and \"back\", and will ensure\n"
-#~ "that your entries are consistent."
-#~ msgstr ""
-#~ "Una tarjeta flash básica con la cara y el reverso.\n"
-#~ "Las preguntas serán examinadas por defecto, desde la cara al reverso .\n"
-#~ "\n"
-#~ "Tenga en cuenta que puede personalizar el modelo, en lugar de\n"
-#~ "dejarlo tal cual: campos como \"expresión\" son\n"
-#~ "más clarificadores que \"cara\" y \"reverso\", y se asegurará de\n"
-#~ "que sus entradas sean más consecuentes."
-
-#~ msgid "A description in your native language, or Cantonese"
-#~ msgstr "Una descripción en su lengua materna, o cantonés"
-
-#~ msgid "A description in your native language, or Japanese"
-#~ msgstr "Una descripción en su lengua materna, o japonés"
-
-#~ msgid "A description in your native language, or Mandarin"
-#~ msgstr "Una descripción en su lengua materna, o Mandarín"
-
-#~ msgid "A question."
-#~ msgstr "Una pregunta."
-
-#~ msgid "A word or expression written in Hanzi."
-#~ msgstr "Una palabra o expresión escrita en Hanzi."
-
-#~ msgid "A word or expression written in Kanji."
-#~ msgstr "Una palabra o expresión escrita en Kanji."
-
-#~ msgid "Actively test your recall by producing the target expression"
-#~ msgstr "Comprueba su memoria activamente escribiendo la expresión de destino"
-
-#~ msgid "Automatically generated by default."
-#~ msgstr "Creado automáticamente por defecto."
-
-#~ msgid "Can't read/write deck"
-#~ msgstr "No se puede leer/escribir el mazo"
-
-#~ msgid "Cards"
-#~ msgstr "Tarjetas"
-
-#~ msgid "Correct count"
-#~ msgstr "Veces correcto"
-
-#~ msgid "Current factor"
-#~ msgstr "Factor actual"
-
-#~ msgid "Current interval"
-#~ msgstr "Intervalo actual"
-
-#~ msgid "Day"
-#~ msgstr "Día"
-
-#~ msgid "English"
-#~ msgstr "Inglés"
-
-#~ msgid "First time"
-#~ msgstr "Primera vez"
-
-#~ msgid "From the English expression to the meaning."
-#~ msgstr "Desde la expresión en inglés al significado."
-
-#~ msgid "From the keyword to the Kanji."
-#~ msgstr "Desde la palabra clave al Kanji."
-
-#~ msgid "From the meaning to the English expression."
-#~ msgstr "Desde el significado a la expresión en inglés."
-
-#~ msgid "Next due"
-#~ msgstr "Siguiente repaso dentro de"
-
-#~ msgid "Repeatedly correct"
-#~ msgstr "Repetido correctamente"
-
-#~ msgid "State"
-#~ msgstr "Estado"
-
-#~ msgid "Test your ability to recognize the target expression"
-#~ msgstr "Compruebe su habilidad para reconocer la expresión de destino"
-
-#~ msgid "The answer."
-#~ msgstr "La respuesta."
-
-#~ msgid "[empty]"
-#~ msgstr "[vacío]"
-
-#~ msgid "[invalid format; see model properties]"
-#~ msgstr "[formato no válido; vea las propiedades del modelo]"
-
 #~ msgid ""
 #~ "\n"
 #~ "Two cards: one tests meaning -> imperfective + perfective,\n"
@@ -1135,11 +930,92 @@ msgstr "desconocido"
 #~ msgid "%(a)d.%(b)df year"
 #~ msgstr "%(a)d.%(b)df años"
 
+#~ msgid "%(count)s %(gradename)s kanji."
+#~ msgstr "%(count)s %(gradename)s kanji.s"
+
+#~ msgid "%(gradename)s: %(count)s of %(total)s (%(percent)0.1f%%)."
+#~ msgstr "%(gradename)s: %(count)s de %(total)s (%(percent)0.1f%%)."
+
+#~ msgid "%0.1f seconds"
+#~ msgstr "%0.1f segundos"
+
 #~ msgid "%x at %H:%M"
 #~ msgstr "%x a las %H:%M"
 
+#~ msgid "<b>%0.0f</b> days"
+#~ msgstr "<b>%0.0f</b> días"
+
+#~ msgid "<b>%0.1f</b> cards/day"
+#~ msgstr "<b>%0.1f</b> tarjetas/día"
+
+#~ msgid "<b>Averages</b><br>"
+#~ msgstr "<b>Medias</b><br>"
+
+#~ msgid "<b>Card counts</b><br>"
+#~ msgstr "<b>Número de tarjetas</b><br>"
+
+#~ msgid "<h1>Kanji statistics</h1>The %d seen cards in this deck contain:"
+#~ msgstr ""
+#~ "<h1>Estadísticas de kanjis</h1>Las %d tarjetas vistas en este mazo contienen:"
+
+#~ msgid "<h1>Missing</h1>"
+#~ msgstr "<h1>Missing</h1>"
+
+#~ msgid "<h1>Non-Jouyou</h1>"
+#~ msgstr "<h1>No Jouyou</h1>"
+
+#~ msgid "<h1>Seen</h1>"
+#~ msgstr "<h1>Vistas</h1>"
+
+#~ msgid "<li>%d total unique kanji.</li>"
+#~ msgstr "<li>%d kanjis únicos totales.</li>"
+
+#~ msgid ""
+#~ "A basic flashcard with a front and a back.\n"
+#~ "Questions are asked from front to back by default.\n"
+#~ "\n"
+#~ "Please consider customizing this model, rather than\n"
+#~ "using it verbatim: field names like \"expression\" are\n"
+#~ "clearer than \"front\" and \"back\", and will ensure\n"
+#~ "that your entries are consistent."
+#~ msgstr ""
+#~ "Una tarjeta flash básica con la cara y el reverso.\n"
+#~ "Las preguntas serán examinadas por defecto, desde la cara al reverso .\n"
+#~ "\n"
+#~ "Tenga en cuenta que puede personalizar el modelo, en lugar de\n"
+#~ "dejarlo tal cual: campos como \"expresión\" son\n"
+#~ "más clarificadores que \"cara\" y \"reverso\", y se asegurará de\n"
+#~ "que sus entradas sean más consecuentes."
+
+#~ msgid "A description in your native language, or Cantonese"
+#~ msgstr "Una descripción en su lengua materna, o cantonés"
+
+#~ msgid "A description in your native language, or Japanese"
+#~ msgstr "Una descripción en su lengua materna, o japonés"
+
+#~ msgid "A description in your native language, or Mandarin"
+#~ msgstr "Una descripción en su lengua materna, o Mandarín"
+
+#~ msgid "A question."
+#~ msgstr "Una pregunta."
+
 #~ msgid "A random position in the deck"
 #~ msgstr "Posición aleatoria en el mazo"
+
+#~ msgid "A word or expression written in Hanzi."
+#~ msgstr "Una palabra o expresión escrita en Hanzi."
+
+#~ msgid "A word or expression written in Kanji."
+#~ msgstr "Una palabra o expresión escrita en Kanji."
+
+#~ msgid "Actively test your recall by producing the target expression"
+#~ msgstr "Comprueba su memoria activamente escribiendo la expresión de destino"
+
+#~ msgid "Anki deck (*.anki)"
+#~ msgstr "Mazo Anki (*.anki)"
+
+#~ msgid "Anki decks (*.anki)"
+#~ msgstr "Mazos Anki (*.anki)"
 
 #~ msgid "At the end of the deck"
 #~ msgstr "Al final del mazo"
@@ -1147,14 +1023,51 @@ msgstr "desconocido"
 #~ msgid "At the start of the deck"
 #~ msgstr "Al principio del mazo"
 
+#~ msgid "Automatically generated by default."
+#~ msgstr "Creado automáticamente por defecto."
+
+#~ msgid "Back to front"
+#~ msgstr "Desde el reverso a la cara"
+
+#~ msgid "Can't read/write deck"
+#~ msgstr "No se puede leer/escribir el mazo"
+
 #~ msgid "Can't read/write directory"
 #~ msgstr "No se puede leer/escribir el directorio"
+
+#~ msgid "Cantonese"
+#~ msgstr "Cantonés"
+
+#~ msgid "Cards"
+#~ msgstr "Tarjetas"
 
 #~ msgid "Colon/semicolon/tab-separated text file (*.*)"
 #~ msgstr "Archivo de texto separado por Coma/punto y coma/tabulador (*.*)"
 
+#~ msgid "Correct count"
+#~ msgstr "Veces correcto"
+
+#~ msgid ""
+#~ "Couldn't find pattern. The file should be a series of lines separated by "
+#~ "tabs or semicolons."
+#~ msgstr ""
+#~ "No se puede encontrar el patrón. El archivo debe estar compuesto por una "
+#~ "serie de líneas separadas por coma y punto o tabulador."
+
+#~ msgid "Current factor"
+#~ msgstr "Factor actual"
+
+#~ msgid "Current interval"
+#~ msgstr "Intervalo actual"
+
+#~ msgid "Day"
+#~ msgstr "Día"
+
 #~ msgid "Deck%"
 #~ msgstr "Mazo%"
+
+#~ msgid "English"
+#~ msgstr "Inglés"
 
 #~ msgid "Error executing 'latex' - is it installed?"
 #~ msgstr "Error ejecutando 'latex' -¿Está instalado?"
@@ -1162,17 +1075,39 @@ msgstr "desconocido"
 #~ msgid "Fc .pending file (*.pending *.imported)"
 #~ msgstr "Archivo Fc .pendiente (*.pending *.imported)"
 
+#~ msgid "First time"
+#~ msgstr "Primera vez"
+
+#~ msgid ""
+#~ "First-seen cards: <b>%(gNewYes%)0.1f%%</b> (<b>%(gNewYes)d</b> of "
+#~ "<b>%(gNewTotal)d</b>)<br><br>"
+#~ msgstr ""
+#~ "Vistas por primera vez: <b>%(gNewYes%)0.1f%%</b> (<b>%(gNewYes)d</b> de "
+#~ "<b>%(gNewTotal)d</b>)<br><br>"
+
 #~ msgid "From imperfective to perfective"
 #~ msgstr "De Imperfectivo a perfectivo"
+
+#~ msgid "From the English expression to the meaning."
+#~ msgstr "Desde la expresión en inglés al significado."
 
 #~ msgid "From the Russian expression to the meaning."
 #~ msgstr "Desde la expresión en ruso al significado."
 
+#~ msgid "From the keyword to the Kanji."
+#~ msgstr "Desde la palabra clave al Kanji."
+
 #~ msgid "From the meaning to an imperfective+perfective pair."
 #~ msgstr "Desde el significado a el par imperfectivo+perfectivo."
 
+#~ msgid "From the meaning to the English expression."
+#~ msgstr "Desde el significado a la expresión en inglés."
+
 #~ msgid "From the meaning to the Russian expression."
 #~ msgstr "Desde el signficado a la expresión en ruso."
+
+#~ msgid "Front to back"
+#~ msgstr "Desde la cara al reverso"
 
 #~ msgid "Heisig"
 #~ msgstr "Heisig"
@@ -1186,8 +1121,39 @@ msgstr "desconocido"
 #~ msgid "Import: same %s"
 #~ msgstr "Importar: mismo %s"
 
+#~ msgid "Japanese"
+#~ msgstr "Japonés"
+
+#~ msgid "Jouyou levels:"
+#~ msgstr "Niveles Jouyou:"
+
+#~ msgid "Line %(line)d doesn't match pattern '%(pat)s'"
+#~ msgstr "La línea %(line)d no se ajusta a la plantilla '%(pat)s'"
+
+#~ msgid "Mandarin"
+#~ msgstr "Mandarín"
+
+#~ msgid ""
+#~ "Mature cards: <b>%(gMatureYes%)0.1f%%</b> (<b>%(gMatureYes)d</b> of "
+#~ "<b>%(gMatureTotal)d</b>)<br>"
+#~ msgstr ""
+#~ "Tarjetas maduras: <b>%(gMatureYes%)0.1f%%</b> (<b>%(gMatureYes)d</b> de "
+#~ "<b>%(gMatureTotal)d</b>)<br>"
+
+#~ msgid "Mature cards: <b>%(old)d</b> (<b>%(oldP)0.2f%%</b>)<br>"
+#~ msgstr "Tarjetas maduras: <b>%(old)d</b> (<b>%(oldP)0.2f%%</b>)<br>"
+
 #~ msgid "Model"
 #~ msgstr "Modelo"
+
+#~ msgid "Model '%s' has wrong card template count"
+#~ msgstr "El modelo '%s' tenía un número incorrecto de plantillas de tarjeta"
+
+#~ msgid "Model '%s' has wrong field count"
+#~ msgstr "El modelo '%s' tenía un número incorrecto de campos"
+
+#~ msgid "Next due"
+#~ msgstr "Siguiente repaso dentro de"
 
 #~ msgid "Old Anki 0.2.x file (*.fc)"
 #~ msgstr "Antiguo archivo Anki 0.2.x (*.fc)"
@@ -1201,20 +1167,66 @@ msgstr "desconocido"
 #~ msgid "Period"
 #~ msgstr "Periodo"
 
+#~ msgid "Rebuilding queue..."
+#~ msgstr "Reconstruyendo cola..."
+
+#~ msgid "Repeatedly correct"
+#~ msgstr "Repetido correctamente"
+
 #~ msgid "Russian"
 #~ msgstr "Ruso"
 
 #~ msgid "Russian verbs (imperfective + perfective)"
 #~ msgstr "Verbos en ruso (imperfectivo+perfectivo)"
 
+#~ msgid "Spaced cards will be shown soon."
+#~ msgstr "Las tarjetas espaciadas se mostrarán proximamente"
+
+#~ msgid "State"
+#~ msgstr "Estado"
+
+#~ msgid "Test your ability to recognize the target expression"
+#~ msgstr "Compruebe su habilidad para reconocer la expresión de destino"
+
+#~ msgid "The answer."
+#~ msgstr "La respuesta."
+
 #~ msgid "The deck is empty. Please add some cards."
 #~ msgstr "El mazo está vacío. Por favor, añada algunas tarjetas."
+
+#~ msgid "The file had no non-empty lines."
+#~ msgstr "El archivo no tenía líneas vacías."
 
 #~ msgid "There will be <b>%d</b> new card waiting for review."
 #~ msgstr "Habrá <b>%d</b> nuevas tarjetas esperando repaso."
 
+#~ msgid "Unseen cards: <b>%(new)d</b> (<b>%(newP)0.2f%%</b>)<br><br>"
+#~ msgstr "Tarjetas no mostradas: <b>%(new)d</b> (<b>%(newP)0.2f%%</b>)<br><br>"
+
 #~ msgid "Untitled"
 #~ msgstr "Sin título"
 
+#~ msgid ""
+#~ "Young cards: <b>%(gYoungYes%)0.1f%%</b> (<b>%(gYoungYes)d</b> of "
+#~ "<b>%(gYoungTotal)d</b>)<br>"
+#~ msgstr ""
+#~ "Tarjetas jóvenes: <b>%(gYoungYes%)0.1f%%</b> (<b>%(gYoungYes)d</b> de "
+#~ "<b>%(gYoungTotal)d</b>)<br>"
+
+#~ msgid "Young cards: <b>%(young)d</b> (<b>%(youngP)0.2f%%</b>)<br>"
+#~ msgstr "Tarjetas jóvenes: <b>%(young)d</b> (<b>%(youngP)0.2f%%</b>)<br>"
+
+#~ msgid "[empty]"
+#~ msgstr "[vacío]"
+
+#~ msgid "[invalid format; see model properties]"
+#~ msgstr "[formato no válido; vea las propiedades del modelo]"
+
+#~ msgid "a short time"
+#~ msgstr "en poco tiempo"
+
 #~ msgid "in %(a)s, on %(b)s"
 #~ msgstr "en %(a)s, en %(b)s"
+
+#~ msgid "off"
+#~ msgstr "off"
