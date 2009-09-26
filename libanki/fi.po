@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: libanki_fi_FI\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2009-07-09 23:41+0900\n"
+"POT-Creation-Date: 2009-09-26 04:52+0900\n"
 "PO-Revision-Date: 2009-08-17 05:12+0000\n"
 "Last-Translator: Damien Elmes <Unknown>\n"
 "Language-Team: Finnish <>\n"
@@ -16,10 +16,10 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Launchpad-Export-Date: 2009-09-25 19:44+0000\n"
+"X-Launchpad-Export-Date: 2009-09-26 06:29+0000\n"
 "X-Generator: Launchpad (build Unknown)\n"
 
-#: ../libanki/anki/sound.py:250
+#: ../libanki/anki/sound.py:253
 msgid ""
 "\n"
 "Error processing audio.\n"
@@ -57,7 +57,7 @@ msgstr ""
 msgid "%s ago"
 msgstr "%s sitten"
 
-#: ../libanki/anki/deck.py:1317
+#: ../libanki/anki/deck.py:1316
 #, python-format
 msgid "%s copy"
 msgstr "%s (kopio)"
@@ -146,6 +146,31 @@ msgid_plural "%s years<!--after>"
 msgstr[0] "%s vuosi <!--myöhemmin>"
 msgstr[1] "%s vuotta <!--myöhemmin>"
 
+#: ../libanki/anki/utils.py:53
+#, python-format
+msgid "%sd"
+msgstr ""
+
+#: ../libanki/anki/utils.py:54
+#, python-format
+msgid "%sh"
+msgstr ""
+
+#: ../libanki/anki/utils.py:52 ../libanki/anki/utils.py:55
+#, python-format
+msgid "%sm"
+msgstr ""
+
+#: ../libanki/anki/utils.py:56
+#, python-format
+msgid "%ss"
+msgstr ""
+
+#: ../libanki/anki/utils.py:51
+#, python-format
+msgid "%sy"
+msgstr ""
+
 #: ../libanki/anki/importing/csvfile.py:48
 #, python-format
 msgid "'%(row)s' had %(num1)d fields, expected %(num2)d"
@@ -226,7 +251,7 @@ msgid "Added"
 msgstr "Lisätty"
 
 #: ../libanki/anki/exporting.py:55 ../libanki/anki/exporting.py:242
-#: ../libanki/anki/importing/__init__.py:267
+#: ../libanki/anki/importing/__init__.py:268
 msgid "Anki Deck (*.anki)"
 msgstr "Anki-pakka (*.anki)"
 
@@ -252,8 +277,8 @@ msgstr "Vastausnopeus"
 
 #: ../libanki/anki/stats.py:427
 #, python-format
-msgid "Average factor: %.1fx"
-msgstr "Keskimääräinen kerroin: %.1fx"
+msgid "Average factor: %.2f"
+msgstr ""
 
 #: ../libanki/anki/stats.py:344
 msgid "Average interval: "
@@ -291,11 +316,11 @@ msgstr "Keskitä"
 msgid "Changed"
 msgstr "Muutettu"
 
-#: ../libanki/anki/deck.py:1380
+#: ../libanki/anki/deck.py:1379
 msgid "Changing cards..."
 msgstr "Vaihdetaan kortteja..."
 
-#: ../libanki/anki/deck.py:1340
+#: ../libanki/anki/deck.py:1339
 msgid "Changing fields..."
 msgstr "Vaihdetaan kenttiä..."
 
@@ -303,11 +328,11 @@ msgstr "Vaihdetaan kenttiä..."
 msgid "Check Media DB"
 msgstr "Tarkista mediatietokanta"
 
-#: ../libanki/anki/deck.py:2301
+#: ../libanki/anki/deck.py:2311
 msgid "Checking integrity..."
 msgstr "Tarkistetaan eheyttä..."
 
-#: ../libanki/anki/deck.py:2311
+#: ../libanki/anki/deck.py:2321
 msgid "Checking schema..."
 msgstr "Tarkistetaan skeemaa..."
 
@@ -323,15 +348,15 @@ msgstr "Oikein"
 msgid "Couldn't determine format of file."
 msgstr "Tiedostomuodon päätteleminen ei onnistunut."
 
-#: ../libanki/anki/importing/__init__.py:269
+#: ../libanki/anki/importing/__init__.py:270
 msgid "CueCard Deck (*.wcu)"
 msgstr "CueCard-pakka (*.wcu)"
 
-#: ../libanki/anki/deck.py:3376
+#: ../libanki/anki/deck.py:3395
 msgid "Custom failed cards handling"
 msgstr "Mukautettu unohtuneiden korttien käsittely"
 
-#: ../libanki/anki/deck.py:2304
+#: ../libanki/anki/deck.py:2314
 msgid ""
 "Database file is damaged.\n"
 "Please restore from automatic backup (see FAQ)."
@@ -352,11 +377,11 @@ msgstr "Luotu: <b>%s</b> sitten<br>"
 msgid "Deck life"
 msgstr "Ikä"
 
-#: ../libanki/anki/deck.py:2696
+#: ../libanki/anki/deck.py:2709
 msgid "Deck missing core table"
 msgstr "Pakasta puuttuu perustietoa"
 
-#: ../libanki/anki/deck.py:2314
+#: ../libanki/anki/deck.py:2324
 msgid "Deck was missing a model"
 msgstr "Pakassa ei ollut mallia"
 
@@ -368,49 +393,49 @@ msgstr "Poistetaan kuolleita viittauksia..."
 msgid "Delete unused files..."
 msgstr "Poistetaan käyttämättömiä tiedostoja..."
 
-#: ../libanki/anki/deck.py:2349
+#: ../libanki/anki/deck.py:2359
 #, python-format
 msgid "Deleted %d card with missing fact"
 msgid_plural "Deleted %d cards with missing fact"
 msgstr[0] "%d kortti poistettu, taustafakta puuttui"
 msgstr[1] "%d korttia poistettu, taustafakta puuttui"
 
-#: ../libanki/anki/deck.py:2361
+#: ../libanki/anki/deck.py:2371
 #, python-format
 msgid "Deleted %d card with no card template"
 msgid_plural "Deleted %d cards with no card template"
 msgstr[0] "%d kortti poistettu, korttimalli puuttui"
 msgstr[1] "%d korttia poistettu, korttimalli puuttui"
 
-#: ../libanki/anki/deck.py:2376
+#: ../libanki/anki/deck.py:2386
 #, python-format
 msgid "Deleted %d dangling field"
 msgid_plural "Deleted %d dangling fields"
 msgstr[0] "%d käyttämätön kenttä poistettu"
 msgstr[1] "%d käyttämätöntä kenttää poistettu"
 
-#: ../libanki/anki/deck.py:2338
+#: ../libanki/anki/deck.py:2348
 #, python-format
 msgid "Deleted %d fact with missing fields"
 msgid_plural "Deleted %d facts with missing fields"
 msgstr[0] "%d fakta poistettu, kenttiä puuttui"
 msgstr[1] "%d faktaa poistettu, kenttiä puuttui"
 
-#: ../libanki/anki/deck.py:2367
+#: ../libanki/anki/deck.py:2377
 #, python-format
 msgid "Deleted %d fact with no cards"
 msgid_plural "Deleted %d facts with no cards"
 msgstr[0] "%d fakta poistettu, kortti puuttui"
 msgstr[1] "%d faktaa poistettu, kortti puuttui"
 
-#: ../libanki/anki/deck.py:2328
+#: ../libanki/anki/deck.py:2338
 #, python-format
 msgid "Deleted %d field with missing field model"
 msgid_plural "Deleted %d fields with missing field model"
 msgstr[0] "%d kenttä poistettu, malli puuttui"
 msgstr[1] "%d kenttää poistettu, malli puuttui"
 
-#: ../libanki/anki/deck.py:2380
+#: ../libanki/anki/deck.py:2390
 msgid "Deleted: "
 msgstr "Poistettu: "
 
@@ -446,7 +471,7 @@ msgstr "Viedään..."
 msgid "Facts in tab-separated text file (*.txt)"
 msgstr "Sarkaimella erotetut faktatiedostot (*.txt)"
 
-#: ../libanki/anki/deck.py:2746
+#: ../libanki/anki/deck.py:2760
 msgid "File is in use by another process"
 msgstr "Tiedosto on toisen prosessin käytössä"
 
@@ -464,8 +489,8 @@ msgstr "Ensi kertaa näkyviä:"
 
 #: ../libanki/anki/stats.py:429
 #, python-format
-msgid "Highest factor: %.1fx"
-msgstr "Korkein kerroin: %.1fx"
+msgid "Highest factor: %.2f"
+msgstr ""
 
 #: ../libanki/anki/importing/__init__.py:57
 #: ../libanki/anki/importing/anki10.py:30
@@ -516,8 +541,8 @@ msgstr "Vasen"
 
 #: ../libanki/anki/stats.py:425
 #, python-format
-msgid "Lowest factor: %.1fx"
-msgstr "Alin kerroin: %.1fx"
+msgid "Lowest factor: %.2f"
+msgstr ""
 
 #: ../libanki/anki/graphs.py:151 ../libanki/anki/graphs.py:177
 #: ../libanki/anki/graphs.py:335
@@ -542,7 +567,7 @@ msgstr "MediaPuuttuu"
 msgid "Missing required/unique field '%(field)s'"
 msgstr "Pakollinen kenttä '%(field)s' puuttuu"
 
-#: ../libanki/anki/importing/__init__.py:268
+#: ../libanki/anki/importing/__init__.py:269
 msgid "Mnemosyne Deck (*.mem)"
 msgstr "Mnemosyne-pakka (*.mem)"
 
@@ -566,39 +591,39 @@ msgstr "Ei erääntyneitä kortteja."
 msgid "Please add some cards first."
 msgstr "Käy lisäämässä kortteja ensin"
 
-#: ../libanki/anki/deck.py:2558
+#: ../libanki/anki/deck.py:2571
 msgid "Processing..."
 msgstr "Käsitellään..."
 
-#: ../libanki/anki/deck.py:2398
+#: ../libanki/anki/deck.py:2408
 msgid "Rebuilding QA cache..."
 msgstr "Alustetaan QA-välimuistia..."
 
-#: ../libanki/anki/deck.py:2414
+#: ../libanki/anki/deck.py:2424
 msgid "Rebuilding counts..."
 msgstr "Alustetaan lukumääriä..."
 
-#: ../libanki/anki/deck.py:2392
+#: ../libanki/anki/deck.py:2402
 msgid "Rebuilding tag cache..."
 msgstr "Alustetaan tägivälimuistia..."
 
-#: ../libanki/anki/deck.py:2412
+#: ../libanki/anki/deck.py:2422
 msgid "Rebuilding types..."
 msgstr "Alustetaan tyyppejä..."
 
-#: ../libanki/anki/deck.py:3363
+#: ../libanki/anki/deck.py:3382
 msgid "Review cards from largest interval"
 msgstr "Kertaa suurimmat kertausvälit ensin"
 
-#: ../libanki/anki/deck.py:3364
+#: ../libanki/anki/deck.py:3383
 msgid "Review cards from smallest interval"
 msgstr "Kertaa lyhyimmät kertausvälit ensin"
 
-#: ../libanki/anki/deck.py:3365
+#: ../libanki/anki/deck.py:3384
 msgid "Review cards in order due"
 msgstr "Kertaa kortit erääntymisjärjestyksessä"
 
-#: ../libanki/anki/deck.py:3366
+#: ../libanki/anki/deck.py:3385
 msgid "Review cards in random order"
 msgstr "Kertaa kortit satunnaisessa järjestyksessä"
 
@@ -614,51 +639,51 @@ msgstr "Oikea"
 msgid "Scan fields..."
 msgstr "Tutkitaan kenttiä..."
 
-#: ../libanki/anki/deck.py:3372
+#: ../libanki/anki/deck.py:3391
 msgid "Show failed cards at end"
 msgstr "Näytä unohtuneet kortit muiden jälkeen"
 
-#: ../libanki/anki/deck.py:3373
+#: ../libanki/anki/deck.py:3392
 msgid "Show failed cards in 10 minutes"
 msgstr "Näytä unohtuneet kortit 10 minuutin kuluttua"
 
-#: ../libanki/anki/deck.py:3375
+#: ../libanki/anki/deck.py:3394
 msgid "Show failed cards in 3 days"
 msgstr "Näytä unohtuneet kortit 3 päivän kuluttua"
 
-#: ../libanki/anki/deck.py:3374
+#: ../libanki/anki/deck.py:3393
 msgid "Show failed cards in 8 hours"
 msgstr "Näytä unohtuneet kortit 8 tunnin kuluttua"
 
-#: ../libanki/anki/deck.py:3371
+#: ../libanki/anki/deck.py:3390
 msgid "Show failed cards soon"
 msgstr "Näytä unohtuneet kortit aikaisin"
 
-#: ../libanki/anki/deck.py:3357
+#: ../libanki/anki/deck.py:3376
 msgid "Show new cards after all other cards"
 msgstr "Näytä uudet kortit muiden korttien jälkeen"
 
-#: ../libanki/anki/deck.py:3358
+#: ../libanki/anki/deck.py:3377
 msgid "Show new cards before reviews"
 msgstr "Näytä uudet kortit ennen kertauksia"
 
-#: ../libanki/anki/deck.py:3350
+#: ../libanki/anki/deck.py:3369
 msgid "Show new cards in order added"
 msgstr "Näytä uudet kortit lisäysjärjestyksessä"
 
-#: ../libanki/anki/deck.py:3349
+#: ../libanki/anki/deck.py:3368
 msgid "Show new cards in random order"
 msgstr "Näytä uudet kortit satunnaisessa järjestyksessä"
 
-#: ../libanki/anki/deck.py:3351
+#: ../libanki/anki/deck.py:3370
 msgid "Show new cards in reverse order added"
 msgstr "Näytä uudet kortit käänteisessä lisäysjärjestyksessä"
 
-#: ../libanki/anki/deck.py:3356
+#: ../libanki/anki/deck.py:3375
 msgid "Spread new cards out through reviews"
 msgstr "Levitä uudet kortit läpi koko kertausten"
 
-#: ../libanki/anki/importing/__init__.py:270
+#: ../libanki/anki/importing/__init__.py:271
 msgid "Supermemo XML export (*.xml)"
 msgstr "Supermemo XML -vienti (*.xml)"
 
@@ -670,11 +695,11 @@ msgstr "Kortteja jäähyllä:"
 msgid "Text files (*.txt)"
 msgstr "Tekstitiedostot (*.txt)"
 
-#: ../libanki/anki/importing/__init__.py:266
+#: ../libanki/anki/importing/__init__.py:267
 msgid "Text separated by tabs or semicolons (*)"
 msgstr "Tab- tai puolipiste-erotettu teksti (*)"
 
-#: ../libanki/anki/deck.py:2320
+#: ../libanki/anki/deck.py:2330
 msgid "The current model didn't exist"
 msgstr "Nykyistä mallia ei ollut olemassa."
 
@@ -753,11 +778,11 @@ msgstr "Kortteja näkemättä:"
 msgid "Update tags..."
 msgstr "Päivitetään tägejä..."
 
-#: ../libanki/anki/deck.py:2395
+#: ../libanki/anki/deck.py:2405
 msgid "Updating priorities..."
 msgstr "Päivitetään prioriteetteja..."
 
-#: ../libanki/anki/deck.py:2912
+#: ../libanki/anki/deck.py:2931
 msgid "Upgrading Deck..."
 msgstr "Päivitetään pakkaa..."
 
@@ -979,3 +1004,15 @@ msgstr "tuntematon"
 
 #~ msgid "Young cards: <b>%(young)d</b> (<b>%(youngP)0.2f%%</b>)<br>"
 #~ msgstr "Nuoria kortteja: <b>%(young)d</b> (<b>%(youngP)0.2f%%</b>)<br>"
+
+#, python-format
+#~ msgid "Average factor: %.1fx"
+#~ msgstr "Keskimääräinen kerroin: %.1fx"
+
+#, python-format
+#~ msgid "Highest factor: %.1fx"
+#~ msgstr "Korkein kerroin: %.1fx"
+
+#, python-format
+#~ msgid "Lowest factor: %.1fx"
+#~ msgstr "Alin kerroin: %.1fx"
