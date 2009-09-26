@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2009-07-09 23:41+0900\n"
+"POT-Creation-Date: 2009-09-26 04:52+0900\n"
 "PO-Revision-Date: 2009-09-23 12:23+0000\n"
 "Last-Translator: Damien Elmes <Unknown>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -14,11 +14,11 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Launchpad-Export-Date: 2009-09-25 19:44+0000\n"
+"X-Launchpad-Export-Date: 2009-09-26 06:29+0000\n"
 "X-Generator: Launchpad (build Unknown)\n"
 "Language: mn\n"
 
-#: ../libanki/anki/sound.py:250
+#: ../libanki/anki/sound.py:253
 msgid ""
 "\n"
 "Error processing audio.\n"
@@ -53,7 +53,7 @@ msgstr ""
 msgid "%s ago"
 msgstr "%s-н өмнө"
 
-#: ../libanki/anki/deck.py:1317
+#: ../libanki/anki/deck.py:1316
 #, python-format
 msgid "%s copy"
 msgstr "%s хуулах"
@@ -136,6 +136,31 @@ msgid_plural "%s years<!--after>"
 msgstr[0] ""
 msgstr[1] ""
 
+#: ../libanki/anki/utils.py:53
+#, python-format
+msgid "%sd"
+msgstr ""
+
+#: ../libanki/anki/utils.py:54
+#, python-format
+msgid "%sh"
+msgstr ""
+
+#: ../libanki/anki/utils.py:52 ../libanki/anki/utils.py:55
+#, python-format
+msgid "%sm"
+msgstr ""
+
+#: ../libanki/anki/utils.py:56
+#, python-format
+msgid "%ss"
+msgstr ""
+
+#: ../libanki/anki/utils.py:51
+#, python-format
+msgid "%sy"
+msgstr ""
+
 #: ../libanki/anki/importing/csvfile.py:48
 #, python-format
 msgid "'%(row)s' had %(num1)d fields, expected %(num2)d"
@@ -208,7 +233,7 @@ msgid "Added"
 msgstr "Нэмсэн"
 
 #: ../libanki/anki/exporting.py:55 ../libanki/anki/exporting.py:242
-#: ../libanki/anki/importing/__init__.py:267
+#: ../libanki/anki/importing/__init__.py:268
 msgid "Anki Deck (*.anki)"
 msgstr ""
 
@@ -234,7 +259,7 @@ msgstr "Цагийн дундаж"
 
 #: ../libanki/anki/stats.py:427
 #, python-format
-msgid "Average factor: %.1fx"
+msgid "Average factor: %.2f"
 msgstr ""
 
 #: ../libanki/anki/stats.py:344
@@ -273,11 +298,11 @@ msgstr "Төвд"
 msgid "Changed"
 msgstr "Өөрчилсөн"
 
-#: ../libanki/anki/deck.py:1380
+#: ../libanki/anki/deck.py:1379
 msgid "Changing cards..."
 msgstr "Картуудыг өөрчилж байна..."
 
-#: ../libanki/anki/deck.py:1340
+#: ../libanki/anki/deck.py:1339
 msgid "Changing fields..."
 msgstr "Талбаруудыг өөрчилж байна..."
 
@@ -285,11 +310,11 @@ msgstr "Талбаруудыг өөрчилж байна..."
 msgid "Check Media DB"
 msgstr "Мэдиа өгөгдлийн саныг шалгах"
 
-#: ../libanki/anki/deck.py:2301
+#: ../libanki/anki/deck.py:2311
 msgid "Checking integrity..."
 msgstr "Чанарыг шалгаж байна..."
 
-#: ../libanki/anki/deck.py:2311
+#: ../libanki/anki/deck.py:2321
 msgid "Checking schema..."
 msgstr "Cхемийг шалгаж байна..."
 
@@ -305,15 +330,15 @@ msgstr ""
 msgid "Couldn't determine format of file."
 msgstr ""
 
-#: ../libanki/anki/importing/__init__.py:269
+#: ../libanki/anki/importing/__init__.py:270
 msgid "CueCard Deck (*.wcu)"
 msgstr ""
 
-#: ../libanki/anki/deck.py:3376
+#: ../libanki/anki/deck.py:3395
 msgid "Custom failed cards handling"
 msgstr "Дампуурсан картын тохируулсан боловсруулалт"
 
-#: ../libanki/anki/deck.py:2304
+#: ../libanki/anki/deck.py:2314
 msgid ""
 "Database file is damaged.\n"
 "Please restore from automatic backup (see FAQ)."
@@ -332,11 +357,11 @@ msgstr "<b>%s</b>-н өмнө<br> цуглуулгыг үүсгэсэн"
 msgid "Deck life"
 msgstr ""
 
-#: ../libanki/anki/deck.py:2696
+#: ../libanki/anki/deck.py:2709
 msgid "Deck missing core table"
 msgstr ""
 
-#: ../libanki/anki/deck.py:2314
+#: ../libanki/anki/deck.py:2324
 msgid "Deck was missing a model"
 msgstr "Цуглуулгаас нэг зүйл сураггүй алга болсон"
 
@@ -348,44 +373,44 @@ msgstr "Хуучин лавлахыг устгах..."
 msgid "Delete unused files..."
 msgstr "Хэрэглээгүй файлуудыг устга"
 
-#: ../libanki/anki/deck.py:2349
+#: ../libanki/anki/deck.py:2359
 #, python-format
 msgid "Deleted %d card with missing fact"
 msgid_plural "Deleted %d cards with missing fact"
 msgstr[0] "Баримтгүй картыг %d устгасан"
 
-#: ../libanki/anki/deck.py:2361
+#: ../libanki/anki/deck.py:2371
 #, python-format
 msgid "Deleted %d card with no card template"
 msgid_plural "Deleted %d cards with no card template"
 msgstr[0] "%d бэлдэцгүй картыг устгасан"
 
-#: ../libanki/anki/deck.py:2376
+#: ../libanki/anki/deck.py:2386
 #, python-format
 msgid "Deleted %d dangling field"
 msgid_plural "Deleted %d dangling fields"
 msgstr[0] "%d унжиж байгаа талбарыг устгасан"
 
-#: ../libanki/anki/deck.py:2338
+#: ../libanki/anki/deck.py:2348
 #, python-format
 msgid "Deleted %d fact with missing fields"
 msgid_plural "Deleted %d facts with missing fields"
 msgstr[0] "%d талбар сураггүй алга болсон баримтыг устгасан"
 
-#: ../libanki/anki/deck.py:2367
+#: ../libanki/anki/deck.py:2377
 #, python-format
 msgid "Deleted %d fact with no cards"
 msgid_plural "Deleted %d facts with no cards"
 msgstr[0] "%d картгүй баримтыг устгасан"
 
-#: ../libanki/anki/deck.py:2328
+#: ../libanki/anki/deck.py:2338
 #, python-format
 msgid "Deleted %d field with missing field model"
 msgid_plural "Deleted %d fields with missing field model"
 msgstr[0] ""
 msgstr[1] ""
 
-#: ../libanki/anki/deck.py:2380
+#: ../libanki/anki/deck.py:2390
 msgid "Deleted: "
 msgstr ""
 
@@ -421,7 +446,7 @@ msgstr "Экспортолж байна..."
 msgid "Facts in tab-separated text file (*.txt)"
 msgstr "Цахилгаанаар тусгаарласан утгуудтай баримтын файл (*.txt)"
 
-#: ../libanki/anki/deck.py:2746
+#: ../libanki/anki/deck.py:2760
 msgid "File is in use by another process"
 msgstr "Файл өөр процессоор хэрэгжүүлж байна"
 
@@ -439,7 +464,7 @@ msgstr "Эхлээд үзсэн картууд:"
 
 #: ../libanki/anki/stats.py:429
 #, python-format
-msgid "Highest factor: %.1fx"
+msgid "Highest factor: %.2f"
 msgstr ""
 
 #: ../libanki/anki/importing/__init__.py:57
@@ -491,7 +516,7 @@ msgstr "Зүүн"
 
 #: ../libanki/anki/stats.py:425
 #, python-format
-msgid "Lowest factor: %.1fx"
+msgid "Lowest factor: %.2f"
 msgstr ""
 
 #: ../libanki/anki/graphs.py:151 ../libanki/anki/graphs.py:177
@@ -517,7 +542,7 @@ msgstr "MediaMissing"
 msgid "Missing required/unique field '%(field)s'"
 msgstr "'%(field)s' гэдэг хэрэгтэй/цор ганцын талбар сураггүй алга болсон"
 
-#: ../libanki/anki/importing/__init__.py:268
+#: ../libanki/anki/importing/__init__.py:269
 msgid "Mnemosyne Deck (*.mem)"
 msgstr ""
 
@@ -541,39 +566,39 @@ msgstr "Дахин давтсан карт байхгүй."
 msgid "Please add some cards first."
 msgstr "Эхлээд картуудыг нэмнэ уу?"
 
-#: ../libanki/anki/deck.py:2558
+#: ../libanki/anki/deck.py:2571
 msgid "Processing..."
 msgstr "Хийж байна..."
 
-#: ../libanki/anki/deck.py:2398
+#: ../libanki/anki/deck.py:2408
 msgid "Rebuilding QA cache..."
 msgstr "Асуулт, хариултын ойг дахин барж байна..."
 
-#: ../libanki/anki/deck.py:2414
+#: ../libanki/anki/deck.py:2424
 msgid "Rebuilding counts..."
 msgstr "Тооцоонуудыг дахин барж байна..."
 
-#: ../libanki/anki/deck.py:2392
+#: ../libanki/anki/deck.py:2402
 msgid "Rebuilding tag cache..."
 msgstr "Шошгын ойг дахин барж байна..."
 
-#: ../libanki/anki/deck.py:2412
+#: ../libanki/anki/deck.py:2422
 msgid "Rebuilding types..."
 msgstr "Төрөлтүүдийг дахин барж байна..."
 
-#: ../libanki/anki/deck.py:3363
+#: ../libanki/anki/deck.py:3382
 msgid "Review cards from largest interval"
 msgstr "Зүйлээс хамгийн томоос нь картуудыг давтах"
 
-#: ../libanki/anki/deck.py:3364
+#: ../libanki/anki/deck.py:3383
 msgid "Review cards from smallest interval"
 msgstr "Зүйлээс хамгийн багаас нь картуудыг давтах"
 
-#: ../libanki/anki/deck.py:3365
+#: ../libanki/anki/deck.py:3384
 msgid "Review cards in order due"
 msgstr "Дахин давтахын дарааллаар картуудыг давтах"
 
-#: ../libanki/anki/deck.py:3366
+#: ../libanki/anki/deck.py:3385
 msgid "Review cards in random order"
 msgstr "Санамсаргүй дарааллаар картуудыг давтах"
 
@@ -589,51 +614,51 @@ msgstr "Баруун"
 msgid "Scan fields..."
 msgstr "Талбаруудыг хайх..."
 
-#: ../libanki/anki/deck.py:3372
+#: ../libanki/anki/deck.py:3391
 msgid "Show failed cards at end"
 msgstr "Дампуурсан картууд сүүлт үзүүлэх"
 
-#: ../libanki/anki/deck.py:3373
+#: ../libanki/anki/deck.py:3392
 msgid "Show failed cards in 10 minutes"
 msgstr "Дампуурсан картууд 10 минутын дараа үзүүлэх"
 
-#: ../libanki/anki/deck.py:3375
+#: ../libanki/anki/deck.py:3394
 msgid "Show failed cards in 3 days"
 msgstr "Дампуурсан картууд 3 хоногийн дараа үзүүлэх"
 
-#: ../libanki/anki/deck.py:3374
+#: ../libanki/anki/deck.py:3393
 msgid "Show failed cards in 8 hours"
 msgstr "Дампуурсан картууд 8 цагийн дараа үзүүлэх"
 
-#: ../libanki/anki/deck.py:3371
+#: ../libanki/anki/deck.py:3390
 msgid "Show failed cards soon"
 msgstr "Дампуурсан картууд эрт үзүүлэх"
 
-#: ../libanki/anki/deck.py:3357
+#: ../libanki/anki/deck.py:3376
 msgid "Show new cards after all other cards"
 msgstr "Шинэ картыг бүх хуучин картын дараа үзэх"
 
-#: ../libanki/anki/deck.py:3358
+#: ../libanki/anki/deck.py:3377
 msgid "Show new cards before reviews"
 msgstr "Шинэ картыг бүх хуучин картын өмнө үзэх"
 
-#: ../libanki/anki/deck.py:3350
+#: ../libanki/anki/deck.py:3369
 msgid "Show new cards in order added"
 msgstr "Шинэ картыг нэмсэн дарааллаар үзэх"
 
-#: ../libanki/anki/deck.py:3349
+#: ../libanki/anki/deck.py:3368
 msgid "Show new cards in random order"
 msgstr "Шинэ картыг санамсаргүй дарааллаар үзэх"
 
-#: ../libanki/anki/deck.py:3351
+#: ../libanki/anki/deck.py:3370
 msgid "Show new cards in reverse order added"
 msgstr "Шинэ картыг арын нэмсэн дарааллаар үзэх"
 
-#: ../libanki/anki/deck.py:3356
+#: ../libanki/anki/deck.py:3375
 msgid "Spread new cards out through reviews"
 msgstr "Шинэ картыг давталтаар тэнцүү хуваах"
 
-#: ../libanki/anki/importing/__init__.py:270
+#: ../libanki/anki/importing/__init__.py:271
 msgid "Supermemo XML export (*.xml)"
 msgstr ""
 
@@ -645,11 +670,11 @@ msgstr ""
 msgid "Text files (*.txt)"
 msgstr "Текстийн файлууд (*.txt)"
 
-#: ../libanki/anki/importing/__init__.py:266
+#: ../libanki/anki/importing/__init__.py:267
 msgid "Text separated by tabs or semicolons (*)"
 msgstr "Цахилгаанаар эсвэл цэгтэй таслалаар тусгаарласан утгуудтай текст (*)"
 
-#: ../libanki/anki/deck.py:2320
+#: ../libanki/anki/deck.py:2330
 msgid "The current model didn't exist"
 msgstr "Одоогийн зүйл байхгүй"
 
@@ -726,11 +751,11 @@ msgstr "Үзээгүй картууд нь:"
 msgid "Update tags..."
 msgstr "Шошгыг шинэчлэх..."
 
-#: ../libanki/anki/deck.py:2395
+#: ../libanki/anki/deck.py:2405
 msgid "Updating priorities..."
 msgstr "Яарлыг шинэчилж байна..."
 
-#: ../libanki/anki/deck.py:2912
+#: ../libanki/anki/deck.py:2931
 msgid "Upgrading Deck..."
 msgstr "Цуглуулгыг шинэчилж байна..."
 

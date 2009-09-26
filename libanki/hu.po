@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: anki\n"
 "Report-Msgid-Bugs-To: FULL NAME <EMAIL@ADDRESS>\n"
-"POT-Creation-Date: 2009-07-09 23:41+0900\n"
+"POT-Creation-Date: 2009-09-26 04:52+0900\n"
 "PO-Revision-Date: 2009-09-04 11:22+0000\n"
 "Last-Translator: Damien Elmes <Unknown>\n"
 "Language-Team: Hungarian <hu@li.org>\n"
@@ -15,10 +15,10 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Launchpad-Export-Date: 2009-09-25 19:44+0000\n"
+"X-Launchpad-Export-Date: 2009-09-26 06:29+0000\n"
 "X-Generator: Launchpad (build Unknown)\n"
 
-#: ../libanki/anki/sound.py:250
+#: ../libanki/anki/sound.py:253
 msgid ""
 "\n"
 "Error processing audio.\n"
@@ -53,7 +53,7 @@ msgstr ""
 msgid "%s ago"
 msgstr "%s"
 
-#: ../libanki/anki/deck.py:1317
+#: ../libanki/anki/deck.py:1316
 #, python-format
 msgid "%s copy"
 msgstr "%s másolata"
@@ -142,6 +142,31 @@ msgid_plural "%s years<!--after>"
 msgstr[0] "%s év<!--after>"
 msgstr[1] "%s év<!--after>"
 
+#: ../libanki/anki/utils.py:53
+#, python-format
+msgid "%sd"
+msgstr ""
+
+#: ../libanki/anki/utils.py:54
+#, python-format
+msgid "%sh"
+msgstr ""
+
+#: ../libanki/anki/utils.py:52 ../libanki/anki/utils.py:55
+#, python-format
+msgid "%sm"
+msgstr ""
+
+#: ../libanki/anki/utils.py:56
+#, python-format
+msgid "%ss"
+msgstr ""
+
+#: ../libanki/anki/utils.py:51
+#, python-format
+msgid "%sy"
+msgstr ""
+
 #: ../libanki/anki/importing/csvfile.py:48
 #, python-format
 msgid "'%(row)s' had %(num1)d fields, expected %(num2)d"
@@ -222,7 +247,7 @@ msgid "Added"
 msgstr "Hozzáadva"
 
 #: ../libanki/anki/exporting.py:55 ../libanki/anki/exporting.py:242
-#: ../libanki/anki/importing/__init__.py:267
+#: ../libanki/anki/importing/__init__.py:268
 msgid "Anki Deck (*.anki)"
 msgstr "Anki Csomag (*.anki)"
 
@@ -248,8 +273,8 @@ msgstr "Átlagos idő:"
 
 #: ../libanki/anki/stats.py:427
 #, python-format
-msgid "Average factor: %.1fx"
-msgstr "Átlagos érték: %1.fx"
+msgid "Average factor: %.2f"
+msgstr ""
 
 #: ../libanki/anki/stats.py:344
 msgid "Average interval: "
@@ -287,11 +312,11 @@ msgstr "Közép"
 msgid "Changed"
 msgstr "Módosítva"
 
-#: ../libanki/anki/deck.py:1380
+#: ../libanki/anki/deck.py:1379
 msgid "Changing cards..."
 msgstr "Kártyák módosítása..."
 
-#: ../libanki/anki/deck.py:1340
+#: ../libanki/anki/deck.py:1339
 msgid "Changing fields..."
 msgstr "Mezők módosítása..."
 
@@ -299,11 +324,11 @@ msgstr "Mezők módosítása..."
 msgid "Check Media DB"
 msgstr "Media DB ellenőrzése"
 
-#: ../libanki/anki/deck.py:2301
+#: ../libanki/anki/deck.py:2311
 msgid "Checking integrity..."
 msgstr "Integritás vizsgálata..."
 
-#: ../libanki/anki/deck.py:2311
+#: ../libanki/anki/deck.py:2321
 msgid "Checking schema..."
 msgstr "Séma ellenőrzése..."
 
@@ -319,15 +344,15 @@ msgstr "Helyes válaszok"
 msgid "Couldn't determine format of file."
 msgstr "Nem sikerült megállapítani a fájlformátumot."
 
-#: ../libanki/anki/importing/__init__.py:269
+#: ../libanki/anki/importing/__init__.py:270
 msgid "CueCard Deck (*.wcu)"
 msgstr "CueCard Csomag (*.wcu)"
 
-#: ../libanki/anki/deck.py:3376
+#: ../libanki/anki/deck.py:3395
 msgid "Custom failed cards handling"
 msgstr "Az elrontott kártyákat egyedi módon kezeli"
 
-#: ../libanki/anki/deck.py:2304
+#: ../libanki/anki/deck.py:2314
 msgid ""
 "Database file is damaged.\n"
 "Please restore from automatic backup (see FAQ)."
@@ -348,11 +373,11 @@ msgstr "Csomag kora: <b>%s</b><br>"
 msgid "Deck life"
 msgstr "A kezdetektől"
 
-#: ../libanki/anki/deck.py:2696
+#: ../libanki/anki/deck.py:2709
 msgid "Deck missing core table"
 msgstr "A pakli központi táblája hiányzik"
 
-#: ../libanki/anki/deck.py:2314
+#: ../libanki/anki/deck.py:2324
 msgid "Deck was missing a model"
 msgstr "A csomagból hiányzott egy modell"
 
@@ -364,49 +389,49 @@ msgstr "Elavult hivatkozások törlése..."
 msgid "Delete unused files..."
 msgstr "Nem használt fájlok törlése..."
 
-#: ../libanki/anki/deck.py:2349
+#: ../libanki/anki/deck.py:2359
 #, python-format
 msgid "Deleted %d card with missing fact"
 msgid_plural "Deleted %d cards with missing fact"
 msgstr[0] "%d tétel nélküli kártya törölve"
 msgstr[1] "%d tétel nélküli kártya törölve"
 
-#: ../libanki/anki/deck.py:2361
+#: ../libanki/anki/deck.py:2371
 #, python-format
 msgid "Deleted %d card with no card template"
 msgid_plural "Deleted %d cards with no card template"
 msgstr[0] "%d sablon nélküli kártya törölve"
 msgstr[1] "%d sablon nélküli kártya törölve"
 
-#: ../libanki/anki/deck.py:2376
+#: ../libanki/anki/deck.py:2386
 #, python-format
 msgid "Deleted %d dangling field"
 msgid_plural "Deleted %d dangling fields"
 msgstr[0] "%d csellengő mező törölve"
 msgstr[1] "%d csellengő mező törölve"
 
-#: ../libanki/anki/deck.py:2338
+#: ../libanki/anki/deck.py:2348
 #, python-format
 msgid "Deleted %d fact with missing fields"
 msgid_plural "Deleted %d facts with missing fields"
 msgstr[0] "%d tény törölve hiányzó mezők miatt"
 msgstr[1] "%d tény törölve hiányzó mezők miatt"
 
-#: ../libanki/anki/deck.py:2367
+#: ../libanki/anki/deck.py:2377
 #, python-format
 msgid "Deleted %d fact with no cards"
 msgid_plural "Deleted %d facts with no cards"
 msgstr[0] "%d kártya nélküli tétel törölve"
 msgstr[1] "%d kártya nélküli tétel törölve"
 
-#: ../libanki/anki/deck.py:2328
+#: ../libanki/anki/deck.py:2338
 #, python-format
 msgid "Deleted %d field with missing field model"
 msgid_plural "Deleted %d fields with missing field model"
 msgstr[0] "%d modell nélküli mező törölve"
 msgstr[1] "%d modell nélküli mező törölve"
 
-#: ../libanki/anki/deck.py:2380
+#: ../libanki/anki/deck.py:2390
 msgid "Deleted: "
 msgstr "Törölve: "
 
@@ -442,7 +467,7 @@ msgstr "Exportálás..."
 msgid "Facts in tab-separated text file (*.txt)"
 msgstr "Tételek tabulátorral tagolt szövegfájlban (*.txt)"
 
-#: ../libanki/anki/deck.py:2746
+#: ../libanki/anki/deck.py:2760
 msgid "File is in use by another process"
 msgstr "A fájlt másik folyamat használja"
 
@@ -460,8 +485,8 @@ msgstr "Először látott kártyák:"
 
 #: ../libanki/anki/stats.py:429
 #, python-format
-msgid "Highest factor: %.1fx"
-msgstr "Legmagasabb érték: %.1fx"
+msgid "Highest factor: %.2f"
+msgstr ""
 
 #: ../libanki/anki/importing/__init__.py:57
 #: ../libanki/anki/importing/anki10.py:30
@@ -512,8 +537,8 @@ msgstr "Bal"
 
 #: ../libanki/anki/stats.py:425
 #, python-format
-msgid "Lowest factor: %.1fx"
-msgstr "Legalacsonyabb érték: %.1fx"
+msgid "Lowest factor: %.2f"
+msgstr ""
 
 #: ../libanki/anki/graphs.py:151 ../libanki/anki/graphs.py:177
 #: ../libanki/anki/graphs.py:335
@@ -538,7 +563,7 @@ msgstr "MediaMissing"
 msgid "Missing required/unique field '%(field)s'"
 msgstr "Hiányzik a '%(field)s' kötelező/egyedi mező"
 
-#: ../libanki/anki/importing/__init__.py:268
+#: ../libanki/anki/importing/__init__.py:269
 msgid "Mnemosyne Deck (*.mem)"
 msgstr "Mnemosyne Csomag (*.mem)"
 
@@ -562,39 +587,39 @@ msgstr "Nincs átnézendő kártya."
 msgid "Please add some cards first."
 msgstr "Kérlek, előbb adj hozzá néhány kártyát."
 
-#: ../libanki/anki/deck.py:2558
+#: ../libanki/anki/deck.py:2571
 msgid "Processing..."
 msgstr "Feldolgozás..."
 
-#: ../libanki/anki/deck.py:2398
+#: ../libanki/anki/deck.py:2408
 msgid "Rebuilding QA cache..."
 msgstr "QA gyorsítótár újraépítése..."
 
-#: ../libanki/anki/deck.py:2414
+#: ../libanki/anki/deck.py:2424
 msgid "Rebuilding counts..."
 msgstr "Újraszámolás..."
 
-#: ../libanki/anki/deck.py:2392
+#: ../libanki/anki/deck.py:2402
 msgid "Rebuilding tag cache..."
 msgstr "Címkegyorsítótár újraépítése..."
 
-#: ../libanki/anki/deck.py:2412
+#: ../libanki/anki/deck.py:2422
 msgid "Rebuilding types..."
 msgstr "Típusok újraépítése..."
 
-#: ../libanki/anki/deck.py:3363
+#: ../libanki/anki/deck.py:3382
 msgid "Review cards from largest interval"
 msgstr "A régebben látott kártyát hamarabb mutassa"
 
-#: ../libanki/anki/deck.py:3364
+#: ../libanki/anki/deck.py:3383
 msgid "Review cards from smallest interval"
 msgstr "A kevésbé rég látott kártyákat mutassa előbb"
 
-#: ../libanki/anki/deck.py:3365
+#: ../libanki/anki/deck.py:3384
 msgid "Review cards in order due"
 msgstr "A kártyákat esedékesség szerint mutassa"
 
-#: ../libanki/anki/deck.py:3366
+#: ../libanki/anki/deck.py:3385
 msgid "Review cards in random order"
 msgstr "A kártyákat véletlen sorrendben mutassa"
 
@@ -610,51 +635,51 @@ msgstr "Jobb"
 msgid "Scan fields..."
 msgstr "Mezők vizsgálata..."
 
-#: ../libanki/anki/deck.py:3372
+#: ../libanki/anki/deck.py:3391
 msgid "Show failed cards at end"
 msgstr "Az elrontott kártyákat a végén mutassa"
 
-#: ../libanki/anki/deck.py:3373
+#: ../libanki/anki/deck.py:3392
 msgid "Show failed cards in 10 minutes"
 msgstr "Az elrontott kártyákat 10 perc múlva mutassa"
 
-#: ../libanki/anki/deck.py:3375
+#: ../libanki/anki/deck.py:3394
 msgid "Show failed cards in 3 days"
 msgstr "Az elrontott kártyákat 3 nap múlva mutassa"
 
-#: ../libanki/anki/deck.py:3374
+#: ../libanki/anki/deck.py:3393
 msgid "Show failed cards in 8 hours"
 msgstr "Az elrontott kártyákat 8 óra múlva mutassa"
 
-#: ../libanki/anki/deck.py:3371
+#: ../libanki/anki/deck.py:3390
 msgid "Show failed cards soon"
 msgstr "Az elrontott kártyákat azonnal mutassa"
 
-#: ../libanki/anki/deck.py:3357
+#: ../libanki/anki/deck.py:3376
 msgid "Show new cards after all other cards"
 msgstr "Az új kártyákat a többi kártya után mutassa"
 
-#: ../libanki/anki/deck.py:3358
+#: ../libanki/anki/deck.py:3377
 msgid "Show new cards before reviews"
 msgstr "Az új kártyákat a többi kártya előtt mutassa"
 
-#: ../libanki/anki/deck.py:3350
+#: ../libanki/anki/deck.py:3369
 msgid "Show new cards in order added"
 msgstr "Az újakat a hozzáadás sorrendjében mutassa"
 
-#: ../libanki/anki/deck.py:3349
+#: ../libanki/anki/deck.py:3368
 msgid "Show new cards in random order"
 msgstr "Az újakat véletlen sorrendben mutassa"
 
-#: ../libanki/anki/deck.py:3351
+#: ../libanki/anki/deck.py:3370
 msgid "Show new cards in reverse order added"
 msgstr "Az újakat a hozzáadás fordított sorrendjében mutassa"
 
-#: ../libanki/anki/deck.py:3356
+#: ../libanki/anki/deck.py:3375
 msgid "Spread new cards out through reviews"
 msgstr "Az új kártyákat keverje a leckébe"
 
-#: ../libanki/anki/importing/__init__.py:270
+#: ../libanki/anki/importing/__init__.py:271
 msgid "Supermemo XML export (*.xml)"
 msgstr "Supermemo XML export (*.xml)"
 
@@ -666,11 +691,11 @@ msgstr "Felfüggesztett kártyák:"
 msgid "Text files (*.txt)"
 msgstr "Szövegfájlok (*.txt)"
 
-#: ../libanki/anki/importing/__init__.py:266
+#: ../libanki/anki/importing/__init__.py:267
 msgid "Text separated by tabs or semicolons (*)"
 msgstr "Tabbal vagy pontosvesszővel elválasztott szöveg (*)"
 
-#: ../libanki/anki/deck.py:2320
+#: ../libanki/anki/deck.py:2330
 msgid "The current model didn't exist"
 msgstr "A jelenlegi modell nem létezett"
 
@@ -749,11 +774,11 @@ msgstr "Nem látott kártyák:"
 msgid "Update tags..."
 msgstr "Címkék frissítése..."
 
-#: ../libanki/anki/deck.py:2395
+#: ../libanki/anki/deck.py:2405
 msgid "Updating priorities..."
 msgstr "Prioritások frissítése..."
 
-#: ../libanki/anki/deck.py:2912
+#: ../libanki/anki/deck.py:2931
 msgid "Upgrading Deck..."
 msgstr "Csomag frissítése..."
 
@@ -796,3 +821,15 @@ msgstr "%s múlva"
 #: ../libanki/anki/deck.py:763
 msgid "unknown"
 msgstr "ismeretlen"
+
+#, python-format
+#~ msgid "Average factor: %.1fx"
+#~ msgstr "Átlagos érték: %1.fx"
+
+#, python-format
+#~ msgid "Highest factor: %.1fx"
+#~ msgstr "Legmagasabb érték: %.1fx"
+
+#, python-format
+#~ msgid "Lowest factor: %.1fx"
+#~ msgstr "Legalacsonyabb érték: %.1fx"
