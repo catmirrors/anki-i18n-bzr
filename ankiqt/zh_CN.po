@@ -9,14 +9,14 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2009-09-27 04:12+0900\n"
-"PO-Revision-Date: 2009-09-26 07:35+0000\n"
-"Last-Translator: Dempf <amasover@gmail.com>\n"
+"PO-Revision-Date: 2009-09-27 17:46+0000\n"
+"Last-Translator: Jonathan Lumb <Unknown>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Launchpad-Export-Date: 2009-09-27 06:21+0000\n"
+"X-Launchpad-Export-Date: 2009-09-28 06:15+0000\n"
 "X-Generator: Launchpad (build Unknown)\n"
 
 #: ../ankiqt/ankiqt/ui/status.py:250
@@ -32,7 +32,7 @@ msgstr ""
 "\n"
 "<h2>计时器</h2>\n"
 "Anki会记录你学习卡片所用的时间。<br>\n"
-"这个时间只用来计算ETA（预计完成时间），而不影响<br>\n"
+"这个时间只用来计算 ETA（预计完成时间），而不影响<br>\n"
 "卡片复习时间的安排。<br><br>\n"
 "你应该尽量在十秒钟以内回答出问题。<br>\n"
 "点击<b>计时器</b>以获得更多信息。"
@@ -101,14 +101,13 @@ msgstr[0] "%(a)d文件导出到%(b)s.原始文件夹。"
 #, python-format
 msgid "%(a)d of %(b)d fact updated"
 msgid_plural "%(a)d of %(b)d facts updated"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "更改了%(b)d张卡片中的%(a)d张."
 
 #: ../ankiqt/ankiqt/ui/deckproperties.py:108
 #, python-format
 msgid "%(name)s [%(facts)d fact]"
 msgid_plural "%(name)s [%(facts)d facts]"
-msgstr[0] "%(name)s [包含%(facts)d个项目]"
+msgstr[0] "%(name)s [包含%(facts)d个卡片]"
 
 #: ../ankiqt/ankiqt/ui/status.py:231 ../ankiqt/ankiqt/ui/status.py:233
 #: ../ankiqt/ankiqt/ui/status.py:238 ../ankiqt/ankiqt/ui/status.py:242
@@ -279,7 +278,7 @@ msgstr "论坛(&F)..."
 
 #: ../ankiqt/ankiqt/forms/main.py:1508
 msgid "&Full Database Check..."
-msgstr ""
+msgstr "进行完整的数据库检查(&F)"
 
 #: ../ankiqt/ankiqt/forms/cardlist.py:302
 msgid "&Generate Cards..."
@@ -339,7 +338,7 @@ msgstr "打开(&O)..."
 
 #: ../ankiqt/ankiqt/forms/main.py:1473
 msgid "&Optimize Database"
-msgstr ""
+msgstr "优化数据库(&O)"
 
 #: ../ankiqt/ankiqt/forms/main.py:1438
 msgid "&Preferences"
@@ -351,7 +350,7 @@ msgstr "上一张卡片"
 
 #: ../ankiqt/ankiqt/forms/main.py:1471
 msgid "&Quick Database Check"
-msgstr ""
+msgstr "快速数据库检查(&Q)"
 
 #: ../ankiqt/ankiqt/forms/main.py:1497
 msgid "&Record Noise Profile..."
@@ -605,7 +604,7 @@ msgstr "<b>要追加的标签</b>:"
 
 #: ../ankiqt/ankiqt/forms/modelproperties.py:295
 msgid "<b>Tags</b>"
-msgstr ""
+msgstr "<b>标签</b>"
 
 #: ../ankiqt/ankiqt/ui/getshared.py:114
 #, python-format
@@ -618,6 +617,13 @@ msgid ""
 "<b>Modified</b>: %(mod)s ago<br>\n"
 "<br>%(description)s"
 msgstr ""
+"<b>标题</b>: %(title)s<br>\n"
+"<b>标签</b>: %(tags)s<br>\n"
+"<b>大小</b>: %(size)0.2fKB<br>\n"
+"<b>上传者</b>: %(author)s<br>\n"
+"<b>下载次数</b>: %(count)s<br>\n"
+"<b>修改时间</b>: %(mod)s ago<br>\n"
+"<br>%(description)s"
 
 #: ../ankiqt/ankiqt/forms/deckproperties.py:337
 msgid "<b>Very High Priority</b>"
@@ -636,7 +642,7 @@ msgstr ""
 
 #: ../ankiqt/ankiqt/ui/sync.py:158
 msgid "<br><br>Checking deck subscriptions..."
-msgstr ""
+msgstr "<br><br>正在检查卡片组订阅..."
 
 #: ../ankiqt/ankiqt/ui/graphs.py:206
 msgid "<h1>Added</h1>"
@@ -886,7 +892,7 @@ msgstr "添加材料"
 
 #: ../ankiqt/ankiqt/forms/addmodel.py:43
 msgid "Add Model"
-msgstr ""
+msgstr "添加模板"
 
 #: ../ankiqt/ankiqt/ui/cardlist.py:829
 msgid "Add Tags"
@@ -949,7 +955,7 @@ msgstr "回答允许是空白"
 
 #: ../ankiqt/ankiqt/ui/main.py:1822
 msgid "Already cramming. Please close this deck first."
-msgstr ""
+msgstr "已经在临时抱佛脚。请先将此卡片组关闭。"
 
 #: ../ankiqt/ankiqt/ui/main.py:1190
 #, python-format
@@ -966,7 +972,7 @@ msgstr "使用另一套软件皮肤"
 
 #: ../ankiqt/ankiqt/forms/preferences.py:366
 msgid "Always open last deck on startup"
-msgstr ""
+msgstr "启动时总是打开上次使用的卡片组"
 
 #: ../ankiqt/ankiqt/ui/facteditor.py:954
 #, python-format
