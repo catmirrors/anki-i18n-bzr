@@ -8,15 +8,15 @@ msgstr ""
 "Project-Id-Version: anki\n"
 "Report-Msgid-Bugs-To: FULL NAME <EMAIL@ADDRESS>\n"
 "POT-Creation-Date: 2009-09-30 17:32+0900\n"
-"PO-Revision-Date: 2009-10-16 08:28+0000\n"
-"Last-Translator: Damien Elmes <Unknown>\n"
+"PO-Revision-Date: 2009-10-17 20:45+0000\n"
+"Last-Translator: Mohammed Jammaz <enr666@gmail.com>\n"
 "Language-Team: Arabic <ar@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n % 100 >= "
 "3 && n % 100 <= 10 ? 3 : n % 100 >= 11 && n % 100 <= 99 ? 4 : 5;\n"
-"X-Launchpad-Export-Date: 2009-10-17 07:13+0000\n"
+"X-Launchpad-Export-Date: 2009-10-18 07:07+0000\n"
 "X-Generator: Launchpad (build Unknown)\n"
 
 #: ../libanki/anki/sound.py:255
@@ -44,6 +44,9 @@ msgid ""
 "disable\n"
 "all but one card template."
 msgstr ""
+"\n"
+"المستورد الحالي يدعم قالب بطاقة واحدة فقط. فضلا قم بتعطيل\n"
+"الجميع باستثناء قالب بطاقة واحدة."
 
 #: ../libanki/anki/stats.py:272 ../libanki/anki/stats.py:279
 #: ../libanki/anki/stats.py:302
@@ -127,11 +130,11 @@ msgstr[5] "%s دقيقة<!--after>"
 msgid "%s month"
 msgid_plural "%s months"
 msgstr[0] "%s شهر"
-msgstr[1] "%s شهر"
-msgstr[2] "%s شهر"
-msgstr[3] ""
-msgstr[4] "%s شهرا"
-msgstr[5] "%s شهر"
+msgstr[1] "%s شهور"
+msgstr[2] "%s شهور"
+msgstr[3] "%s شهور"
+msgstr[4] "%s شهور"
+msgstr[5] "%s شهور"
 
 #: ../libanki/anki/utils.py:43
 #, python-format
@@ -161,6 +164,10 @@ msgid "%s second<!--after>"
 msgid_plural "%s seconds<!--after>"
 msgstr[0] "%s ثانية<!--after>"
 msgstr[1] "%s ثواني<!--after>"
+msgstr[2] "%s ثواني<!--after>"
+msgstr[3] "%s ثواني<!--after>"
+msgstr[4] "%s ثواني<!--after>"
+msgstr[5] "%s ثواني<!--after>"
 
 #: ../libanki/anki/utils.py:33
 #, python-format
@@ -187,32 +194,32 @@ msgstr[5] "%s سنة<!--after>"
 #: ../libanki/anki/utils.py:53
 #, python-format
 msgid "%sd"
-msgstr ""
+msgstr "%sd"
 
 #: ../libanki/anki/utils.py:54
 #, python-format
 msgid "%sh"
-msgstr ""
+msgstr "%sh"
 
 #: ../libanki/anki/utils.py:52 ../libanki/anki/utils.py:55
 #, python-format
 msgid "%sm"
-msgstr ""
+msgstr "%sm"
 
 #: ../libanki/anki/utils.py:56
 #, python-format
 msgid "%ss"
-msgstr ""
+msgstr "%ss"
 
 #: ../libanki/anki/utils.py:51
 #, python-format
 msgid "%sy"
-msgstr ""
+msgstr "%sy"
 
 #: ../libanki/anki/importing/csvfile.py:48
 #, python-format
 msgid "'%(row)s' had %(num1)d fields, expected %(num2)d"
-msgstr ""
+msgstr "'%(row)s' لديه%(num1)d حفول, متوقعة %(num2)d"
 
 #: ../libanki/anki/stats.py:362 ../libanki/anki/stats.py:366
 #: ../libanki/anki/stats.py:370
@@ -271,6 +278,14 @@ msgid ""
 "<tr><td>Stats</td><td>%(ls)s</td><td>%(rs)s</td></tr>\n"
 "</table>"
 msgstr ""
+"<table>\n"
+"<tr><td><b>Added/Changed&nbsp;&nbsp;&nbsp;</b></td>\n"
+"<td><b>Here&nbsp;&nbsp;&nbsp;</b></td><td><b>السيرفر</b></td></tr>\n"
+"<tr><td>البطاقات</td><td>%(lc)d</td><td>%(rc)d</td></tr>\n"
+"<tr><td>الحقائق</td><td>%(lf)d</td><td>%(rf)d</td></tr>\n"
+"<tr><td>النماذج</td><td>%(lm)d</td><td>%(rm)d</td></tr>\n"
+"<tr><td>الإحصائيات</td><td>%(ls)s</td><td>%(rs)s</td></tr>\n"
+"</table>"
 
 #: ../libanki/anki/stats.py:354
 msgid "Active cards:"
@@ -308,7 +323,7 @@ msgstr "معدل الوقت"
 #: ../libanki/anki/stats.py:427
 #, python-format
 msgid "Average factor: %.2f"
-msgstr ""
+msgstr "العامل المتوسط: %.2f"
 
 #: ../libanki/anki/stats.py:344
 msgid "Average interval: "
@@ -324,7 +339,7 @@ msgstr "سهولة البطاقة"
 
 #: ../libanki/anki/stats.py:335
 msgid "Card Maturity"
-msgstr ""
+msgstr "نضج البطاقة"
 
 #: ../libanki/anki/stats.py:353
 msgid "Card State"
@@ -332,11 +347,11 @@ msgstr "حالة البطاقة"
 
 #: ../libanki/anki/stats.py:293
 msgid "Card Template"
-msgstr ""
+msgstr "نموذج البطاقة"
 
 #: ../libanki/anki/exporting.py:243
 msgid "Cards in tab-separated text file (*.txt)"
-msgstr ""
+msgstr "البطاقات في ملف نصي مفصولة بـ tab التاب  (*.txt)"
 
 #: ../libanki/anki/models.py:27
 msgid "Center"
@@ -364,11 +379,11 @@ msgstr "فحص الاخطاء..."
 
 #: ../libanki/anki/deck.py:2321
 msgid "Checking schema..."
-msgstr ""
+msgstr "فحص المشروع / المخطط..."
 
 #: ../libanki/anki/media.py:140
 msgid "Checksum files..."
-msgstr ""
+msgstr "اختبار الملفات..."
 
 #: ../libanki/anki/stats.py:360
 msgid "Correct Answers"
@@ -384,7 +399,7 @@ msgstr "CueCard مجموعة(*.wcu)"
 
 #: ../libanki/anki/deck.py:3399
 msgid "Custom failed cards handling"
-msgstr ""
+msgstr "التخصيص فشل في التعامل مع البطاقات"
 
 #: ../libanki/anki/deck.py:2314
 msgid ""
@@ -405,19 +420,19 @@ msgstr "انشاء المجموعة: <b>%s</b> مضت<br>"
 
 #: ../libanki/anki/stats.py:384 ../libanki/anki/stats.py:401
 msgid "Deck life"
-msgstr ""
+msgstr "حيوية طاولة الاطلاع (الدك Deck)"
 
 #: ../libanki/anki/deck.py:2713
 msgid "Deck missing core table"
-msgstr ""
+msgstr "طاولة الاطلاع (الدك Deck) تفتقد طاولة جوهرية"
 
 #: ../libanki/anki/deck.py:2324
 msgid "Deck was missing a model"
-msgstr ""
+msgstr "طاولة الاطلاع (الدك Deck) كانت مفتقدة لمودل"
 
 #: ../libanki/anki/media.py:216
 msgid "Delete stale references..."
-msgstr ""
+msgstr "حذف المصادر التالفة..."
 
 #: ../libanki/anki/media.py:199
 msgid "Delete unused files..."
@@ -427,43 +442,67 @@ msgstr "حذف الملفات الغير مستخدمة..."
 #, python-format
 msgid "Deleted %d card with missing fact"
 msgid_plural "Deleted %d cards with missing fact"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "تم حذف %d بطاقة مع حقائق ناقصة"
+msgstr[1] "تم حذف %d بطاقات مع حقائق ناقصة"
+msgstr[2] "تم حذف %d بطاقات مع حقائق ناقصة"
+msgstr[3] "تم حذف %d بطاقات مع حقائق ناقصة"
+msgstr[4] "تم حذف %d بطاقات مع حقائق ناقصة"
+msgstr[5] "تم حذف %d بطاقات مع حقائق ناقصة"
 
 #: ../libanki/anki/deck.py:2371
 #, python-format
 msgid "Deleted %d card with no card template"
 msgid_plural "Deleted %d cards with no card template"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "تم حذف %d بطاقة بلا أي نموذج بطاقة"
+msgstr[1] "تم حذف %d بطاقات بلا أي نموذج بطاقة"
+msgstr[2] "تم حذف %d بطاقات بلا أي نموذج بطاقة"
+msgstr[3] "تم حذف %d بطاقات بلا أي نموذج بطاقة"
+msgstr[4] "تم حذف %d بطاقات بلا أي نموذج بطاقة"
+msgstr[5] "تم حذف %d بطاقات بلا أي نموذج بطاقة"
 
 #: ../libanki/anki/deck.py:2386
 #, python-format
 msgid "Deleted %d dangling field"
 msgid_plural "Deleted %d dangling fields"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "تم حذف %d حقل متدلي"
+msgstr[1] "تم حذف %d حقول متدلية"
+msgstr[2] "تم حذف %d حقول متدلية"
+msgstr[3] "تم حذف %d حقول متدلية"
+msgstr[4] "تم حذف %d حقول متدلية"
+msgstr[5] "تم حذف %d حقول متدلية"
 
 #: ../libanki/anki/deck.py:2348
 #, python-format
 msgid "Deleted %d fact with missing fields"
 msgid_plural "Deleted %d facts with missing fields"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "تم حذف %d حقيقة مع حقول مفقودة"
+msgstr[1] "تم حذف %d حقائق مع حقول مفقودة"
+msgstr[2] "تم حذف %d حقائق مع حقول مفقودة"
+msgstr[3] "تم حذف %d حقائق مع حقول مفقودة"
+msgstr[4] "تم حذف %d حقائق مع حقول مفقودة"
+msgstr[5] "تم حذف %d حقائق مع حقول مفقودة"
 
 #: ../libanki/anki/deck.py:2377
 #, python-format
 msgid "Deleted %d fact with no cards"
 msgid_plural "Deleted %d facts with no cards"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "تم حذف %d حقيقة بلا بطاقات"
+msgstr[1] "تم حذف %d حقائق بلا بطاقات"
+msgstr[2] "تم حذف %d حقائق بلا بطاقات"
+msgstr[3] "تم حذف %d حقائق بلا بطاقات"
+msgstr[4] "تم حذف %d حقائق بلا بطاقات"
+msgstr[5] "تم حذف %d حقائق بلا بطاقات"
 
 #: ../libanki/anki/deck.py:2338
 #, python-format
 msgid "Deleted %d field with missing field model"
 msgid_plural "Deleted %d fields with missing field model"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "تم حذف %d حقل مع مودل حقل مفقود"
+msgstr[1] "تم حذف %d حقول مع مودل حقل مفقود"
+msgstr[2] "تم حذف %d حقول مع مودل حقل مفقود"
+msgstr[3] "تم حذف %d حقول مع مودل حقل مفقود"
+msgstr[4] "تم حذف %d حقول مع مودل حقل مفقود"
+msgstr[5] "تم حذف %d حقول مع مودل حقل مفقود"
 
 #: ../libanki/anki/deck.py:2390
 msgid "Deleted: "
@@ -480,7 +519,7 @@ msgstr "مُستحق"
 
 #: ../libanki/anki/stats.py:277
 msgid "Ease"
-msgstr ""
+msgstr "تسهيل"
 
 #: ../libanki/anki/latex.py:129
 #, python-format
@@ -499,7 +538,7 @@ msgstr "تصدير..."
 
 #: ../libanki/anki/exporting.py:244
 msgid "Facts in tab-separated text file (*.txt)"
-msgstr ""
+msgstr "حقائق في ملف نصي مفصول بـ tab التاب (*.txt)"
 
 #: ../libanki/anki/deck.py:2764
 msgid "File is in use by another process"
@@ -507,7 +546,7 @@ msgstr "الملف مستخدم من قبل عملية أخرى"
 
 #: ../libanki/anki/importing/csvfile.py:89
 msgid "File is not encoded in UTF-8."
-msgstr ""
+msgstr "لم يتم ترميز الملف بالترميز UTF-8."
 
 #: ../libanki/anki/stats.py:267
 msgid "First Review"
@@ -520,7 +559,7 @@ msgstr "بطاقات اول مشاهدة:"
 #: ../libanki/anki/stats.py:429
 #, python-format
 msgid "Highest factor: %.2f"
-msgstr ""
+msgstr "العامل الأعلى: %.2f"
 
 #: ../libanki/anki/importing/__init__.py:57
 #: ../libanki/anki/importing/anki10.py:30
@@ -567,30 +606,30 @@ msgstr "آخر فترة"
 
 #: ../libanki/anki/models.py:28
 msgid "Left"
-msgstr ""
+msgstr "يسار"
 
 #: ../libanki/anki/stats.py:425
 #, python-format
 msgid "Lowest factor: %.2f"
-msgstr ""
+msgstr "العامل الأدنى: %.2f"
 
 #: ../libanki/anki/stats.py:336
 msgid "Mature cards: <!--card count-->"
-msgstr ""
+msgstr "بطاقات الكبار: <!--card count-->"
 
 #: ../libanki/anki/stats.py:361
 msgid "Mature cards: <!--correct answers-->"
-msgstr ""
+msgstr "بطاقات الكبار: <!--correct answers-->"
 
 #: ../libanki/anki/media.py:194 ../libanki/anki/media.py:196
 #: ../libanki/anki/media.py:197
 msgid "MediaMissing"
-msgstr ""
+msgstr "الوسائط المفقودة"
 
 #: ../libanki/anki/importing/__init__.py:118
 #, python-format
 msgid "Missing required/unique field '%(field)s'"
-msgstr ""
+msgstr "مفقود ومطلوب/حقل فريد '%(field)s'"
 
 #: ../libanki/anki/importing/__init__.py:269
 msgid "Mnemosyne Deck (*.mem)"
@@ -598,7 +637,7 @@ msgstr "Mnemosyne مجموعة (*.mem)"
 
 #: ../libanki/anki/stats.py:292
 msgid "Model Tags"
-msgstr ""
+msgstr "سمات المودل Tags"
 
 #: ../libanki/anki/media.py:187
 msgid "Modify fields..."
@@ -618,15 +657,15 @@ msgstr "معالجة..."
 
 #: ../libanki/anki/deck.py:2408
 msgid "Rebuilding QA cache..."
-msgstr ""
+msgstr "إعادة بناء QA cache..."
 
 #: ../libanki/anki/deck.py:2428
 msgid "Rebuilding counts..."
-msgstr ""
+msgstr "إعادة بناء العدادات..."
 
 #: ../libanki/anki/deck.py:2402
 msgid "Rebuilding tag cache..."
-msgstr ""
+msgstr "إعادة بناء tag cache..."
 
 #: ../libanki/anki/deck.py:2426
 msgid "Rebuilding types..."
@@ -702,11 +741,11 @@ msgstr "اظهار البطاقات الجديدة بحسب الاضافة عك�
 
 #: ../libanki/anki/deck.py:3379
 msgid "Spread new cards out through reviews"
-msgstr ""
+msgstr "اعرض البطاقات الجديدة من خلال المعاينة"
 
 #: ../libanki/anki/importing/__init__.py:271
 msgid "Supermemo XML export (*.xml)"
-msgstr ""
+msgstr "Supermemo XML تصدير (*.xml)"
 
 #: ../libanki/anki/stats.py:358
 msgid "Suspended cards:"
@@ -718,15 +757,15 @@ msgstr "ملفات نصية (*.txt)"
 
 #: ../libanki/anki/importing/__init__.py:267
 msgid "Text separated by tabs or semicolons (*)"
-msgstr ""
+msgstr "النص مفصول بـ tab التاب او  الفاصلة المنقوطة (*)"
 
 #: ../libanki/anki/deck.py:2330
 msgid "The current model didn't exist"
-msgstr ""
+msgstr "المودل الحالي لم يكن موجودا"
 
 #: ../libanki/anki/importing/csvfile.py:45 ../libanki/anki/importing/wcu.py:29
 msgid "The file was not in UTF8 format."
-msgstr ""
+msgstr "الملف لم يكن بترميز UTF8."
 
 #: ../libanki/anki/deck.py:743
 #, python-format
@@ -737,29 +776,45 @@ msgstr "المراجعة التالية تكون في  <b>%s</b>."
 #, python-format
 msgid "There is %d delayed new card."
 msgid_plural "There are %d delayed new cards."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "هناك %d بطاقة جديدة تم تأخيرها."
+msgstr[1] "هناك %d بطاقات جديدة تم تأخيرها."
+msgstr[2] "هناك %d بطاقات جديدة تم تأخيرها."
+msgstr[3] "هناك %d بطاقات جديدة تم تأخيرها."
+msgstr[4] "هناك %d بطاقات جديدة تم تأخيرها."
+msgstr[5] "هناك %d بطاقات جديدة تم تأخيرها."
 
 #: ../libanki/anki/deck.py:792
 #, python-format
 msgid "There is %d inactive card."
 msgid_plural "There are %d inactive cards."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "هناك %d بطاقة خاملة."
+msgstr[1] "هناك %d بطاقات خاملة."
+msgstr[2] "هناك %d بطاقات خاملة."
+msgstr[3] "هناك %d بطاقات خاملة."
+msgstr[4] "هناك %d بطاقات خاملة."
+msgstr[5] "هناك %d بطاقات خاملة."
 
 #: ../libanki/anki/deck.py:799
 #, python-format
 msgid "There is %d leech."
 msgid_plural "There are %d leeches."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "هناك %d leech."
+msgstr[1] "هناك %d leechs."
+msgstr[2] "هناك %d leechs."
+msgstr[3] "هناك %d leechs."
+msgstr[4] "هناك %d leechs."
+msgstr[5] "هناك %d leechs."
 
 #: ../libanki/anki/deck.py:785
 #, python-format
 msgid "There is %d suspended card."
 msgid_plural "There are %d suspended cards."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "هناك %d بطاقة موقوفة."
+msgstr[1] "هناك %d بطاقات موقوفة."
+msgstr[2] "هناك %d بطاقات موقوفة."
+msgstr[3] "هناك %d بطاقات موقوفة."
+msgstr[4] "هناك %d بطاقات موقوفة."
+msgstr[5] "هناك %d بطاقات موقوفة."
 
 #: ../libanki/anki/deck.py:736
 #, python-format
@@ -767,6 +822,10 @@ msgid "There will be <b>%d new</b> card."
 msgid_plural "There will be <b>%d new</b> cards."
 msgstr[0] "سوف يكون هناك <b>%d بطاقة</b> جديدة."
 msgstr[1] "سوف يكون هناك <b>%d بطاقات</b> جديدة."
+msgstr[2] "سوف يكون هناك <b>%d بطاقات</b> جديدة."
+msgstr[3] "سوف يكون هناك <b>%d بطاقات</b> جديدة."
+msgstr[4] "سوف يكون هناك <b>%d بطاقات</b> جديدة."
+msgstr[5] "سوف يكون هناك <b>%d بطاقات</b> جديدة."
 
 #: ../libanki/anki/deck.py:739
 #, python-format
@@ -774,6 +833,10 @@ msgid "There will be <b>%s review</b>."
 msgid_plural "There will be <b>%s reviews</b>."
 msgstr[0] "سوف يكون هناك <b>%s مراجعة</b>."
 msgstr[1] "سوف يكون هناك <b>%s مراجعات</b>."
+msgstr[2] "سوف يكون هناك <b>%s مراجعات</b>."
+msgstr[3] "سوف يكون هناك <b>%s مراجعات</b>."
+msgstr[4] "سوف يكون هناك <b>%s مراجعات</b>."
+msgstr[5] "سوف يكون هناك <b>%s مراجعات</b>."
 
 #: ../libanki/anki/stats.py:291
 msgid "Total Time"
@@ -797,11 +860,11 @@ msgstr "بطاقات غير مشاهدة:"
 
 #: ../libanki/anki/media.py:191
 msgid "Update tags..."
-msgstr ""
+msgstr "تحديث السمات Tags..."
 
 #: ../libanki/anki/deck.py:2405
 msgid "Updating priorities..."
-msgstr ""
+msgstr "تحديث الأولويات..."
 
 #: ../libanki/anki/deck.py:2935
 msgid "Upgrading Deck..."
@@ -809,11 +872,11 @@ msgstr "ترقية المجموعة..."
 
 #: ../libanki/anki/stats.py:338
 msgid "Young cards: <!--card count-->"
-msgstr ""
+msgstr "بطاقات الصغار: <!--card count-->"
 
 #: ../libanki/anki/stats.py:365
 msgid "Young cards: <!--correct answers-->"
-msgstr ""
+msgstr "بطاقات الصغار: <!--correct answers-->"
 
 #: ../libanki/anki/models.py:155
 msgid "[invalid question/answer format]"
