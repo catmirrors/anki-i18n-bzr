@@ -6,15 +6,15 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2009-09-27 04:12+0900\n"
-"PO-Revision-Date: 2009-09-29 07:18+0000\n"
-"Last-Translator: Damien Elmes <Unknown>\n"
+"POT-Creation-Date: 2009-09-30 17:32+0900\n"
+"PO-Revision-Date: 2009-11-26 05:54+0000\n"
+"Last-Translator: charlener <ccb@duke.edu>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Launchpad-Export-Date: 2009-09-30 06:47+0000\n"
+"X-Launchpad-Export-Date: 2009-11-27 04:53+0000\n"
 "X-Generator: Launchpad (build Unknown)\n"
 "Language: mn\n"
 
@@ -68,8 +68,7 @@ msgstr[0] "%s өдөр"
 #, python-format
 msgid "%s day<!--after>"
 msgid_plural "%s days<!--after>"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%s өдрийн<!--after>"
 
 #: ../libanki/anki/utils.py:36
 #, python-format
@@ -81,8 +80,7 @@ msgstr[0] "%s цаг"
 #, python-format
 msgid "%s hour<!--after>"
 msgid_plural "%s hours<!--after>"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%s цагын<!--after>"
 
 #: ../libanki/anki/utils.py:37
 #, python-format
@@ -94,8 +92,7 @@ msgstr[0] "%s минут"
 #, python-format
 msgid "%s minute<!--after>"
 msgid_plural "%s minutes<!--after>"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%s минутын<!--after>"
 
 #: ../libanki/anki/utils.py:34
 #, python-format
@@ -107,8 +104,7 @@ msgstr[0] "%s сар"
 #, python-format
 msgid "%s month<!--after>"
 msgid_plural "%s months<!--after>"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%s сарын<!--after>"
 
 #: ../libanki/anki/utils.py:38
 #, python-format
@@ -120,8 +116,7 @@ msgstr[0] "%s секунд"
 #, python-format
 msgid "%s second<!--after>"
 msgid_plural "%s seconds<!--after>"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%s секундийн<!--after>"
 
 #: ../libanki/anki/utils.py:33
 #, python-format
@@ -133,44 +128,43 @@ msgstr[0] "%s жил"
 #, python-format
 msgid "%s year<!--after>"
 msgid_plural "%s years<!--after>"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%s жилийн<!--after>"
 
 #: ../libanki/anki/utils.py:53
 #, python-format
 msgid "%sd"
-msgstr ""
+msgstr "%sөдөр"
 
 #: ../libanki/anki/utils.py:54
 #, python-format
 msgid "%sh"
-msgstr ""
+msgstr "%sцаг"
 
 #: ../libanki/anki/utils.py:52 ../libanki/anki/utils.py:55
 #, python-format
 msgid "%sm"
-msgstr ""
+msgstr "%sсар"
 
 #: ../libanki/anki/utils.py:56
 #, python-format
 msgid "%ss"
-msgstr ""
+msgstr "%sсек"
 
 #: ../libanki/anki/utils.py:51
 #, python-format
 msgid "%sy"
-msgstr ""
+msgstr "%sжил"
 
 #: ../libanki/anki/importing/csvfile.py:48
 #, python-format
 msgid "'%(row)s' had %(num1)d fields, expected %(num2)d"
-msgstr ""
+msgstr "'%(row)s' had %(num1)d fields, expected %(num2)d"
 
 #: ../libanki/anki/stats.py:362 ../libanki/anki/stats.py:366
 #: ../libanki/anki/stats.py:370
 #, python-format
 msgid "(%(partOf)d of %(totalSum)d)"
-msgstr ""
+msgstr "(%(totalSum)d-аас %(partOf)d)"
 
 #: ../libanki/anki/stats.py:404 ../libanki/anki/stats.py:407
 #: ../libanki/anki/stats.py:417 ../libanki/anki/stats.py:420
@@ -223,10 +217,18 @@ msgid ""
 "<tr><td>Stats</td><td>%(ls)s</td><td>%(rs)s</td></tr>\n"
 "</table>"
 msgstr ""
+"<table>\n"
+"<tr><td><b>Нэмлээ/Өөрчлөө&nbsp;&nbsp;&nbsp;</b></td>\n"
+"<td><b>Энд&nbsp;&nbsp;&nbsp;</b></td><td><b>Сервер</b></td></tr>\n"
+"<tr><td>Картууд</td><td>%(lc)d</td><td>%(rc)d</td></tr>\n"
+"<tr><td>Баримтууд</td><td>%(lf)d</td><td>%(rf)d</td></tr>\n"
+"<tr><td>Загварууд</td><td>%(lm)d</td><td>%(rm)d</td></tr>\n"
+"<tr><td>Статистик</td><td>%(ls)s</td><td>%(rs)s</td></tr>\n"
+"</table>"
 
 #: ../libanki/anki/stats.py:354
 msgid "Active cards:"
-msgstr ""
+msgstr "Идэвхтэй картууд:"
 
 #: ../libanki/anki/stats.py:265
 msgid "Added"
@@ -235,7 +237,7 @@ msgstr "Нэмсэн"
 #: ../libanki/anki/exporting.py:55 ../libanki/anki/exporting.py:242
 #: ../libanki/anki/importing/__init__.py:268
 msgid "Anki Deck (*.anki)"
-msgstr ""
+msgstr "Анки файл (*.anki)"
 
 #: ../libanki/anki/deck.py:337
 msgid "Answer Card"
@@ -243,15 +245,15 @@ msgstr "Хариултын Карт"
 
 #: ../libanki/anki/stats.py:396
 msgid "Average Added"
-msgstr ""
+msgstr "Нэмсэн дундаж"
 
 #: ../libanki/anki/stats.py:411
 msgid "Average New Seen"
-msgstr ""
+msgstr "Шинэ үзсэний нь дундаж"
 
 #: ../libanki/anki/stats.py:379
 msgid "Average Reviews"
-msgstr ""
+msgstr "Шалгалтын дундаж"
 
 #: ../libanki/anki/stats.py:289
 msgid "Average Time"
@@ -260,11 +262,11 @@ msgstr "Цагийн дундаж"
 #: ../libanki/anki/stats.py:427
 #, python-format
 msgid "Average factor: %.2f"
-msgstr ""
+msgstr "Хүчин зүйл​ийн дундаж: %.2f"
 
 #: ../libanki/anki/stats.py:344
 msgid "Average interval: "
-msgstr ""
+msgstr "Завсрын дундаж: "
 
 #: ../libanki/anki/stdmodels.py:31
 msgid "Basic"
@@ -272,15 +274,15 @@ msgstr "Үндсэн"
 
 #: ../libanki/anki/stats.py:424
 msgid "Card Ease"
-msgstr ""
+msgstr "Картын хүндрэлийн зэрэг"
 
 #: ../libanki/anki/stats.py:335
 msgid "Card Maturity"
-msgstr ""
+msgstr "Картын нас"
 
 #: ../libanki/anki/stats.py:353
 msgid "Card State"
-msgstr ""
+msgstr "Картын байдал"
 
 #: ../libanki/anki/stats.py:293
 msgid "Card Template"
@@ -324,15 +326,15 @@ msgstr "Файлуудын хяналтын нийлбэрийг шалгах...
 
 #: ../libanki/anki/stats.py:360
 msgid "Correct Answers"
-msgstr ""
+msgstr "Зөв хариултууд"
 
 #: ../libanki/anki/importing/csvfile.py:83
 msgid "Couldn't determine format of file."
-msgstr ""
+msgstr "Файлын форматыг танаж чадахгүй."
 
 #: ../libanki/anki/importing/__init__.py:270
 msgid "CueCard Deck (*.wcu)"
-msgstr ""
+msgstr "CueCard файл (*.wcu)"
 
 #: ../libanki/anki/deck.py:3399
 msgid "Custom failed cards handling"
@@ -343,6 +345,8 @@ msgid ""
 "Database file is damaged.\n"
 "Please restore from automatic backup (see FAQ)."
 msgstr ""
+"Өгөгдлийн сангийн файлд алдаа байгаа.\n"
+"Автоматын нөөшийн файлаас сэргээнэ уу (FAQ-аас харна уу)."
 
 #: ../libanki/anki/stats.py:319
 msgid "Deck Statistics"
@@ -355,11 +359,11 @@ msgstr "<b>%s</b>-н өмнө<br> цуглуулгыг үүсгэсэн"
 
 #: ../libanki/anki/stats.py:384 ../libanki/anki/stats.py:401
 msgid "Deck life"
-msgstr ""
+msgstr "Цуглуулгын хугацаа"
 
 #: ../libanki/anki/deck.py:2713
 msgid "Deck missing core table"
-msgstr ""
+msgstr "Цуглуулгад голын хүснэгт байхгүй"
 
 #: ../libanki/anki/deck.py:2324
 msgid "Deck was missing a model"
@@ -407,17 +411,16 @@ msgstr[0] "%d картгүй баримтыг устгасан"
 #, python-format
 msgid "Deleted %d field with missing field model"
 msgid_plural "Deleted %d fields with missing field model"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d сураггүй алга болсон талбарын загвартай талбарыг устгасан"
 
 #: ../libanki/anki/deck.py:2390
 msgid "Deleted: "
-msgstr ""
+msgstr "Устгалаа: "
 
 #: ../libanki/anki/media.py:253
 #, python-format
 msgid "Downloading %(a)d of %(b)d..."
-msgstr ""
+msgstr "%(b)d-аас %(a)d-д татаж байна..."
 
 #: ../libanki/anki/stats.py:275
 msgid "Due"
@@ -452,7 +455,7 @@ msgstr "Файл өөр процессоор хэрэгжүүлж байна"
 
 #: ../libanki/anki/importing/csvfile.py:89
 msgid "File is not encoded in UTF-8."
-msgstr ""
+msgstr "Файл UTF-8 кодлол биш."
 
 #: ../libanki/anki/stats.py:267
 msgid "First Review"
@@ -465,7 +468,7 @@ msgstr "Эхлээд үзсэн картууд:"
 #: ../libanki/anki/stats.py:429
 #, python-format
 msgid "Highest factor: %.2f"
-msgstr ""
+msgstr "Хамгийн их хүчин зүйл​: %.2f"
 
 #: ../libanki/anki/importing/__init__.py:57
 #: ../libanki/anki/importing/anki10.py:30
@@ -475,24 +478,24 @@ msgstr "Импортолж байна..."
 #: ../libanki/anki/stats.py:392 ../libanki/anki/stats.py:407
 #: ../libanki/anki/stats.py:420
 msgid "In last month"
-msgstr ""
+msgstr "Сүүлийн сард"
 
 #: ../libanki/anki/stats.py:390 ../libanki/anki/stats.py:404
 #: ../libanki/anki/stats.py:417
 msgid "In last week"
-msgstr ""
+msgstr "Сүүлийн 7 хоногт"
 
 #: ../libanki/anki/stats.py:388
 msgid "In next month"
-msgstr ""
+msgstr "Ирэх сард"
 
 #: ../libanki/anki/stats.py:386
 msgid "In next week"
-msgstr ""
+msgstr "Ирэх 7 хоногт"
 
 #: ../libanki/anki/stats.py:356
 msgid "Inactive cards:"
-msgstr ""
+msgstr "Идэвхгүй картууд:"
 
 #: ../libanki/anki/stats.py:276
 msgid "Interval"
@@ -517,7 +520,7 @@ msgstr "Зүүн"
 #: ../libanki/anki/stats.py:425
 #, python-format
 msgid "Lowest factor: %.2f"
-msgstr ""
+msgstr "Хамгийн бага хүчин зүйл​: %.2f"
 
 #: ../libanki/anki/stats.py:336
 msgid "Mature cards: <!--card count-->"
@@ -539,7 +542,7 @@ msgstr "'%(field)s' гэдэг хэрэгтэй/цор ганцын талбар
 
 #: ../libanki/anki/importing/__init__.py:269
 msgid "Mnemosyne Deck (*.mem)"
-msgstr ""
+msgstr "Mnemosyne Файл (*.mem)"
 
 #: ../libanki/anki/stats.py:292
 msgid "Model Tags"
@@ -651,11 +654,11 @@ msgstr "Шинэ картыг давталтаар тэнцүү хуваах"
 
 #: ../libanki/anki/importing/__init__.py:271
 msgid "Supermemo XML export (*.xml)"
-msgstr ""
+msgstr "Supermemo XML-руу экпорт (*.xml)"
 
 #: ../libanki/anki/stats.py:358
 msgid "Suspended cards:"
-msgstr ""
+msgstr "Хойшлогдсон картууд:"
 
 #: ../libanki/anki/exporting.py:164 ../libanki/anki/exporting.py:198
 msgid "Text files (*.txt)"
@@ -682,29 +685,25 @@ msgstr "Дараагийн давталт <b>%s</b>-д байна."
 #, python-format
 msgid "There is %d delayed new card."
 msgid_plural "There are %d delayed new cards."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d хойшлогдсон шинэ картуудад байна."
 
 #: ../libanki/anki/deck.py:792
 #, python-format
 msgid "There is %d inactive card."
 msgid_plural "There are %d inactive cards."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d идэвхгүй картад байна."
 
 #: ../libanki/anki/deck.py:799
 #, python-format
 msgid "There is %d leech."
 msgid_plural "There are %d leeches."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d ашиглагч."
 
 #: ../libanki/anki/deck.py:785
 #, python-format
 msgid "There is %d suspended card."
 msgid_plural "There are %d suspended cards."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d хойшлуулсан картад байна."
 
 #: ../libanki/anki/deck.py:736
 #, python-format
@@ -764,7 +763,7 @@ msgstr "[хүчингүй асуулт/хариултын формат]"
 
 #: ../libanki/anki/sync.py:231 ../libanki/anki/sync.py:235
 msgid "all"
-msgstr ""
+msgstr "бүх"
 
 #: ../libanki/anki/stats.py:385 ../libanki/anki/stats.py:387
 #: ../libanki/anki/stats.py:389 ../libanki/anki/stats.py:391

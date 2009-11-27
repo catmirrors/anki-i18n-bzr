@@ -7,15 +7,15 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2009-09-27 04:12+0900\n"
-"PO-Revision-Date: 2009-09-29 07:15+0000\n"
+"POT-Creation-Date: 2009-09-30 17:32+0900\n"
+"PO-Revision-Date: 2009-11-26 05:54+0000\n"
 "Last-Translator: Damien Elmes <Unknown>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Launchpad-Export-Date: 2009-09-30 06:47+0000\n"
+"X-Launchpad-Export-Date: 2009-11-27 04:53+0000\n"
 "X-Generator: Launchpad (build Unknown)\n"
 
 #: ../libanki/anki/sound.py:255
@@ -28,6 +28,13 @@ msgid ""
 "\n"
 "Command was:\n"
 msgstr ""
+"\n"
+"오디오 처리 중 오류 발생.\n"
+"\n"
+"리눅스를 사용 중인데, sox 14.1+를 설치하지 않았다면,\n"
+"정규화(normalization) 기능을 비활성화 하세요. 위키 참조.\n"
+"\n"
+"실행하려던 명령::\n"
 
 #: ../libanki/anki/importing/__init__.py:125
 msgid ""
@@ -36,6 +43,9 @@ msgid ""
 "disable\n"
 "all but one card template."
 msgstr ""
+"\n"
+"현재 가져오기 기능은 활성화된 카드 서식이 하나만 있을 때만 작동합니다.\n"
+"카드 서식 한 개를 제외한 나머지는 전부 꺼주세요."
 
 #: ../libanki/anki/stats.py:272 ../libanki/anki/stats.py:279
 #: ../libanki/anki/stats.py:302
@@ -123,32 +133,32 @@ msgstr[0] "%s년<!--after>"
 #: ../libanki/anki/utils.py:53
 #, python-format
 msgid "%sd"
-msgstr ""
+msgstr "%s일"
 
 #: ../libanki/anki/utils.py:54
 #, python-format
 msgid "%sh"
-msgstr ""
+msgstr "%s시간"
 
 #: ../libanki/anki/utils.py:52 ../libanki/anki/utils.py:55
 #, python-format
 msgid "%sm"
-msgstr ""
+msgstr "%s분"
 
 #: ../libanki/anki/utils.py:56
 #, python-format
 msgid "%ss"
-msgstr ""
+msgstr "%s초"
 
 #: ../libanki/anki/utils.py:51
 #, python-format
 msgid "%sy"
-msgstr ""
+msgstr "%s년"
 
 #: ../libanki/anki/importing/csvfile.py:48
 #, python-format
 msgid "'%(row)s' had %(num1)d fields, expected %(num2)d"
-msgstr ""
+msgstr "'%(row)s', 이 줄 필드 개수는 %(num1)d개. 기대한 필드 개수는 %(num2)d개."
 
 #: ../libanki/anki/stats.py:362 ../libanki/anki/stats.py:366
 #: ../libanki/anki/stats.py:370
@@ -235,15 +245,15 @@ msgstr "지난 답"
 
 #: ../libanki/anki/stats.py:396
 msgid "Average Added"
-msgstr "추가한 카드 개수 평균"
+msgstr "추가한 카드 개수"
 
 #: ../libanki/anki/stats.py:411
 msgid "Average New Seen"
-msgstr "처음 본 카드 개수 평균"
+msgstr "처음 본 카드 개수"
 
 #: ../libanki/anki/stats.py:379
 msgid "Average Reviews"
-msgstr "복습 횟수 평균"
+msgstr "복습 횟수"
 
 #: ../libanki/anki/stats.py:289
 msgid "Average Time"
@@ -252,7 +262,7 @@ msgstr "평균 시간"
 #: ../libanki/anki/stats.py:427
 #, python-format
 msgid "Average factor: %.2f"
-msgstr ""
+msgstr "평균 인수: %.2f"
 
 #: ../libanki/anki/stats.py:344
 msgid "Average interval: "
@@ -304,11 +314,11 @@ msgstr "미디어 DB 검사"
 
 #: ../libanki/anki/deck.py:2311
 msgid "Checking integrity..."
-msgstr ""
+msgstr "완전성 검사 중..."
 
 #: ../libanki/anki/deck.py:2321
 msgid "Checking schema..."
-msgstr ""
+msgstr "스키마 검사 중..."
 
 #: ../libanki/anki/media.py:140
 msgid "Checksum files..."
@@ -328,7 +338,7 @@ msgstr "CueCard 묶음 (*.wcu)"
 
 #: ../libanki/anki/deck.py:3399
 msgid "Custom failed cards handling"
-msgstr ""
+msgstr "틀린 카드는 따로 정한 대로 처리"
 
 #: ../libanki/anki/deck.py:2314
 msgid ""
@@ -361,7 +371,7 @@ msgstr ""
 
 #: ../libanki/anki/media.py:216
 msgid "Delete stale references..."
-msgstr ""
+msgstr "오래된 참조 문구 삭제..."
 
 #: ../libanki/anki/media.py:199
 msgid "Delete unused files..."
@@ -371,13 +381,13 @@ msgstr "사용하지 않는 파일 삭제..."
 #, python-format
 msgid "Deleted %d card with missing fact"
 msgid_plural "Deleted %d cards with missing fact"
-msgstr[0] "지식이 없는 %d개의 카드 삭제 완료"
+msgstr[0] "지식이 없는 카드 %d개 삭제"
 
 #: ../libanki/anki/deck.py:2371
 #, python-format
 msgid "Deleted %d card with no card template"
 msgid_plural "Deleted %d cards with no card template"
-msgstr[0] "서식이 없는 %d개의 카드 삭제 완료"
+msgstr[0] "카드 서식이 없는 카드 %d개 삭제"
 
 #: ../libanki/anki/deck.py:2386
 #, python-format
@@ -390,30 +400,28 @@ msgstr[1] ""
 #, python-format
 msgid "Deleted %d fact with missing fields"
 msgid_plural "Deleted %d facts with missing fields"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "필드가 없는 지식 %d개 삭제"
 
 #: ../libanki/anki/deck.py:2377
 #, python-format
 msgid "Deleted %d fact with no cards"
 msgid_plural "Deleted %d facts with no cards"
-msgstr[0] "카드가 없는 %d개의 지식 삭제 완료"
+msgstr[0] "카드가 없는 지식 %d개 삭제"
 
 #: ../libanki/anki/deck.py:2338
 #, python-format
 msgid "Deleted %d field with missing field model"
 msgid_plural "Deleted %d fields with missing field model"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "필드 모델이 없는 필드 %d개 삭제"
 
 #: ../libanki/anki/deck.py:2390
 msgid "Deleted: "
-msgstr ""
+msgstr "삭제: "
 
 #: ../libanki/anki/media.py:253
 #, python-format
 msgid "Downloading %(a)d of %(b)d..."
-msgstr ""
+msgstr "전체 %(b)d개 가운데 %(a)d개 다운로드 중..."
 
 #: ../libanki/anki/stats.py:275
 msgid "Due"
@@ -430,6 +438,9 @@ msgid ""
 "A log file is available here:\n"
 "%s"
 msgstr ""
+"'latex' 이나 'dvipng' 실행 도중 오류 발생.\n"
+"해당 로그 파일:\n"
+"%s"
 
 #: ../libanki/anki/exporting.py:68
 msgid "Exporting..."
@@ -445,7 +456,7 @@ msgstr "다른 프로세스가 파일을 사용하고 있습니다."
 
 #: ../libanki/anki/importing/csvfile.py:89
 msgid "File is not encoded in UTF-8."
-msgstr ""
+msgstr "파일 인코딩이 UTF-8이 아닙니다."
 
 #: ../libanki/anki/stats.py:267
 msgid "First Review"
@@ -458,7 +469,7 @@ msgstr "처음 본 카드:"
 #: ../libanki/anki/stats.py:429
 #, python-format
 msgid "Highest factor: %.2f"
-msgstr ""
+msgstr "최고 인수: %.2f"
 
 #: ../libanki/anki/importing/__init__.py:57
 #: ../libanki/anki/importing/anki10.py:30
@@ -493,7 +504,7 @@ msgstr "간격"
 
 #: ../libanki/anki/stats.py:280
 msgid "Last Due"
-msgstr ""
+msgstr "지난 예정"
 
 #: ../libanki/anki/stats.py:284
 msgid "Last Ease"
@@ -510,7 +521,7 @@ msgstr "왼쪽"
 #: ../libanki/anki/stats.py:425
 #, python-format
 msgid "Lowest factor: %.2f"
-msgstr ""
+msgstr "최저 인수: %.2f"
 
 #: ../libanki/anki/stats.py:336
 msgid "Mature cards: <!--card count-->"
@@ -540,7 +551,7 @@ msgstr "모델 꼬리표"
 
 #: ../libanki/anki/media.py:187
 msgid "Modify fields..."
-msgstr ""
+msgstr "필드 수정..."
 
 #: ../libanki/anki/deck.py:746
 msgid "No cards are due."
@@ -572,19 +583,19 @@ msgstr "형식 다시 재구성 중..."
 
 #: ../libanki/anki/deck.py:3386
 msgid "Review cards from largest interval"
-msgstr "복습하는 카드는 간격이 넓은 것부터"
+msgstr "복습할 카드는 간격이 넓은 것부터"
 
 #: ../libanki/anki/deck.py:3387
 msgid "Review cards from smallest interval"
-msgstr "복습하는 카드는 간격이 좁은 것부터"
+msgstr "복습할 카드는 간격이 좁은 것부터"
 
 #: ../libanki/anki/deck.py:3388
 msgid "Review cards in order due"
-msgstr "복습하는 카드는 예정된 순서대로"
+msgstr "복습할 카드는 예정된 순서대로"
 
 #: ../libanki/anki/deck.py:3389
 msgid "Review cards in random order"
-msgstr "복습하는 카드는 무작위로"
+msgstr "복습할 카드는 무작위로"
 
 #: ../libanki/anki/stats.py:286
 msgid "Reviews"
@@ -640,7 +651,7 @@ msgstr "새 카드는 추가한 순서의 반대로"
 
 #: ../libanki/anki/deck.py:3379
 msgid "Spread new cards out through reviews"
-msgstr "새 카드를 복습할 카드와 섞기"
+msgstr "새 카드와 복습할 카드를 섞기"
 
 #: ../libanki/anki/importing/__init__.py:271
 msgid "Supermemo XML export (*.xml)"
