@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: 0.9.9.8.4\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2009-09-30 17:32+0900\n"
+"POT-Creation-Date: 2009-11-27 16:15+0900\n"
 "PO-Revision-Date: 2009-10-06 07:54+0000\n"
 "Last-Translator: Damien Elmes <Unknown>\n"
 "Language-Team: JKL\n"
@@ -12,7 +12,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
 "n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
-"X-Launchpad-Export-Date: 2009-10-07 06:50+0000\n"
+"X-Launchpad-Export-Date: 2009-11-28 05:00+0000\n"
 "X-Generator: Launchpad (build Unknown)\n"
 "Language: ru\n"
 
@@ -188,13 +188,16 @@ msgstr "'%(row)s' содержит %(num1)d полей, ожидающих %(num
 msgid "(%(partOf)d of %(totalSum)d)"
 msgstr "(%(partOf)d из %(totalSum)d)"
 
-#: ../libanki/anki/stats.py:404 ../libanki/anki/stats.py:407
-#: ../libanki/anki/stats.py:417 ../libanki/anki/stats.py:420
+#: ../libanki/anki/stats.py:441 ../libanki/anki/stats.py:444
+#: ../libanki/anki/stats.py:447 ../libanki/anki/stats.py:450
+#: ../libanki/anki/stats.py:453 ../libanki/anki/stats.py:463
+#: ../libanki/anki/stats.py:466 ../libanki/anki/stats.py:469
+#: ../libanki/anki/stats.py:472 ../libanki/anki/stats.py:475
 #, python-format
 msgid "<b>%(a)d</b> (<b>%(b)s</b>/day)"
 msgstr "<b>%(a)d</b> (<b>%(b)s</b>/day)"
 
-#: ../libanki/anki/stats.py:401
+#: ../libanki/anki/stats.py:438
 #, python-format
 msgid "<b>%(a)s</b>/day, <b>%(b)s</b>/mon"
 msgstr "<b>%(a)s</b>/day, <b>%(b)s</b>/mon"
@@ -257,7 +260,7 @@ msgid "Added"
 msgstr "Добавлена"
 
 #: ../libanki/anki/exporting.py:55 ../libanki/anki/exporting.py:242
-#: ../libanki/anki/importing/__init__.py:268
+#: ../libanki/anki/importing/__init__.py:269
 msgid "Anki Deck (*.anki)"
 msgstr "Колода формата 'Anki' (*.anki)"
 
@@ -265,23 +268,23 @@ msgstr "Колода формата 'Anki' (*.anki)"
 msgid "Answer Card"
 msgstr "Отвеченных карт"
 
-#: ../libanki/anki/stats.py:396
+#: ../libanki/anki/stats.py:433
 msgid "Average Added"
 msgstr "Среднее добавленных"
 
-#: ../libanki/anki/stats.py:411
+#: ../libanki/anki/stats.py:410
+msgid "Average Daily Reviews"
+msgstr ""
+
+#: ../libanki/anki/stats.py:457
 msgid "Average New Seen"
 msgstr "Среднее впервые увиденных"
-
-#: ../libanki/anki/stats.py:379
-msgid "Average Reviews"
-msgstr "Среднее просмотренных"
 
 #: ../libanki/anki/stats.py:289
 msgid "Average Time"
 msgstr "Среднее время"
 
-#: ../libanki/anki/stats.py:427
+#: ../libanki/anki/stats.py:482
 #, python-format
 msgid "Average factor: %.2f"
 msgstr "Среднее значение: %.2f"
@@ -294,7 +297,7 @@ msgstr "Средний интервал: "
 msgid "Basic"
 msgstr "Основная"
 
-#: ../libanki/anki/stats.py:424
+#: ../libanki/anki/stats.py:479
 msgid "Card Ease"
 msgstr "Легкость карты"
 
@@ -335,11 +338,11 @@ msgstr "Изменение полей..."
 msgid "Check Media DB"
 msgstr "Проверка аудиовизуальной БД"
 
-#: ../libanki/anki/deck.py:2311
+#: ../libanki/anki/deck.py:2316
 msgid "Checking integrity..."
 msgstr "Контроль целостности..."
 
-#: ../libanki/anki/deck.py:2321
+#: ../libanki/anki/deck.py:2326
 msgid "Checking schema..."
 msgstr "Проверка логической структуры базы данных..."
 
@@ -351,19 +354,19 @@ msgstr "Подсчёт контрольной суммы файлов..."
 msgid "Correct Answers"
 msgstr "Правильных ответов"
 
-#: ../libanki/anki/importing/csvfile.py:83
+#: ../libanki/anki/importing/csvfile.py:84
 msgid "Couldn't determine format of file."
 msgstr "Невозможно определить формат данного файла."
 
-#: ../libanki/anki/importing/__init__.py:270
+#: ../libanki/anki/importing/__init__.py:271
 msgid "CueCard Deck (*.wcu)"
 msgstr "Колода формата 'CueCard' (*.wcu)"
 
-#: ../libanki/anki/deck.py:3399
+#: ../libanki/anki/deck.py:3409
 msgid "Custom failed cards handling"
 msgstr "Пользовательская обработка повреждённых карт"
 
-#: ../libanki/anki/deck.py:2314
+#: ../libanki/anki/deck.py:2319
 msgid ""
 "Database file is damaged.\n"
 "Please restore from automatic backup (see FAQ)."
@@ -381,15 +384,16 @@ msgstr "Статистика колоды"
 msgid "Deck created: <b>%s</b> ago<br>"
 msgstr "Колода создана: <b>%s</b> назад<br>"
 
-#: ../libanki/anki/stats.py:384 ../libanki/anki/stats.py:401
+#: ../libanki/anki/stats.py:404 ../libanki/anki/stats.py:415
+#: ../libanki/anki/stats.py:438
 msgid "Deck life"
 msgstr "Время жизни колоды"
 
-#: ../libanki/anki/deck.py:2713
+#: ../libanki/anki/deck.py:2723
 msgid "Deck missing core table"
 msgstr "В колоде отсутствует главная таблица"
 
-#: ../libanki/anki/deck.py:2324
+#: ../libanki/anki/deck.py:2329
 msgid "Deck was missing a model"
 msgstr "В колоде отсутствовала модель"
 
@@ -401,7 +405,7 @@ msgstr "Удаление недействительных ссылок..."
 msgid "Delete unused files..."
 msgstr "Удаление ненужных файлов..."
 
-#: ../libanki/anki/deck.py:2359
+#: ../libanki/anki/deck.py:2364
 #, python-format
 msgid "Deleted %d card with missing fact"
 msgid_plural "Deleted %d cards with missing fact"
@@ -409,7 +413,7 @@ msgstr[0] "Удалена %d карточка с отсутсвующими да
 msgstr[1] "Удалено %d карточки с отсутсвующими данными"
 msgstr[2] "Удалено %d карточек с отсутсвующими данными"
 
-#: ../libanki/anki/deck.py:2371
+#: ../libanki/anki/deck.py:2376
 #, python-format
 msgid "Deleted %d card with no card template"
 msgid_plural "Deleted %d cards with no card template"
@@ -417,7 +421,7 @@ msgstr[0] "Удалена %d карточка не имеющей шаблона
 msgstr[1] "Удалено %d карточки не имеющих шаблона"
 msgstr[2] "Удалено %d карточек не имеющих шаблона"
 
-#: ../libanki/anki/deck.py:2386
+#: ../libanki/anki/deck.py:2391
 #, python-format
 msgid "Deleted %d dangling field"
 msgid_plural "Deleted %d dangling fields"
@@ -425,7 +429,7 @@ msgstr[0] "Удалено %d ненужное поле"
 msgstr[1] "Удалено %d ненужных поля"
 msgstr[2] "Удалено %d ненужных полей"
 
-#: ../libanki/anki/deck.py:2348
+#: ../libanki/anki/deck.py:2353
 #, python-format
 msgid "Deleted %d fact with missing fields"
 msgid_plural "Deleted %d facts with missing fields"
@@ -433,7 +437,7 @@ msgstr[0] "Удалена %d группа с отсутствующими зап
 msgstr[1] "Удалено %d группы с отсутствующими записями"
 msgstr[2] "Удалено %d групп с отсутствующими записями"
 
-#: ../libanki/anki/deck.py:2377
+#: ../libanki/anki/deck.py:2382
 #, python-format
 msgid "Deleted %d fact with no cards"
 msgid_plural "Deleted %d facts with no cards"
@@ -441,7 +445,7 @@ msgstr[0] "Удалена %d группа не имеющей карточек"
 msgstr[1] "Удалено %d группы не имеющих карточек"
 msgstr[2] "Удалено %d групп не имеющих карточек"
 
-#: ../libanki/anki/deck.py:2338
+#: ../libanki/anki/deck.py:2343
 #, python-format
 msgid "Deleted %d field with missing field model"
 msgid_plural "Deleted %d fields with missing field model"
@@ -449,9 +453,13 @@ msgstr[0] "Удалена %d запись с отсутсвующей модел
 msgstr[1] "Удалено %d записи с отсутсвующими моделями"
 msgstr[2] "Удалено %d записей с отсутсвующими моделями"
 
-#: ../libanki/anki/deck.py:2390
+#: ../libanki/anki/deck.py:2395
 msgid "Deleted: "
 msgstr "Удалено: "
+
+#: ../libanki/anki/importing/__init__.py:273
+msgid "DingsBums?! Deck (*.xml)"
+msgstr ""
 
 #: ../libanki/anki/media.py:253
 #, python-format
@@ -486,11 +494,11 @@ msgid "Facts in tab-separated text file (*.txt)"
 msgstr ""
 "Текстовый файл содержащий группы разделёнными символом табуляции TAB (*.txt)"
 
-#: ../libanki/anki/deck.py:2764
+#: ../libanki/anki/deck.py:2774
 msgid "File is in use by another process"
 msgstr "Файл занят или используется другим процессом"
 
-#: ../libanki/anki/importing/csvfile.py:89
+#: ../libanki/anki/importing/csvfile.py:90
 msgid "File is not encoded in UTF-8."
 msgstr "Файл не поддерживает UTF-8"
 
@@ -502,31 +510,47 @@ msgstr "Увидена впервые"
 msgid "First-seen cards:"
 msgstr "Впервые увиденные карточки:"
 
-#: ../libanki/anki/stats.py:429
+#: ../libanki/anki/stats.py:484
 #, python-format
 msgid "Highest factor: %.2f"
 msgstr "Наибольшее значение: %.2f"
 
 #: ../libanki/anki/importing/__init__.py:57
 #: ../libanki/anki/importing/anki10.py:30
+#: ../libanki/anki/importing/dingsbums.py:200
 msgid "Importing..."
 msgstr "Импортирование..."
 
-#: ../libanki/anki/stats.py:392 ../libanki/anki/stats.py:407
-#: ../libanki/anki/stats.py:420
+#: ../libanki/anki/stats.py:392 ../libanki/anki/stats.py:425
+#: ../libanki/anki/stats.py:447 ../libanki/anki/stats.py:469
+msgid "In last 3 months"
+msgstr ""
+
+#: ../libanki/anki/stats.py:396 ../libanki/anki/stats.py:427
+#: ../libanki/anki/stats.py:450 ../libanki/anki/stats.py:472
+msgid "In last 6 months"
+msgstr ""
+
+#: ../libanki/anki/stats.py:388 ../libanki/anki/stats.py:423
+#: ../libanki/anki/stats.py:444 ../libanki/anki/stats.py:466
 msgid "In last month"
 msgstr "В прошлом месяце"
 
-#: ../libanki/anki/stats.py:390 ../libanki/anki/stats.py:404
-#: ../libanki/anki/stats.py:417
+#: ../libanki/anki/stats.py:384 ../libanki/anki/stats.py:421
+#: ../libanki/anki/stats.py:441 ../libanki/anki/stats.py:463
 msgid "In last week"
 msgstr "На прошлой неделе"
 
-#: ../libanki/anki/stats.py:388
+#: ../libanki/anki/stats.py:400 ../libanki/anki/stats.py:429
+#: ../libanki/anki/stats.py:453 ../libanki/anki/stats.py:475
+msgid "In last year"
+msgstr ""
+
+#: ../libanki/anki/stats.py:419
 msgid "In next month"
 msgstr "В следующем месяце"
 
-#: ../libanki/anki/stats.py:386
+#: ../libanki/anki/stats.py:417
 msgid "In next week"
 msgstr "На следующей неделе"
 
@@ -554,7 +578,7 @@ msgstr "Последний интервал"
 msgid "Left"
 msgstr "Слева"
 
-#: ../libanki/anki/stats.py:425
+#: ../libanki/anki/stats.py:480
 #, python-format
 msgid "Lowest factor: %.2f"
 msgstr "Наименьшее значение: %.2f"
@@ -577,7 +601,7 @@ msgstr "Недостаёт некоторых медиа-данных"
 msgid "Missing required/unique field '%(field)s'"
 msgstr "Недостаёт требующихся, уникальных полей '%(field)s'"
 
-#: ../libanki/anki/importing/__init__.py:269
+#: ../libanki/anki/importing/__init__.py:270
 msgid "Mnemosyne Deck (*.mem)"
 msgstr "Колода формата 'Mnemosyne' (*.mem)"
 
@@ -600,39 +624,43 @@ msgstr ""
 "Пожалуйста, добавьте сначала какие-нибудь карточки или откройте уже готовую "
 "колоду."
 
-#: ../libanki/anki/deck.py:2575
+#: ../libanki/anki/deck.py:2585
 msgid "Processing..."
 msgstr "Обработка данных..."
 
-#: ../libanki/anki/deck.py:2408
+#: ../libanki/anki/deck.py:2418
 msgid "Rebuilding QA cache..."
 msgstr "Перестройка QA кэша..."
 
-#: ../libanki/anki/deck.py:2428
+#: ../libanki/anki/deck.py:2438
 msgid "Rebuilding counts..."
 msgstr "Реконструкция вычислений..."
 
-#: ../libanki/anki/deck.py:2402
+#: ../libanki/anki/deck.py:2407
 msgid "Rebuilding tag cache..."
 msgstr "Пересборка кэша заметок..."
 
-#: ../libanki/anki/deck.py:2426
+#: ../libanki/anki/deck.py:2436
 msgid "Rebuilding types..."
 msgstr "Восстановление шрифтов..."
 
-#: ../libanki/anki/deck.py:3386
+#: ../libanki/anki/stats.py:379
+msgid "Recent Work"
+msgstr ""
+
+#: ../libanki/anki/deck.py:3396
 msgid "Review cards from largest interval"
 msgstr "Повторение карточек из наибольшего интервала"
 
-#: ../libanki/anki/deck.py:3387
+#: ../libanki/anki/deck.py:3397
 msgid "Review cards from smallest interval"
 msgstr "Повторение карточек из наименьшего интервала"
 
-#: ../libanki/anki/deck.py:3388
+#: ../libanki/anki/deck.py:3398
 msgid "Review cards in order due"
 msgstr "Повторение карточек в порядке их ожидания"
 
-#: ../libanki/anki/deck.py:3389
+#: ../libanki/anki/deck.py:3399
 msgid "Review cards in random order"
 msgstr "Повторение карточек в случайном порядке"
 
@@ -648,51 +676,51 @@ msgstr "Справа"
 msgid "Scan fields..."
 msgstr "Сканирование записей..."
 
-#: ../libanki/anki/deck.py:3395
+#: ../libanki/anki/deck.py:3405
 msgid "Show failed cards at end"
 msgstr "Показать неудавшиеся карточки в конце"
 
-#: ../libanki/anki/deck.py:3396
+#: ../libanki/anki/deck.py:3406
 msgid "Show failed cards in 10 minutes"
 msgstr "Показать неудавшиеся карточки через 10 минут"
 
-#: ../libanki/anki/deck.py:3398
+#: ../libanki/anki/deck.py:3408
 msgid "Show failed cards in 3 days"
 msgstr "Показать неудавшиеся карточки через 3 дня"
 
-#: ../libanki/anki/deck.py:3397
+#: ../libanki/anki/deck.py:3407
 msgid "Show failed cards in 8 hours"
 msgstr "Показать неудавшиеся карточки через 8 часов"
 
-#: ../libanki/anki/deck.py:3394
+#: ../libanki/anki/deck.py:3404
 msgid "Show failed cards soon"
 msgstr "Показать неудачные карточки в ближайшее время"
 
-#: ../libanki/anki/deck.py:3380
+#: ../libanki/anki/deck.py:3390
 msgid "Show new cards after all other cards"
 msgstr "Показывать новые карточки после всех других"
 
-#: ../libanki/anki/deck.py:3381
+#: ../libanki/anki/deck.py:3391
 msgid "Show new cards before reviews"
 msgstr "Показывать новые карточки перед просмотром"
 
-#: ../libanki/anki/deck.py:3373
+#: ../libanki/anki/deck.py:3383
 msgid "Show new cards in order added"
 msgstr "Показывать новые карточки в порядке их добавления"
 
-#: ../libanki/anki/deck.py:3372
+#: ../libanki/anki/deck.py:3382
 msgid "Show new cards in random order"
 msgstr "Показывать новые карточки в случайном порядке"
 
-#: ../libanki/anki/deck.py:3374
+#: ../libanki/anki/deck.py:3384
 msgid "Show new cards in reverse order added"
 msgstr "Показывать новые карточки в обратном порядке как они были добавлены"
 
-#: ../libanki/anki/deck.py:3379
+#: ../libanki/anki/deck.py:3389
 msgid "Spread new cards out through reviews"
 msgstr "Разбрасывание новых карт на основе просмотров"
 
-#: ../libanki/anki/importing/__init__.py:271
+#: ../libanki/anki/importing/__init__.py:272
 msgid "Supermemo XML export (*.xml)"
 msgstr "Данные в формат 'Supermemo XML export' (*.xml)"
 
@@ -704,11 +732,11 @@ msgstr "Отложенные карточки:"
 msgid "Text files (*.txt)"
 msgstr "Текстовые файлы (*.txt)"
 
-#: ../libanki/anki/importing/__init__.py:267
+#: ../libanki/anki/importing/__init__.py:268
 msgid "Text separated by tabs or semicolons (*)"
 msgstr "Текст разделённый символами табуляции или точка с запятой (*)"
 
-#: ../libanki/anki/deck.py:2330
+#: ../libanki/anki/deck.py:2335
 msgid "The current model didn't exist"
 msgstr "Текущая модель больше не существует"
 
@@ -793,11 +821,15 @@ msgstr "Непросмотренных карточек:"
 msgid "Update tags..."
 msgstr "Обновление заметок..."
 
-#: ../libanki/anki/deck.py:2405
+#: ../libanki/anki/deck.py:2413
+msgid "Updating ordinals..."
+msgstr ""
+
+#: ../libanki/anki/deck.py:2410
 msgid "Updating priorities..."
 msgstr "Обновление очерёдности..."
 
-#: ../libanki/anki/deck.py:2935
+#: ../libanki/anki/deck.py:2945
 msgid "Upgrading Deck..."
 msgstr "Обновление Колоды..."
 
@@ -817,9 +849,10 @@ msgstr "[Недопустимый формат вопроса/ответа]"
 msgid "all"
 msgstr "всего"
 
-#: ../libanki/anki/stats.py:385 ../libanki/anki/stats.py:387
-#: ../libanki/anki/stats.py:389 ../libanki/anki/stats.py:391
-#: ../libanki/anki/stats.py:393
+#: ../libanki/anki/stats.py:416 ../libanki/anki/stats.py:418
+#: ../libanki/anki/stats.py:420 ../libanki/anki/stats.py:422
+#: ../libanki/anki/stats.py:424 ../libanki/anki/stats.py:426
+#: ../libanki/anki/stats.py:428 ../libanki/anki/stats.py:430
 msgid "cards/day"
 msgstr "карточек/день"
 
@@ -835,6 +868,9 @@ msgstr "через %s"
 #: ../libanki/anki/deck.py:763
 msgid "unknown"
 msgstr "неизвестно"
+
+#~ msgid "Average Reviews"
+#~ msgstr "Среднее просмотренных"
 
 #, python-format
 #~ msgid "Average factor: %.1fx"

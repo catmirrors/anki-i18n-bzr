@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: anki\n"
 "Report-Msgid-Bugs-To: FULL NAME <EMAIL@ADDRESS>\n"
-"POT-Creation-Date: 2009-09-30 17:32+0900\n"
+"POT-Creation-Date: 2009-11-27 16:15+0900\n"
 "PO-Revision-Date: 2009-09-29 07:19+0000\n"
 "Last-Translator: Damien Elmes <Unknown>\n"
 "Language-Team: Dutch <nl@li.org>\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Launchpad-Export-Date: 2009-10-01 06:43+0000\n"
+"X-Launchpad-Export-Date: 2009-11-28 04:59+0000\n"
 "X-Generator: Launchpad (build Unknown)\n"
 
 #: ../libanki/anki/sound.py:255
@@ -178,13 +178,16 @@ msgstr "%(row)s' bevatten %(num1)d velden, verwachtte er %(num2)d"
 msgid "(%(partOf)d of %(totalSum)d)"
 msgstr "(%(partOf)d van %(totalSum)d)"
 
-#: ../libanki/anki/stats.py:404 ../libanki/anki/stats.py:407
-#: ../libanki/anki/stats.py:417 ../libanki/anki/stats.py:420
+#: ../libanki/anki/stats.py:441 ../libanki/anki/stats.py:444
+#: ../libanki/anki/stats.py:447 ../libanki/anki/stats.py:450
+#: ../libanki/anki/stats.py:453 ../libanki/anki/stats.py:463
+#: ../libanki/anki/stats.py:466 ../libanki/anki/stats.py:469
+#: ../libanki/anki/stats.py:472 ../libanki/anki/stats.py:475
 #, python-format
 msgid "<b>%(a)d</b> (<b>%(b)s</b>/day)"
 msgstr "<b>%(a)d</b> (<b>%(b)s</b>/dag)"
 
-#: ../libanki/anki/stats.py:401
+#: ../libanki/anki/stats.py:438
 #, python-format
 msgid "<b>%(a)s</b>/day, <b>%(b)s</b>/mon"
 msgstr "<b>%(a)s</b>/dag, <b>%(b)s</b>/maand"
@@ -247,7 +250,7 @@ msgid "Added"
 msgstr "Toegevoegd"
 
 #: ../libanki/anki/exporting.py:55 ../libanki/anki/exporting.py:242
-#: ../libanki/anki/importing/__init__.py:268
+#: ../libanki/anki/importing/__init__.py:269
 msgid "Anki Deck (*.anki)"
 msgstr "Anki Deck (*.anki)"
 
@@ -255,23 +258,23 @@ msgstr "Anki Deck (*.anki)"
 msgid "Answer Card"
 msgstr "Kaart Beantwoorden"
 
-#: ../libanki/anki/stats.py:396
+#: ../libanki/anki/stats.py:433
 msgid "Average Added"
 msgstr "Gemiddeld Toegevoegd"
 
-#: ../libanki/anki/stats.py:411
+#: ../libanki/anki/stats.py:410
+msgid "Average Daily Reviews"
+msgstr ""
+
+#: ../libanki/anki/stats.py:457
 msgid "Average New Seen"
 msgstr "Gemiddeld Nieuw Gezien"
-
-#: ../libanki/anki/stats.py:379
-msgid "Average Reviews"
-msgstr "Gemiddelde Herhalingen"
 
 #: ../libanki/anki/stats.py:289
 msgid "Average Time"
 msgstr "Gemiddelde Duur"
 
-#: ../libanki/anki/stats.py:427
+#: ../libanki/anki/stats.py:482
 #, python-format
 msgid "Average factor: %.2f"
 msgstr "Gemiddelde factor: %.2f"
@@ -284,7 +287,7 @@ msgstr "Gemiddelde interval: "
 msgid "Basic"
 msgstr "Eenvoudig"
 
-#: ../libanki/anki/stats.py:424
+#: ../libanki/anki/stats.py:479
 msgid "Card Ease"
 msgstr "Gemakkelijkheidsfactor Kaart"
 
@@ -324,11 +327,11 @@ msgstr "Velden aan het wijzigen..."
 msgid "Check Media DB"
 msgstr "Controleer Mediadatabank"
 
-#: ../libanki/anki/deck.py:2311
+#: ../libanki/anki/deck.py:2316
 msgid "Checking integrity..."
 msgstr "Beizg met controleren integriteit..."
 
-#: ../libanki/anki/deck.py:2321
+#: ../libanki/anki/deck.py:2326
 msgid "Checking schema..."
 msgstr "Schema aan het controleren..."
 
@@ -340,19 +343,19 @@ msgstr "Controlesom bestanden..."
 msgid "Correct Answers"
 msgstr "Correcte antwoorden"
 
-#: ../libanki/anki/importing/csvfile.py:83
+#: ../libanki/anki/importing/csvfile.py:84
 msgid "Couldn't determine format of file."
 msgstr "Kon bestandsindeling niet vaststellen"
 
-#: ../libanki/anki/importing/__init__.py:270
+#: ../libanki/anki/importing/__init__.py:271
 msgid "CueCard Deck (*.wcu)"
 msgstr "CueCard Deck (*.wcu)"
 
-#: ../libanki/anki/deck.py:3399
+#: ../libanki/anki/deck.py:3409
 msgid "Custom failed cards handling"
 msgstr "Aangepast omgaan met niet-gekende kaarten"
 
-#: ../libanki/anki/deck.py:2314
+#: ../libanki/anki/deck.py:2319
 msgid ""
 "Database file is damaged.\n"
 "Please restore from automatic backup (see FAQ)."
@@ -369,15 +372,16 @@ msgstr "Statistieken Deck"
 msgid "Deck created: <b>%s</b> ago<br>"
 msgstr "Deck aangemaakt: <b>%s</b> ago<br>"
 
-#: ../libanki/anki/stats.py:384 ../libanki/anki/stats.py:401
+#: ../libanki/anki/stats.py:404 ../libanki/anki/stats.py:415
+#: ../libanki/anki/stats.py:438
 msgid "Deck life"
 msgstr "Deck-bestand"
 
-#: ../libanki/anki/deck.py:2713
+#: ../libanki/anki/deck.py:2723
 msgid "Deck missing core table"
 msgstr "Ontbrekende kerntabel in deck"
 
-#: ../libanki/anki/deck.py:2324
+#: ../libanki/anki/deck.py:2329
 msgid "Deck was missing a model"
 msgstr "Model ontbreekt in deck"
 
@@ -389,51 +393,55 @@ msgstr "Verwijder oude referenties..."
 msgid "Delete unused files..."
 msgstr "Verwijder ongebruikte bestanden..."
 
-#: ../libanki/anki/deck.py:2359
+#: ../libanki/anki/deck.py:2364
 #, python-format
 msgid "Deleted %d card with missing fact"
 msgid_plural "Deleted %d cards with missing fact"
 msgstr[0] "Verwijder %d kaart met ontbrekend feit"
 msgstr[1] "Verwijder %d kaarten met ontbrekend feit"
 
-#: ../libanki/anki/deck.py:2371
+#: ../libanki/anki/deck.py:2376
 #, python-format
 msgid "Deleted %d card with no card template"
 msgid_plural "Deleted %d cards with no card template"
 msgstr[0] "Verwijder %d kaart zonder kaartsjabloon"
 msgstr[1] "Verwijder %d kaarten zonder kaartsjabloon"
 
-#: ../libanki/anki/deck.py:2386
+#: ../libanki/anki/deck.py:2391
 #, python-format
 msgid "Deleted %d dangling field"
 msgid_plural "Deleted %d dangling fields"
 msgstr[0] "Verwijder %d hangend veld"
 msgstr[1] "Verwijder %d hangende velden"
 
-#: ../libanki/anki/deck.py:2348
+#: ../libanki/anki/deck.py:2353
 #, python-format
 msgid "Deleted %d fact with missing fields"
 msgid_plural "Deleted %d facts with missing fields"
 msgstr[0] "verwijder %d feit met ontbrekende velden"
 msgstr[1] "verwijder %d feiten met ontbrekende velden"
 
-#: ../libanki/anki/deck.py:2377
+#: ../libanki/anki/deck.py:2382
 #, python-format
 msgid "Deleted %d fact with no cards"
 msgid_plural "Deleted %d facts with no cards"
 msgstr[0] "Verwijder %d feit zonder kaarten"
 msgstr[1] "Verwijder %d feiten zonder kaarten"
 
-#: ../libanki/anki/deck.py:2338
+#: ../libanki/anki/deck.py:2343
 #, python-format
 msgid "Deleted %d field with missing field model"
 msgid_plural "Deleted %d fields with missing field model"
 msgstr[0] "Verwijder %d veld met ontbrekend veldmodel"
 msgstr[1] "Verwijder %d velden met ontbrekend veldmodel"
 
-#: ../libanki/anki/deck.py:2390
+#: ../libanki/anki/deck.py:2395
 msgid "Deleted: "
 msgstr "Verwijderd: "
+
+#: ../libanki/anki/importing/__init__.py:273
+msgid "DingsBums?! Deck (*.xml)"
+msgstr ""
 
 #: ../libanki/anki/media.py:253
 #, python-format
@@ -467,11 +475,11 @@ msgstr "Aan het exporteren..."
 msgid "Facts in tab-separated text file (*.txt)"
 msgstr "Feiten in met tabs gescheiden tekstbestand (*.txt)"
 
-#: ../libanki/anki/deck.py:2764
+#: ../libanki/anki/deck.py:2774
 msgid "File is in use by another process"
 msgstr "Bestand in gebruik door ander proces"
 
-#: ../libanki/anki/importing/csvfile.py:89
+#: ../libanki/anki/importing/csvfile.py:90
 msgid "File is not encoded in UTF-8."
 msgstr "Bestand is niet in UTF-8 ge-encodeerd"
 
@@ -483,31 +491,47 @@ msgstr "Eerste Herhaling"
 msgid "First-seen cards:"
 msgstr "Voor het eerst geziene kaarten:"
 
-#: ../libanki/anki/stats.py:429
+#: ../libanki/anki/stats.py:484
 #, python-format
 msgid "Highest factor: %.2f"
 msgstr "Hoogste factor: %.2f"
 
 #: ../libanki/anki/importing/__init__.py:57
 #: ../libanki/anki/importing/anki10.py:30
+#: ../libanki/anki/importing/dingsbums.py:200
 msgid "Importing..."
 msgstr "Bezig met importeren..."
 
-#: ../libanki/anki/stats.py:392 ../libanki/anki/stats.py:407
-#: ../libanki/anki/stats.py:420
+#: ../libanki/anki/stats.py:392 ../libanki/anki/stats.py:425
+#: ../libanki/anki/stats.py:447 ../libanki/anki/stats.py:469
+msgid "In last 3 months"
+msgstr ""
+
+#: ../libanki/anki/stats.py:396 ../libanki/anki/stats.py:427
+#: ../libanki/anki/stats.py:450 ../libanki/anki/stats.py:472
+msgid "In last 6 months"
+msgstr ""
+
+#: ../libanki/anki/stats.py:388 ../libanki/anki/stats.py:423
+#: ../libanki/anki/stats.py:444 ../libanki/anki/stats.py:466
 msgid "In last month"
 msgstr "Tijdens laatste maand"
 
-#: ../libanki/anki/stats.py:390 ../libanki/anki/stats.py:404
-#: ../libanki/anki/stats.py:417
+#: ../libanki/anki/stats.py:384 ../libanki/anki/stats.py:421
+#: ../libanki/anki/stats.py:441 ../libanki/anki/stats.py:463
 msgid "In last week"
 msgstr "Tijdens laatste week"
 
-#: ../libanki/anki/stats.py:388
+#: ../libanki/anki/stats.py:400 ../libanki/anki/stats.py:429
+#: ../libanki/anki/stats.py:453 ../libanki/anki/stats.py:475
+msgid "In last year"
+msgstr ""
+
+#: ../libanki/anki/stats.py:419
 msgid "In next month"
 msgstr "Tijdens volgende maand"
 
-#: ../libanki/anki/stats.py:386
+#: ../libanki/anki/stats.py:417
 msgid "In next week"
 msgstr "Tijdens volgende week"
 
@@ -535,7 +559,7 @@ msgstr "Laatste Interval"
 msgid "Left"
 msgstr "Resterend"
 
-#: ../libanki/anki/stats.py:425
+#: ../libanki/anki/stats.py:480
 #, python-format
 msgid "Lowest factor: %.2f"
 msgstr "Laagste factor: %.2f"
@@ -558,7 +582,7 @@ msgstr "OntbrekendeMedia"
 msgid "Missing required/unique field '%(field)s'"
 msgstr "Ontbrekend vereist/uniek veld '%(field)s'"
 
-#: ../libanki/anki/importing/__init__.py:269
+#: ../libanki/anki/importing/__init__.py:270
 msgid "Mnemosyne Deck (*.mem)"
 msgstr "Mnemosyne Deck (*.mem)"
 
@@ -578,39 +602,43 @@ msgstr "Geen te leren kaarten"
 msgid "Please add some cards first."
 msgstr "Gelieve eerste een aantal kaarten toe te voegen"
 
-#: ../libanki/anki/deck.py:2575
+#: ../libanki/anki/deck.py:2585
 msgid "Processing..."
 msgstr "Bezig met verwerken..."
 
-#: ../libanki/anki/deck.py:2408
+#: ../libanki/anki/deck.py:2418
 msgid "Rebuilding QA cache..."
 msgstr "QA-buffer opnieuw aan het opbouwen"
 
-#: ../libanki/anki/deck.py:2428
+#: ../libanki/anki/deck.py:2438
 msgid "Rebuilding counts..."
 msgstr "Tellingen opnieuw aan het opbouwen"
 
-#: ../libanki/anki/deck.py:2402
+#: ../libanki/anki/deck.py:2407
 msgid "Rebuilding tag cache..."
 msgstr "Tag-buffer opnieuw aan het opbouwen..."
 
-#: ../libanki/anki/deck.py:2426
+#: ../libanki/anki/deck.py:2436
 msgid "Rebuilding types..."
 msgstr "Types opnieuw aan het opbouwen..."
 
-#: ../libanki/anki/deck.py:3386
+#: ../libanki/anki/stats.py:379
+msgid "Recent Work"
+msgstr ""
+
+#: ../libanki/anki/deck.py:3396
 msgid "Review cards from largest interval"
 msgstr "Herhaal kaarten uit het grootste interval"
 
-#: ../libanki/anki/deck.py:3387
+#: ../libanki/anki/deck.py:3397
 msgid "Review cards from smallest interval"
 msgstr "Herhaal kaarten uit het kleinste interval"
 
-#: ../libanki/anki/deck.py:3388
+#: ../libanki/anki/deck.py:3398
 msgid "Review cards in order due"
 msgstr "Herhaal kaarten zoals gepland"
 
-#: ../libanki/anki/deck.py:3389
+#: ../libanki/anki/deck.py:3399
 msgid "Review cards in random order"
 msgstr "Herhaal kaarten in willekeurige volgorde"
 
@@ -626,51 +654,51 @@ msgstr "Rechts"
 msgid "Scan fields..."
 msgstr "Scan velden..."
 
-#: ../libanki/anki/deck.py:3395
+#: ../libanki/anki/deck.py:3405
 msgid "Show failed cards at end"
 msgstr "Toon niet-gekende kaarten op het einde"
 
-#: ../libanki/anki/deck.py:3396
+#: ../libanki/anki/deck.py:3406
 msgid "Show failed cards in 10 minutes"
 msgstr "Toon niet-gekende kaarten over 10 minuten"
 
-#: ../libanki/anki/deck.py:3398
+#: ../libanki/anki/deck.py:3408
 msgid "Show failed cards in 3 days"
 msgstr "Toon niet-gekende kaarten over 3 dagen"
 
-#: ../libanki/anki/deck.py:3397
+#: ../libanki/anki/deck.py:3407
 msgid "Show failed cards in 8 hours"
 msgstr "Toon niet-gekende kaarten over 8 uur"
 
-#: ../libanki/anki/deck.py:3394
+#: ../libanki/anki/deck.py:3404
 msgid "Show failed cards soon"
 msgstr "Toon niet-gekende kaarten zo dadelijk"
 
-#: ../libanki/anki/deck.py:3380
+#: ../libanki/anki/deck.py:3390
 msgid "Show new cards after all other cards"
 msgstr "Toon nieuwe kaarten na alle andere kaarten"
 
-#: ../libanki/anki/deck.py:3381
+#: ../libanki/anki/deck.py:3391
 msgid "Show new cards before reviews"
 msgstr "Toon nieuwe kaarten voor herhalingen"
 
-#: ../libanki/anki/deck.py:3373
+#: ../libanki/anki/deck.py:3383
 msgid "Show new cards in order added"
 msgstr "Toon nieuwe kaarten in volgorde waarin ze toegevoegd werden"
 
-#: ../libanki/anki/deck.py:3372
+#: ../libanki/anki/deck.py:3382
 msgid "Show new cards in random order"
 msgstr "Toon nieuwe kaarten in willekeurige volgorde"
 
-#: ../libanki/anki/deck.py:3374
+#: ../libanki/anki/deck.py:3384
 msgid "Show new cards in reverse order added"
 msgstr "Toen laatst toegevoegde nieuwe kaarten eerst"
 
-#: ../libanki/anki/deck.py:3379
+#: ../libanki/anki/deck.py:3389
 msgid "Spread new cards out through reviews"
 msgstr "Spreid nieuwe kaarten uit over herhalingen"
 
-#: ../libanki/anki/importing/__init__.py:271
+#: ../libanki/anki/importing/__init__.py:272
 msgid "Supermemo XML export (*.xml)"
 msgstr "Supermemo XML uitvoer (*.xml)"
 
@@ -682,11 +710,11 @@ msgstr "Opgeschorte kaarten:"
 msgid "Text files (*.txt)"
 msgstr "Tekstbestanden (*.txt)"
 
-#: ../libanki/anki/importing/__init__.py:267
+#: ../libanki/anki/importing/__init__.py:268
 msgid "Text separated by tabs or semicolons (*)"
 msgstr "Tekst gescheiden via tabs of puntkomma's (*)"
 
-#: ../libanki/anki/deck.py:2330
+#: ../libanki/anki/deck.py:2335
 msgid "The current model didn't exist"
 msgstr "Het huidige model bestaat niet"
 
@@ -765,11 +793,15 @@ msgstr "Niet-geziene kaarten:"
 msgid "Update tags..."
 msgstr "Tags bijwerken..."
 
-#: ../libanki/anki/deck.py:2405
+#: ../libanki/anki/deck.py:2413
+msgid "Updating ordinals..."
+msgstr ""
+
+#: ../libanki/anki/deck.py:2410
 msgid "Updating priorities..."
 msgstr "Bezig met bijwerken prioriteiten..."
 
-#: ../libanki/anki/deck.py:2935
+#: ../libanki/anki/deck.py:2945
 msgid "Upgrading Deck..."
 msgstr "Bezig met upgraden deck"
 
@@ -789,9 +821,10 @@ msgstr "[ongeldig vraag/antwoord-formaat]"
 msgid "all"
 msgstr "alle"
 
-#: ../libanki/anki/stats.py:385 ../libanki/anki/stats.py:387
-#: ../libanki/anki/stats.py:389 ../libanki/anki/stats.py:391
-#: ../libanki/anki/stats.py:393
+#: ../libanki/anki/stats.py:416 ../libanki/anki/stats.py:418
+#: ../libanki/anki/stats.py:420 ../libanki/anki/stats.py:422
+#: ../libanki/anki/stats.py:424 ../libanki/anki/stats.py:426
+#: ../libanki/anki/stats.py:428 ../libanki/anki/stats.py:430
 msgid "cards/day"
 msgstr "kaarten/dag"
 
@@ -816,6 +849,9 @@ msgstr "onbekend"
 
 #~ msgid "Young"
 #~ msgstr "Jong"
+
+#~ msgid "Average Reviews"
+#~ msgstr "Gemiddelde Herhalingen"
 
 #, python-format
 #~ msgid "Average factor: %.1fx"
