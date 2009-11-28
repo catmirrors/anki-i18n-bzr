@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: libanki_ee_EE\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2009-09-30 17:32+0900\n"
+"POT-Creation-Date: 2009-11-27 16:15+0900\n"
 "PO-Revision-Date: 2009-11-10 13:43+0000\n"
 "Last-Translator: billerille <billerille@gmail.com>\n"
 "Language-Team: Estonian <>\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Launchpad-Export-Date: 2009-11-11 04:47+0000\n"
+"X-Launchpad-Export-Date: 2009-11-28 04:59+0000\n"
 "X-Generator: Launchpad (build Unknown)\n"
 
 #: ../libanki/anki/sound.py:255
@@ -175,13 +175,16 @@ msgstr ""
 msgid "(%(partOf)d of %(totalSum)d)"
 msgstr ""
 
-#: ../libanki/anki/stats.py:404 ../libanki/anki/stats.py:407
-#: ../libanki/anki/stats.py:417 ../libanki/anki/stats.py:420
+#: ../libanki/anki/stats.py:441 ../libanki/anki/stats.py:444
+#: ../libanki/anki/stats.py:447 ../libanki/anki/stats.py:450
+#: ../libanki/anki/stats.py:453 ../libanki/anki/stats.py:463
+#: ../libanki/anki/stats.py:466 ../libanki/anki/stats.py:469
+#: ../libanki/anki/stats.py:472 ../libanki/anki/stats.py:475
 #, python-format
 msgid "<b>%(a)d</b> (<b>%(b)s</b>/day)"
 msgstr ""
 
-#: ../libanki/anki/stats.py:401
+#: ../libanki/anki/stats.py:438
 #, python-format
 msgid "<b>%(a)s</b>/day, <b>%(b)s</b>/mon"
 msgstr ""
@@ -232,7 +235,7 @@ msgid "Added"
 msgstr "Lisatud"
 
 #: ../libanki/anki/exporting.py:55 ../libanki/anki/exporting.py:242
-#: ../libanki/anki/importing/__init__.py:268
+#: ../libanki/anki/importing/__init__.py:269
 msgid "Anki Deck (*.anki)"
 msgstr ""
 
@@ -240,23 +243,23 @@ msgstr ""
 msgid "Answer Card"
 msgstr "Vasta"
 
-#: ../libanki/anki/stats.py:396
+#: ../libanki/anki/stats.py:433
 msgid "Average Added"
 msgstr ""
 
-#: ../libanki/anki/stats.py:411
-msgid "Average New Seen"
+#: ../libanki/anki/stats.py:410
+msgid "Average Daily Reviews"
 msgstr ""
 
-#: ../libanki/anki/stats.py:379
-msgid "Average Reviews"
+#: ../libanki/anki/stats.py:457
+msgid "Average New Seen"
 msgstr ""
 
 #: ../libanki/anki/stats.py:289
 msgid "Average Time"
 msgstr "Keskmine aeg"
 
-#: ../libanki/anki/stats.py:427
+#: ../libanki/anki/stats.py:482
 #, python-format
 msgid "Average factor: %.2f"
 msgstr ""
@@ -269,7 +272,7 @@ msgstr ""
 msgid "Basic"
 msgstr "Põhimudel"
 
-#: ../libanki/anki/stats.py:424
+#: ../libanki/anki/stats.py:479
 msgid "Card Ease"
 msgstr ""
 
@@ -309,11 +312,11 @@ msgstr "Muudan väljasid..."
 msgid "Check Media DB"
 msgstr "Kontrolli meedia andmebaasi"
 
-#: ../libanki/anki/deck.py:2311
+#: ../libanki/anki/deck.py:2316
 msgid "Checking integrity..."
 msgstr "Kontrollin terviklikkust"
 
-#: ../libanki/anki/deck.py:2321
+#: ../libanki/anki/deck.py:2326
 msgid "Checking schema..."
 msgstr "Kontrollin skeemi..."
 
@@ -325,19 +328,19 @@ msgstr "Kontrollin faile..."
 msgid "Correct Answers"
 msgstr ""
 
-#: ../libanki/anki/importing/csvfile.py:83
+#: ../libanki/anki/importing/csvfile.py:84
 msgid "Couldn't determine format of file."
 msgstr ""
 
-#: ../libanki/anki/importing/__init__.py:270
+#: ../libanki/anki/importing/__init__.py:271
 msgid "CueCard Deck (*.wcu)"
 msgstr ""
 
-#: ../libanki/anki/deck.py:3399
+#: ../libanki/anki/deck.py:3409
 msgid "Custom failed cards handling"
 msgstr "Kohanda ununendud kaartide töötlust"
 
-#: ../libanki/anki/deck.py:2314
+#: ../libanki/anki/deck.py:2319
 msgid ""
 "Database file is damaged.\n"
 "Please restore from automatic backup (see FAQ)."
@@ -352,15 +355,16 @@ msgstr "Kaardipaki statistika"
 msgid "Deck created: <b>%s</b> ago<br>"
 msgstr "Kaardipakk loodud: <b>%s</b> tagasi<br>"
 
-#: ../libanki/anki/stats.py:384 ../libanki/anki/stats.py:401
+#: ../libanki/anki/stats.py:404 ../libanki/anki/stats.py:415
+#: ../libanki/anki/stats.py:438
 msgid "Deck life"
 msgstr ""
 
-#: ../libanki/anki/deck.py:2713
+#: ../libanki/anki/deck.py:2723
 msgid "Deck missing core table"
 msgstr ""
 
-#: ../libanki/anki/deck.py:2324
+#: ../libanki/anki/deck.py:2329
 msgid "Deck was missing a model"
 msgstr "Kaardipakil puudus mudel"
 
@@ -372,50 +376,54 @@ msgstr "Kustuta iganenenud viited..."
 msgid "Delete unused files..."
 msgstr "Kustuta mittekasutatavad failid..."
 
-#: ../libanki/anki/deck.py:2359
+#: ../libanki/anki/deck.py:2364
 #, python-format
 msgid "Deleted %d card with missing fact"
 msgid_plural "Deleted %d cards with missing fact"
 msgstr[0] ""
 msgstr[1] ""
 
-#: ../libanki/anki/deck.py:2371
+#: ../libanki/anki/deck.py:2376
 #, python-format
 msgid "Deleted %d card with no card template"
 msgid_plural "Deleted %d cards with no card template"
 msgstr[0] ""
 msgstr[1] ""
 
-#: ../libanki/anki/deck.py:2386
+#: ../libanki/anki/deck.py:2391
 #, python-format
 msgid "Deleted %d dangling field"
 msgid_plural "Deleted %d dangling fields"
 msgstr[0] ""
 msgstr[1] ""
 
-#: ../libanki/anki/deck.py:2348
+#: ../libanki/anki/deck.py:2353
 #, python-format
 msgid "Deleted %d fact with missing fields"
 msgid_plural "Deleted %d facts with missing fields"
 msgstr[0] ""
 msgstr[1] ""
 
-#: ../libanki/anki/deck.py:2377
+#: ../libanki/anki/deck.py:2382
 #, python-format
 msgid "Deleted %d fact with no cards"
 msgid_plural "Deleted %d facts with no cards"
 msgstr[0] ""
 msgstr[1] ""
 
-#: ../libanki/anki/deck.py:2338
+#: ../libanki/anki/deck.py:2343
 #, python-format
 msgid "Deleted %d field with missing field model"
 msgid_plural "Deleted %d fields with missing field model"
 msgstr[0] ""
 msgstr[1] ""
 
-#: ../libanki/anki/deck.py:2390
+#: ../libanki/anki/deck.py:2395
 msgid "Deleted: "
+msgstr ""
+
+#: ../libanki/anki/importing/__init__.py:273
+msgid "DingsBums?! Deck (*.xml)"
 msgstr ""
 
 #: ../libanki/anki/media.py:253
@@ -450,11 +458,11 @@ msgstr "Ekspordin..."
 msgid "Facts in tab-separated text file (*.txt)"
 msgstr "Faktid tabulaatoriga eraldatud tekstifailis (*.txt)"
 
-#: ../libanki/anki/deck.py:2764
+#: ../libanki/anki/deck.py:2774
 msgid "File is in use by another process"
 msgstr "Fail on kasutusel teise protsessi käes"
 
-#: ../libanki/anki/importing/csvfile.py:89
+#: ../libanki/anki/importing/csvfile.py:90
 msgid "File is not encoded in UTF-8."
 msgstr ""
 
@@ -466,31 +474,47 @@ msgstr "Esimene kordamine"
 msgid "First-seen cards:"
 msgstr ""
 
-#: ../libanki/anki/stats.py:429
+#: ../libanki/anki/stats.py:484
 #, python-format
 msgid "Highest factor: %.2f"
 msgstr ""
 
 #: ../libanki/anki/importing/__init__.py:57
 #: ../libanki/anki/importing/anki10.py:30
+#: ../libanki/anki/importing/dingsbums.py:200
 msgid "Importing..."
 msgstr ""
 
-#: ../libanki/anki/stats.py:392 ../libanki/anki/stats.py:407
-#: ../libanki/anki/stats.py:420
+#: ../libanki/anki/stats.py:392 ../libanki/anki/stats.py:425
+#: ../libanki/anki/stats.py:447 ../libanki/anki/stats.py:469
+msgid "In last 3 months"
+msgstr ""
+
+#: ../libanki/anki/stats.py:396 ../libanki/anki/stats.py:427
+#: ../libanki/anki/stats.py:450 ../libanki/anki/stats.py:472
+msgid "In last 6 months"
+msgstr ""
+
+#: ../libanki/anki/stats.py:388 ../libanki/anki/stats.py:423
+#: ../libanki/anki/stats.py:444 ../libanki/anki/stats.py:466
 msgid "In last month"
 msgstr ""
 
-#: ../libanki/anki/stats.py:390 ../libanki/anki/stats.py:404
-#: ../libanki/anki/stats.py:417
+#: ../libanki/anki/stats.py:384 ../libanki/anki/stats.py:421
+#: ../libanki/anki/stats.py:441 ../libanki/anki/stats.py:463
 msgid "In last week"
 msgstr ""
 
-#: ../libanki/anki/stats.py:388
+#: ../libanki/anki/stats.py:400 ../libanki/anki/stats.py:429
+#: ../libanki/anki/stats.py:453 ../libanki/anki/stats.py:475
+msgid "In last year"
+msgstr ""
+
+#: ../libanki/anki/stats.py:419
 msgid "In next month"
 msgstr ""
 
-#: ../libanki/anki/stats.py:386
+#: ../libanki/anki/stats.py:417
 msgid "In next week"
 msgstr ""
 
@@ -518,7 +542,7 @@ msgstr "Viimane vahekaugus"
 msgid "Left"
 msgstr "Vasak"
 
-#: ../libanki/anki/stats.py:425
+#: ../libanki/anki/stats.py:480
 #, python-format
 msgid "Lowest factor: %.2f"
 msgstr ""
@@ -541,7 +565,7 @@ msgstr "PuuduvMeedia"
 msgid "Missing required/unique field '%(field)s'"
 msgstr ""
 
-#: ../libanki/anki/importing/__init__.py:269
+#: ../libanki/anki/importing/__init__.py:270
 msgid "Mnemosyne Deck (*.mem)"
 msgstr ""
 
@@ -561,39 +585,43 @@ msgstr "Ühtegi kaarti ei ole tähtaegumas."
 msgid "Please add some cards first."
 msgstr ""
 
-#: ../libanki/anki/deck.py:2575
+#: ../libanki/anki/deck.py:2585
 msgid "Processing..."
 msgstr "Töötlen..."
 
-#: ../libanki/anki/deck.py:2408
+#: ../libanki/anki/deck.py:2418
 msgid "Rebuilding QA cache..."
 msgstr "Ehitan uuesti QA vahemälu..."
 
-#: ../libanki/anki/deck.py:2428
+#: ../libanki/anki/deck.py:2438
 msgid "Rebuilding counts..."
 msgstr "Ehitan uuesti statistikat..."
 
-#: ../libanki/anki/deck.py:2402
+#: ../libanki/anki/deck.py:2407
 msgid "Rebuilding tag cache..."
 msgstr "Ehitan uuesti siltide vahemälu..."
 
-#: ../libanki/anki/deck.py:2426
+#: ../libanki/anki/deck.py:2436
 msgid "Rebuilding types..."
 msgstr "Ehitan uuesti tüüpe..."
 
-#: ../libanki/anki/deck.py:3386
+#: ../libanki/anki/stats.py:379
+msgid "Recent Work"
+msgstr ""
+
+#: ../libanki/anki/deck.py:3396
 msgid "Review cards from largest interval"
 msgstr "Korda suurima vahekaugusega kaarte"
 
-#: ../libanki/anki/deck.py:3387
+#: ../libanki/anki/deck.py:3397
 msgid "Review cards from smallest interval"
 msgstr "Korda vähima vahekaugusega kaarte"
 
-#: ../libanki/anki/deck.py:3388
+#: ../libanki/anki/deck.py:3398
 msgid "Review cards in order due"
 msgstr "Korda kaarte tähtaegumise järjekorras"
 
-#: ../libanki/anki/deck.py:3389
+#: ../libanki/anki/deck.py:3399
 msgid "Review cards in random order"
 msgstr "Korda kaarte suvalises järjekorras"
 
@@ -609,51 +637,51 @@ msgstr "Parem"
 msgid "Scan fields..."
 msgstr "Uuri väljasid..."
 
-#: ../libanki/anki/deck.py:3395
+#: ../libanki/anki/deck.py:3405
 msgid "Show failed cards at end"
 msgstr "Näita ununenud kaarte lõpus"
 
-#: ../libanki/anki/deck.py:3396
+#: ../libanki/anki/deck.py:3406
 msgid "Show failed cards in 10 minutes"
 msgstr "Näita ununenud kaarte 10 minuti pärast"
 
-#: ../libanki/anki/deck.py:3398
+#: ../libanki/anki/deck.py:3408
 msgid "Show failed cards in 3 days"
 msgstr "Näita ununenud kaarte 3 päeva pärast"
 
-#: ../libanki/anki/deck.py:3397
+#: ../libanki/anki/deck.py:3407
 msgid "Show failed cards in 8 hours"
 msgstr "Näita ununenud kaarte 8 tunni pärast"
 
-#: ../libanki/anki/deck.py:3394
+#: ../libanki/anki/deck.py:3404
 msgid "Show failed cards soon"
 msgstr "Näita ununenud kaarte varsti"
 
-#: ../libanki/anki/deck.py:3380
+#: ../libanki/anki/deck.py:3390
 msgid "Show new cards after all other cards"
 msgstr "Näita uusi kaarte pärast kõiki teisi kaarte"
 
-#: ../libanki/anki/deck.py:3381
+#: ../libanki/anki/deck.py:3391
 msgid "Show new cards before reviews"
 msgstr "Näita uusi kaarte enne kordamist"
 
-#: ../libanki/anki/deck.py:3373
+#: ../libanki/anki/deck.py:3383
 msgid "Show new cards in order added"
 msgstr "Näita uusi kaarte lisamise järjekorras"
 
-#: ../libanki/anki/deck.py:3372
+#: ../libanki/anki/deck.py:3382
 msgid "Show new cards in random order"
 msgstr "Näita uusi kaarte suvalises järjekorras"
 
-#: ../libanki/anki/deck.py:3374
+#: ../libanki/anki/deck.py:3384
 msgid "Show new cards in reverse order added"
 msgstr "Näita uusi kaarte tagurpidi lisamise järjekorras"
 
-#: ../libanki/anki/deck.py:3379
+#: ../libanki/anki/deck.py:3389
 msgid "Spread new cards out through reviews"
 msgstr "Jaota uued kaardid üle kordamiste laiali"
 
-#: ../libanki/anki/importing/__init__.py:271
+#: ../libanki/anki/importing/__init__.py:272
 msgid "Supermemo XML export (*.xml)"
 msgstr ""
 
@@ -665,11 +693,11 @@ msgstr ""
 msgid "Text files (*.txt)"
 msgstr "Tekstifailid (*.txt)"
 
-#: ../libanki/anki/importing/__init__.py:267
+#: ../libanki/anki/importing/__init__.py:268
 msgid "Text separated by tabs or semicolons (*)"
 msgstr ""
 
-#: ../libanki/anki/deck.py:2330
+#: ../libanki/anki/deck.py:2335
 msgid "The current model didn't exist"
 msgstr "Praegune mudel ei olnud olemas"
 
@@ -748,11 +776,15 @@ msgstr ""
 msgid "Update tags..."
 msgstr "Uuenda silte..."
 
-#: ../libanki/anki/deck.py:2405
+#: ../libanki/anki/deck.py:2413
+msgid "Updating ordinals..."
+msgstr ""
+
+#: ../libanki/anki/deck.py:2410
 msgid "Updating priorities..."
 msgstr "Uuendan omadusi..."
 
-#: ../libanki/anki/deck.py:2935
+#: ../libanki/anki/deck.py:2945
 msgid "Upgrading Deck..."
 msgstr "Uuendan kaardipakki..."
 
@@ -772,9 +804,10 @@ msgstr "[vigane küsimuse või vastuse formaat]"
 msgid "all"
 msgstr ""
 
-#: ../libanki/anki/stats.py:385 ../libanki/anki/stats.py:387
-#: ../libanki/anki/stats.py:389 ../libanki/anki/stats.py:391
-#: ../libanki/anki/stats.py:393
+#: ../libanki/anki/stats.py:416 ../libanki/anki/stats.py:418
+#: ../libanki/anki/stats.py:420 ../libanki/anki/stats.py:422
+#: ../libanki/anki/stats.py:424 ../libanki/anki/stats.py:426
+#: ../libanki/anki/stats.py:428 ../libanki/anki/stats.py:430
 msgid "cards/day"
 msgstr ""
 

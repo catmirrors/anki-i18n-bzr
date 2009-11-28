@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: anki\n"
 "Report-Msgid-Bugs-To: FULL NAME <EMAIL@ADDRESS>\n"
-"POT-Creation-Date: 2009-09-30 17:32+0900\n"
+"POT-Creation-Date: 2009-11-27 16:15+0900\n"
 "PO-Revision-Date: 2009-10-14 08:46+0000\n"
 "Last-Translator: Damien Elmes <Unknown>\n"
 "Language-Team: Hebrew <he@li.org>\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Launchpad-Export-Date: 2009-10-15 06:53+0000\n"
+"X-Launchpad-Export-Date: 2009-11-28 04:59+0000\n"
 "X-Generator: Launchpad (build Unknown)\n"
 
 #: ../libanki/anki/sound.py:255
@@ -178,13 +178,16 @@ msgstr "'%(row)s' ישנם %(num1)d שדות, מצופים %(num2)d"
 msgid "(%(partOf)d of %(totalSum)d)"
 msgstr "(%(partOf)d מתוך %(totalSum)d)"
 
-#: ../libanki/anki/stats.py:404 ../libanki/anki/stats.py:407
-#: ../libanki/anki/stats.py:417 ../libanki/anki/stats.py:420
+#: ../libanki/anki/stats.py:441 ../libanki/anki/stats.py:444
+#: ../libanki/anki/stats.py:447 ../libanki/anki/stats.py:450
+#: ../libanki/anki/stats.py:453 ../libanki/anki/stats.py:463
+#: ../libanki/anki/stats.py:466 ../libanki/anki/stats.py:469
+#: ../libanki/anki/stats.py:472 ../libanki/anki/stats.py:475
 #, python-format
 msgid "<b>%(a)d</b> (<b>%(b)s</b>/day)"
 msgstr ""
 
-#: ../libanki/anki/stats.py:401
+#: ../libanki/anki/stats.py:438
 #, python-format
 msgid "<b>%(a)s</b>/day, <b>%(b)s</b>/mon"
 msgstr ""
@@ -239,7 +242,7 @@ msgid "Added"
 msgstr "נוספו"
 
 #: ../libanki/anki/exporting.py:55 ../libanki/anki/exporting.py:242
-#: ../libanki/anki/importing/__init__.py:268
+#: ../libanki/anki/importing/__init__.py:269
 msgid "Anki Deck (*.anki)"
 msgstr "חפיסת אנקי (*.anki)"
 
@@ -247,23 +250,23 @@ msgstr "חפיסת אנקי (*.anki)"
 msgid "Answer Card"
 msgstr "קלף תשובה"
 
-#: ../libanki/anki/stats.py:396
+#: ../libanki/anki/stats.py:433
 msgid "Average Added"
 msgstr "נוסף ממוצע"
 
-#: ../libanki/anki/stats.py:411
+#: ../libanki/anki/stats.py:410
+msgid "Average Daily Reviews"
+msgstr ""
+
+#: ../libanki/anki/stats.py:457
 msgid "Average New Seen"
 msgstr "ממוצע חדשים שנצפו"
-
-#: ../libanki/anki/stats.py:379
-msgid "Average Reviews"
-msgstr "ממוצע סקירות"
 
 #: ../libanki/anki/stats.py:289
 msgid "Average Time"
 msgstr "זמן מוצע"
 
-#: ../libanki/anki/stats.py:427
+#: ../libanki/anki/stats.py:482
 #, python-format
 msgid "Average factor: %.2f"
 msgstr "גורם ממוצע: %.2f"
@@ -276,7 +279,7 @@ msgstr "מרווח ממוצע: "
 msgid "Basic"
 msgstr "בסיסי"
 
-#: ../libanki/anki/stats.py:424
+#: ../libanki/anki/stats.py:479
 msgid "Card Ease"
 msgstr "קלות קלף"
 
@@ -316,11 +319,11 @@ msgstr "משנה שדות..."
 msgid "Check Media DB"
 msgstr "בדיקת מאגר מידע מדיה"
 
-#: ../libanki/anki/deck.py:2311
+#: ../libanki/anki/deck.py:2316
 msgid "Checking integrity..."
 msgstr "בודק שלמות..."
 
-#: ../libanki/anki/deck.py:2321
+#: ../libanki/anki/deck.py:2326
 msgid "Checking schema..."
 msgstr "בודק מתאר..."
 
@@ -332,19 +335,19 @@ msgstr "קבצי אחזור..."
 msgid "Correct Answers"
 msgstr "תשובות נכונות"
 
-#: ../libanki/anki/importing/csvfile.py:83
+#: ../libanki/anki/importing/csvfile.py:84
 msgid "Couldn't determine format of file."
 msgstr "לא ניתן לאבחן מבנה או קובץ."
 
-#: ../libanki/anki/importing/__init__.py:270
+#: ../libanki/anki/importing/__init__.py:271
 msgid "CueCard Deck (*.wcu)"
 msgstr "חפיסת CueCard (*.wcu)"
 
-#: ../libanki/anki/deck.py:3399
+#: ../libanki/anki/deck.py:3409
 msgid "Custom failed cards handling"
 msgstr "טיפול ידני בחפיסות כושלות"
 
-#: ../libanki/anki/deck.py:2314
+#: ../libanki/anki/deck.py:2319
 msgid ""
 "Database file is damaged.\n"
 "Please restore from automatic backup (see FAQ)."
@@ -361,15 +364,16 @@ msgstr "סטטיסטיקות חפיסה"
 msgid "Deck created: <b>%s</b> ago<br>"
 msgstr "החפיסה נוצרה לפני: <b>%s</b> <br>"
 
-#: ../libanki/anki/stats.py:384 ../libanki/anki/stats.py:401
+#: ../libanki/anki/stats.py:404 ../libanki/anki/stats.py:415
+#: ../libanki/anki/stats.py:438
 msgid "Deck life"
 msgstr "חיי החפיסה"
 
-#: ../libanki/anki/deck.py:2713
+#: ../libanki/anki/deck.py:2723
 msgid "Deck missing core table"
 msgstr "חסרה בחפיסה הטבלה המרכזית"
 
-#: ../libanki/anki/deck.py:2324
+#: ../libanki/anki/deck.py:2329
 msgid "Deck was missing a model"
 msgstr "בחפיסה היתה חסרה תבנית"
 
@@ -381,51 +385,55 @@ msgstr "מחק התייחסיויות מיושנות..."
 msgid "Delete unused files..."
 msgstr "מחק קבצים שאינם בשימוש..."
 
-#: ../libanki/anki/deck.py:2359
+#: ../libanki/anki/deck.py:2364
 #, python-format
 msgid "Deleted %d card with missing fact"
 msgid_plural "Deleted %d cards with missing fact"
 msgstr[0] "נמחק %d קלף עם עובדה חסרה"
 msgstr[1] "נמחקו %d קלפים עם עובדה חסרה"
 
-#: ../libanki/anki/deck.py:2371
+#: ../libanki/anki/deck.py:2376
 #, python-format
 msgid "Deleted %d card with no card template"
 msgid_plural "Deleted %d cards with no card template"
 msgstr[0] "נמחק %d קלף ללא תבנית קלף"
 msgstr[1] "נמחקו %d קלפים ללא תבנית קלף"
 
-#: ../libanki/anki/deck.py:2386
+#: ../libanki/anki/deck.py:2391
 #, python-format
 msgid "Deleted %d dangling field"
 msgid_plural "Deleted %d dangling fields"
 msgstr[0] ""
 msgstr[1] ""
 
-#: ../libanki/anki/deck.py:2348
+#: ../libanki/anki/deck.py:2353
 #, python-format
 msgid "Deleted %d fact with missing fields"
 msgid_plural "Deleted %d facts with missing fields"
 msgstr[0] "נמחקה %d עובדה עם שדות חסרים"
 msgstr[1] "נמחקו %d עובדות עם שדות חסרים"
 
-#: ../libanki/anki/deck.py:2377
+#: ../libanki/anki/deck.py:2382
 #, python-format
 msgid "Deleted %d fact with no cards"
 msgid_plural "Deleted %d facts with no cards"
 msgstr[0] "נמחקה %d עובדה ללא קלפים"
 msgstr[1] "נמחקו %d עובדות ללא קלפים"
 
-#: ../libanki/anki/deck.py:2338
+#: ../libanki/anki/deck.py:2343
 #, python-format
 msgid "Deleted %d field with missing field model"
 msgid_plural "Deleted %d fields with missing field model"
 msgstr[0] "נמחק %d שדה מחוסר דגם שדה"
 msgstr[1] "נמחקו %d שדות מחוסרי דגם שדה"
 
-#: ../libanki/anki/deck.py:2390
+#: ../libanki/anki/deck.py:2395
 msgid "Deleted: "
 msgstr "נמחק: "
+
+#: ../libanki/anki/importing/__init__.py:273
+msgid "DingsBums?! Deck (*.xml)"
+msgstr ""
 
 #: ../libanki/anki/media.py:253
 #, python-format
@@ -459,11 +467,11 @@ msgstr "מייצא..."
 msgid "Facts in tab-separated text file (*.txt)"
 msgstr "עובדות בקובץ טקסט מופרד טאבים (*.txt)"
 
-#: ../libanki/anki/deck.py:2764
+#: ../libanki/anki/deck.py:2774
 msgid "File is in use by another process"
 msgstr "הקובץ בשימוש ע\"י תכנה אחרת"
 
-#: ../libanki/anki/importing/csvfile.py:89
+#: ../libanki/anki/importing/csvfile.py:90
 msgid "File is not encoded in UTF-8."
 msgstr "הקובץ אינו מקודד ב-UTF-8."
 
@@ -475,31 +483,47 @@ msgstr "סקירה ראשונה"
 msgid "First-seen cards:"
 msgstr "קלפם בצפיה ראשונה"
 
-#: ../libanki/anki/stats.py:429
+#: ../libanki/anki/stats.py:484
 #, python-format
 msgid "Highest factor: %.2f"
 msgstr "הגורם הגבוה ביותר: %.2f"
 
 #: ../libanki/anki/importing/__init__.py:57
 #: ../libanki/anki/importing/anki10.py:30
+#: ../libanki/anki/importing/dingsbums.py:200
 msgid "Importing..."
 msgstr "מייבא..."
 
-#: ../libanki/anki/stats.py:392 ../libanki/anki/stats.py:407
-#: ../libanki/anki/stats.py:420
+#: ../libanki/anki/stats.py:392 ../libanki/anki/stats.py:425
+#: ../libanki/anki/stats.py:447 ../libanki/anki/stats.py:469
+msgid "In last 3 months"
+msgstr ""
+
+#: ../libanki/anki/stats.py:396 ../libanki/anki/stats.py:427
+#: ../libanki/anki/stats.py:450 ../libanki/anki/stats.py:472
+msgid "In last 6 months"
+msgstr ""
+
+#: ../libanki/anki/stats.py:388 ../libanki/anki/stats.py:423
+#: ../libanki/anki/stats.py:444 ../libanki/anki/stats.py:466
 msgid "In last month"
 msgstr "בחודש האחרון"
 
-#: ../libanki/anki/stats.py:390 ../libanki/anki/stats.py:404
-#: ../libanki/anki/stats.py:417
+#: ../libanki/anki/stats.py:384 ../libanki/anki/stats.py:421
+#: ../libanki/anki/stats.py:441 ../libanki/anki/stats.py:463
 msgid "In last week"
 msgstr "בשבוע האחרון"
 
-#: ../libanki/anki/stats.py:388
+#: ../libanki/anki/stats.py:400 ../libanki/anki/stats.py:429
+#: ../libanki/anki/stats.py:453 ../libanki/anki/stats.py:475
+msgid "In last year"
+msgstr ""
+
+#: ../libanki/anki/stats.py:419
 msgid "In next month"
 msgstr "בחודש הבא"
 
-#: ../libanki/anki/stats.py:386
+#: ../libanki/anki/stats.py:417
 msgid "In next week"
 msgstr "בשבוע הבא"
 
@@ -527,7 +551,7 @@ msgstr "מרווח אחרון"
 msgid "Left"
 msgstr "שמאל"
 
-#: ../libanki/anki/stats.py:425
+#: ../libanki/anki/stats.py:480
 #, python-format
 msgid "Lowest factor: %.2f"
 msgstr "הגורם הנמוך ביותר: %.2f"
@@ -550,7 +574,7 @@ msgstr "מדיה חסרה"
 msgid "Missing required/unique field '%(field)s'"
 msgstr "שדות דרושים/יחודיים חסרים  '%(field)s'"
 
-#: ../libanki/anki/importing/__init__.py:269
+#: ../libanki/anki/importing/__init__.py:270
 msgid "Mnemosyne Deck (*.mem)"
 msgstr "חפיסת Mnemosyne (*.mem)"
 
@@ -570,39 +594,43 @@ msgstr "אין קלפי יעד נוספים."
 msgid "Please add some cards first."
 msgstr "נא להוסיף קודם קלפים."
 
-#: ../libanki/anki/deck.py:2575
+#: ../libanki/anki/deck.py:2585
 msgid "Processing..."
 msgstr "מעבד..."
 
-#: ../libanki/anki/deck.py:2408
+#: ../libanki/anki/deck.py:2418
 msgid "Rebuilding QA cache..."
 msgstr "בונה מחדש מטמון QA..."
 
-#: ../libanki/anki/deck.py:2428
+#: ../libanki/anki/deck.py:2438
 msgid "Rebuilding counts..."
 msgstr "בונה מחדש ספירות..."
 
-#: ../libanki/anki/deck.py:2402
+#: ../libanki/anki/deck.py:2407
 msgid "Rebuilding tag cache..."
 msgstr "בונה מחדש מטמון תגיות..."
 
-#: ../libanki/anki/deck.py:2426
+#: ../libanki/anki/deck.py:2436
 msgid "Rebuilding types..."
 msgstr "בונה מחדש סוגים..."
 
-#: ../libanki/anki/deck.py:3386
+#: ../libanki/anki/stats.py:379
+msgid "Recent Work"
+msgstr ""
+
+#: ../libanki/anki/deck.py:3396
 msgid "Review cards from largest interval"
 msgstr "סקירת קלפים בעלי המרווחים הגדולים ביותר"
 
-#: ../libanki/anki/deck.py:3387
+#: ../libanki/anki/deck.py:3397
 msgid "Review cards from smallest interval"
 msgstr "סקירת קלפים בעלי המרווחים הקטנים ביותר"
 
-#: ../libanki/anki/deck.py:3388
+#: ../libanki/anki/deck.py:3398
 msgid "Review cards in order due"
 msgstr "סקירת קלפים בסדר המיועד"
 
-#: ../libanki/anki/deck.py:3389
+#: ../libanki/anki/deck.py:3399
 msgid "Review cards in random order"
 msgstr "סקירת קלפים בסדר אקראי"
 
@@ -618,51 +646,51 @@ msgstr "ימין"
 msgid "Scan fields..."
 msgstr "סריקת שדות..."
 
-#: ../libanki/anki/deck.py:3395
+#: ../libanki/anki/deck.py:3405
 msgid "Show failed cards at end"
 msgstr "הצג קלפים שכשלו בסוף"
 
-#: ../libanki/anki/deck.py:3396
+#: ../libanki/anki/deck.py:3406
 msgid "Show failed cards in 10 minutes"
 msgstr "הצג קלפים שכשלו תוך 10 דקות"
 
-#: ../libanki/anki/deck.py:3398
+#: ../libanki/anki/deck.py:3408
 msgid "Show failed cards in 3 days"
 msgstr "הצג קלפים שכשלו תוך 3 ימים"
 
-#: ../libanki/anki/deck.py:3397
+#: ../libanki/anki/deck.py:3407
 msgid "Show failed cards in 8 hours"
 msgstr "הצג קלפים שכשלו תוך 8 שעות"
 
-#: ../libanki/anki/deck.py:3394
+#: ../libanki/anki/deck.py:3404
 msgid "Show failed cards soon"
 msgstr "הצג קלפים שכשלו בקרוב"
 
-#: ../libanki/anki/deck.py:3380
+#: ../libanki/anki/deck.py:3390
 msgid "Show new cards after all other cards"
 msgstr "הצג קלפים חדשים אחרי כל השאר"
 
-#: ../libanki/anki/deck.py:3381
+#: ../libanki/anki/deck.py:3391
 msgid "Show new cards before reviews"
 msgstr "הצג קלפים חדשים לפני סקירות חוזרות"
 
-#: ../libanki/anki/deck.py:3373
+#: ../libanki/anki/deck.py:3383
 msgid "Show new cards in order added"
 msgstr "הצג קלפים חדשים בסדר הוספתם"
 
-#: ../libanki/anki/deck.py:3372
+#: ../libanki/anki/deck.py:3382
 msgid "Show new cards in random order"
 msgstr "הצג קלפים חדשים בסדר אקראי"
 
-#: ../libanki/anki/deck.py:3374
+#: ../libanki/anki/deck.py:3384
 msgid "Show new cards in reverse order added"
 msgstr "הצג קלפים חדשים בסדר הפוך להוספתם"
 
-#: ../libanki/anki/deck.py:3379
+#: ../libanki/anki/deck.py:3389
 msgid "Spread new cards out through reviews"
 msgstr "פזר קלפים חדשים בין כל הסקירות"
 
-#: ../libanki/anki/importing/__init__.py:271
+#: ../libanki/anki/importing/__init__.py:272
 msgid "Supermemo XML export (*.xml)"
 msgstr "יצוא Supermemo XML (*.xml)"
 
@@ -674,11 +702,11 @@ msgstr "קלפים מושהים:"
 msgid "Text files (*.txt)"
 msgstr "קבצי טקסט (*.txt)"
 
-#: ../libanki/anki/importing/__init__.py:267
+#: ../libanki/anki/importing/__init__.py:268
 msgid "Text separated by tabs or semicolons (*)"
 msgstr "טקסט מופרד ע\"י טאב או נקודה-פסיק (*)"
 
-#: ../libanki/anki/deck.py:2330
+#: ../libanki/anki/deck.py:2335
 msgid "The current model didn't exist"
 msgstr "הדגם הנוכחי לא נמצא"
 
@@ -757,11 +785,15 @@ msgstr "קלפים שלא נצפו"
 msgid "Update tags..."
 msgstr "עדכון תגיות..."
 
-#: ../libanki/anki/deck.py:2405
+#: ../libanki/anki/deck.py:2413
+msgid "Updating ordinals..."
+msgstr ""
+
+#: ../libanki/anki/deck.py:2410
 msgid "Updating priorities..."
 msgstr "עדכון עדיפויות..."
 
-#: ../libanki/anki/deck.py:2935
+#: ../libanki/anki/deck.py:2945
 msgid "Upgrading Deck..."
 msgstr "עדכון חפיסה..."
 
@@ -781,9 +813,10 @@ msgstr "[תצורת שאלה/תשובה לא תקינה]"
 msgid "all"
 msgstr "הכל"
 
-#: ../libanki/anki/stats.py:385 ../libanki/anki/stats.py:387
-#: ../libanki/anki/stats.py:389 ../libanki/anki/stats.py:391
-#: ../libanki/anki/stats.py:393
+#: ../libanki/anki/stats.py:416 ../libanki/anki/stats.py:418
+#: ../libanki/anki/stats.py:420 ../libanki/anki/stats.py:422
+#: ../libanki/anki/stats.py:424 ../libanki/anki/stats.py:426
+#: ../libanki/anki/stats.py:428 ../libanki/anki/stats.py:430
 msgid "cards/day"
 msgstr "קלפים/יום"
 
@@ -799,3 +832,6 @@ msgstr "בעוד %s"
 #: ../libanki/anki/deck.py:763
 msgid "unknown"
 msgstr "לא ידוע"
+
+#~ msgid "Average Reviews"
+#~ msgstr "ממוצע סקירות"
