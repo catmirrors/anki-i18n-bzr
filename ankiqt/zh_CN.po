@@ -9,14 +9,14 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2009-11-30 14:38+0900\n"
-"PO-Revision-Date: 2009-12-08 06:14+0000\n"
-"Last-Translator: 冯超 <rainofchaos@gmail.com>\n"
+"PO-Revision-Date: 2009-12-09 13:36+0000\n"
+"Last-Translator: zhongguohua88 <zukernik88@gmail.com>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Launchpad-Export-Date: 2009-12-09 04:34+0000\n"
+"X-Launchpad-Export-Date: 2009-12-10 04:36+0000\n"
 "X-Generator: Launchpad (build Unknown)\n"
 
 #: ../ankiqt/ankiqt/ui/status.py:250
@@ -58,7 +58,7 @@ msgstr " (以及代理设置)"
 #: ../ankiqt/ankiqt/ui/sync.py:170
 #, python-format
 msgid " * %s fetching payload..."
-msgstr ""
+msgstr " %s 资料下载中..."
 
 #: ../ankiqt/ankiqt/ui/sync.py:167
 #, python-format
@@ -114,12 +114,12 @@ msgstr[0] "%(name)s [包含%(facts)d个卡片]"
 #: ../ankiqt/ankiqt/ui/status.py:244 ../ankiqt/ankiqt/ui/status.py:246
 #, python-format
 msgid "%(partOf)d of %(totalSum)d"
-msgstr ""
+msgstr "%(partOf)d 之 %(totalSum)d"
 
 #: ../ankiqt/ankiqt/ui/main.py:2279
 #, python-format
 msgid "%(path)s (%(due)d of %(cards)d due) - %(title)s"
-msgstr ""
+msgstr "%(path)s (%(due)d of %(cards)d 到期) - %(title)s"
 
 #: ../ankiqt/ankiqt/ui/getshared.py:105
 #, python-format
@@ -194,7 +194,7 @@ msgstr "&添加标签..."
 
 #: ../ankiqt/ankiqt/forms/main.py:1515
 msgid "&Bury Fact"
-msgstr ""
+msgstr "埋藏卡片(&B)"
 
 #: ../ankiqt/ankiqt/forms/main.py:1458
 msgid "&Card Statistics"
@@ -509,7 +509,7 @@ msgstr "<b>选择字段</b>:"
 
 #: ../ankiqt/ankiqt/forms/deckproperties.py:377
 msgid "<b>Leech failure threshold</b>"
-msgstr ""
+msgstr "<b>水蛭失败门槛</b>"
 
 #: ../ankiqt/ankiqt/forms/exporting.py:56
 msgid "<b>Limit to tags</b>:"
@@ -592,11 +592,11 @@ msgstr "<b>尽早显示忘记的卡片</b>"
 
 #: ../ankiqt/ankiqt/forms/modelproperties.py:297
 msgid "<b>Spacing multipler</b>"
-msgstr ""
+msgstr "<b>间隔系数</b>"
 
 #: ../ankiqt/ankiqt/forms/deckproperties.py:376
 msgid "<b>Suspend leeches</b>"
-msgstr ""
+msgstr "<b>暂停水蛭</b>"
 
 #: ../ankiqt/ankiqt/forms/importing.py:101
 msgid "<b>Tags to append</b>:"
@@ -633,6 +633,10 @@ msgid ""
 "<br>\n"
 "Error was:<pre>%s</pre>"
 msgstr ""
+"<b>无法连线至主机<br><br>\n"
+"请检查网路连线或稍后再试</b><br>\n"
+"<br>\n"
+"错误讯息:<pre>%s</pre>"
 
 #: ../ankiqt/ankiqt/forms/deckproperties.py:335
 msgid "<b>Very High Priority</b>"
@@ -648,6 +652,12 @@ msgid ""
 "</font>\n"
 "<br>\n"
 msgstr ""
+"<br>\n"
+"<font size=+1>\n"
+"欢迎使用 Anki! 先点击 <b>'下载'</b>。你以后可以点击\n"
+" 文件>关闭当前词库，便可回到此处\n"
+"</font>\n"
+"<br>\n"
 
 #: ../ankiqt/ankiqt/ui/sync.py:158
 msgid "<br><br>Checking deck subscriptions..."
@@ -698,6 +708,9 @@ msgid ""
 "You are currently cramming. Any edits you make to this deck\n"
 "will be lost when you close the deck."
 msgstr ""
+"<h1>临时抱佛脚</h1>\n"
+"你正在临时抱佛脚。你对此卡片组所进行的修改\n"
+"将在卡片组关闭时被放弃。"
 
 #: ../ankiqt/ankiqt/ui/graphs.py:217
 msgid "<h1>Cumulative Due</h1>"
@@ -751,7 +764,7 @@ msgstr "<h2>上一张卡片</h2>"
 
 #: ../ankiqt/ankiqt/ui/main.py:1947
 msgid "<h1>Learning More</h1>Click the stopwatch at the top to finish."
-msgstr ""
+msgstr "<h1>学习更多</h1>要结束请点选上面的码表."
 
 #: ../ankiqt/ankiqt/forms/deckproperties.py:338
 msgid "<h1>Models</h1>"
@@ -790,7 +803,7 @@ msgstr "<h2>复习时间</h2>"
 
 #: ../ankiqt/ankiqt/ui/main.py:1953
 msgid "<h1>Reviewing Early</h1>Click the stopwatch at the top to finish."
-msgstr ""
+msgstr "<h1>提早复习</h1>要结束请点选上面的码表."
 
 #: ../ankiqt/ankiqt/forms/preferences.py:328
 msgid "<h1>Reviewing</h1>"
@@ -939,7 +952,7 @@ msgstr "加入日期"
 #: ../ankiqt/ankiqt/ui/addcards.py:143
 #, python-format
 msgid "Added %(num)d card(s) for <a href=\"%(id)d\">%(str)s</a>."
-msgstr ""
+msgstr "新增%(num)d 张卡片到<a href=\"%(id)d\">%(str)s</a>."
 
 #: ../ankiqt/ankiqt/forms/deckproperties.py:378
 #: ../ankiqt/ankiqt/forms/preferences.py:371
@@ -1002,6 +1015,9 @@ msgid ""
 "Would you like to try check the deck for errors?\n"
 "This may take some time."
 msgstr ""
+"试图创建队列的时候出现了一个错误。\n"
+"您想核对“装饰”以检查错误吗？\n"
+"该操作可能会需要一点时间。"
 
 #: ../ankiqt/ankiqt/ui/main.py:196
 msgid ""
@@ -1073,7 +1089,7 @@ msgstr "自动检测文件格式"
 #: ../ankiqt/ankiqt/ui/importing.py:159
 #, python-format
 msgid "Auto-detected &delimiter: %s"
-msgstr ""
+msgstr "自动侦测间隔符号 &delimiter: %s"
 
 #: ../ankiqt/ankiqt/ui/status.py:234 ../ankiqt/ankiqt/ui/status.py:239
 msgid "Average time per answer: "
@@ -1242,7 +1258,7 @@ msgstr "对媒体的文件排错"
 #: ../ankiqt/ankiqt/ui/main.py:1059
 #, python-format
 msgid "Checking deck %(x)d of %(y)d..."
-msgstr ""
+msgstr "检查牌组 %(y)d 之 %(x)d 中..."
 
 #: ../ankiqt/ankiqt/ui/facteditor.py:225
 msgid "Choose colour (F7 then F5)"
@@ -1258,7 +1274,7 @@ msgstr "选择在复习的时候要显示的类别"
 
 #: ../ankiqt/ankiqt/ui/status.py:228
 msgid "Click the bars to learn more."
-msgstr ""
+msgstr "点选棒棒来学更多."
 
 #: ../ankiqt/ankiqt/ui/tray.py:96
 msgid "Click to hide Anki"
@@ -1333,7 +1349,7 @@ msgstr "考前强记模式"
 
 #: ../ankiqt/ankiqt/ui/cardlist.py:981
 msgid "Cram selected cards in new deck?"
-msgstr ""
+msgstr "用选择的卡片建立新牌组做填鸭学习?"
 
 #: ../ankiqt/ankiqt/forms/main.py:1409
 msgid "Create"
@@ -1479,15 +1495,15 @@ msgstr "当前卡片"
 
 #: ../ankiqt/ankiqt/ui/modelchooser.py:43
 msgid "Customize Models"
-msgstr ""
+msgstr "自订原型"
 
 #: ../ankiqt/ankiqt/forms/main.py:1468
 msgid "Customize fonts, colours and alignment"
-msgstr ""
+msgstr "自订字型,颜色以及对其"
 
 #: ../ankiqt/ankiqt/forms/main.py:1461
 msgid "Customize syncing, scheduling, priorities and models"
-msgstr ""
+msgstr "自动同步,排程,优先权以及原型"
 
 #: ../ankiqt/ankiqt/ui/main.py:2664
 #, python-format
@@ -1531,7 +1547,7 @@ msgstr "删除卡片"
 
 #: ../ankiqt/ankiqt/ui/main.py:2720
 msgid "Delete LaTeX image cache?"
-msgstr ""
+msgstr "删除 LaTeX 影像快取?"
 
 #: ../ankiqt/ankiqt/ui/main.py:2685
 msgid "Delete Refs"
@@ -1543,7 +1559,7 @@ msgstr "删除标签"
 
 #: ../ankiqt/ankiqt/forms/preferences.py:368
 msgid "Delete original media on add"
-msgstr ""
+msgstr "新增时删除原始多媒体"
 
 #: ../ankiqt/ankiqt/forms/main.py:1499
 msgid "Delete the currently displayed card"
@@ -1563,7 +1579,7 @@ msgstr "禁用(&B)"
 
 #: ../ankiqt/ankiqt/ui/importing.py:31
 msgid "Discard field"
-msgstr ""
+msgstr "抛弃领域"
 
 #: ../ankiqt/ankiqt/forms/preferences.py:335
 msgid "Display"
@@ -1587,7 +1603,7 @@ msgstr "下载"
 
 #: ../ankiqt/ankiqt/forms/main.py:1521
 msgid "Download Missing Media"
-msgstr ""
+msgstr "下载遗失的多媒体"
 
 #: ../ankiqt/ankiqt/ui/getshared.py:41
 msgid "Download Shared Deck"
@@ -1753,7 +1769,7 @@ msgstr "真相"
 
 #: ../ankiqt/ankiqt/ui/main.py:2158
 msgid "Failed to upload media. Please run 'check media db'."
-msgstr ""
+msgstr "多媒体上传失败. 请执行'检查多媒体资料库'."
 
 #: ../ankiqt/ankiqt/ui/sync.py:119
 msgid "Fetching summary from server..."
@@ -1771,7 +1787,7 @@ msgstr "条目%(num)d: %(name)s"
 #: ../ankiqt/ankiqt/ui/modelproperties.py:78
 #, python-format
 msgid "Field %(num)d: %(name)s [%(cards)s non-empty]"
-msgstr ""
+msgstr "领域 %(num)d: %(name)s [%(cards)s 不是空的]"
 
 #: ../ankiqt/ankiqt/ui/modelproperties.py:134
 #: ../ankiqt/ankiqt/ui/modelproperties.py:152
@@ -1795,17 +1811,19 @@ msgstr "字段"
 
 #: ../ankiqt/ankiqt/forms/cardlist.py:334
 msgid "Fil&ters"
-msgstr ""
+msgstr "过滤(&t)"
 
 #: ../ankiqt/ankiqt/ui/main.py:689
 msgid "File is corrupt or not an Anki database."
-msgstr ""
+msgstr "档案毁损或并非 Anki 资料库"
 
 #: ../ankiqt/ankiqt/ui/main.py:686
 msgid ""
 "File is corrupt.\n"
 "Please restore from backup."
 msgstr ""
+"档案毁损.\n"
+"请从备份还原."
 
 #: ../ankiqt/ankiqt/forms/cardlist.py:329
 msgid "Find and Re&place..."
@@ -1839,7 +1857,7 @@ msgstr "忘记%s了？"
 
 #: ../ankiqt/ankiqt/ui/main.py:1206
 msgid "Forget removes the deck from the list without deleting."
-msgstr ""
+msgstr "遗忘时从清单中移除牌组而不删除."
 
 #: ../ankiqt/ankiqt/forms/modelproperties.py:311
 msgid "General && Fields"
@@ -2008,7 +2026,7 @@ msgstr "Latex数学环境 (Ctrl+l 然后 m)"
 
 #: ../ankiqt/ankiqt/ui/cardlist.py:436
 msgid "Leech"
-msgstr ""
+msgstr "水蛭"
 
 #: ../ankiqt/ankiqt/ui/main.py:1840
 msgid "Loading deck..."
@@ -2034,11 +2052,11 @@ msgstr "自定义&分隔符： %s"
 #: ../ankiqt/ankiqt/ui/importing.py:24
 #, python-format
 msgid "Map to %s"
-msgstr ""
+msgstr "对应到 %s"
 
 #: ../ankiqt/ankiqt/ui/importing.py:30
 msgid "Map to Tags"
-msgstr ""
+msgstr "对应到标签"
 
 #: ../ankiqt/ankiqt/ui/cardlist.py:430
 msgid "Marked"
@@ -2053,7 +2071,7 @@ msgstr "天    最多"
 
 #: ../ankiqt/ankiqt/forms/preferences.py:369
 msgid "Max deck name length in deck browser:"
-msgstr ""
+msgstr "牌组浏览器中的牌组名称长度上限:"
 
 #: ../ankiqt/ankiqt/forms/deckproperties.py:356
 #: ../ankiqt/ankiqt/forms/deckproperties.py:357
@@ -2096,23 +2114,23 @@ msgstr "下移(&N)"
 
 #: ../ankiqt/ankiqt/forms/modelproperties.py:316
 msgid "Move selected card model down"
-msgstr ""
+msgstr "将选择的卡片原型往下移"
 
 #: ../ankiqt/ankiqt/forms/modelproperties.py:314
 msgid "Move selected card model up"
-msgstr ""
+msgstr "将选择的卡片原型往上移"
 
 #: ../ankiqt/ankiqt/forms/modelproperties.py:304
 msgid "Move selected field down"
-msgstr ""
+msgstr "将选择的卡片领域往下移"
 
 #: ../ankiqt/ankiqt/forms/modelproperties.py:301
 msgid "Move selected field up"
-msgstr ""
+msgstr "将选择的卡片领域往上移"
 
 #: ../ankiqt/ankiqt/ui/cardlist.py:1393
 msgid "Must map at least one template."
-msgstr ""
+msgstr "须对应到至少一个样板."
 
 #: ../ankiqt/ankiqt/ui/deckproperties.py:85
 msgid "Name"
@@ -2144,7 +2162,7 @@ msgstr ""
 
 #: ../ankiqt/ankiqt/ui/main.py:1833 ../ankiqt/ankiqt/ui/main.py:1871
 msgid "No cards matched the provided tags."
-msgstr ""
+msgstr "没有卡片有此标志"
 
 #: ../ankiqt/ankiqt/ui/facteditor.py:1080
 msgid "No cards to preview."
@@ -2156,15 +2174,15 @@ msgstr "未发现差别。"
 
 #: ../ankiqt/ankiqt/ui/main.py:1650
 msgid "No current card or last card."
-msgstr ""
+msgstr "无目前或最新卡片"
 
 #: ../ankiqt/ankiqt/ui/cardlist.py:438
 msgid "No fact tags"
-msgstr ""
+msgstr "无事实标签"
 
 #: ../ankiqt/ankiqt/ui/main.py:2705
 msgid "No media URLs defined for this deck."
-msgstr ""
+msgstr "此牌组中未定义多媒体URL."
 
 #: ../ankiqt/ankiqt/ui/cardlist.py:1303
 msgid "Nothing"
@@ -2192,7 +2210,7 @@ msgstr "打开卡片组"
 
 #: ../ankiqt/ankiqt/forms/main.py:1456
 msgid "Open the bug tracker"
-msgstr ""
+msgstr "开启错误追踪"
 
 #: ../ankiqt/ankiqt/ui/main.py:1188
 #, python-format
@@ -2206,7 +2224,7 @@ msgstr "在把卡片组分类"
 #: ../ankiqt/ankiqt/ui/sync.py:220
 #, python-format
 msgid "Overwrite '%s' on server"
-msgstr ""
+msgstr "覆盖主机上的 '%s'"
 
 #: ../ankiqt/ankiqt/forms/main.py:1428
 msgid "P&lugins"
@@ -2235,31 +2253,31 @@ msgstr "私人的"
 
 #: ../ankiqt/ankiqt/ui/modelproperties.py:165
 msgid "Please add a new field first."
-msgstr ""
+msgstr "请先新增一个领域"
 
 #: ../ankiqt/ankiqt/ui/modelproperties.py:380
 msgid "Please add a new template first."
-msgstr ""
+msgstr "请先新增新的样板."
 
 #: ../ankiqt/ankiqt/ui/deckproperties.py:149
 msgid "Please add another model first."
-msgstr ""
+msgstr "请先新增另一个原型"
 
 #: ../ankiqt/ankiqt/forms/sort.py:46
 msgid "Please choose a field to sort by."
-msgstr ""
+msgstr "请选择排序用的领域"
 
 #: ../ankiqt/ankiqt/ui/sync.py:70
 msgid "Please double-check your username/password."
-msgstr ""
+msgstr "请再次确认您的帐号密码"
 
 #: ../ankiqt/ankiqt/ui/modelproperties.py:408
 msgid "Please enable a different template first."
-msgstr ""
+msgstr "请先启用一个不同的样板."
 
 #: ../ankiqt/ankiqt/ui/cardlist.py:931
 msgid "Please enter a valid range."
-msgstr ""
+msgstr "请输入一个有效范围."
 
 #: ../ankiqt/ankiqt/ui/facteditor.py:929
 msgid ""
@@ -2267,18 +2285,20 @@ msgid ""
 "3.97.dmg.gz\">lame</a>\n"
 "to enable recording."
 msgstr ""
+"请安装<a href=\"http://www.thalictrum.com/software/lame-3.97.dmg.gz\">lame</a>\n"
+"才可以录音."
 
 #: ../ankiqt/ankiqt/ui/main.py:1676
 msgid "Please install python-matplotlib to access graphs."
-msgstr ""
+msgstr "请安装 python-matplotlib 才能存取图表"
 
 #: ../ankiqt/ankiqt/ui/main.py:2630
 msgid "Please restart Anki before checking the DB."
-msgstr ""
+msgstr "检查资料库前请先重新启动 Anki."
 
 #: ../ankiqt/ankiqt/ui/getshared.py:246
 msgid "Plugin downloaded. Please restart Anki."
-msgstr ""
+msgstr "外挂已下载. 请重新启动 Anki."
 
 #: ../ankiqt/ankiqt/forms/preferences.py:345
 msgid "Port"
@@ -2286,7 +2306,7 @@ msgstr "端口"
 
 #: ../ankiqt/ankiqt/forms/main.py:1502
 msgid "Pre-generate PNG images of LaTeX cards"
-msgstr ""
+msgstr "预先生成 LaTeX 卡片的 PNG 影像"
 
 #: ../ankiqt/ankiqt/forms/preferences.py:326
 msgid "Preferences"
@@ -2294,19 +2314,19 @@ msgstr "设定"
 
 #: ../ankiqt/ankiqt/ui/sync.py:122
 msgid "Preparing full sync..."
-msgstr ""
+msgstr "完整同步准备中..."
 
 #: ../ankiqt/ankiqt/forms/modelproperties.py:307
 msgid "Prevent duplicates"
-msgstr ""
+msgstr "防止复制的"
 
 #: ../ankiqt/ankiqt/forms/preferences.py:333
 msgid "Prevent edits until answer shown"
-msgstr ""
+msgstr "答案显示前不予编辑"
 
 #: ../ankiqt/ankiqt/forms/modelproperties.py:309
 msgid "Prevent empty entries"
-msgstr ""
+msgstr "防止空百的磁条"
 
 #: ../ankiqt/ankiqt/forms/displayproperties.py:380
 msgid "Preview"
@@ -2330,6 +2350,8 @@ msgid ""
 "Problems found:\n"
 "%s"
 msgstr ""
+"发现问题:\n"
+"%s"
 
 #: ../ankiqt/ankiqt/ui/graphs.py:253 ../ankiqt/ankiqt/ui/graphs.py:284
 #: ../ankiqt/ankiqt/ui/utils.py:239
@@ -2380,7 +2402,7 @@ msgstr "录制音频(F5)"
 #: ../ankiqt/ankiqt/ui/sound.py:27
 #, python-format
 msgid "Recording...<br>Time: %0.1f"
-msgstr ""
+msgstr "录音中...<br>时间: %0.1f"
 
 #: ../ankiqt/ankiqt/ui/cardlist.py:588 ../ankiqt/ankiqt/ui/main.py:2336
 #, python-format
@@ -2405,11 +2427,11 @@ msgstr "剩余 : "
 
 #: ../ankiqt/ankiqt/forms/main.py:1504
 msgid "Remove generated PNG images of LaTeX cards"
-msgstr ""
+msgstr "移除 LaTeX 卡片生成的 PNG 图片"
 
 #: ../ankiqt/ankiqt/forms/main.py:1484
 msgid "Remove unused space, making the database file smaller"
-msgstr ""
+msgstr "清除未使用的空间, 让资料库档案更小"
 
 #: ../ankiqt/ankiqt/forms/main.py:1474
 msgid "Repeat &Audio"
@@ -2417,7 +2439,7 @@ msgstr "重复发声(&A)"
 
 #: ../ankiqt/ankiqt/ui/graphs.py:154
 msgid "Repetitions"
-msgstr ""
+msgstr "名声"
 
 #: ../ankiqt/ankiqt/ui/cardlist.py:1110
 msgid "Replacing..."
@@ -2429,23 +2451,23 @@ msgstr "回答次数"
 
 #: ../ankiqt/ankiqt/ui/cardlist.py:915 ../ankiqt/ankiqt/forms/reschedule.py:72
 msgid "Reschedule"
-msgstr ""
+msgstr "重新排程"
 
 #: ../ankiqt/ankiqt/forms/reschedule.py:73
 msgid "Reschedule as new cards"
-msgstr ""
+msgstr "当作新卡片重新排程"
 
 #: ../ankiqt/ankiqt/forms/reschedule.py:74
 msgid "Reschedule with initial interval in range:"
-msgstr ""
+msgstr "将范围内的以初始间隔重新排程:"
 
 #: ../ankiqt/ankiqt/forms/cardlist.py:324
 msgid "Reverse &Order"
-msgstr ""
+msgstr "反转次序(&O)"
 
 #: ../ankiqt/ankiqt/forms/displayproperties.py:375
 msgid "Reverse text (RTL)"
-msgstr ""
+msgstr "反转文字 (RTL)"
 
 #: ../ankiqt/ankiqt/forms/main.py:1401
 msgid "Review"
@@ -2457,7 +2479,7 @@ msgstr "回复时间"
 
 #: ../ankiqt/ankiqt/ui/main.py:1475
 msgid "Reviews due:"
-msgstr ""
+msgstr "复习到期的:"
 
 #: ../ankiqt/ankiqt/ui/status.py:229
 msgid "Reviews today"
@@ -2470,7 +2492,7 @@ msgstr "网络同步并保存(&Y)"
 #: ../ankiqt/ankiqt/ui/sound.py:51
 #, python-format
 msgid "Sampling silence...<br>Time: %0.1f"
-msgstr ""
+msgstr "静音取样中...<br>时间: %0.1f"
 
 #: ../ankiqt/ankiqt/forms/main.py:1479
 msgid "Save &As..."
@@ -2492,11 +2514,11 @@ msgstr "回答几张卡片后保存："
 
 #: ../ankiqt/ankiqt/forms/main.py:1466
 msgid "Save cards in a new deck or text file for sharing with others"
-msgstr ""
+msgstr "将卡片储存在一个新牌组或文字档分享给别人"
 
 #: ../ankiqt/ankiqt/forms/main.py:1523
 msgid "Save media files using original file names"
-msgstr ""
+msgstr "用原始档名储存多媒体档"
 
 #: ../ankiqt/ankiqt/forms/main.py:1439
 msgid "Save this deck now"
@@ -2544,11 +2566,11 @@ msgstr "设置颜色 (F7 然后 F7)"
 
 #: ../ankiqt/ankiqt/forms/main.py:1511
 msgid "Shared Deck..."
-msgstr ""
+msgstr "共享牌组..."
 
 #: ../ankiqt/ankiqt/forms/main.py:1513
 msgid "Shared Plugin..."
-msgstr ""
+msgstr "共享外挂..."
 
 #: ../ankiqt/ankiqt/ui/modelchooser.py:42
 msgid "Shift+Alt+e"
@@ -2626,7 +2648,7 @@ msgstr ""
 
 #: ../ankiqt/ankiqt/ui/addcards.py:134 ../ankiqt/ankiqt/ui/cardlist.py:704
 msgid "Some fields are missing or not unique."
-msgstr ""
+msgstr "部分领域遗失或并非唯一."
 
 #: ../ankiqt/ankiqt/forms/preferences.py:334
 #: ../ankiqt/ankiqt/forms/preferences.py:346
@@ -2641,11 +2663,11 @@ msgstr "稍后"
 
 #: ../ankiqt/ankiqt/forms/modelproperties.py:310
 msgid "Sort as numbers"
-msgstr ""
+msgstr "当数字排序"
 
 #: ../ankiqt/ankiqt/ui/facteditor.py:895
 msgid "Sounds/Videos (*.mp3 *.ogg *.wav *.avi *.ogv *.mpg *.mpeg *.mov)"
-msgstr ""
+msgstr "声音/影像 (*.mp3 *.ogg *.wav *.avi *.ogv *.mpg *.mpeg *.mov)"
 
 #: ../ankiqt/ankiqt/ui/deckproperties.py:189
 msgid "Source ID:"
