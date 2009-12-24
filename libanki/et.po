@@ -8,14 +8,14 @@ msgstr ""
 "Project-Id-Version: libanki_ee_EE\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2009-11-30 14:38+0900\n"
-"PO-Revision-Date: 2009-11-10 13:43+0000\n"
-"Last-Translator: billerille <billerille@gmail.com>\n"
+"PO-Revision-Date: 2009-12-23 19:22+0000\n"
+"Last-Translator: bushido <Unknown>\n"
 "Language-Team: Estonian <>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Launchpad-Export-Date: 2009-12-01 04:49+0000\n"
+"X-Launchpad-Export-Date: 2009-12-24 04:41+0000\n"
 "X-Generator: Launchpad (build Unknown)\n"
 
 #: ../libanki/anki/sound.py:255
@@ -58,8 +58,8 @@ msgstr[1] "%s päeva"
 #, python-format
 msgid "%s day<!--after>"
 msgid_plural "%s days<!--after>"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%s päeva<!--peale>"
+msgstr[1] "%s päeva<!--peale>"
 
 #: ../libanki/anki/utils.py:36
 #, python-format
@@ -72,8 +72,8 @@ msgstr[1] "%s tundi"
 #, python-format
 msgid "%s hour<!--after>"
 msgid_plural "%s hours<!--after>"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%s tund<!--peale>"
+msgstr[1] "%s tundi<!--peale>"
 
 #: ../libanki/anki/utils.py:37
 #, python-format
@@ -86,8 +86,8 @@ msgstr[1] "%s minutit"
 #, python-format
 msgid "%s minute<!--after>"
 msgid_plural "%s minutes<!--after>"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%s minut<!--peale>"
+msgstr[1] "%s minutit<!--peale>"
 
 #: ../libanki/anki/utils.py:34
 #, python-format
@@ -100,8 +100,8 @@ msgstr[1] "%s kuud"
 #, python-format
 msgid "%s month<!--after>"
 msgid_plural "%s months<!--after>"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%s kuu<!--peale>"
+msgstr[1] "%s kuud<!--peale>"
 
 #: ../libanki/anki/utils.py:38
 #, python-format
@@ -114,8 +114,8 @@ msgstr[1] "%s sekundit"
 #, python-format
 msgid "%s second<!--after>"
 msgid_plural "%s seconds<!--after>"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%s sekund<!--peale>"
+msgstr[1] "%s sekundit<!--peale>"
 
 #: ../libanki/anki/utils.py:33
 #, python-format
@@ -128,33 +128,33 @@ msgstr[1] "%s aastat"
 #, python-format
 msgid "%s year<!--after>"
 msgid_plural "%s years<!--after>"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%s aasta<!--peale>"
+msgstr[1] "%s aastat<!--peale>"
 
 #: ../libanki/anki/utils.py:53
 #, python-format
 msgid "%sd"
-msgstr ""
+msgstr "%sd"
 
 #: ../libanki/anki/utils.py:54
 #, python-format
 msgid "%sh"
-msgstr ""
+msgstr "%sh"
 
 #: ../libanki/anki/utils.py:52 ../libanki/anki/utils.py:55
 #, python-format
 msgid "%sm"
-msgstr ""
+msgstr "%sm"
 
 #: ../libanki/anki/utils.py:56
 #, python-format
 msgid "%ss"
-msgstr ""
+msgstr "%ss"
 
 #: ../libanki/anki/utils.py:51
 #, python-format
 msgid "%sy"
-msgstr ""
+msgstr "%sy"
 
 #: ../libanki/anki/importing/csvfile.py:48
 #, python-format
@@ -174,12 +174,12 @@ msgstr ""
 #: ../libanki/anki/stats.py:472 ../libanki/anki/stats.py:475
 #, python-format
 msgid "<b>%(a)d</b> (<b>%(b)s</b>/day)"
-msgstr ""
+msgstr "<b>%(a)d</b> (<b>%(b)s</b>/päev)"
 
 #: ../libanki/anki/stats.py:438
 #, python-format
 msgid "<b>%(a)s</b>/day, <b>%(b)s</b>/mon"
-msgstr ""
+msgstr "<b>%(a)s</b>/päev, <b>%(b)s</b>/kuu"
 
 #: ../libanki/anki/deck.py:804
 #, python-format
@@ -204,6 +204,10 @@ msgid ""
 "%(wait)s<br>\n"
 "%(new)s"
 msgstr ""
+"<style>b { color: #00f; }</style>\n"
+"See kellaaeg homme:<br>\n"
+"%(wait)s<br>\n"
+"%(new)s"
 
 #: ../libanki/anki/sync.py:240
 #, python-format
@@ -217,10 +221,18 @@ msgid ""
 "<tr><td>Stats</td><td>%(ls)s</td><td>%(rs)s</td></tr>\n"
 "</table>"
 msgstr ""
+"<table>\n"
+"<tr><td><b>Lisatud/Muudetud&nbsp;&nbsp;&nbsp;</b></td>\n"
+"<td><b>Siin&nbsp;&nbsp;&nbsp;</b></td><td><b>Server</b></td></tr>\n"
+"<tr><td>Kaardid</td><td>%(lc)d</td><td>%(rc)d</td></tr>\n"
+"<tr><td>Faktid</td><td>%(lf)d</td><td>%(rf)d</td></tr>\n"
+"<tr><td>Modellid</td><td>%(lm)d</td><td>%(rm)d</td></tr>\n"
+"<tr><td>Stats</td><td>%(ls)s</td><td>%(rs)s</td></tr>\n"
+"</table>"
 
 #: ../libanki/anki/stats.py:354
 msgid "Active cards:"
-msgstr ""
+msgstr "Aktiivsed kaardid:"
 
 #: ../libanki/anki/stats.py:265
 msgid "Added"
@@ -318,11 +330,11 @@ msgstr "Kontrollin faile..."
 
 #: ../libanki/anki/stats.py:360
 msgid "Correct Answers"
-msgstr ""
+msgstr "Õigeid vastuseid"
 
 #: ../libanki/anki/importing/csvfile.py:84
 msgid "Couldn't determine format of file."
-msgstr ""
+msgstr "Ei saanud faili formaati tuvastada"
 
 #: ../libanki/anki/importing/__init__.py:271
 msgid "CueCard Deck (*.wcu)"
@@ -337,6 +349,8 @@ msgid ""
 "Database file is damaged.\n"
 "Please restore from automatic backup (see FAQ)."
 msgstr ""
+"Andmebaasi fail on kahjustatud.\n"
+"Palun taasta automaatselt tagavarakoopiast (vaata KKK´d)."
 
 #: ../libanki/anki/stats.py:319
 msgid "Deck Statistics"
@@ -354,7 +368,7 @@ msgstr ""
 #: ../libanki/anki/stats.py:404 ../libanki/anki/stats.py:415
 #: ../libanki/anki/stats.py:438
 msgid "Deck life"
-msgstr ""
+msgstr "Teki elu"
 
 #: ../libanki/anki/deck.py:2723
 msgid "Deck missing core table"
@@ -376,8 +390,8 @@ msgstr "Kustuta mittekasutatavad failid..."
 #, python-format
 msgid "Deleted %d card with missing fact"
 msgid_plural "Deleted %d cards with missing fact"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Kustutatud %d kaart koos kadunud faktiga"
+msgstr[1] "Kustutatud %d kaardid koos kadunud faktiga"
 
 #: ../libanki/anki/deck.py:2376
 #, python-format
@@ -404,8 +418,8 @@ msgstr[1] ""
 #, python-format
 msgid "Deleted %d fact with no cards"
 msgid_plural "Deleted %d facts with no cards"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Kustutatud %d fakt koos ilma kaartidega"
+msgstr[1] "Kustutatud %d faktid koos ilma kaartideta"
 
 #: ../libanki/anki/deck.py:2343
 #, python-format
@@ -416,7 +430,7 @@ msgstr[1] ""
 
 #: ../libanki/anki/deck.py:2395
 msgid "Deleted: "
-msgstr ""
+msgstr "Kustutatud: "
 
 #: ../libanki/anki/importing/__init__.py:273
 msgid "DingsBums?! Deck (*.xml)"
@@ -425,7 +439,7 @@ msgstr ""
 #: ../libanki/anki/media.py:253
 #, python-format
 msgid "Downloading %(a)d of %(b)d..."
-msgstr ""
+msgstr "Allalaaetakse %(a)d of %(b)d..."
 
 #: ../libanki/anki/stats.py:275
 msgid "Due"
@@ -460,7 +474,7 @@ msgstr "Fail on kasutusel teise protsessi käes"
 
 #: ../libanki/anki/importing/csvfile.py:90
 msgid "File is not encoded in UTF-8."
-msgstr ""
+msgstr "Fail pole kodeeritud UTF-8 formaadis."
 
 #: ../libanki/anki/stats.py:267
 msgid "First Review"
@@ -479,44 +493,44 @@ msgstr ""
 #: ../libanki/anki/importing/anki10.py:30
 #: ../libanki/anki/importing/dingsbums.py:200
 msgid "Importing..."
-msgstr ""
+msgstr "Importimine..."
 
 #: ../libanki/anki/stats.py:392 ../libanki/anki/stats.py:425
 #: ../libanki/anki/stats.py:447 ../libanki/anki/stats.py:469
 msgid "In last 3 months"
-msgstr ""
+msgstr "Viimasel 3 kuul"
 
 #: ../libanki/anki/stats.py:396 ../libanki/anki/stats.py:427
 #: ../libanki/anki/stats.py:450 ../libanki/anki/stats.py:472
 msgid "In last 6 months"
-msgstr ""
+msgstr "Viimasel 6 kuul"
 
 #: ../libanki/anki/stats.py:388 ../libanki/anki/stats.py:423
 #: ../libanki/anki/stats.py:444 ../libanki/anki/stats.py:466
 msgid "In last month"
-msgstr ""
+msgstr "Viimasel kuul"
 
 #: ../libanki/anki/stats.py:384 ../libanki/anki/stats.py:421
 #: ../libanki/anki/stats.py:441 ../libanki/anki/stats.py:463
 msgid "In last week"
-msgstr ""
+msgstr "Viimasel nädalal"
 
 #: ../libanki/anki/stats.py:400 ../libanki/anki/stats.py:429
 #: ../libanki/anki/stats.py:453 ../libanki/anki/stats.py:475
 msgid "In last year"
-msgstr ""
+msgstr "Viimasel aastal"
 
 #: ../libanki/anki/stats.py:419
 msgid "In next month"
-msgstr ""
+msgstr "Järgmisel kuul"
 
 #: ../libanki/anki/stats.py:417
 msgid "In next week"
-msgstr ""
+msgstr "Järgmisel nädalal"
 
 #: ../libanki/anki/stats.py:356
 msgid "Inactive cards:"
-msgstr ""
+msgstr "Mitteaktiivsed kaardid:"
 
 #: ../libanki/anki/stats.py:276
 msgid "Interval"
@@ -541,7 +555,7 @@ msgstr "Vasak"
 #: ../libanki/anki/stats.py:480
 #, python-format
 msgid "Lowest factor: %.2f"
-msgstr ""
+msgstr "Madalaim faktor: %.2f"
 
 #: ../libanki/anki/stats.py:336
 msgid "Mature cards: <!--card count-->"
@@ -579,7 +593,7 @@ msgstr "Ühtegi kaarti ei ole tähtaegumas."
 
 #: ../libanki/anki/stats.py:317
 msgid "Please add some cards first."
-msgstr ""
+msgstr "Palun lisa mõned kaardid enne."
 
 #: ../libanki/anki/deck.py:2585
 msgid "Processing..."
@@ -603,7 +617,7 @@ msgstr "Ehitan uuesti tüüpe..."
 
 #: ../libanki/anki/stats.py:379
 msgid "Recent Work"
-msgstr ""
+msgstr "Hiljutine töö."
 
 #: ../libanki/anki/deck.py:3402
 msgid "Review cards from largest interval"
@@ -705,7 +719,7 @@ msgstr "Praegune mudel ei olnud olemas"
 
 #: ../libanki/anki/importing/csvfile.py:45 ../libanki/anki/importing/wcu.py:29
 msgid "The file was not in UTF8 format."
-msgstr ""
+msgstr "Fail polnud UTF8 formaadis."
 
 #: ../libanki/anki/deck.py:743
 #, python-format
@@ -723,8 +737,8 @@ msgstr[1] ""
 #, python-format
 msgid "There is %d inactive card."
 msgid_plural "There are %d inactive cards."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Seal on %d mitteaktiivne kaart."
+msgstr[1] "Seal on %d mitteaktiivset kaarte."
 
 #: ../libanki/anki/deck.py:799
 #, python-format
@@ -804,18 +818,18 @@ msgstr "[vigane küsimuse või vastuse formaat]"
 
 #: ../libanki/anki/sync.py:231 ../libanki/anki/sync.py:235
 msgid "all"
-msgstr ""
+msgstr "Kõik"
 
 #: ../libanki/anki/stats.py:416 ../libanki/anki/stats.py:418
 #: ../libanki/anki/stats.py:420 ../libanki/anki/stats.py:422
 #: ../libanki/anki/stats.py:424 ../libanki/anki/stats.py:426
 #: ../libanki/anki/stats.py:428 ../libanki/anki/stats.py:430
 msgid "cards/day"
-msgstr ""
+msgstr "kaardid/päev"
 
 #: ../libanki/anki/stats.py:344
 msgid "days"
-msgstr ""
+msgstr "päeva"
 
 #: ../libanki/anki/stats.py:274
 #, python-format
