@@ -7,15 +7,15 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2009-11-28 16:35+0900\n"
-"PO-Revision-Date: 2009-11-28 07:52+0000\n"
-"Last-Translator: Damien Elmes <Unknown>\n"
+"POT-Creation-Date: 2009-11-30 14:38+0900\n"
+"PO-Revision-Date: 2010-01-03 06:18+0000\n"
+"Last-Translator: enrico_v <enrico200165@tiscali.it>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Launchpad-Export-Date: 2009-11-29 04:39+0000\n"
+"X-Launchpad-Export-Date: 2010-01-04 04:40+0000\n"
 "X-Generator: Launchpad (build Unknown)\n"
 
 #: ../libanki/anki/sound.py:255
@@ -341,7 +341,7 @@ msgstr "Non è stato possibile determinare il formato del file."
 msgid "CueCard Deck (*.wcu)"
 msgstr "Mazzo CueCard (*.wcu)"
 
-#: ../libanki/anki/deck.py:3409
+#: ../libanki/anki/deck.py:3415
 msgid "Custom failed cards handling"
 msgstr "Trattamento personalizzato delle carte fallite"
 
@@ -361,6 +361,10 @@ msgstr "Statistiche mazzo"
 #, python-format
 msgid "Deck created: <b>%s</b> ago<br>"
 msgstr "Mazzo creato: <b>%s</b> fa<br>"
+
+#: ../libanki/anki/deck.py:3344
+msgid "Deck is corrupt."
+msgstr "Il mazzo è corrotto."
 
 #: ../libanki/anki/stats.py:404 ../libanki/anki/stats.py:415
 #: ../libanki/anki/stats.py:438
@@ -616,19 +620,19 @@ msgstr "Ricostruzione dei tipi..."
 msgid "Recent Work"
 msgstr "Lavoro recente"
 
-#: ../libanki/anki/deck.py:3396
+#: ../libanki/anki/deck.py:3402
 msgid "Review cards from largest interval"
 msgstr "Ripeti a partire dalle carte con l'intervallo più lungo"
 
-#: ../libanki/anki/deck.py:3397
+#: ../libanki/anki/deck.py:3403
 msgid "Review cards from smallest interval"
 msgstr "Ripeti a partire dalle carte con l'intervallo più corto"
 
-#: ../libanki/anki/deck.py:3398
+#: ../libanki/anki/deck.py:3404
 msgid "Review cards in order due"
 msgstr "Ripeti le carte in ordine di scadenza"
 
-#: ../libanki/anki/deck.py:3399
+#: ../libanki/anki/deck.py:3405
 msgid "Review cards in random order"
 msgstr "Ripeti le carte in ordine casuale"
 
@@ -644,47 +648,47 @@ msgstr "Destra"
 msgid "Scan fields..."
 msgstr "Scansione dei campi..."
 
-#: ../libanki/anki/deck.py:3405
+#: ../libanki/anki/deck.py:3411
 msgid "Show failed cards at end"
 msgstr "Mostra le carte fallite alla fine"
 
-#: ../libanki/anki/deck.py:3406
+#: ../libanki/anki/deck.py:3412
 msgid "Show failed cards in 10 minutes"
 msgstr "Mostra le carte fallite tra 10 minuti"
 
-#: ../libanki/anki/deck.py:3408
+#: ../libanki/anki/deck.py:3414
 msgid "Show failed cards in 3 days"
 msgstr "Mostra le carte fallite tra 3 giorni"
 
-#: ../libanki/anki/deck.py:3407
+#: ../libanki/anki/deck.py:3413
 msgid "Show failed cards in 8 hours"
 msgstr "Mostra le carte fallite tra 8 ore"
 
-#: ../libanki/anki/deck.py:3404
+#: ../libanki/anki/deck.py:3410
 msgid "Show failed cards soon"
 msgstr "Mostra presto le carte fallite"
 
-#: ../libanki/anki/deck.py:3390
+#: ../libanki/anki/deck.py:3396
 msgid "Show new cards after all other cards"
 msgstr "Mostra le carte nuove dopo tutte le altre"
 
-#: ../libanki/anki/deck.py:3391
+#: ../libanki/anki/deck.py:3397
 msgid "Show new cards before reviews"
 msgstr "Mostra le carte nuove prima delle ripetizioni"
 
-#: ../libanki/anki/deck.py:3383
+#: ../libanki/anki/deck.py:3389
 msgid "Show new cards in order added"
 msgstr "Mostra le carte nuove in ordine di aggiunta"
 
-#: ../libanki/anki/deck.py:3382
+#: ../libanki/anki/deck.py:3388
 msgid "Show new cards in random order"
 msgstr "Mostra le carte nuove in ordine casuale"
 
-#: ../libanki/anki/deck.py:3384
+#: ../libanki/anki/deck.py:3390
 msgid "Show new cards in reverse order added"
 msgstr "Mostra le carte nuove in ordine di aggiunta inverso"
 
-#: ../libanki/anki/deck.py:3389
+#: ../libanki/anki/deck.py:3395
 msgid "Spread new cards out through reviews"
 msgstr "Distribuisci le carte nuove sulla sequenza di ripetizione"
 
@@ -709,6 +713,8 @@ msgid ""
 "The current importer only supports a single active card template. Please "
 "disable all but one card template."
 msgstr ""
+"Lo strumento di importazione attuale è in grado di gestire un solo template "
+"delle carte attivo. Disabilita tutti i template ad eccezione di uno."
 
 #: ../libanki/anki/deck.py:2335
 msgid "The current model didn't exist"
@@ -791,13 +797,13 @@ msgstr "Aggiorna etichette..."
 
 #: ../libanki/anki/deck.py:2413
 msgid "Updating ordinals..."
-msgstr ""
+msgstr "Aggiornando gli ordinali ..."
 
 #: ../libanki/anki/deck.py:2410
 msgid "Updating priorities..."
 msgstr "Aggiornamento priorità..."
 
-#: ../libanki/anki/deck.py:2945
+#: ../libanki/anki/deck.py:2946
 msgid "Upgrading Deck..."
 msgstr "Aggiornamento mazzo..."
 

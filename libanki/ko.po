@@ -7,15 +7,15 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2009-11-28 16:35+0900\n"
-"PO-Revision-Date: 2009-11-29 07:32+0000\n"
+"POT-Creation-Date: 2009-11-30 14:38+0900\n"
+"PO-Revision-Date: 2010-01-19 05:21+0000\n"
 "Last-Translator: Damien Elmes <Unknown>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Launchpad-Export-Date: 2009-11-30 04:40+0000\n"
+"X-Launchpad-Export-Date: 2010-01-20 04:38+0000\n"
 "X-Generator: Launchpad (build Unknown)\n"
 
 #: ../libanki/anki/sound.py:255
@@ -328,7 +328,7 @@ msgstr "파일 형식을 판단할 수 없습니다."
 msgid "CueCard Deck (*.wcu)"
 msgstr "CueCard 묶음 (*.wcu)"
 
-#: ../libanki/anki/deck.py:3409
+#: ../libanki/anki/deck.py:3415
 msgid "Custom failed cards handling"
 msgstr "틀린 카드는 따로 정한 대로 처리"
 
@@ -349,6 +349,10 @@ msgstr "묶음 통계"
 msgid "Deck created: <b>%s</b> ago<br>"
 msgstr "묶음 생성: <b>%s</b> 전<br>"
 
+#: ../libanki/anki/deck.py:3344
+msgid "Deck is corrupt."
+msgstr "묶음이 손상됐습니다."
+
 #: ../libanki/anki/stats.py:404 ../libanki/anki/stats.py:415
 #: ../libanki/anki/stats.py:438
 msgid "Deck life"
@@ -356,11 +360,11 @@ msgstr "만든 날부터"
 
 #: ../libanki/anki/deck.py:2723
 msgid "Deck missing core table"
-msgstr ""
+msgstr "묶음에 핵심 테이블이 없음"
 
 #: ../libanki/anki/deck.py:2329
 msgid "Deck was missing a model"
-msgstr ""
+msgstr "묶음에 모델이 없었음"
 
 #: ../libanki/anki/media.py:216
 msgid "Delete stale references..."
@@ -386,8 +390,7 @@ msgstr[0] "카드 서식이 없는 카드 %d개 삭제"
 #, python-format
 msgid "Deleted %d dangling field"
 msgid_plural "Deleted %d dangling fields"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "찌꺼기 필드 %d개 삭제"
 
 #: ../libanki/anki/deck.py:2353
 #, python-format
@@ -598,19 +601,19 @@ msgstr "형식 다시 재구성 중..."
 msgid "Recent Work"
 msgstr "최근 복습 횟수"
 
-#: ../libanki/anki/deck.py:3396
+#: ../libanki/anki/deck.py:3402
 msgid "Review cards from largest interval"
 msgstr "복습할 카드는 간격이 넓은 것부터"
 
-#: ../libanki/anki/deck.py:3397
+#: ../libanki/anki/deck.py:3403
 msgid "Review cards from smallest interval"
 msgstr "복습할 카드는 간격이 좁은 것부터"
 
-#: ../libanki/anki/deck.py:3398
+#: ../libanki/anki/deck.py:3404
 msgid "Review cards in order due"
 msgstr "복습할 카드는 예정된 순서대로"
 
-#: ../libanki/anki/deck.py:3399
+#: ../libanki/anki/deck.py:3405
 msgid "Review cards in random order"
 msgstr "복습할 카드는 무작위로"
 
@@ -626,47 +629,47 @@ msgstr "오른쪽"
 msgid "Scan fields..."
 msgstr "필드 검사..."
 
-#: ../libanki/anki/deck.py:3405
+#: ../libanki/anki/deck.py:3411
 msgid "Show failed cards at end"
 msgstr "틀린 카드는 마지막에 다시 보기"
 
-#: ../libanki/anki/deck.py:3406
+#: ../libanki/anki/deck.py:3412
 msgid "Show failed cards in 10 minutes"
 msgstr "틀린 카드는 10분 뒤에 보기"
 
-#: ../libanki/anki/deck.py:3408
+#: ../libanki/anki/deck.py:3414
 msgid "Show failed cards in 3 days"
 msgstr "틀린 카드는 3일 뒤에 보기"
 
-#: ../libanki/anki/deck.py:3407
+#: ../libanki/anki/deck.py:3413
 msgid "Show failed cards in 8 hours"
 msgstr "틀린 카드는 8시간 뒤에 보기"
 
-#: ../libanki/anki/deck.py:3404
+#: ../libanki/anki/deck.py:3410
 msgid "Show failed cards soon"
 msgstr "틀린 카드는 곧 다시 보기"
 
-#: ../libanki/anki/deck.py:3390
+#: ../libanki/anki/deck.py:3396
 msgid "Show new cards after all other cards"
 msgstr "새 카드는 복습할 카드 다음에"
 
-#: ../libanki/anki/deck.py:3391
+#: ../libanki/anki/deck.py:3397
 msgid "Show new cards before reviews"
 msgstr "새 카드는 복습할 카드보다 먼저"
 
-#: ../libanki/anki/deck.py:3383
+#: ../libanki/anki/deck.py:3389
 msgid "Show new cards in order added"
 msgstr "새 카드는 추가한 순서대로"
 
-#: ../libanki/anki/deck.py:3382
+#: ../libanki/anki/deck.py:3388
 msgid "Show new cards in random order"
 msgstr "새 카드는 무작위로"
 
-#: ../libanki/anki/deck.py:3384
+#: ../libanki/anki/deck.py:3390
 msgid "Show new cards in reverse order added"
 msgstr "새 카드는 추가한 순서의 반대로"
 
-#: ../libanki/anki/deck.py:3389
+#: ../libanki/anki/deck.py:3395
 msgid "Spread new cards out through reviews"
 msgstr "새 카드와 복습할 카드를 섞기"
 
@@ -773,7 +776,7 @@ msgstr "서수 갱신..."
 msgid "Updating priorities..."
 msgstr "우선 순위 업데이트 중..."
 
-#: ../libanki/anki/deck.py:2945
+#: ../libanki/anki/deck.py:2946
 msgid "Upgrading Deck..."
 msgstr "묶음 업그레이드 중..."
 
