@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: libanki 0.9.9.7.9\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2009-11-30 14:38+0900\n"
+"POT-Creation-Date: 2010-01-20 19:20+0900\n"
 "PO-Revision-Date: 2009-08-17 05:13+0000\n"
 "Last-Translator: Damien Elmes <Unknown>\n"
 "Language-Team: Norwegian <larslem@online.no>\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Launchpad-Export-Date: 2009-12-01 04:49+0000\n"
+"X-Launchpad-Export-Date: 2010-01-21 04:38+0000\n"
 "X-Generator: Launchpad (build Unknown)\n"
 "X-Poedit-Country: NORWAY\n"
 "X-Poedit-Language: Norwegian\n"
@@ -224,6 +224,13 @@ msgid ""
 "</table>"
 msgstr ""
 
+#: ../libanki/anki/latex.py:129
+#, python-format
+msgid ""
+"A log file is available here:\n"
+"%s"
+msgstr ""
+
 #: ../libanki/anki/stats.py:354
 msgid "Active cards:"
 msgstr "Aktive kort:"
@@ -310,11 +317,11 @@ msgstr "Endrer felt..."
 msgid "Check Media DB"
 msgstr "Kontroller mediadatabase"
 
-#: ../libanki/anki/deck.py:2316
+#: ../libanki/anki/deck.py:2321
 msgid "Checking integrity..."
 msgstr "Kontrollerer databaseintegritet"
 
-#: ../libanki/anki/deck.py:2326
+#: ../libanki/anki/deck.py:2331
 msgid "Checking schema..."
 msgstr "Kontrollerer skjema..."
 
@@ -334,11 +341,11 @@ msgstr "Kunne ikke avgjøre filformatet."
 msgid "CueCard Deck (*.wcu)"
 msgstr "CueCard kortstokk (*.wcu)"
 
-#: ../libanki/anki/deck.py:3415
+#: ../libanki/anki/deck.py:3417
 msgid "Custom failed cards handling"
 msgstr "Tilpasset håndtering av feilbesvarte kort"
 
-#: ../libanki/anki/deck.py:2319
+#: ../libanki/anki/deck.py:2324
 msgid ""
 "Database file is damaged.\n"
 "Please restore from automatic backup (see FAQ)."
@@ -355,7 +362,7 @@ msgstr "Kortstokkstatistikk"
 msgid "Deck created: <b>%s</b> ago<br>"
 msgstr "Korstokk opprettet: for <b>%s</b> siden<br>"
 
-#: ../libanki/anki/deck.py:3344
+#: ../libanki/anki/deck.py:3347
 msgid "Deck is corrupt."
 msgstr ""
 
@@ -364,11 +371,11 @@ msgstr ""
 msgid "Deck life"
 msgstr ""
 
-#: ../libanki/anki/deck.py:2723
+#: ../libanki/anki/deck.py:2728
 msgid "Deck missing core table"
 msgstr "Kortstokken mangler kjernetabell"
 
-#: ../libanki/anki/deck.py:2329
+#: ../libanki/anki/deck.py:2334
 msgid "Deck was missing a model"
 msgstr "Det manglet en modell i kortstokken"
 
@@ -380,49 +387,49 @@ msgstr "Ta bort foreldede referanser..."
 msgid "Delete unused files..."
 msgstr "Ta bort ubrukte filer..."
 
-#: ../libanki/anki/deck.py:2364
+#: ../libanki/anki/deck.py:2369
 #, python-format
 msgid "Deleted %d card with missing fact"
 msgid_plural "Deleted %d cards with missing fact"
 msgstr[0] "Tok bort %d kort som manglet fakta"
 msgstr[1] "Tok bort %d kort som manglet fakta"
 
-#: ../libanki/anki/deck.py:2376
+#: ../libanki/anki/deck.py:2381
 #, python-format
 msgid "Deleted %d card with no card template"
 msgid_plural "Deleted %d cards with no card template"
 msgstr[0] "Tok bort %d kort som manglet kortmal"
 msgstr[1] "Tok bort %d kort som manglet kortmal"
 
-#: ../libanki/anki/deck.py:2391
+#: ../libanki/anki/deck.py:2396
 #, python-format
 msgid "Deleted %d dangling field"
 msgid_plural "Deleted %d dangling fields"
 msgstr[0] "Tok bort %d ubrukte felt"
 msgstr[1] "Tok bort %d ubrukte felt"
 
-#: ../libanki/anki/deck.py:2353
+#: ../libanki/anki/deck.py:2358
 #, python-format
 msgid "Deleted %d fact with missing fields"
 msgid_plural "Deleted %d facts with missing fields"
 msgstr[0] "Tok bort %d fakta som manglet felt"
 msgstr[1] "Tok bort %d fakta som manglet felt"
 
-#: ../libanki/anki/deck.py:2382
+#: ../libanki/anki/deck.py:2387
 #, python-format
 msgid "Deleted %d fact with no cards"
 msgid_plural "Deleted %d facts with no cards"
 msgstr[0] "Tok bort %d fakta uten kort"
 msgstr[1] "Tok bort %d fakta uten kort"
 
-#: ../libanki/anki/deck.py:2343
+#: ../libanki/anki/deck.py:2348
 #, python-format
 msgid "Deleted %d field with missing field model"
 msgid_plural "Deleted %d fields with missing field model"
 msgstr[0] ""
 msgstr[1] ""
 
-#: ../libanki/anki/deck.py:2395
+#: ../libanki/anki/deck.py:2400
 msgid "Deleted: "
 msgstr "Slettet: "
 
@@ -443,16 +450,10 @@ msgstr "Klar for repetisjon"
 msgid "Ease"
 msgstr "Innlæringsgrad"
 
-#: ../libanki/anki/latex.py:129
+#: ../libanki/anki/latex.py:128
 #, python-format
-msgid ""
-"Error executing 'latex' or 'dvipng'.\n"
-"A log file is available here:\n"
-"%s"
+msgid "Error executing %s.\n"
 msgstr ""
-"Feil under kjøring av  'latex' eller 'dvipng'.\n"
-"Det finnes en loggfil her:\n"
-"%s"
 
 #: ../libanki/anki/exporting.py:68
 msgid "Exporting..."
@@ -462,7 +463,7 @@ msgstr "Eksporterer..."
 msgid "Facts in tab-separated text file (*.txt)"
 msgstr "Fakta i tabb-separert tekstfil (*.txt)"
 
-#: ../libanki/anki/deck.py:2774
+#: ../libanki/anki/deck.py:2779
 msgid "File is in use by another process"
 msgstr "Filen brukes av en annen prosess"
 
@@ -589,23 +590,23 @@ msgstr "Ingen kort der tiden er inne for repetisjon."
 msgid "Please add some cards first."
 msgstr "Legg til noen kort først."
 
-#: ../libanki/anki/deck.py:2585
+#: ../libanki/anki/deck.py:2590
 msgid "Processing..."
 msgstr "Behandler..."
 
-#: ../libanki/anki/deck.py:2418
+#: ../libanki/anki/deck.py:2423
 msgid "Rebuilding QA cache..."
 msgstr "Bygger om spørsmål/svars-cachen..."
 
-#: ../libanki/anki/deck.py:2438
+#: ../libanki/anki/deck.py:2443
 msgid "Rebuilding counts..."
 msgstr "Bygger om antallsberegninger..."
 
-#: ../libanki/anki/deck.py:2407
+#: ../libanki/anki/deck.py:2412
 msgid "Rebuilding tag cache..."
 msgstr "Bygger om etikett-cachen..."
 
-#: ../libanki/anki/deck.py:2436
+#: ../libanki/anki/deck.py:2441
 msgid "Rebuilding types..."
 msgstr "Bygger om typer..."
 
@@ -613,19 +614,19 @@ msgstr "Bygger om typer..."
 msgid "Recent Work"
 msgstr ""
 
-#: ../libanki/anki/deck.py:3402
+#: ../libanki/anki/deck.py:3404
 msgid "Review cards from largest interval"
 msgstr "Repetere kort fra største intervall"
 
-#: ../libanki/anki/deck.py:3403
+#: ../libanki/anki/deck.py:3405
 msgid "Review cards from smallest interval"
 msgstr "Repetere kort fra minste intervall"
 
-#: ../libanki/anki/deck.py:3404
+#: ../libanki/anki/deck.py:3406
 msgid "Review cards in order due"
 msgstr "Repetere kort ordnet etter når de forfaller"
 
-#: ../libanki/anki/deck.py:3405
+#: ../libanki/anki/deck.py:3407
 msgid "Review cards in random order"
 msgstr "Repetere kort i tilfeldig rekkefølge"
 
@@ -641,47 +642,47 @@ msgstr "Høyre"
 msgid "Scan fields..."
 msgstr "Søker gjennom felt"
 
-#: ../libanki/anki/deck.py:3411
+#: ../libanki/anki/deck.py:3413
 msgid "Show failed cards at end"
 msgstr "Vis feilbesvarte kort til slutt"
 
-#: ../libanki/anki/deck.py:3412
+#: ../libanki/anki/deck.py:3414
 msgid "Show failed cards in 10 minutes"
 msgstr "Vis feilbesvarte kort om ti minutter"
 
-#: ../libanki/anki/deck.py:3414
+#: ../libanki/anki/deck.py:3416
 msgid "Show failed cards in 3 days"
 msgstr "Vis feilbesvarte kort om tre dager"
 
-#: ../libanki/anki/deck.py:3413
+#: ../libanki/anki/deck.py:3415
 msgid "Show failed cards in 8 hours"
 msgstr "Vis feilbesvarte kort om 8 timer"
 
-#: ../libanki/anki/deck.py:3410
+#: ../libanki/anki/deck.py:3412
 msgid "Show failed cards soon"
 msgstr "Vis feilbesvarte kort snart"
 
-#: ../libanki/anki/deck.py:3396
+#: ../libanki/anki/deck.py:3398
 msgid "Show new cards after all other cards"
 msgstr "Vis nye kort etter alle de andre"
 
-#: ../libanki/anki/deck.py:3397
+#: ../libanki/anki/deck.py:3399
 msgid "Show new cards before reviews"
 msgstr "Vis nye kort før repetisjoner"
 
-#: ../libanki/anki/deck.py:3389
+#: ../libanki/anki/deck.py:3391
 msgid "Show new cards in order added"
 msgstr "Vis nye kort i den rekkefølgen de ble lagt til"
 
-#: ../libanki/anki/deck.py:3388
+#: ../libanki/anki/deck.py:3390
 msgid "Show new cards in random order"
 msgstr "Vis nye kort i tilfeldig rekkefølge"
 
-#: ../libanki/anki/deck.py:3390
+#: ../libanki/anki/deck.py:3392
 msgid "Show new cards in reverse order added"
 msgstr "Vis nye kort i omvendt rekkefølge av slik de ble lagt til"
 
-#: ../libanki/anki/deck.py:3395
+#: ../libanki/anki/deck.py:3397
 msgid "Spread new cards out through reviews"
 msgstr "Fordel nye kort blant repetisjoner"
 
@@ -707,7 +708,7 @@ msgid ""
 "disable all but one card template."
 msgstr ""
 
-#: ../libanki/anki/deck.py:2335
+#: ../libanki/anki/deck.py:2340
 msgid "The current model didn't exist"
 msgstr "Den ønskede modellen fantes ikke"
 
@@ -786,15 +787,15 @@ msgstr "Uleste kort:"
 msgid "Update tags..."
 msgstr "Oppdatere etiketter..."
 
-#: ../libanki/anki/deck.py:2413
+#: ../libanki/anki/deck.py:2418
 msgid "Updating ordinals..."
 msgstr ""
 
-#: ../libanki/anki/deck.py:2410
+#: ../libanki/anki/deck.py:2415
 msgid "Updating priorities..."
 msgstr "Oppdaterer prioteringer..."
 
-#: ../libanki/anki/deck.py:2946
+#: ../libanki/anki/deck.py:2951
 msgid "Upgrading Deck..."
 msgstr "Oppgraderer kortstokk..."
 
@@ -868,6 +869,16 @@ msgstr "ukjent"
 
 #~ msgid "Correct answers"
 #~ msgstr "Rett svarene"
+
+#, python-format
+#~ msgid ""
+#~ "Error executing 'latex' or 'dvipng'.\n"
+#~ "A log file is available here:\n"
+#~ "%s"
+#~ msgstr ""
+#~ "Feil under kjøring av  'latex' eller 'dvipng'.\n"
+#~ "Det finnes en loggfil her:\n"
+#~ "%s"
 
 #~ msgid "First last month"
 #~ msgstr "Første forrige måned"
