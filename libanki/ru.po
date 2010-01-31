@@ -3,8 +3,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: 0.9.9.8.4\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2010-01-22 05:02+0900\n"
-"PO-Revision-Date: 2010-01-21 05:27+0000\n"
+"POT-Creation-Date: 2010-01-30 03:18+0900\n"
+"PO-Revision-Date: 2010-01-30 05:46+0000\n"
 "Last-Translator: Damien Elmes <Unknown>\n"
 "Language-Team: JKL\n"
 "MIME-Version: 1.0\n"
@@ -12,7 +12,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
 "n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
-"X-Launchpad-Export-Date: 2010-01-22 04:39+0000\n"
+"X-Launchpad-Export-Date: 2010-01-31 04:53+0000\n"
 "X-Generator: Launchpad (build Unknown)\n"
 "Language: ru\n"
 
@@ -257,8 +257,8 @@ msgstr "Активных карт:"
 msgid "Added"
 msgstr "Добавлена"
 
-#: ../libanki/anki/exporting.py:55 ../libanki/anki/exporting.py:242
-#: ../libanki/anki/importing/__init__.py:269
+#: ../libanki/anki/exporting.py:66 ../libanki/anki/exporting.py:264
+#: ../libanki/anki/importing/__init__.py:270
 msgid "Anki Deck (*.anki)"
 msgstr "Колода формата 'Anki' (*.anki)"
 
@@ -311,7 +311,7 @@ msgstr "Ранг карт"
 msgid "Card Template"
 msgstr "Шаблон карт"
 
-#: ../libanki/anki/exporting.py:243
+#: ../libanki/anki/exporting.py:265
 msgid "Cards in tab-separated text file (*.txt)"
 msgstr ""
 "Текстовый файл с карточками разделёнными символом табуляции TAB (*.txt)"
@@ -332,7 +332,7 @@ msgstr "Изменение карточек..."
 msgid "Changing fields..."
 msgstr "Изменение полей..."
 
-#: ../libanki/anki/media.py:138
+#: ../libanki/anki/media.py:143
 msgid "Check Media DB"
 msgstr "Проверка аудиовизуальной БД"
 
@@ -344,7 +344,7 @@ msgstr "Контроль целостности..."
 msgid "Checking schema..."
 msgstr "Проверка логической структуры базы данных..."
 
-#: ../libanki/anki/media.py:140
+#: ../libanki/anki/media.py:145
 msgid "Checksum files..."
 msgstr "Подсчёт контрольной суммы файлов..."
 
@@ -356,7 +356,7 @@ msgstr "Правильных ответов"
 msgid "Couldn't determine format of file."
 msgstr "Невозможно определить формат данного файла."
 
-#: ../libanki/anki/importing/__init__.py:271
+#: ../libanki/anki/importing/__init__.py:272
 msgid "CueCard Deck (*.wcu)"
 msgstr "Колода формата 'CueCard' (*.wcu)"
 
@@ -399,11 +399,11 @@ msgstr "В колоде отсутствует главная таблица"
 msgid "Deck was missing a model"
 msgstr "В колоде отсутствовала модель"
 
-#: ../libanki/anki/media.py:216
+#: ../libanki/anki/media.py:221
 msgid "Delete stale references..."
 msgstr "Удаление недействительных ссылок..."
 
-#: ../libanki/anki/media.py:199
+#: ../libanki/anki/media.py:204
 msgid "Delete unused files..."
 msgstr "Удаление ненужных файлов..."
 
@@ -459,11 +459,11 @@ msgstr[2] "Удалено %d записей с отсутсвующими мод
 msgid "Deleted: "
 msgstr "Удалено: "
 
-#: ../libanki/anki/importing/__init__.py:273
+#: ../libanki/anki/importing/__init__.py:274
 msgid "DingsBums?! Deck (*.xml)"
 msgstr "DingsBums?! Колода (*.xml)"
 
-#: ../libanki/anki/media.py:253
+#: ../libanki/anki/media.py:258
 #, python-format
 msgid "Downloading %(a)d of %(b)d..."
 msgstr "Скачалось %(a)d из %(b)d..."
@@ -479,13 +479,14 @@ msgstr "Легкость"
 #: ../libanki/anki/latex.py:128
 #, python-format
 msgid "Error executing %s.\n"
-msgstr ""
+msgstr "Ошибка при выполнении %s.\n"
 
-#: ../libanki/anki/exporting.py:68
+#: ../libanki/anki/exporting.py:79 ../libanki/anki/exporting.py:186
+#: ../libanki/anki/exporting.py:225
 msgid "Exporting..."
 msgstr "Экспортирование..."
 
-#: ../libanki/anki/exporting.py:244
+#: ../libanki/anki/exporting.py:266
 msgid "Facts in tab-separated text file (*.txt)"
 msgstr ""
 "Текстовый файл содержащий группы разделёнными символом табуляции TAB (*.txt)"
@@ -587,8 +588,8 @@ msgstr "Выученных карточек: <!--card count-->"
 msgid "Mature cards: <!--correct answers-->"
 msgstr "Выученных карточек: <!--correct answers-->"
 
-#: ../libanki/anki/media.py:194 ../libanki/anki/media.py:196
-#: ../libanki/anki/media.py:197
+#: ../libanki/anki/media.py:199 ../libanki/anki/media.py:201
+#: ../libanki/anki/media.py:202
 msgid "MediaMissing"
 msgstr "Недостаёт некоторых медиа-данных"
 
@@ -597,7 +598,7 @@ msgstr "Недостаёт некоторых медиа-данных"
 msgid "Missing required/unique field '%(field)s'"
 msgstr "Недостаёт требующихся, уникальных полей '%(field)s'"
 
-#: ../libanki/anki/importing/__init__.py:270
+#: ../libanki/anki/importing/__init__.py:271
 msgid "Mnemosyne Deck (*.mem)"
 msgstr "Колода формата 'Mnemosyne' (*.mem)"
 
@@ -605,7 +606,7 @@ msgstr "Колода формата 'Mnemosyne' (*.mem)"
 msgid "Model Tags"
 msgstr "Заметки модели"
 
-#: ../libanki/anki/media.py:187
+#: ../libanki/anki/media.py:192
 msgid "Modify fields..."
 msgstr "Корректировка полей..."
 
@@ -668,7 +669,7 @@ msgstr "Просматривать"
 msgid "Right"
 msgstr "Справа"
 
-#: ../libanki/anki/media.py:160
+#: ../libanki/anki/media.py:165
 msgid "Scan fields..."
 msgstr "Сканирование записей..."
 
@@ -716,7 +717,7 @@ msgstr "Показывать новые карточки в обратном п�
 msgid "Spread new cards out through reviews"
 msgstr "Разбрасывание новых карт на основе просмотров"
 
-#: ../libanki/anki/importing/__init__.py:272
+#: ../libanki/anki/importing/__init__.py:273
 msgid "Supermemo XML export (*.xml)"
 msgstr "Данные в формат 'Supermemo XML export' (*.xml)"
 
@@ -724,11 +725,11 @@ msgstr "Данные в формат 'Supermemo XML export' (*.xml)"
 msgid "Suspended cards:"
 msgstr "Отложенные карточки:"
 
-#: ../libanki/anki/exporting.py:164 ../libanki/anki/exporting.py:198
+#: ../libanki/anki/exporting.py:175 ../libanki/anki/exporting.py:215
 msgid "Text files (*.txt)"
 msgstr "Текстовые файлы (*.txt)"
 
-#: ../libanki/anki/importing/__init__.py:268
+#: ../libanki/anki/importing/__init__.py:269
 msgid "Text separated by tabs or semicolons (*)"
 msgstr "Текст разделённый символами табуляции или точка с запятой (*)"
 
@@ -821,7 +822,7 @@ msgstr "Неизвестно"
 msgid "Unseen cards:"
 msgstr "Непросмотренных карточек:"
 
-#: ../libanki/anki/media.py:191
+#: ../libanki/anki/media.py:196
 msgid "Update tags..."
 msgstr "Обновление заметок..."
 
