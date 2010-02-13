@@ -8,14 +8,14 @@ msgstr ""
 "Project-Id-Version: anki\n"
 "Report-Msgid-Bugs-To: FULL NAME <EMAIL@ADDRESS>\n"
 "POT-Creation-Date: 2010-02-10 00:53+0900\n"
-"PO-Revision-Date: 2010-01-16 05:41+0000\n"
-"Last-Translator: Ddorda <d.dorda@gmail.com>\n"
+"PO-Revision-Date: 2010-02-12 12:07+0000\n"
+"Last-Translator: dotancohen <kubuntu@dotancohen.com>\n"
 "Language-Team: Hebrew <he@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Launchpad-Export-Date: 2010-02-10 04:47+0000\n"
+"X-Launchpad-Export-Date: 2010-02-13 05:01+0000\n"
 "X-Generator: Launchpad (build Unknown)\n"
 
 #: ../libanki/anki/sound.py:255
@@ -174,12 +174,12 @@ msgstr "(%(partOf)d מתוך %(totalSum)d)"
 #: ../libanki/anki/stats.py:472 ../libanki/anki/stats.py:475
 #, python-format
 msgid "<b>%(a)d</b> (<b>%(b)s</b>/day)"
-msgstr ""
+msgstr "<b>%(a)d</b> (<b>%(b)s</b>/יום)"
 
 #: ../libanki/anki/stats.py:438
 #, python-format
 msgid "<b>%(a)s</b>/day, <b>%(b)s</b>/mon"
-msgstr ""
+msgstr "<b>%(a)s</b>/יום, <b>%(b)s</b>/חודש"
 
 #: ../libanki/anki/deck.py:804
 #, python-format
@@ -221,6 +221,14 @@ msgid ""
 "<tr><td>Stats</td><td>%(ls)s</td><td>%(rs)s</td></tr>\n"
 "</table>"
 msgstr ""
+"<table>\n"
+"<tr><td><b>הוסף/שונה&nbsp;&nbsp;&nbsp;</b></td>\n"
+"<td><b>כאן&nbsp;&nbsp;&nbsp;</b></td><td><b>שרת</b></td></tr>\n"
+"<tr><td>קלפים</td><td>%(lc)d</td><td>%(rc)d</td></tr>\n"
+"<tr><td>עובדות</td><td>%(lf)d</td><td>%(rf)d</td></tr>\n"
+"<tr><td>דגמים</td><td>%(lm)d</td><td>%(rm)d</td></tr>\n"
+"<tr><td>עופיין שימוש</td><td>%(ls)s</td><td>%(rs)s</td></tr>\n"
+"</table>"
 
 #: ../libanki/anki/latex.py:131
 #, python-format
@@ -228,6 +236,8 @@ msgid ""
 "A log file is available here:\n"
 "%s"
 msgstr ""
+"רשימת פעולות נמצא כאן:\n"
+"%s"
 
 #: ../libanki/anki/stats.py:354
 msgid "Active cards:"
@@ -252,7 +262,7 @@ msgstr "נוסף ממוצע"
 
 #: ../libanki/anki/stats.py:410
 msgid "Average Daily Reviews"
-msgstr ""
+msgstr "חזרות יומיות ממוצאות"
 
 #: ../libanki/anki/stats.py:457
 msgid "Average New Seen"
@@ -362,7 +372,7 @@ msgstr "החפיסה נוצרה לפני: <b>%s</b> <br>"
 
 #: ../libanki/anki/deck.py:3372
 msgid "Deck is corrupt."
-msgstr ""
+msgstr "חפיסה לא תקינה."
 
 #: ../libanki/anki/stats.py:404 ../libanki/anki/stats.py:415
 #: ../libanki/anki/stats.py:438
@@ -403,8 +413,8 @@ msgstr[1] "נמחקו %d קלפים ללא תבנית קלף"
 #, python-format
 msgid "Deleted %d dangling field"
 msgid_plural "Deleted %d dangling fields"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "נמחק %d שדה שלא היה בשימוש"
+msgstr[1] "נמחקו %d שדות שלא היו בשימוש"
 
 #: ../libanki/anki/deck.py:2362
 #, python-format
@@ -433,7 +443,7 @@ msgstr "נמחק: "
 
 #: ../libanki/anki/importing/__init__.py:274
 msgid "DingsBums?! Deck (*.xml)"
-msgstr ""
+msgstr "DingsBums?! חפיסה (*.xml)"
 
 #: ../libanki/anki/media.py:258
 #, python-format
@@ -451,7 +461,7 @@ msgstr "הקלה"
 #: ../libanki/anki/latex.py:130
 #, python-format
 msgid "Error executing %s.\n"
-msgstr ""
+msgstr "התרחשה שגיאה בזמל הפעלת %s.\n"
 
 #: ../libanki/anki/exporting.py:79 ../libanki/anki/exporting.py:190
 #: ../libanki/anki/exporting.py:229
@@ -611,7 +621,7 @@ msgstr "בונה מחדש סוגים..."
 
 #: ../libanki/anki/stats.py:379
 msgid "Recent Work"
-msgstr ""
+msgstr "עבודה שנעסתה לאחרונה"
 
 #: ../libanki/anki/deck.py:3409
 msgid "Review cards from largest interval"
@@ -706,6 +716,8 @@ msgid ""
 "The current importer only supports a single active card template. Please "
 "disable all but one card template."
 msgstr ""
+"שיטת הייבוא כרגע תומך בייבוא של תבנית פעילה אחת בלבד. נא לנטרל כל התבניות "
+"פרט לאחת."
 
 #: ../libanki/anki/deck.py:2344
 msgid "The current model didn't exist"
@@ -788,7 +800,7 @@ msgstr "עדכון תגיות..."
 
 #: ../libanki/anki/deck.py:2422
 msgid "Updating ordinals..."
-msgstr ""
+msgstr "מעדכן מספרי סידור..."
 
 #: ../libanki/anki/deck.py:2419
 msgid "Updating priorities..."
