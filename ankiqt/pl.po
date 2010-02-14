@@ -7,16 +7,16 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ankiqt_pl_PL\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2010-02-09 04:12+0900\n"
-"PO-Revision-Date: 2010-02-06 05:57+0000\n"
-"Last-Translator: Damien Elmes <Unknown>\n"
+"POT-Creation-Date: 2010-02-10 00:53+0900\n"
+"PO-Revision-Date: 2010-02-13 05:45+0000\n"
+"Last-Translator: Piotr Kubowicz <derbeth@interia.pl>\n"
 "Language-Team: polski <pl@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=n==1 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 "
 "|| n%100>=20) ? 1 : 2;\n"
-"X-Launchpad-Export-Date: 2010-02-09 05:14+0000\n"
+"X-Launchpad-Export-Date: 2010-02-14 05:02+0000\n"
 "X-Generator: Launchpad (build Unknown)\n"
 
 #: ../ankiqt/ankiqt/ui/status.py:250
@@ -941,11 +941,11 @@ msgstr "Dodaj etykiety"
 msgid "Add a picture (F3)"
 msgstr "Dodaj grafikę (F3)"
 
-#: ../ankiqt/ankiqt/ui/facteditor.py:872
+#: ../ankiqt/ankiqt/ui/facteditor.py:873
 msgid "Add an image"
 msgstr "Dodaj grafikę"
 
-#: ../ankiqt/ankiqt/ui/facteditor.py:903
+#: ../ankiqt/ankiqt/ui/facteditor.py:905
 msgid "Add audio"
 msgstr "Dodaj nagranie"
 
@@ -982,7 +982,7 @@ msgstr "Znowu"
 
 #: ../ankiqt/ankiqt/ui/deckproperties.py:240
 msgid "Again (Young) must be <= Again (Mature)."
-msgstr ""
+msgstr "Znowu (nowa) musi być <= Znowu (stara)"
 
 #: ../ankiqt/ankiqt/ui/cardlist.py:1106
 msgid "All Fields"
@@ -1017,7 +1017,7 @@ msgstr "Alternatywny wygląd"
 msgid "Always open last deck on startup"
 msgstr "Zawsze otwieraj przy starcie ostatnio używaną talię"
 
-#: ../ankiqt/ankiqt/ui/facteditor.py:961
+#: ../ankiqt/ankiqt/ui/facteditor.py:963
 #, python-format
 msgid "An error occured while opening %s"
 msgstr "Wystąpił błąd przy otwieraniu %s"
@@ -1107,6 +1107,9 @@ msgid ""
 "If a fact has no remaining cards, it will be lost.\n"
 "Are you sure you want to continue?"
 msgstr ""
+"Wszystkie karty z szablonami, którym nic nie odpowiada, zostaną usunięte.\n"
+"Jeśli dla faktu nie zostały żadne karty, zostanie utracony.\n"
+"Na pewno chcesz kontynuować?"
 
 #: ../ankiqt/ankiqt/ui/sync.py:144
 msgid "Applying reply..."
@@ -1855,6 +1858,11 @@ msgid ""
 "Debug info:\n"
 "%s"
 msgstr ""
+"Plik jest uszkodzony lub nie jest bazą danych Anki. Zobacz pomoc, by "
+"dowiedzieć się więcej.\n"
+"\n"
+"Informacje pomocnicze:\n"
+"%s"
 
 #: ../ankiqt/ankiqt/forms/cardlist.py:302
 msgid "Filter:"
@@ -1928,11 +1936,11 @@ msgstr "Pomoc"
 #: ../ankiqt/ankiqt/ui/main.py:1313
 #, python-format
 msgid "Hide %s from the list?"
-msgstr ""
+msgstr "Ukryć %s na liście?"
 
 #: ../ankiqt/ankiqt/ui/main.py:1250
 msgid "Hide from list"
-msgstr ""
+msgstr "Ukryj na liście"
 
 #: ../ankiqt/ankiqt/forms/modelproperties.py:323
 msgid "Hide the question when showing answer"
@@ -1956,8 +1964,8 @@ msgid "Ignore this update"
 msgstr "Ignoruj tę aktualizację"
 
 #: ../ankiqt/ankiqt/ui/facteditor.py:871
-msgid "Images (*.jpg *.png *.gif *.tiff *.svg *.tif *.jpeg)"
-msgstr "Grafiki (*.jpg *.png *.gif *.tiff *.svg *.tif *.jpeg)"
+msgid "Images"
+msgstr "Pliki graficzne"
 
 #: ../ankiqt/ankiqt/ui/importing.py:89 ../ankiqt/ankiqt/ui/importing.py:169
 #: ../ankiqt/ankiqt/forms/changemap.py:39
@@ -2207,7 +2215,7 @@ msgstr "Następne pole musi być puste."
 msgid "No cards matched the provided tags."
 msgstr "Żadne karty nie pasują do podanych etykiet."
 
-#: ../ankiqt/ankiqt/ui/facteditor.py:1087
+#: ../ankiqt/ankiqt/ui/facteditor.py:1089
 msgid "No cards to preview."
 msgstr "Nie ma kart do podglądu."
 
@@ -2326,7 +2334,7 @@ msgstr "Włącz najpierw inny szabon."
 msgid "Please enter a valid range."
 msgstr "Wprowadź poprawny zakres."
 
-#: ../ankiqt/ankiqt/ui/facteditor.py:936
+#: ../ankiqt/ankiqt/ui/facteditor.py:938
 msgid ""
 "Please install <a href=\"http://www.thalictrum.com/software/lame-"
 "3.97.dmg.gz\">lame</a>\n"
@@ -2721,12 +2729,11 @@ msgstr "Sortuj jak liczby"
 
 #: ../ankiqt/ankiqt/forms/cardlist.py:303
 msgid "Sort:"
-msgstr ""
+msgstr "Sortowanie:"
 
-#: ../ankiqt/ankiqt/ui/facteditor.py:901
-msgid ""
-"Sounds/Videos (*.mp3 *.ogg *.wav *.avi *.ogv *.mpg *.mpeg *.mov *.mp4 *.mkv)"
-msgstr ""
+#: ../ankiqt/ankiqt/ui/facteditor.py:902
+msgid "Sounds/Videos"
+msgstr "Dźwięki/pliki wideo"
 
 #: ../ankiqt/ankiqt/ui/deckproperties.py:189
 msgid "Source ID:"
@@ -3247,7 +3254,7 @@ msgstr "Jesteś już w trybie sprawdzianu. Musisz zamknąć tę talię."
 
 #: ../ankiqt/ankiqt/ui/facteditor.py:821
 msgid "You didn't specify anything to occlude."
-msgstr ""
+msgstr "Luka nie zawiera niczego."
 
 #: ../ankiqt/ankiqt/ui/main.py:1741
 msgid ""
@@ -3446,6 +3453,9 @@ msgstr "toolBar"
 
 #~ msgid "German"
 #~ msgstr "Niemiecki"
+
+#~ msgid "Images (*.jpg *.png *.gif *.tiff *.svg *.tif *.jpeg)"
+#~ msgstr "Grafiki (*.jpg *.png *.gif *.tiff *.svg *.tif *.jpeg)"
 
 #~ msgid "Italian"
 #~ msgstr "Włoski"
