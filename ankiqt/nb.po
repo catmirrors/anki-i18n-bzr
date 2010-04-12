@@ -8,14 +8,14 @@ msgstr ""
 "Project-Id-Version: ankiqt 0.9.9.7.9\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2010-02-22 16:16+0900\n"
-"PO-Revision-Date: 2009-11-09 05:38+0000\n"
-"Last-Translator: Damien Elmes <Unknown>\n"
+"PO-Revision-Date: 2010-04-11 21:35+0000\n"
+"Last-Translator: Per Christian <Unknown>\n"
 "Language-Team: Norwegian <larslem@online.no>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Launchpad-Export-Date: 2010-02-23 05:09+0000\n"
+"X-Launchpad-Export-Date: 2010-04-12 03:56+0000\n"
 "X-Generator: Launchpad (build Unknown)\n"
 "X-Poedit-Country: Norway\n"
 "X-Poedit-Language: Norwegian\n"
@@ -85,7 +85,7 @@ msgstr " Det har blitt deaktivert."
 
 #: ../ankiqt/ankiqt/ui/main.py:2438
 msgid " Please ensure it is set correctly and then restart Anki."
-msgstr " Kontroller at alt stemmer og restart Anki."
+msgstr " Sjekk at alt stemmer og start Anki på nytt."
 
 #: ../ankiqt/ankiqt/ui/sync.py:172
 #, python-format
@@ -633,6 +633,11 @@ msgid ""
 "<br>\n"
 "Error was:<pre>%s</pre>"
 msgstr ""
+"<b>Kunne ikke koble til serveren.<br><br>\n"
+"Sjekk nettverkstilkoblingen din eller prøve igjen om noen få "
+"minutter..</b><br>\n"
+"<br>\n"
+"Feilen var:<pre>%s</pre>"
 
 #: ../ankiqt/ankiqt/forms/deckproperties.py:337
 msgid "<b>Very High Priority</b>"
@@ -708,8 +713,8 @@ msgid ""
 "will be lost when you close the deck."
 msgstr ""
 "<h1>Råpugging</h1>\n"
-"Du holder nå på med råpugging. Evt. endringer du gjør i denne\n"
-"kortstokken vil gå tapt når du lukker den."
+"Du holder nå på med råpugging. Evt. endringer du gjør på denne\n"
+"kortstokken, vil gå tapt når du lukker den."
 
 #: ../ankiqt/ankiqt/ui/graphs.py:219
 msgid "<h1>Cumulative Due</h1>"
@@ -988,7 +993,7 @@ msgstr "Tillat tomme svar"
 
 #: ../ankiqt/ankiqt/ui/main.py:1890
 msgid "Already cramming. Please close this deck first."
-msgstr "Holder allerede på med å øve. Avslutt denne kortstokken først."
+msgstr "Råpugger allerede. Avslutt denne kortstokken først."
 
 #: ../ankiqt/ankiqt/ui/main.py:1236
 #, python-format
@@ -1098,6 +1103,9 @@ msgid ""
 "If a fact has no remaining cards, it will be lost.\n"
 "Are you sure you want to continue?"
 msgstr ""
+"Alle kort med kortmaler som ikke er koblet til noe, vil bli slettet.\n"
+"Dersom et kort ikke har noen gjenværende kort, vil det gå tapt.\n"
+"Er du sikker på at du vil fortsette?"
 
 #: ../ankiqt/ankiqt/ui/sync.py:144
 msgid "Applying reply..."
@@ -1208,7 +1216,7 @@ msgstr "Kort  %d"
 
 #: ../ankiqt/ankiqt/forms/cardlist.py:358
 msgid "Card List"
-msgstr ""
+msgstr "Kortliste"
 
 #: ../ankiqt/ankiqt/forms/modelproperties.py:325
 msgid "Card Templates"
@@ -1263,7 +1271,7 @@ msgstr "Bytt modell"
 
 #: ../ankiqt/ankiqt/forms/main.py:1504
 msgid "Check Database..."
-msgstr ""
+msgstr "Sjekk database..."
 
 #: ../ankiqt/ankiqt/forms/main.py:1471
 msgid "Check Media Database..."
@@ -1429,7 +1437,7 @@ msgstr "Ctrl+Home"
 
 #: ../ankiqt/ankiqt/forms/cardlist.py:359
 msgid "Ctrl+L"
-msgstr ""
+msgstr "Ctrl+L"
 
 #: ../ankiqt/ankiqt/forms/main.py:1458
 msgid "Ctrl+M"
@@ -1799,7 +1807,8 @@ msgstr "Fakta"
 
 #: ../ankiqt/ankiqt/ui/main.py:2232
 msgid "Failed to upload media. Please run 'check media db'."
-msgstr "Klarte ikke å laste opp media. Velg 'kontroller mediadatabasen'."
+msgstr ""
+"Klarte ikke å laste opp media. Vennligst kjør 'kontroller mediadatabasen'."
 
 #: ../ankiqt/ankiqt/ui/sync.py:119
 msgid "Fetching summary from server..."
@@ -1851,10 +1860,14 @@ msgid ""
 "Debug info:\n"
 "%s"
 msgstr ""
+"Filen er skadet eller ingen Anki-database. Klikk hjelp for mer informasjon.\n"
+"\n"
+"Debuggings-informasjon\n"
+"%s"
 
 #: ../ankiqt/ankiqt/forms/cardlist.py:311
 msgid "Filter:"
-msgstr ""
+msgstr "Filter:"
 
 #: ../ankiqt/ankiqt/forms/cardlist.py:345
 msgid "Find and Re&place..."
@@ -1879,7 +1892,7 @@ msgstr "Font og farger"
 
 #: ../ankiqt/ankiqt/ui/main.py:1275
 msgid "Forget Inaccessible Decks"
-msgstr ""
+msgstr "Glem kortstokker som ikke er tilgjengelig"
 
 #: ../ankiqt/ankiqt/forms/modelproperties.py:311
 msgid "General && Fields"
@@ -1924,11 +1937,11 @@ msgstr "Hjelp"
 #: ../ankiqt/ankiqt/ui/main.py:1317
 #, python-format
 msgid "Hide %s from the list?"
-msgstr ""
+msgstr "Gjemme %s fra listen?"
 
 #: ../ankiqt/ankiqt/ui/main.py:1254
 msgid "Hide From List"
-msgstr ""
+msgstr "Gjem fra liste"
 
 #: ../ankiqt/ankiqt/forms/modelproperties.py:323
 msgid "Hide the question when showing answer"
@@ -1954,7 +1967,7 @@ msgstr "Hopp over denne oppdateringen"
 
 #: ../ankiqt/ankiqt/ui/facteditor.py:872
 msgid "Images"
-msgstr ""
+msgstr "Bilder"
 
 #: ../ankiqt/ankiqt/ui/importing.py:89 ../ankiqt/ankiqt/ui/importing.py:169
 #: ../ankiqt/ankiqt/forms/changemap.py:39
@@ -1989,11 +2002,11 @@ msgstr "Importerer..."
 
 #: ../ankiqt/ankiqt/forms/main.py:1479
 msgid "Inactive &Tags..."
-msgstr "Uaktive &etiketter..."
+msgstr "Inaktive &etiketter..."
 
 #: ../ankiqt/ankiqt/forms/activetags.py:41
 msgid "Inactive Tags"
-msgstr "Uaktive etiketter"
+msgstr "Inaktive etiketter"
 
 #: ../ankiqt/ankiqt/forms/exporting.py:57
 msgid "Include scheduling information"
@@ -2221,7 +2234,7 @@ msgstr "Ingen media-URL er definert for denne kortstokken."
 
 #: ../ankiqt/ankiqt/ui/main.py:2723
 msgid "No problems found."
-msgstr ""
+msgstr "Ingen problemer funnet"
 
 #: ../ankiqt/ankiqt/ui/cardlist.py:1318
 msgid "Nothing"
@@ -2330,11 +2343,11 @@ msgstr ""
 
 #: ../ankiqt/ankiqt/ui/main.py:1748
 msgid "Please install python-matplotlib to access graphs."
-msgstr "Innstaller python-matplotlib for å kunne bruke diagram."
+msgstr "Innstaller python-matplotlib for å kunne bruke diagrammer"
 
 #: ../ankiqt/ankiqt/ui/main.py:2709
 msgid "Please restart Anki before checking the DB."
-msgstr "Restarte Anki før du kontrollerer databasen."
+msgstr "Start Anki på nytt før du kontrollerer databasen."
 
 #: ../ankiqt/ankiqt/ui/getshared.py:246
 msgid "Plugin downloaded. Please restart Anki."
@@ -2521,7 +2534,7 @@ msgstr "Repetisjoner idag"
 
 #: ../ankiqt/ankiqt/forms/displayproperties.py:375
 msgid "Right to Left (RTL)"
-msgstr ""
+msgstr "Fra høyre til ventre (RTL)"
 
 #: ../ankiqt/ankiqt/forms/main.py:1429
 msgid "S&ync"
@@ -2619,7 +2632,7 @@ msgstr "Skift+Alt+m"
 
 #: ../ankiqt/ankiqt/ui/cardlist.py:434
 msgid "Show All Cards"
-msgstr ""
+msgstr "Vis alle kortene"
 
 #: ../ankiqt/ankiqt/ui/main.py:613 ../ankiqt/ankiqt/forms/main.py:1400
 msgid "Show Answer"
@@ -2711,11 +2724,11 @@ msgstr "Sorter som tall"
 
 #: ../ankiqt/ankiqt/forms/cardlist.py:312
 msgid "Sort:"
-msgstr ""
+msgstr "Sorter:"
 
 #: ../ankiqt/ankiqt/ui/facteditor.py:903
 msgid "Sounds/Videos"
-msgstr ""
+msgstr "Lyder/videoer"
 
 #: ../ankiqt/ankiqt/ui/deckproperties.py:189
 msgid "Source ID:"
@@ -2813,7 +2826,7 @@ msgstr "Etiketter"
 
 #: ../ankiqt/ankiqt/ui/main.py:1895
 msgid "Tags to cram:"
-msgstr "Etiketter å råpugge:"
+msgstr "Etiketter som skal råpugges:"
 
 #: ../ankiqt/ankiqt/ui/cardlist.py:1400
 msgid "Targets must be unique."
@@ -2890,7 +2903,7 @@ msgstr "Synkroniseringsprotokollen er endret. Du må oppgradere."
 
 #: ../ankiqt/ankiqt/ui/main.py:2187 ../ankiqt/ankiqt/ui/main.py:2434
 msgid "The time or date on your computer is not correct.\n"
-msgstr ""
+msgstr "Tiden eller datoen på datamaskinen din er feil.\n"
 
 #: ../ankiqt/ankiqt/ui/main.py:1581
 msgid "The total number of new cards in the deck"
@@ -3034,7 +3047,7 @@ msgstr ""
 "Denne malen brukes av %d kort. Hvis du fjerner den,\n"
 "blir alle disse kortene også fjernet. Hvis du\n"
 "bare vil hindre at flere kort bli opprettet med\n"
-"denne malen, så bruk istedet knappen\n"
+"denne malen, så trykk i stedet på knappen\n"
 "'deaktivere'.\n"
 "\n"
 "Er du sikker på at du vil fjerne disse kortene?"
@@ -3052,7 +3065,7 @@ msgid ""
 "To display graphs, Anki needs a .dll file which\n"
 "you don't have. Please install:\n"
 msgstr ""
-"For å vise et diagram, trenger Anki en .dll-fil som\n"
+"For å vise et diagrammer, trenger Anki en .dll-fil som\n"
 "du ikke har. Installer den:\n"
 
 #: ../ankiqt/ankiqt/ui/tray.py:91
@@ -3182,7 +3195,7 @@ msgstr "Versjon %s"
 
 #: ../ankiqt/ankiqt/ui/main.py:645
 msgid "Very Easy"
-msgstr ""
+msgstr "Veldig lett"
 
 #: ../ankiqt/ankiqt/forms/main.py:1403
 msgid "Wait a little longer next time (shortcut key: 2)"
@@ -3225,7 +3238,7 @@ msgstr "X"
 #: ../ankiqt/ankiqt/ui/main.py:1809 ../ankiqt/ankiqt/ui/main.py:1857
 #: ../ankiqt/ankiqt/ui/main.py:2748
 msgid "You are currently cramming. Please close this deck first."
-msgstr "Du holder nå på med å råpugge. Lukk denne kortstokken først."
+msgstr "Du holder på med å råpugge. Lukk denne kortstokken først."
 
 #: ../ankiqt/ankiqt/ui/facteditor.py:822
 msgid "You didn't specify anything to occlude."
