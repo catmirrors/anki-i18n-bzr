@@ -9,14 +9,14 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2010-04-15 22:08+0900\n"
-"PO-Revision-Date: 2010-05-04 15:17+0000\n"
+"PO-Revision-Date: 2010-05-19 17:39+0000\n"
 "Last-Translator: rihai <rihai.li@msn.com>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Launchpad-Export-Date: 2010-05-05 03:52+0000\n"
+"X-Launchpad-Export-Date: 2010-05-20 05:32+0000\n"
 "X-Generator: Launchpad (build Unknown)\n"
 
 #: ../ankiqt/ankiqt/ui/status.py:250
@@ -31,10 +31,10 @@ msgid ""
 msgstr ""
 "\n"
 "<h2>计时器</h2>\n"
-"Anki会记录你学习卡片所用的时间。<br>\n"
-"这个时间只用来计算 ETA（预计完成时间），而不影响<br>\n"
-"卡片复习时间的安排。<br><br>\n"
-"你应该尽量在十秒钟以内回答出问题。<br>\n"
+"Anki会记录你在一张卡片上所花费的时间。<br>\n"
+"这一时间只用来计算 ETA（预计完成时间），而不会用来<br>\n"
+"安排复习进度<br><br>\n"
+"你应尽量在十秒钟内答出问题。<br>\n"
 "点击<b>计时器</b>以获得更多信息。"
 
 #: ../ankiqt/ankiqt/ui/main.py:206
@@ -48,6 +48,14 @@ msgid ""
 "<p>If that doesn't fix the problem, please copy the following<br>\n"
 "into a bug report:<br>\n"
 msgstr ""
+"\n"
+"有错误发生。错误可能由一个无甚大碍的故障导致，<br>\n"
+"或是你的deck出了问题\n"
+"<p>要确认不是你的deck出了问题，请<b>重启<br>\n"
+"Anki</b>并运行<b>工具>高级>检查数据库</b>。\n"
+"\n"
+"<p>如果此举没有解决问题，请复制以下内容<br>\n"
+"到故障报告：<br>\n"
 
 #: ../ankiqt/ankiqt/ui/sound.py:19
 msgid "  Stop"
@@ -75,7 +83,7 @@ msgstr " %s 资料下载中..."
 #: ../ankiqt/ankiqt/ui/sync.py:167
 #, python-format
 msgid " * %s no changes found."
-msgstr " * %s没有变。"
+msgstr " *%s 没有变化"
 
 #: ../ankiqt/ankiqt/ui/sync.py:164
 #, python-format
@@ -184,13 +192,13 @@ msgstr "关于(&A)..."
 
 #: ../ankiqt/ankiqt/forms/cardlist.py:321
 msgid "&Actions"
-msgstr "动作(&A)"
+msgstr "操作(&A)"
 
 #: ../ankiqt/ankiqt/forms/deckproperties.py:339
 #: ../ankiqt/ankiqt/forms/modelproperties.py:300
 #: ../ankiqt/ankiqt/forms/modelproperties.py:313
 msgid "&Add"
-msgstr "添加(&A)"
+msgstr "新增(&A)"
 
 #: ../ankiqt/ankiqt/forms/main.py:1442
 msgid "&Add Items..."
@@ -210,7 +218,7 @@ msgstr "埋藏卡片(&B)"
 
 #: ../ankiqt/ankiqt/forms/main.py:1456
 msgid "&Card Statistics"
-msgstr "当前卡片详情(&C)"
+msgstr "当前卡片统计信息(&C)"
 
 #: ../ankiqt/ankiqt/forms/main.py:1434
 msgid "&Close"
@@ -218,7 +226,7 @@ msgstr "关闭当前词库(&C)"
 
 #: ../ankiqt/ankiqt/forms/cardlist.py:352
 msgid "&Cram..."
-msgstr "加班"
+msgstr "考前强记模式（&C)"
 
 #: ../ankiqt/ankiqt/forms/main.py:1458
 msgid "&Deck Properties..."
@@ -256,7 +264,7 @@ msgstr "文档(&D)"
 
 #: ../ankiqt/ankiqt/forms/main.py:1502
 msgid "&Donate..."
-msgstr "捐赠开发者(&D)..."
+msgstr "捐赠给开发者(&D)..."
 
 #: ../ankiqt/ankiqt/forms/main.py:1422
 msgid "&Download"
@@ -278,7 +286,7 @@ msgstr "文件(&F)"
 
 #: ../ankiqt/ankiqt/forms/cardlist.py:335
 msgid "&Find"
-msgstr "查找"
+msgstr "查找(&F)"
 
 #: ../ankiqt/ankiqt/forms/main.py:1465
 msgid "&Fonts and Colours..."
@@ -290,7 +298,7 @@ msgstr "论坛(&F)..."
 
 #: ../ankiqt/ankiqt/forms/cardlist.py:329
 msgid "&Generate Cards..."
-msgstr "生成卡片"
+msgstr "生成卡片（&G）"
 
 #: ../ankiqt/ankiqt/forms/cardlist.py:322
 msgid "&Go"
@@ -318,11 +326,11 @@ msgstr "反向选择(&I)"
 
 #: ../ankiqt/ankiqt/forms/cardlist.py:345
 msgid "&Last Card"
-msgstr "上一张卡片"
+msgstr "前一张卡片（&L）"
 
 #: ../ankiqt/ankiqt/forms/main.py:1402
 msgid "&Learn More"
-msgstr "学习更多"
+msgstr "再学一点（&L）"
 
 #: ../ankiqt/ankiqt/forms/main.py:1467
 msgid "&Mark Fact"
@@ -334,7 +342,7 @@ msgstr "新建(&N)..."
 
 #: ../ankiqt/ankiqt/forms/cardlist.py:339
 msgid "&Next Card"
-msgstr "下一张卡片"
+msgstr "下一张卡片（&N)"
 
 #: ../ankiqt/ankiqt/forms/main.py:1486
 msgid "&Open Plugin Folder..."
@@ -350,11 +358,11 @@ msgstr "优化数据库(&O)"
 
 #: ../ankiqt/ankiqt/forms/main.py:1446
 msgid "&Preferences"
-msgstr "程序参数"
+msgstr "程序参数(&P)"
 
 #: ../ankiqt/ankiqt/forms/cardlist.py:341
 msgid "&Previous Card"
-msgstr "上一张卡片"
+msgstr "前一张卡片(&P)"
 
 #: ../ankiqt/ankiqt/forms/main.py:1503
 msgid "&Record Noise Profile..."
@@ -362,7 +370,7 @@ msgstr "录制噪音剖面（用于降噪）(&R)..."
 
 #: ../ankiqt/ankiqt/forms/cardlist.py:333 ../ankiqt/ankiqt/forms/main.py:1493
 msgid "&Redo"
-msgstr "重复(&R)"
+msgstr "重做(&R)"
 
 #: ../ankiqt/ankiqt/forms/main.py:1453
 msgid "&Report Bug..."
@@ -402,7 +410,7 @@ msgstr "工具(&T)"
 
 #: ../ankiqt/ankiqt/forms/cardlist.py:332 ../ankiqt/ankiqt/forms/main.py:1474
 msgid "&Undo"
-msgstr "还原(&U)"
+msgstr "撤销(&U)"
 
 #: ../ankiqt/ankiqt/forms/cardlist.py:355
 msgid "&Unsuspend Cards"
@@ -419,11 +427,11 @@ msgstr "(新卡片)"
 
 #: ../ankiqt/ankiqt/ui/modelproperties.py:253
 msgid "; disabled"
-msgstr ";无效"
+msgstr "；关闭"
 
 #: ../ankiqt/ankiqt/forms/preferences.py:357
 msgid "<a href=\"backups\">Open backup folder</a>"
-msgstr "<a href=\"backups\">开放的备份文件夹</a>"
+msgstr "<a href=\"backups\">打开备份文件夹</a>"
 
 #: ../ankiqt/ankiqt/forms/deckproperties.py:333
 msgid ""
@@ -434,14 +442,14 @@ msgstr ""
 
 #: ../ankiqt/ankiqt/ui/about.py:17
 msgid "<a href='http://ichi2.net/anki/'>Visit website</a>"
-msgstr "<a href='http://ichi2.net/anki/'>访问站点e</a>"
+msgstr "<a href='http://ichi2.net/anki/'>访问软件官方主页</a>"
 
 #: ../ankiqt/ankiqt/ui/main.py:472
 #, python-format
 msgid ""
 "<b>%s</b>... is a <a href=\"http://ichi2.net/anki/wiki/Leeches\">leech</a>."
 msgstr ""
-"<b>%s</b>...是一个<a href=\"http://ichi2.net/anki/wiki/Leeches\">水蛭</a>."
+"<b>%s</b>...是一个<a href=\"http://ichi2.net/anki/wiki/Leeches\">难记项目</a>."
 
 #: ../ankiqt/ankiqt/forms/deckproperties.py:365
 msgid "<b>1: Again (Mature)</b>"
