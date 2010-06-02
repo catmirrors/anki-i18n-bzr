@@ -8,14 +8,14 @@ msgstr ""
 "Project-Id-Version: anki\n"
 "Report-Msgid-Bugs-To: FULL NAME <EMAIL@ADDRESS>\n"
 "POT-Creation-Date: 2010-04-15 22:08+0900\n"
-"PO-Revision-Date: 2010-03-22 05:24+0000\n"
-"Last-Translator: Damien Elmes <Unknown>\n"
+"PO-Revision-Date: 2010-06-01 09:10+0000\n"
+"Last-Translator: Sprachprofi <yutian.mei@gmail.com>\n"
 "Language-Team: Esperanto <eo@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Launchpad-Export-Date: 2010-04-16 03:59+0000\n"
+"X-Launchpad-Export-Date: 2010-06-02 03:36+0000\n"
 "X-Generator: Launchpad (build Unknown)\n"
 
 #: ../libanki/anki/sound.py:255
@@ -65,8 +65,8 @@ msgstr[1] "%s horoj"
 #, python-format
 msgid "%s hour<!--after>"
 msgid_plural "%s hours<!--after>"
-msgstr[0] "%s horo"
-msgstr[1] "%s horoj"
+msgstr[0] "%s hour<!--after>"
+msgstr[1] "%s horoj<!--after>"
 
 #: ../libanki/anki/utils.py:37
 #, python-format
@@ -93,8 +93,8 @@ msgstr[1] "%s monatoj"
 #, python-format
 msgid "%s month<!--after>"
 msgid_plural "%s months<!--after>"
-msgstr[0] "%s monato"
-msgstr[1] "%s monatoj"
+msgstr[0] "%s monato<!--after>"
+msgstr[1] "%s monatoj<!--after>"
 
 #: ../libanki/anki/utils.py:38
 #, python-format
@@ -107,8 +107,8 @@ msgstr[1] "%s sekundoj"
 #, python-format
 msgid "%s second<!--after>"
 msgid_plural "%s seconds<!--after>"
-msgstr[0] "%s sekundo"
-msgstr[1] "%s sekundoj"
+msgstr[0] "%s sekundo<!--after>"
+msgstr[1] "%s sekundoj<!--after>"
 
 #: ../libanki/anki/utils.py:33
 #, python-format
@@ -121,8 +121,8 @@ msgstr[1] "%s jaroj"
 #, python-format
 msgid "%s year<!--after>"
 msgid_plural "%s years<!--after>"
-msgstr[0] "%s jaro"
-msgstr[1] "%s jaroj"
+msgstr[0] "%s jaro<!--after>"
+msgstr[1] "%s jaroj<!--after>"
 
 #: ../libanki/anki/utils.py:53
 #, python-format
@@ -183,6 +183,11 @@ msgid ""
 "%(spaceSusp)s\n"
 "</div>"
 msgstr ""
+"<div style=\"white-space: normal;\">\n"
+"<h1>Gratulon!</h1>Vi finlernis por nun.<br><br>\n"
+"%(next)s\n"
+"%(spaceSusp)s\n"
+"</div>"
 
 #: ../libanki/anki/deck.py:732
 #, python-format
@@ -192,6 +197,10 @@ msgid ""
 "%(wait)s<br>\n"
 "%(new)s"
 msgstr ""
+"<style>b { color: #00f; }</style>\n"
+"Je la sama tempo morgaŭ:<br>\n"
+"%(wait)s<br>\n"
+"%(new)s"
 
 #: ../libanki/anki/sync.py:242
 #, python-format
@@ -205,6 +214,14 @@ msgid ""
 "<tr><td>Stats</td><td>%(ls)s</td><td>%(rs)s</td></tr>\n"
 "</table>"
 msgstr ""
+"<table>\n"
+"<tr><td><b>Added/Changed&nbsp;&nbsp;&nbsp;</b></td>\n"
+"<td><b>Ĉi tie&nbsp;&nbsp;&nbsp;</b></td><td><b>Servilo</b></td></tr>\n"
+"<tr><td>Kartoj</td><td>%(lc)d</td><td>%(rc)d</td></tr>\n"
+"<tr><td>Faktoj</td><td>%(lf)d</td><td>%(rf)d</td></tr>\n"
+"<tr><td>Modeloj</td><td>%(lm)d</td><td>%(rm)d</td></tr>\n"
+"<tr><td>Statistikoj</td><td>%(ls)s</td><td>%(rs)s</td></tr>\n"
+"</table>"
 
 #: ../libanki/anki/latex.py:131
 #, python-format
@@ -212,6 +229,8 @@ msgid ""
 "A log file is available here:\n"
 "%s"
 msgstr ""
+"Raportdosiero haveblas ĉi tie:\n"
+"%s"
 
 #: ../libanki/anki/stats.py:354
 msgid "Active cards:"
@@ -228,28 +247,28 @@ msgstr "Anki-Kartaro (*.anki)"
 
 #: ../libanki/anki/deck.py:339
 msgid "Answer Card"
-msgstr "kartrespondon"
+msgstr "Respondu al karto"
 
 #: ../libanki/anki/stats.py:431
 msgid "Average Added"
-msgstr ""
+msgstr "Averaĝe aldonitaj"
 
 #: ../libanki/anki/stats.py:408
 msgid "Average Daily Reviews"
-msgstr ""
+msgstr "Averaĝe tage lernitaj"
 
 #: ../libanki/anki/stats.py:455
 msgid "Average New Seen"
-msgstr ""
+msgstr "Averaĝe nove viditaj"
 
 #: ../libanki/anki/stats.py:289
 msgid "Average Time"
-msgstr ""
+msgstr "Averaĝa tempo"
 
 #: ../libanki/anki/stats.py:480
 #, python-format
 msgid "Average factor: %.2f"
-msgstr ""
+msgstr "Averaĝa faktoro: %.2f"
 
 #: ../libanki/anki/stats.py:344
 msgid "Average interval: "
@@ -265,7 +284,7 @@ msgstr "Kartfacilecoj"
 
 #: ../libanki/anki/stats.py:335
 msgid "Card Maturity"
-msgstr ""
+msgstr "Kartmatureco"
 
 #: ../libanki/anki/stats.py:353
 msgid "Card State"
@@ -277,7 +296,7 @@ msgstr "Kartŝablono"
 
 #: ../libanki/anki/exporting.py:269
 msgid "Cards in tab-separated text file (*.txt)"
-msgstr ""
+msgstr "Kartoj en tab-separita tekstodosiero (*.txt)"
 
 #: ../libanki/anki/models.py:27
 msgid "Center"
@@ -317,7 +336,7 @@ msgstr "Ĝustaj respondoj"
 
 #: ../libanki/anki/importing/csvfile.py:84
 msgid "Couldn't determine format of file."
-msgstr ""
+msgstr "Ne povis eltrovi la formaton de la dosiero."
 
 #: ../libanki/anki/importing/__init__.py:279
 msgid "CueCard Deck (*.wcu)"
@@ -332,10 +351,12 @@ msgid ""
 "Database file is damaged.\n"
 "Please restore from automatic backup (see FAQ)."
 msgstr ""
+"La datumbaza dosiero korumpiĝis.\n"
+"Bonvolu rekrei ĝin de aŭtomata savo (rigardu FAQ)."
 
 #: ../libanki/anki/stats.py:319
 msgid "Deck Statistics"
-msgstr ""
+msgstr "Kartaraj statistikoj"
 
 #: ../libanki/anki/stats.py:320
 #, python-format
@@ -344,12 +365,12 @@ msgstr "Kartaro kreita: antaŭ <b>%s</b><br>"
 
 #: ../libanki/anki/deck.py:3380
 msgid "Deck is corrupt."
-msgstr ""
+msgstr "La kartaro estas difekta."
 
 #: ../libanki/anki/stats.py:403 ../libanki/anki/stats.py:413
 #: ../libanki/anki/stats.py:436
 msgid "Deck life"
-msgstr ""
+msgstr "Vivo de la kartaro"
 
 #: ../libanki/anki/deck.py:2735
 msgid "Deck missing core table"
@@ -392,8 +413,8 @@ msgstr[1] ""
 #, python-format
 msgid "Deleted %d fact with missing fields"
 msgid_plural "Deleted %d facts with missing fields"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Viŝis %d fakton kiu mankis kampojn"
+msgstr[1] "Viŝis %d faktojn kiu mankis kampojn"
 
 #: ../libanki/anki/deck.py:2394
 #, python-format
@@ -406,16 +427,16 @@ msgstr[1] "Viŝis %d senkartajn faktojn"
 #, python-format
 msgid "Deleted %d field with missing field model"
 msgid_plural "Deleted %d fields with missing field model"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Viŝis %d kampon kiu mankis kampan modelon"
+msgstr[1] "Viŝis %d kampojn kiu mankis kampan modelon"
 
 #: ../libanki/anki/deck.py:2407
 msgid "Deleted: "
-msgstr ""
+msgstr "Viŝis: "
 
 #: ../libanki/anki/importing/__init__.py:281
 msgid "DingsBums?! Deck (*.xml)"
-msgstr ""
+msgstr "DingsBums?! Kartaro (*.xml)"
 
 #: ../libanki/anki/media.py:258
 #, python-format
@@ -433,7 +454,7 @@ msgstr "Facileco"
 #: ../libanki/anki/latex.py:130
 #, python-format
 msgid "Error executing %s.\n"
-msgstr ""
+msgstr "Eraro dum funkciigo de %s.\n"
 
 #: ../libanki/anki/exporting.py:79 ../libanki/anki/exporting.py:190
 #: ../libanki/anki/exporting.py:229
@@ -442,11 +463,11 @@ msgstr "Eksportante..."
 
 #: ../libanki/anki/exporting.py:270
 msgid "Facts in tab-separated text file (*.txt)"
-msgstr ""
+msgstr "Faktoj en tab-separita tekstodosiero (*.txt)"
 
 #: ../libanki/anki/deck.py:2786
 msgid "File is in use by another process"
-msgstr ""
+msgstr "Dosiero jam uzatas de alia procedo"
 
 #: ../libanki/anki/importing/csvfile.py:90
 msgid "File is not encoded in UTF-8."
