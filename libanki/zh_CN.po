@@ -8,15 +8,15 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2010-07-11 17:17+0900\n"
-"PO-Revision-Date: 2010-07-20 04:45+0000\n"
+"POT-Creation-Date: 2010-07-21 13:23+0900\n"
+"PO-Revision-Date: 2010-07-29 12:20+0000\n"
 "Last-Translator: Damien Elmes <Unknown>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Launchpad-Export-Date: 2010-07-21 03:45+0000\n"
+"X-Launchpad-Export-Date: 2010-07-30 03:41+0000\n"
 "X-Generator: Launchpad (build Unknown)\n"
 
 #: ../libanki/anki/sound.py:255
@@ -148,13 +148,13 @@ msgstr "%sy"
 #: ../libanki/anki/importing/csvfile.py:48
 #, python-format
 msgid "'%(row)s' had %(num1)d fields, expected %(num2)d"
-msgstr ""
+msgstr "'%(row)s' 行有 %(num1)d 个字段, 预期 %(num2)d"
 
 #: ../libanki/anki/stats.py:362 ../libanki/anki/stats.py:366
 #: ../libanki/anki/stats.py:370
 #, python-format
 msgid "(%(partOf)d of %(totalSum)d)"
-msgstr ""
+msgstr "(%(partOf)d 个包含在 %(totalSum)d) 里"
 
 #: ../libanki/anki/stats.py:439 ../libanki/anki/stats.py:442
 #: ../libanki/anki/stats.py:445 ../libanki/anki/stats.py:448
@@ -163,12 +163,12 @@ msgstr ""
 #: ../libanki/anki/stats.py:470 ../libanki/anki/stats.py:473
 #, python-format
 msgid "<b>%(a)d</b> (<b>%(b)s</b>/day)"
-msgstr ""
+msgstr "<b>%(a)d</b> (<b>%(b)s</b>/天)"
 
 #: ../libanki/anki/stats.py:436
 #, python-format
 msgid "<b>%(a)s</b>/day, <b>%(b)s</b>/mon"
-msgstr ""
+msgstr "<b>%(a)s</b>/天, <b>%(b)s</b>/月"
 
 #: ../libanki/anki/deck.py:805
 #, python-format
@@ -194,7 +194,7 @@ msgid ""
 "%(new)s"
 msgstr ""
 "<style>b { color: #00f; }</style>\n"
-"<h3>明天的这个时候 : </h3><br>\n"
+"<h3>明天这个时候 : </h3><br>\n"
 "%(wait)s<br>\n"
 "%(new)s"
 
@@ -210,6 +210,14 @@ msgid ""
 "<tr><td>Stats</td><td>%(ls)s</td><td>%(rs)s</td></tr>\n"
 "</table>"
 msgstr ""
+"<table>\n"
+"<tr><td><b>增加/改变&nbsp;&nbsp;&nbsp;</b></td>\n"
+"<td><b>这里有&nbsp;&nbsp;&nbsp;</b></td><td><b>Server</b></td></tr>\n"
+"<tr><td>卡片</td><td>%(lc)d</td><td>%(rc)d</td></tr>\n"
+"<tr><td>条目</td><td>%(lf)d</td><td>%(rf)d</td></tr>\n"
+"<tr><td>模型</td><td>%(lm)d</td><td>%(rm)d</td></tr>\n"
+"<tr><td>统计</td><td>%(ls)s</td><td>%(rs)s</td></tr>\n"
+"</table>"
 
 #: ../libanki/anki/latex.py:131
 #, python-format
@@ -217,35 +225,37 @@ msgid ""
 "A log file is available here:\n"
 "%s"
 msgstr ""
+"一个日志文件可用:\n"
+"%s"
 
 #: ../libanki/anki/stats.py:354
 msgid "Active cards:"
-msgstr ""
+msgstr "活跃卡片"
 
 #: ../libanki/anki/stats.py:265
 msgid "Added"
-msgstr "加入日期"
+msgstr "加入时间"
 
 #: ../libanki/anki/exporting.py:69 ../libanki/anki/exporting.py:271
 #: ../libanki/anki/importing/__init__.py:277
 msgid "Anki Deck (*.anki)"
-msgstr ""
+msgstr "Anki 记忆库 (*.anki)"
 
 #: ../libanki/anki/deck.py:340
 msgid "Answer Card"
-msgstr ""
+msgstr "回答卡片"
 
 #: ../libanki/anki/stats.py:431
 msgid "Average Added"
-msgstr ""
+msgstr "平均增加"
 
 #: ../libanki/anki/stats.py:408
 msgid "Average Daily Reviews"
-msgstr ""
+msgstr "每天平均复习"
 
 #: ../libanki/anki/stats.py:455
 msgid "Average New Seen"
-msgstr ""
+msgstr "平均新学数目"
 
 #: ../libanki/anki/stats.py:289
 msgid "Average Time"
@@ -254,11 +264,11 @@ msgstr "平均用时"
 #: ../libanki/anki/stats.py:480
 #, python-format
 msgid "Average factor: %.2f"
-msgstr ""
+msgstr "平均因子: %.2f"
 
 #: ../libanki/anki/stats.py:344
 msgid "Average interval: "
-msgstr ""
+msgstr "平均间隔: "
 
 #: ../libanki/anki/stdmodels.py:31
 msgid "Basic"
@@ -266,7 +276,7 @@ msgstr "基本"
 
 #: ../libanki/anki/stats.py:477
 msgid "Card Ease"
-msgstr ""
+msgstr "卡片难度系数"
 
 #: ../libanki/anki/stats.py:335
 msgid "Card Maturity"
@@ -290,7 +300,7 @@ msgstr "居中"
 
 #: ../libanki/anki/stats.py:268
 msgid "Changed"
-msgstr "变更日期"
+msgstr "修改时间"
 
 #: ../libanki/anki/deck.py:1396
 msgid "Changing cards..."
@@ -314,7 +324,7 @@ msgstr "检查纲要..."
 
 #: ../libanki/anki/media.py:145
 msgid "Checksum files..."
-msgstr ""
+msgstr "校验文件..."
 
 #: ../libanki/anki/stats.py:360
 msgid "Correct Answers"
@@ -326,7 +336,7 @@ msgstr "无法确定文件格式。"
 
 #: ../libanki/anki/importing/__init__.py:279
 msgid "CueCard Deck (*.wcu)"
-msgstr ""
+msgstr "CueCard 记忆库 (*.wcu)"
 
 #: ../libanki/anki/deck.py:3443
 msgid "Custom failed cards handling"
@@ -342,35 +352,35 @@ msgstr ""
 
 #: ../libanki/anki/stats.py:319
 msgid "Deck Statistics"
-msgstr "牌组统计"
+msgstr "记忆库统计"
 
 #: ../libanki/anki/stats.py:320
 #, python-format
 msgid "Deck created: <b>%s</b> ago<br>"
-msgstr "牌组建立时间: <b>%s</b>前<br>"
+msgstr "记忆库建立时间: <b>%s</b>前<br>"
 
 #: ../libanki/anki/deck.py:3393
 msgid "Deck is corrupt."
-msgstr ""
+msgstr "记忆库已损坏"
 
 #: ../libanki/anki/stats.py:403 ../libanki/anki/stats.py:413
 #: ../libanki/anki/stats.py:436
 msgid "Deck life"
-msgstr ""
+msgstr "记忆库"
 
 #: ../libanki/anki/deck.py:2745
 msgid "Deck missing core table"
-msgstr ""
+msgstr "记忆库缺少核心表格"
 
 #: ../libanki/anki/deck.py:2351
 msgid "Deck was missing a model"
-msgstr ""
+msgstr "记忆库缺少模型"
 
-#: ../libanki/anki/media.py:222
+#: ../libanki/anki/media.py:221
 msgid "Delete stale references..."
-msgstr ""
+msgstr "删除陈旧的参考文件..."
 
-#: ../libanki/anki/media.py:205
+#: ../libanki/anki/media.py:204
 msgid "Delete unused files..."
 msgstr "删除无用文件..."
 
@@ -378,56 +388,50 @@ msgstr "删除无用文件..."
 #, python-format
 msgid "Deleted %d card with missing fact"
 msgid_plural "Deleted %d cards with missing fact"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "删除了%d 张没有条目的卡片"
 
 #: ../libanki/anki/deck.py:2398
 #, python-format
 msgid "Deleted %d card with no card template"
 msgid_plural "Deleted %d cards with no card template"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "删除了%d 张没有模板的卡片"
 
 #: ../libanki/anki/deck.py:2413
 #, python-format
 msgid "Deleted %d dangling field"
 msgid_plural "Deleted %d dangling fields"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "删除了%d 个空置字段"
 
 #: ../libanki/anki/deck.py:2375
 #, python-format
 msgid "Deleted %d fact with missing fields"
 msgid_plural "Deleted %d facts with missing fields"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "删除了%d 个没有字段的条目"
 
 #: ../libanki/anki/deck.py:2404
 #, python-format
 msgid "Deleted %d fact with no cards"
 msgid_plural "Deleted %d facts with no cards"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "删除了%d 个没有卡片的条目"
 
 #: ../libanki/anki/deck.py:2365
 #, python-format
 msgid "Deleted %d field with missing field model"
 msgid_plural "Deleted %d fields with missing field model"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "删除了%d 个没有模型的字段"
 
 #: ../libanki/anki/deck.py:2417
 msgid "Deleted: "
-msgstr ""
+msgstr "已删除： "
 
 #: ../libanki/anki/importing/__init__.py:281
 msgid "DingsBums?! Deck (*.xml)"
-msgstr ""
+msgstr "DingsBums?! 记忆库 (*.xml)"
 
-#: ../libanki/anki/media.py:259
+#: ../libanki/anki/media.py:258
 #, python-format
 msgid "Downloading %(a)d of %(b)d..."
-msgstr ""
+msgstr "正在下载 %(a)d of %(b)d..."
 
 #: ../libanki/anki/stats.py:275
 msgid "Due"
@@ -440,7 +444,7 @@ msgstr "难度系数"
 #: ../libanki/anki/latex.py:130
 #, python-format
 msgid "Error executing %s.\n"
-msgstr ""
+msgstr "错误执行 %s.\n"
 
 #: ../libanki/anki/exporting.py:82 ../libanki/anki/exporting.py:193
 #: ../libanki/anki/exporting.py:232
@@ -449,7 +453,7 @@ msgstr "导出..."
 
 #: ../libanki/anki/exporting.py:273
 msgid "Facts in tab-separated text file (*.txt)"
-msgstr ""
+msgstr "制表符分割条目的文本文件 (*.txt)"
 
 #: ../libanki/anki/deck.py:2796
 msgid "File is in use by another process"
@@ -457,51 +461,51 @@ msgstr "其他程序正在使用该文件"
 
 #: ../libanki/anki/importing/csvfile.py:90
 msgid "File is not encoded in UTF-8."
-msgstr ""
+msgstr "文件不是UTF-8编码."
 
 #: ../libanki/anki/stats.py:267
 msgid "First Review"
-msgstr "首次复习日期"
+msgstr "首次复习"
 
 #: ../libanki/anki/stats.py:369
 msgid "First-seen cards:"
-msgstr "最初见到的卡片："
+msgstr "初学卡片："
 
 #: ../libanki/anki/stats.py:482
 #, python-format
 msgid "Highest factor: %.2f"
-msgstr ""
+msgstr "最高因子: %.2f"
 
 #: ../libanki/anki/importing/anki10.py:30
 #: ../libanki/anki/importing/dingsbums.py:200
 #: ../libanki/anki/importing/__init__.py:57
 msgid "Importing..."
-msgstr ""
+msgstr "正在导入..."
 
 #: ../libanki/anki/stats.py:394 ../libanki/anki/stats.py:423
 #: ../libanki/anki/stats.py:445 ../libanki/anki/stats.py:467
 msgid "In last 3 months"
-msgstr ""
+msgstr "过去3个月"
 
 #: ../libanki/anki/stats.py:397 ../libanki/anki/stats.py:425
 #: ../libanki/anki/stats.py:448 ../libanki/anki/stats.py:470
 msgid "In last 6 months"
-msgstr ""
+msgstr "过去半年"
 
 #: ../libanki/anki/stats.py:391 ../libanki/anki/stats.py:421
 #: ../libanki/anki/stats.py:442 ../libanki/anki/stats.py:464
 msgid "In last month"
-msgstr "在最后一个月"
+msgstr "上个月"
 
 #: ../libanki/anki/stats.py:388 ../libanki/anki/stats.py:419
 #: ../libanki/anki/stats.py:439 ../libanki/anki/stats.py:461
 msgid "In last week"
-msgstr "在最后一个星期"
+msgstr "上个星期"
 
 #: ../libanki/anki/stats.py:400 ../libanki/anki/stats.py:427
 #: ../libanki/anki/stats.py:451 ../libanki/anki/stats.py:473
 msgid "In last year"
-msgstr ""
+msgstr "过去一年"
 
 #: ../libanki/anki/stats.py:417
 msgid "In next month"
@@ -517,7 +521,7 @@ msgstr "非活跃卡片："
 
 #: ../libanki/anki/stats.py:276
 msgid "Interval"
-msgstr "复习区间"
+msgstr "复习间隔"
 
 #: ../libanki/anki/stats.py:280
 msgid "Last Due"
@@ -529,7 +533,7 @@ msgstr "上次难度系数"
 
 #: ../libanki/anki/stats.py:283
 msgid "Last Interval"
-msgstr "上次复习区间"
+msgstr "上次复习间隔"
 
 #: ../libanki/anki/models.py:28
 msgid "Left"
@@ -538,35 +542,35 @@ msgstr "左对齐"
 #: ../libanki/anki/stats.py:478
 #, python-format
 msgid "Lowest factor: %.2f"
-msgstr ""
+msgstr "最低因子: %.2f"
 
 #: ../libanki/anki/stats.py:336
 msgid "Mature cards: <!--card count-->"
-msgstr ""
+msgstr "完全忘记（旧卡片）: <!--card count-->"
 
 #: ../libanki/anki/stats.py:361
 msgid "Mature cards: <!--correct answers-->"
-msgstr ""
+msgstr "完全忘记（旧卡片）: <!--correct answers-->"
 
-#: ../libanki/anki/media.py:199 ../libanki/anki/media.py:201
-#: ../libanki/anki/media.py:203
+#: ../libanki/anki/media.py:198 ../libanki/anki/media.py:200
+#: ../libanki/anki/media.py:202
 msgid "MediaMissing"
-msgstr ""
+msgstr "媒体缺失"
 
 #: ../libanki/anki/importing/__init__.py:118
 #, python-format
 msgid "Missing required/unique field '%(field)s'"
-msgstr ""
+msgstr "缺失要求的/唯一的字段 '%(field)s'"
 
 #: ../libanki/anki/importing/__init__.py:278
 msgid "Mnemosyne Deck (*.mem)"
-msgstr ""
+msgstr "Mnemosyne 记忆库 (*.mem)"
 
 #: ../libanki/anki/stats.py:292
 msgid "Model Tags"
 msgstr "模型标签"
 
-#: ../libanki/anki/media.py:193
+#: ../libanki/anki/media.py:192
 msgid "Modify fields..."
 msgstr "修改字段..."
 
@@ -580,7 +584,7 @@ msgstr "请先添加一些卡片。"
 
 #: ../libanki/anki/deck.py:2607
 msgid "Processing..."
-msgstr ""
+msgstr "处理中..."
 
 #: ../libanki/anki/deck.py:2440
 msgid "Rebuilding QA cache..."
@@ -588,7 +592,7 @@ msgstr "正在重建QA缓存..."
 
 #: ../libanki/anki/deck.py:2460
 msgid "Rebuilding counts..."
-msgstr ""
+msgstr "重建计数..."
 
 #: ../libanki/anki/deck.py:2429
 msgid "Rebuilding tag cache..."
@@ -596,11 +600,11 @@ msgstr "正在重建标签缓存..."
 
 #: ../libanki/anki/deck.py:2458
 msgid "Rebuilding types..."
-msgstr ""
+msgstr "重建类型..."
 
 #: ../libanki/anki/stats.py:383
 msgid "Recent Work"
-msgstr ""
+msgstr "最近的工作"
 
 #: ../libanki/anki/deck.py:3430
 msgid "Review cards from largest interval"
@@ -628,7 +632,7 @@ msgstr "右对齐"
 
 #: ../libanki/anki/media.py:165
 msgid "Scan fields..."
-msgstr ""
+msgstr "搜索字段..."
 
 #: ../libanki/anki/deck.py:3439
 msgid "Show failed cards at end"
@@ -676,11 +680,11 @@ msgstr "将学习与复习穿插进行"
 
 #: ../libanki/anki/importing/__init__.py:280
 msgid "Supermemo XML export (*.xml)"
-msgstr ""
+msgstr "输出Supermemo XML (*.xml)"
 
 #: ../libanki/anki/stats.py:358
 msgid "Suspended cards:"
-msgstr ""
+msgstr "挂起的卡片:"
 
 #: ../libanki/anki/exporting.py:182 ../libanki/anki/exporting.py:222
 msgid "Text files (*.txt)"
@@ -694,7 +698,7 @@ msgstr "用制表符或分号分割的文本文件 (*)"
 msgid ""
 "The current importer only supports a single active card template. Please "
 "disable all but one card template."
-msgstr ""
+msgstr "当前导入仅支持单个活跃卡片模板。请取去除此之外的所有模板。"
 
 #: ../libanki/anki/deck.py:2357
 msgid "The current model didn't exist"
@@ -707,34 +711,31 @@ msgstr "该文件不是UTF8编码格式。"
 #: ../libanki/anki/deck.py:744
 #, python-format
 msgid "The next review is in <b>%s</b>."
-msgstr "下一个复习在<b>%s</b>."
+msgstr "下次复习在<b>%s</b>后."
 
 #: ../libanki/anki/deck.py:779
 #, python-format
 msgid "There is %d delayed new card."
 msgid_plural "There are %d delayed new cards."
-msgstr[0] "还有%d个延迟的新卡片。"
+msgstr[0] "还有%d个挂起的新卡片。"
 
 #: ../libanki/anki/deck.py:793
 #, python-format
 msgid "There is %d inactive card."
 msgid_plural "There are %d inactive cards."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "有%d个不活跃卡片"
 
 #: ../libanki/anki/deck.py:800
 #, python-format
 msgid "There is %d leech."
 msgid_plural "There are %d leeches."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "有 %d 个难点."
 
 #: ../libanki/anki/deck.py:786
 #, python-format
 msgid "There is %d suspended card."
 msgid_plural "There are %d suspended cards."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "有%d个挂起卡片"
 
 #: ../libanki/anki/deck.py:737
 #, python-format
@@ -750,7 +751,7 @@ msgstr[0] "你的复习任务是 <b>%s 张</b> 已学习卡片。<br>"
 
 #: ../libanki/anki/stats.py:291
 msgid "Total Time"
-msgstr "总共用时"
+msgstr "总用时"
 
 #: ../libanki/anki/stats.py:332
 msgid "Total number of cards:"
@@ -758,7 +759,7 @@ msgstr "总卡片数"
 
 #: ../libanki/anki/stats.py:333
 msgid "Total number of facts:"
-msgstr ""
+msgstr "条目总数:"
 
 #: ../libanki/anki/deck.py:1013
 msgid "Unknown"
@@ -766,15 +767,15 @@ msgstr "未知的"
 
 #: ../libanki/anki/stats.py:340
 msgid "Unseen cards:"
-msgstr ""
+msgstr "未学卡片"
 
-#: ../libanki/anki/media.py:197
+#: ../libanki/anki/media.py:196
 msgid "Update tags..."
 msgstr "正在更新标签..."
 
 #: ../libanki/anki/deck.py:2435
 msgid "Updating ordinals..."
-msgstr ""
+msgstr "正在更新序数..."
 
 #: ../libanki/anki/deck.py:2432
 msgid "Updating priorities..."
@@ -782,15 +783,15 @@ msgstr "正在更新属性..."
 
 #: ../libanki/anki/deck.py:2971
 msgid "Upgrading Deck..."
-msgstr ""
+msgstr "更新记忆库..."
 
 #: ../libanki/anki/stats.py:338
 msgid "Young cards: <!--card count-->"
-msgstr ""
+msgstr "完全忘记（新卡片）: <!--card count-->"
 
 #: ../libanki/anki/stats.py:365
 msgid "Young cards: <!--correct answers-->"
-msgstr ""
+msgstr "完全忘记（新卡片）: <!--correct answers-->"
 
 #: ../libanki/anki/models.py:155
 msgid "[invalid question/answer format]"
@@ -798,24 +799,23 @@ msgstr "[问题/答案格式错误]"
 
 #: ../libanki/anki/sync.py:233 ../libanki/anki/sync.py:237
 msgid "all"
-msgstr ""
+msgstr "全部"
 
 #: ../libanki/anki/stats.py:414 ../libanki/anki/stats.py:416
 #: ../libanki/anki/stats.py:418 ../libanki/anki/stats.py:420
 #: ../libanki/anki/stats.py:422 ../libanki/anki/stats.py:424
 #: ../libanki/anki/stats.py:426 ../libanki/anki/stats.py:428
 msgid "cards/day"
-msgstr ""
+msgstr "卡片/天"
 
 #: ../libanki/anki/stats.py:380
 msgid "day"
 msgid_plural "days"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "天"
 
 #: ../libanki/anki/stats.py:344
 msgid "days"
-msgstr ""
+msgstr "天"
 
 #: ../libanki/anki/stats.py:274
 #, python-format
@@ -825,8 +825,7 @@ msgstr "%s后"
 #: ../libanki/anki/stats.py:379
 msgid "rep"
 msgid_plural "reps"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "重复"
 
 #: ../libanki/anki/deck.py:764
 msgid "unknown"
