@@ -9,14 +9,14 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2010-07-30 23:18+0900\n"
-"PO-Revision-Date: 2010-08-05 03:26+0000\n"
+"PO-Revision-Date: 2010-08-06 02:11+0000\n"
 "Last-Translator: notepad <Unknown>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Launchpad-Export-Date: 2010-08-05 03:37+0000\n"
+"X-Launchpad-Export-Date: 2010-08-06 03:48+0000\n"
 "X-Generator: Launchpad (build Unknown)\n"
 
 #: ../ankiqt/ankiqt/ui/status.py:250
@@ -100,7 +100,7 @@ msgstr " <b>复习和编辑时的设置:</b>"
 
 #: ../ankiqt/ankiqt/ui/main.py:484
 msgid " It has been suspended."
-msgstr " 已被挂起。"
+msgstr " 已列为不复习"
 
 #: ../ankiqt/ankiqt/ui/main.py:2536
 msgid " Please ensure it is set correctly and then restart Anki."
@@ -139,7 +139,7 @@ msgstr "%(partOf)d/%(totalSum)d"
 #: ../ankiqt/ankiqt/ui/main.py:2450
 #, python-format
 msgid "%(path)s (%(due)d of %(cards)d due) - %(title)s"
-msgstr "%(path)s (%(due)d/%(cards)d 到期) - %(title)s"
+msgstr "%(path)s (%(due)d/%(cards)d 到期需巩固) - %(title)s"
 
 #: ../ankiqt/ankiqt/ui/getshared.py:105
 #, python-format
@@ -214,7 +214,7 @@ msgstr "&添加标签..."
 
 #: ../ankiqt/ankiqt/forms/main.py:1518
 msgid "&Bury Fact"
-msgstr "隐藏条目(&B)"
+msgstr "本次不复习"
 
 #: ../ankiqt/ankiqt/forms/main.py:1463
 msgid "&Card Statistics"
@@ -398,11 +398,11 @@ msgstr "学习选项(&S)"
 
 #: ../ankiqt/ankiqt/forms/main.py:1476
 msgid "&Suspend Card"
-msgstr "挂起卡片(&S)"
+msgstr "列为不复习(&S)"
 
 #: ../ankiqt/ankiqt/forms/cardlist.py:351
 msgid "&Suspend Cards"
-msgstr "挂起卡片(&S)"
+msgstr "列为不复习(&S)"
 
 #: ../ankiqt/ankiqt/forms/main.py:1430
 msgid "&Tools"
@@ -414,7 +414,7 @@ msgstr "撤销(&U)"
 
 #: ../ankiqt/ankiqt/forms/cardlist.py:352
 msgid "&Unsuspend Cards"
-msgstr "解除卡片的挂起状态(&U)"
+msgstr "解除卡片不复习状态(&U)"
 
 #: ../ankiqt/ankiqt/ui/cardlist.py:506
 #, python-format
@@ -463,27 +463,27 @@ msgstr ""
 
 #: ../ankiqt/ankiqt/forms/deckproperties.py:366
 msgid "<b>1: Again (Mature)</b>"
-msgstr "<b><font color=blue>\"1.没记住\"</font>（旧卡片）复习间隔</b>"
+msgstr "<font color=blue>\"1.没记住\"</font>（旧卡片）的复习间隔"
 
 #: ../ankiqt/ankiqt/forms/deckproperties.py:368
 msgid "<b>1: Again (Young)</b>"
-msgstr "<b><font color=blue>\"1.没记住\"</font>（次新卡片）复习间隔</b>"
+msgstr "<font color=blue>\"1.没记住\"</font>（次新卡片）的复习间隔"
 
 #: ../ankiqt/ankiqt/forms/deckproperties.py:367
 msgid "<b>1: Failure Multiplier</b>"
-msgstr "<b>失败乘数</b>(缩短未记住条目的复习间隔)"
+msgstr "遗忘乘数(小于1可缩短未记住条目的复习间隔)"
 
 #: ../ankiqt/ankiqt/forms/deckproperties.py:365
 msgid "<b>2: Initial Hard Interval</b>"
-msgstr "<b><font color=blue>\"2.有困难\"</font>初始复习间隔</b>"
+msgstr "<font color=blue>\"2.有困难\"</font>卡片的初始复习间隔"
 
 #: ../ankiqt/ankiqt/forms/deckproperties.py:360
 msgid "<b>3: Initial Good Interval</b>"
-msgstr "<b><font color=blue>\"3.较顺利\"</font>初始复习间隔</b>"
+msgstr "<font color=blue>\"3.较顺利\"</font>卡片的初始复习间隔"
 
 #: ../ankiqt/ankiqt/forms/deckproperties.py:359
 msgid "<b>4: Initial Easy Interval</b>"
-msgstr "<b><font color=blue>\"4.容易\"</font>初始复习间隔</b>"
+msgstr "<font color=blue>\"4.容易\"</font>卡片的初始复习间隔"
 
 #: ../ankiqt/ankiqt/forms/modelproperties.py:323
 msgid "<b>Answer</b>"
@@ -527,7 +527,7 @@ msgstr "<b>选择字段</b>:"
 
 #: ../ankiqt/ankiqt/forms/deckproperties.py:378
 msgid "<b>Leech failure threshold</b>"
-msgstr "<b>记忆难点失败界限值</b>"
+msgstr "几次记不住后作为记忆难点？"
 
 #: ../ankiqt/ankiqt/forms/exporting.py:56
 msgid "<b>Limit to tags</b>:"
@@ -543,7 +543,7 @@ msgstr "<b>低优先级</b>"
 
 #: ../ankiqt/ankiqt/forms/deckproperties.py:374
 msgid "<b>Maximum failed cards</b>"
-msgstr "<b>没记住的卡片数上限</b>"
+msgstr "没记住的卡片数目上限"
 
 #: ../ankiqt/ankiqt/forms/modelproperties.py:301
 msgid "<b>Media URL</B>"
@@ -573,7 +573,7 @@ msgstr "<b>每日学习上限 :</b>"
 
 #: ../ankiqt/ankiqt/forms/deckproperties.py:375
 msgid "<b>New day starts at</b>"
-msgstr "<b>新的一天起始于（24小时制）</b>"
+msgstr "新的一天起始于（24小时制）"
 
 #: ../ankiqt/ankiqt/ui/main.py:1218
 msgid "<b>New<br>Today</b>"
@@ -606,7 +606,7 @@ msgstr "<b>学习上限（条目）：</b>"
 
 #: ../ankiqt/ankiqt/forms/deckproperties.py:376
 msgid "<b>Show failed cards early</b>"
-msgstr "<b>尽早显示忘记的卡片</b>"
+msgstr "尽早显示忘记的卡片"
 
 #: ../ankiqt/ankiqt/forms/modelproperties.py:300
 msgid "<b>Spacing multipler</b>"
@@ -614,7 +614,7 @@ msgstr "<b>间隔乘数</b>"
 
 #: ../ankiqt/ankiqt/forms/deckproperties.py:377
 msgid "<b>Suspend leeches</b>"
-msgstr "<b>挂起记忆难点</b>"
+msgstr "不复习记忆难点"
 
 #: ../ankiqt/ankiqt/forms/importing.py:101
 msgid "<b>Tags to append</b>:"
@@ -1156,7 +1156,7 @@ msgstr "建立索引..."
 
 #: ../ankiqt/ankiqt/ui/main.py:1818
 msgid "Bury"
-msgstr "隐藏"
+msgstr "本次不复习"
 
 #: ../ankiqt/ankiqt/ui/importing.py:124
 msgid ""
@@ -1226,7 +1226,7 @@ msgstr "卡片在等待"
 
 #: ../ankiqt/ankiqt/forms/activetags.py:42
 msgid "Cards with any of the selected tags below will not be shown."
-msgstr "带有如下任何一个标签的卡片将不会显示。"
+msgstr "选中的标签所属的卡片复习时将不会显示。"
 
 #: ../ankiqt/ankiqt/ui/main.py:1575
 msgid "Cards/day:"
@@ -1674,7 +1674,7 @@ msgstr "下载"
 #: ../ankiqt/ankiqt/ui/cardlist.py:452 ../ankiqt/ankiqt/ui/cardlist.py:497
 #: ../ankiqt/ankiqt/ui/graphs.py:150
 msgid "Due"
-msgstr "是否到期"
+msgstr "到期需巩固"
 
 #: ../ankiqt/ankiqt/forms/main.py:1435
 msgid "E&xit"
@@ -2207,7 +2207,7 @@ msgstr "下一字段必须为空"
 
 #: ../ankiqt/ankiqt/ui/main.py:1942 ../ankiqt/ankiqt/ui/main.py:1980
 msgid "No cards matched the provided tags."
-msgstr "没有卡片有此标记"
+msgstr "没找到有此标签的卡片"
 
 #: ../ankiqt/ankiqt/ui/facteditor.py:1100
 msgid "No cards to preview."
@@ -2714,7 +2714,7 @@ msgstr "稍后"
 
 #: ../ankiqt/ankiqt/forms/modelproperties.py:313
 msgid "Sort as numbers"
-msgstr "当数字排序"
+msgstr "作为数字排序"
 
 #: ../ankiqt/ankiqt/forms/cardlist.py:315
 msgid "Sort:"
@@ -2746,7 +2746,7 @@ msgstr "状态"
 
 #: ../ankiqt/ankiqt/forms/main.py:1477
 msgid "Stop reviewing this card until it's unsuspended in the browser"
-msgstr "停止复习此卡片直到被挂起到浏览列表"
+msgstr "停止复习此卡片，直到浏览列表显示不复习状态已解除"
 
 #: ../ankiqt/ankiqt/ui/main.py:1317
 #, python-format
@@ -2756,15 +2756,15 @@ msgstr[0] "今天在 <b>%(time)s</b> 里学习了 <b>%(reps)d 张卡片</b>."
 
 #: ../ankiqt/ankiqt/ui/cardlist.py:877 ../ankiqt/ankiqt/ui/main.py:1799
 msgid "Suspend"
-msgstr "挂起"
+msgstr "列为不复习"
 
 #: ../ankiqt/ankiqt/forms/main.py:1519
 msgid "Suspend the current fact until the deck is closed and opened again"
-msgstr "挂起当前条目直到此记忆库关闭后再次打开"
+msgstr "当前条目列为不复习直到此记忆库关闭后再次打开"
 
 #: ../ankiqt/ankiqt/ui/cardlist.py:450
 msgid "Suspended"
-msgstr "挂起"
+msgstr "不需复习"
 
 #: ../ankiqt/ankiqt/ui/main.py:2301
 msgid "Sync Failed. Please check your internet connection."
@@ -2830,7 +2830,7 @@ msgstr "标签"
 
 #: ../ankiqt/ankiqt/ui/main.py:1932
 msgid "Tags to cram:"
-msgstr "强记练习标签"
+msgstr "输入一个已有的强记模式练习标签"
 
 #: ../ankiqt/ankiqt/ui/cardlist.py:1386
 msgid "Targets must be unique."
@@ -3059,7 +3059,7 @@ msgstr "标记切换"
 
 #: ../ankiqt/ankiqt/forms/cardlist.py:359
 msgid "Toggle Suspend"
-msgstr "挂起切换"
+msgstr "不复习状态切换"
 
 #: ../ankiqt/ankiqt/ui/cardlist.py:369 ../ankiqt/ankiqt/ui/main.py:1725
 msgid "Toggle Toolbar"
@@ -3129,7 +3129,7 @@ msgstr "未知的错误：%s"
 
 #: ../ankiqt/ankiqt/ui/cardlist.py:886
 msgid "Unsuspend"
-msgstr "取消挂起"
+msgstr "解除不复习状态"
 
 #: ../ankiqt/ankiqt/ui/main.py:2541
 msgid ""
