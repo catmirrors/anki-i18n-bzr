@@ -8,14 +8,14 @@ msgstr ""
 "Project-Id-Version: anki\n"
 "Report-Msgid-Bugs-To: FULL NAME <EMAIL@ADDRESS>\n"
 "POT-Creation-Date: 2010-08-20 18:29+0900\n"
-"PO-Revision-Date: 2010-08-03 05:28+0000\n"
-"Last-Translator: Damien Elmes <Unknown>\n"
+"PO-Revision-Date: 2010-09-03 20:02+0000\n"
+"Last-Translator: TheBigT <Unknown>\n"
 "Language-Team: Hungarian <hu@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Launchpad-Export-Date: 2010-08-21 04:02+0000\n"
+"X-Launchpad-Export-Date: 2010-09-04 04:50+0000\n"
 "X-Generator: Launchpad (build Unknown)\n"
 
 #: ../ankiqt/ankiqt/ui/status.py:250
@@ -463,6 +463,9 @@ msgid ""
 "the local and remote side. What do\n"
 "you want to do?"
 msgstr ""
+"<b>%s</b> a helyi számítógépen \n"
+"és a szerveren is megváltozott. \n"
+"Mit szeretnél tenni?"
 
 #: ../ankiqt/ankiqt/ui/main.py:479
 #, python-format
@@ -612,7 +615,7 @@ msgstr "<b>Munkamenet korlátozása (percben):</b>"
 
 #: ../ankiqt/ankiqt/forms/main.py:1405
 msgid "<b>Session limit (questions):</b>"
-msgstr ""
+msgstr "<b>Munkamenet korlátozása (kérdések számában):</b>"
 
 #: ../ankiqt/ankiqt/forms/deckproperties.py:376
 msgid "<b>Show failed cards early</b>"
@@ -1003,7 +1006,7 @@ msgstr "Újra"
 
 #: ../ankiqt/ankiqt/ui/deckproperties.py:240
 msgid "Again (Young) must be <= Again (Mature)."
-msgstr ""
+msgstr "Az Ismét (Fiatal) legyen <= Ismét (Veterán)"
 
 #: ../ankiqt/ankiqt/ui/cardlist.py:1096
 msgid "All Fields"
@@ -1342,7 +1345,7 @@ msgstr "Betöltendő hely generálása (F9)"
 
 #: ../ankiqt/ankiqt/forms/preferences.py:383
 msgid "Colour next times"
-msgstr ""
+msgstr "A következő ismétlés időpontjának beszínezése"
 
 #: ../ankiqt/ankiqt/ui/modelproperties.py:304
 #, python-format
@@ -1498,7 +1501,7 @@ msgstr "Ctrl+Shift+S"
 
 #: ../ankiqt/ankiqt/forms/main.py:1448
 msgid "Ctrl+Shift+Y"
-msgstr ""
+msgstr "Ctrl+Shift+Y"
 
 #: ../ankiqt/ankiqt/forms/cardlist.py:352
 msgid "Ctrl+T"
@@ -1902,7 +1905,7 @@ msgstr "Először megválaszolva"
 
 #: ../ankiqt/ankiqt/ui/cardlist.py:499
 msgid "First Review"
-msgstr ""
+msgstr "Először Látva"
 
 #: ../ankiqt/ankiqt/forms/cardlist.py:348
 msgid "Font..."
@@ -2085,11 +2088,11 @@ msgstr "Tartson meg"
 
 #: ../ankiqt/ankiqt/ui/main.py:2204 ../ankiqt/ankiqt/ui/main.py:2209
 msgid "Keep Local"
-msgstr ""
+msgstr "A helyi változatot tartsd meg"
 
 #: ../ankiqt/ankiqt/ui/main.py:2205 ../ankiqt/ankiqt/ui/main.py:2211
 msgid "Keep Remote"
-msgstr ""
+msgstr "A szerveren található verziót tartsd meg"
 
 #: ../ankiqt/ankiqt/ui/cardlist.py:265 ../ankiqt/ankiqt/ui/cardlist.py:498
 msgid "Lapses"
@@ -2816,19 +2819,19 @@ msgstr "Szinkronizálás kész."
 
 #: ../ankiqt/ankiqt/forms/preferences.py:351
 msgid "Sync on deck close"
-msgstr ""
+msgstr "Szikronizálás a pakli bezárásakor"
 
 #: ../ankiqt/ankiqt/forms/preferences.py:352
 msgid "Sync on deck open"
-msgstr ""
+msgstr "Szinkronizálás a pakli megnyitásakor"
 
 #: ../ankiqt/ankiqt/forms/preferences.py:354
 msgid "Sync on program close"
-msgstr ""
+msgstr "Szinkronizálás a program bezárásakor"
 
 #: ../ankiqt/ankiqt/forms/preferences.py:353
 msgid "Sync on program open"
-msgstr ""
+msgstr "Szinkronizálás a program indításakor"
 
 #: ../ankiqt/ankiqt/forms/deckproperties.py:355
 msgid "Synchronisation"
@@ -2840,12 +2843,12 @@ msgstr "Csomag szinkronizálása"
 
 #: ../ankiqt/ankiqt/forms/main.py:1447
 msgid "Synchronize with Anki Online"
-msgstr ""
+msgstr "Szikronizálj az Anki Online-nal"
 
 #: ../ankiqt/ankiqt/ui/sync.py:173
 #, python-format
 msgid "Syncing <b>%s</b>..."
-msgstr ""
+msgstr "A <b>%s</b> szinkronizálása folyamatban..."
 
 #: ../ankiqt/ankiqt/ui/main.py:2308 ../ankiqt/ankiqt/ui/main.py:2310
 msgid "Syncing Media..."
@@ -3204,7 +3207,7 @@ msgstr ""
 
 #: ../ankiqt/ankiqt/ui/main.py:2222 ../ankiqt/ankiqt/ui/main.py:2226
 msgid "Upload"
-msgstr ""
+msgstr "Töltsd fel"
 
 #: ../ankiqt/ankiqt/ui/main.py:2342
 #, python-format
@@ -3293,6 +3296,11 @@ msgid ""
 "the online version if one exists.\n"
 "Are you sure?"
 msgstr ""
+"Most fel fogod tölteni a <b>%s</b>-t \n"
+"az Anki Online-ra. Ezzel felül fogod írni\n"
+"a szerveren található példányt, ha esetleg\n"
+"van ilyen.\n"
+"Biztos vagy benne?"
 
 #: ../ankiqt/ankiqt/ui/main.py:1842 ../ankiqt/ankiqt/ui/main.py:1895
 #: ../ankiqt/ankiqt/ui/main.py:2847
