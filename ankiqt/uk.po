@@ -8,15 +8,15 @@ msgstr ""
 "Project-Id-Version: anki\n"
 "Report-Msgid-Bugs-To: FULL NAME <EMAIL@ADDRESS>\n"
 "POT-Creation-Date: 2010-08-20 18:29+0900\n"
-"PO-Revision-Date: 2010-10-29 08:56+0000\n"
-"Last-Translator: Damien Elmes <Unknown>\n"
+"PO-Revision-Date: 2010-10-30 21:19+0000\n"
+"Last-Translator: Vitalii Kuchmii <Unknown>\n"
 "Language-Team: Ukrainian <uk@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
 "n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
-"X-Launchpad-Export-Date: 2010-10-30 05:58+0000\n"
+"X-Launchpad-Export-Date: 2010-10-31 05:09+0000\n"
 "X-Generator: Launchpad (build Unknown)\n"
 
 #: ../ankiqt/ankiqt/ui/status.py:250
@@ -29,6 +29,13 @@ msgid ""
 "You should aim to answer each question within<br>\n"
 "10 seconds. Click the timer to learn more."
 msgstr ""
+"\n"
+"<h1>Час</h1>\n"
+"Anki відслідковує, як довго Ви дивитесь на картку.<br>\n"
+"Цей час використовується для обчислювання РЧП, але не<br>\n"
+"для складання розкладу.<br><br>\n"
+"Вам слід намагатись відповідати на кожне запитання протягом<br>\n"
+"10 секунд. Клацніть по таймеру, щоб дізнатись більше."
 
 #: ../ankiqt/ankiqt/ui/main.py:213
 msgid ""
@@ -63,7 +70,7 @@ msgstr " (Alt+%d)"
 #: ../ankiqt/ankiqt/ui/main.py:1257
 #, python-format
 msgid " (Command+Option+%d)"
-msgstr ""
+msgstr " (Command+Option+%d)"
 
 #: ../ankiqt/ankiqt/ui/main.py:2304
 msgid " (and proxy settings)"
@@ -72,7 +79,7 @@ msgstr " і налаштування просі"
 #: ../ankiqt/ankiqt/ui/sync.py:254
 #, python-format
 msgid " * %s fetching payload..."
-msgstr ""
+msgstr " * %s отримати корисне навантаження..."
 
 #: ../ankiqt/ankiqt/ui/sync.py:251
 #, python-format
@@ -109,19 +116,22 @@ msgstr " застосовано %d змінених карт."
 #, python-format
 msgid "%(a)d file exported to %(b)s.originals folder."
 msgid_plural "%(a)d files exported to %(b)s.originals folder."
-msgstr[0] "%(a)d файл експортовано до %(b)s.оригінальної теки."
+msgstr[0] "%(a)d файл відвантажено до %(b)s.оригінальної теки."
+msgstr[1] "%(a)d файли відвантажено до %(b)s.оригінальної теки."
 
 #: ../ankiqt/ankiqt/ui/cardlist.py:1128
 #, python-format
 msgid "%(a)d of %(b)d fact updated"
 msgid_plural "%(a)d of %(b)d facts updated"
-msgstr[0] "%(a)d з %(b)d фактів оновлено"
+msgstr[0] "%(a)d з %(b)d факту оновлено"
+msgstr[1] "%(a)d з %(b)d фактів оновлено"
 
 #: ../ankiqt/ankiqt/ui/deckproperties.py:108
 #, python-format
 msgid "%(name)s [%(facts)d fact]"
 msgid_plural "%(name)s [%(facts)d facts]"
-msgstr[0] "%(name)s [%(facts)d факт]"
+msgstr[0] "%(name)s [%(facts)d fact]"
+msgstr[1] "%(name)s [%(facts)d facts]"
 
 #: ../ankiqt/ankiqt/ui/status.py:231 ../ankiqt/ankiqt/ui/status.py:233
 #: ../ankiqt/ankiqt/ui/status.py:238 ../ankiqt/ankiqt/ui/status.py:242
@@ -133,7 +143,7 @@ msgstr "%(partOf)d з %(totalSum)d"
 #: ../ankiqt/ankiqt/ui/main.py:2451
 #, python-format
 msgid "%(path)s (%(due)d of %(cards)d due) - %(title)s"
-msgstr ""
+msgstr "%(path)s (%(due)d of %(cards)d due) - %(title)s"
 
 #: ../ankiqt/ankiqt/ui/getshared.py:105
 #, python-format
@@ -152,14 +162,14 @@ msgstr "%d експортовано."
 #, python-format
 msgid "%d missing file found.<br>"
 msgid_plural "%d missing files found.<br>"
-msgstr[0] "%d знайдений помилковий файл.<br>"
+msgstr[0] "%d помилковий файл знайдено.<br>"
 msgstr[1] "%d знайдено помилкових файлів.<br>"
 
 #: ../ankiqt/ankiqt/ui/main.py:2876
 #, python-format
 msgid "%d missing reference."
 msgid_plural "%d missing references."
-msgstr[0] "%d помилкове посилання."
+msgstr[0] "%d помилкові посилання."
 
 #: ../ankiqt/ankiqt/ui/cardlist.py:600
 #, python-format
@@ -902,98 +912,100 @@ msgstr ""
 
 #: ../ankiqt/ankiqt/ui/cardlist.py:835
 msgid "Add Tags"
-msgstr ""
+msgstr "Створити теґ"
 
 #: ../ankiqt/ankiqt/ui/facteditor.py:260
 msgid "Add a picture (F3)"
-msgstr ""
+msgstr "Приєднати зображення (F3)"
 
 #: ../ankiqt/ankiqt/ui/facteditor.py:877
 msgid "Add an image"
-msgstr ""
+msgstr "Приєднати малюнок"
 
 #: ../ankiqt/ankiqt/ui/facteditor.py:916
 msgid "Add audio"
-msgstr ""
+msgstr "Приєднати звук"
 
 #: ../ankiqt/ankiqt/ui/facteditor.py:270
 msgid "Add audio/video (F4)"
-msgstr ""
+msgstr "Приєднати аудіо/відео"
 
 #: ../ankiqt/ankiqt/forms/preferences.py:379
 msgid "Add hidden char to text (fixes Thai on OSX)"
-msgstr ""
+msgstr "Додати приховані символи у текст (виправляє тайський на OSX)"
 
 #: ../ankiqt/ankiqt/ui/modelchooser.py:179
 #, python-format
 msgid "Add: %s"
-msgstr ""
+msgstr "Додати: %s"
 
 #: ../ankiqt/ankiqt/ui/graphs.py:153
 msgid "Added"
-msgstr ""
+msgstr "Додано"
 
 #: ../ankiqt/ankiqt/ui/addcards.py:128
 #, python-format
 msgid "Added %(num)d card(s) for <a href=\"%(id)d\">%(str)s</a>."
-msgstr ""
+msgstr "Додано %(num)d карток(s) для <a href=\"%(id)d\">%(str)s</a>."
 
 #: ../ankiqt/ankiqt/forms/deckproperties.py:379
 #: ../ankiqt/ankiqt/forms/preferences.py:386
 msgid "Advanced"
-msgstr ""
+msgstr "Розширені"
 
 #: ../ankiqt/ankiqt/forms/main.py:1419
 msgid "Again"
-msgstr ""
+msgstr "Знову"
 
 #: ../ankiqt/ankiqt/ui/deckproperties.py:240
 msgid "Again (Young) must be <= Again (Mature)."
-msgstr ""
+msgstr "Знову (Нові) мають стати <= Знову (Середні)."
 
 #: ../ankiqt/ankiqt/ui/cardlist.py:1096
 msgid "All Fields"
-msgstr ""
+msgstr "Всі поля"
 
 #: ../ankiqt/ankiqt/ui/status.py:236
 msgid "All Reviews"
-msgstr ""
+msgstr "Все відгуки"
 
 #: ../ankiqt/ankiqt/forms/modelproperties.py:327
 msgid "Allow the answer to be blank"
-msgstr ""
+msgstr "Дозволити щоб відповідь була порожньою"
 
 #: ../ankiqt/ankiqt/ui/main.py:1928
 msgid "Already cramming. Please close this deck first."
-msgstr ""
+msgstr "Зубріння. Перше закрийте цю колоду"
 
 #: ../ankiqt/ankiqt/ui/main.py:1261
 #, python-format
 msgid "Alt+%d"
-msgstr ""
+msgstr "Alt+%d"
 
 #: ../ankiqt/ankiqt/ui/main.py:2918
 msgid "Alt+m"
-msgstr ""
+msgstr "Alt+m"
 
 #: ../ankiqt/ankiqt/forms/preferences.py:376
 msgid "Alternative theme"
-msgstr ""
+msgstr "Альтернативні теми"
 
 #: ../ankiqt/ankiqt/forms/preferences.py:380
 msgid "Always open last deck on startup"
-msgstr ""
+msgstr "Завжди відкривати останню колоду при запуску"
 
 #: ../ankiqt/ankiqt/ui/facteditor.py:974
 #, python-format
 msgid "An error occured while opening %s"
-msgstr ""
+msgstr "Сталася помилка при відкритті %s"
 
 #: ../ankiqt/ankiqt/ui/main.py:223
 msgid ""
 "An error occurred in a plugin. Please contact the plugin author.<br>\n"
 "Please do not file a bug report with Anki.<br>"
 msgstr ""
+"Відбулася помилка в плагіні. Будь ласка напишіть автору плагіна.<br>\n"
+"Будь ласка не звітуйте про помилку Anki.<br>"
 
 #: ../ankiqt/ankiqt/ui/main.py:743
 msgid ""
@@ -1001,18 +1013,23 @@ msgid ""
 "Would you like to try check the deck for errors?\n"
 "This may take some time."
 msgstr ""
+"Сталася помилка при спробі побудови черги.\n"
+"Чи бажаєте ви перевірити колоду на помилки?\n"
+"Це може зайняти деякий час."
 
 #: ../ankiqt/ankiqt/ui/deckproperties.py:188 ../ankiqt/ankiqt/ui/main.py:2851
 #: ../ankiqt/ankiqt/forms/main.py:1397 ../ankiqt/ankiqt/forms/sort.py:45
 #: ../ankiqt/ankiqt/forms/syncdeck.py:43
 msgid "Anki"
-msgstr ""
+msgstr "Anki"
 
 #: ../ankiqt/ankiqt/ui/about.py:14
 msgid ""
 "Anki is a friendly, intelligent spaced learning system. It's free and open "
 "source."
 msgstr ""
+"Anki є дружелюбною, розумною системою навчання. Вона вільна та має відкритий "
+"код."
 
 #: ../ankiqt/ankiqt/ui/main.py:1382
 #, python-format
@@ -1020,22 +1037,24 @@ msgid ""
 "Anki was unable to save your configuration file:\n"
 "%s"
 msgstr ""
+"Anki не може зберегти ваш конфігураційний файл:\n"
+"%s"
 
 #: ../ankiqt/ankiqt/ui/cardlist.py:60 ../ankiqt/ankiqt/ui/cardlist.py:490
 msgid "Answer"
-msgstr ""
+msgstr "Відповідь"
 
 #: ../ankiqt/ankiqt/forms/displayproperties.py:369
 msgid "Answer alignment"
-msgstr ""
+msgstr "Вирівнювання відповіді"
 
 #: ../ankiqt/ankiqt/forms/displayproperties.py:364
 msgid "Answer colour"
-msgstr ""
+msgstr "колір відповіді"
 
 #: ../ankiqt/ankiqt/forms/displayproperties.py:365
 msgid "Answer font"
-msgstr ""
+msgstr "шрифт відповіді"
 
 #: ../ankiqt/ankiqt/forms/displayproperties.py:363
 msgid "Answer size"
@@ -3210,4 +3229,4 @@ msgstr ""
 
 #: ../ankiqt/ankiqt/forms/cardlist.py:319
 msgid "toolBar"
-msgstr ""
+msgstr "Панель інструментів"
