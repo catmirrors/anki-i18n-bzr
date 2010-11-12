@@ -5,10 +5,10 @@
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: anki\n"
+"Project-Id-Version: 1.0.1\n"
 "Report-Msgid-Bugs-To: FULL NAME <EMAIL@ADDRESS>\n"
 "POT-Creation-Date: 2010-08-20 18:29+0900\n"
-"PO-Revision-Date: 2010-11-10 21:35+0000\n"
+"PO-Revision-Date: 2010-11-11 21:31+0000\n"
 "Last-Translator: Vitalii Kuchmii <Unknown>\n"
 "Language-Team: Ukrainian <uk@li.org>\n"
 "MIME-Version: 1.0\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
 "n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
-"X-Launchpad-Export-Date: 2010-11-11 04:50+0000\n"
+"X-Launchpad-Export-Date: 2010-11-12 04:53+0000\n"
 "X-Generator: Launchpad (build Unknown)\n"
 
 #: ../ankiqt/ankiqt/ui/status.py:250
@@ -79,7 +79,7 @@ msgstr " і налаштування просі"
 #: ../ankiqt/ankiqt/ui/sync.py:254
 #, python-format
 msgid " * %s fetching payload..."
-msgstr " * %s отримати корисне навантаження..."
+msgstr " * %s - завантажуємо данні..."
 
 #: ../ankiqt/ankiqt/ui/sync.py:251
 #, python-format
@@ -93,7 +93,7 @@ msgstr " * %s більше не існує."
 
 #: ../ankiqt/ankiqt/forms/displayproperties.py:376
 msgid " <b>When editing (overrides above):</b>"
-msgstr " <b>Коли редагуєте (перевизначте):</b>"
+msgstr " <b>При редагуванні (перевизначає):</b>"
 
 #: ../ankiqt/ankiqt/forms/displayproperties.py:372
 msgid " <b>When reviewing and editing:</b>"
@@ -101,7 +101,7 @@ msgstr " <b>При перегляді та редагуванні:</b>"
 
 #: ../ankiqt/ankiqt/ui/main.py:485
 msgid " It has been suspended."
-msgstr " процес було призупинено"
+msgstr " було відкладено"
 
 #: ../ankiqt/ankiqt/ui/main.py:2537
 msgid " Please ensure it is set correctly and then restart Anki."
@@ -132,8 +132,8 @@ msgstr[2] "%(a)d з %(b)d фактів оновлено"
 #, python-format
 msgid "%(name)s [%(facts)d fact]"
 msgid_plural "%(name)s [%(facts)d facts]"
-msgstr[0] "%(name)s [%(facts)d fact]"
-msgstr[1] "%(name)s [%(facts)d facts]"
+msgstr[0] "%(name)s [%(facts)d факт]"
+msgstr[1] "%(name)s [%(facts)d фактів]"
 
 #: ../ankiqt/ankiqt/ui/status.py:231 ../ankiqt/ankiqt/ui/status.py:233
 #: ../ankiqt/ankiqt/ui/status.py:238 ../ankiqt/ankiqt/ui/status.py:242
@@ -145,7 +145,8 @@ msgstr "%(partOf)d з %(totalSum)d"
 #: ../ankiqt/ankiqt/ui/main.py:2451
 #, python-format
 msgid "%(path)s (%(due)d of %(cards)d due) - %(title)s"
-msgstr "%(path)s (%(due)d of %(cards)d due) - %(title)s"
+msgstr ""
+"Колода %(path)s (%(due)d карток з %(cards)d чекають повторення) - %(title)s"
 
 #: ../ankiqt/ankiqt/ui/getshared.py:105
 #, python-format
@@ -164,9 +165,9 @@ msgstr "%d експортовано."
 #, python-format
 msgid "%d missing file found.<br>"
 msgid_plural "%d missing files found.<br>"
-msgstr[0] "%d помилковий файл знайдено.<br>"
-msgstr[1] "%d знайдено помилкових файлів.<br>"
-msgstr[2] "%d знайдено помилкових файлів.<br>"
+msgstr[0] "Знайдено %d помилковий файл.<br>"
+msgstr[1] "Знайдено %d помилкових файлів.<br>"
+msgstr[2] "Знайдено %d помилкових файлів.<br>"
 
 #: ../ankiqt/ankiqt/ui/main.py:2876
 #, python-format
@@ -193,9 +194,9 @@ msgstr "%d успішно отримано."
 #, python-format
 msgid "%d unused file removed."
 msgid_plural "%d unused files removed."
-msgstr[0] "%d невикористовуваний файл видалено."
-msgstr[1] "%d невикористовуваних файлів видалено."
-msgstr[2] "%d невикористовуваних файлів видалено."
+msgstr[0] "Видалено %d невикористовуваний файл."
+msgstr[1] "Видалено %d невикористовуваних файлів."
+msgstr[2] "Видалено %d невикористовуваних файлів."
 
 #: ../ankiqt/ankiqt/ui/cardlist.py:229 ../ankiqt/ankiqt/ui/main.py:1229
 #, python-format
@@ -204,7 +205,7 @@ msgstr "%s тому"
 
 #: ../ankiqt/ankiqt/forms/main.py:1462
 msgid "&About..."
-msgstr "&Про..."
+msgstr "&Про Anki"
 
 #: ../ankiqt/ankiqt/forms/cardlist.py:316
 msgid "&Actions"
@@ -218,7 +219,7 @@ msgstr "&Додати"
 
 #: ../ankiqt/ankiqt/forms/main.py:1449
 msgid "&Add Items..."
-msgstr "&Додати елементи..."
+msgstr "&Створити нову картку"
 
 #: ../ankiqt/ankiqt/forms/deckproperties.py:351
 msgid "&Add Source"
@@ -226,7 +227,7 @@ msgstr "&Додати джерело"
 
 #: ../ankiqt/ankiqt/forms/cardlist.py:322
 msgid "&Add Tags..."
-msgstr "&Додати теги..."
+msgstr "&Створити теги"
 
 #: ../ankiqt/ankiqt/forms/main.py:1518
 msgid "&Bury Fact"
@@ -322,7 +323,7 @@ msgstr "&Перейти"
 
 #: ../ankiqt/ankiqt/forms/main.py:1469
 msgid "&Graphs..."
-msgstr "&Графік..."
+msgstr "&Графіки..."
 
 #: ../ankiqt/ankiqt/forms/cardlist.py:318 ../ankiqt/ankiqt/forms/main.py:1426
 msgid "&Help"
@@ -346,7 +347,7 @@ msgstr "&Остання Картка"
 
 #: ../ankiqt/ankiqt/forms/main.py:1409
 msgid "&Learn More"
-msgstr "&Детальніше"
+msgstr "&Вчити більше"
 
 #: ../ankiqt/ankiqt/forms/main.py:1474
 msgid "&Mark Fact"
@@ -354,7 +355,7 @@ msgstr "&Позначити факт"
 
 #: ../ankiqt/ankiqt/forms/main.py:1437
 msgid "&New"
-msgstr "&Нове"
+msgstr "&Створити"
 
 #: ../ankiqt/ankiqt/forms/cardlist.py:334
 msgid "&Next Card"
@@ -374,7 +375,7 @@ msgstr "&Оптимізувати базу"
 
 #: ../ankiqt/ankiqt/forms/main.py:1453
 msgid "&Preferences"
-msgstr "&Установки"
+msgstr "&Налаштування"
 
 #: ../ankiqt/ankiqt/forms/cardlist.py:336
 msgid "&Previous Card"
@@ -386,7 +387,7 @@ msgstr "&Записати рівень шуму..."
 
 #: ../ankiqt/ankiqt/forms/cardlist.py:328 ../ankiqt/ankiqt/forms/main.py:1500
 msgid "&Redo"
-msgstr "&Переробити"
+msgstr "&Повторити дію"
 
 #: ../ankiqt/ankiqt/forms/main.py:1460
 msgid "&Report Bug..."
@@ -402,7 +403,7 @@ msgstr "&Зберегти"
 
 #: ../ankiqt/ankiqt/forms/main.py:1432
 msgid "&Settings"
-msgstr "&Налаштування"
+msgstr "&Установки"
 
 #: ../ankiqt/ankiqt/forms/cardlist.py:353
 msgid "&Sort"
@@ -439,7 +440,7 @@ msgstr "'%s'"
 
 #: ../ankiqt/ankiqt/ui/cardlist.py:227 ../ankiqt/ankiqt/ui/cardlist.py:302
 msgid "(new card)"
-msgstr "(нова карта)"
+msgstr "(нова картка)"
 
 #: ../ankiqt/ankiqt/ui/modelproperties.py:253
 msgid "; disabled"
@@ -447,7 +448,7 @@ msgstr "; відключено"
 
 #: ../ankiqt/ankiqt/forms/preferences.py:371
 msgid "<a href=\"backups\">Open backup folder</a>"
-msgstr "<a href=\"резервування\">Відкрити теку резервних копій</a>"
+msgstr "<a href=\"backups\">Відкрити теку резервних копій</a>"
 
 #: ../ankiqt/ankiqt/forms/deckproperties.py:337
 msgid ""
@@ -460,7 +461,7 @@ msgstr ""
 
 #: ../ankiqt/ankiqt/ui/about.py:17
 msgid "<a href='http://ichi2.net/anki/'>Visit website</a>"
-msgstr "<a href='http://ichi2.net/anki/'>Відвідати сайт</a>"
+msgstr "<a href='http://ichi2.net/anki/'>Відвідати сайт Anki</a>"
 
 #: ../ankiqt/ankiqt/ui/main.py:2200
 #, python-format
@@ -481,7 +482,7 @@ msgstr ""
 
 #: ../ankiqt/ankiqt/forms/deckproperties.py:366
 msgid "<b>1: Again (Mature)</b>"
-msgstr "<b>1: Знову (не скоро)</b>"
+msgstr "<b>1: Знову (Готові)</b>"
 
 #: ../ankiqt/ankiqt/forms/deckproperties.py:368
 msgid "<b>1: Again (Young)</b>"
@@ -489,7 +490,7 @@ msgstr "<b>1: Знову (Незабаром)</b>"
 
 #: ../ankiqt/ankiqt/forms/deckproperties.py:367
 msgid "<b>1: Failure Multiplier</b>"
-msgstr "<b>1: Помилковий множник</b>"
+msgstr "<b>1: Коефіцієнт помилок</b>"
 
 #: ../ankiqt/ankiqt/forms/deckproperties.py:365
 msgid "<b>2: Initial Hard Interval</b>"
@@ -497,7 +498,7 @@ msgstr "Визначити інтервал для \"Тяжко\""
 
 #: ../ankiqt/ankiqt/forms/deckproperties.py:360
 msgid "<b>3: Initial Good Interval</b>"
-msgstr "Визначити інтервал для \"Не легко\""
+msgstr "Визначити інтервал для \"Посередньо\""
 
 #: ../ankiqt/ankiqt/forms/deckproperties.py:359
 msgid "<b>4: Initial Easy Interval</b>"
@@ -521,7 +522,7 @@ msgstr "<b>Очікується<br>сьогодні</b>"
 
 #: ../ankiqt/ankiqt/forms/exporting.py:55
 msgid "<b>Export format</b>:"
-msgstr "<b>Експортувати формат</b>:"
+msgstr "<b>Формат експорту </b>:"
 
 #: ../ankiqt/ankiqt/forms/findreplace.py:61
 msgid "<b>Find</b>:"
@@ -569,7 +570,7 @@ msgstr "<b>Медіа URL</B>"
 
 #: ../ankiqt/ankiqt/forms/modelproperties.py:299
 msgid "<b>Minimum spacing</b>"
-msgstr "<b>Мінімальна відстань</b>"
+msgstr "<b>Мінімальний інтервал</b>"
 
 #: ../ankiqt/ankiqt/ui/modelchooser.py:26
 msgid "<b>Model</b>:"
@@ -612,7 +613,7 @@ msgstr "<b>Питання</b>"
 
 #: ../ankiqt/ankiqt/forms/findreplace.py:62
 msgid "<b>Replace With</b>:"
-msgstr "<b>Замінити</b>:"
+msgstr "<b>Замінити на</b>:"
 
 #: ../ankiqt/ankiqt/forms/main.py:1401
 msgid "<b>Session limit (minutes):</b>"
@@ -653,6 +654,13 @@ msgid ""
 "<b>Modified</b>: %(mod)s ago<br>\n"
 "<br>%(description)s"
 msgstr ""
+"<b>Назва</b>: %(title)s<br>\n"
+"<b>Коментар</b>: %(tags)s<br>\n"
+"<b>Розмір</b>: %(size)0.2f Кб<br>\n"
+"<b>Відвантажив</b>: %(author)s<br>\n"
+"<b>Скачиваний</b>: %(count)s<br>\n"
+"<b>Змінений</b>: %(mod)s тому<br>\n"
+"<br>%(description)s"
 
 #: ../ankiqt/ankiqt/ui/getshared.py:32
 #, python-format
@@ -684,18 +692,18 @@ msgstr ""
 "<br>\n"
 "<розмір шрифту=+1>\n"
 "Ласкаво просимо до Anki! Натисніть <b>'Завантажити'</b> для початку. Ви "
-"можете повернутись сюди\n"
-"пізніше використовуючи Файл>Закрити.\n"
+"можете повернутись сюди пізніше\n"
+"використовуючи Файл>Закрити.\n"
 "</font>\n"
 "<br>\n"
 
 #: ../ankiqt/ankiqt/ui/sync.py:242
 msgid "<br><br>Checking deck subscriptions..."
-msgstr "<br><br>Перевірити підписку колод..."
+msgstr "<br><br>Перевірити підпис колоди..."
 
 #: ../ankiqt/ankiqt/ui/graphs.py:208
 msgid "<h1>Added</h1>"
-msgstr "<h1>Додано</h1>"
+msgstr "<h1>Додано нових</h1>"
 
 #: ../ankiqt/ankiqt/forms/preferences.py:374
 msgid "<h1>Advanced settings</h1>"
@@ -703,7 +711,7 @@ msgstr "<h1>Розширеніні налаштування</h1>"
 
 #: ../ankiqt/ankiqt/forms/deckproperties.py:356
 msgid "<h1>Advanced</h1>"
-msgstr "<h1>Розширено</h1>"
+msgstr "<h1>Експертні налаштування</h1>"
 
 #: ../ankiqt/ankiqt/ui/update.py:70
 #, python-format
@@ -733,7 +741,7 @@ msgstr ""
 
 #: ../ankiqt/ankiqt/forms/modelproperties.py:315
 msgid "<h1>Card Templates</h1>"
-msgstr "<h1>Шаблони карточок</h1>"
+msgstr "<h1>Шаблони карток</h1>"
 
 #: ../ankiqt/ankiqt/ui/main.py:1848
 msgid ""
@@ -742,12 +750,19 @@ msgid ""
 "will be lost when you close the deck."
 msgstr ""
 "<h1>Зубріння</h1>\n"
-"Зараз ви зубрите. Всі зміни застосовані до колоди\n"
-"будуть втрачені після закриття колоди."
+"Зараз ви завчаэте слова. Всі застосовані змінибудуть втрачені після закриття "
+"колоди."
 
 #: ../ankiqt/ankiqt/ui/graphs.py:219
 msgid "<h1>Cumulative Due</h1>"
-msgstr "<h1>Накопичувальний збір</h1>"
+msgstr ""
+"<h1>Накопичувальне очікування</h1>\r\n"
+"► Відображує розрахункову кількість карт, котрі через деякий "
+"часстануть<br>\r\n"
+"'ічікуючими', якщо ви не будете вчасно їх повторюватиабо припинете "
+"навчання<br>\r\n"
+"на вибраний вами період. Більш стрімкий графік відображує більше "
+"навантаження."
 
 #: ../ankiqt/ankiqt/ui/main.py:1748
 msgid "<h1>Current card</h1>"
@@ -763,13 +778,18 @@ msgstr "<h1>Збір</h1>"
 
 #: ../ankiqt/ankiqt/ui/graphs.py:229
 msgid "<h1>Eases</h1>"
-msgstr "<h1>Легких</h1>"
+msgstr ""
+"<h1>Легких</h1>\r\n"
+"► Відображує найбільш вживані варіанти відповідей<br>\r\n"
+"для 'нових', 'свіжих' і 'вивчених' карток."
 
 #: ../ankiqt/ankiqt/ui/status.py:106
 msgid ""
 "<h1>Estimated time</h1>This is how long it will take to complete the current "
 "mode at your current pace."
 msgstr ""
+"<h1>Розрахунковий час відповіді</h1>Визначає, скільки часу необхідно Вам для "
+"завершення даного режиму."
 
 #: ../ankiqt/ankiqt/forms/modelproperties.py:302
 msgid "<h1>Fields</h1>"
@@ -777,7 +797,9 @@ msgstr "<h1>Поля</h1>"
 
 #: ../ankiqt/ankiqt/ui/graphs.py:214
 msgid "<h1>First Answered</h1>"
-msgstr "<h1>Перша відповідь</h1>"
+msgstr ""
+"<h1>Перша відповідь</h1>► Відображує кількисть побачених вперше карт, та "
+"карт вивчаємих вперше на день"
 
 #: ../ankiqt/ankiqt/forms/modelproperties.py:296
 msgid "<h1>General</h1>"
@@ -793,13 +815,12 @@ msgstr "<h1>Мова</h1>"
 
 #: ../ankiqt/ankiqt/ui/main.py:1751
 msgid "<h1>Last card</h1>"
-msgstr "<h1>Остання картка</h1>"
+msgstr "<h1>Попередня картка</h1>"
 
 #: ../ankiqt/ankiqt/ui/main.py:2060
 msgid "<h1>Learning More</h1>Click the stopwatch at the top to finish."
 msgstr ""
-"<h1>Деталі навчання</h1>Натисніть кнопку секундоміра зверху, щоб закінчити "
-"закінчити."
+"<h1>Деталі навчання</h1>Натисніть кнопку секундоміра зверху, щоб зупинити."
 
 #: ../ankiqt/ankiqt/forms/deckproperties.py:342
 msgid "<h1>Models</h1>"
@@ -812,6 +833,10 @@ msgid ""
 "details below.<br><br>You can change your details later with<br>Settings-"
 ">Preferences->Sync<br>"
 msgstr ""
+"<h1>Обліковий Запис</h1>Для використання,<br>безкоштовного <a "
+"href=\"http://anki.ichi2.net/\">облікового запису</a>,<br>будьласка введіть "
+"Ваші данні.<br><br>Ви можете змінити їх пізніше:<br>Установки->Налаштування-"
+">Синхронізація <br>"
 
 #: ../ankiqt/ankiqt/ui/sync.py:298
 msgid "<h1>Open Online Deck</h1>"
@@ -827,11 +852,13 @@ msgstr "<h1>Прокся</h1>"
 
 #: ../ankiqt/ankiqt/ui/graphs.py:198
 msgid "<h1>Reps</h1>"
-msgstr ""
+msgstr "Повторів"
 
 #: ../ankiqt/ankiqt/ui/graphs.py:203
 msgid "<h1>Review Time</h1>"
-msgstr "<h1>Проглянути час</h1>"
+msgstr ""
+"<h1>Час перегляду</h1>► Відображає кількість затраченого щоденно часу<br>\r\n"
+"на вивчення та перегляд карток поточної колоди (хв.)."
 
 #: ../ankiqt/ankiqt/ui/main.py:2066
 msgid "<h1>Reviewing Early</h1>Click the stopwatch at the top to finish."
@@ -863,6 +890,12 @@ msgid ""
 "<h1>Synchronisation</h1><a href=\"http://anki.ichi2.net/\">Create a free "
 "account</a>."
 msgstr ""
+"<h1>Синхронізація</h1>\r\n"
+"Якщо ви бажаєте вчитись на різних пристрояхДля цього використовуйте "
+"безкоштовний обліковий запис,що надасть можливість синхронізації між "
+"пристроями <br>\r\n"
+"<br>\r\n"
+"<a href=\"http://anki.ichi2.net/\">Створити онлайн обліковий запис</a>."
 
 #: ../ankiqt/ankiqt/ui/sync.py:296
 msgid "<h1>Synchronize</h1>"
@@ -875,6 +908,10 @@ msgid ""
 "Choose File -> Save to start autosaving<br>\n"
 "your deck."
 msgstr ""
+"<h1>Незбережена колода</h1>\n"
+"Увага. Ви редагуєте незбережену колоду.<br>\n"
+"Виберіть файл -> Збережіть щоб почати автозбереження<br>\n"
+"вашої колоди."
 
 #: ../ankiqt/ankiqt/ui/unsaved.py:13
 msgid ""
@@ -882,65 +919,70 @@ msgid ""
 "        changes. Would you like to save them, discard your\n"
 "        changes, or cancel?"
 msgstr ""
+"<h1>Незбережені зміни</h1>Є ненезбережені зміни.\n"
+"Ви бажаєте зберегти їх\n"
+"або відмінити?"
 
 #: ../ankiqt/ankiqt/ui/main.py:1540
 msgid "<h1>Well done!</h1>"
-msgstr ""
+msgstr "<h1>Чудово!</h1>"
 
 #: ../ankiqt/ankiqt/ui/importing.py:254
 msgid "<ignored>"
-msgstr ""
+msgstr "<ignored>"
 
 #: ../ankiqt/ankiqt/ui/help.py:66
 msgid "<p><a href=hide:>Hide this</a>"
-msgstr ""
+msgstr "<p><a href=hide:>Приховати статистику</a>"
 
 #: ../ankiqt/ankiqt/ui/about.py:35
 msgid ""
 "A big thanks to all the people who have provided suggestions, bug reports "
 "and donations."
 msgstr ""
+"Дуже дякуємо всім хто допомагає розвитку проектові, повідомлення про "
+"помилки, а також матеріальна допомога."
 
 #: ../ankiqt/ankiqt/forms/about.py:42
 msgid "About Anki"
-msgstr ""
+msgstr "Про Anki"
 
 #: ../ankiqt/ankiqt/forms/main.py:1431
 msgid "Ad&vanced"
-msgstr ""
+msgstr "&Розширені"
 
 #: ../ankiqt/ankiqt/ui/addcards.py:67 ../ankiqt/ankiqt/ui/addcards.py:169
 msgid "Add"
-msgstr ""
+msgstr "Додати"
 
 #: ../ankiqt/ankiqt/forms/cardlist.py:355
 msgid "Add &Items"
-msgstr ""
+msgstr "Додати &картку"
 
 #: ../ankiqt/ankiqt/ui/addcards.py:72
 msgid "Add (shortcut: command+return)"
-msgstr ""
+msgstr "Добавити (посилання: command+return)"
 
 #: ../ankiqt/ankiqt/ui/addcards.py:74
 msgid "Add (shortcut: ctrl+return)"
-msgstr ""
+msgstr "Добавити (посилання: ctrl+return)"
 
 #: ../ankiqt/ankiqt/forms/addcards.py:87
 msgid "Add Items"
-msgstr ""
+msgstr "Додати картки"
 
 #: ../ankiqt/ankiqt/ui/addcards.py:36
 #, python-format
 msgid "Add Items - %s"
-msgstr ""
+msgstr "Додайте картки - %s"
 
 #: ../ankiqt/ankiqt/ui/view.py:295
 msgid "Add Material"
-msgstr ""
+msgstr "Добавити матеріал"
 
 #: ../ankiqt/ankiqt/forms/addmodel.py:44
 msgid "Add Model"
-msgstr ""
+msgstr "Добавити модель"
 
 #: ../ankiqt/ankiqt/ui/cardlist.py:835
 msgid "Add Tags"
@@ -964,7 +1006,7 @@ msgstr "Приєднати аудіо/відео"
 
 #: ../ankiqt/ankiqt/forms/preferences.py:379
 msgid "Add hidden char to text (fixes Thai on OSX)"
-msgstr "Додати приховані символи у текст (виправляє тайський на OSX)"
+msgstr "Додати приховані символи у текст (виправляє тайський на Mac OS X)"
 
 #: ../ankiqt/ankiqt/ui/modelchooser.py:179
 #, python-format
@@ -1007,7 +1049,7 @@ msgstr "Дозволити щоб відповідь була порожньою
 
 #: ../ankiqt/ankiqt/ui/main.py:1928
 msgid "Already cramming. Please close this deck first."
-msgstr "Зубріння. Перше закрийте цю колоду"
+msgstr "Режим Зубріння. Спершу закрийте цю колоду"
 
 #: ../ankiqt/ankiqt/ui/main.py:1261
 #, python-format
@@ -1060,8 +1102,8 @@ msgid ""
 "Anki is a friendly, intelligent spaced learning system. It's free and open "
 "source."
 msgstr ""
-"Anki є дружелюбною, розумною системою навчання. Вона вільна та має відкритий "
-"код."
+"Anki є дружелюбною,інтелектуальною та розумною системою навчання. Вона "
+"вільна та має відкритий код."
 
 #: ../ankiqt/ankiqt/ui/main.py:1382
 #, python-format
@@ -1090,7 +1132,7 @@ msgstr "шрифт відповіді"
 
 #: ../ankiqt/ankiqt/forms/displayproperties.py:363
 msgid "Answer size"
-msgstr ""
+msgstr "Розмір відповіді"
 
 #: ../ankiqt/ankiqt/ui/cardlist.py:1385
 msgid ""
@@ -1098,35 +1140,38 @@ msgid ""
 "If a fact has no remaining cards, it will be lost.\n"
 "Are you sure you want to continue?"
 msgstr ""
+"Всі картки, для яких не вказаний новий шаблон, будуть видалені.\n"
+"Якщо факт залишиться без картки, він буде втрачений.\n"
+"Продовжити?"
 
 #: ../ankiqt/ankiqt/ui/sync.py:227
 msgid "Applying reply..."
-msgstr ""
+msgstr "Використання зустрічного запиту..."
 
 #: ../ankiqt/ankiqt/forms/importing.py:103
 msgid "Auto-detect file format"
-msgstr ""
+msgstr "Авто-визначення формату файлу"
 
 #: ../ankiqt/ankiqt/ui/importing.py:159
 #, python-format
 msgid "Auto-detected &delimiter: %s"
-msgstr ""
+msgstr "&Авто-визначення розділювача: %s"
 
 #: ../ankiqt/ankiqt/ui/status.py:234 ../ankiqt/ankiqt/ui/status.py:239
 msgid "Average time per answer: "
-msgstr ""
+msgstr "Середній час на відповідь: "
 
 #: ../ankiqt/ankiqt/ui/view.py:297
 msgid "Back to Deck Browser"
-msgstr ""
+msgstr "Повернутись до оглядача колод"
 
 #: ../ankiqt/ankiqt/forms/displayproperties.py:370
 msgid "Background colour"
-msgstr ""
+msgstr "<i>Загальник колір фону</i>"
 
 #: ../ankiqt/ankiqt/ui/facteditor.py:149
 msgid "Bold text (Ctrl+b)"
-msgstr ""
+msgstr "Напівжирний (Ctrl+b)"
 
 #: ../ankiqt/ankiqt/ui/main.py:105
 #, python-format
@@ -1135,21 +1180,25 @@ msgid ""
 "\n"
 "%s"
 msgstr ""
+"Нестабільний чи несправний плагін:\n"
+"\n"
+"%s"
 
 #: ../ankiqt/ankiqt/forms/main.py:1451
 msgid "Brows&e Items..."
-msgstr ""
+msgstr "&Список карток ..."
 
 #: ../ankiqt/ankiqt/forms/cardlist.py:310
 msgid "Browse Items"
-msgstr ""
+msgstr "&Список карток"
 
 #: ../ankiqt/ankiqt/ui/cardlist.py:594
 #, python-format
 msgid "Browser (%(cur)d of %(tot)d card shown; %(sel)s)"
 msgid_plural "Browser (%(cur)d of %(tot)d cards shown; %(sel)s)"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Список (%(cur)d з %(tot)d карток відображена; %(sel)s)"
+msgstr[1] "Список (%(cur)d з %(tot)d карток відображені; %(sel)s)"
+msgstr[2] "Список (%(cur)d з %(tot)d карток відображено; %(sel)s)"
 
 #: ../ankiqt/ankiqt/forms/editfont.py:59
 msgid "Browser Font"
@@ -1169,62 +1218,65 @@ msgid ""
 "a tab, comma, and so on. If Anki is detecting the character incorrectly,\n"
 "you can enter it here. Use \\t to represent tab."
 msgstr ""
+"За замовчуванням, Anki буде знаходити знакиміж полями, такі як\n"
+"символ табуляції, кома, и т.п. Якщо Anki визначить символ невірно,\n"
+"Ви перевизначити його тут. використовуйте \\t для відображення TAB."
 
 #: ../ankiqt/ankiqt/forms/main.py:1490
 msgid "C&ram..."
-msgstr ""
+msgstr "&Зубріння"
 
 #: ../ankiqt/ankiqt/forms/main.py:1504
 msgid "Cache LaTeX"
-msgstr ""
+msgstr "Кешувати LaTeX"
 
 #: ../ankiqt/ankiqt/ui/cardlist.py:986
 msgid "Can only change one model at a time."
-msgstr ""
+msgstr "Можна змінити лише одну модель в один час"
 
 #: ../ankiqt/ankiqt/ui/cardlist.py:941 ../ankiqt/ankiqt/ui/cardlist.py:1088
 msgid "Can only operate on one model at a time."
-msgstr ""
+msgstr "Можна працювати лише з одною моделью в один час"
 
 #: ../ankiqt/ankiqt/ui/main.py:2206 ../ankiqt/ankiqt/ui/main.py:2223
 #: ../ankiqt/ankiqt/ui/main.py:2866
 msgid "Cancel"
-msgstr ""
+msgstr "Відмінити"
 
 #: ../ankiqt/ankiqt/ui/modelproperties.py:254
 #, python-format
 msgid "Card %(num)d (%(name)s): used %(cards)d times%(status)s"
-msgstr ""
+msgstr "Карта %(num)d (%(name)s): використовувалась %(cards)d раз%(status)s"
 
 #: ../ankiqt/ankiqt/ui/modelproperties.py:366
 #, python-format
 msgid "Card %d"
-msgstr ""
+msgstr "Карта %d"
 
 #: ../ankiqt/ankiqt/forms/cardlist.py:359
 msgid "Card List"
-msgstr ""
+msgstr "Список карток"
 
 #: ../ankiqt/ankiqt/forms/modelproperties.py:328
 msgid "Card Templates"
-msgstr ""
+msgstr "Шаблон карток"
 
 #: ../ankiqt/ankiqt/ui/modelproperties.py:336
 #, python-format
 msgid "Card-%d"
-msgstr ""
+msgstr "Картка-%d"
 
 #: ../ankiqt/ankiqt/forms/displayproperties.py:361
 msgid "Card:"
-msgstr ""
+msgstr "Картка:"
 
 #: ../ankiqt/ankiqt/forms/displayproperties.py:371
 msgid "Cards"
-msgstr ""
+msgstr "Картки"
 
 #: ../ankiqt/ankiqt/ui/tray.py:93
 msgid "Cards are waiting"
-msgstr ""
+msgstr "Очікується карток"
 
 #: ../ankiqt/ankiqt/forms/activetags.py:42
 msgid "Cards with any of the selected tags below will not be shown."
@@ -1232,7 +1284,7 @@ msgstr ""
 
 #: ../ankiqt/ankiqt/ui/main.py:1576
 msgid "Cards/day:"
-msgstr ""
+msgstr "Карток/день:"
 
 #: ../ankiqt/ankiqt/ui/main.py:1575
 msgid "Cards/session:"
@@ -3244,20 +3296,20 @@ msgstr ""
 #: ../ankiqt/ankiqt/ui/importing.py:250
 #, python-format
 msgid "mapped to <b>%s</b>"
-msgstr ""
+msgstr "відображувати на <b>%s</b>"
 
 #: ../ankiqt/ankiqt/ui/importing.py:252
 msgid "mapped to <b>Tags</b>"
-msgstr ""
+msgstr "відображувати на <b>теґи</b>"
 
 #: ../ankiqt/ankiqt/forms/deckproperties.py:369
 #: ../ankiqt/ankiqt/forms/deckproperties.py:370
 msgid "mins"
-msgstr ""
+msgstr "mins"
 
 #: ../ankiqt/ankiqt/forms/deckproperties.py:354
 msgid "option"
-msgstr ""
+msgstr "опції"
 
 #: ../ankiqt/ankiqt/forms/cardlist.py:319
 msgid "toolBar"
