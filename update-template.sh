@@ -11,7 +11,7 @@ fi
 
 all=libanki.files
 echo "Updating libanki template..."
-for i in ../libanki/anki/{*.py,importing/*.py}
+for i in ../lib/anki/{*.py,importing/*.py}
 do
     echo $i >> $all
 done
@@ -20,7 +20,7 @@ rm $all
 
 all=ankiqt.files
 echo "Updating ankiqt template..."
-for i in ../ankiqt/ankiqt/{*.py,ui/*.py,forms/*.py}
+for i in ../qt/ankiqt/{*.py,ui/*.py,forms/*.py}
 do
     echo $i >> $all
 done
