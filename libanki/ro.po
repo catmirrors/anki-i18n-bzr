@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: anki\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2010-08-20 18:29+0900\n"
-"PO-Revision-Date: 2010-04-14 04:19+0000\n"
+"POT-Creation-Date: 2010-11-21 14:35+0900\n"
+"PO-Revision-Date: 2010-11-22 07:38+0000\n"
 "Last-Translator: Damien Elmes <Unknown>\n"
 "Language-Team: Romanian <ro@li.org>\n"
 "MIME-Version: 1.0\n"
@@ -16,11 +16,11 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n == 1 ? 0: (((n % 100 > 19) || ((n % 100 "
 "== 0) && (n != 0))) ? 2: 1));\n"
-"X-Launchpad-Export-Date: 2010-08-21 04:04+0000\n"
+"X-Launchpad-Export-Date: 2010-11-23 05:08+0000\n"
 "X-Generator: Launchpad (build Unknown)\n"
 
 # What is "normalize" in Romanian?
-#: ../libanki/anki/sound.py:255
+#: ../lib/anki/sound.py:259
 msgid ""
 "\n"
 "Error processing audio.\n"
@@ -38,18 +38,17 @@ msgstr ""
 "\n"
 "Comanda a fost:\n"
 
-#: ../libanki/anki/stats.py:272 ../libanki/anki/stats.py:279
-#: ../libanki/anki/stats.py:302
+#: ../lib/anki/stats.py:272 ../lib/anki/stats.py:279 ../lib/anki/stats.py:302
 #, python-format
 msgid "%s ago"
 msgstr "acum %s"
 
-#: ../libanki/anki/deck.py:1335
+#: ../lib/anki/deck.py:1668
 #, python-format
 msgid "%s copy"
 msgstr "%s copie"
 
-#: ../libanki/anki/utils.py:35
+#: ../lib/anki/utils.py:35
 #, python-format
 msgid "%s day"
 msgid_plural "%s days"
@@ -57,7 +56,7 @@ msgstr[0] "%s zi"
 msgstr[1] "%s zile"
 msgstr[2] "%s de zile"
 
-#: ../libanki/anki/utils.py:44
+#: ../lib/anki/utils.py:44
 #, python-format
 msgid "%s day<!--after>"
 msgid_plural "%s days<!--after>"
@@ -65,7 +64,7 @@ msgstr[0] "%s zi<!--after>"
 msgstr[1] "%s zile<!--after>"
 msgstr[2] "%s de zile<!--after>"
 
-#: ../libanki/anki/utils.py:36
+#: ../lib/anki/utils.py:36
 #, python-format
 msgid "%s hour"
 msgid_plural "%s hours"
@@ -73,7 +72,7 @@ msgstr[0] "%s oră"
 msgstr[1] "%s ore"
 msgstr[2] "%s de ore"
 
-#: ../libanki/anki/utils.py:45
+#: ../lib/anki/utils.py:45
 #, python-format
 msgid "%s hour<!--after>"
 msgid_plural "%s hours<!--after>"
@@ -81,7 +80,7 @@ msgstr[0] "%s oră<!--after>"
 msgstr[1] "%s ore<!--after>"
 msgstr[2] "%s de ore<!--after>"
 
-#: ../libanki/anki/utils.py:37
+#: ../lib/anki/utils.py:37
 #, python-format
 msgid "%s minute"
 msgid_plural "%s minutes"
@@ -89,7 +88,7 @@ msgstr[0] "%s minut"
 msgstr[1] "%s minute"
 msgstr[2] "%s de minute"
 
-#: ../libanki/anki/utils.py:46
+#: ../lib/anki/utils.py:46
 #, python-format
 msgid "%s minute<!--after>"
 msgid_plural "%s minutes<!--after>"
@@ -97,7 +96,7 @@ msgstr[0] "%s minute<!--after>"
 msgstr[1] "%s minute<!--after>"
 msgstr[2] "%s de minute<!--after>"
 
-#: ../libanki/anki/utils.py:34
+#: ../lib/anki/utils.py:34
 #, python-format
 msgid "%s month"
 msgid_plural "%s months"
@@ -105,7 +104,7 @@ msgstr[0] "%s lună"
 msgstr[1] "%s luni"
 msgstr[2] "%s de luni"
 
-#: ../libanki/anki/utils.py:43
+#: ../lib/anki/utils.py:43
 #, python-format
 msgid "%s month<!--after>"
 msgid_plural "%s months<!--after>"
@@ -113,7 +112,7 @@ msgstr[0] "%s lună<!--after>"
 msgstr[1] "%s luni<!--after>"
 msgstr[2] "%s de luni<!--after>"
 
-#: ../libanki/anki/utils.py:38
+#: ../lib/anki/utils.py:38
 #, python-format
 msgid "%s second"
 msgid_plural "%s seconds"
@@ -121,7 +120,7 @@ msgstr[0] "%s secundă"
 msgstr[1] "%s secunde"
 msgstr[2] "%s de secunde"
 
-#: ../libanki/anki/utils.py:47
+#: ../lib/anki/utils.py:47
 #, python-format
 msgid "%s second<!--after>"
 msgid_plural "%s seconds<!--after>"
@@ -129,7 +128,7 @@ msgstr[0] "%s secunde<!--after>"
 msgstr[1] "%s secunde<!--after>"
 msgstr[2] "%s de secunde<!--after>"
 
-#: ../libanki/anki/utils.py:33
+#: ../lib/anki/utils.py:33
 #, python-format
 msgid "%s year"
 msgid_plural "%s years"
@@ -137,7 +136,7 @@ msgstr[0] "%s an"
 msgstr[1] "%s ani"
 msgstr[2] "%s de ani"
 
-#: ../libanki/anki/utils.py:42
+#: ../lib/anki/utils.py:42
 #, python-format
 msgid "%s year<!--after>"
 msgid_plural "%s years<!--after>"
@@ -145,57 +144,55 @@ msgstr[0] "%s an<!--after>"
 msgstr[1] "%s ani<!--after>"
 msgstr[2] "%s de ani<!--after>"
 
-#: ../libanki/anki/utils.py:53
+#: ../lib/anki/utils.py:53
 #, python-format
 msgid "%sd"
 msgstr "%sd"
 
-#: ../libanki/anki/utils.py:54
+#: ../lib/anki/utils.py:54
 #, python-format
 msgid "%sh"
 msgstr "%sh"
 
-#: ../libanki/anki/utils.py:52 ../libanki/anki/utils.py:55
+#: ../lib/anki/utils.py:52 ../lib/anki/utils.py:55
 #, python-format
 msgid "%sm"
 msgstr "%sm"
 
-#: ../libanki/anki/utils.py:56
+#: ../lib/anki/utils.py:56
 #, python-format
 msgid "%ss"
 msgstr "%ss"
 
-#: ../libanki/anki/utils.py:51
+#: ../lib/anki/utils.py:51
 #, python-format
 msgid "%sy"
 msgstr "%sy"
 
-#: ../libanki/anki/importing/csvfile.py:48
+#: ../lib/anki/importing/csvfile.py:48
 #, python-format
 msgid "'%(row)s' had %(num1)d fields, expected %(num2)d"
 msgstr "'%(row)s' are %(num1)d câmpuri, din %(num2)d prevăzute"
 
-#: ../libanki/anki/stats.py:362 ../libanki/anki/stats.py:366
-#: ../libanki/anki/stats.py:370
+#: ../lib/anki/stats.py:349 ../lib/anki/stats.py:353 ../lib/anki/stats.py:357
 #, python-format
 msgid "(%(partOf)d of %(totalSum)d)"
 msgstr "(%(partOf)d din %(totalSum)d)"
 
-#: ../libanki/anki/stats.py:439 ../libanki/anki/stats.py:442
-#: ../libanki/anki/stats.py:445 ../libanki/anki/stats.py:448
-#: ../libanki/anki/stats.py:451 ../libanki/anki/stats.py:461
-#: ../libanki/anki/stats.py:464 ../libanki/anki/stats.py:467
-#: ../libanki/anki/stats.py:470 ../libanki/anki/stats.py:473
+#: ../lib/anki/stats.py:426 ../lib/anki/stats.py:429 ../lib/anki/stats.py:432
+#: ../lib/anki/stats.py:435 ../lib/anki/stats.py:438 ../lib/anki/stats.py:448
+#: ../lib/anki/stats.py:451 ../lib/anki/stats.py:454 ../lib/anki/stats.py:457
+#: ../lib/anki/stats.py:460
 #, python-format
 msgid "<b>%(a)d</b> (<b>%(b)s</b>/day)"
 msgstr "<b>%(a)d</b> (<b>%(b)s</b>/zi)"
 
-#: ../libanki/anki/stats.py:436
+#: ../lib/anki/stats.py:423
 #, python-format
 msgid "<b>%(a)s</b>/day, <b>%(b)s</b>/mon"
 msgstr "<b>%(a)s</b>/zi, <b>%(b)s</b>/lună"
 
-#: ../libanki/anki/deck.py:805
+#: ../lib/anki/deck.py:1138
 #, python-format
 msgid ""
 "<div style=\"white-space: normal;\">\n"
@@ -210,7 +207,7 @@ msgstr ""
 "%(spaceSusp)s\n"
 "</div>"
 
-#: ../libanki/anki/deck.py:732
+#: ../lib/anki/deck.py:1060
 #, python-format
 msgid ""
 "<style>b { color: #00f; }</style>\n"
@@ -223,7 +220,7 @@ msgstr ""
 "%(wait)s<br>\n"
 "%(new)s"
 
-#: ../libanki/anki/sync.py:243
+#: ../lib/anki/sync.py:248
 #, python-format
 msgid ""
 "<table>\n"
@@ -244,7 +241,7 @@ msgstr ""
 "<tr><td>Statistici</td><td>%(ls)s</td><td>%(rs)s</td></tr>\n"
 "</table>"
 
-#: ../libanki/anki/latex.py:130
+#: ../lib/anki/latex.py:133
 #, python-format
 msgid ""
 "A log file is available here:\n"
@@ -253,121 +250,113 @@ msgstr ""
 "Jurnal disponibil aici:\n"
 "%s"
 
-#: ../libanki/anki/stats.py:354
-msgid "Active cards:"
-msgstr "Cartele active:"
-
-#: ../libanki/anki/stats.py:265
+#: ../lib/anki/stats.py:265
 msgid "Added"
 msgstr "Adăugată"
 
-#: ../libanki/anki/exporting.py:69 ../libanki/anki/exporting.py:271
-#: ../libanki/anki/importing/__init__.py:277
+#: ../lib/anki/exporting.py:69 ../lib/anki/exporting.py:271
+#: ../lib/anki/importing/__init__.py:284
 msgid "Anki Deck (*.anki)"
 msgstr "Pachet Anki (*.anki)"
 
-#: ../libanki/anki/deck.py:340
+#: ../lib/anki/deck.py:750
 msgid "Answer Card"
 msgstr "răspuns cartelă"
 
-#: ../libanki/anki/stats.py:431
+#: ../lib/anki/stats.py:418
 msgid "Average Added"
 msgstr "Medie adăugate"
 
-#: ../libanki/anki/stats.py:408
+#: ../lib/anki/stats.py:395
 msgid "Average Daily Reviews"
 msgstr "Medie recapitulări zilnice"
 
-#: ../libanki/anki/stats.py:455
+#: ../lib/anki/stats.py:442
 msgid "Average New Seen"
 msgstr "Medie nou văzute"
 
-#: ../libanki/anki/stats.py:289
+#: ../lib/anki/stats.py:289
 msgid "Average Time"
 msgstr "Media de timp"
 
-#: ../libanki/anki/stats.py:480
+#: ../lib/anki/stats.py:467
 #, python-format
 msgid "Average factor: %.2f"
 msgstr "Factor mediu: %.2f"
 
-#: ../libanki/anki/stats.py:344
+#: ../lib/anki/stats.py:344
 msgid "Average interval: "
 msgstr "Medie interval: "
 
-#: ../libanki/anki/stdmodels.py:31
+#: ../lib/anki/stdmodels.py:31
 msgid "Basic"
 msgstr "Elementar"
 
-#: ../libanki/anki/stats.py:477
+#: ../lib/anki/stats.py:464
 msgid "Card Ease"
 msgstr "Ușurință cartele"
 
-#: ../libanki/anki/stats.py:335
+#: ../lib/anki/stats.py:335
 msgid "Card Maturity"
 msgstr "Maturitate cartelă"
 
-#: ../libanki/anki/stats.py:353
-msgid "Card State"
-msgstr "Stare cartelă"
-
-#: ../libanki/anki/stats.py:293
+#: ../lib/anki/stats.py:293
 msgid "Card Template"
 msgstr "Șablon cartelă"
 
-#: ../libanki/anki/exporting.py:272
+#: ../lib/anki/exporting.py:272
 msgid "Cards in tab-separated text file (*.txt)"
 msgstr "Cartele separate prin taburi într-un fișier text (*.txt)"
 
-#: ../libanki/anki/models.py:27
+#: ../lib/anki/models.py:27
 msgid "Center"
 msgstr "Centru"
 
-#: ../libanki/anki/stats.py:268
+#: ../lib/anki/stats.py:268
 msgid "Changed"
 msgstr "Modificată"
 
-#: ../libanki/anki/deck.py:1398
+#: ../lib/anki/deck.py:1731
 msgid "Changing cards..."
 msgstr "Se modifică cartelele..."
 
-#: ../libanki/anki/deck.py:1358
+#: ../lib/anki/deck.py:1691
 msgid "Changing fields..."
 msgstr "Se modifică câmpurile..."
 
-#: ../libanki/anki/media.py:143
+#: ../lib/anki/media.py:143
 msgid "Check Media DB"
 msgstr "Se verifică baza de date multimedia"
 
-#: ../libanki/anki/deck.py:2334
+#: ../lib/anki/deck.py:3073
 msgid "Checking integrity..."
 msgstr "Se verifică integritatea..."
 
-#: ../libanki/anki/deck.py:2344
+#: ../lib/anki/deck.py:3083
 msgid "Checking schema..."
 msgstr "Se verifică schema..."
 
-#: ../libanki/anki/media.py:145
+#: ../lib/anki/media.py:145
 msgid "Checksum files..."
 msgstr "Sumă de control pentru fișiere..."
 
-#: ../libanki/anki/stats.py:360
+#: ../lib/anki/stats.py:347
 msgid "Correct Answers"
 msgstr "Răspunsuri corecte"
 
-#: ../libanki/anki/importing/csvfile.py:84
+#: ../lib/anki/importing/csvfile.py:85
 msgid "Couldn't determine format of file."
 msgstr "Nu s-a putut determina formatul fișierului."
 
-#: ../libanki/anki/importing/__init__.py:279
+#: ../lib/anki/importing/__init__.py:286
 msgid "CueCard Deck (*.wcu)"
 msgstr "Pachet CueCard (*.wcu)"
 
-#: ../libanki/anki/deck.py:3440
+#: ../lib/anki/deck.py:4245
 msgid "Custom failed cards handling"
 msgstr "Opțiuni pentru cartelele greșite"
 
-#: ../libanki/anki/deck.py:2337
+#: ../lib/anki/deck.py:3076
 msgid ""
 "Database file is damaged.\n"
 "Please restore from automatic backup (see FAQ)."
@@ -375,41 +364,40 @@ msgstr ""
 "Baza de date este defectivă.\n"
 "Vă rog restaurați dintr-un backup automat (vedeți FAQ)."
 
-#: ../libanki/anki/stats.py:319
+#: ../lib/anki/stats.py:319
 msgid "Deck Statistics"
 msgstr "Statistici pentru pachet"
 
-#: ../libanki/anki/stats.py:320
+#: ../lib/anki/stats.py:320
 #, python-format
 msgid "Deck created: <b>%s</b> ago<br>"
 msgstr "Pachet creat: acum <b>%s</b><br>"
 
-#: ../libanki/anki/deck.py:3390
+#: ../lib/anki/deck.py:4195
 msgid "Deck is corrupt."
 msgstr "Pachetul este defect."
 
-#: ../libanki/anki/stats.py:403 ../libanki/anki/stats.py:413
-#: ../libanki/anki/stats.py:436
+#: ../lib/anki/stats.py:390 ../lib/anki/stats.py:400 ../lib/anki/stats.py:423
 msgid "Deck life"
 msgstr "Viața pachetului"
 
-#: ../libanki/anki/deck.py:2742
+#: ../lib/anki/deck.py:3492
 msgid "Deck missing core table"
 msgstr "Tabel de bază lipsă din pachet"
 
-#: ../libanki/anki/deck.py:2347
+#: ../lib/anki/deck.py:3086
 msgid "Deck was missing a model"
 msgstr "Un model lipsește din pachet"
 
-#: ../libanki/anki/media.py:224
+#: ../lib/anki/media.py:224
 msgid "Delete stale references..."
 msgstr "Se șterg referințe perimate..."
 
-#: ../libanki/anki/media.py:204
+#: ../lib/anki/media.py:204
 msgid "Delete unused files..."
 msgstr "Se șterg fișierele nefolosite..."
 
-#: ../libanki/anki/deck.py:2382
+#: ../lib/anki/deck.py:3121
 #, python-format
 msgid "Deleted %d card with missing fact"
 msgid_plural "Deleted %d cards with missing fact"
@@ -417,7 +405,7 @@ msgstr[0] "S-a șters %d cartelă cu fapt lipsă"
 msgstr[1] "S-au șters %d cartele cu fapte lipsă"
 msgstr[2] "S-au șters %d de cartele cu fapte lipsă"
 
-#: ../libanki/anki/deck.py:2394
+#: ../lib/anki/deck.py:3133
 #, python-format
 msgid "Deleted %d card with no card template"
 msgid_plural "Deleted %d cards with no card template"
@@ -425,7 +413,15 @@ msgstr[0] "S-a șters %d cartelă fără șablon"
 msgstr[1] "S-au șters %d cartele fără șablon"
 msgstr[2] "S-au șters %d de cartele fără șablon"
 
-#: ../libanki/anki/deck.py:2409
+#: ../lib/anki/deck.py:3146
+#, python-format
+msgid "Deleted %d card with wrong card template"
+msgid_plural "Deleted %d cards with wrong card template"
+msgstr[0] "Am șters %d cartelă cu șablon greșit"
+msgstr[1] "Am șters %d cartele cu șablon greșit"
+msgstr[2] "Am șters %d de cartele cu șablon greșit"
+
+#: ../lib/anki/deck.py:3161
 #, python-format
 msgid "Deleted %d dangling field"
 msgid_plural "Deleted %d dangling fields"
@@ -433,7 +429,7 @@ msgstr[0] "S-a șters %d câmp agățat"
 msgstr[1] "S-au șters %d câmpuri agățate"
 msgstr[2] "S-au șters %d de câmpuri agățate"
 
-#: ../libanki/anki/deck.py:2371
+#: ../lib/anki/deck.py:3110
 #, python-format
 msgid "Deleted %d fact with missing fields"
 msgid_plural "Deleted %d facts with missing fields"
@@ -441,7 +437,7 @@ msgstr[0] "S-a șters %d fapt cu câmpuri lipsă"
 msgstr[1] "S-au șters %d fapte cu câmpuri lipsă"
 msgstr[2] "S-au șters %d fapte cu câmpuri lipsă"
 
-#: ../libanki/anki/deck.py:2400
+#: ../lib/anki/deck.py:3152
 #, python-format
 msgid "Deleted %d fact with no cards"
 msgid_plural "Deleted %d facts with no cards"
@@ -449,7 +445,7 @@ msgstr[0] "S-a șters %d fapt fără cartele"
 msgstr[1] "S-au șters %d fapte fără cartele"
 msgstr[2] "S-au șters %d de fapte fără cartele"
 
-#: ../libanki/anki/deck.py:2361
+#: ../lib/anki/deck.py:3100
 #, python-format
 msgid "Deleted %d field with missing field model"
 msgid_plural "Deleted %d fields with missing field model"
@@ -457,281 +453,271 @@ msgstr[0] "S-a șters %d câmp fără model de câmp"
 msgstr[1] "S-au șters %d câmpuri fără model de câmp"
 msgstr[2] "S-au șters %d de câmpuri fără model de câmp"
 
-#: ../libanki/anki/deck.py:2413
+#: ../lib/anki/deck.py:3165
 msgid "Deleted: "
 msgstr "Șterse: "
 
-#: ../libanki/anki/importing/__init__.py:281
-msgid "DingsBums?! Deck (*.xml)"
-msgstr "Pachet DingsBums?! (*.xml)"
+#: ../lib/anki/importing/__init__.py:288
+msgid "DingsBums?! Deck (*.dbxml)"
+msgstr "Pachet DingsBums?! (*.dbxml)"
 
-#: ../libanki/anki/media.py:261
+#: ../lib/anki/media.py:261
 #, python-format
 msgid "Downloading %(a)d of %(b)d..."
 msgstr "Se descarcă %(a)d din %(b)d..."
 
-#: ../libanki/anki/stats.py:275
+#: ../lib/anki/stats.py:275
 msgid "Due"
 msgstr "Plănuită"
 
-#: ../libanki/anki/stats.py:277
+#: ../lib/anki/stats.py:277
 msgid "Ease"
 msgstr "Ușurință"
 
-#: ../libanki/anki/latex.py:129
+#: ../lib/anki/latex.py:132
 #, python-format
 msgid "Error executing %s.\n"
 msgstr "Eroare la executare %s.\n"
 
-#: ../libanki/anki/exporting.py:82 ../libanki/anki/exporting.py:193
-#: ../libanki/anki/exporting.py:232
+#: ../lib/anki/exporting.py:82 ../lib/anki/exporting.py:193
+#: ../lib/anki/exporting.py:232
 msgid "Exporting..."
 msgstr "Export..."
 
-#: ../libanki/anki/exporting.py:273
+#: ../lib/anki/exporting.py:273
 msgid "Facts in tab-separated text file (*.txt)"
 msgstr "Fapte separate cu taburi într-un fișier text (*.txt)"
 
-#: ../libanki/anki/deck.py:2793
+#: ../lib/anki/deck.py:3546
 msgid "File is in use by another process"
 msgstr "Fișier utilizat de un alt proces"
 
-#: ../libanki/anki/importing/csvfile.py:90
+#: ../lib/anki/importing/csvfile.py:91
 msgid "File is not encoded in UTF-8."
 msgstr "Fișierul nu este încodat în UTF-8."
 
-#: ../libanki/anki/stats.py:267
+#: ../lib/anki/stats.py:267
 msgid "First Review"
 msgstr "Prima recapitulare"
 
-#: ../libanki/anki/stats.py:369
+#: ../lib/anki/stats.py:356
 msgid "First-seen cards:"
 msgstr "Cartele văzute prima dată:"
 
-#: ../libanki/anki/stats.py:482
+#: ../lib/anki/stats.py:469
 #, python-format
 msgid "Highest factor: %.2f"
 msgstr "Cel mai mare factor: %.2f"
 
-#: ../libanki/anki/importing/anki10.py:30
-#: ../libanki/anki/importing/dingsbums.py:200
-#: ../libanki/anki/importing/__init__.py:57
+#: ../lib/anki/importing/anki10.py:30 ../lib/anki/importing/dingsbums.py:200
+#: ../lib/anki/importing/__init__.py:57
 msgid "Importing..."
 msgstr "Se importă..."
 
-#: ../libanki/anki/stats.py:394 ../libanki/anki/stats.py:423
-#: ../libanki/anki/stats.py:445 ../libanki/anki/stats.py:467
+#: ../lib/anki/stats.py:381 ../lib/anki/stats.py:410 ../lib/anki/stats.py:432
+#: ../lib/anki/stats.py:454
 msgid "In last 3 months"
 msgstr "În ultimele 3 luni"
 
-#: ../libanki/anki/stats.py:397 ../libanki/anki/stats.py:425
-#: ../libanki/anki/stats.py:448 ../libanki/anki/stats.py:470
+#: ../lib/anki/stats.py:384 ../lib/anki/stats.py:412 ../lib/anki/stats.py:435
+#: ../lib/anki/stats.py:457
 msgid "In last 6 months"
 msgstr "În ultimele 6 luni"
 
-#: ../libanki/anki/stats.py:391 ../libanki/anki/stats.py:421
-#: ../libanki/anki/stats.py:442 ../libanki/anki/stats.py:464
+#: ../lib/anki/stats.py:378 ../lib/anki/stats.py:408 ../lib/anki/stats.py:429
+#: ../lib/anki/stats.py:451
 msgid "In last month"
 msgstr "Luna trecută"
 
-#: ../libanki/anki/stats.py:388 ../libanki/anki/stats.py:419
-#: ../libanki/anki/stats.py:439 ../libanki/anki/stats.py:461
+#: ../lib/anki/stats.py:375 ../lib/anki/stats.py:406 ../lib/anki/stats.py:426
+#: ../lib/anki/stats.py:448
 msgid "In last week"
 msgstr "Săptămâna trecută"
 
-#: ../libanki/anki/stats.py:400 ../libanki/anki/stats.py:427
-#: ../libanki/anki/stats.py:451 ../libanki/anki/stats.py:473
+#: ../lib/anki/stats.py:387 ../lib/anki/stats.py:414 ../lib/anki/stats.py:438
+#: ../lib/anki/stats.py:460
 msgid "In last year"
 msgstr "În ultimul an"
 
-#: ../libanki/anki/stats.py:417
+#: ../lib/anki/stats.py:404
 msgid "In next month"
 msgstr "Luna viitoare"
 
-#: ../libanki/anki/stats.py:415
+#: ../lib/anki/stats.py:402
 msgid "In next week"
 msgstr "Săptămâna viitoare"
 
-#: ../libanki/anki/stats.py:356
-msgid "Inactive cards:"
-msgstr "Cartele inactive:"
-
-#: ../libanki/anki/stats.py:276
+#: ../lib/anki/stats.py:276
 msgid "Interval"
 msgstr "Interval"
 
-#: ../libanki/anki/stats.py:280
+#: ../lib/anki/stats.py:280
 msgid "Last Due"
 msgstr "Plănuită ultima dată"
 
-#: ../libanki/anki/stats.py:284
+#: ../lib/anki/stats.py:284
 msgid "Last Ease"
 msgstr "Ultimul grad de dificultate"
 
-#: ../libanki/anki/stats.py:283
+#: ../lib/anki/stats.py:283
 msgid "Last Interval"
 msgstr "Ultimul interval"
 
-#: ../libanki/anki/models.py:28
+#: ../lib/anki/models.py:28
 msgid "Left"
 msgstr "Stânga"
 
-#: ../libanki/anki/stats.py:478
+#: ../lib/anki/stats.py:465
 #, python-format
 msgid "Lowest factor: %.2f"
 msgstr "Cel mai mic factor: %.2f"
 
-#: ../libanki/anki/stats.py:336
+#: ../lib/anki/stats.py:336
 msgid "Mature cards: <!--card count-->"
 msgstr "Cartele mature: <!--card count-->"
 
-#: ../libanki/anki/stats.py:361
+#: ../lib/anki/stats.py:348
 msgid "Mature cards: <!--correct answers-->"
 msgstr "Cartele mature: <!--correct answers-->"
 
-#: ../libanki/anki/media.py:198 ../libanki/anki/media.py:200
-#: ../libanki/anki/media.py:202
+#: ../lib/anki/media.py:198 ../lib/anki/media.py:200 ../lib/anki/media.py:202
 msgid "MediaMissing"
 msgstr "MultimediaLipsă"
 
-#: ../libanki/anki/importing/__init__.py:118
+#: ../lib/anki/importing/__init__.py:118
 #, python-format
 msgid "Missing required/unique field '%(field)s'"
 msgstr "Câmp necesar/unic lipsă '%(field)s'"
 
-#: ../libanki/anki/importing/__init__.py:278
+#: ../lib/anki/importing/__init__.py:285
 msgid "Mnemosyne Deck (*.mem)"
 msgstr "Pachet Mnemosyne (*.mem)"
 
-#: ../libanki/anki/stats.py:292
+#: ../lib/anki/stats.py:292
 msgid "Model Tags"
 msgstr "Etichete model"
 
-#: ../libanki/anki/media.py:192
+#: ../lib/anki/media.py:192
 msgid "Modify fields..."
 msgstr "Modifică câmpuri..."
 
-#: ../libanki/anki/deck.py:747
+#: ../lib/anki/deck.py:1075
 msgid "No cards are due."
 msgstr "Nu există cartele plănuite."
 
-#: ../libanki/anki/stats.py:317
+#: ../lib/anki/stats.py:317
 msgid "Please add some cards first."
 msgstr "Adăugați niște cartele întâi."
 
-#: ../libanki/anki/deck.py:2604
+#: ../lib/anki/importing/csvfile.py:45
+msgid "Please save in UTF-8 format. Click help for info."
+msgstr "Salvați în format UTF-8. Clic pe ,,ajutor'' pentru informații."
+
+#: ../lib/anki/deck.py:3352
 msgid "Processing..."
 msgstr "Se procesează..."
 
-#: ../libanki/anki/deck.py:2436
+#: ../lib/anki/deck.py:3186
 msgid "Rebuilding QA cache..."
 msgstr "Se reface cache-ul de ÎR..."
 
-#: ../libanki/anki/deck.py:2456
-msgid "Rebuilding counts..."
-msgstr "Se reconstruiesc sumele..."
-
-#: ../libanki/anki/deck.py:2425
+#: ../lib/anki/deck.py:3175
 msgid "Rebuilding tag cache..."
 msgstr "Se reface cache-ul de etichete..."
 
-#: ../libanki/anki/deck.py:2454
+#: ../lib/anki/deck.py:3204
 msgid "Rebuilding types..."
 msgstr "Se reconstruiesc tipurile..."
 
-#: ../libanki/anki/stats.py:383
+#: ../lib/anki/stats.py:370
 msgid "Recent Work"
 msgstr "Muncă recentă"
 
-#: ../libanki/anki/deck.py:3427
+#: ../lib/anki/deck.py:4232
 msgid "Review cards from largest interval"
 msgstr "Recapituați cartelele incepând cu intervalul cel mai mare"
 
-#: ../libanki/anki/deck.py:3428
+#: ../lib/anki/deck.py:4233
 msgid "Review cards from smallest interval"
 msgstr "Recapituați cartelele incepând cu intervalul cel mai mic"
 
-#: ../libanki/anki/deck.py:3429
+#: ../lib/anki/deck.py:4234
 msgid "Review cards in order due"
 msgstr "Recapituați cartelele în ordine normală"
 
-#: ../libanki/anki/deck.py:3430
+#: ../lib/anki/deck.py:4235
 msgid "Review cards in random order"
 msgstr "Recapituați cartelele în ordine aleatoare"
 
-#: ../libanki/anki/stats.py:286
+#: ../lib/anki/stats.py:286
 msgid "Reviews"
 msgstr "Recapitulări"
 
-#: ../libanki/anki/models.py:29
+#: ../lib/anki/models.py:29
 msgid "Right"
 msgstr "Dreapta"
 
-#: ../libanki/anki/media.py:165
+#: ../lib/anki/media.py:165
 msgid "Scan fields..."
 msgstr "Se scanează câmpurile..."
 
-#: ../libanki/anki/deck.py:3436
+#: ../lib/anki/deck.py:4241
 msgid "Show failed cards at end"
 msgstr "Arată cartelele greșite la sfârșit"
 
-#: ../libanki/anki/deck.py:3437
+#: ../lib/anki/deck.py:4242
 msgid "Show failed cards in 10 minutes"
 msgstr "Arată cartelele greșite în 10 minute"
 
-#: ../libanki/anki/deck.py:3439
+#: ../lib/anki/deck.py:4244
 msgid "Show failed cards in 3 days"
 msgstr "Arată cartelele greșite în 3 zile"
 
-#: ../libanki/anki/deck.py:3438
+#: ../lib/anki/deck.py:4243
 msgid "Show failed cards in 8 hours"
 msgstr "Arată cartelele greșite în 8 ore"
 
-#: ../libanki/anki/deck.py:3435
+#: ../lib/anki/deck.py:4240
 msgid "Show failed cards soon"
 msgstr "Arată cartelele greșite în curând"
 
-#: ../libanki/anki/deck.py:3421
+#: ../lib/anki/deck.py:4226
 msgid "Show new cards after all other cards"
 msgstr "Arată cartelele noi după restul cartelelor"
 
-#: ../libanki/anki/deck.py:3422
+#: ../lib/anki/deck.py:4227
 msgid "Show new cards before reviews"
 msgstr "Arată cartelele noi înaintea recapitulării"
 
-#: ../libanki/anki/deck.py:3414
+#: ../lib/anki/deck.py:4219
 msgid "Show new cards in order added"
 msgstr "Arată cartelele noi în ordinea adăugării"
 
-#: ../libanki/anki/deck.py:3413
+#: ../lib/anki/deck.py:4218
 msgid "Show new cards in random order"
 msgstr "Arată cartelele noi în ordine aleatoare"
 
-#: ../libanki/anki/deck.py:3415
+#: ../lib/anki/deck.py:4220
 msgid "Show new cards in reverse order added"
 msgstr "Arată cartelele noi în ordinea inversă adaugării"
 
-#: ../libanki/anki/deck.py:3420
+#: ../lib/anki/deck.py:4225
 msgid "Spread new cards out through reviews"
 msgstr "Împrăștie cartelele noi prin recapitulări"
 
-#: ../libanki/anki/importing/__init__.py:280
+#: ../lib/anki/importing/__init__.py:287
 msgid "Supermemo XML export (*.xml)"
 msgstr "XML exportat din Supermemo (*.xml)"
 
-#: ../libanki/anki/stats.py:358
-msgid "Suspended cards:"
-msgstr "Cartele suspendate:"
-
-#: ../libanki/anki/exporting.py:182 ../libanki/anki/exporting.py:222
+#: ../lib/anki/exporting.py:182 ../lib/anki/exporting.py:222
 msgid "Text files (*.txt)"
 msgstr "Fișiere text (*.txt)"
 
-#: ../libanki/anki/importing/__init__.py:276
+#: ../lib/anki/importing/__init__.py:283
 msgid "Text separated by tabs or semicolons (*)"
 msgstr "Text separat prin taburi sau punct și virgulă (*)"
 
-#: ../libanki/anki/importing/__init__.py:125
+#: ../lib/anki/importing/__init__.py:125
 msgid ""
 "The current importer only supports a single active card template. Please "
 "disable all but one card template."
@@ -739,20 +725,20 @@ msgstr ""
 "Importatorul curent suportă un singur șablon activ. Dezactivați toate "
 "șabloanele cu excepția unuia singur."
 
-#: ../libanki/anki/deck.py:2353
+#: ../lib/anki/deck.py:3092
 msgid "The current model didn't exist"
 msgstr "Modelul curent nu există"
 
-#: ../libanki/anki/importing/csvfile.py:45 ../libanki/anki/importing/wcu.py:29
+#: ../lib/anki/importing/wcu.py:29
 msgid "The file was not in UTF8 format."
 msgstr "Fișierul nu este în format UTF8."
 
-#: ../libanki/anki/deck.py:744
+#: ../lib/anki/deck.py:1072
 #, python-format
 msgid "The next review is in <b>%s</b>."
 msgstr "Următoarea recapitulare este în <b>%s</b>."
 
-#: ../libanki/anki/deck.py:779
+#: ../lib/anki/deck.py:1112
 #, python-format
 msgid "There is %d delayed new card."
 msgid_plural "There are %d delayed new cards."
@@ -760,15 +746,7 @@ msgstr[0] "Există %d cartelă nouă amânată."
 msgstr[1] "Există %d cartele noi amânate."
 msgstr[2] "Există %d de cartele noi amânate."
 
-#: ../libanki/anki/deck.py:793
-#, python-format
-msgid "There is %d inactive card."
-msgid_plural "There are %d inactive cards."
-msgstr[0] "Există %d cartelă inactivă."
-msgstr[1] "Există %d cartele inactive."
-msgstr[2] "Există %d de cartele inactive."
-
-#: ../libanki/anki/deck.py:800
+#: ../lib/anki/deck.py:1133
 #, python-format
 msgid "There is %d leech."
 msgid_plural "There are %d leeches."
@@ -776,7 +754,7 @@ msgstr[0] "Există %d parazit."
 msgstr[1] "Există %d paraziți."
 msgstr[2] "Există %d de paraziți."
 
-#: ../libanki/anki/deck.py:786
+#: ../lib/anki/deck.py:1119
 #, python-format
 msgid "There is %d suspended card."
 msgid_plural "There are %d suspended cards."
@@ -784,7 +762,7 @@ msgstr[0] "Există %d cartelă suspendată."
 msgstr[1] "Există %d cartele suspendate."
 msgstr[2] "Există %d de cartele suspendate."
 
-#: ../libanki/anki/deck.py:737
+#: ../lib/anki/deck.py:1065
 #, python-format
 msgid "There will be <b>%d new</b> card."
 msgid_plural "There will be <b>%d new</b> cards."
@@ -792,7 +770,7 @@ msgstr[0] "Va fi <b>%d</b> cartelă <b>nouă</b>."
 msgstr[1] "Vor fi <b>%d</b> cartele <b>noi</b>."
 msgstr[2] "Vor fi <b>%d</b> de cartele <b>noi</b>."
 
-#: ../libanki/anki/deck.py:740
+#: ../lib/anki/deck.py:1068
 #, python-format
 msgid "There will be <b>%s review</b>."
 msgid_plural "There will be <b>%s reviews</b>."
@@ -800,89 +778,88 @@ msgstr[0] "Va fi <b>%s recapitulare</b>."
 msgstr[1] "Vor fi <b>%s recapitulări</b>."
 msgstr[2] "Vor fi <b>%s de recapitulări</b>."
 
-#: ../libanki/anki/stats.py:291
+#: ../lib/anki/stats.py:291
 msgid "Total Time"
 msgstr "Timp total"
 
-#: ../libanki/anki/stats.py:332
+#: ../lib/anki/stats.py:332
 msgid "Total number of cards:"
 msgstr "Număr total de cartele:"
 
-#: ../libanki/anki/stats.py:333
+#: ../lib/anki/stats.py:333
 msgid "Total number of facts:"
 msgstr "Număr total de fapte:"
 
-#: ../libanki/anki/deck.py:1013
+#: ../lib/anki/deck.py:1352
 msgid "Unknown"
 msgstr "Necunoscut"
 
-#: ../libanki/anki/stats.py:340
+#: ../lib/anki/stats.py:340
 msgid "Unseen cards:"
 msgstr "Cartele care nu au fost văzute:"
 
-#: ../libanki/anki/media.py:196
+#: ../lib/anki/media.py:196
 msgid "Update tags..."
 msgstr "Se actualizează etichetele..."
 
-#: ../libanki/anki/deck.py:2431
+#: ../lib/anki/deck.py:3181
 msgid "Updating ordinals..."
 msgstr "Se actualizează clasificarea..."
 
-#: ../libanki/anki/deck.py:2428
+#: ../lib/anki/deck.py:3178
 msgid "Updating priorities..."
 msgstr "Se actualizează prioritățile..."
 
-#: ../libanki/anki/deck.py:2968
+#: ../lib/anki/deck.py:3747
 msgid "Upgrading Deck..."
 msgstr "Se actualizează pachetul..."
 
-#: ../libanki/anki/stats.py:338
+#: ../lib/anki/stats.py:338
 msgid "Young cards: <!--card count-->"
 msgstr "Cartele necoapte: <!--card count-->"
 
-#: ../libanki/anki/stats.py:365
+#: ../lib/anki/stats.py:352
 msgid "Young cards: <!--correct answers-->"
 msgstr "Cartele necoapte: <!--correct answers-->"
 
-#: ../libanki/anki/models.py:155
+#: ../lib/anki/models.py:155
 msgid "[invalid question/answer format]"
 msgstr "[format întrebare/răspuns invalid]"
 
-#: ../libanki/anki/sync.py:234 ../libanki/anki/sync.py:238
+#: ../lib/anki/sync.py:239 ../lib/anki/sync.py:243
 msgid "all"
 msgstr "tot"
 
-#: ../libanki/anki/stats.py:414 ../libanki/anki/stats.py:416
-#: ../libanki/anki/stats.py:418 ../libanki/anki/stats.py:420
-#: ../libanki/anki/stats.py:422 ../libanki/anki/stats.py:424
-#: ../libanki/anki/stats.py:426 ../libanki/anki/stats.py:428
+#: ../lib/anki/stats.py:401 ../lib/anki/stats.py:403 ../lib/anki/stats.py:405
+#: ../lib/anki/stats.py:407 ../lib/anki/stats.py:409 ../lib/anki/stats.py:411
+#: ../lib/anki/stats.py:413 ../lib/anki/stats.py:415
 msgid "cards/day"
 msgstr "cartele/zi"
 
-#: ../libanki/anki/stats.py:380
+#: ../lib/anki/stats.py:367
 msgid "day"
 msgid_plural "days"
 msgstr[0] "zi"
 msgstr[1] "zile"
 msgstr[2] "de zile"
 
-#: ../libanki/anki/stats.py:344
+#: ../lib/anki/stats.py:344
 msgid "days"
 msgstr "zile"
 
-#: ../libanki/anki/stats.py:274
+#: ../lib/anki/stats.py:274
 #, python-format
 msgid "in %s"
 msgstr "în %s"
 
-#: ../libanki/anki/stats.py:379
+#: ../lib/anki/stats.py:366
 msgid "rep"
 msgid_plural "reps"
 msgstr[0] "repetiție"
 msgstr[1] "repetiții"
 msgstr[2] "de repetiții"
 
-#: ../libanki/anki/deck.py:764
+#: ../lib/anki/deck.py:1098
 msgid "unknown"
 msgstr "necunoscut"
 
@@ -906,6 +883,22 @@ msgstr "necunoscut"
 #~ "Eroare la execuția 'latex' sau 'dvipng'.\n"
 #~ "Un jurnal poate fi găsit aici:\n"
 #~ "%s"
+
+#~ msgid "Rebuilding counts..."
+#~ msgstr "Se reconstruiesc sumele..."
+
+#, python-format
+#~ msgid "There is %d inactive card."
+#~ msgid_plural "There are %d inactive cards."
+#~ msgstr[0] "Există %d cartelă inactivă."
+#~ msgstr[1] "Există %d cartele inactive."
+#~ msgstr[2] "Există %d de cartele inactive."
+
+#~ msgid "Card State"
+#~ msgstr "Stare cartelă"
+
+#~ msgid "Active cards:"
+#~ msgstr "Cartele active:"
 
 #~ msgid "Average Reviews"
 #~ msgstr "Medie recapitulări"
@@ -933,3 +926,12 @@ msgstr "necunoscut"
 #, python-format
 #~ msgid "Highest factor: %.1fx"
 #~ msgstr "Factor maxim: %.1fx"
+
+#~ msgid "Inactive cards:"
+#~ msgstr "Cartele inactive:"
+
+#~ msgid "Suspended cards:"
+#~ msgstr "Cartele suspendate:"
+
+#~ msgid "DingsBums?! Deck (*.xml)"
+#~ msgstr "Pachet DingsBums?! (*.xml)"
