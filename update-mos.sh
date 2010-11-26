@@ -13,7 +13,7 @@ echo "libanki..."
 for file in libanki/*.po
 do
     outdir=$(echo $file | \
-        perl -pe 's%.*/(.*)\.po%../libanki/anki/locale/\1/LC_MESSAGES%')
+        perl -pe 's%.*/(.*)\.po%../lib/anki/locale/\1/LC_MESSAGES%')
     outfile="$outdir/libanki.mo"
     mkdir -p $outdir
     msgfmt $file --output-file=$outfile
@@ -23,7 +23,7 @@ echo "ankiqt..."
 for file in ankiqt/*.po
 do
     outdir=$(echo $file | \
-        perl -pe 's%.*/(.*)\.po%../ankiqt/ankiqt/locale/\1/LC_MESSAGES%')
+        perl -pe 's%.*/(.*)\.po%../qt/ankiqt/locale/\1/LC_MESSAGES%')
     outfile="$outdir/ankiqt.mo"
     mkdir -p $outdir
     msgfmt $file --output-file=$outfile
