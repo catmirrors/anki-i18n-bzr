@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2010-12-02 12:07+0900\n"
+"POT-Creation-Date: 2010-12-04 12:26+0900\n"
 "PO-Revision-Date: 2010-12-02 08:14+0000\n"
 "Last-Translator: Damien Elmes <Unknown>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Launchpad-Export-Date: 2010-12-03 05:14+0000\n"
+"X-Launchpad-Export-Date: 2010-12-04 05:21+0000\n"
 "X-Generator: Launchpad (build Unknown)\n"
 
 #: ../qt/ankiqt/ui/status.py:245
@@ -70,7 +70,7 @@ msgstr " (Alt+%d)"
 msgid " (Command+Option+%d)"
 msgstr " (Command+Option+%d)"
 
-#: ../qt/ankiqt/ui/main.py:2339
+#: ../qt/ankiqt/ui/main.py:2353
 msgid " (and proxy settings)"
 msgstr " (프록시 설정도 포함)"
 
@@ -86,7 +86,7 @@ msgstr " <b>복습이나 편집할 때:</b>"
 msgid " It has been suspended."
 msgstr " 보류되었습니다."
 
-#: ../qt/ankiqt/ui/main.py:2568
+#: ../qt/ankiqt/ui/main.py:2582
 msgid " Please ensure it is set correctly and then restart Anki."
 msgstr " 바르게 설정했는지 확인하고, 앙키를 다시 시작하세요."
 
@@ -94,7 +94,7 @@ msgstr " 바르게 설정했는지 확인하고, 앙키를 다시 시작하세�
 msgid "%"
 msgstr "%"
 
-#: ../qt/ankiqt/ui/main.py:2943
+#: ../qt/ankiqt/ui/main.py:2957
 #, python-format
 msgid "%(a)d file exported to %(b)s.originals folder."
 msgid_plural "%(a)d files exported to %(b)s.originals folder."
@@ -106,12 +106,12 @@ msgid "%(a)d of %(b)d fact updated"
 msgid_plural "%(a)d of %(b)d facts updated"
 msgstr[0] "지식 %(b)d개 중 %(a)d개 업데이트"
 
-#: ../qt/ankiqt/ui/modelproperties.py:90
+#: ../qt/ankiqt/ui/modelproperties.py:87
 #, python-format
 msgid "%(name)s [%(cards)d cards%(status)s]"
 msgstr ""
 
-#: ../qt/ankiqt/ui/deckproperties.py:78
+#: ../qt/ankiqt/ui/deckproperties.py:77
 #, python-format
 msgid "%(name)s [%(facts)d fact]"
 msgid_plural "%(name)s [%(facts)d facts]"
@@ -124,7 +124,7 @@ msgstr[0] "%(name)s [%(facts)d 지식]"
 msgid "%(partOf)d of %(totalSum)d"
 msgstr "%(partOf)d/%(totalSum)d"
 
-#: ../qt/ankiqt/ui/main.py:2482
+#: ../qt/ankiqt/ui/main.py:2496
 #, python-format
 msgid "%(path)s (%(due)d of %(cards)d due) - %(title)s"
 msgstr "%(path)s (%(due)d개 예정, 전체 %(cards)d개) - %(title)s"
@@ -140,13 +140,13 @@ msgstr[0] "%6d일 전"
 msgid "%d exported."
 msgstr "%d 내보내기 완료."
 
-#: ../qt/ankiqt/ui/main.py:2925
+#: ../qt/ankiqt/ui/main.py:2939
 #, python-format
 msgid "%d missing file found.<br>"
 msgid_plural "%d missing files found.<br>"
 msgstr[0] "빠진 파일 %d개 발견.<br>"
 
-#: ../qt/ankiqt/ui/main.py:2914
+#: ../qt/ankiqt/ui/main.py:2928
 #, python-format
 msgid "%d missing reference."
 msgid_plural "%d missing references."
@@ -158,12 +158,12 @@ msgid "%d selected"
 msgid_plural "%d selected"
 msgstr[0] "%d개 선택"
 
-#: ../qt/ankiqt/ui/main.py:2927
+#: ../qt/ankiqt/ui/main.py:2941
 #, python-format
 msgid "%d successfully retrieved."
 msgstr "%d개 복구 완료"
 
-#: ../qt/ankiqt/ui/main.py:2916
+#: ../qt/ankiqt/ui/main.py:2930
 #, python-format
 msgid "%d unused file removed."
 msgid_plural "%d unused files removed."
@@ -430,7 +430,7 @@ msgstr "'%s'"
 msgid "(new card)"
 msgstr "(새 카드)"
 
-#: ../qt/ankiqt/ui/modelproperties.py:89
+#: ../qt/ankiqt/ui/modelproperties.py:86
 msgid "; disabled"
 msgstr "; 꺼짐"
 
@@ -449,7 +449,14 @@ msgstr ""
 msgid "<a href='http://ichi2.net/anki/'>Visit website</a>"
 msgstr "<a href='http://ichi2.net/anki/'>홈페이지 방문</a>"
 
-#: ../qt/ankiqt/ui/main.py:2220
+#: ../qt/ankiqt/ui/main.py:1353
+#, python-format
+msgid "<b>%d</b> new card"
+msgid_plural "<b>%d</b> new cards"
+msgstr[0] ""
+msgstr[1] ""
+
+#: ../qt/ankiqt/ui/main.py:2234
 #, python-format
 msgid ""
 "<b>%s</b> has been changed on both\n"
@@ -465,6 +472,13 @@ msgid ""
 "<b>%s</b>... is a <a href=\"http://ichi2.net/anki/wiki/Leeches\">leech</a>."
 msgstr ""
 "<b>%s</b>... 이 카드는 <a href=\"http://ichi2.net/anki/wiki/Leeches\">거머리입니다</a>."
+
+#: ../qt/ankiqt/ui/main.py:1350
+#, python-format
+msgid "<b><font color=#0000ff>%d</font></b> review"
+msgid_plural "<b><font color=#0000ff>%d</font></b> reviews"
+msgstr[0] ""
+msgstr[1] ""
 
 #: ../qt/ankiqt/ui/modelchooser.py:51
 msgid "<b>Cards</b>:"
@@ -594,7 +608,7 @@ msgstr ""
 "<br>\n"
 "오류:<pre>%s</pre>"
 
-#: ../qt/ankiqt/ui/main.py:1347
+#: ../qt/ankiqt/ui/main.py:1358
 msgid ""
 "<br>\n"
 "<font size=+1>\n"
@@ -646,7 +660,7 @@ msgstr "<h1>백업</h1>묶음을 열 때, 마지막 백업에서 바뀐 내용�
 msgid "<h1>Cumulative Due</h1>"
 msgstr "<h1>누적 복습 예정</h1>"
 
-#: ../qt/ankiqt/ui/main.py:1814
+#: ../qt/ankiqt/ui/main.py:1825
 msgid "<h1>Current card</h1>"
 msgstr "<h1>현재 카드</h1>"
 
@@ -684,11 +698,11 @@ msgstr "<h1>복습 간격</h1>"
 msgid "<h1>Language</h1>"
 msgstr "<h1>언어</h1>"
 
-#: ../qt/ankiqt/ui/main.py:1817
+#: ../qt/ankiqt/ui/main.py:1828
 msgid "<h1>Last card</h1>"
 msgstr "<h1>지난 카드</h1>"
 
-#: ../qt/ankiqt/ui/main.py:2091
+#: ../qt/ankiqt/ui/main.py:2102
 msgid "<h1>Learning More</h1>Click the stopwatch at the top to finish."
 msgstr "<h1>새 카드를 더 공부하는 중</h1>마치려면 도구 막대의 시계 아이콘을 클릭하세요."
 
@@ -714,7 +728,7 @@ msgstr "<h1>복습 횟수</h1>"
 msgid "<h1>Review Time</h1>"
 msgstr "<h1>복습 시간</h1>"
 
-#: ../qt/ankiqt/ui/main.py:2097
+#: ../qt/ankiqt/ui/main.py:2108
 msgid "<h1>Reviewing Early</h1>Click the stopwatch at the top to finish."
 msgstr "<h1>미리 복습하는 중</h1>도구 모음의 시계 아이콘을 클릭하면 복습을 종료합니다."
 
@@ -881,7 +895,7 @@ msgstr "빈 답 허용"
 msgid "Alt+%d"
 msgstr "Alt+%d"
 
-#: ../qt/ankiqt/ui/main.py:2956
+#: ../qt/ankiqt/ui/main.py:2970
 msgid "Alt+m"
 msgstr "Alt+m"
 
@@ -916,7 +930,7 @@ msgstr ""
 "묶음에 오류가 있는지 검사할까요?\n"
 "이 작업은 시간이 걸릴 수 있습니다."
 
-#: ../qt/ankiqt/ui/main.py:2889 ../qt/ankiqt/forms/main.py:1465
+#: ../qt/ankiqt/ui/main.py:2903 ../qt/ankiqt/forms/main.py:1465
 #: ../qt/ankiqt/forms/syncdeck.py:43
 msgid "Anki"
 msgstr "앙키"
@@ -927,7 +941,7 @@ msgid ""
 "source."
 msgstr "앙키는 쉽고, 똑똑한 분산 학습 프로그램입니다. 무료 오픈 소스입니다."
 
-#: ../qt/ankiqt/ui/main.py:1404
+#: ../qt/ankiqt/ui/main.py:1415
 #, python-format
 msgid ""
 "Anki was unable to save your configuration file:\n"
@@ -1041,7 +1055,7 @@ msgstr "탐색기 글꼴"
 msgid "Building Index..."
 msgstr "목록 생성 중..."
 
-#: ../qt/ankiqt/ui/main.py:1881
+#: ../qt/ankiqt/ui/main.py:1892
 msgid "Bury"
 msgstr "잠시 보류"
 
@@ -1079,8 +1093,8 @@ msgstr "한 번에 한 모델만 바꿀 수 있습니다."
 msgid "Can only operate on one model at a time."
 msgstr "한 번에 한 모델만 처리할 수 있습니다."
 
-#: ../qt/ankiqt/ui/main.py:2226 ../qt/ankiqt/ui/main.py:2243
-#: ../qt/ankiqt/ui/main.py:2904
+#: ../qt/ankiqt/ui/main.py:2240 ../qt/ankiqt/ui/main.py:2257
+#: ../qt/ankiqt/ui/main.py:2918
 msgid "Cancel"
 msgstr "취소"
 
@@ -1112,11 +1126,11 @@ msgstr "카드"
 msgid "Cards are waiting"
 msgstr "카드가 대기 중입니다."
 
-#: ../qt/ankiqt/ui/main.py:1660
+#: ../qt/ankiqt/ui/main.py:1671
 msgid "Cards/day:"
 msgstr "카드/일:"
 
-#: ../qt/ankiqt/ui/main.py:1659
+#: ../qt/ankiqt/ui/main.py:1670
 msgid "Cards/session:"
 msgstr "카드/세션:"
 
@@ -1393,7 +1407,7 @@ msgstr "글꼴, 글자색, 정렬 방식 바꾸기"
 msgid "Customize syncing, scheduling, priorities and models"
 msgstr "동기화, 복습 일정, 우선 순위, 모델 바꾸기"
 
-#: ../qt/ankiqt/ui/main.py:2885
+#: ../qt/ankiqt/ui/main.py:2899
 #, python-format
 msgid ""
 "Database optimized.\n"
@@ -1406,7 +1420,7 @@ msgstr ""
 msgid "Deck Graphs"
 msgstr "묶음 통계 그래프"
 
-#: ../qt/ankiqt/ui/deckproperties.py:159
+#: ../qt/ankiqt/ui/deckproperties.py:156
 #: ../qt/ankiqt/forms/deckproperties.py:385
 msgid "Deck Properties"
 msgstr "묶음 속성"
@@ -1419,12 +1433,12 @@ msgstr "묶음 파일 (*.anki)"
 msgid "Deck is already open."
 msgstr "이미 열려 있는 묶음입니다."
 
-#: ../qt/ankiqt/ui/main.py:1305 ../qt/ankiqt/ui/main.py:1871
+#: ../qt/ankiqt/ui/main.py:1305 ../qt/ankiqt/ui/main.py:1882
 #: ../qt/ankiqt/forms/cardlist.py:326
 msgid "Delete"
 msgstr "삭제"
 
-#: ../qt/ankiqt/ui/main.py:1372
+#: ../qt/ankiqt/ui/main.py:1383
 #, python-format
 msgid "Delete %s?"
 msgstr "%s 묶음을 삭제할까요?"
@@ -1433,11 +1447,11 @@ msgstr "%s 묶음을 삭제할까요?"
 msgid "Delete Cards"
 msgstr "카드 삭제"
 
-#: ../qt/ankiqt/ui/main.py:2937
+#: ../qt/ankiqt/ui/main.py:2951
 msgid "Delete LaTeX image cache?"
 msgstr "LaTeX 이미지 캐시를 삭제할까요?"
 
-#: ../qt/ankiqt/ui/main.py:2902
+#: ../qt/ankiqt/ui/main.py:2916
 msgid "Delete Refs"
 msgstr "참조 문구 삭제"
 
@@ -1457,7 +1471,7 @@ msgstr "현재 표시 중인 카드 삭제"
 msgid "Determining differences..."
 msgstr "바뀐 내용 찾는 중..."
 
-#: ../qt/ankiqt/ui/modelproperties.py:141
+#: ../qt/ankiqt/ui/modelproperties.py:138
 msgid "Disa&ble"
 msgstr "끄기(&B)"
 
@@ -1518,7 +1532,7 @@ msgstr "새 기능을 추가하거나 앙키의 작동 방식을 바꾸는 플�
 msgid "Downloaded %dKB"
 msgstr "%dKB 다운로드했습니다"
 
-#: ../qt/ankiqt/ui/main.py:2380
+#: ../qt/ankiqt/ui/main.py:2394
 #, python-format
 msgid "Downloaded %dKB from server..."
 msgstr "서버에서 %dKB 다운로드했습니다..."
@@ -1536,6 +1550,11 @@ msgstr "다운로드"
 #: ../qt/ankiqt/ui/graphs.py:150
 msgid "Due"
 msgstr "복습 예정"
+
+#: ../qt/ankiqt/ui/main.py:1354
+#, python-format
+msgid "Due: %(rev)s, %(new)s"
+msgstr ""
 
 #: ../qt/ankiqt/ui/cardlist.py:1194
 #, python-format
@@ -1580,7 +1599,7 @@ msgstr ""
 msgid "Editing"
 msgstr ""
 
-#: ../qt/ankiqt/ui/modelproperties.py:143
+#: ../qt/ankiqt/ui/modelproperties.py:140
 msgid "Ena&ble"
 msgstr "켜기(&B)"
 
@@ -1659,7 +1678,7 @@ msgid ""
 "error."
 msgstr "동기화한 뒤 사라진 지식이 있어서, 동기화가 취소되었습니다. 현재 오류를 신고해주세요."
 
-#: ../qt/ankiqt/ui/main.py:2365
+#: ../qt/ankiqt/ui/main.py:2379
 msgid "Failed to upload media. Please run 'check media db'."
 msgstr "미디어 파일 업로드 실패. '미디어 데이터베이스 검사'를 실행하세요."
 
@@ -1814,7 +1833,7 @@ msgstr "어려움"
 msgid "Help"
 msgstr "도움말"
 
-#: ../qt/ankiqt/ui/main.py:1364
+#: ../qt/ankiqt/ui/main.py:1375
 #, python-format
 msgid "Hide %s from the list?"
 msgstr "%s 묶음을 목록에서 뺄까요?"
@@ -1916,13 +1935,13 @@ msgstr "복습 간격"
 msgid "Invalid regular expression."
 msgstr "잘못된 정규 표현식입니다."
 
-#: ../qt/ankiqt/ui/main.py:2565
+#: ../qt/ankiqt/ui/main.py:2579
 #, python-format
 msgid "It is %(sec)d second %(type)s.\n"
 msgid_plural "It is %(sec)d seconds %(type)s.\n"
 msgstr[0] "%(sec)d 초 %(type)s.\n"
 
-#: ../qt/ankiqt/ui/main.py:2321
+#: ../qt/ankiqt/ui/main.py:2335
 #, python-format
 msgid ""
 "It is off by %d second.\n"
@@ -1942,11 +1961,11 @@ msgstr "기울게 (Ctrl+i)"
 msgid "Keep"
 msgstr "묶음마다 백업을"
 
-#: ../qt/ankiqt/ui/main.py:2224 ../qt/ankiqt/ui/main.py:2229
+#: ../qt/ankiqt/ui/main.py:2238 ../qt/ankiqt/ui/main.py:2243
 msgid "Keep Local"
 msgstr "로컬 버전 유지"
 
-#: ../qt/ankiqt/ui/main.py:2225 ../qt/ankiqt/ui/main.py:2231
+#: ../qt/ankiqt/ui/main.py:2239 ../qt/ankiqt/ui/main.py:2245
 msgid "Keep Remote"
 msgstr "원격 버전 유지"
 
@@ -1974,7 +1993,7 @@ msgstr "거머리"
 msgid "Leech threshold"
 msgstr ""
 
-#: ../qt/ankiqt/ui/main.py:1829
+#: ../qt/ankiqt/ui/main.py:1840
 msgid "Loading graphs (may take time)..."
 msgstr "그래프 불러오는 중 (시간이 걸릴 수 있습니다)..."
 
@@ -2028,11 +2047,11 @@ msgstr ""
 msgid "Min"
 msgstr "최소"
 
-#: ../qt/ankiqt/ui/modelproperties.py:269
+#: ../qt/ankiqt/ui/modelproperties.py:264
 msgid "Model"
 msgstr "모델"
 
-#: ../qt/ankiqt/ui/modelproperties.py:34
+#: ../qt/ankiqt/ui/modelproperties.py:31
 #: ../qt/ankiqt/forms/modelproperties.py:108
 msgid "Model Properties"
 msgstr "모델 속성"
@@ -2078,15 +2097,15 @@ msgstr "새 카드"
 msgid "New card spacing"
 msgstr ""
 
-#: ../qt/ankiqt/ui/modelproperties.py:73
+#: ../qt/ankiqt/ui/modelproperties.py:70
 msgid "New name?"
 msgstr ""
 
-#: ../qt/ankiqt/ui/main.py:1663
+#: ../qt/ankiqt/ui/main.py:1674
 msgid "New today:"
 msgstr "오늘 새 카드:"
 
-#: ../qt/ankiqt/ui/main.py:1664
+#: ../qt/ankiqt/ui/main.py:1675
 msgid "New total:"
 msgstr "전체 새 카드:"
 
@@ -2094,7 +2113,7 @@ msgstr "전체 새 카드:"
 msgid "Next field must be blank."
 msgstr "다음 필드가 비어 있어야 합니다."
 
-#: ../qt/ankiqt/ui/main.py:2003 ../qt/ankiqt/ui/main.py:2010
+#: ../qt/ankiqt/ui/main.py:2014 ../qt/ankiqt/ui/main.py:2021
 msgid "No cards matched the provided tags."
 msgstr "해당 태그가 붙은 카드를 찾을 수 없습니다."
 
@@ -2106,7 +2125,7 @@ msgstr "미리보기할 카드가 없습니다."
 msgid "No changes found."
 msgstr "바뀐 내용 없음"
 
-#: ../qt/ankiqt/ui/main.py:1820
+#: ../qt/ankiqt/ui/main.py:1831
 msgid "No current card or last card."
 msgstr "아무 카드도 없음"
 
@@ -2114,11 +2133,11 @@ msgstr "아무 카드도 없음"
 msgid "No fact tags"
 msgstr "태그 없음"
 
-#: ../qt/ankiqt/ui/main.py:2922
+#: ../qt/ankiqt/ui/main.py:2936
 msgid "No media URLs defined for this deck."
 msgstr "현재 묶음에는 지정된 미디어 URL이 없습니다."
 
-#: ../qt/ankiqt/ui/main.py:2864
+#: ../qt/ankiqt/ui/main.py:2878
 msgid "No problems found."
 msgstr "문제점을 찾지 못함."
 
@@ -2159,7 +2178,7 @@ msgstr "이 묶음 열기%s"
 msgid "Options"
 msgstr ""
 
-#: ../qt/ankiqt/ui/main.py:1590
+#: ../qt/ankiqt/ui/main.py:1601
 msgid "Ordering..."
 msgstr "정렬 중..."
 
@@ -2195,15 +2214,15 @@ msgstr "개인 묶음..."
 msgid "Please add a new field first."
 msgstr "먼저 다른 필드를 추가하세요."
 
-#: ../qt/ankiqt/ui/modelproperties.py:181
+#: ../qt/ankiqt/ui/modelproperties.py:178
 msgid "Please add a new template first."
 msgstr "먼서 다른 서식을 추가하세요."
 
-#: ../qt/ankiqt/ui/deckproperties.py:119
+#: ../qt/ankiqt/ui/deckproperties.py:118
 msgid "Please add another model first."
 msgstr "먼저 다른 모델을 추가하세요."
 
-#: ../qt/ankiqt/ui/main.py:1935
+#: ../qt/ankiqt/ui/main.py:1946
 msgid ""
 "Please choose a name for this deck. After saving, the importing window will "
 "open."
@@ -2213,7 +2232,7 @@ msgstr "현재 묶음의 이름을 지정하세요. 저장이 끝나면, 불러�
 msgid "Please double-check your username/password."
 msgstr "아이디와 비밀번호를 다시 확인하세요."
 
-#: ../qt/ankiqt/ui/modelproperties.py:209
+#: ../qt/ankiqt/ui/modelproperties.py:206
 msgid "Please enable a different template first."
 msgstr "먼저 다른 서식을 켜두세요."
 
@@ -2235,13 +2254,17 @@ msgstr ""
 "3.97.dmg.gz\">lame</a>\n"
 "을 설치하세요."
 
-#: ../qt/ankiqt/ui/main.py:1847
+#: ../qt/ankiqt/ui/main.py:1858
 msgid "Please install python-matplotlib to access graphs."
 msgstr "그래프를 보려면 python-matplotlib를 설치하세요."
 
-#: ../qt/ankiqt/ui/main.py:2850
+#: ../qt/ankiqt/ui/main.py:2864
 msgid "Please restart Anki before checking the DB."
 msgstr "데이터베이스를 검사하기 전에 앙키를 다시 시작하세요."
+
+#: ../qt/ankiqt/ui/deckproperties.py:25 ../qt/ankiqt/ui/main.py:2167
+msgid "Please save the deck first."
+msgstr ""
 
 #: ../qt/ankiqt/ui/getshared.py:246
 msgid "Plugin downloaded. Please restart Anki."
@@ -2288,7 +2311,7 @@ msgstr "미리보기"
 msgid "Preview Cards"
 msgstr "카드 미리보기"
 
-#: ../qt/ankiqt/ui/main.py:2866
+#: ../qt/ankiqt/ui/main.py:2880
 #, python-format
 msgid ""
 "Problems found:\n"
@@ -2327,7 +2350,7 @@ msgstr "질문 글꼴"
 msgid "Question size"
 msgstr "질문 글자 크기"
 
-#: ../qt/ankiqt/ui/main.py:1597
+#: ../qt/ankiqt/ui/main.py:1608
 msgid "Randomizing..."
 msgstr "무작위로 섞는 중..."
 
@@ -2349,7 +2372,7 @@ msgstr "녹음 (F5)"
 msgid "Recording...<br>Time: %0.1f"
 msgstr "녹음 중...<br>시간: %0.1f"
 
-#: ../qt/ankiqt/ui/cardlist.py:612 ../qt/ankiqt/ui/main.py:2539
+#: ../qt/ankiqt/ui/cardlist.py:612 ../qt/ankiqt/ui/main.py:2553
 #, python-format
 msgid "Redo %s"
 msgstr "%s 다시 실행"
@@ -2410,7 +2433,7 @@ msgstr "지정된 최초 간격 범위로 초기화"
 msgid "Reverse text direction (RTL)"
 msgstr ""
 
-#: ../qt/ankiqt/ui/main.py:1968
+#: ../qt/ankiqt/ui/main.py:1979
 msgid "Review Mode"
 msgstr "복습 방식"
 
@@ -2426,7 +2449,7 @@ msgstr ""
 msgid "Reviews"
 msgstr "복습할 카드"
 
-#: ../qt/ankiqt/ui/main.py:1662
+#: ../qt/ankiqt/ui/main.py:1673
 msgid "Reviews due:"
 msgstr "복습 예정:"
 
@@ -2504,7 +2527,7 @@ msgstr "지식 선택(&F)"
 msgid "Selective Study"
 msgstr "공부할 카드 선택"
 
-#: ../qt/ankiqt/ui/main.py:1696
+#: ../qt/ankiqt/ui/main.py:1707
 msgid "Session Statistics"
 msgstr "세션 통계"
 
@@ -2536,7 +2559,7 @@ msgstr "Shift+Alt+m"
 msgid "Show All Cards"
 msgstr "모든 카드 보기"
 
-#: ../qt/ankiqt/ui/main.py:1604
+#: ../qt/ankiqt/ui/main.py:1615
 msgid "Show All Due Cards"
 msgstr "예정된 카드 모두 표시"
 
@@ -2544,7 +2567,7 @@ msgstr "예정된 카드 모두 표시"
 msgid "Show Answer"
 msgstr "답 보기"
 
-#: ../qt/ankiqt/ui/main.py:1605
+#: ../qt/ankiqt/ui/main.py:1616
 msgid "Show Chosen Categories"
 msgstr ""
 
@@ -2568,11 +2591,11 @@ msgstr "복습할 때 예정된 카드 개수와 진행 상황 보기"
 msgid "Show failed cards early"
 msgstr ""
 
-#: ../qt/ankiqt/ui/main.py:1976
+#: ../qt/ankiqt/ui/main.py:1987
 msgid "Show in order added"
 msgstr "추가한 순서대로"
 
-#: ../qt/ankiqt/ui/main.py:1978
+#: ../qt/ankiqt/ui/main.py:1989
 msgid "Show in random order"
 msgstr "무작위로"
 
@@ -2580,7 +2603,7 @@ msgstr "무작위로"
 msgid "Show next time before answer"
 msgstr "다음 복습 일정 보기"
 
-#: ../qt/ankiqt/ui/main.py:1972
+#: ../qt/ankiqt/ui/main.py:1983
 msgid "Show oldest modified first"
 msgstr "수정한 지 오래된 순서대로"
 
@@ -2624,7 +2647,7 @@ msgstr "트레이 아이콘 보기"
 msgid "Show/Hide"
 msgstr "보이기/숨기기"
 
-#: ../qt/ankiqt/ui/main.py:2323
+#: ../qt/ankiqt/ui/main.py:2337
 msgid ""
 "Since this can cause many problems with syncing,\n"
 "syncing is disabled until you fix the problem."
@@ -2677,13 +2700,13 @@ msgstr "상태"
 msgid "Stop reviewing this card until it's unsuspended in the browser"
 msgstr "카드 탐색기에서 보류를 풀기 전까지 복습 중지"
 
-#: ../qt/ankiqt/ui/main.py:1340
+#: ../qt/ankiqt/ui/main.py:1343
 #, python-format
 msgid "Studied <b>%(reps)d card</b> in <b>%(time)s</b> today."
 msgid_plural "Studied <b>%(reps)d cards</b> in <b>%(time)s</b> today."
 msgstr[0] "오늘 <b>카드 %(reps)d개</b>를 <b>%(time)s</b> 동안 공부했습니다."
 
-#: ../qt/ankiqt/ui/cardlist.py:875 ../qt/ankiqt/ui/main.py:1864
+#: ../qt/ankiqt/ui/cardlist.py:875 ../qt/ankiqt/ui/main.py:1875
 msgid "Suspend"
 msgstr "보류"
 
@@ -2699,7 +2722,7 @@ msgstr "이 묶음을 다시 열 때까지 현재 지식 보류"
 msgid "Suspended"
 msgstr "보류"
 
-#: ../qt/ankiqt/ui/main.py:2337
+#: ../qt/ankiqt/ui/main.py:2351
 msgid "Sync Failed. Please check your internet connection."
 msgstr "동기화 실패. 인터넷 연결 상태를 점검하세요."
 
@@ -2740,7 +2763,7 @@ msgstr "앙키 온라인과 동기화"
 msgid "Syncing <b>%s</b>..."
 msgstr "동기화 중 <b>%s</b>..."
 
-#: ../qt/ankiqt/ui/main.py:2343 ../qt/ankiqt/ui/main.py:2345
+#: ../qt/ankiqt/ui/main.py:2357 ../qt/ankiqt/ui/main.py:2359
 msgid "Syncing Media..."
 msgstr "미디어 파일 동기화..."
 
@@ -2749,7 +2772,7 @@ msgstr "미디어 파일 동기화..."
 msgid "Syncing failed: %(a)s"
 msgstr "동기화 실패: %(a)s"
 
-#: ../qt/ankiqt/ui/main.py:2900
+#: ../qt/ankiqt/ui/main.py:2914
 msgid "Tag Cards"
 msgstr "태그 추가"
 
@@ -2757,7 +2780,7 @@ msgstr "태그 추가"
 msgid "Tags"
 msgstr "태그"
 
-#: ../qt/ankiqt/ui/main.py:1966
+#: ../qt/ankiqt/ui/main.py:1977
 msgid "Tags to cram:"
 msgstr "벼락치기할 태그:"
 
@@ -2769,7 +2792,7 @@ msgstr "대상이 겹치지 않아야 합니다."
 msgid "Template"
 msgstr "서식"
 
-#: ../qt/ankiqt/ui/modelproperties.py:163
+#: ../qt/ankiqt/ui/modelproperties.py:160
 #, python-format
 msgid "Template_%d"
 msgstr ""
@@ -2814,25 +2837,25 @@ msgid ""
 msgstr ""
 "하루에 공부할 최대 새 카드 개수를 결정합니다. 기본값은 20으로, 나중에 복습량이 지나치게 늘지 않게 막는 것이 목적입니다."
 
-#: ../qt/ankiqt/ui/main.py:1703
+#: ../qt/ankiqt/ui/main.py:1714
 msgid "The number of cards that are waiting to be reviewed today"
 msgstr "현재 복습 대기 중인 카드 개수"
 
-#: ../qt/ankiqt/ui/main.py:1697
+#: ../qt/ankiqt/ui/main.py:1708
 msgid ""
 "The number of cards you studied in the current session (blue) and previous "
 "session (black)"
 msgstr "현재 세션에서 공부한 카드 개수(파랑)와, 지난 세션에서 공부한 개수(검정)"
 
-#: ../qt/ankiqt/ui/main.py:1699
+#: ../qt/ankiqt/ui/main.py:1710
 msgid "The number of cards you studied today (blue) and yesterday (black)"
 msgstr "오늘 공부한 카드 개수(파랑)와, 어제 공부한 개수(검정)"
 
-#: ../qt/ankiqt/ui/main.py:1701
+#: ../qt/ankiqt/ui/main.py:1712
 msgid "The number of minutes you studied today (blue) and yesterday (black)"
 msgstr "오늘 공부한 시간(파랑)과, 어제 공부한 시간(검정)"
 
-#: ../qt/ankiqt/ui/main.py:1705
+#: ../qt/ankiqt/ui/main.py:1716
 msgid "The number of new cards that are waiting to be learnt today"
 msgstr "오늘 공부할 새 카드 개수"
 
@@ -2840,11 +2863,11 @@ msgstr "오늘 공부할 새 카드 개수"
 msgid "The sync protocol has changed. Please upgrade."
 msgstr "동기화 프로토콜이 바뀌었습니다. 업그레이드하세요."
 
-#: ../qt/ankiqt/ui/main.py:2320 ../qt/ankiqt/ui/main.py:2564
+#: ../qt/ankiqt/ui/main.py:2334 ../qt/ankiqt/ui/main.py:2578
 msgid "The time or date on your computer is not correct.\n"
 msgstr "컴퓨터의 시간 및 날짜 설정이 잘못됐습니다.\n"
 
-#: ../qt/ankiqt/ui/main.py:1707
+#: ../qt/ankiqt/ui/main.py:1718
 msgid "The total number of new cards in the deck"
 msgstr "현재 묶음에 있는 새 카드 개수"
 
@@ -2883,7 +2906,7 @@ msgstr[0] "새 카드는 모두 <b>%d</b>개."
 msgid "This card was due in %s."
 msgstr "이 카드의 원래 복습 예정일은 %s 뒤입니다."
 
-#: ../qt/ankiqt/ui/main.py:2295
+#: ../qt/ankiqt/ui/main.py:2309
 msgid "This deck already exists on your computer. Overwrite the local copy?"
 msgstr "이 묶음은 현재 컴퓨터에 저장돼 있습니다. ?"
 
@@ -2904,7 +2927,7 @@ msgstr ""
 msgid "This file exists. Are you sure you want to overwrite it?"
 msgstr "파일이 이미 존재합니다. 덮어쓸까요?"
 
-#: ../qt/ankiqt/ui/deckproperties.py:131
+#: ../qt/ankiqt/ui/deckproperties.py:130
 #, python-format
 msgid ""
 "This model is used by %d facts.\n"
@@ -2915,7 +2938,7 @@ msgstr ""
 "정말 이 모델을 삭제하겠습니까?\n"
 "이 모델에 속한 모든 카드도 지워집니다."
 
-#: ../qt/ankiqt/ui/deckproperties.py:124
+#: ../qt/ankiqt/ui/deckproperties.py:123
 #, python-format
 msgid ""
 "This model is used by deck source:\n"
@@ -2926,7 +2949,7 @@ msgstr ""
 "%s\n"
 "소스를 먼저 삭제하세요."
 
-#: ../qt/ankiqt/ui/main.py:2852
+#: ../qt/ankiqt/ui/main.py:2866
 msgid ""
 "This operation will find and fix some common problems.<br>\n"
 "<br>\n"
@@ -2944,7 +2967,7 @@ msgstr ""
 "<b>작업을 마치고 나면, 되돌릴 수 없습니다.</b><br>\n"
 "계속 진행할까요?"
 
-#: ../qt/ankiqt/ui/main.py:2891
+#: ../qt/ankiqt/ui/main.py:2905
 msgid ""
 "This operation:<br>\n"
 " - deletes files not referenced by cards<br>\n"
@@ -2964,7 +2987,7 @@ msgstr ""
 "<b>작업을 마치고 나면, 되돌릴 수 없습니다.</b><br>\n"
 "먼저 미디어 디렉토리를 백업하는 것이 좋습니다."
 
-#: ../qt/ankiqt/ui/modelproperties.py:188
+#: ../qt/ankiqt/ui/modelproperties.py:185
 #, python-format
 msgid ""
 "This template is used by %d cards. If you delete it,\n"
@@ -2983,7 +3006,7 @@ msgstr ""
 "\n"
 "카드도 전부 삭제하겠습니까?"
 
-#: ../qt/ankiqt/ui/main.py:1661
+#: ../qt/ankiqt/ui/main.py:1672
 msgid "Time/day:"
 msgstr "시간/일:"
 
@@ -2995,7 +3018,7 @@ msgstr ""
 msgid "Title"
 msgstr "이름"
 
-#: ../qt/ankiqt/ui/main.py:1839
+#: ../qt/ankiqt/ui/main.py:1850
 msgid ""
 "To display graphs, Anki needs a .dll file which\n"
 "you don't have. Please install:\n"
@@ -3016,7 +3039,7 @@ msgstr "마크 전환"
 msgid "Toggle Suspend"
 msgstr "보류 전환"
 
-#: ../qt/ankiqt/ui/cardlist.py:369 ../qt/ankiqt/ui/main.py:1792
+#: ../qt/ankiqt/ui/cardlist.py:369 ../qt/ankiqt/ui/main.py:1803
 msgid "Toggle Toolbar"
 msgstr "도구모음 보기/감추기"
 
@@ -3072,7 +3095,7 @@ msgstr "LaTeX 캐시 취소"
 msgid "Underline text (Ctrl+u)"
 msgstr "밑줄 (Ctrl+u)"
 
-#: ../qt/ankiqt/ui/cardlist.py:606 ../qt/ankiqt/ui/main.py:2533
+#: ../qt/ankiqt/ui/cardlist.py:606 ../qt/ankiqt/ui/main.py:2547
 #, python-format
 msgid "Undo %s"
 msgstr "%s 취소"
@@ -3094,7 +3117,7 @@ msgstr "지식 업데이트"
 msgid "Update your deck based on matching entries in the file."
 msgstr "파일에서 대응하는 항목에 따라 묶음 업데이트하기"
 
-#: ../qt/ankiqt/ui/main.py:2573
+#: ../qt/ankiqt/ui/main.py:2587
 msgid ""
 "Updating Anki...\n"
 " - you can keep studying\n"
@@ -3104,11 +3127,11 @@ msgstr ""
 " - 공부를 그대로 계속할 수 있습니다\n"
 " - 이 창을 닫지는 마세요"
 
-#: ../qt/ankiqt/ui/main.py:2242 ../qt/ankiqt/ui/main.py:2246
+#: ../qt/ankiqt/ui/main.py:2256 ../qt/ankiqt/ui/main.py:2260
 msgid "Upload"
 msgstr "업로드"
 
-#: ../qt/ankiqt/ui/main.py:2377
+#: ../qt/ankiqt/ui/main.py:2391
 #, python-format
 msgid "Uploaded %dKB to server..."
 msgstr "서버에 %dKB를 업로드했습니다..."
@@ -3183,7 +3206,7 @@ msgstr "Damien Elems가 만들고, 아래 분들이 패치, 번역, 테스트, �
 msgid "X"
 msgstr "X"
 
-#: ../qt/ankiqt/ui/main.py:2237
+#: ../qt/ankiqt/ui/main.py:2251
 #, python-format
 msgid ""
 "You are about to upload <b>%s</b>\n"
@@ -3200,7 +3223,7 @@ msgstr ""
 msgid "You didn't specify anything to occlude."
 msgstr "빈칸으로 가릴 부분을 선택하지 않았습니다."
 
-#: ../qt/ankiqt/ui/main.py:1844
+#: ../qt/ankiqt/ui/main.py:1855
 msgid ""
 "Your version of Matplotlib is broken.\n"
 "Please see http://ichi2.net/anki/wiki/MatplotlibBroken"
@@ -3224,7 +3247,7 @@ msgstr "카드"
 msgid "days"
 msgstr "일"
 
-#: ../qt/ankiqt/ui/main.py:2562
+#: ../qt/ankiqt/ui/main.py:2576
 msgid "early"
 msgstr "빠름"
 
@@ -3249,7 +3272,7 @@ msgstr "%s 안에"
 msgid "label"
 msgstr "레이블"
 
-#: ../qt/ankiqt/ui/main.py:2560
+#: ../qt/ankiqt/ui/main.py:2574
 msgid "late"
 msgstr "늦음"
 

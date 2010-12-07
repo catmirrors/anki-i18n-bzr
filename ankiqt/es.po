@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Anki 0.9.7.7\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2010-12-02 12:07+0900\n"
+"POT-Creation-Date: 2010-12-04 12:26+0900\n"
 "PO-Revision-Date: 2010-11-28 07:06+0000\n"
 "Last-Translator: DiegoJ <diegojromerolopez@gmail.com>\n"
 "Language-Team: Spanish <pcsl88@gmail.com>\n"
@@ -10,7 +10,7 @@ msgstr ""
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Launchpad-Export-Date: 2010-12-02 04:57+0000\n"
+"X-Launchpad-Export-Date: 2010-12-04 05:22+0000\n"
 "X-Generator: Launchpad (build Unknown)\n"
 "X-Poedit-Country: SPAIN\n"
 "X-Poedit-Language: Spanish\n"
@@ -69,7 +69,7 @@ msgstr " (Alt+%d)"
 msgid " (Command+Option+%d)"
 msgstr " (Orden+Opción+%d)"
 
-#: ../qt/ankiqt/ui/main.py:2339
+#: ../qt/ankiqt/ui/main.py:2353
 msgid " (and proxy settings)"
 msgstr " (y preferencias del proxy)"
 
@@ -85,7 +85,7 @@ msgstr " <b>Al repasar y editar:</b>"
 msgid " It has been suspended."
 msgstr " Ha sido suspendida."
 
-#: ../qt/ankiqt/ui/main.py:2568
+#: ../qt/ankiqt/ui/main.py:2582
 msgid " Please ensure it is set correctly and then restart Anki."
 msgstr ""
 " Por favor, asegurese de que está ajustado correctamente y reinicie Anki."
@@ -94,7 +94,7 @@ msgstr ""
 msgid "%"
 msgstr ""
 
-#: ../qt/ankiqt/ui/main.py:2943
+#: ../qt/ankiqt/ui/main.py:2957
 #, python-format
 msgid "%(a)d file exported to %(b)s.originals folder."
 msgid_plural "%(a)d files exported to %(b)s.originals folder."
@@ -108,12 +108,12 @@ msgid_plural "%(a)d of %(b)d facts updated"
 msgstr[0] "%(a)d de %(b)d hecho actualizado"
 msgstr[1] "%(a)d de %(b)d hechos actualizados"
 
-#: ../qt/ankiqt/ui/modelproperties.py:90
+#: ../qt/ankiqt/ui/modelproperties.py:87
 #, python-format
 msgid "%(name)s [%(cards)d cards%(status)s]"
 msgstr ""
 
-#: ../qt/ankiqt/ui/deckproperties.py:78
+#: ../qt/ankiqt/ui/deckproperties.py:77
 #, python-format
 msgid "%(name)s [%(facts)d fact]"
 msgid_plural "%(name)s [%(facts)d facts]"
@@ -127,7 +127,7 @@ msgstr[1] "%(name)s [%(facts)d hechos]"
 msgid "%(partOf)d of %(totalSum)d"
 msgstr "%(partOf)d de %(totalSum)d"
 
-#: ../qt/ankiqt/ui/main.py:2482
+#: ../qt/ankiqt/ui/main.py:2496
 #, python-format
 msgid "%(path)s (%(due)d of %(cards)d due) - %(title)s"
 msgstr "%(path)s (%(due)d of %(cards)d programadas) - %(title)s"
@@ -144,14 +144,14 @@ msgstr[1] "%6d días atrás"
 msgid "%d exported."
 msgstr "%d exportadas."
 
-#: ../qt/ankiqt/ui/main.py:2925
+#: ../qt/ankiqt/ui/main.py:2939
 #, python-format
 msgid "%d missing file found.<br>"
 msgid_plural "%d missing files found.<br>"
 msgstr[0] "%d Encontrado el archivo perdido.<br>"
 msgstr[1] "%d archivos faltantes encontrados.<br>"
 
-#: ../qt/ankiqt/ui/main.py:2914
+#: ../qt/ankiqt/ui/main.py:2928
 #, python-format
 msgid "%d missing reference."
 msgid_plural "%d missing references."
@@ -165,12 +165,12 @@ msgid_plural "%d selected"
 msgstr[0] "%d seleccionada"
 msgstr[1] "%d seleccionadas"
 
-#: ../qt/ankiqt/ui/main.py:2927
+#: ../qt/ankiqt/ui/main.py:2941
 #, python-format
 msgid "%d successfully retrieved."
 msgstr "%d rescatados con éxito."
 
-#: ../qt/ankiqt/ui/main.py:2916
+#: ../qt/ankiqt/ui/main.py:2930
 #, python-format
 msgid "%d unused file removed."
 msgid_plural "%d unused files removed."
@@ -438,7 +438,7 @@ msgstr "'%s'"
 msgid "(new card)"
 msgstr "(nueva tarjeta)"
 
-#: ../qt/ankiqt/ui/modelproperties.py:89
+#: ../qt/ankiqt/ui/modelproperties.py:86
 msgid "; disabled"
 msgstr "; desactivado"
 
@@ -458,7 +458,14 @@ msgstr ""
 msgid "<a href='http://ichi2.net/anki/'>Visit website</a>"
 msgstr "<a href='http://ichi2.net/anki/'>Visite el sitio web</a>"
 
-#: ../qt/ankiqt/ui/main.py:2220
+#: ../qt/ankiqt/ui/main.py:1353
+#, python-format
+msgid "<b>%d</b> new card"
+msgid_plural "<b>%d</b> new cards"
+msgstr[0] ""
+msgstr[1] ""
+
+#: ../qt/ankiqt/ui/main.py:2234
 #, python-format
 msgid ""
 "<b>%s</b> has been changed on both\n"
@@ -476,6 +483,13 @@ msgid ""
 msgstr ""
 "<b>%s</b>... es una <a "
 "href=\"http://ichi2.net/anki/wiki/Leeches\">sanguijuela</a>."
+
+#: ../qt/ankiqt/ui/main.py:1350
+#, python-format
+msgid "<b><font color=#0000ff>%d</font></b> review"
+msgid_plural "<b><font color=#0000ff>%d</font></b> reviews"
+msgstr[0] ""
+msgstr[1] ""
 
 #: ../qt/ankiqt/ui/modelchooser.py:51
 msgid "<b>Cards</b>:"
@@ -606,7 +620,7 @@ msgstr ""
 "<br>\n"
 "Ocurrió el error:<pre>%s</pre>"
 
-#: ../qt/ankiqt/ui/main.py:1347
+#: ../qt/ankiqt/ui/main.py:1358
 msgid ""
 "<br>\n"
 "<font size=+1>\n"
@@ -660,7 +674,7 @@ msgstr ""
 msgid "<h1>Cumulative Due</h1>"
 msgstr "<h1>Acumulativo de las Programadas</h1>"
 
-#: ../qt/ankiqt/ui/main.py:1814
+#: ../qt/ankiqt/ui/main.py:1825
 msgid "<h1>Current card</h1>"
 msgstr "<h1>Tarjeta actual</h1>"
 
@@ -700,11 +714,11 @@ msgstr "<h1>Intervalos</h1>"
 msgid "<h1>Language</h1>"
 msgstr "<h1>Idioma</h1>"
 
-#: ../qt/ankiqt/ui/main.py:1817
+#: ../qt/ankiqt/ui/main.py:1828
 msgid "<h1>Last card</h1>"
 msgstr "<h1>Última tarjeta</h1>"
 
-#: ../qt/ankiqt/ui/main.py:2091
+#: ../qt/ankiqt/ui/main.py:2102
 msgid "<h1>Learning More</h1>Click the stopwatch at the top to finish."
 msgstr ""
 "<h1>Aprendiendo más</h1>Haz click en el temporizador arriba para terminar."
@@ -733,7 +747,7 @@ msgstr "<h1>Reps</h1>"
 msgid "<h1>Review Time</h1>"
 msgstr "<h1>Tiempo de Repaso</h1>"
 
-#: ../qt/ankiqt/ui/main.py:2097
+#: ../qt/ankiqt/ui/main.py:2108
 msgid "<h1>Reviewing Early</h1>Click the stopwatch at the top to finish."
 msgstr ""
 "<h1>Revisión temprana</h1>Pinche el cronómetro de la parte superior para "
@@ -906,7 +920,7 @@ msgstr "Permitir respuestas en blanco"
 msgid "Alt+%d"
 msgstr "Alt+%d"
 
-#: ../qt/ankiqt/ui/main.py:2956
+#: ../qt/ankiqt/ui/main.py:2970
 msgid "Alt+m"
 msgstr "Alt+m"
 
@@ -942,7 +956,7 @@ msgstr ""
 "¿Le gustaría comprobar errores en el mazo?\n"
 "Esto quizá tarde un tiempo."
 
-#: ../qt/ankiqt/ui/main.py:2889 ../qt/ankiqt/forms/main.py:1465
+#: ../qt/ankiqt/ui/main.py:2903 ../qt/ankiqt/forms/main.py:1465
 #: ../qt/ankiqt/forms/syncdeck.py:43
 msgid "Anki"
 msgstr "Anki"
@@ -955,7 +969,7 @@ msgstr ""
 "Anki es un sistema de aprendizaje espaciado inteligente y amistoso. Es "
 "gratis y de código abierto."
 
-#: ../qt/ankiqt/ui/main.py:1404
+#: ../qt/ankiqt/ui/main.py:1415
 #, python-format
 msgid ""
 "Anki was unable to save your configuration file:\n"
@@ -1070,7 +1084,7 @@ msgstr "Fuente del Explorador"
 msgid "Building Index..."
 msgstr "Reconstruyendo Índice..."
 
-#: ../qt/ankiqt/ui/main.py:1881
+#: ../qt/ankiqt/ui/main.py:1892
 msgid "Bury"
 msgstr "Enterrar"
 
@@ -1108,8 +1122,8 @@ msgstr "Puede cambiar solamente un modelo a la vez."
 msgid "Can only operate on one model at a time."
 msgstr "Solo se puede operar con un modelo a la vez"
 
-#: ../qt/ankiqt/ui/main.py:2226 ../qt/ankiqt/ui/main.py:2243
-#: ../qt/ankiqt/ui/main.py:2904
+#: ../qt/ankiqt/ui/main.py:2240 ../qt/ankiqt/ui/main.py:2257
+#: ../qt/ankiqt/ui/main.py:2918
 msgid "Cancel"
 msgstr "Cancelar"
 
@@ -1141,11 +1155,11 @@ msgstr "Tarjetas"
 msgid "Cards are waiting"
 msgstr "Tarjetas esperando"
 
-#: ../qt/ankiqt/ui/main.py:1660
+#: ../qt/ankiqt/ui/main.py:1671
 msgid "Cards/day:"
 msgstr "Tarjetas/día:"
 
-#: ../qt/ankiqt/ui/main.py:1659
+#: ../qt/ankiqt/ui/main.py:1670
 msgid "Cards/session:"
 msgstr "Tarjetas/sesión:"
 
@@ -1422,7 +1436,7 @@ msgstr "Personalizar fuentes, colores y alineación"
 msgid "Customize syncing, scheduling, priorities and models"
 msgstr "Personalizar sincronización, programación, prioridades y modelos"
 
-#: ../qt/ankiqt/ui/main.py:2885
+#: ../qt/ankiqt/ui/main.py:2899
 #, python-format
 msgid ""
 "Database optimized.\n"
@@ -1435,7 +1449,7 @@ msgstr ""
 msgid "Deck Graphs"
 msgstr "Gráficas del Mazo"
 
-#: ../qt/ankiqt/ui/deckproperties.py:159
+#: ../qt/ankiqt/ui/deckproperties.py:156
 #: ../qt/ankiqt/forms/deckproperties.py:385
 msgid "Deck Properties"
 msgstr "Propiedades del Mazo"
@@ -1448,12 +1462,12 @@ msgstr "Archivos de mazo (*.anki)"
 msgid "Deck is already open."
 msgstr "El mazo está ya abierto."
 
-#: ../qt/ankiqt/ui/main.py:1305 ../qt/ankiqt/ui/main.py:1871
+#: ../qt/ankiqt/ui/main.py:1305 ../qt/ankiqt/ui/main.py:1882
 #: ../qt/ankiqt/forms/cardlist.py:326
 msgid "Delete"
 msgstr "Eliminar"
 
-#: ../qt/ankiqt/ui/main.py:1372
+#: ../qt/ankiqt/ui/main.py:1383
 #, python-format
 msgid "Delete %s?"
 msgstr "¿Eliminar %s?"
@@ -1462,11 +1476,11 @@ msgstr "¿Eliminar %s?"
 msgid "Delete Cards"
 msgstr "Eliminar Tarjetas"
 
-#: ../qt/ankiqt/ui/main.py:2937
+#: ../qt/ankiqt/ui/main.py:2951
 msgid "Delete LaTeX image cache?"
 msgstr "¿Eliminar imáges de LaTeX en caché?"
 
-#: ../qt/ankiqt/ui/main.py:2902
+#: ../qt/ankiqt/ui/main.py:2916
 msgid "Delete Refs"
 msgstr "Eliminar Refs"
 
@@ -1486,7 +1500,7 @@ msgstr "Eliminar la tarjeta mostrada actualmente"
 msgid "Determining differences..."
 msgstr "Determinando las diferencias..."
 
-#: ../qt/ankiqt/ui/modelproperties.py:141
+#: ../qt/ankiqt/ui/modelproperties.py:138
 msgid "Disa&ble"
 msgstr "Desac&tivar"
 
@@ -1550,7 +1564,7 @@ msgstr ""
 msgid "Downloaded %dKB"
 msgstr "Descargado %dKB"
 
-#: ../qt/ankiqt/ui/main.py:2380
+#: ../qt/ankiqt/ui/main.py:2394
 #, python-format
 msgid "Downloaded %dKB from server..."
 msgstr "Descargados %dKB desde el servidor..."
@@ -1568,6 +1582,11 @@ msgstr "Descargas"
 #: ../qt/ankiqt/ui/graphs.py:150
 msgid "Due"
 msgstr "Programada"
+
+#: ../qt/ankiqt/ui/main.py:1354
+#, python-format
+msgid "Due: %(rev)s, %(new)s"
+msgstr ""
 
 #: ../qt/ankiqt/ui/cardlist.py:1194
 #, python-format
@@ -1612,7 +1631,7 @@ msgstr ""
 msgid "Editing"
 msgstr ""
 
-#: ../qt/ankiqt/ui/modelproperties.py:143
+#: ../qt/ankiqt/ui/modelproperties.py:140
 msgid "Ena&ble"
 msgstr "Acti&var"
 
@@ -1691,7 +1710,7 @@ msgid ""
 "error."
 msgstr ""
 
-#: ../qt/ankiqt/ui/main.py:2365
+#: ../qt/ankiqt/ui/main.py:2379
 msgid "Failed to upload media. Please run 'check media db'."
 msgstr ""
 "Error al subir multimedia. Por favor, ejecute 'Comprobar BD Multimedia'"
@@ -1848,7 +1867,7 @@ msgstr "Difícil"
 msgid "Help"
 msgstr "Ayuda"
 
-#: ../qt/ankiqt/ui/main.py:1364
+#: ../qt/ankiqt/ui/main.py:1375
 #, python-format
 msgid "Hide %s from the list?"
 msgstr "¿Ocultar %s de la lista?"
@@ -1951,14 +1970,14 @@ msgstr "Intervalo"
 msgid "Invalid regular expression."
 msgstr "Expresión regular incorrecta"
 
-#: ../qt/ankiqt/ui/main.py:2565
+#: ../qt/ankiqt/ui/main.py:2579
 #, python-format
 msgid "It is %(sec)d second %(type)s.\n"
 msgid_plural "It is %(sec)d seconds %(type)s.\n"
 msgstr[0] "Está %(sec)d segundos %(type)s.\n"
 msgstr[1] "Está %(sec)d segundos %(type)s.\n"
 
-#: ../qt/ankiqt/ui/main.py:2321
+#: ../qt/ankiqt/ui/main.py:2335
 #, python-format
 msgid ""
 "It is off by %d second.\n"
@@ -1981,11 +2000,11 @@ msgstr "Cursiva (Ctrl+i)"
 msgid "Keep"
 msgstr "Conservar"
 
-#: ../qt/ankiqt/ui/main.py:2224 ../qt/ankiqt/ui/main.py:2229
+#: ../qt/ankiqt/ui/main.py:2238 ../qt/ankiqt/ui/main.py:2243
 msgid "Keep Local"
 msgstr "Mantener local"
 
-#: ../qt/ankiqt/ui/main.py:2225 ../qt/ankiqt/ui/main.py:2231
+#: ../qt/ankiqt/ui/main.py:2239 ../qt/ankiqt/ui/main.py:2245
 msgid "Keep Remote"
 msgstr "Mantener remoto"
 
@@ -2013,7 +2032,7 @@ msgstr "Sanguijuela"
 msgid "Leech threshold"
 msgstr ""
 
-#: ../qt/ankiqt/ui/main.py:1829
+#: ../qt/ankiqt/ui/main.py:1840
 msgid "Loading graphs (may take time)..."
 msgstr "Cargando gráficas (puede tardar un rato)..."
 
@@ -2067,11 +2086,11 @@ msgstr ""
 msgid "Min"
 msgstr "Mín"
 
-#: ../qt/ankiqt/ui/modelproperties.py:269
+#: ../qt/ankiqt/ui/modelproperties.py:264
 msgid "Model"
 msgstr "Modelo"
 
-#: ../qt/ankiqt/ui/modelproperties.py:34
+#: ../qt/ankiqt/ui/modelproperties.py:31
 #: ../qt/ankiqt/forms/modelproperties.py:108
 msgid "Model Properties"
 msgstr "Propiedades del Modelo"
@@ -2117,15 +2136,15 @@ msgstr ""
 msgid "New card spacing"
 msgstr ""
 
-#: ../qt/ankiqt/ui/modelproperties.py:73
+#: ../qt/ankiqt/ui/modelproperties.py:70
 msgid "New name?"
 msgstr ""
 
-#: ../qt/ankiqt/ui/main.py:1663
+#: ../qt/ankiqt/ui/main.py:1674
 msgid "New today:"
 msgstr "Nuevas hoy:"
 
-#: ../qt/ankiqt/ui/main.py:1664
+#: ../qt/ankiqt/ui/main.py:1675
 msgid "New total:"
 msgstr "Nuevas totales:"
 
@@ -2133,7 +2152,7 @@ msgstr "Nuevas totales:"
 msgid "Next field must be blank."
 msgstr "El siguiente campo debe estar vacío."
 
-#: ../qt/ankiqt/ui/main.py:2003 ../qt/ankiqt/ui/main.py:2010
+#: ../qt/ankiqt/ui/main.py:2014 ../qt/ankiqt/ui/main.py:2021
 msgid "No cards matched the provided tags."
 msgstr "Ninguna tarjeta tiene la etiqueta introducida"
 
@@ -2145,7 +2164,7 @@ msgstr "No hay tarjetas para previsualizar."
 msgid "No changes found."
 msgstr "No se encontró ningún cambio."
 
-#: ../qt/ankiqt/ui/main.py:1820
+#: ../qt/ankiqt/ui/main.py:1831
 msgid "No current card or last card."
 msgstr "No hay tarjeta actual ni anterior."
 
@@ -2153,11 +2172,11 @@ msgstr "No hay tarjeta actual ni anterior."
 msgid "No fact tags"
 msgstr "Sin etiquetas de hecho"
 
-#: ../qt/ankiqt/ui/main.py:2922
+#: ../qt/ankiqt/ui/main.py:2936
 msgid "No media URLs defined for this deck."
 msgstr "No se definieron URLs multimedia para esta baraja."
 
-#: ../qt/ankiqt/ui/main.py:2864
+#: ../qt/ankiqt/ui/main.py:2878
 msgid "No problems found."
 msgstr "No se encontraron problemas."
 
@@ -2198,7 +2217,7 @@ msgstr "Abrir este mazo%s"
 msgid "Options"
 msgstr ""
 
-#: ../qt/ankiqt/ui/main.py:1590
+#: ../qt/ankiqt/ui/main.py:1601
 msgid "Ordering..."
 msgstr "Ordenando..."
 
@@ -2234,15 +2253,15 @@ msgstr "Mazo Personal"
 msgid "Please add a new field first."
 msgstr "Por favor, añada una nuevo campo primero."
 
-#: ../qt/ankiqt/ui/modelproperties.py:181
+#: ../qt/ankiqt/ui/modelproperties.py:178
 msgid "Please add a new template first."
 msgstr "Por favor, añada antes una nueva plantilla."
 
-#: ../qt/ankiqt/ui/deckproperties.py:119
+#: ../qt/ankiqt/ui/deckproperties.py:118
 msgid "Please add another model first."
 msgstr "Por favor, añada otro modelo antes."
 
-#: ../qt/ankiqt/ui/main.py:1935
+#: ../qt/ankiqt/ui/main.py:1946
 msgid ""
 "Please choose a name for this deck. After saving, the importing window will "
 "open."
@@ -2252,7 +2271,7 @@ msgstr ""
 msgid "Please double-check your username/password."
 msgstr "Por favor, revise dos veces su usuario y contraseña."
 
-#: ../qt/ankiqt/ui/modelproperties.py:209
+#: ../qt/ankiqt/ui/modelproperties.py:206
 msgid "Please enable a different template first."
 msgstr "Por favor, active une plantilla diferente antes."
 
@@ -2274,13 +2293,17 @@ msgstr ""
 "3.97.dmg.gz\">lame</a>\n"
 "para activar la grabación."
 
-#: ../qt/ankiqt/ui/main.py:1847
+#: ../qt/ankiqt/ui/main.py:1858
 msgid "Please install python-matplotlib to access graphs."
 msgstr "Por favor, instale python-matplotlib para ver las gráficas."
 
-#: ../qt/ankiqt/ui/main.py:2850
+#: ../qt/ankiqt/ui/main.py:2864
 msgid "Please restart Anki before checking the DB."
 msgstr "Por favor, reinicie Anki antes de comprobar la BD"
+
+#: ../qt/ankiqt/ui/deckproperties.py:25 ../qt/ankiqt/ui/main.py:2167
+msgid "Please save the deck first."
+msgstr ""
 
 #: ../qt/ankiqt/ui/getshared.py:246
 msgid "Plugin downloaded. Please restart Anki."
@@ -2327,7 +2350,7 @@ msgstr "Previsualizar"
 msgid "Preview Cards"
 msgstr "Previsualizar Tarjetas"
 
-#: ../qt/ankiqt/ui/main.py:2866
+#: ../qt/ankiqt/ui/main.py:2880
 #, python-format
 msgid ""
 "Problems found:\n"
@@ -2366,7 +2389,7 @@ msgstr "Fuente de la pregunta"
 msgid "Question size"
 msgstr "Tamaño de la pregunta"
 
-#: ../qt/ankiqt/ui/main.py:1597
+#: ../qt/ankiqt/ui/main.py:1608
 msgid "Randomizing..."
 msgstr "Distribuyendo Aleatoriamente..."
 
@@ -2390,7 +2413,7 @@ msgstr "Grabar sonido (F4)"
 msgid "Recording...<br>Time: %0.1f"
 msgstr "Grabando...<br>Tiempo: %0.1f"
 
-#: ../qt/ankiqt/ui/cardlist.py:612 ../qt/ankiqt/ui/main.py:2539
+#: ../qt/ankiqt/ui/cardlist.py:612 ../qt/ankiqt/ui/main.py:2553
 #, python-format
 msgid "Redo %s"
 msgstr "Deshacer %s"
@@ -2452,7 +2475,7 @@ msgstr "Reprogramar con intervalo inicial en el rango:"
 msgid "Reverse text direction (RTL)"
 msgstr ""
 
-#: ../qt/ankiqt/ui/main.py:1968
+#: ../qt/ankiqt/ui/main.py:1979
 msgid "Review Mode"
 msgstr ""
 
@@ -2468,7 +2491,7 @@ msgstr ""
 msgid "Reviews"
 msgstr ""
 
-#: ../qt/ankiqt/ui/main.py:1662
+#: ../qt/ankiqt/ui/main.py:1673
 msgid "Reviews due:"
 msgstr "Repasos previstos:"
 
@@ -2547,7 +2570,7 @@ msgstr "Seleccionar &Hechos"
 msgid "Selective Study"
 msgstr ""
 
-#: ../qt/ankiqt/ui/main.py:1696
+#: ../qt/ankiqt/ui/main.py:1707
 msgid "Session Statistics"
 msgstr "Estadísticas de la Sesión"
 
@@ -2579,7 +2602,7 @@ msgstr "Shift+Alt+m"
 msgid "Show All Cards"
 msgstr "Muestra todas las tarjetas"
 
-#: ../qt/ankiqt/ui/main.py:1604
+#: ../qt/ankiqt/ui/main.py:1615
 msgid "Show All Due Cards"
 msgstr ""
 
@@ -2587,7 +2610,7 @@ msgstr ""
 msgid "Show Answer"
 msgstr "Mostrar Respuesta"
 
-#: ../qt/ankiqt/ui/main.py:1605
+#: ../qt/ankiqt/ui/main.py:1616
 msgid "Show Chosen Categories"
 msgstr ""
 
@@ -2611,11 +2634,11 @@ msgstr "Mostrar número de programadas y progresos durante el repaso"
 msgid "Show failed cards early"
 msgstr ""
 
-#: ../qt/ankiqt/ui/main.py:1976
+#: ../qt/ankiqt/ui/main.py:1987
 msgid "Show in order added"
 msgstr ""
 
-#: ../qt/ankiqt/ui/main.py:1978
+#: ../qt/ankiqt/ui/main.py:1989
 msgid "Show in random order"
 msgstr ""
 
@@ -2623,7 +2646,7 @@ msgstr ""
 msgid "Show next time before answer"
 msgstr "Mostrar el siguiente tiempo antes de contestar"
 
-#: ../qt/ankiqt/ui/main.py:1972
+#: ../qt/ankiqt/ui/main.py:1983
 msgid "Show oldest modified first"
 msgstr ""
 
@@ -2667,7 +2690,7 @@ msgstr "Mostrar icono en la barra de tareas"
 msgid "Show/Hide"
 msgstr "Ocultar/Mostrar"
 
-#: ../qt/ankiqt/ui/main.py:2323
+#: ../qt/ankiqt/ui/main.py:2337
 msgid ""
 "Since this can cause many problems with syncing,\n"
 "syncing is disabled until you fix the problem."
@@ -2721,14 +2744,14 @@ msgid "Stop reviewing this card until it's unsuspended in the browser"
 msgstr ""
 "Dejar de repasar esta tarjeta hasta que sea activada en el explorador."
 
-#: ../qt/ankiqt/ui/main.py:1340
+#: ../qt/ankiqt/ui/main.py:1343
 #, python-format
 msgid "Studied <b>%(reps)d card</b> in <b>%(time)s</b> today."
 msgid_plural "Studied <b>%(reps)d cards</b> in <b>%(time)s</b> today."
 msgstr[0] "Estudió <b>%(reps)d tarjeta</b> en <b>%(time)s</b> hoy."
 msgstr[1] "Estudió <b>%(reps)d tarjetas</b> en <b>%(time)s</b> hoy."
 
-#: ../qt/ankiqt/ui/cardlist.py:875 ../qt/ankiqt/ui/main.py:1864
+#: ../qt/ankiqt/ui/cardlist.py:875 ../qt/ankiqt/ui/main.py:1875
 msgid "Suspend"
 msgstr "Suspender"
 
@@ -2745,7 +2768,7 @@ msgstr ""
 msgid "Suspended"
 msgstr "Suspendida"
 
-#: ../qt/ankiqt/ui/main.py:2337
+#: ../qt/ankiqt/ui/main.py:2351
 msgid "Sync Failed. Please check your internet connection."
 msgstr ""
 "Falló la sincronización. Por favor, compruebe su conexión a internet."
@@ -2787,7 +2810,7 @@ msgstr "Sincronizar con Anki Online"
 msgid "Syncing <b>%s</b>..."
 msgstr "Sincronizando <b>%s</b>..."
 
-#: ../qt/ankiqt/ui/main.py:2343 ../qt/ankiqt/ui/main.py:2345
+#: ../qt/ankiqt/ui/main.py:2357 ../qt/ankiqt/ui/main.py:2359
 msgid "Syncing Media..."
 msgstr "Sincronizando Multimedia..."
 
@@ -2796,7 +2819,7 @@ msgstr "Sincronizando Multimedia..."
 msgid "Syncing failed: %(a)s"
 msgstr "Sincronización fallida: %(a)s"
 
-#: ../qt/ankiqt/ui/main.py:2900
+#: ../qt/ankiqt/ui/main.py:2914
 msgid "Tag Cards"
 msgstr "Etiquetas de Tarjetas"
 
@@ -2804,7 +2827,7 @@ msgstr "Etiquetas de Tarjetas"
 msgid "Tags"
 msgstr "Etiquetas"
 
-#: ../qt/ankiqt/ui/main.py:1966
+#: ../qt/ankiqt/ui/main.py:1977
 msgid "Tags to cram:"
 msgstr "Etiquetas a empollar:"
 
@@ -2816,7 +2839,7 @@ msgstr "El objetivo debe ser único"
 msgid "Template"
 msgstr ""
 
-#: ../qt/ankiqt/ui/modelproperties.py:163
+#: ../qt/ankiqt/ui/modelproperties.py:160
 #, python-format
 msgid "Template_%d"
 msgstr ""
@@ -2865,11 +2888,11 @@ msgstr ""
 "El máximo número de <b>nuevas tarjetas mostradas pro día</b>. Por defecto es "
 "20, para asegurarse de que no se vea abrumado después de unos pocos días."
 
-#: ../qt/ankiqt/ui/main.py:1703
+#: ../qt/ankiqt/ui/main.py:1714
 msgid "The number of cards that are waiting to be reviewed today"
 msgstr "El número de tarjetas que esperan repaso hoy"
 
-#: ../qt/ankiqt/ui/main.py:1697
+#: ../qt/ankiqt/ui/main.py:1708
 msgid ""
 "The number of cards you studied in the current session (blue) and previous "
 "session (black)"
@@ -2877,15 +2900,15 @@ msgstr ""
 "El número de tarjetas que estudió en la sesión actual (azul) y la sesión "
 "previa (negro)"
 
-#: ../qt/ankiqt/ui/main.py:1699
+#: ../qt/ankiqt/ui/main.py:1710
 msgid "The number of cards you studied today (blue) and yesterday (black)"
 msgstr "El número de tarjetas que estudió hoy (azul) y ayer (negro)"
 
-#: ../qt/ankiqt/ui/main.py:1701
+#: ../qt/ankiqt/ui/main.py:1712
 msgid "The number of minutes you studied today (blue) and yesterday (black)"
 msgstr "El número de minutos que estudió hoy (azul) y ayer (negro)"
 
-#: ../qt/ankiqt/ui/main.py:1705
+#: ../qt/ankiqt/ui/main.py:1716
 msgid "The number of new cards that are waiting to be learnt today"
 msgstr "El número total de nuevas tarjetas que esperan ser aprendidas hoy"
 
@@ -2893,11 +2916,11 @@ msgstr "El número total de nuevas tarjetas que esperan ser aprendidas hoy"
 msgid "The sync protocol has changed. Please upgrade."
 msgstr "El protocolo de sincronización ha cambiado. Por favor, actualize."
 
-#: ../qt/ankiqt/ui/main.py:2320 ../qt/ankiqt/ui/main.py:2564
+#: ../qt/ankiqt/ui/main.py:2334 ../qt/ankiqt/ui/main.py:2578
 msgid "The time or date on your computer is not correct.\n"
 msgstr "La hora o fecha en su equipo no es la correcta.\n"
 
-#: ../qt/ankiqt/ui/main.py:1707
+#: ../qt/ankiqt/ui/main.py:1718
 msgid "The total number of new cards in the deck"
 msgstr "El número total de nuevas tarjetas en el mazo"
 
@@ -2941,7 +2964,7 @@ msgstr[1] "Hay <b>%d</b> nuevas tarjetas en total."
 msgid "This card was due in %s."
 msgstr "Esta tarjeta estaba programada en %s"
 
-#: ../qt/ankiqt/ui/main.py:2295
+#: ../qt/ankiqt/ui/main.py:2309
 msgid "This deck already exists on your computer. Overwrite the local copy?"
 msgstr ""
 
@@ -2962,7 +2985,7 @@ msgstr ""
 msgid "This file exists. Are you sure you want to overwrite it?"
 msgstr "Este archivo ya existe. ¿Seguro que desea sobrescribirlo?"
 
-#: ../qt/ankiqt/ui/deckproperties.py:131
+#: ../qt/ankiqt/ui/deckproperties.py:130
 #, python-format
 msgid ""
 "This model is used by %d facts.\n"
@@ -2973,7 +2996,7 @@ msgstr ""
 "¿Seguro que quiere eliminarlo?\n"
 "Si lo elimina, estas tarjetas serán eliminadas también."
 
-#: ../qt/ankiqt/ui/deckproperties.py:124
+#: ../qt/ankiqt/ui/deckproperties.py:123
 #, python-format
 msgid ""
 "This model is used by deck source:\n"
@@ -2984,7 +3007,7 @@ msgstr ""
 "%s\n"
 "Necesitará eleminar el origen primero."
 
-#: ../qt/ankiqt/ui/main.py:2852
+#: ../qt/ankiqt/ui/main.py:2866
 msgid ""
 "This operation will find and fix some common problems.<br>\n"
 "<br>\n"
@@ -3004,7 +3027,7 @@ msgstr ""
 "<b>Esta operación no es reversible.</b><br>\n"
 "¿Continuar?"
 
-#: ../qt/ankiqt/ui/main.py:2891
+#: ../qt/ankiqt/ui/main.py:2905
 msgid ""
 "This operation:<br>\n"
 " - deletes files not referenced by cards<br>\n"
@@ -3024,7 +3047,7 @@ msgstr ""
 "<b>Esta operación es irreversible.</b><br>\n"
 "Planteese respaldar antes su directorio multimedia."
 
-#: ../qt/ankiqt/ui/modelproperties.py:188
+#: ../qt/ankiqt/ui/modelproperties.py:185
 #, python-format
 msgid ""
 "This template is used by %d cards. If you delete it,\n"
@@ -3043,7 +3066,7 @@ msgstr ""
 "\n"
 "¿Realmente desea eliminar estas tarjetas?"
 
-#: ../qt/ankiqt/ui/main.py:1661
+#: ../qt/ankiqt/ui/main.py:1672
 msgid "Time/day:"
 msgstr "Tiempo/día:"
 
@@ -3055,7 +3078,7 @@ msgstr ""
 msgid "Title"
 msgstr "Título"
 
-#: ../qt/ankiqt/ui/main.py:1839
+#: ../qt/ankiqt/ui/main.py:1850
 msgid ""
 "To display graphs, Anki needs a .dll file which\n"
 "you don't have. Please install:\n"
@@ -3076,7 +3099,7 @@ msgstr "Activar/Desactivar marca"
 msgid "Toggle Suspend"
 msgstr "Activar/Desactivar suspensión"
 
-#: ../qt/ankiqt/ui/cardlist.py:369 ../qt/ankiqt/ui/main.py:1792
+#: ../qt/ankiqt/ui/cardlist.py:369 ../qt/ankiqt/ui/main.py:1803
 msgid "Toggle Toolbar"
 msgstr "Activar Barra de Herramientas"
 
@@ -3132,7 +3155,7 @@ msgstr "Sin Caché LaTeX"
 msgid "Underline text (Ctrl+u)"
 msgstr "Texto subrayado (Ctrl+u)"
 
-#: ../qt/ankiqt/ui/cardlist.py:606 ../qt/ankiqt/ui/main.py:2533
+#: ../qt/ankiqt/ui/cardlist.py:606 ../qt/ankiqt/ui/main.py:2547
 #, python-format
 msgid "Undo %s"
 msgstr "Deshacer %s"
@@ -3154,7 +3177,7 @@ msgstr ""
 msgid "Update your deck based on matching entries in the file."
 msgstr ""
 
-#: ../qt/ankiqt/ui/main.py:2573
+#: ../qt/ankiqt/ui/main.py:2587
 msgid ""
 "Updating Anki...\n"
 " - you can keep studying\n"
@@ -3164,11 +3187,11 @@ msgstr ""
 " - puede seguir estudiando\n"
 " - por favor, no cierre esto"
 
-#: ../qt/ankiqt/ui/main.py:2242 ../qt/ankiqt/ui/main.py:2246
+#: ../qt/ankiqt/ui/main.py:2256 ../qt/ankiqt/ui/main.py:2260
 msgid "Upload"
 msgstr "Cargar"
 
-#: ../qt/ankiqt/ui/main.py:2377
+#: ../qt/ankiqt/ui/main.py:2391
 #, python-format
 msgid "Uploaded %dKB to server..."
 msgstr "Subidos %dKB al servidor..."
@@ -3245,7 +3268,7 @@ msgstr ""
 msgid "X"
 msgstr "X"
 
-#: ../qt/ankiqt/ui/main.py:2237
+#: ../qt/ankiqt/ui/main.py:2251
 #, python-format
 msgid ""
 "You are about to upload <b>%s</b>\n"
@@ -3258,7 +3281,7 @@ msgstr ""
 msgid "You didn't specify anything to occlude."
 msgstr "No especificó algo para rellenar."
 
-#: ../qt/ankiqt/ui/main.py:1844
+#: ../qt/ankiqt/ui/main.py:1855
 msgid ""
 "Your version of Matplotlib is broken.\n"
 "Please see http://ichi2.net/anki/wiki/MatplotlibBroken"
@@ -3282,7 +3305,7 @@ msgstr "tarjetas"
 msgid "days"
 msgstr "días"
 
-#: ../qt/ankiqt/ui/main.py:2562
+#: ../qt/ankiqt/ui/main.py:2576
 msgid "early"
 msgstr "anticipadamente"
 
@@ -3307,7 +3330,7 @@ msgstr "en %s"
 msgid "label"
 msgstr "etiqueta"
 
-#: ../qt/ankiqt/ui/main.py:2560
+#: ../qt/ankiqt/ui/main.py:2574
 msgid "late"
 msgstr "retrasado"
 
