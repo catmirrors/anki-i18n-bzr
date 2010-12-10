@@ -8,14 +8,14 @@ msgstr ""
 "Project-Id-Version: Anki Japanese Translation v0.2\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2010-12-07 18:14+0900\n"
-"PO-Revision-Date: 2010-11-08 08:23+0000\n"
-"Last-Translator: Damien Elmes <Unknown>\n"
+"PO-Revision-Date: 2010-12-10 05:00+0000\n"
+"Last-Translator: Tetsuya Makimura <Unknown>\n"
 "Language-Team: Jarvik7 <jarvik7@gmail.com>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Launchpad-Export-Date: 2010-12-08 04:54+0000\n"
+"X-Launchpad-Export-Date: 2010-12-10 05:07+0000\n"
 "X-Generator: Launchpad (build Unknown)\n"
 "X-Poedit-Country: JAPAN\n"
 "X-Poedit-Language: Japanese\n"
@@ -49,6 +49,14 @@ msgid ""
 "<p>If that doesn't fix the problem, please copy the following<br>\n"
 "into a bug report:<br>\n"
 msgstr ""
+"\n"
+"エラーが発生しました。実害がない些細なバグが原因かもしれませんし、\n"
+"デッキに問題があるかもしれません。\n"
+"<p>デッキに問題がないことを確かめるために、<b>Ankiを再起動</b>してから、\n"
+"<b>ツール > 詳細設定 > データベースの整理</b>を実行してください。\n"
+"\n"
+"<p>それでも問題が解決できない場合、\n"
+"以下をバグレポートにコピーしてください：<br>\n"
 
 #: ../qt/ankiqt/ui/sound.py:19
 msgid "  Stop"
@@ -349,7 +357,7 @@ msgstr "やり直す(&R)"
 
 #: ../qt/ankiqt/forms/modelproperties.py:117
 msgid "&Rename"
-msgstr ""
+msgstr "名前を変更(&R)"
 
 #: ../qt/ankiqt/forms/main.py:1539
 msgid "&Report Bug..."
@@ -369,7 +377,7 @@ msgstr "保存(&S)"
 
 #: ../qt/ankiqt/forms/finddupes.py:61
 msgid "&Search"
-msgstr ""
+msgstr "検索(&S)"
 
 #: ../qt/ankiqt/forms/main.py:1511
 msgid "&Settings"
@@ -409,7 +417,7 @@ msgstr ""
 
 #: ../qt/ankiqt/forms/importing.py:97
 msgid "&Update"
-msgstr ""
+msgstr "更新(&U)"
 
 #: ../qt/ankiqt/ui/cardlist.py:503
 #, python-format
@@ -447,8 +455,7 @@ msgstr "<a href='http://ichi2.net/anki/'>http://ichi2.net/anki/'</a>"
 #, python-format
 msgid "<b>%d</b> new card"
 msgid_plural "<b>%d</b> new cards"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "<b>%d</b>枚の新しいカード"
 
 #: ../qt/ankiqt/ui/main.py:2238
 #, python-format
@@ -474,13 +481,14 @@ msgstr[1] ""
 
 #: ../qt/ankiqt/forms/preferences.py:351
 msgid "<b>Autosaving</b>"
-msgstr ""
+msgstr "<b>自動的に保存しています。</b>"
 
 #: ../qt/ankiqt/forms/preferences.py:357
 msgid ""
 "<b>Backups</b><br>Decks are backed up when they are opened or synchronised, "
 "and only if they have been modified since the last backup."
 msgstr ""
+"<b>バックアップ</b><br>デッキは、オープンしたときや同期したときに最後のバックアップから変更があった場合、バックアップされます。"
 
 #: ../qt/ankiqt/ui/modelchooser.py:51
 msgid "<b>Cards</b>:"
@@ -492,7 +500,7 @@ msgstr "<b>単語帳</b>"
 
 #: ../qt/ankiqt/forms/main.py:1470 ../qt/ankiqt/forms/main.py:1476
 msgid "<b>Display Order:</b>"
-msgstr ""
+msgstr "<b>表示する順序:</b>"
 
 #: ../qt/ankiqt/ui/main.py:1238
 msgid "<b>Due<br>Today</b>"
@@ -520,7 +528,7 @@ msgstr "<b>In</b>:"
 
 #: ../qt/ankiqt/forms/preferences.py:329
 msgid "<b>Language</b>"
-msgstr ""
+msgstr "<b>言語</b>"
 
 #: ../qt/ankiqt/forms/exporting.py:56
 msgid "<b>Limit to tags</b>:"
@@ -541,6 +549,8 @@ msgstr "<b>モデル</b>："
 #: ../qt/ankiqt/forms/deckproperties.py:391
 msgid "<b>Models</b>"
 msgstr ""
+"Copy text   \t\r\n"
+"<b>モデル</b>"
 
 #: ../qt/ankiqt/forms/main.py:1469
 msgid "<b>New Cards/Day:</b>"
@@ -564,7 +574,7 @@ msgstr ""
 
 #: ../qt/ankiqt/forms/preferences.py:344
 msgid "<b>Proxy</b>"
-msgstr ""
+msgstr "<b>プロキシ</b>"
 
 #: ../qt/ankiqt/forms/findreplace.py:62
 msgid "<b>Replace With</b>:"
@@ -590,11 +600,11 @@ msgstr ""
 msgid ""
 "<b>Synchronisation</b><a href=\"http://anki.ichi2.net/\"><br>Create a free "
 "account</a>."
-msgstr ""
+msgstr "<b>同期</b><a href=\"http://anki.ichi2.net/\"><br>無料のアカウントを作成する。</a>"
 
 #: ../qt/ankiqt/forms/deckproperties.py:397
 msgid "<b>Synchronization</b>"
-msgstr ""
+msgstr "<b>同期</b>"
 
 #: ../qt/ankiqt/ui/getshared.py:127
 #, python-format
@@ -677,6 +687,8 @@ msgstr "<h1>単語帳一覧</h1>"
 #: ../qt/ankiqt/ui/sync.py:288
 msgid "<h1>Download Personal Deck</h1>"
 msgstr ""
+"Copy text   \t\r\n"
+"<h1>個人のデッキをダウンロードする</h1>"
 
 #: ../qt/ankiqt/ui/graphs.py:193
 msgid "<h1>Due</h1>"
@@ -746,6 +758,9 @@ msgid ""
 "Choose File -> Save to start autosaving<br>\n"
 "your deck."
 msgstr ""
+"<h1>未保存デッキ</h1>\n"
+"注意！未保存のデッキを編集しています。<br>\n"
+"ファイル → 保存 によりデッキを自動的に保存するようになります。"
 
 #: ../qt/ankiqt/ui/unsaved.py:13
 msgid ""
@@ -1093,7 +1108,7 @@ msgstr ""
 
 #: ../qt/ankiqt/forms/cardlist.py:365
 msgid "Card List"
-msgstr ""
+msgstr "カード一覧"
 
 #: ../qt/ankiqt/forms/clayout.py:307 ../qt/ankiqt/forms/modelproperties.py:115
 msgid "Card Templates"
@@ -1458,7 +1473,7 @@ msgstr "現在のカードを削除する"
 
 #: ../qt/ankiqt/ui/sync.py:235
 msgid "Determining differences..."
-msgstr ""
+msgstr "差分を検討中..."
 
 #: ../qt/ankiqt/ui/modelproperties.py:138
 msgid "Disa&ble"
@@ -1470,7 +1485,7 @@ msgstr ""
 
 #: ../qt/ankiqt/ui/importing.py:31
 msgid "Discard field"
-msgstr ""
+msgstr "フィールドを取り消す"
 
 #: ../qt/ankiqt/forms/preferences.py:337
 msgid "Display"
@@ -1498,7 +1513,7 @@ msgstr "ダウンロード"
 
 #: ../qt/ankiqt/forms/main.py:1603
 msgid "Download Missing Media"
-msgstr ""
+msgstr "足りないメディアをダウンロードする"
 
 #: ../qt/ankiqt/ui/getshared.py:41
 msgid "Download Shared Deck"
@@ -1610,7 +1625,7 @@ msgstr "エクスポート"
 
 #: ../qt/ankiqt/forms/main.py:1604
 msgid "Export Original Files"
-msgstr ""
+msgstr "オリジナルファイルのエクスポート"
 
 #: ../qt/ankiqt/ui/exporting.py:48
 msgid "Export..."
@@ -1695,15 +1710,15 @@ msgstr "ファイルの<b>%d</b>番のフィールドは："
 
 #: ../qt/ankiqt/forms/importup.py:56
 msgid "Field in Deck:"
-msgstr ""
+msgstr "デッキの中のフィールド"
 
 #: ../qt/ankiqt/forms/importup.py:55
 msgid "Field in File:"
-msgstr ""
+msgstr "ファイルの中のフィールド"
 
 #: ../qt/ankiqt/forms/importing.py:95
 msgid "Field mapping"
-msgstr ""
+msgstr "フィールドのマップ"
 
 #: ../qt/ankiqt/forms/changemodel.py:79 ../qt/ankiqt/forms/clayout.py:326
 #: ../qt/ankiqt/forms/displayproperties.py:380
@@ -1722,6 +1737,10 @@ msgid ""
 "Debug info:\n"
 "%s"
 msgstr ""
+"ファイルが壊れているか、Anki対応データベースではありません。詳しくはヘルプを参照してください。\n"
+"\n"
+"デバッグ情報：\n"
+"%s"
 
 #: ../qt/ankiqt/forms/cardlist.py:318
 msgid "Filter:"
@@ -1757,7 +1776,7 @@ msgstr "最初答えた"
 
 #: ../qt/ankiqt/ui/cardlist.py:500
 msgid "First Review"
-msgstr ""
+msgstr "初めての勉強"
 
 #: ../qt/ankiqt/forms/clayout.py:301
 msgid "Flip"
@@ -1777,7 +1796,7 @@ msgstr "フォントパネル"
 
 #: ../qt/ankiqt/ui/main.py:1323
 msgid "Forget Inaccessible Decks"
-msgstr ""
+msgstr "アクセスできないデッキを無視する"
 
 #: ../qt/ankiqt/forms/modelproperties.py:112
 msgid "General"
@@ -1785,7 +1804,7 @@ msgstr ""
 
 #: ../qt/ankiqt/ui/cardlist.py:961 ../qt/ankiqt/forms/addcardmodels.py:34
 msgid "Generate Cards"
-msgstr ""
+msgstr "カードを作る"
 
 #: ../qt/ankiqt/ui/cardlist.py:967
 msgid "Generating Cards..."
@@ -1825,7 +1844,7 @@ msgstr "%sをリストから隠しますか？"
 
 #: ../qt/ankiqt/ui/main.py:1302
 msgid "Hide From List"
-msgstr ""
+msgstr "一覧に表示しない"
 
 #: ../qt/ankiqt/forms/activetags.py:56
 msgid "Hide cards with these tags:"
@@ -1924,8 +1943,7 @@ msgstr "無効な正規表現。"
 #, python-format
 msgid "It is %(sec)d second %(type)s.\n"
 msgid_plural "It is %(sec)d seconds %(type)s.\n"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%(sec)d 秒 %(type)s です。\n"
 
 #: ../qt/ankiqt/ui/main.py:2339
 #, python-format
@@ -2011,11 +2029,11 @@ msgstr ""
 #: ../qt/ankiqt/ui/importing.py:24
 #, python-format
 msgid "Map to %s"
-msgstr ""
+msgstr "%s にマップする"
 
 #: ../qt/ankiqt/ui/importing.py:30
 msgid "Map to Tags"
-msgstr ""
+msgstr "タグにマップする"
 
 #: ../qt/ankiqt/ui/cardlist.py:445
 msgid "Marked"
@@ -2105,11 +2123,11 @@ msgstr "全部で新しい："
 
 #: ../qt/ankiqt/ui/facteditor.py:867
 msgid "Next field must be blank."
-msgstr ""
+msgstr "次のフィールドは空欄にしてください。"
 
 #: ../qt/ankiqt/ui/main.py:2015 ../qt/ankiqt/ui/main.py:2022
 msgid "No cards matched the provided tags."
-msgstr ""
+msgstr "タグと一致するカードはありません。"
 
 #: ../qt/ankiqt/ui/clayout.py:253
 msgid "No cards to preview."
@@ -2488,7 +2506,7 @@ msgstr "公開するために別の単語帳かテキストファイルに保存
 
 #: ../qt/ankiqt/forms/main.py:1605
 msgid "Save media files using original file names"
-msgstr ""
+msgstr "元の名前でメディアファイルを保存する"
 
 #: ../qt/ankiqt/forms/main.py:1523
 msgid "Save this deck now"
@@ -2589,11 +2607,11 @@ msgstr ""
 
 #: ../qt/ankiqt/ui/main.py:1988
 msgid "Show in order added"
-msgstr ""
+msgstr "登録した順に表示する"
 
 #: ../qt/ankiqt/ui/main.py:1990
 msgid "Show in random order"
-msgstr ""
+msgstr "ランダムな順に表示する"
 
 #: ../qt/ankiqt/forms/preferences.py:333
 msgid "Show next time before answer"
@@ -2605,7 +2623,7 @@ msgstr ""
 
 #: ../qt/ankiqt/forms/activetags.py:55
 msgid "Show only cards with selected tags:"
-msgstr ""
+msgstr "指定したタグを持つカードのみを表示する"
 
 #: ../qt/ankiqt/forms/displayproperties.py:382
 msgid "Show preview"
@@ -2720,7 +2738,7 @@ msgstr "保留された"
 
 #: ../qt/ankiqt/ui/sync.py:114
 msgid "Sync Finished."
-msgstr ""
+msgstr "同期完了"
 
 #: ../qt/ankiqt/ui/sync.py:232 ../qt/ankiqt/ui/sync.py:251
 msgid "Sync complete."
