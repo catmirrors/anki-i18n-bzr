@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: anki\n"
 "Report-Msgid-Bugs-To: FULL NAME <EMAIL@ADDRESS>\n"
-"POT-Creation-Date: 2010-12-07 18:14+0900\n"
+"POT-Creation-Date: 2010-12-11 03:18+0900\n"
 "PO-Revision-Date: 2010-10-16 08:05+0000\n"
 "Last-Translator: Damien Elmes <Unknown>\n"
 "Language-Team: Esperanto <eo@li.org>\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Launchpad-Export-Date: 2010-12-08 04:56+0000\n"
+"X-Launchpad-Export-Date: 2010-12-11 05:16+0000\n"
 "X-Generator: Launchpad (build Unknown)\n"
 
 #: ../lib/anki/sound.py:259
@@ -34,7 +34,7 @@ msgstr ""
 msgid "%s ago"
 msgstr "antaŭ %s"
 
-#: ../lib/anki/deck.py:1707
+#: ../lib/anki/deck.py:1731
 #, python-format
 msgid "%s copy"
 msgstr "%s kopio"
@@ -171,7 +171,7 @@ msgstr "<b>%(a)d</b> (<b>%(b)s</b>/tago)"
 msgid "<b>%(a)s</b>/day, <b>%(b)s</b>/mon"
 msgstr "<b>%(a)s</b>/tago, <b>%(b)s</b>/mon"
 
-#: ../lib/anki/deck.py:1168
+#: ../lib/anki/deck.py:1186
 #, python-format
 msgid ""
 "<div style=\"white-space: normal;\">\n"
@@ -186,7 +186,7 @@ msgstr ""
 "%(spaceSusp)s\n"
 "</div>"
 
-#: ../lib/anki/deck.py:1085
+#: ../lib/anki/deck.py:1103
 #, python-format
 msgid ""
 "<style>b { color: #00f; }</style>\n"
@@ -220,15 +220,6 @@ msgstr ""
 "<tr><td>Statistikoj</td><td>%(ls)s</td><td>%(rs)s</td></tr>\n"
 "</table>"
 
-#: ../lib/anki/latex.py:133
-#, python-format
-msgid ""
-"A log file is available here:\n"
-"%s"
-msgstr ""
-"Raportdosiero haveblas ĉi tie:\n"
-"%s"
-
 #: ../lib/anki/stats.py:265
 msgid "Added"
 msgstr "Aldonita"
@@ -238,7 +229,7 @@ msgstr "Aldonita"
 msgid "Anki Deck (*.anki)"
 msgstr "Anki-Kartaro (*.anki)"
 
-#: ../lib/anki/deck.py:789
+#: ../lib/anki/deck.py:802
 msgid "Answer Card"
 msgstr "respondon je karto"
 
@@ -271,7 +262,7 @@ msgstr ""
 msgid "Basic"
 msgstr "Baza"
 
-#: ../lib/anki/deck.py:3160
+#: ../lib/anki/deck.py:3211
 #, python-format
 msgid ""
 "Because '%s' has been moved or copied, automatic synchronisation has been "
@@ -304,28 +295,24 @@ msgstr "Centre"
 msgid "Changed"
 msgstr "Ŝanĝita"
 
-#: ../lib/anki/deck.py:1770
+#: ../lib/anki/deck.py:1794
 msgid "Changing cards..."
 msgstr "Ŝanĝas kartojn..."
 
-#: ../lib/anki/deck.py:1730
+#: ../lib/anki/deck.py:1754
 msgid "Changing fields..."
 msgstr "Ŝanĝas kampojn..."
 
-#: ../lib/anki/media.py:143
+#: ../lib/anki/media.py:136
 msgid "Check Media DB"
 msgstr ""
 
-#: ../lib/anki/deck.py:3183
+#: ../lib/anki/deck.py:3234
 msgid "Checking integrity..."
 msgstr ""
 
-#: ../lib/anki/deck.py:3193
+#: ../lib/anki/deck.py:3244
 msgid "Checking schema..."
-msgstr ""
-
-#: ../lib/anki/media.py:145
-msgid "Checksum files..."
 msgstr ""
 
 #: ../lib/anki/stats.py:347
@@ -340,11 +327,11 @@ msgstr "Ne povis eltrovi la formaton de la dosiero."
 msgid "CueCard Deck (*.wcu)"
 msgstr "Replikokartaro (*.wcu)"
 
-#: ../lib/anki/deck.py:4392
+#: ../lib/anki/deck.py:4482
 msgid "Custom failed cards handling"
 msgstr ""
 
-#: ../lib/anki/deck.py:3186
+#: ../lib/anki/deck.py:3237
 msgid ""
 "Database file is damaged.\n"
 "Please restore from automatic backup (see FAQ)."
@@ -361,7 +348,7 @@ msgstr "Kartaraj statistikoj"
 msgid "Deck created: <b>%s</b> ago<br>"
 msgstr "Kartaro kreita: antaŭ <b>%s</b><br>"
 
-#: ../lib/anki/deck.py:4342
+#: ../lib/anki/deck.py:4432
 msgid "Deck is corrupt."
 msgstr "La kartaro estas difekta."
 
@@ -369,83 +356,70 @@ msgstr "La kartaro estas difekta."
 msgid "Deck life"
 msgstr "Vivo de la kartaro"
 
-#: ../lib/anki/deck.py:3601
+#: ../lib/anki/deck.py:3654
 msgid "Deck missing core table"
 msgstr ""
 
-#: ../lib/anki/deck.py:3196
+#: ../lib/anki/deck.py:3247
 msgid "Deck was missing a model"
 msgstr "Modelo mankas al la kartaro"
 
-#: ../lib/anki/media.py:224
-msgid "Delete stale references..."
-msgstr ""
-
-#: ../lib/anki/media.py:204
-msgid "Delete unused files..."
-msgstr "Viŝas neuzatajn dosierojn..."
-
-#: ../lib/anki/deck.py:3231
+#: ../lib/anki/deck.py:3282
 #, python-format
 msgid "Deleted %d card with missing fact"
 msgid_plural "Deleted %d cards with missing fact"
 msgstr[0] "Viŝis %d senfaktan karton"
 msgstr[1] "Viŝis %d senfaktajn kartojn"
 
-#: ../lib/anki/deck.py:3243
+#: ../lib/anki/deck.py:3294
 #, python-format
 msgid "Deleted %d card with no card template"
 msgid_plural "Deleted %d cards with no card template"
 msgstr[0] "Viŝis %d senŝablonan karton"
 msgstr[1] "Viŝis %d senŝablonajn kartojn"
 
-#: ../lib/anki/deck.py:3256
+#: ../lib/anki/deck.py:3307
 #, python-format
 msgid "Deleted %d card with wrong card template"
 msgid_plural "Deleted %d cards with wrong card template"
 msgstr[0] ""
 msgstr[1] ""
 
-#: ../lib/anki/deck.py:3271
+#: ../lib/anki/deck.py:3322
 #, python-format
 msgid "Deleted %d dangling field"
 msgid_plural "Deleted %d dangling fields"
 msgstr[0] ""
 msgstr[1] ""
 
-#: ../lib/anki/deck.py:3220
+#: ../lib/anki/deck.py:3271
 #, python-format
 msgid "Deleted %d fact with missing fields"
 msgid_plural "Deleted %d facts with missing fields"
 msgstr[0] "Viŝis %d fakton kiu mankis kampojn"
 msgstr[1] "Viŝis %d faktojn kiu mankis kampojn"
 
-#: ../lib/anki/deck.py:3262
+#: ../lib/anki/deck.py:3313
 #, python-format
 msgid "Deleted %d fact with no cards"
 msgid_plural "Deleted %d facts with no cards"
 msgstr[0] "Viŝis %d senkartan fakton"
 msgstr[1] "Viŝis %d senkartajn faktojn"
 
-#: ../lib/anki/deck.py:3210
+#: ../lib/anki/deck.py:3261
 #, python-format
 msgid "Deleted %d field with missing field model"
 msgid_plural "Deleted %d fields with missing field model"
 msgstr[0] "Viŝis %d kampon kiu mankis kampan modelon"
 msgstr[1] "Viŝis %d kampojn kiu mankis kampan modelon"
 
-#: ../lib/anki/deck.py:3275
+#: ../lib/anki/deck.py:3326
 msgid "Deleted: "
 msgstr "Viŝis: "
 
 #: ../lib/anki/importing/__init__.py:372
 msgid "DingsBums?! Deck (*.dbxml)"
 msgstr ""
-
-#: ../lib/anki/media.py:261
-#, python-format
-msgid "Downloading %(a)d of %(b)d..."
-msgstr "Elŝutante %(a)d el %(b)d..."
 
 #: ../lib/anki/stats.py:275
 msgid "Due"
@@ -455,7 +429,7 @@ msgstr ""
 msgid "Ease"
 msgstr "Facileco"
 
-#: ../lib/anki/latex.py:132
+#: ../lib/anki/latex.py:90
 #, python-format
 msgid "Error executing %s.\n"
 msgstr "Eraro dum funkciigo de %s.\n"
@@ -469,7 +443,12 @@ msgstr "Eksportante..."
 msgid "Facts in tab-separated text file (*.txt)"
 msgstr "Faktoj en tab-separita tekstodosiero (*.txt)"
 
-#: ../lib/anki/deck.py:3655
+#: ../lib/anki/media.py:220
+#, python-format
+msgid "File %d..."
+msgstr ""
+
+#: ../lib/anki/deck.py:3708
 msgid "File is in use by another process"
 msgstr "Dosiero jam uzatas de alia procedo"
 
@@ -561,10 +540,6 @@ msgstr "Maturaj kartoj: <!--card count-->"
 msgid "Mature cards: <!--correct answers-->"
 msgstr "Maturaj kartoj: <!--correct answers-->"
 
-#: ../lib/anki/media.py:198 ../lib/anki/media.py:200 ../lib/anki/media.py:202
-msgid "MediaMissing"
-msgstr ""
-
 #: ../lib/anki/importing/__init__.py:202
 #, python-format
 msgid "Missing required/unique field '%(field)s'"
@@ -578,11 +553,7 @@ msgstr ""
 msgid "Model Tags"
 msgstr ""
 
-#: ../lib/anki/media.py:192
-msgid "Modify fields..."
-msgstr "Modifi kampojn..."
-
-#: ../lib/anki/deck.py:1100
+#: ../lib/anki/deck.py:1118
 msgid "No cards are due."
 msgstr ""
 
@@ -594,19 +565,19 @@ msgstr "Bonvolu unue aldoni iom da kartoj."
 msgid "Please save in UTF-8 format. Click help for info."
 msgstr ""
 
-#: ../lib/anki/deck.py:3461
+#: ../lib/anki/deck.py:3512
 msgid "Processing..."
 msgstr "Laboras..."
 
-#: ../lib/anki/deck.py:3296
+#: ../lib/anki/deck.py:3347
 msgid "Rebuilding QA cache..."
 msgstr ""
 
-#: ../lib/anki/deck.py:3285
+#: ../lib/anki/deck.py:3336
 msgid "Rebuilding tag cache..."
 msgstr ""
 
-#: ../lib/anki/deck.py:3314
+#: ../lib/anki/deck.py:3365
 msgid "Rebuilding types..."
 msgstr ""
 
@@ -614,19 +585,19 @@ msgstr ""
 msgid "Recent Work"
 msgstr ""
 
-#: ../lib/anki/deck.py:4379
+#: ../lib/anki/deck.py:4469
 msgid "Review cards from largest interval"
 msgstr ""
 
-#: ../lib/anki/deck.py:4380
+#: ../lib/anki/deck.py:4470
 msgid "Review cards from smallest interval"
 msgstr ""
 
-#: ../lib/anki/deck.py:4381
+#: ../lib/anki/deck.py:4471
 msgid "Review cards in order due"
 msgstr ""
 
-#: ../lib/anki/deck.py:4382
+#: ../lib/anki/deck.py:4472
 msgid "Review cards in random order"
 msgstr ""
 
@@ -638,51 +609,47 @@ msgstr ""
 msgid "Right"
 msgstr ""
 
-#: ../lib/anki/media.py:165
-msgid "Scan fields..."
-msgstr ""
-
-#: ../lib/anki/deck.py:4388
+#: ../lib/anki/deck.py:4478
 msgid "Show failed cards at end"
 msgstr ""
 
-#: ../lib/anki/deck.py:4389
+#: ../lib/anki/deck.py:4479
 msgid "Show failed cards in 10 minutes"
 msgstr ""
 
-#: ../lib/anki/deck.py:4391
+#: ../lib/anki/deck.py:4481
 msgid "Show failed cards in 3 days"
 msgstr ""
 
-#: ../lib/anki/deck.py:4390
+#: ../lib/anki/deck.py:4480
 msgid "Show failed cards in 8 hours"
 msgstr ""
 
-#: ../lib/anki/deck.py:4387
+#: ../lib/anki/deck.py:4477
 msgid "Show failed cards soon"
 msgstr ""
 
-#: ../lib/anki/deck.py:4373
+#: ../lib/anki/deck.py:4463
 msgid "Show new cards after all other cards"
 msgstr ""
 
-#: ../lib/anki/deck.py:4374
+#: ../lib/anki/deck.py:4464
 msgid "Show new cards before reviews"
 msgstr ""
 
-#: ../lib/anki/deck.py:4366
+#: ../lib/anki/deck.py:4456
 msgid "Show new cards in order added"
 msgstr ""
 
-#: ../lib/anki/deck.py:4365
+#: ../lib/anki/deck.py:4455
 msgid "Show new cards in random order"
 msgstr ""
 
-#: ../lib/anki/deck.py:4367
+#: ../lib/anki/deck.py:4457
 msgid "Show new cards in reverse order added"
 msgstr ""
 
-#: ../lib/anki/deck.py:4372
+#: ../lib/anki/deck.py:4462
 msgid "Spread new cards out through reviews"
 msgstr ""
 
@@ -704,7 +671,7 @@ msgid ""
 "disable all but one card template."
 msgstr ""
 
-#: ../lib/anki/deck.py:3202
+#: ../lib/anki/deck.py:3253
 msgid "The current model didn't exist"
 msgstr "La nuna modelo ne ekzistis"
 
@@ -712,40 +679,40 @@ msgstr "La nuna modelo ne ekzistis"
 msgid "The file was not in UTF8 format."
 msgstr ""
 
-#: ../lib/anki/deck.py:1097
+#: ../lib/anki/deck.py:1115
 #, python-format
 msgid "The next review is in <b>%s</b>."
 msgstr ""
 
-#: ../lib/anki/deck.py:1142
+#: ../lib/anki/deck.py:1160
 #, python-format
 msgid "There is %d delayed new card."
 msgid_plural "There are %d delayed new cards."
 msgstr[0] ""
 msgstr[1] ""
 
-#: ../lib/anki/deck.py:1163
+#: ../lib/anki/deck.py:1181
 #, python-format
 msgid "There is %d leech."
 msgid_plural "There are %d leeches."
 msgstr[0] ""
 msgstr[1] ""
 
-#: ../lib/anki/deck.py:1149
+#: ../lib/anki/deck.py:1167
 #, python-format
 msgid "There is %d suspended card."
 msgid_plural "There are %d suspended cards."
 msgstr[0] ""
 msgstr[1] ""
 
-#: ../lib/anki/deck.py:1090
+#: ../lib/anki/deck.py:1108
 #, python-format
 msgid "There will be <b>%d new</b> card."
 msgid_plural "There will be <b>%d new</b> cards."
 msgstr[0] "Estos <b>%d nova</b> karto."
 msgstr[1] "Estos <b>%d novaj</b> kartoj."
 
-#: ../lib/anki/deck.py:1093
+#: ../lib/anki/deck.py:1111
 #, python-format
 msgid "There will be <b>%s review</b>."
 msgid_plural "There will be <b>%s reviews</b>."
@@ -764,7 +731,7 @@ msgstr "Tuta nombro de kartoj:"
 msgid "Total number of facts:"
 msgstr "Tuta nombro de faktoj:"
 
-#: ../lib/anki/deck.py:1382
+#: ../lib/anki/deck.py:1400
 msgid "Unknown"
 msgstr "Nekonate"
 
@@ -772,15 +739,11 @@ msgstr "Nekonate"
 msgid "Unseen cards:"
 msgstr "Neviditaj kartoj:"
 
-#: ../lib/anki/media.py:196
-msgid "Update tags..."
-msgstr ""
-
-#: ../lib/anki/deck.py:3291
+#: ../lib/anki/deck.py:3342
 msgid "Updating ordinals..."
 msgstr ""
 
-#: ../lib/anki/deck.py:3288
+#: ../lib/anki/deck.py:3339
 msgid "Updating priorities..."
 msgstr ""
 
@@ -788,11 +751,11 @@ msgstr ""
 msgid "Updating..."
 msgstr ""
 
-#: ../lib/anki/deck.py:3852
+#: ../lib/anki/deck.py:3921
 msgid "Upgrading Deck..."
 msgstr "Promociante Kartaron..."
 
-#: ../lib/anki/deck.py:4254
+#: ../lib/anki/deck.py:4317
 #, python-format
 msgid ""
 "When syncing, Anki now uses the same deck name on the server as the deck "
@@ -845,7 +808,7 @@ msgid_plural "reps"
 msgstr[0] ""
 msgstr[1] ""
 
-#: ../lib/anki/deck.py:1128
+#: ../lib/anki/deck.py:1146
 msgid "unknown"
 msgstr "nesciata"
 
@@ -854,6 +817,24 @@ msgstr "nesciata"
 
 #~ msgid "Card State"
 #~ msgstr "Kartstato"
+
+#, python-format
+#~ msgid "Downloading %(a)d of %(b)d..."
+#~ msgstr "Elŝutante %(a)d el %(b)d..."
+
+#~ msgid "Delete unused files..."
+#~ msgstr "Viŝas neuzatajn dosierojn..."
+
+#~ msgid "Modify fields..."
+#~ msgstr "Modifi kampojn..."
+
+#, python-format
+#~ msgid ""
+#~ "A log file is available here:\n"
+#~ "%s"
+#~ msgstr ""
+#~ "Raportdosiero haveblas ĉi tie:\n"
+#~ "%s"
 
 #~ msgid "DingsBums?! Deck (*.xml)"
 #~ msgstr "DingsBums?! Kartaro (*.xml)"

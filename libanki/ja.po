@@ -7,15 +7,15 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Anki Japanese Translation v0.2\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2010-12-07 18:14+0900\n"
-"PO-Revision-Date: 2010-02-18 05:31+0000\n"
-"Last-Translator: Damien Elmes <Unknown>\n"
+"POT-Creation-Date: 2010-12-11 03:18+0900\n"
+"PO-Revision-Date: 2010-12-10 06:41+0000\n"
+"Last-Translator: Tetsuya Makimura <Unknown>\n"
 "Language-Team: Jarvik7 <jarvik7@gmail.com>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Launchpad-Export-Date: 2010-12-08 04:56+0000\n"
+"X-Launchpad-Export-Date: 2010-12-11 05:16+0000\n"
 "X-Generator: Launchpad (build Unknown)\n"
 "X-Poedit-Country: JAPAN\n"
 "X-Poedit-Language: Japanese\n"
@@ -44,7 +44,7 @@ msgstr ""
 msgid "%s ago"
 msgstr "%s前"
 
-#: ../lib/anki/deck.py:1707
+#: ../lib/anki/deck.py:1731
 #, python-format
 msgid "%s copy"
 msgstr "%s コピー"
@@ -169,7 +169,7 @@ msgstr "<b>%(a)d</b> (<b>%(b)s</b>/日)"
 msgid "<b>%(a)s</b>/day, <b>%(b)s</b>/mon"
 msgstr "<b>%(a)s</b>/日, <b>%(b)s</b>/月"
 
-#: ../lib/anki/deck.py:1168
+#: ../lib/anki/deck.py:1186
 #, python-format
 msgid ""
 "<div style=\"white-space: normal;\">\n"
@@ -184,7 +184,7 @@ msgstr ""
 "%(spaceSusp)s\n"
 "</div>"
 
-#: ../lib/anki/deck.py:1085
+#: ../lib/anki/deck.py:1103
 #, python-format
 msgid ""
 "<style>b { color: #00f; }</style>\n"
@@ -218,15 +218,6 @@ msgstr ""
 "<tr><td>統計</td><td>%(ls)s</td><td>%(rs)s</td></tr>\n"
 "</table>"
 
-#: ../lib/anki/latex.py:133
-#, python-format
-msgid ""
-"A log file is available here:\n"
-"%s"
-msgstr ""
-"ログファイルはこちら：\n"
-"%s"
-
 #: ../lib/anki/stats.py:265
 msgid "Added"
 msgstr "追加済み"
@@ -236,7 +227,7 @@ msgstr "追加済み"
 msgid "Anki Deck (*.anki)"
 msgstr "Anki式単語帳 (*.anki)"
 
-#: ../lib/anki/deck.py:789
+#: ../lib/anki/deck.py:802
 msgid "Answer Card"
 msgstr "カードを解答する"
 
@@ -269,7 +260,7 @@ msgstr "平均間隔 "
 msgid "Basic"
 msgstr "基本"
 
-#: ../lib/anki/deck.py:3160
+#: ../lib/anki/deck.py:3211
 #, python-format
 msgid ""
 "Because '%s' has been moved or copied, automatic synchronisation has been "
@@ -284,7 +275,7 @@ msgstr "カードの易しさ"
 
 #: ../lib/anki/stats.py:335
 msgid "Card Maturity"
-msgstr "カードの成熟度"
+msgstr "カードの習熟度"
 
 #: ../lib/anki/stats.py:293
 msgid "Card Template"
@@ -302,29 +293,25 @@ msgstr "中央揃え"
 msgid "Changed"
 msgstr "編集された時"
 
-#: ../lib/anki/deck.py:1770
+#: ../lib/anki/deck.py:1794
 msgid "Changing cards..."
 msgstr "カードを変更中…"
 
-#: ../lib/anki/deck.py:1730
+#: ../lib/anki/deck.py:1754
 msgid "Changing fields..."
 msgstr "フィールドを変更中…"
 
-#: ../lib/anki/media.py:143
+#: ../lib/anki/media.py:136
 msgid "Check Media DB"
 msgstr "メディアデータベースを検査する"
 
-#: ../lib/anki/deck.py:3183
+#: ../lib/anki/deck.py:3234
 msgid "Checking integrity..."
 msgstr "データの保全を確認中…"
 
-#: ../lib/anki/deck.py:3193
+#: ../lib/anki/deck.py:3244
 msgid "Checking schema..."
 msgstr "スキーマを確認中…"
-
-#: ../lib/anki/media.py:145
-msgid "Checksum files..."
-msgstr "ファイルのチェックサムを計算中…"
 
 #: ../lib/anki/stats.py:347
 msgid "Correct Answers"
@@ -338,16 +325,16 @@ msgstr "ファイルの形式を認識できませんでした。"
 msgid "CueCard Deck (*.wcu)"
 msgstr "CueCard式単語帳 (*.wcu)"
 
-#: ../lib/anki/deck.py:4392
+#: ../lib/anki/deck.py:4482
 msgid "Custom failed cards handling"
 msgstr "解答できなかったカードの表示は自分で指定した期間の後"
 
-#: ../lib/anki/deck.py:3186
+#: ../lib/anki/deck.py:3237
 msgid ""
 "Database file is damaged.\n"
 "Please restore from automatic backup (see FAQ)."
 msgstr ""
-"データベースファイルが破損しています。\n"
+"データベースファイルが壊れています。\n"
 "自動バックアップから復元してください（FAQを参照）"
 
 #: ../lib/anki/stats.py:319
@@ -359,85 +346,72 @@ msgstr "単語帳の統計"
 msgid "Deck created: <b>%s</b> ago<br>"
 msgstr "単語帳が作成された時期：<b>%s</b> 前<br>"
 
-#: ../lib/anki/deck.py:4342
+#: ../lib/anki/deck.py:4432
 msgid "Deck is corrupt."
-msgstr "単語帳は化けている。"
+msgstr "単語帳が壊れています。"
 
 #: ../lib/anki/stats.py:390 ../lib/anki/stats.py:400 ../lib/anki/stats.py:423
 msgid "Deck life"
 msgstr "今まで"
 
-#: ../lib/anki/deck.py:3601
+#: ../lib/anki/deck.py:3654
 msgid "Deck missing core table"
 msgstr "デックは基礎テーブルが存在しません。"
 
-#: ../lib/anki/deck.py:3196
+#: ../lib/anki/deck.py:3247
 msgid "Deck was missing a model"
 msgstr "デックはモデルがありませんでした。"
 
-#: ../lib/anki/media.py:224
-msgid "Delete stale references..."
-msgstr "要らない参照の削除…"
-
-#: ../lib/anki/media.py:204
-msgid "Delete unused files..."
-msgstr "使用されていないファイルを削除する…"
-
-#: ../lib/anki/deck.py:3231
+#: ../lib/anki/deck.py:3282
 #, python-format
 msgid "Deleted %d card with missing fact"
 msgid_plural "Deleted %d cards with missing fact"
 msgstr[0] "ファクトの無いカード%d枚を削除しました。"
 
-#: ../lib/anki/deck.py:3243
+#: ../lib/anki/deck.py:3294
 #, python-format
 msgid "Deleted %d card with no card template"
 msgid_plural "Deleted %d cards with no card template"
 msgstr[0] "テンプレートの無いカード%d枚を削除しました"
 
-#: ../lib/anki/deck.py:3256
+#: ../lib/anki/deck.py:3307
 #, python-format
 msgid "Deleted %d card with wrong card template"
 msgid_plural "Deleted %d cards with wrong card template"
 msgstr[0] ""
 msgstr[1] ""
 
-#: ../lib/anki/deck.py:3271
+#: ../lib/anki/deck.py:3322
 #, python-format
 msgid "Deleted %d dangling field"
 msgid_plural "Deleted %d dangling fields"
 msgstr[0] "要らない項目%d個を削除しました。"
 
-#: ../lib/anki/deck.py:3220
+#: ../lib/anki/deck.py:3271
 #, python-format
 msgid "Deleted %d fact with missing fields"
 msgid_plural "Deleted %d facts with missing fields"
 msgstr[0] "項目の無いファクト%d個を削除しました。"
 
-#: ../lib/anki/deck.py:3262
+#: ../lib/anki/deck.py:3313
 #, python-format
 msgid "Deleted %d fact with no cards"
 msgid_plural "Deleted %d facts with no cards"
 msgstr[0] "カードの無いファクト%d個を削除しました"
 
-#: ../lib/anki/deck.py:3210
+#: ../lib/anki/deck.py:3261
 #, python-format
 msgid "Deleted %d field with missing field model"
 msgid_plural "Deleted %d fields with missing field model"
 msgstr[0] "モデルの無い項目%d個を削除しました。"
 
-#: ../lib/anki/deck.py:3275
+#: ../lib/anki/deck.py:3326
 msgid "Deleted: "
 msgstr "削除済み： "
 
 #: ../lib/anki/importing/__init__.py:372
 msgid "DingsBums?! Deck (*.dbxml)"
 msgstr ""
-
-#: ../lib/anki/media.py:261
-#, python-format
-msgid "Downloading %(a)d of %(b)d..."
-msgstr "%(b)dのうち%(a)dをダウンロード中…"
 
 #: ../lib/anki/stats.py:275
 msgid "Due"
@@ -447,7 +421,7 @@ msgstr "期限切れ"
 msgid "Ease"
 msgstr "易しさ"
 
-#: ../lib/anki/latex.py:132
+#: ../lib/anki/latex.py:90
 #, python-format
 msgid "Error executing %s.\n"
 msgstr ""
@@ -461,13 +435,18 @@ msgstr "エクスポート中…"
 msgid "Facts in tab-separated text file (*.txt)"
 msgstr "タブ区切りファイル (*.txt) にあるファクト"
 
-#: ../lib/anki/deck.py:3655
+#: ../lib/anki/media.py:220
+#, python-format
+msgid "File %d..."
+msgstr ""
+
+#: ../lib/anki/deck.py:3708
 msgid "File is in use by another process"
-msgstr "他のプロセスによりファイルが使用中です。"
+msgstr "他のプログラムによりファイルが使用されています。"
 
 #: ../lib/anki/importing/csvfile.py:97
 msgid "File is not encoded in UTF-8."
-msgstr "ファイルはUTF-8形式じゃありません。"
+msgstr "ファイルの文字コードがUTF-8ではありません。"
 
 #: ../lib/anki/stats.py:267
 msgid "First Review"
@@ -553,14 +532,10 @@ msgstr "復習期間の長いカード: <!--card count-->"
 msgid "Mature cards: <!--correct answers-->"
 msgstr "復習期間の長いカード: <!--correct answers-->"
 
-#: ../lib/anki/media.py:198 ../lib/anki/media.py:200 ../lib/anki/media.py:202
-msgid "MediaMissing"
-msgstr ""
-
 #: ../lib/anki/importing/__init__.py:202
 #, python-format
 msgid "Missing required/unique field '%(field)s'"
-msgstr "%(field)sという必須または特有のフィールドがありません。"
+msgstr "%(field)sという必須または一意のフィールドがありません。"
 
 #: ../lib/anki/importing/__init__.py:369
 msgid "Mnemosyne Deck (*.mem)"
@@ -570,11 +545,7 @@ msgstr "Mnemosyne式単語帳 (*.mem)"
 msgid "Model Tags"
 msgstr "モデルのタグ"
 
-#: ../lib/anki/media.py:192
-msgid "Modify fields..."
-msgstr "フィールドを編集..."
-
-#: ../lib/anki/deck.py:1100
+#: ../lib/anki/deck.py:1118
 msgid "No cards are due."
 msgstr "期限切れのカードはありません。"
 
@@ -586,19 +557,19 @@ msgstr "先にカードを追加してください。"
 msgid "Please save in UTF-8 format. Click help for info."
 msgstr ""
 
-#: ../lib/anki/deck.py:3461
+#: ../lib/anki/deck.py:3512
 msgid "Processing..."
 msgstr "処理中..."
 
-#: ../lib/anki/deck.py:3296
+#: ../lib/anki/deck.py:3347
 msgid "Rebuilding QA cache..."
 msgstr "QAキャッシュを再処理中..."
 
-#: ../lib/anki/deck.py:3285
+#: ../lib/anki/deck.py:3336
 msgid "Rebuilding tag cache..."
 msgstr "タグ・キャッシュを再処理中..."
 
-#: ../lib/anki/deck.py:3314
+#: ../lib/anki/deck.py:3365
 msgid "Rebuilding types..."
 msgstr "タイプの再処理中..."
 
@@ -606,19 +577,19 @@ msgstr "タイプの再処理中..."
 msgid "Recent Work"
 msgstr ""
 
-#: ../lib/anki/deck.py:4379
+#: ../lib/anki/deck.py:4469
 msgid "Review cards from largest interval"
 msgstr "復習期間の一番長いカードから勉強する"
 
-#: ../lib/anki/deck.py:4380
+#: ../lib/anki/deck.py:4470
 msgid "Review cards from smallest interval"
 msgstr "復習期間の一番短いカードから勉強する"
 
-#: ../lib/anki/deck.py:4381
+#: ../lib/anki/deck.py:4471
 msgid "Review cards in order due"
 msgstr "期限切れのカードから勉強する"
 
-#: ../lib/anki/deck.py:4382
+#: ../lib/anki/deck.py:4472
 msgid "Review cards in random order"
 msgstr "カードを無作為に選んで勉強する"
 
@@ -630,51 +601,47 @@ msgstr "復習の結果"
 msgid "Right"
 msgstr "右寄せ"
 
-#: ../lib/anki/media.py:165
-msgid "Scan fields..."
-msgstr "フィールドの検索…"
-
-#: ../lib/anki/deck.py:4388
+#: ../lib/anki/deck.py:4478
 msgid "Show failed cards at end"
 msgstr "解答できなかったカードを最後に表示する"
 
-#: ../lib/anki/deck.py:4389
+#: ../lib/anki/deck.py:4479
 msgid "Show failed cards in 10 minutes"
 msgstr "解答できなかったカードを10分後に表示する"
 
-#: ../lib/anki/deck.py:4391
+#: ../lib/anki/deck.py:4481
 msgid "Show failed cards in 3 days"
 msgstr "解答できなかったカードを3日間後に表示する"
 
-#: ../lib/anki/deck.py:4390
+#: ../lib/anki/deck.py:4480
 msgid "Show failed cards in 8 hours"
 msgstr "解答できなかったカードを8時間後に表示する"
 
-#: ../lib/anki/deck.py:4387
+#: ../lib/anki/deck.py:4477
 msgid "Show failed cards soon"
 msgstr "解答出来なかったカードをすぐに表示する"
 
-#: ../lib/anki/deck.py:4373
+#: ../lib/anki/deck.py:4463
 msgid "Show new cards after all other cards"
 msgstr "新しいカードを他のカードの後に表示する"
 
-#: ../lib/anki/deck.py:4374
+#: ../lib/anki/deck.py:4464
 msgid "Show new cards before reviews"
 msgstr "新しいカードを復習の前に表示する"
 
-#: ../lib/anki/deck.py:4366
+#: ../lib/anki/deck.py:4456
 msgid "Show new cards in order added"
 msgstr "新しいカードを追加順に表示する"
 
-#: ../lib/anki/deck.py:4365
+#: ../lib/anki/deck.py:4455
 msgid "Show new cards in random order"
 msgstr "新しいカードを無作為に選んで表示する"
 
-#: ../lib/anki/deck.py:4367
+#: ../lib/anki/deck.py:4457
 msgid "Show new cards in reverse order added"
 msgstr "新しいカードを追加順と逆に表示する"
 
-#: ../lib/anki/deck.py:4372
+#: ../lib/anki/deck.py:4462
 msgid "Spread new cards out through reviews"
 msgstr "新しいカードを勉強中にばらばらに表示する"
 
@@ -695,45 +662,47 @@ msgid ""
 "The current importer only supports a single active card template. Please "
 "disable all but one card template."
 msgstr ""
+"今のところ１つのカードテンプレートを使ったインポートしかできません。\r\n"
+"カードテンプレートを1つだけ選択し，他は無効にしてください。"
 
-#: ../lib/anki/deck.py:3202
+#: ../lib/anki/deck.py:3253
 msgid "The current model didn't exist"
 msgstr "現在のモデルが存在しません。"
 
 #: ../lib/anki/importing/wcu.py:29
 msgid "The file was not in UTF8 format."
-msgstr "ファイルはUTF8式ではありませんでした。"
+msgstr "ファイルの文字コードがUTF-8ではありません。"
 
-#: ../lib/anki/deck.py:1097
+#: ../lib/anki/deck.py:1115
 #, python-format
 msgid "The next review is in <b>%s</b>."
 msgstr "次の復習は後<b>%s間</b>。"
 
-#: ../lib/anki/deck.py:1142
+#: ../lib/anki/deck.py:1160
 #, python-format
 msgid "There is %d delayed new card."
 msgid_plural "There are %d delayed new cards."
 msgstr[0] "延期カードは%d枚あります。"
 
-#: ../lib/anki/deck.py:1163
+#: ../lib/anki/deck.py:1181
 #, python-format
 msgid "There is %d leech."
 msgid_plural "There are %d leeches."
 msgstr[0] "邪魔なカードは%d枚あります。"
 
-#: ../lib/anki/deck.py:1149
+#: ../lib/anki/deck.py:1167
 #, python-format
 msgid "There is %d suspended card."
 msgid_plural "There are %d suspended cards."
 msgstr[0] "保留カードは%d枚あります。"
 
-#: ../lib/anki/deck.py:1090
+#: ../lib/anki/deck.py:1108
 #, python-format
 msgid "There will be <b>%d new</b> card."
 msgid_plural "There will be <b>%d new</b> cards."
 msgstr[0] "<b>%d枚</b>の新しいカードがある予定です。"
 
-#: ../lib/anki/deck.py:1093
+#: ../lib/anki/deck.py:1111
 #, python-format
 msgid "There will be <b>%s review</b>."
 msgid_plural "There will be <b>%s reviews</b>."
@@ -751,7 +720,7 @@ msgstr "カードの合計数："
 msgid "Total number of facts:"
 msgstr "ファクトの合計数："
 
-#: ../lib/anki/deck.py:1382
+#: ../lib/anki/deck.py:1400
 msgid "Unknown"
 msgstr "不明"
 
@@ -759,15 +728,11 @@ msgstr "不明"
 msgid "Unseen cards:"
 msgstr "まだ見ていないカード"
 
-#: ../lib/anki/media.py:196
-msgid "Update tags..."
-msgstr "タグを更新する…"
-
-#: ../lib/anki/deck.py:3291
+#: ../lib/anki/deck.py:3342
 msgid "Updating ordinals..."
 msgstr ""
 
-#: ../lib/anki/deck.py:3288
+#: ../lib/anki/deck.py:3339
 msgid "Updating priorities..."
 msgstr "優先設定を更新中…"
 
@@ -775,11 +740,11 @@ msgstr "優先設定を更新中…"
 msgid "Updating..."
 msgstr ""
 
-#: ../lib/anki/deck.py:3852
+#: ../lib/anki/deck.py:3921
 msgid "Upgrading Deck..."
 msgstr "単語帳を更新中…"
 
-#: ../lib/anki/deck.py:4254
+#: ../lib/anki/deck.py:4317
 #, python-format
 msgid ""
 "When syncing, Anki now uses the same deck name on the server as the deck "
@@ -832,7 +797,7 @@ msgid_plural "reps"
 msgstr[0] ""
 msgstr[1] ""
 
-#: ../lib/anki/deck.py:1128
+#: ../lib/anki/deck.py:1146
 msgid "unknown"
 msgstr "不明"
 
@@ -851,8 +816,14 @@ msgstr "不明"
 #~ msgid "Card counts"
 #~ msgstr "カードの数"
 
+#~ msgid "Checksum files..."
+#~ msgstr "ファイルのチェックサムを計算中…"
+
 #~ msgid "Correct answers"
 #~ msgstr "正解"
+
+#~ msgid "Delete unused files..."
+#~ msgstr "使用されていないファイルを削除する…"
 
 #~ msgid "First last month"
 #~ msgstr "先月に初めて"
@@ -862,6 +833,9 @@ msgstr "不明"
 
 #~ msgid "Mature"
 #~ msgstr "復習期間が長い"
+
+#~ msgid "Modify fields..."
+#~ msgstr "フィールドを編集..."
 
 #~ msgid "New"
 #~ msgstr "新しい"
@@ -880,6 +854,12 @@ msgstr "不明"
 
 #~ msgid "Reps next week"
 #~ msgstr "来週の復習回数"
+
+#~ msgid "Scan fields..."
+#~ msgstr "フィールドの検索…"
+
+#~ msgid "Update tags..."
+#~ msgstr "タグを更新する…"
 
 #~ msgid "Young"
 #~ msgstr "復習期間が短い"
@@ -932,6 +912,9 @@ msgstr "不明"
 #~ msgid "Inactive cards:"
 #~ msgstr "無効にしたカード："
 
+#~ msgid "Delete stale references..."
+#~ msgstr "要らない参照の削除…"
+
 #, python-format
 #~ msgid ""
 #~ "Error executing 'latex' or 'dvipng'.\n"
@@ -942,8 +925,20 @@ msgstr "不明"
 #~ "ログ・ファイルを見て下さい。\n"
 #~ "%s"
 
+#, python-format
+#~ msgid "Downloading %(a)d of %(b)d..."
+#~ msgstr "%(b)dのうち%(a)dをダウンロード中…"
+
 #~ msgid "Suspended cards:"
 #~ msgstr "保留のカード："
 
 #~ msgid "DingsBums?! Deck (*.xml)"
 #~ msgstr "DingsBums?!式単語帳 (*.xml)"
+
+#, python-format
+#~ msgid ""
+#~ "A log file is available here:\n"
+#~ "%s"
+#~ msgstr ""
+#~ "ログファイルはこちら：\n"
+#~ "%s"
