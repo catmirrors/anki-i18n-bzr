@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: anki 0.9.9.8.4\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2010-12-07 18:14+0900\n"
+"POT-Creation-Date: 2010-12-11 03:18+0900\n"
 "PO-Revision-Date: 2010-04-16 05:58+0000\n"
 "Last-Translator: Damien Elmes <Unknown>\n"
 "Language-Team: Swedish <tp-sv@listor.tp-sv.se>\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Launchpad-Export-Date: 2010-12-08 04:57+0000\n"
+"X-Launchpad-Export-Date: 2010-12-11 05:16+0000\n"
 "X-Generator: Launchpad (build Unknown)\n"
 "X-Poedit-Country: SWEDEN\n"
 "X-Poedit-Language: Swedish\n"
@@ -43,7 +43,7 @@ msgstr ""
 msgid "%s ago"
 msgstr "%s sedan"
 
-#: ../lib/anki/deck.py:1707
+#: ../lib/anki/deck.py:1731
 #, python-format
 msgid "%s copy"
 msgstr "%s-kopia"
@@ -180,7 +180,7 @@ msgstr "<b>%(a)d</b> (<b>%(b)s</b>/dag)"
 msgid "<b>%(a)s</b>/day, <b>%(b)s</b>/mon"
 msgstr "<b>%(a)s</b>/dag, <b>%(b)s</b>/mån"
 
-#: ../lib/anki/deck.py:1168
+#: ../lib/anki/deck.py:1186
 #, python-format
 msgid ""
 "<div style=\"white-space: normal;\">\n"
@@ -195,7 +195,7 @@ msgstr ""
 "%(spaceSusp)s\n"
 "</div>"
 
-#: ../lib/anki/deck.py:1085
+#: ../lib/anki/deck.py:1103
 #, python-format
 msgid ""
 "<style>b { color: #00f; }</style>\n"
@@ -229,15 +229,6 @@ msgstr ""
 "<tr><td>Statistik</td><td>%(ls)s</td><td>%(rs)s</td></tr>\n"
 "</table>"
 
-#: ../lib/anki/latex.py:133
-#, python-format
-msgid ""
-"A log file is available here:\n"
-"%s"
-msgstr ""
-"Det finns en loggfil här:\n"
-"%s"
-
 #: ../lib/anki/stats.py:265
 msgid "Added"
 msgstr "Tillagt"
@@ -247,7 +238,7 @@ msgstr "Tillagt"
 msgid "Anki Deck (*.anki)"
 msgstr "Ankikortlek (*.anki)"
 
-#: ../lib/anki/deck.py:789
+#: ../lib/anki/deck.py:802
 msgid "Answer Card"
 msgstr "Svarskort"
 
@@ -280,7 +271,7 @@ msgstr "Genomsnittligt intervall "
 msgid "Basic"
 msgstr "Grundläggande"
 
-#: ../lib/anki/deck.py:3160
+#: ../lib/anki/deck.py:3211
 #, python-format
 msgid ""
 "Because '%s' has been moved or copied, automatic synchronisation has been "
@@ -313,29 +304,25 @@ msgstr "Center"
 msgid "Changed"
 msgstr "Ändrat"
 
-#: ../lib/anki/deck.py:1770
+#: ../lib/anki/deck.py:1794
 msgid "Changing cards..."
 msgstr "Ändrar kort..."
 
-#: ../lib/anki/deck.py:1730
+#: ../lib/anki/deck.py:1754
 msgid "Changing fields..."
 msgstr "Ändrar fält..."
 
-#: ../lib/anki/media.py:143
+#: ../lib/anki/media.py:136
 msgid "Check Media DB"
 msgstr "Kontrollera mediadatabas"
 
-#: ../lib/anki/deck.py:3183
+#: ../lib/anki/deck.py:3234
 msgid "Checking integrity..."
 msgstr "Kontrollerar databasintegritet"
 
-#: ../lib/anki/deck.py:3193
+#: ../lib/anki/deck.py:3244
 msgid "Checking schema..."
 msgstr "Kontrollerar schema..."
-
-#: ../lib/anki/media.py:145
-msgid "Checksum files..."
-msgstr "Sätter filnamn baserat på checksumma..."
 
 #: ../lib/anki/stats.py:347
 msgid "Correct Answers"
@@ -349,11 +336,11 @@ msgstr "Kunde inte avgöra filens format."
 msgid "CueCard Deck (*.wcu)"
 msgstr "CueCard-kortlek (*.wcu)"
 
-#: ../lib/anki/deck.py:4392
+#: ../lib/anki/deck.py:4482
 msgid "Custom failed cards handling"
 msgstr "Anpassad hantering av felbesvarade kort"
 
-#: ../lib/anki/deck.py:3186
+#: ../lib/anki/deck.py:3237
 msgid ""
 "Database file is damaged.\n"
 "Please restore from automatic backup (see FAQ)."
@@ -370,7 +357,7 @@ msgstr "Kortleksstatistik"
 msgid "Deck created: <b>%s</b> ago<br>"
 msgstr "Kortlek skapades: för <b>%s</b> sedan<br>"
 
-#: ../lib/anki/deck.py:4342
+#: ../lib/anki/deck.py:4432
 msgid "Deck is corrupt."
 msgstr "Kortleken är korrupt."
 
@@ -378,83 +365,70 @@ msgstr "Kortleken är korrupt."
 msgid "Deck life"
 msgstr "Kortlekens existens"
 
-#: ../lib/anki/deck.py:3601
+#: ../lib/anki/deck.py:3654
 msgid "Deck missing core table"
 msgstr "Det saknas en nödvändig tabell i kortleken"
 
-#: ../lib/anki/deck.py:3196
+#: ../lib/anki/deck.py:3247
 msgid "Deck was missing a model"
 msgstr "Det saknades en modell i kortleken"
 
-#: ../lib/anki/media.py:224
-msgid "Delete stale references..."
-msgstr "Ta bort förlegade referenser..."
-
-#: ../lib/anki/media.py:204
-msgid "Delete unused files..."
-msgstr "Ta bort oanvända filer..."
-
-#: ../lib/anki/deck.py:3231
+#: ../lib/anki/deck.py:3282
 #, python-format
 msgid "Deleted %d card with missing fact"
 msgid_plural "Deleted %d cards with missing fact"
 msgstr[0] "Tog bort %d kort som saknade faktauppgift"
 msgstr[1] "Tog bort %d kort som saknade faktauppgift"
 
-#: ../lib/anki/deck.py:3243
+#: ../lib/anki/deck.py:3294
 #, python-format
 msgid "Deleted %d card with no card template"
 msgid_plural "Deleted %d cards with no card template"
 msgstr[0] "Tog bort %d kort som saknade kortmall"
 msgstr[1] "Tog bort %d kort som saknade kortmall"
 
-#: ../lib/anki/deck.py:3256
+#: ../lib/anki/deck.py:3307
 #, python-format
 msgid "Deleted %d card with wrong card template"
 msgid_plural "Deleted %d cards with wrong card template"
 msgstr[0] ""
 msgstr[1] ""
 
-#: ../lib/anki/deck.py:3271
+#: ../lib/anki/deck.py:3322
 #, python-format
 msgid "Deleted %d dangling field"
 msgid_plural "Deleted %d dangling fields"
 msgstr[0] "Tog bort %d kvarglömt fält"
 msgstr[1] "Tog bort %d kvarglömda fält"
 
-#: ../lib/anki/deck.py:3220
+#: ../lib/anki/deck.py:3271
 #, python-format
 msgid "Deleted %d fact with missing fields"
 msgid_plural "Deleted %d facts with missing fields"
 msgstr[0] "Tog bort %d faktauppgift som saknade fält"
 msgstr[1] "Tog bort %d faktauppgifter som saknade fält"
 
-#: ../lib/anki/deck.py:3262
+#: ../lib/anki/deck.py:3313
 #, python-format
 msgid "Deleted %d fact with no cards"
 msgid_plural "Deleted %d facts with no cards"
 msgstr[0] "Tog bort %d faktauppgift utan kort"
 msgstr[1] "Tog bort %d faktauppgifter utan kort"
 
-#: ../lib/anki/deck.py:3210
+#: ../lib/anki/deck.py:3261
 #, python-format
 msgid "Deleted %d field with missing field model"
 msgid_plural "Deleted %d fields with missing field model"
 msgstr[0] "Tog bort %d faktauppgift som saknade fältmodell"
 msgstr[1] "Tog bort %d faktauppgifter som saknade fältmodell"
 
-#: ../lib/anki/deck.py:3275
+#: ../lib/anki/deck.py:3326
 msgid "Deleted: "
 msgstr "Borttagna: "
 
 #: ../lib/anki/importing/__init__.py:372
 msgid "DingsBums?! Deck (*.dbxml)"
 msgstr ""
-
-#: ../lib/anki/media.py:261
-#, python-format
-msgid "Downloading %(a)d of %(b)d..."
-msgstr "Hämtar %(a)d av %(b)d..."
 
 #: ../lib/anki/stats.py:275
 msgid "Due"
@@ -464,7 +438,7 @@ msgstr "Tidsfrist slut"
 msgid "Ease"
 msgstr "Inlärningsgrad"
 
-#: ../lib/anki/latex.py:132
+#: ../lib/anki/latex.py:90
 #, python-format
 msgid "Error executing %s.\n"
 msgstr "Fel när %s utfördes.\n"
@@ -478,7 +452,12 @@ msgstr "Exporterar..."
 msgid "Facts in tab-separated text file (*.txt)"
 msgstr "Faktauppgifter i tabb-separerad textfil (*.txt)"
 
-#: ../lib/anki/deck.py:3655
+#: ../lib/anki/media.py:220
+#, python-format
+msgid "File %d..."
+msgstr ""
+
+#: ../lib/anki/deck.py:3708
 msgid "File is in use by another process"
 msgstr "Filen används av en annan process"
 
@@ -570,10 +549,6 @@ msgstr "Gamla kort: <!--card count-->"
 msgid "Mature cards: <!--correct answers-->"
 msgstr "Gamla kort: <!--correct answers-->"
 
-#: ../lib/anki/media.py:198 ../lib/anki/media.py:200 ../lib/anki/media.py:202
-msgid "MediaMissing"
-msgstr "Mediefil saknas"
-
 #: ../lib/anki/importing/__init__.py:202
 #, python-format
 msgid "Missing required/unique field '%(field)s'"
@@ -587,11 +562,7 @@ msgstr "Mnemosynekortlek (*.mem)"
 msgid "Model Tags"
 msgstr "Modelletiketter"
 
-#: ../lib/anki/media.py:192
-msgid "Modify fields..."
-msgstr "Ändra fält..."
-
-#: ../lib/anki/deck.py:1100
+#: ../lib/anki/deck.py:1118
 msgid "No cards are due."
 msgstr "Inga kort har passerat förfallotid."
 
@@ -603,19 +574,19 @@ msgstr "Lägg till några kort först."
 msgid "Please save in UTF-8 format. Click help for info."
 msgstr ""
 
-#: ../lib/anki/deck.py:3461
+#: ../lib/anki/deck.py:3512
 msgid "Processing..."
 msgstr "Behandlar..."
 
-#: ../lib/anki/deck.py:3296
+#: ../lib/anki/deck.py:3347
 msgid "Rebuilding QA cache..."
 msgstr "Bygger om fråge-/svarscachen..."
 
-#: ../lib/anki/deck.py:3285
+#: ../lib/anki/deck.py:3336
 msgid "Rebuilding tag cache..."
 msgstr "Bygger om etikettcachen..."
 
-#: ../lib/anki/deck.py:3314
+#: ../lib/anki/deck.py:3365
 msgid "Rebuilding types..."
 msgstr "Bygger om typer..."
 
@@ -623,19 +594,19 @@ msgstr "Bygger om typer..."
 msgid "Recent Work"
 msgstr ""
 
-#: ../lib/anki/deck.py:4379
+#: ../lib/anki/deck.py:4469
 msgid "Review cards from largest interval"
 msgstr "Repetera kort från största intervall"
 
-#: ../lib/anki/deck.py:4380
+#: ../lib/anki/deck.py:4470
 msgid "Review cards from smallest interval"
 msgstr "Repetera kort från minsta intervall"
 
-#: ../lib/anki/deck.py:4381
+#: ../lib/anki/deck.py:4471
 msgid "Review cards in order due"
 msgstr "Repetera kort ordnade efter den tid de förfaller"
 
-#: ../lib/anki/deck.py:4382
+#: ../lib/anki/deck.py:4472
 msgid "Review cards in random order"
 msgstr "Repetera kort i slumpmässig ordning"
 
@@ -647,51 +618,47 @@ msgstr "Repetitioner"
 msgid "Right"
 msgstr "Höger"
 
-#: ../lib/anki/media.py:165
-msgid "Scan fields..."
-msgstr "Söker igenom fält..."
-
-#: ../lib/anki/deck.py:4388
+#: ../lib/anki/deck.py:4478
 msgid "Show failed cards at end"
 msgstr "Visa felbesvarade kort i slutet"
 
-#: ../lib/anki/deck.py:4389
+#: ../lib/anki/deck.py:4479
 msgid "Show failed cards in 10 minutes"
 msgstr "Visa felbesvarade kort om tio minuter"
 
-#: ../lib/anki/deck.py:4391
+#: ../lib/anki/deck.py:4481
 msgid "Show failed cards in 3 days"
 msgstr "Visa felbesvarade kort om tre dagar"
 
-#: ../lib/anki/deck.py:4390
+#: ../lib/anki/deck.py:4480
 msgid "Show failed cards in 8 hours"
 msgstr "Visa felbesvarade kort om åtta timmar"
 
-#: ../lib/anki/deck.py:4387
+#: ../lib/anki/deck.py:4477
 msgid "Show failed cards soon"
 msgstr "Visa felbesvarade kort snart"
 
-#: ../lib/anki/deck.py:4373
+#: ../lib/anki/deck.py:4463
 msgid "Show new cards after all other cards"
 msgstr "Visa nya kort efter alla andra kort"
 
-#: ../lib/anki/deck.py:4374
+#: ../lib/anki/deck.py:4464
 msgid "Show new cards before reviews"
 msgstr "Visa nya kort innan repetitioner"
 
-#: ../lib/anki/deck.py:4366
+#: ../lib/anki/deck.py:4456
 msgid "Show new cards in order added"
 msgstr "Visa nya kort i den ordning de lades till"
 
-#: ../lib/anki/deck.py:4365
+#: ../lib/anki/deck.py:4455
 msgid "Show new cards in random order"
 msgstr "Visa nya kort i slumpmässig ordning"
 
-#: ../lib/anki/deck.py:4367
+#: ../lib/anki/deck.py:4457
 msgid "Show new cards in reverse order added"
 msgstr "Visa nya kort i omvänd ordning från hur de lades till"
 
-#: ../lib/anki/deck.py:4372
+#: ../lib/anki/deck.py:4462
 msgid "Spread new cards out through reviews"
 msgstr "Fördela nya kort bland repetitioner"
 
@@ -713,7 +680,7 @@ msgid ""
 "disable all but one card template."
 msgstr ""
 
-#: ../lib/anki/deck.py:3202
+#: ../lib/anki/deck.py:3253
 msgid "The current model didn't exist"
 msgstr "Den nuvarande modellen fanns inte"
 
@@ -721,40 +688,40 @@ msgstr "Den nuvarande modellen fanns inte"
 msgid "The file was not in UTF8 format."
 msgstr "Filen var inte i UTF8-format"
 
-#: ../lib/anki/deck.py:1097
+#: ../lib/anki/deck.py:1115
 #, python-format
 msgid "The next review is in <b>%s</b>."
 msgstr "Nästa repetition är om <b>%s</b>."
 
-#: ../lib/anki/deck.py:1142
+#: ../lib/anki/deck.py:1160
 #, python-format
 msgid "There is %d delayed new card."
 msgid_plural "There are %d delayed new cards."
 msgstr[0] "Det finns %d senarelagt nytt kort."
 msgstr[1] "Det finns %d senarelagda nya kort."
 
-#: ../lib/anki/deck.py:1163
+#: ../lib/anki/deck.py:1181
 #, python-format
 msgid "There is %d leech."
 msgid_plural "There are %d leeches."
 msgstr[0] "Det finns %d utsugarkort."
 msgstr[1] "Det finns %d utsugarkort."
 
-#: ../lib/anki/deck.py:1149
+#: ../lib/anki/deck.py:1167
 #, python-format
 msgid "There is %d suspended card."
 msgid_plural "There are %d suspended cards."
 msgstr[0] "Det finns %d åsidosatt kort."
 msgstr[1] "Det finns %d åsidosatta kort."
 
-#: ../lib/anki/deck.py:1090
+#: ../lib/anki/deck.py:1108
 #, python-format
 msgid "There will be <b>%d new</b> card."
 msgid_plural "There will be <b>%d new</b> cards."
 msgstr[0] "Skall <b>%d</b> nytt kort läras in."
 msgstr[1] "Skall <b>%d</b> nya kort läras in."
 
-#: ../lib/anki/deck.py:1093
+#: ../lib/anki/deck.py:1111
 #, python-format
 msgid "There will be <b>%s review</b>."
 msgid_plural "There will be <b>%s reviews</b>."
@@ -773,7 +740,7 @@ msgstr "Antal kort:"
 msgid "Total number of facts:"
 msgstr "Antal faktauppgifter:"
 
-#: ../lib/anki/deck.py:1382
+#: ../lib/anki/deck.py:1400
 msgid "Unknown"
 msgstr "Okänt"
 
@@ -781,15 +748,11 @@ msgstr "Okänt"
 msgid "Unseen cards:"
 msgstr "Osedda kort:"
 
-#: ../lib/anki/media.py:196
-msgid "Update tags..."
-msgstr "Uppdatera etiketter..."
-
-#: ../lib/anki/deck.py:3291
+#: ../lib/anki/deck.py:3342
 msgid "Updating ordinals..."
 msgstr "Uppdaterar ordningstal..."
 
-#: ../lib/anki/deck.py:3288
+#: ../lib/anki/deck.py:3339
 msgid "Updating priorities..."
 msgstr "Uppdaterar prioteringar..."
 
@@ -797,11 +760,11 @@ msgstr "Uppdaterar prioteringar..."
 msgid "Updating..."
 msgstr ""
 
-#: ../lib/anki/deck.py:3852
+#: ../lib/anki/deck.py:3921
 msgid "Upgrading Deck..."
 msgstr "Uppgraderar kortlek..."
 
-#: ../lib/anki/deck.py:4254
+#: ../lib/anki/deck.py:4317
 #, python-format
 msgid ""
 "When syncing, Anki now uses the same deck name on the server as the deck "
@@ -854,7 +817,7 @@ msgid_plural "reps"
 msgstr[0] "upprepning"
 msgstr[1] "upprepningar"
 
-#: ../lib/anki/deck.py:1128
+#: ../lib/anki/deck.py:1146
 msgid "unknown"
 msgstr "okänt"
 
@@ -878,6 +841,19 @@ msgstr "okänt"
 #~ msgid "Card State"
 #~ msgstr "Kortstatus"
 
+#~ msgid "Checksum files..."
+#~ msgstr "Sätter filnamn baserat på checksumma..."
+
+#~ msgid "Delete stale references..."
+#~ msgstr "Ta bort förlegade referenser..."
+
+#~ msgid "Delete unused files..."
+#~ msgstr "Ta bort oanvända filer..."
+
+#, python-format
+#~ msgid "Downloading %(a)d of %(b)d..."
+#~ msgstr "Hämtar %(a)d av %(b)d..."
+
 #, python-format
 #~ msgid ""
 #~ "Error executing 'latex' or 'dvipng'.\n"
@@ -894,11 +870,20 @@ msgstr "okänt"
 #~ msgid "Mature"
 #~ msgstr "Gamla"
 
+#~ msgid "MediaMissing"
+#~ msgstr "Mediefil saknas"
+
+#~ msgid "Modify fields..."
+#~ msgstr "Ändra fält..."
+
 #~ msgid "New"
 #~ msgstr "Nya"
 
 #~ msgid "Rebuilding counts..."
 #~ msgstr "Bygger om antalsberäkningar..."
+
+#~ msgid "Scan fields..."
+#~ msgstr "Söker igenom fält..."
 
 #~ msgid "Suspended cards:"
 #~ msgstr "Åsidosatta kort:"
@@ -908,6 +893,9 @@ msgstr "okänt"
 #~ msgid_plural "There are %d inactive cards."
 #~ msgstr[0] "Det finns %d avaktiverat kort."
 #~ msgstr[1] "Det finns %d avaktiverade kort."
+
+#~ msgid "Update tags..."
+#~ msgstr "Uppdatera etiketter..."
 
 #~ msgid "Young"
 #~ msgstr "Unga"
@@ -1085,3 +1073,11 @@ msgstr "okänt"
 #, python-format
 #~ msgid "Highest factor: %.1fx"
 #~ msgstr "Högsta faktor: %.1fx"
+
+#, python-format
+#~ msgid ""
+#~ "A log file is available here:\n"
+#~ "%s"
+#~ msgstr ""
+#~ "Det finns en loggfil här:\n"
+#~ "%s"
