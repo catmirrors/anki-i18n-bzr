@@ -8,14 +8,14 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2010-12-13 04:29+0900\n"
-"PO-Revision-Date: 2010-12-13 11:36+0000\n"
+"PO-Revision-Date: 2010-12-15 03:06+0000\n"
 "Last-Translator: jnnk <Unknown>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Launchpad-Export-Date: 2010-12-14 05:43+0000\n"
+"X-Launchpad-Export-Date: 2010-12-15 05:27+0000\n"
 "X-Generator: Launchpad (build Unknown)\n"
 
 #: ../qt/ankiqt/ui/status.py:245
@@ -30,10 +30,10 @@ msgid ""
 msgstr ""
 "\n"
 "<h1>경과 시간</h1>\n"
-"현재 보고 있는 카드가 화면에 표시 중인 시간입니다.<br>\n"
-"이 시간은 '예상 시간'을 계산할 때만 사용할 뿐,<br>\n"
-"카드의 복습 일정에는 반영되지 않습니다.<br><br>\n"
-"10초 안에 답을 떠올리도록 노력하세요.<br>\n"
+"얼마 오래동안 이 카드를 보고 있는 지를 나타내는 시간입니다.<br>\n"
+"이 시간은 '예상 시간'을 계산할 때만 참고할 뿐,<br>\n"
+"카드의 복습 일정에 반영되지는 않습니다.<br><br>\n"
+"가능하면 10초 안에 답을 떠올리도록 노력하세요.<br>\n"
 "자세한 설명을 보려면 시계를 클릭하세요."
 
 #: ../qt/ankiqt/ui/main.py:245
@@ -133,7 +133,7 @@ msgstr "%d 내보내기 완료."
 #: ../qt/ankiqt/ui/main.py:3089
 #, python-format
 msgid "%d missing."
-msgstr ""
+msgstr "%d 찾을 수 없음."
 
 #: ../qt/ankiqt/ui/cardlist.py:600
 #, python-format
@@ -438,8 +438,7 @@ msgstr "<a href='http://ichi2.net/anki/'>홈페이지 방문</a>"
 #, python-format
 msgid "<b>%d</b> new card"
 msgid_plural "<b>%d</b> new cards"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "새 카드 <b>%d</b>"
 
 #: ../qt/ankiqt/ui/main.py:2247
 #, python-format
@@ -462,8 +461,7 @@ msgstr ""
 #, python-format
 msgid "<b><font color=#0000ff>%d</font></b> review"
 msgid_plural "<b><font color=#0000ff>%d</font></b> reviews"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "복습할 카드 <b><font color=#0000ff>%d</font></b>"
 
 #: ../qt/ankiqt/forms/preferences.py:374
 msgid "<b>Autosaving</b>"
@@ -1060,7 +1058,7 @@ msgstr "1번 버튼 대기 시간"
 
 #: ../qt/ankiqt/forms/deckproperties.py:445
 msgid "Button 1 multiplier"
-msgstr ""
+msgstr "1번 버튼 배율"
 
 #: ../qt/ankiqt/ui/importing.py:140
 msgid ""
@@ -1091,15 +1089,15 @@ msgstr "취소"
 
 #: ../qt/ankiqt/forms/modelproperties.py:115
 msgid "Card &Layout"
-msgstr "카드 레이아웃(&L)"
+msgstr "카드 설계(&L)"
 
 #: ../qt/ankiqt/forms/clayout.py:297
 msgid "Card Layout"
-msgstr "카드 레이아웃"
+msgstr "카드 설계"
 
 #: ../qt/ankiqt/forms/main.py:1590
 msgid "Card Layout..."
-msgstr "카드 레이아웃..."
+msgstr "카드 설계..."
 
 #: ../qt/ankiqt/forms/cardlist.py:365
 msgid "Card List"
@@ -1396,7 +1394,7 @@ msgstr "글꼴, 글자색, 정렬 방식 바꾸기"
 
 #: ../qt/ankiqt/forms/main.py:1535
 msgid "Customize syncing, scheduling, priorities and models"
-msgstr "동기화, 복습 일정, 우선 순위, 모델 바꾸기"
+msgstr "동기화, 복습 일정, 우선순위, 모델 설정"
 
 #: ../qt/ankiqt/ui/main.py:3029
 #, python-format
@@ -1543,7 +1541,7 @@ msgstr "복습 예정"
 #: ../qt/ankiqt/ui/main.py:1353
 #, python-format
 msgid "Due: %(rev)s, %(new)s"
-msgstr ""
+msgstr "대기: %(rev)s, %(new)s"
 
 #: ../qt/ankiqt/ui/cardlist.py:1199
 #, python-format
@@ -1578,7 +1576,7 @@ msgstr "편집"
 
 #: ../qt/ankiqt/ui/facteditor.py:131
 msgid "Edit how cards are displayed (F2)"
-msgstr ""
+msgstr "카드 모양 편집 (F2)"
 
 #: ../qt/ankiqt/forms/clayout.py:319
 msgid "Editing"
@@ -1841,7 +1839,7 @@ msgstr "답을 볼 때, 질문 감추기"
 
 #: ../qt/ankiqt/forms/deckproperties.py:421
 msgid "High priority"
-msgstr ""
+msgstr "높은 우선순위"
 
 #: ../qt/ankiqt/forms/preferences.py:368
 msgid "Host"
@@ -2000,15 +1998,15 @@ msgstr "거머리"
 
 #: ../qt/ankiqt/forms/deckproperties.py:451
 msgid "Leech threshold"
-msgstr ""
+msgstr "거머리가 되는 기준"
 
 #: ../qt/ankiqt/ui/main.py:1539
 msgid "Limit New Cards"
-msgstr ""
+msgstr "새 카드 제한"
 
 #: ../qt/ankiqt/ui/main.py:1543
 msgid "Limit Reviews"
-msgstr ""
+msgstr "복습할 카드 제한"
 
 #: ../qt/ankiqt/ui/main.py:1840
 msgid "Loading graphs (may take time)..."
@@ -2024,7 +2022,7 @@ msgstr "가져오기 결과:\n"
 
 #: ../qt/ankiqt/forms/deckproperties.py:422
 msgid "Low priority"
-msgstr ""
+msgstr "낮은 우선순위"
 
 #: ../qt/ankiqt/ui/importing.py:173
 #, python-format
@@ -2112,7 +2110,7 @@ msgstr "새 카드"
 
 #: ../qt/ankiqt/forms/deckproperties.py:453
 msgid "New card spacing"
-msgstr ""
+msgstr "새 카드 간격 띄우기"
 
 #: ../qt/ankiqt/ui/modelproperties.py:69
 msgid "New name?"
@@ -2221,7 +2219,7 @@ msgstr "비밀번호:"
 
 #: ../qt/ankiqt/ui/main.py:2968
 msgid "Paste path here:"
-msgstr ""
+msgstr "여기에 경로를 입력하세요:"
 
 #: ../qt/ankiqt/forms/deckproperties.py:450
 msgid "Per-day scheduling"
@@ -2251,7 +2249,7 @@ msgstr "먼저 다른 모델을 추가하세요."
 msgid ""
 "Please choose a name for this deck. After saving, the importing window will "
 "open."
-msgstr "현재 묶음의 이름을 지정하세요. 저장이 끝나면, 불러오기 창이 열립니다.Timeboxing"
+msgstr "현재 묶음의 이름을 지정하세요. 저장이 끝나면, 불러오기 창이 열립니다."
 
 #: ../qt/ankiqt/ui/sync.py:72
 msgid "Please double-check your username/password."
@@ -2594,7 +2592,7 @@ msgstr "답 보기"
 
 #: ../qt/ankiqt/ui/main.py:1615
 msgid "Show Chosen Categories"
-msgstr ""
+msgstr "선택한 종류만 표시"
 
 #: ../qt/ankiqt/ui/facteditor.py:273
 msgid "Show advanced options"
@@ -2614,7 +2612,7 @@ msgstr "복습할 때 예정된 카드 개수와 진행 상황 보기"
 
 #: ../qt/ankiqt/forms/deckproperties.py:449
 msgid "Show failed cards early"
-msgstr ""
+msgstr "틀린 카드 앞당겨 보기"
 
 #: ../qt/ankiqt/ui/main.py:1991
 msgid "Show in order added"
@@ -2809,7 +2807,7 @@ msgstr "서식"
 #: ../qt/ankiqt/ui/modelproperties.py:159
 #, python-format
 msgid "Template_%d"
-msgstr ""
+msgstr "서식_%d"
 
 #: ../qt/ankiqt/forms/changemodel.py:78
 msgid "Templates"
@@ -2847,6 +2845,8 @@ msgid ""
 "The custom media folder plugin has been disabled, as Anki supports this "
 "natively now. Please visit the preferences screen."
 msgstr ""
+"Custom media folder 플러그인을 비활성화시켰습니다. 그 기능은 이제 앙키 자체에서 지원합니다. 환경 설정 화면에서 "
+"지정하세요."
 
 #: ../qt/ankiqt/ui/addcards.py:146
 msgid ""
@@ -2890,6 +2890,8 @@ msgid ""
 "The regenerate reading field plugin has been disabled, as the Japanese "
 "support plugin supports this now. Please download the latest version."
 msgstr ""
+"Regenerate reading field 플러그인을 비활성화시켰습니다. 그 기능은 이제 Japanese support 플러그인 "
+"자체에서 지원합니다. 최신 버전을 다운로드하세요."
 
 #: ../qt/ankiqt/ui/sync.py:77
 msgid ""
@@ -3060,7 +3062,7 @@ msgstr "시간/일:"
 
 #: ../qt/ankiqt/forms/main.py:1475
 msgid "Timeboxing"
-msgstr ""
+msgstr "시간 쪼개기"
 
 #: ../qt/ankiqt/ui/getshared.py:155 ../qt/ankiqt/ui/getshared.py:159
 msgid "Title"
@@ -3228,7 +3230,7 @@ msgstr "매우 쉬움"
 
 #: ../qt/ankiqt/forms/deckproperties.py:420
 msgid "Very high priority"
-msgstr ""
+msgstr "매우 높은 우선순위"
 
 #: ../qt/ankiqt/forms/main.py:1489
 msgid "Wait a little longer next time (shortcut key: 2)"
