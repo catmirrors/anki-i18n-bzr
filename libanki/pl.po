@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: libanki_pl_PL\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2010-12-11 17:47+0900\n"
-"PO-Revision-Date: 2010-04-22 07:53+0000\n"
+"POT-Creation-Date: 2010-12-13 04:29+0900\n"
+"PO-Revision-Date: 2010-12-13 10:03+0000\n"
 "Last-Translator: Piotr Kubowicz <derbeth@interia.pl>\n"
 "Language-Team: polski <pl@li.org>\n"
 "MIME-Version: 1.0\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=n==1 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 "
 "|| n%100>=20) ? 1 : 2;\n"
-"X-Launchpad-Export-Date: 2010-12-12 04:54+0000\n"
+"X-Launchpad-Export-Date: 2010-12-14 05:43+0000\n"
 "X-Generator: Launchpad (build Unknown)\n"
 
 #: ../lib/anki/sound.py:259
@@ -249,7 +249,7 @@ msgstr "Dodana"
 msgid "Anki Deck (*.anki)"
 msgstr "Talia Anki (*.anki)"
 
-#: ../lib/anki/deck.py:802
+#: ../lib/anki/deck.py:803
 msgid "Answer Card"
 msgstr "Odpowiedź w karcie"
 
@@ -290,6 +290,9 @@ msgid ""
 "\n"
 "You can disable this check in Settings>Preferences>Network."
 msgstr ""
+"Ponieważ '%s'  został przeniesiony lub skopiowany, automatyczna "
+"synchronizacja została wyłączona (ERR-0100).\n"
+"Możesz wyłączyć takie sprawdzanie wchodząc w Ustawienia->Preferencje->Sieć."
 
 #: ../lib/anki/stats.py:464
 msgid "Card Ease"
@@ -347,7 +350,7 @@ msgstr "Nie udało się określić formatu pliku."
 msgid "CueCard Deck (*.wcu)"
 msgstr "Talia CueCard (*.wcu)"
 
-#: ../lib/anki/deck.py:4481
+#: ../lib/anki/deck.py:4477
 msgid "Custom failed cards handling"
 msgstr "Własna obsługa źle rozwiązanych kart"
 
@@ -368,7 +371,7 @@ msgstr "Statystyki talii"
 msgid "Deck created: <b>%s</b> ago<br>"
 msgstr "Talia stworzona: <b>%s</b> temu<br>"
 
-#: ../lib/anki/deck.py:4431
+#: ../lib/anki/deck.py:4427
 msgid "Deck is corrupt."
 msgstr "Talia jest uszkodzona."
 
@@ -376,7 +379,7 @@ msgstr "Talia jest uszkodzona."
 msgid "Deck life"
 msgstr "Życie talii"
 
-#: ../lib/anki/deck.py:3654
+#: ../lib/anki/deck.py:3661
 msgid "Deck missing core table"
 msgstr "W talii brakuje podstawowej tabeli."
 
@@ -404,8 +407,9 @@ msgstr[2] "Usunięto %d kart bez szablonu karty"
 #, python-format
 msgid "Deleted %d card with wrong card template"
 msgid_plural "Deleted %d cards with wrong card template"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Usunięto %d kartę z błędnym szablonem karty."
+msgstr[1] "Usunięto %d karty z błędnym szablonem karty."
+msgstr[2] "Usunięto %d kart z błędnym szablonem karty."
 
 #: ../lib/anki/deck.py:3322
 #, python-format
@@ -445,7 +449,7 @@ msgstr "Usunięto: "
 
 #: ../lib/anki/importing/__init__.py:372
 msgid "DingsBums?! Deck (*.dbxml)"
-msgstr ""
+msgstr "Talia DingsBums?! (*.dbxml)"
 
 #: ../lib/anki/stats.py:275
 msgid "Due"
@@ -472,9 +476,9 @@ msgstr "Fakty oddzielone tabulacją w pliku tekstowym (*.txt)"
 #: ../lib/anki/media.py:220
 #, python-format
 msgid "File %d..."
-msgstr ""
+msgstr "Plik %d..."
 
-#: ../lib/anki/deck.py:3708
+#: ../lib/anki/deck.py:3715
 msgid "File is in use by another process"
 msgstr "Plik jest używany przez inny proces"
 
@@ -590,6 +594,7 @@ msgstr "Dodaj najpierw jakieś karty."
 #: ../lib/anki/importing/csvfile.py:45
 msgid "Please save in UTF-8 format. Click help for info."
 msgstr ""
+"Zapisz plik w formacie UTF-8. Przejdź do pomocy by dowiedzieć się wiecej."
 
 #: ../lib/anki/deck.py:3512
 msgid "Processing..."
@@ -611,19 +616,19 @@ msgstr "Przebudowywanie typów..."
 msgid "Recent Work"
 msgstr "Ostatnia praca"
 
-#: ../lib/anki/deck.py:4468
+#: ../lib/anki/deck.py:4464
 msgid "Review cards from largest interval"
 msgstr "Zacznij od kart o największej przerwie"
 
-#: ../lib/anki/deck.py:4469
+#: ../lib/anki/deck.py:4465
 msgid "Review cards from smallest interval"
 msgstr "Zacznij od kart o najmniejszej przerwie"
 
-#: ../lib/anki/deck.py:4470
+#: ../lib/anki/deck.py:4466
 msgid "Review cards in order due"
 msgstr "Przeglądaj karty w kolejności daty pojawienia się"
 
-#: ../lib/anki/deck.py:4471
+#: ../lib/anki/deck.py:4467
 msgid "Review cards in random order"
 msgstr "Przeglądaj karty w losowej kolejności"
 
@@ -635,47 +640,47 @@ msgstr "Przeglądy"
 msgid "Right"
 msgstr "Po prawej"
 
-#: ../lib/anki/deck.py:4477
+#: ../lib/anki/deck.py:4473
 msgid "Show failed cards at end"
 msgstr "Pokaż źle rozwiązane karty na końcu"
 
-#: ../lib/anki/deck.py:4478
+#: ../lib/anki/deck.py:4474
 msgid "Show failed cards in 10 minutes"
 msgstr "Pokaż źle rozwiązane karty za 10 minut"
 
-#: ../lib/anki/deck.py:4480
+#: ../lib/anki/deck.py:4476
 msgid "Show failed cards in 3 days"
 msgstr "Pokaż źle rozwiązane karty za 3 dni"
 
-#: ../lib/anki/deck.py:4479
+#: ../lib/anki/deck.py:4475
 msgid "Show failed cards in 8 hours"
 msgstr "Pokaż źle rozwiązane karty za 8 godzin"
 
-#: ../lib/anki/deck.py:4476
+#: ../lib/anki/deck.py:4472
 msgid "Show failed cards soon"
 msgstr "Pokaż wkrótce źle rozwiązane karty"
 
-#: ../lib/anki/deck.py:4462
+#: ../lib/anki/deck.py:4458
 msgid "Show new cards after all other cards"
 msgstr "Pokaż nowe karty po wszystkich innych kartach"
 
-#: ../lib/anki/deck.py:4463
+#: ../lib/anki/deck.py:4459
 msgid "Show new cards before reviews"
 msgstr "Pokaż nowe karty przed powtórką"
 
-#: ../lib/anki/deck.py:4455
+#: ../lib/anki/deck.py:4451
 msgid "Show new cards in order added"
 msgstr "Pokaż nowe karty w kolejności dodania"
 
-#: ../lib/anki/deck.py:4454
+#: ../lib/anki/deck.py:4450
 msgid "Show new cards in random order"
 msgstr "Pokaż nowe karty w losowej kolejności"
 
-#: ../lib/anki/deck.py:4456
+#: ../lib/anki/deck.py:4452
 msgid "Show new cards in reverse order added"
 msgstr "Pokaż nowe karty w odwóconej kolejności dodania"
 
-#: ../lib/anki/deck.py:4461
+#: ../lib/anki/deck.py:4457
 msgid "Spread new cards out through reviews"
 msgstr "Rozprosz nowe karty między powtórkami"
 
@@ -782,13 +787,13 @@ msgstr "Aktualizacja priorytetów..."
 
 #: ../lib/anki/importing/__init__.py:79
 msgid "Updating..."
-msgstr ""
+msgstr "Aktualizacja..."
 
-#: ../lib/anki/deck.py:3920
+#: ../lib/anki/deck.py:3927
 msgid "Upgrading Deck..."
 msgstr "Aktualizacja talii..."
 
-#: ../lib/anki/deck.py:4316
+#: ../lib/anki/deck.py:4304
 #, python-format
 msgid ""
 "When syncing, Anki now uses the same deck name on the server as the deck "
@@ -801,6 +806,17 @@ msgid ""
 "If you want to keep the version on your computer, please enable syncing "
 "again via Settings>Deck Properties>Synchronsiation. (ERR-0101)"
 msgstr ""
+"Obecnie podczas synchronizacji Anki używa na serwerze takiej samej nazwy "
+"talii jak na twoim komputerze. Ponieważ masz talię '%(dname)s' ustawioną do "
+"synchronizacji z '%(sname)s' na serwerze, synchronizacja została tymczasowo "
+"wyłączona.\n"
+"\n"
+"Jeśli chcesz zatrzymać zmiany w wersji online, użyj opcji Plik->Pobierz-"
+">Własną talię i ściągnij tę talię.\n"
+"\n"
+"Jeśli chcesz zatrzymać zmiany z twojego komputera, włącz ponownie "
+"synchronizację przez Ustawienia->Właściwości talii->Synchronizacja. (ERR-"
+"0101)"
 
 #: ../lib/anki/stats.py:338
 msgid "Young cards: <!--card count-->"
