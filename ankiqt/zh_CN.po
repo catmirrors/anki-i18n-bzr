@@ -9,14 +9,14 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2010-12-17 01:50+0900\n"
-"PO-Revision-Date: 2010-12-17 11:53+0000\n"
+"PO-Revision-Date: 2010-12-19 02:40+0000\n"
 "Last-Translator: notepad <Unknown>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Launchpad-Export-Date: 2010-12-18 05:10+0000\n"
+"X-Launchpad-Export-Date: 2010-12-19 04:51+0000\n"
 "X-Generator: Launchpad (build Unknown)\n"
 
 #: ../qt/ankiqt/ui/status.py:245
@@ -31,8 +31,8 @@ msgid ""
 msgstr ""
 "\n"
 "<h2>计时器</h2>\n"
-"Anki会记录你学一张卡片所花费的时间。<br>\n"
-"这个时间用来计算 ETA（预计完成时间）<br>\n"
+"Anki会记录每张卡片所花费的学习时间。<br>\n"
+"这个时间用来计算预计完成时间<br>\n"
 "而不用于安排复习进度<br><br>\n"
 "每个问题应尽量在十秒钟内回答。<br>\n"
 "点击<b>计时器</b>以获得更多信息。"
@@ -81,7 +81,7 @@ msgstr " <b>复习和编辑时的设置:</b>"
 
 #: ../qt/ankiqt/ui/main.py:516
 msgid " It has been suspended."
-msgstr " 已列为不需复习"
+msgstr " 已列为今后不复习"
 
 #: ../qt/ankiqt/ui/main.py:2598
 msgid " Please ensure it is set correctly and then restart Anki."
@@ -106,7 +106,7 @@ msgstr "%(name)s [%(cards)d facts%(status)s]"
 #, python-format
 msgid "%(name)s [%(facts)d fact]"
 msgid_plural "%(name)s [%(facts)d facts]"
-msgstr[0] "%(name)s [包含%(facts)d个条目]"
+msgstr[0] "%(name)s [现有%(facts)d个条目]"
 
 #: ../qt/ankiqt/ui/status.py:226 ../qt/ankiqt/ui/status.py:228
 #: ../qt/ankiqt/ui/status.py:233 ../qt/ankiqt/ui/status.py:237
@@ -195,7 +195,7 @@ msgstr "关闭记忆库(&C)"
 
 #: ../qt/ankiqt/forms/cardlist.py:353
 msgid "&Cram..."
-msgstr "强记模式（&C)"
+msgstr "强记所选卡片(&C)"
 
 #: ../qt/ankiqt/forms/main.py:1567
 msgid "&Current Fact..."
@@ -269,7 +269,7 @@ msgstr "生成卡片（&G）"
 
 #: ../qt/ankiqt/forms/cardlist.py:323
 msgid "&Go"
-msgstr "开始(&G)"
+msgstr "选择(&G)"
 
 #: ../qt/ankiqt/forms/main.py:1538
 msgid "&Graphs..."
@@ -301,7 +301,7 @@ msgstr "学习更多（&L）"
 
 #: ../qt/ankiqt/forms/main.py:1543
 msgid "&Mark Fact"
-msgstr "标记条目(&M)"
+msgstr "标记一下(&M)"
 
 #: ../qt/ankiqt/forms/main.py:1506
 msgid "&New"
@@ -349,7 +349,7 @@ msgstr "报告错误(&R)..."
 
 #: ../qt/ankiqt/forms/cardlist.py:331
 msgid "&Reschedule..."
-msgstr "重设复习时间(&R)"
+msgstr "重设学习进度(&R)"
 
 #: ../qt/ankiqt/forms/main.py:1476
 msgid "&Review"
@@ -377,11 +377,11 @@ msgstr "学习设置(&S)"
 
 #: ../qt/ankiqt/forms/main.py:1545
 msgid "&Suspend Card"
-msgstr "列为不需复习(&S)"
+msgstr "今后不复习(&S)"
 
 #: ../qt/ankiqt/forms/cardlist.py:355
 msgid "&Suspend Cards"
-msgstr "列为不需复习(&S)"
+msgstr "今后不复习(&S)"
 
 #: ../qt/ankiqt/forms/main.py:1499
 msgid "&Tools"
@@ -524,11 +524,11 @@ msgstr "<b>行大小</b>:"
 
 #: ../qt/ankiqt/forms/main.py:1465
 msgid "<b>Max Failed Cards:</b>"
-msgstr "<b>最大生疏/忘记卡片数:</b>"
+msgstr "<b>失败次数(生疏/错误)上限:</b>"
 
 #: ../qt/ankiqt/forms/preferences.py:357
 msgid "<b>Media</b>"
-msgstr "<b>媒体</b>"
+msgstr "<b>媒体文件</b>"
 
 #: ../qt/ankiqt/ui/modelchooser.py:26
 msgid "<b>Model</b>:"
@@ -643,7 +643,7 @@ msgstr ""
 
 #: ../qt/ankiqt/ui/graphs.py:208
 msgid "<h1>Added</h1>"
-msgstr "<h2>每日卡片添加</h2>"
+msgstr "<h2>卡片添加的日期分布(某日添加的新卡片有几张)</h2>"
 
 #: ../qt/ankiqt/ui/update.py:69
 #, python-format
@@ -660,7 +660,7 @@ msgstr ""
 
 #: ../qt/ankiqt/ui/graphs.py:219
 msgid "<h1>Cumulative Due</h1>"
-msgstr "<h2>每日累计到期的卡片</h2>"
+msgstr "<h2>到期卡片的累计分布(某日累计有几张卡片到期，如果之前到期的不复习)</h2>"
 
 #: ../qt/ankiqt/ui/main.py:1823
 msgid "<h1>Current card</h1>"
@@ -676,11 +676,11 @@ msgstr "<h1>下载个人记忆库</h1>"
 
 #: ../qt/ankiqt/ui/graphs.py:193
 msgid "<h1>Due</h1>"
-msgstr "<h2>每日到期的卡片</h2>"
+msgstr "<h2>到期卡片的日期分布(某日共有几张卡片到期，如果之前到期的已复习)</h2>"
 
 #: ../qt/ankiqt/ui/graphs.py:229
 msgid "<h1>Eases</h1>"
-msgstr "<h2>按熟悉程度显示的卡片分布</h2>"
+msgstr "<h2>回答选项的百分比分布(不同熟悉度下学习内容的掌握情况)<</h2>"
 
 #: ../qt/ankiqt/ui/status.py:106
 msgid ""
@@ -690,11 +690,11 @@ msgstr "<h2>预计完成时间</h2>提示你按目前的速度还有多久可以
 
 #: ../qt/ankiqt/ui/graphs.py:214
 msgid "<h1>First Answered</h1>"
-msgstr "<h2>每日首次学习的卡片</h2>"
+msgstr "<h2>学过的新卡片的日期分布(某日学过的新卡片有几张)</h2>"
 
 #: ../qt/ankiqt/ui/graphs.py:224
 msgid "<h1>Intervals</h1>"
-msgstr "<h2>按间隔时间显示的到期卡片</h2>"
+msgstr "<h2>按复习间隔显示的到期卡片分布(到期时间为某某天的卡片有几张)</h2>"
 
 #: ../qt/ankiqt/ui/main.py:1826
 msgid "<h1>Last card</h1>"
@@ -717,11 +717,11 @@ msgstr ""
 
 #: ../qt/ankiqt/ui/graphs.py:198
 msgid "<h1>Reps</h1>"
-msgstr "<h2>每日复习的卡片</h2>"
+msgstr "<h2>已学卡片次数的日期分布(某日卡片被学习的次数)</h2>"
 
 #: ../qt/ankiqt/ui/graphs.py:203
 msgid "<h1>Review Time</h1>"
-msgstr "<h2>每日复习的时间</h2>"
+msgstr "<h2>已学卡片的学习用时日期分布(某日学习用了多少分钟)</h2>"
 
 #: ../qt/ankiqt/ui/main.py:2110
 msgid "<h1>Reviewing Early</h1>Click the stopwatch at the top to finish."
@@ -817,7 +817,7 @@ msgstr "添加 - %s"
 
 #: ../qt/ankiqt/ui/view.py:264
 msgid "Add Material"
-msgstr "<h2>添加条目</h2>"
+msgstr "<h2>添加学习内容</h2>"
 
 #: ../qt/ankiqt/forms/addmodel.py:44
 msgid "Add Model"
@@ -854,7 +854,7 @@ msgstr "添加：%s"
 
 #: ../qt/ankiqt/ui/graphs.py:153
 msgid "Added"
-msgstr "加入时间"
+msgstr "添加时间"
 
 #: ../qt/ankiqt/ui/addcards.py:130
 #, python-format
@@ -868,7 +868,7 @@ msgstr "高级"
 
 #: ../qt/ankiqt/forms/main.py:1488
 msgid "Again"
-msgstr "生疏/忘记"
+msgstr "生疏/错误"
 
 #: ../qt/ankiqt/forms/clayout.py:303
 msgid "Alignment"
@@ -935,7 +935,7 @@ msgstr "Anki"
 msgid ""
 "Anki is a friendly, intelligent spaced learning system. It's free and open "
 "source."
-msgstr "Anki是一个易用的智能重复记忆学习软件。免费并开源。"
+msgstr "Anki是一个基于重复学习原理的记忆软件，简单易用，免费并开源。"
 
 #: ../qt/ankiqt/ui/main.py:1416
 #, python-format
@@ -974,7 +974,7 @@ msgid ""
 "Are you sure you want to continue?"
 msgstr ""
 "模板没有任何对应的卡片将被删除.\n"
-"如果一个条目不含有卡片, 将被丢失.\n"
+"如果一个条目不含有卡片, 也将删除.\n"
 "确定继续吗?"
 
 #: ../qt/ankiqt/ui/clayout.py:279
@@ -983,7 +983,7 @@ msgstr "正在修改"
 
 #: ../qt/ankiqt/ui/sync.py:246
 msgid "Applying reply..."
-msgstr "适用回复..."
+msgstr "正在回复..."
 
 #: ../qt/ankiqt/forms/importing.py:94
 msgid "Auto-detect file format"
@@ -1032,7 +1032,7 @@ msgstr ""
 
 #: ../qt/ankiqt/forms/main.py:1520
 msgid "Brows&e Items..."
-msgstr "浏览全部(&E)..."
+msgstr "卡片列表(&E)..."
 
 #: ../qt/ankiqt/forms/cardlist.py:316
 msgid "Browse Items"
@@ -1046,7 +1046,7 @@ msgstr[0] "浏览（显示%(tot)d 张卡片中的 %(cur)d 张；%(sel)s 张）"
 
 #: ../qt/ankiqt/forms/editfont.py:59
 msgid "Browser Font"
-msgstr "浏览器字体"
+msgstr "卡片列表字体"
 
 #: ../qt/ankiqt/ui/cardlist.py:562
 msgid "Building Index..."
@@ -1058,11 +1058,11 @@ msgstr "本次不复习"
 
 #: ../qt/ankiqt/forms/deckproperties.py:441
 msgid "Button 1 delay"
-msgstr "生疏/忘记选项再次显示时间(0则快结束时再次显示)"
+msgstr "生疏/错误选项再次显示时间(0则快结束时再次显示)"
 
 #: ../qt/ankiqt/forms/deckproperties.py:445
 msgid "Button 1 multiplier"
-msgstr "生疏/忘记选项对其它选项的影响比率"
+msgstr "生疏/错误选项对其它选项的影响比率"
 
 #: ../qt/ankiqt/ui/importing.py:140
 msgid ""
@@ -1105,7 +1105,7 @@ msgstr "卡片布局..."
 
 #: ../qt/ankiqt/forms/cardlist.py:365
 msgid "Card List"
-msgstr "卡片列表"
+msgstr "卡片列表窗口"
 
 #: ../qt/ankiqt/forms/clayout.py:307 ../qt/ankiqt/forms/modelproperties.py:107
 msgid "Card Templates"
@@ -1158,7 +1158,7 @@ msgstr "再次核对预定数"
 
 #: ../qt/ankiqt/forms/main.py:1558
 msgid "Check the files in the media directory"
-msgstr "对媒体的文件排错"
+msgstr "检查媒体文件目录中的文件"
 
 #: ../qt/ankiqt/ui/main.py:1150
 #, python-format
@@ -1229,11 +1229,11 @@ msgstr "拷贝：%s"
 
 #: ../qt/ankiqt/ui/status.py:238
 msgid "Correct first time: "
-msgstr "首次回答正确率 : "
+msgstr "首次学习的正确率 : "
 
 #: ../qt/ankiqt/ui/status.py:227 ../qt/ankiqt/ui/status.py:232
 msgid "Correct mature: "
-msgstr "旧卡片正确率: "
+msgstr "基本熟悉卡片的正确率: "
 
 #: ../qt/ankiqt/ui/status.py:225
 msgid "Correct today: "
@@ -1241,7 +1241,7 @@ msgstr "今天的正确率 : "
 
 #: ../qt/ankiqt/ui/status.py:236
 msgid "Correct young: "
-msgstr "次新卡片的正确率: "
+msgstr "有待熟悉卡片的正确率: "
 
 #: ../qt/ankiqt/ui/main.py:237
 msgid "Couldn't play sound. Please install mplayer."
@@ -1382,7 +1382,7 @@ msgstr "Ctrl+u"
 
 #: ../qt/ankiqt/ui/graphs.py:151
 msgid "Cumulative"
-msgstr "累积值"
+msgstr "累计到期"
 
 #: ../qt/ankiqt/forms/cardlist.py:320
 msgid "Current Card"
@@ -1496,7 +1496,7 @@ msgstr "下载"
 
 #: ../qt/ankiqt/forms/main.py:1589
 msgid "Download Missing Media"
-msgstr "下载缺少的多媒体"
+msgstr "下载缺少的媒体文件"
 
 #: ../qt/ankiqt/ui/getshared.py:41
 msgid "Download Shared Deck"
@@ -1550,7 +1550,7 @@ msgstr "到期: %(rev)s, %(new)s"
 #: ../qt/ankiqt/ui/cardlist.py:1199
 #, python-format
 msgid "Duplicate Groups: %d"
-msgstr "重复组: %d"
+msgstr "重复项目: %d"
 
 #: ../qt/ankiqt/forms/main.py:1504
 msgid "E&xit"
@@ -1572,7 +1572,7 @@ msgstr "难度系数"
 #: ../qt/ankiqt/ui/main.py:674 ../qt/ankiqt/ui/main.py:679
 #: ../qt/ankiqt/forms/main.py:1494
 msgid "Easy"
-msgstr "记得/顺利"
+msgstr "顺利/正确"
 
 #: ../qt/ankiqt/ui/facteditor.py:464
 msgid "Edit"
@@ -1612,7 +1612,7 @@ msgstr "导出..."
 
 #: ../qt/ankiqt/forms/cardlist.py:338
 msgid "F&act"
-msgstr "卡片(&A)"
+msgstr "卡片编辑窗口(&A)"
 
 #: ../qt/ankiqt/forms/cardlist.py:344
 msgid "F&irst Card"
@@ -1649,7 +1649,7 @@ msgstr "F9"
 
 #: ../qt/ankiqt/ui/cardlist.py:277 ../qt/ankiqt/ui/cardlist.py:497
 msgid "Fact Created"
-msgstr "已有条目"
+msgstr "条目创建"
 
 #: ../qt/ankiqt/ui/getshared.py:155
 msgid "Facts"
@@ -1663,7 +1663,7 @@ msgstr "同步后卡片缺失，已放弃同步。请报告这个错误。"
 
 #: ../qt/ankiqt/ui/main.py:2395
 msgid "Failed to upload media. Please run 'check media db'."
-msgstr "多媒体上传失败. 请执行'检查多媒体资料库'."
+msgstr "媒体文件上传失败. 请执行'检查媒体数据库'."
 
 #: ../qt/ankiqt/ui/sync.py:199
 msgid "Fetching summary from server..."
@@ -1751,11 +1751,11 @@ msgstr "正在查找"
 
 #: ../qt/ankiqt/ui/cardlist.py:275 ../qt/ankiqt/ui/graphs.py:154
 msgid "First Answered"
-msgstr "首次回答"
+msgstr "首次学习"
 
 #: ../qt/ankiqt/ui/cardlist.py:499
 msgid "First Review"
-msgstr "首次复习"
+msgstr "首次学习"
 
 #: ../qt/ankiqt/forms/clayout.py:301
 msgid "Flip"
@@ -1800,7 +1800,7 @@ msgstr "获取共享记忆库/插件"
 #: ../qt/ankiqt/ui/main.py:673 ../qt/ankiqt/ui/main.py:678
 #: ../qt/ankiqt/forms/main.py:1492
 msgid "Good"
-msgstr "犹豫/猜对"
+msgstr "犹豫/想起"
 
 #: ../qt/ankiqt/forms/edithtml.py:34
 msgid "HTML Editor"
@@ -1812,7 +1812,7 @@ msgstr "HTML编辑器(Ctrl+F9)"
 
 #: ../qt/ankiqt/ui/main.py:677 ../qt/ankiqt/forms/main.py:1490
 msgid "Hard"
-msgstr "模糊/有误"
+msgstr "困难/模糊"
 
 #: ../qt/ankiqt/forms/deckproperties.py:432
 msgid "Header"
@@ -1903,7 +1903,7 @@ msgstr "非活跃标签..."
 
 #: ../qt/ankiqt/forms/exporting.py:57
 msgid "Include scheduling information"
-msgstr "包含复习时间安排信息"
+msgstr "包含学习进度信息"
 
 #: ../qt/ankiqt/forms/exporting.py:58
 msgid "Include tags"
@@ -1911,15 +1911,15 @@ msgstr "包含标签"
 
 #: ../qt/ankiqt/forms/deckproperties.py:440
 msgid "Initial button 2 interval"
-msgstr "模糊/有误选项初始间隔"
+msgstr "困难/模糊选项初始间隔"
 
 #: ../qt/ankiqt/forms/deckproperties.py:436
 msgid "Initial button 3 interval"
-msgstr "犹豫/猜对选项初始间隔"
+msgstr "犹豫/想起选项初始间隔"
 
 #: ../qt/ankiqt/forms/deckproperties.py:435
 msgid "Initial button 4 interval"
-msgstr "记得/顺利选项初始间隔"
+msgstr "顺利/正确选项初始间隔"
 
 #: ../qt/ankiqt/ui/cardlist.py:267 ../qt/ankiqt/ui/cardlist.py:494
 #: ../qt/ankiqt/ui/graphs.py:152
@@ -1966,15 +1966,15 @@ msgstr "保留远程数据"
 
 #: ../qt/ankiqt/ui/preferences.py:112
 msgid "Keep media in DropBox"
-msgstr "保存媒体到DropBox"
+msgstr "保存媒体文件到DropBox"
 
 #: ../qt/ankiqt/ui/preferences.py:113
 msgid "Keep media in custom folder"
-msgstr "保存媒体到文件夹"
+msgstr "保存媒体文件到自定义文件夹"
 
 #: ../qt/ankiqt/ui/preferences.py:111
 msgid "Keep media next to deck"
-msgstr "保存媒体在记忆库目录"
+msgstr "保存媒体文件到记忆库目录"
 
 #: ../qt/ankiqt/forms/deckproperties.py:434
 msgid "LaTeX"
@@ -2002,7 +2002,7 @@ msgstr "记忆难点"
 
 #: ../qt/ankiqt/forms/deckproperties.py:451
 msgid "Leech threshold"
-msgstr "同一内容生疏/忘记连续失败几次后作为记忆难点"
+msgstr "同一内容连续失败(生疏/错误)几次后作为记忆难点"
 
 #: ../qt/ankiqt/ui/main.py:1537
 msgid "Limit New Cards"
@@ -2048,7 +2048,7 @@ msgstr "标记"
 
 #: ../qt/ankiqt/forms/deckproperties.py:446
 msgid "Mature bonus"
-msgstr "记熟后再次复习的间隔"
+msgstr "基本熟悉后(复习间隔>=21天)再次复习的间隔"
 
 #: ../qt/ankiqt/forms/reschedule.py:77
 msgid "Max"
@@ -2060,7 +2060,7 @@ msgstr "记忆库列表中的记忆库名称长度上限:"
 
 #: ../qt/ankiqt/forms/deckproperties.py:430
 msgid "Media URL"
-msgstr "媒体URL"
+msgstr "媒体文件URL"
 
 #: ../qt/ankiqt/forms/reschedule.py:75
 msgid "Min"
@@ -2114,7 +2114,7 @@ msgstr "新卡片设置"
 
 #: ../qt/ankiqt/forms/deckproperties.py:453
 msgid "New card spacing"
-msgstr "新卡片再次显示的间隔时间"
+msgstr "不同新卡片出现的间隔时间"
 
 #: ../qt/ankiqt/ui/modelproperties.py:69
 msgid "New name?"
@@ -2146,7 +2146,7 @@ msgstr "未发现变化"
 
 #: ../qt/ankiqt/ui/main.py:1829
 msgid "No current card or last card."
-msgstr "当前或上一次都没有卡片"
+msgstr "当前不在卡片学习界面"
 
 #: ../qt/ankiqt/ui/cardlist.py:452
 msgid "No fact tags"
@@ -2154,7 +2154,7 @@ msgstr "无标签"
 
 #: ../qt/ankiqt/ui/main.py:3081
 msgid "No media URL defined for this deck."
-msgstr "记忆库没有定义媒体URL"
+msgstr "记忆库没有定义媒体文件URL"
 
 #: ../qt/ankiqt/ui/main.py:3008
 msgid "No problems found."
@@ -2203,7 +2203,7 @@ msgstr "选项"
 
 #: ../qt/ankiqt/ui/main.py:1598
 msgid "Ordering..."
-msgstr "在把卡片组分类"
+msgstr "正在排序..."
 
 #: ../qt/ankiqt/forms/main.py:1502
 msgid "P&lugins"
@@ -2227,7 +2227,7 @@ msgstr "粘贴路径到这里:"
 
 #: ../qt/ankiqt/forms/deckproperties.py:450
 msgid "Per-day scheduling"
-msgstr "每日均安排复习"
+msgstr "基于学习日的学习进度"
 
 #: ../qt/ankiqt/ui/status.py:222
 msgid "Performance"
@@ -2429,7 +2429,7 @@ msgstr "重复发声(&A)"
 
 #: ../qt/ankiqt/ui/graphs.py:156
 msgid "Repetitions"
-msgstr "名声"
+msgstr "学习次数"
 
 #: ../qt/ankiqt/ui/cardlist.py:1109
 msgid "Replacing..."
@@ -2441,15 +2441,15 @@ msgstr "学习次数"
 
 #: ../qt/ankiqt/ui/cardlist.py:916 ../qt/ankiqt/forms/reschedule.py:72
 msgid "Reschedule"
-msgstr "重新排程"
+msgstr "重新安排进度"
 
 #: ../qt/ankiqt/forms/reschedule.py:73
 msgid "Reschedule as new cards"
-msgstr "当作新卡片重新排程"
+msgstr "当作新卡片重新安排进度"
 
 #: ../qt/ankiqt/forms/reschedule.py:74
 msgid "Reschedule with initial interval in range:"
-msgstr "将范围内的以初始间隔重新排程:"
+msgstr "将范围内的以初始间隔重新安排进度:"
 
 #: ../qt/ankiqt/forms/clayout.py:321
 msgid "Reverse text direction (RTL)"
@@ -2461,7 +2461,7 @@ msgstr "复习模式"
 
 #: ../qt/ankiqt/ui/graphs.py:157
 msgid "Review Time"
-msgstr "回复时间"
+msgstr "学习用时"
 
 #: ../qt/ankiqt/forms/clayout.py:318
 msgid "Reviewing"
@@ -2473,7 +2473,7 @@ msgstr "复习设置"
 
 #: ../qt/ankiqt/ui/main.py:1670
 msgid "Reviews due:"
-msgstr "复习到期卡片:"
+msgstr "到期需复习:"
 
 #: ../qt/ankiqt/ui/status.py:224
 msgid "Reviews today"
@@ -2502,7 +2502,7 @@ msgstr "将记忆库另存为"
 
 #: ../qt/ankiqt/forms/preferences.py:376
 msgid "Save after adding"
-msgstr "加入几个条目后保存："
+msgstr "添加后保存："
 
 # due to word order, display this after
 #: ../qt/ankiqt/forms/preferences.py:375
@@ -2612,11 +2612,11 @@ msgstr "在问题和答案之间显示分割线"
 
 #: ../qt/ankiqt/forms/preferences.py:355
 msgid "Show due count and progress during review"
-msgstr "复习时显示计数和进度信息"
+msgstr "学习时显示计时和剩余卡片数"
 
 #: ../qt/ankiqt/forms/deckproperties.py:449
 msgid "Show failed cards early"
-msgstr "学习失败后尽早再次显示(生疏/忘记选项需设间隔)"
+msgstr "学习失败后尽早再次显示(生疏/错误选项需设间隔)"
 
 #: ../qt/ankiqt/ui/main.py:1989
 msgid "Show in order added"
@@ -2628,7 +2628,7 @@ msgstr "随机显示"
 
 #: ../qt/ankiqt/forms/preferences.py:354
 msgid "Show next time before answer"
-msgstr "回答问题前显示下次复习时间"
+msgstr "回答按钮上方显示下次复习时间"
 
 #: ../qt/ankiqt/ui/main.py:1985
 msgid "Show oldest modified first"
@@ -2713,7 +2713,7 @@ msgstr "音频/视频"
 
 #: ../qt/ankiqt/ui/view.py:265
 msgid "Start adding your own material."
-msgstr "开始添加自己的记忆库条目"
+msgstr "开始添加自己的记忆库内容"
 
 #: ../qt/ankiqt/forms/main.py:1503
 msgid "Startup"
@@ -2725,7 +2725,7 @@ msgstr "状态"
 
 #: ../qt/ankiqt/forms/main.py:1546
 msgid "Stop reviewing this card until it's unsuspended in the browser"
-msgstr "停止复习此卡片，直到浏览列表显示不需复习状态已解除"
+msgstr "停止复习此卡片，以后需要时可以恢复复习"
 
 #: ../qt/ankiqt/forms/preferences.py:395
 msgid "Strip HTML when pasting text"
@@ -2739,19 +2739,19 @@ msgstr[0] "今天在 <b>%(time)s</b> 里学习了 <b>%(reps)d 张卡片</b>."
 
 #: ../qt/ankiqt/ui/cardlist.py:880 ../qt/ankiqt/ui/main.py:1873
 msgid "Suspend"
-msgstr "列为不需复习"
+msgstr "今后不复习"
 
 #: ../qt/ankiqt/forms/deckproperties.py:455
 msgid "Suspend leeches"
-msgstr "成为记忆难点时列为不需复习"
+msgstr "成为记忆难点时不再参与复习"
 
 #: ../qt/ankiqt/forms/main.py:1584
 msgid "Suspend the current fact until the deck is closed and opened again"
-msgstr "当前条目列为不需复习直到此记忆库关闭后再次打开"
+msgstr "当前条目仅在本次学习中不参与复习，下次学习不受影响"
 
 #: ../qt/ankiqt/ui/cardlist.py:446
 msgid "Suspended"
-msgstr "不需复习"
+msgstr "不复习"
 
 #: ../qt/ankiqt/ui/sync.py:119
 msgid "Sync Finished."
@@ -2839,7 +2839,7 @@ msgid ""
 "The <b>number of questions in a session</b>. When a session is finished, "
 "this screen will be shown again, allowing you to start another session. "
 "Choose 0 for no limit."
-msgstr "<b>一次学习包含的条目数</b>. 学习完成后将再次显示. 你可以开始另一次学习. 选择 0 将不受限制."
+msgstr "<b>一次学习所显示的问题次数</b>. 学习完成后将回到学习设置界面。你可以开始另一次学习. 选择 0 将不受限制."
 
 #: ../qt/ankiqt/ui/main.py:2656
 msgid ""
@@ -2915,13 +2915,13 @@ msgstr[0] "有 <b>%d</b> 张卡片等待复习。"
 #, python-format
 msgid "There is <b>%d</b> delayed card."
 msgid_plural "There are <b>%d</b> delayed cards."
-msgstr[0] "有 <b>%d</b> 张延迟的卡片。"
+msgstr[0] "有 <b>%d</b> 张超过复习期的卡片。"
 
 #: ../qt/ankiqt/ui/status.py:195
 #, python-format
 msgid "There is <b>%d</b> failed card due soon."
 msgid_plural "There are <b>%d</b> failed cards due soon."
-msgstr[0] "有 <b>%d</b> 张生疏/忘记的卡片将重做。"
+msgstr[0] "有 <b>%d</b> 张生疏/错误的卡片将重做。"
 
 #: ../qt/ankiqt/ui/status.py:201
 #, python-format
@@ -2981,9 +2981,9 @@ msgid ""
 "Are you sure you want to delete it?\n"
 "If you delete it, these cards will be lost."
 msgstr ""
-"此模型由 %d 个条目使用.\n"
+"此模型有 %d 个条目使用.\n"
 "确定要删除吗?\n"
-"如果删除，这些卡片将丢失."
+"如果删除，相关卡片将丢失."
 
 #: ../qt/ankiqt/ui/deckproperties.py:127
 #, python-format
@@ -3069,11 +3069,11 @@ msgstr "今天复习完了"
 #: ../qt/ankiqt/ui/cardlist.py:910 ../qt/ankiqt/ui/cardlist.py:913
 #: ../qt/ankiqt/forms/cardlist.py:364
 msgid "Toggle Mark"
-msgstr "标记状态切换"
+msgstr "标记/取消标记切换"
 
 #: ../qt/ankiqt/forms/cardlist.py:363
 msgid "Toggle Suspend"
-msgstr "不需复习状态切换"
+msgstr "不复习/恢复复习切换"
 
 #: ../qt/ankiqt/ui/cardlist.py:369 ../qt/ankiqt/ui/main.py:1801
 msgid "Toggle Toolbar"
@@ -3102,7 +3102,7 @@ msgstr "类型:"
 #: ../qt/ankiqt/ui/facteditor.py:953
 #, python-format
 msgid "Unable to add media: %s"
-msgstr "不能增加媒体: %s"
+msgstr "不能增加媒体文件: %s"
 
 #: ../qt/ankiqt/ui/main.py:3091
 #, python-format
@@ -3148,7 +3148,7 @@ msgstr "未知的错误：%s"
 
 #: ../qt/ankiqt/ui/cardlist.py:891
 msgid "Unsuspend"
-msgstr "解除不需复习状态"
+msgstr "恢复复习"
 
 #: ../qt/ankiqt/forms/importup.py:53
 msgid "Update Facts"
@@ -3156,7 +3156,7 @@ msgstr "更新卡片"
 
 #: ../qt/ankiqt/forms/importup.py:54
 msgid "Update your deck based on matching entries in the file."
-msgstr "根据对应条目更新记忆库"
+msgstr "根据对应内容更新记忆库"
 
 #: ../qt/ankiqt/ui/main.py:2603
 msgid ""
