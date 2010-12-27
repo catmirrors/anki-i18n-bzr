@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: anki\n"
 "Report-Msgid-Bugs-To: FULL NAME <EMAIL@ADDRESS>\n"
-"POT-Creation-Date: 2010-12-13 04:29+0900\n"
+"POT-Creation-Date: 2010-12-17 01:50+0900\n"
 "PO-Revision-Date: 2010-09-08 08:47+0000\n"
 "Last-Translator: Amir Masoud <amirmasoudabdul@gmail.com>\n"
 "Language-Team: Persian <m.e.sadeghi@gmail.com>\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Launchpad-Export-Date: 2010-12-13 05:07+0000\n"
+"X-Launchpad-Export-Date: 2010-12-17 05:59+0000\n"
 "X-Generator: Launchpad (build Unknown)\n"
 "X-Poedit-Country: iran\n"
 "X-Poedit-Language: Persian\n"
@@ -43,7 +43,7 @@ msgstr ""
 msgid "%s ago"
 msgstr "%s قبل"
 
-#: ../lib/anki/deck.py:1731
+#: ../lib/anki/deck.py:1740
 #, python-format
 msgid "%s copy"
 msgstr "%s نسخه"
@@ -168,7 +168,7 @@ msgstr "<b>%(a)d</b> (<b>%(b)s</b>/روز)"
 msgid "<b>%(a)s</b>/day, <b>%(b)s</b>/mon"
 msgstr "<b>%(a)s</b>/روز, <b>%(b)s</b>/ماه"
 
-#: ../lib/anki/deck.py:1186
+#: ../lib/anki/deck.py:1195
 #, python-format
 msgid ""
 "<div style=\"white-space: normal;\">\n"
@@ -183,7 +183,7 @@ msgstr ""
 "%(spaceSusp)s\n"
 "</div>"
 
-#: ../lib/anki/deck.py:1103
+#: ../lib/anki/deck.py:1112
 #, python-format
 msgid ""
 "<style>b { color: #00f; }</style>\n"
@@ -226,7 +226,7 @@ msgstr "اضافه شد"
 msgid "Anki Deck (*.anki)"
 msgstr "(*.anki) دسته کارت انکی"
 
-#: ../lib/anki/deck.py:803
+#: ../lib/anki/deck.py:805
 msgid "Answer Card"
 msgstr "کارت پاسخ"
 
@@ -259,7 +259,7 @@ msgstr ":میانگین فاصله زمانی ها "
 msgid "Basic"
 msgstr "ساده"
 
-#: ../lib/anki/deck.py:3211
+#: ../lib/anki/deck.py:3220
 #, python-format
 msgid ""
 "Because '%s' has been moved or copied, automatic synchronisation has been "
@@ -284,6 +284,13 @@ msgstr "قالب کارت ها"
 msgid "Cards in tab-separated text file (*.txt)"
 msgstr "(*.txt).از هم جدا شده اند Tab  کارت ها در فایل متنیی که توسط"
 
+#: ../lib/anki/deck.py:3403
+msgid ""
+"Cards with corrupt or missing facts have been placed into new facts. Your "
+"scheduling info and card content has been preserved, but the original layout "
+"of the facts has been lost."
+msgstr ""
+
 #: ../lib/anki/models.py:28
 msgid "Center"
 msgstr "مرکز"
@@ -292,11 +299,11 @@ msgstr "مرکز"
 msgid "Changed"
 msgstr "تغییر کرد"
 
-#: ../lib/anki/deck.py:1794
+#: ../lib/anki/deck.py:1803
 msgid "Changing cards..."
 msgstr "...در حال تعویض کارت ها"
 
-#: ../lib/anki/deck.py:1754
+#: ../lib/anki/deck.py:1763
 msgid "Changing fields..."
 msgstr "...در حال تغییر فیلد ها"
 
@@ -304,11 +311,11 @@ msgstr "...در حال تغییر فیلد ها"
 msgid "Check Media DB"
 msgstr "پایگاه داده ی رسانه را چک کن"
 
-#: ../lib/anki/deck.py:3234
+#: ../lib/anki/deck.py:3270
 msgid "Checking integrity..."
 msgstr "...در حال بررسی یکپارچگی"
 
-#: ../lib/anki/deck.py:3244
+#: ../lib/anki/deck.py:3280
 msgid "Checking schema..."
 msgstr "...در حال بررسی الگو"
 
@@ -324,11 +331,11 @@ msgstr ".نمی توانم فرمت فایل را تعیین کنم"
 msgid "CueCard Deck (*.wcu)"
 msgstr ""
 
-#: ../lib/anki/deck.py:4477
+#: ../lib/anki/deck.py:4523
 msgid "Custom failed cards handling"
 msgstr ""
 
-#: ../lib/anki/deck.py:3237
+#: ../lib/anki/deck.py:3273
 msgid ""
 "Database file is damaged.\n"
 "Please restore from automatic backup (see FAQ)."
@@ -345,7 +352,7 @@ msgstr "آمار میز"
 msgid "Deck created: <b>%s</b> ago<br>"
 msgstr "<br> پیش </b>%s</b> :دسته کارت ایجاد شده در"
 
-#: ../lib/anki/deck.py:4427
+#: ../lib/anki/deck.py:4473
 msgid "Deck is corrupt."
 msgstr ""
 
@@ -353,61 +360,38 @@ msgstr ""
 msgid "Deck life"
 msgstr "عمر میز"
 
-#: ../lib/anki/deck.py:3661
+#: ../lib/anki/deck.py:3694
 msgid "Deck missing core table"
 msgstr "دسته کارت مشکلی در هسته جدول دارد"
 
-#: ../lib/anki/deck.py:3247
+#: ../lib/anki/deck.py:3283
 msgid "Deck was missing a model"
 msgstr "دسته کارت یک الگرو را گم کرده"
 
-#: ../lib/anki/deck.py:3282
-#, python-format
-msgid "Deleted %d card with missing fact"
-msgid_plural "Deleted %d cards with missing fact"
-msgstr[0] "کارت بامشکل در مطلب حذف شد%d"
-
-#: ../lib/anki/deck.py:3294
-#, python-format
-msgid "Deleted %d card with no card template"
-msgid_plural "Deleted %d cards with no card template"
-msgstr[0] "کارت بدون الگوی کارت حذف شد%d"
-
-#: ../lib/anki/deck.py:3307
-#, python-format
-msgid "Deleted %d card with wrong card template"
-msgid_plural "Deleted %d cards with wrong card template"
-msgstr[0] ""
-msgstr[1] ""
-
-#: ../lib/anki/deck.py:3322
+#: ../lib/anki/deck.py:3352
 #, python-format
 msgid "Deleted %d dangling field"
 msgid_plural "Deleted %d dangling fields"
 msgstr[0] ""
 msgstr[1] ""
 
-#: ../lib/anki/deck.py:3271
+#: ../lib/anki/deck.py:3307
 #, python-format
 msgid "Deleted %d fact with missing fields"
 msgid_plural "Deleted %d facts with missing fields"
 msgstr[0] "مطلب با مشکل در فیلد حذف شد%d"
 
-#: ../lib/anki/deck.py:3313
+#: ../lib/anki/deck.py:3343
 #, python-format
 msgid "Deleted %d fact with no cards"
 msgid_plural "Deleted %d facts with no cards"
 msgstr[0] "مطلب بدون کارت حذف شد%d"
 
-#: ../lib/anki/deck.py:3261
+#: ../lib/anki/deck.py:3297
 #, python-format
 msgid "Deleted %d field with missing field model"
 msgid_plural "Deleted %d fields with missing field model"
 msgstr[0] "فیلد با مشکل در الگوی فیلد حذف شد %d"
-
-#: ../lib/anki/deck.py:3326
-msgid "Deleted: "
-msgstr ":حذف شد "
 
 #: ../lib/anki/importing/__init__.py:372
 msgid "DingsBums?! Deck (*.dbxml)"
@@ -435,12 +419,12 @@ msgstr "...در حال صادر کردن"
 msgid "Facts in tab-separated text file (*.txt)"
 msgstr ""
 
-#: ../lib/anki/media.py:220
+#: ../lib/anki/media.py:221
 #, python-format
 msgid "File %d..."
 msgstr ""
 
-#: ../lib/anki/deck.py:3715
+#: ../lib/anki/deck.py:3748
 msgid "File is in use by another process"
 msgstr ".فایل در کار دیگری در حال استفاده شدن است"
 
@@ -545,7 +529,7 @@ msgstr "(*.mem) دسته کارت"
 msgid "Model Tags"
 msgstr "الگوی برچسب ها"
 
-#: ../lib/anki/deck.py:1118
+#: ../lib/anki/deck.py:1127
 msgid "No cards are due."
 msgstr ".هیچ تکلیفی نمانده"
 
@@ -557,19 +541,19 @@ msgstr "لطفا اول چمد کارت اضافه کنید."
 msgid "Please save in UTF-8 format. Click help for info."
 msgstr ""
 
-#: ../lib/anki/deck.py:3512
+#: ../lib/anki/deck.py:3545
 msgid "Processing..."
 msgstr "...در حال پردازش"
 
-#: ../lib/anki/deck.py:3347
+#: ../lib/anki/deck.py:3375
 msgid "Rebuilding QA cache..."
 msgstr "... QA در حال نوسازی مخزن"
 
-#: ../lib/anki/deck.py:3336
+#: ../lib/anki/deck.py:3364
 msgid "Rebuilding tag cache..."
 msgstr "...در حال نو سازی مخزن برچسب ها"
 
-#: ../lib/anki/deck.py:3365
+#: ../lib/anki/deck.py:3393
 msgid "Rebuilding types..."
 msgstr "... در حال نوسازی الگو ها"
 
@@ -577,19 +561,44 @@ msgstr "... در حال نوسازی الگو ها"
 msgid "Recent Work"
 msgstr ""
 
-#: ../lib/anki/deck.py:4464
+#: ../lib/anki/deck.py:3316
+#, python-format
+msgid "Recovered %d card with missing fact"
+msgid_plural "Recovered %d cards with missing fact"
+msgstr[0] ""
+msgstr[1] ""
+
+#: ../lib/anki/deck.py:3326
+#, python-format
+msgid "Recovered %d card with no card template"
+msgid_plural "Recovered %d cards with no card template"
+msgstr[0] ""
+msgstr[1] ""
+
+#: ../lib/anki/deck.py:3337
+#, python-format
+msgid "Recovered %d card with wrong card template"
+msgid_plural "Recovered %d cards with wrong card template"
+msgstr[0] ""
+msgstr[1] ""
+
+#: ../lib/anki/stdmodels.py:46
+msgid "Recovery"
+msgstr ""
+
+#: ../lib/anki/deck.py:4510
 msgid "Review cards from largest interval"
 msgstr "کارت ها را بر اساس فاصله زمانی، مررور کمن"
 
-#: ../lib/anki/deck.py:4465
+#: ../lib/anki/deck.py:4511
 msgid "Review cards from smallest interval"
 msgstr "کارت ها را بر اساس نزدیک بودن مررور کمن"
 
-#: ../lib/anki/deck.py:4466
+#: ../lib/anki/deck.py:4512
 msgid "Review cards in order due"
 msgstr "کارت ها را بر اساس ترتیب تکلیف مررور کمن"
 
-#: ../lib/anki/deck.py:4467
+#: ../lib/anki/deck.py:4513
 msgid "Review cards in random order"
 msgstr "کارت ها را به صورت بی نظم مرور کن"
 
@@ -601,47 +610,47 @@ msgstr "مرور ها"
 msgid "Right"
 msgstr "درست"
 
-#: ../lib/anki/deck.py:4473
+#: ../lib/anki/deck.py:4519
 msgid "Show failed cards at end"
 msgstr "کارت های رد شده را در آخر نشان بده"
 
-#: ../lib/anki/deck.py:4474
+#: ../lib/anki/deck.py:4520
 msgid "Show failed cards in 10 minutes"
 msgstr "کارت های رد شده را 10 دقیقه بعد نشان بده"
 
-#: ../lib/anki/deck.py:4476
+#: ../lib/anki/deck.py:4522
 msgid "Show failed cards in 3 days"
 msgstr "کارت های رد شده را 3 روز بعد نشان بده"
 
-#: ../lib/anki/deck.py:4475
+#: ../lib/anki/deck.py:4521
 msgid "Show failed cards in 8 hours"
 msgstr "کارت های رد شده را در 8 ساعت بعد نشان بده"
 
-#: ../lib/anki/deck.py:4472
+#: ../lib/anki/deck.py:4518
 msgid "Show failed cards soon"
 msgstr "کارت های رد شده را زود نشان بده"
 
-#: ../lib/anki/deck.py:4458
+#: ../lib/anki/deck.py:4504
 msgid "Show new cards after all other cards"
 msgstr "کارت های جدید را بعد از بقیه کارت ها نشان بده"
 
-#: ../lib/anki/deck.py:4459
+#: ../lib/anki/deck.py:4505
 msgid "Show new cards before reviews"
 msgstr "کارت های جدید را قبل از مرور ها نشان بده"
 
-#: ../lib/anki/deck.py:4451
+#: ../lib/anki/deck.py:4497
 msgid "Show new cards in order added"
 msgstr "کارت ها را به ترتیب اضافه شدن، نشان بده"
 
-#: ../lib/anki/deck.py:4450
+#: ../lib/anki/deck.py:4496
 msgid "Show new cards in random order"
 msgstr "کارت ها را بدون ترتیب نشان بده"
 
-#: ../lib/anki/deck.py:4452
+#: ../lib/anki/deck.py:4498
 msgid "Show new cards in reverse order added"
 msgstr "کارت ها را بر عکس ترتیب اضافه شدن، نشان بده"
 
-#: ../lib/anki/deck.py:4457
+#: ../lib/anki/deck.py:4503
 msgid "Spread new cards out through reviews"
 msgstr ""
 
@@ -663,7 +672,7 @@ msgid ""
 "disable all but one card template."
 msgstr ""
 
-#: ../lib/anki/deck.py:3253
+#: ../lib/anki/deck.py:3289
 msgid "The current model didn't exist"
 msgstr "این الگو وجود ندارد"
 
@@ -671,36 +680,36 @@ msgstr "این الگو وجود ندارد"
 msgid "The file was not in UTF8 format."
 msgstr ".نیست UTF8 این فایل در فرمت"
 
-#: ../lib/anki/deck.py:1115
+#: ../lib/anki/deck.py:1124
 #, python-format
 msgid "The next review is in <b>%s</b>."
 msgstr ".هست </b>%s</b> مرور بعدی در"
 
-#: ../lib/anki/deck.py:1160
+#: ../lib/anki/deck.py:1169
 #, python-format
 msgid "There is %d delayed new card."
 msgid_plural "There are %d delayed new cards."
 msgstr[0] ".کارت جدید به تاخیر افتاده، هست %d"
 
-#: ../lib/anki/deck.py:1181
+#: ../lib/anki/deck.py:1190
 #, python-format
 msgid "There is %d leech."
 msgid_plural "There are %d leeches."
 msgstr[0] ".کارت مزاحم هست %d"
 
-#: ../lib/anki/deck.py:1167
+#: ../lib/anki/deck.py:1176
 #, python-format
 msgid "There is %d suspended card."
 msgid_plural "There are %d suspended cards."
 msgstr[0] ".کارت معلق هست %d"
 
-#: ../lib/anki/deck.py:1108
+#: ../lib/anki/deck.py:1117
 #, python-format
 msgid "There will be <b>%d new</b> card."
 msgid_plural "There will be <b>%d new</b> cards."
 msgstr[0] ".خواهد بود </b> کارت جدید %d</b>"
 
-#: ../lib/anki/deck.py:1111
+#: ../lib/anki/deck.py:1120
 #, python-format
 msgid "There will be <b>%s review</b>."
 msgid_plural "There will be <b>%s reviews</b>."
@@ -718,7 +727,7 @@ msgstr "تعداد کل کارت ها:"
 msgid "Total number of facts:"
 msgstr ":تعداد کل مطلب ها"
 
-#: ../lib/anki/deck.py:1400
+#: ../lib/anki/deck.py:1409
 msgid "Unknown"
 msgstr "نامعلوم"
 
@@ -726,11 +735,11 @@ msgstr "نامعلوم"
 msgid "Unseen cards:"
 msgstr ":کارت های دیده نشده"
 
-#: ../lib/anki/deck.py:3342
+#: ../lib/anki/deck.py:3370
 msgid "Updating ordinals..."
 msgstr ""
 
-#: ../lib/anki/deck.py:3339
+#: ../lib/anki/deck.py:3367
 msgid "Updating priorities..."
 msgstr ""
 
@@ -738,11 +747,11 @@ msgstr ""
 msgid "Updating..."
 msgstr ""
 
-#: ../lib/anki/deck.py:3927
+#: ../lib/anki/deck.py:3960
 msgid "Upgrading Deck..."
 msgstr "در حال ارتقای میز ..."
 
-#: ../lib/anki/deck.py:4304
+#: ../lib/anki/deck.py:4337
 #, python-format
 msgid ""
 "When syncing, Anki now uses the same deck name on the server as the deck "
@@ -795,7 +804,7 @@ msgid_plural "reps"
 msgstr[0] ""
 msgstr[1] ""
 
-#: ../lib/anki/deck.py:1146
+#: ../lib/anki/deck.py:1155
 msgid "unknown"
 msgstr "نامعلوم"
 
@@ -826,6 +835,19 @@ msgstr "نامعلوم"
 
 #~ msgid "Delete unused files..."
 #~ msgstr "...در حال پاک کردن فایل های به کار نرفته"
+
+#, python-format
+#~ msgid "Deleted %d card with missing fact"
+#~ msgid_plural "Deleted %d cards with missing fact"
+#~ msgstr[0] "کارت بامشکل در مطلب حذف شد%d"
+
+#, python-format
+#~ msgid "Deleted %d card with no card template"
+#~ msgid_plural "Deleted %d cards with no card template"
+#~ msgstr[0] "کارت بدون الگوی کارت حذف شد%d"
+
+#~ msgid "Deleted: "
+#~ msgstr ":حذف شد "
 
 #, python-format
 #~ msgid "Downloading %(a)d of %(b)d..."

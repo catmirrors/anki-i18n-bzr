@@ -8,15 +8,15 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2010-12-13 04:29+0900\n"
-"PO-Revision-Date: 2010-12-15 09:02+0000\n"
+"POT-Creation-Date: 2010-12-17 01:50+0900\n"
+"PO-Revision-Date: 2010-12-26 07:50+0000\n"
 "Last-Translator: Damien Elmes <Unknown>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Launchpad-Export-Date: 2010-12-16 04:53+0000\n"
+"X-Launchpad-Export-Date: 2010-12-27 04:45+0000\n"
 "X-Generator: Launchpad (build Unknown)\n"
 
 #: ../lib/anki/sound.py:259
@@ -42,7 +42,7 @@ msgstr ""
 msgid "%s ago"
 msgstr "%s前"
 
-#: ../lib/anki/deck.py:1731
+#: ../lib/anki/deck.py:1740
 #, python-format
 msgid "%s copy"
 msgstr "%s 复制"
@@ -167,7 +167,7 @@ msgstr "<b>%(a)d</b> (<b>%(b)s</b>/天)"
 msgid "<b>%(a)s</b>/day, <b>%(b)s</b>/mon"
 msgstr "<b>%(a)s</b>/天, <b>%(b)s</b>/月"
 
-#: ../lib/anki/deck.py:1186
+#: ../lib/anki/deck.py:1195
 #, python-format
 msgid ""
 "<div style=\"white-space: normal;\">\n"
@@ -182,7 +182,7 @@ msgstr ""
 "%(spaceSusp)s\n"
 "</div>"
 
-#: ../lib/anki/deck.py:1103
+#: ../lib/anki/deck.py:1112
 #, python-format
 msgid ""
 "<style>b { color: #00f; }</style>\n"
@@ -218,14 +218,14 @@ msgstr ""
 
 #: ../lib/anki/stats.py:265
 msgid "Added"
-msgstr "加入时间"
+msgstr "创建时间"
 
 #: ../lib/anki/exporting.py:69 ../lib/anki/exporting.py:271
 #: ../lib/anki/importing/__init__.py:368
 msgid "Anki Deck (*.anki)"
 msgstr "Anki 记忆库 (*.anki)"
 
-#: ../lib/anki/deck.py:803
+#: ../lib/anki/deck.py:805
 msgid "Answer Card"
 msgstr "回答卡片"
 
@@ -258,7 +258,7 @@ msgstr "平均间隔: "
 msgid "Basic"
 msgstr "基本"
 
-#: ../lib/anki/deck.py:3211
+#: ../lib/anki/deck.py:3220
 #, python-format
 msgid ""
 "Because '%s' has been moved or copied, automatic synchronisation has been "
@@ -266,6 +266,9 @@ msgid ""
 "\n"
 "You can disable this check in Settings>Preferences>Network."
 msgstr ""
+"由于 '%s' 被移动或被复制，不能自动同步(ERR-0100)。\n"
+"\n"
+"在设置>选项>网络可不勾选有关同步选项。"
 
 #: ../lib/anki/stats.py:464
 msgid "Card Ease"
@@ -283,6 +286,13 @@ msgstr "卡片模板"
 msgid "Cards in tab-separated text file (*.txt)"
 msgstr "制表符分割卡片的文本文件 (*.txt)"
 
+#: ../lib/anki/deck.py:3403
+msgid ""
+"Cards with corrupt or missing facts have been placed into new facts. Your "
+"scheduling info and card content has been preserved, but the original layout "
+"of the facts has been lost."
+msgstr "损坏或缺少条目的卡片已放入新条目。学习进度和卡片内容已保留，但原来的条目布局不保留。"
+
 #: ../lib/anki/models.py:28
 msgid "Center"
 msgstr "居中"
@@ -291,29 +301,29 @@ msgstr "居中"
 msgid "Changed"
 msgstr "修改时间"
 
-#: ../lib/anki/deck.py:1794
+#: ../lib/anki/deck.py:1803
 msgid "Changing cards..."
 msgstr "更改卡片..."
 
-#: ../lib/anki/deck.py:1754
+#: ../lib/anki/deck.py:1763
 msgid "Changing fields..."
 msgstr "更改字段..."
 
 #: ../lib/anki/media.py:136
 msgid "Check Media DB"
-msgstr "检查媒体资料库"
+msgstr "检查媒体数据库"
 
-#: ../lib/anki/deck.py:3234
+#: ../lib/anki/deck.py:3270
 msgid "Checking integrity..."
 msgstr "检查一致性..."
 
-#: ../lib/anki/deck.py:3244
+#: ../lib/anki/deck.py:3280
 msgid "Checking schema..."
 msgstr "检查纲要..."
 
 #: ../lib/anki/stats.py:347
 msgid "Correct Answers"
-msgstr "正确答案"
+msgstr "卡片正确率"
 
 #: ../lib/anki/importing/csvfile.py:91
 msgid "Couldn't determine format of file."
@@ -323,11 +333,11 @@ msgstr "无法确定文件格式。"
 msgid "CueCard Deck (*.wcu)"
 msgstr "CueCard 记忆库 (*.wcu)"
 
-#: ../lib/anki/deck.py:4477
+#: ../lib/anki/deck.py:4523
 msgid "Custom failed cards handling"
-msgstr "自定义忘记卡片处理"
+msgstr "自定义显示生疏/错误的卡片"
 
-#: ../lib/anki/deck.py:3237
+#: ../lib/anki/deck.py:3273
 msgid ""
 "Database file is damaged.\n"
 "Please restore from automatic backup (see FAQ)."
@@ -344,7 +354,7 @@ msgstr "记忆库统计"
 msgid "Deck created: <b>%s</b> ago<br>"
 msgstr "记忆库建立时间: <b>%s</b>前<br>"
 
-#: ../lib/anki/deck.py:4427
+#: ../lib/anki/deck.py:4473
 msgid "Deck is corrupt."
 msgstr "记忆库已损坏"
 
@@ -352,72 +362,49 @@ msgstr "记忆库已损坏"
 msgid "Deck life"
 msgstr "记忆库"
 
-#: ../lib/anki/deck.py:3661
+#: ../lib/anki/deck.py:3694
 msgid "Deck missing core table"
 msgstr "记忆库缺少核心表格"
 
-#: ../lib/anki/deck.py:3247
+#: ../lib/anki/deck.py:3283
 msgid "Deck was missing a model"
 msgstr "记忆库缺少模型"
 
-#: ../lib/anki/deck.py:3282
-#, python-format
-msgid "Deleted %d card with missing fact"
-msgid_plural "Deleted %d cards with missing fact"
-msgstr[0] "删除了%d 张没有条目的卡片"
-
-#: ../lib/anki/deck.py:3294
-#, python-format
-msgid "Deleted %d card with no card template"
-msgid_plural "Deleted %d cards with no card template"
-msgstr[0] "删除了%d 张没有模板的卡片"
-
-#: ../lib/anki/deck.py:3307
-#, python-format
-msgid "Deleted %d card with wrong card template"
-msgid_plural "Deleted %d cards with wrong card template"
-msgstr[0] ""
-msgstr[1] ""
-
-#: ../lib/anki/deck.py:3322
+#: ../lib/anki/deck.py:3352
 #, python-format
 msgid "Deleted %d dangling field"
 msgid_plural "Deleted %d dangling fields"
 msgstr[0] "删除了%d 个空置字段"
 
-#: ../lib/anki/deck.py:3271
+#: ../lib/anki/deck.py:3307
 #, python-format
 msgid "Deleted %d fact with missing fields"
 msgid_plural "Deleted %d facts with missing fields"
 msgstr[0] "删除了%d 个没有字段的条目"
 
-#: ../lib/anki/deck.py:3313
+#: ../lib/anki/deck.py:3343
 #, python-format
 msgid "Deleted %d fact with no cards"
 msgid_plural "Deleted %d facts with no cards"
 msgstr[0] "删除了%d 个没有卡片的条目"
 
-#: ../lib/anki/deck.py:3261
+#: ../lib/anki/deck.py:3297
 #, python-format
 msgid "Deleted %d field with missing field model"
 msgid_plural "Deleted %d fields with missing field model"
 msgstr[0] "删除了%d 个没有模型的字段"
 
-#: ../lib/anki/deck.py:3326
-msgid "Deleted: "
-msgstr "已删除： "
-
 #: ../lib/anki/importing/__init__.py:372
 msgid "DingsBums?! Deck (*.dbxml)"
-msgstr ""
+msgstr "DingsBums记忆库 (*.dbxml)"
 
 #: ../lib/anki/stats.py:275
 msgid "Due"
-msgstr "任务安排"
+msgstr "到期时间"
 
 #: ../lib/anki/stats.py:277
 msgid "Ease"
-msgstr "难度系数"
+msgstr "目前难度"
 
 #: ../lib/anki/latex.py:90
 #, python-format
@@ -433,12 +420,12 @@ msgstr "导出..."
 msgid "Facts in tab-separated text file (*.txt)"
 msgstr "制表符分割条目的文本文件 (*.txt)"
 
-#: ../lib/anki/media.py:220
+#: ../lib/anki/media.py:221
 #, python-format
 msgid "File %d..."
-msgstr ""
+msgstr "文件 %d..."
 
-#: ../lib/anki/deck.py:3715
+#: ../lib/anki/deck.py:3748
 msgid "File is in use by another process"
 msgstr "其他程序正在使用该文件"
 
@@ -448,11 +435,11 @@ msgstr "文件不是UTF-8编码."
 
 #: ../lib/anki/stats.py:267
 msgid "First Review"
-msgstr "首次复习"
+msgstr "首次学习"
 
 #: ../lib/anki/stats.py:356
 msgid "First-seen cards:"
-msgstr "初学卡片："
+msgstr "首次学习:"
 
 #: ../lib/anki/stats.py:469
 #, python-format
@@ -499,19 +486,19 @@ msgstr "下个星期"
 
 #: ../lib/anki/stats.py:276
 msgid "Interval"
-msgstr "复习间隔"
+msgstr "目前间隔"
 
 #: ../lib/anki/stats.py:280
 msgid "Last Due"
-msgstr "上次任务安排"
+msgstr "上次到期"
 
 #: ../lib/anki/stats.py:284
 msgid "Last Ease"
-msgstr "上次难度系数"
+msgstr "上次难度"
 
 #: ../lib/anki/stats.py:283
 msgid "Last Interval"
-msgstr "上次复习间隔"
+msgstr "上次间隔"
 
 #: ../lib/anki/models.py:29
 msgid "Left"
@@ -524,11 +511,11 @@ msgstr "最低因子: %.2f"
 
 #: ../lib/anki/stats.py:336
 msgid "Mature cards: <!--card count-->"
-msgstr "旧卡片: <!--card count-->"
+msgstr "基本熟悉(复习间隔>=21天): <!--card count-->"
 
 #: ../lib/anki/stats.py:348
 msgid "Mature cards: <!--correct answers-->"
-msgstr "旧卡片: <!--correct answers-->"
+msgstr "基本熟悉(复习间隔>=21天): <!--correct answers-->"
 
 #: ../lib/anki/importing/__init__.py:202
 #, python-format
@@ -541,9 +528,9 @@ msgstr "Mnemosyne 记忆库 (*.mem)"
 
 #: ../lib/anki/stats.py:292
 msgid "Model Tags"
-msgstr "模型标签"
+msgstr "卡片标签"
 
-#: ../lib/anki/deck.py:1118
+#: ../lib/anki/deck.py:1127
 msgid "No cards are due."
 msgstr "没有预定的卡片。"
 
@@ -553,21 +540,21 @@ msgstr "请先添加一些卡片。"
 
 #: ../lib/anki/importing/csvfile.py:45
 msgid "Please save in UTF-8 format. Click help for info."
-msgstr ""
+msgstr "请保存为 UTF-8 格式。点击帮助获得有关信息。"
 
-#: ../lib/anki/deck.py:3512
+#: ../lib/anki/deck.py:3545
 msgid "Processing..."
 msgstr "处理中..."
 
-#: ../lib/anki/deck.py:3347
+#: ../lib/anki/deck.py:3375
 msgid "Rebuilding QA cache..."
 msgstr "正在重建QA缓存..."
 
-#: ../lib/anki/deck.py:3336
+#: ../lib/anki/deck.py:3364
 msgid "Rebuilding tag cache..."
 msgstr "正在重建标签缓存..."
 
-#: ../lib/anki/deck.py:3365
+#: ../lib/anki/deck.py:3393
 msgid "Rebuilding types..."
 msgstr "重建类型..."
 
@@ -575,71 +562,93 @@ msgstr "重建类型..."
 msgid "Recent Work"
 msgstr "近期学习情况"
 
-#: ../lib/anki/deck.py:4464
+#: ../lib/anki/deck.py:3316
+#, python-format
+msgid "Recovered %d card with missing fact"
+msgid_plural "Recovered %d cards with missing fact"
+msgstr[0] "恢复%d张缺少条目的卡片"
+
+#: ../lib/anki/deck.py:3326
+#, python-format
+msgid "Recovered %d card with no card template"
+msgid_plural "Recovered %d cards with no card template"
+msgstr[0] "恢复%d张没有模板的卡片"
+
+#: ../lib/anki/deck.py:3337
+#, python-format
+msgid "Recovered %d card with wrong card template"
+msgid_plural "Recovered %d cards with wrong card template"
+msgstr[0] "恢复%d张错误模板的卡片"
+
+#: ../lib/anki/stdmodels.py:46
+msgid "Recovery"
+msgstr "恢复"
+
+#: ../lib/anki/deck.py:4510
 msgid "Review cards from largest interval"
-msgstr "先复习早期卡片"
+msgstr "先复习间隔时间最长的卡片"
 
-#: ../lib/anki/deck.py:4465
+#: ../lib/anki/deck.py:4511
 msgid "Review cards from smallest interval"
-msgstr "先复习近期卡片"
+msgstr "先复习间隔时间最短的卡片"
 
-#: ../lib/anki/deck.py:4466
+#: ../lib/anki/deck.py:4512
 msgid "Review cards in order due"
-msgstr "按正常顺序复习"
+msgstr "按到期顺序复习"
 
-#: ../lib/anki/deck.py:4467
+#: ../lib/anki/deck.py:4513
 msgid "Review cards in random order"
-msgstr "按随机顺序进行复习"
+msgstr "按随机顺序复习"
 
 #: ../lib/anki/stats.py:286
 msgid "Reviews"
-msgstr "复习次数"
+msgstr "学习次数"
 
 #: ../lib/anki/models.py:30
 msgid "Right"
 msgstr "右对齐"
 
-#: ../lib/anki/deck.py:4473
+#: ../lib/anki/deck.py:4519
 msgid "Show failed cards at end"
-msgstr "最后显示忘记的卡片"
+msgstr "最后显示生疏/错误的卡片"
 
-#: ../lib/anki/deck.py:4474
+#: ../lib/anki/deck.py:4520
 msgid "Show failed cards in 10 minutes"
-msgstr "10分钟后显示忘记的卡片"
+msgstr "10分钟后显示生疏/错误的卡片"
 
-#: ../lib/anki/deck.py:4476
+#: ../lib/anki/deck.py:4522
 msgid "Show failed cards in 3 days"
-msgstr "3天后显示忘记的卡片"
+msgstr "3天后显示生疏/错误的卡片"
 
-#: ../lib/anki/deck.py:4475
+#: ../lib/anki/deck.py:4521
 msgid "Show failed cards in 8 hours"
-msgstr "8小时后显示忘记的卡片"
+msgstr "8小时后显示生疏/错误的卡片"
 
-#: ../lib/anki/deck.py:4472
+#: ../lib/anki/deck.py:4518
 msgid "Show failed cards soon"
-msgstr "立即显示忘记的卡片"
+msgstr "立即显示生疏/错误的卡片"
 
-#: ../lib/anki/deck.py:4458
+#: ../lib/anki/deck.py:4504
 msgid "Show new cards after all other cards"
 msgstr "先复习，再学习新卡片"
 
-#: ../lib/anki/deck.py:4459
+#: ../lib/anki/deck.py:4505
 msgid "Show new cards before reviews"
 msgstr "先学习新卡片，再复习"
 
-#: ../lib/anki/deck.py:4451
+#: ../lib/anki/deck.py:4497
 msgid "Show new cards in order added"
 msgstr "按创建顺序学习新卡片"
 
-#: ../lib/anki/deck.py:4450
+#: ../lib/anki/deck.py:4496
 msgid "Show new cards in random order"
 msgstr "按随机顺序学习新卡片"
 
-#: ../lib/anki/deck.py:4452
+#: ../lib/anki/deck.py:4498
 msgid "Show new cards in reverse order added"
 msgstr "按与创建相反的顺序学习新卡片"
 
-#: ../lib/anki/deck.py:4457
+#: ../lib/anki/deck.py:4503
 msgid "Spread new cards out through reviews"
 msgstr "将学习与复习穿插进行"
 
@@ -661,7 +670,7 @@ msgid ""
 "disable all but one card template."
 msgstr "当前导入仅支持单个活跃卡片模板。请取去除此之外的所有模板。"
 
-#: ../lib/anki/deck.py:3253
+#: ../lib/anki/deck.py:3289
 msgid "The current model didn't exist"
 msgstr "当前模型不存在"
 
@@ -669,36 +678,36 @@ msgstr "当前模型不存在"
 msgid "The file was not in UTF8 format."
 msgstr "该文件不是UTF8编码格式。"
 
-#: ../lib/anki/deck.py:1115
+#: ../lib/anki/deck.py:1124
 #, python-format
 msgid "The next review is in <b>%s</b>."
 msgstr "下次复习在<b>%s</b>后."
 
-#: ../lib/anki/deck.py:1160
+#: ../lib/anki/deck.py:1169
 #, python-format
 msgid "There is %d delayed new card."
 msgid_plural "There are %d delayed new cards."
 msgstr[0] "还有%d个挂起的新卡片。"
 
-#: ../lib/anki/deck.py:1181
+#: ../lib/anki/deck.py:1190
 #, python-format
 msgid "There is %d leech."
 msgid_plural "There are %d leeches."
 msgstr[0] "有 %d 个难点."
 
-#: ../lib/anki/deck.py:1167
+#: ../lib/anki/deck.py:1176
 #, python-format
 msgid "There is %d suspended card."
 msgid_plural "There are %d suspended cards."
 msgstr[0] "有%d个不复习的卡片"
 
-#: ../lib/anki/deck.py:1108
+#: ../lib/anki/deck.py:1117
 #, python-format
 msgid "There will be <b>%d new</b> card."
 msgid_plural "There will be <b>%d new</b> cards."
 msgstr[0] "你的学习任务是 <b>%d 张</b> 新卡片。"
 
-#: ../lib/anki/deck.py:1111
+#: ../lib/anki/deck.py:1120
 #, python-format
 msgid "There will be <b>%s review</b>."
 msgid_plural "There will be <b>%s reviews</b>."
@@ -706,41 +715,41 @@ msgstr[0] "你的复习任务是 <b>%s 张</b> 已学习卡片。<br>"
 
 #: ../lib/anki/stats.py:291
 msgid "Total Time"
-msgstr "总用时"
+msgstr "总计用时"
 
 #: ../lib/anki/stats.py:332
 msgid "Total number of cards:"
-msgstr "总卡片数"
+msgstr "卡片总数:"
 
 #: ../lib/anki/stats.py:333
 msgid "Total number of facts:"
 msgstr "条目总数:"
 
-#: ../lib/anki/deck.py:1400
+#: ../lib/anki/deck.py:1409
 msgid "Unknown"
 msgstr "未知的"
 
 #: ../lib/anki/stats.py:340
 msgid "Unseen cards:"
-msgstr "未学卡片"
+msgstr "未学卡片:"
 
-#: ../lib/anki/deck.py:3342
+#: ../lib/anki/deck.py:3370
 msgid "Updating ordinals..."
 msgstr "正在更新序数..."
 
-#: ../lib/anki/deck.py:3339
+#: ../lib/anki/deck.py:3367
 msgid "Updating priorities..."
 msgstr "正在更新属性..."
 
 #: ../lib/anki/importing/__init__.py:79
 msgid "Updating..."
-msgstr ""
+msgstr "正在更新..."
 
-#: ../lib/anki/deck.py:3927
+#: ../lib/anki/deck.py:3960
 msgid "Upgrading Deck..."
 msgstr "更新记忆库..."
 
-#: ../lib/anki/deck.py:4304
+#: ../lib/anki/deck.py:4337
 #, python-format
 msgid ""
 "When syncing, Anki now uses the same deck name on the server as the deck "
@@ -753,14 +762,20 @@ msgid ""
 "If you want to keep the version on your computer, please enable syncing "
 "again via Settings>Deck Properties>Synchronsiation. (ERR-0101)"
 msgstr ""
+"在同步时, Anki使用服务器上的记忆库名称和你电脑上的记忆库名称需相同。由于你设置的名称为 '%(dname)s'，同步到服务器上的名称为 "
+"'%(sname)s', 同步不能进行。\n"
+"\n"
+"如果你想与在线的记忆库保持一致, 点击 文件>下载>个人记忆库。\n"
+"\n"
+"如果你想上传本机保存的记忆库, 点击 设置>记忆库属性>同步. (ERR-0101)"
 
 #: ../lib/anki/stats.py:338
 msgid "Young cards: <!--card count-->"
-msgstr "次新卡片: <!--card count-->"
+msgstr "有待熟悉(21天>复习间隔>0天): <!--card count-->"
 
 #: ../lib/anki/stats.py:352
 msgid "Young cards: <!--correct answers-->"
-msgstr "次新卡片: <!--correct answers-->"
+msgstr "有待熟悉(21天>复习间隔>0天): <!--correct answers-->"
 
 #: ../lib/anki/sync.py:240 ../lib/anki/sync.py:244
 msgid "all"
@@ -791,7 +806,7 @@ msgid "rep"
 msgid_plural "reps"
 msgstr[0] "次复习"
 
-#: ../lib/anki/deck.py:1146
+#: ../lib/anki/deck.py:1155
 msgid "unknown"
 msgstr "未知类型"
 
@@ -859,6 +874,9 @@ msgstr "未知类型"
 #~ msgid "DingsBums?! Deck (*.xml)"
 #~ msgstr "DingsBums?! 记忆库 (*.xml)"
 
+#~ msgid "Deleted: "
+#~ msgstr "已删除： "
+
 #~ msgid "Rebuilding counts..."
 #~ msgstr "重建计数..."
 
@@ -879,6 +897,16 @@ msgstr "未知类型"
 #~ msgid "Delete stale references..."
 #~ msgstr "删除陈旧的参考文件..."
 
+#, python-format
+#~ msgid "Deleted %d card with no card template"
+#~ msgid_plural "Deleted %d cards with no card template"
+#~ msgstr[0] "删除了%d 张没有模板的卡片"
+
+#, python-format
+#~ msgid "Deleted %d card with missing fact"
+#~ msgid_plural "Deleted %d cards with missing fact"
+#~ msgstr[0] "删除了%d 张没有条目的卡片"
+
 #~ msgid "Checksum files..."
 #~ msgstr "校验文件..."
 
@@ -896,3 +924,8 @@ msgstr "未知类型"
 
 #~ msgid "Suspended cards:"
 #~ msgstr "不复习的卡片:"
+
+#, python-format
+#~ msgid "Deleted %d card with wrong card template"
+#~ msgid_plural "Deleted %d cards with wrong card template"
+#~ msgstr[0] "删除 %d 张对应模板有错误的卡片"

@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: anki\n"
 "Report-Msgid-Bugs-To: FULL NAME <EMAIL@ADDRESS>\n"
-"POT-Creation-Date: 2010-12-13 04:29+0900\n"
+"POT-Creation-Date: 2010-12-17 01:50+0900\n"
 "PO-Revision-Date: 2010-05-23 04:39+0000\n"
 "Last-Translator: Yaron <sh.yaron@gmail.com>\n"
 "Language-Team: Hebrew <he@li.org>\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Launchpad-Export-Date: 2010-12-13 05:07+0000\n"
+"X-Launchpad-Export-Date: 2010-12-17 05:59+0000\n"
 "X-Generator: Launchpad (build Unknown)\n"
 
 #: ../lib/anki/sound.py:259
@@ -41,7 +41,7 @@ msgstr ""
 msgid "%s ago"
 msgstr "לפני %s"
 
-#: ../lib/anki/deck.py:1731
+#: ../lib/anki/deck.py:1740
 #, python-format
 msgid "%s copy"
 msgstr "עותק של %s"
@@ -178,7 +178,7 @@ msgstr "<b>%(a)d</b> (<b>%(b)s</b>/יום)"
 msgid "<b>%(a)s</b>/day, <b>%(b)s</b>/mon"
 msgstr "<b>%(a)s</b>/יום, <b>%(b)s</b>/חודש"
 
-#: ../lib/anki/deck.py:1186
+#: ../lib/anki/deck.py:1195
 #, python-format
 msgid ""
 "<div style=\"white-space: normal;\">\n"
@@ -193,7 +193,7 @@ msgstr ""
 "%(spaceSusp)s\n"
 "</div>"
 
-#: ../lib/anki/deck.py:1103
+#: ../lib/anki/deck.py:1112
 #, python-format
 msgid ""
 "<style>b { color: #00f; }</style>\n"
@@ -236,7 +236,7 @@ msgstr "נוספו"
 msgid "Anki Deck (*.anki)"
 msgstr "חפיסת אנקי (*.anki)"
 
-#: ../lib/anki/deck.py:803
+#: ../lib/anki/deck.py:805
 msgid "Answer Card"
 msgstr "קלף תשובה"
 
@@ -269,7 +269,7 @@ msgstr "מרווח ממוצע: "
 msgid "Basic"
 msgstr "בסיסי"
 
-#: ../lib/anki/deck.py:3211
+#: ../lib/anki/deck.py:3220
 #, python-format
 msgid ""
 "Because '%s' has been moved or copied, automatic synchronisation has been "
@@ -294,6 +294,13 @@ msgstr "תבנית קלף"
 msgid "Cards in tab-separated text file (*.txt)"
 msgstr "קלפים בקובץ טקסט מופרד בטאבים (*.txt)"
 
+#: ../lib/anki/deck.py:3403
+msgid ""
+"Cards with corrupt or missing facts have been placed into new facts. Your "
+"scheduling info and card content has been preserved, but the original layout "
+"of the facts has been lost."
+msgstr ""
+
 #: ../lib/anki/models.py:28
 msgid "Center"
 msgstr "יישר למרכז"
@@ -302,11 +309,11 @@ msgstr "יישר למרכז"
 msgid "Changed"
 msgstr "שונה"
 
-#: ../lib/anki/deck.py:1794
+#: ../lib/anki/deck.py:1803
 msgid "Changing cards..."
 msgstr "משנה קלפים..."
 
-#: ../lib/anki/deck.py:1754
+#: ../lib/anki/deck.py:1763
 msgid "Changing fields..."
 msgstr "משנה שדות..."
 
@@ -314,11 +321,11 @@ msgstr "משנה שדות..."
 msgid "Check Media DB"
 msgstr "בדיקת מאגר מידע מדיה"
 
-#: ../lib/anki/deck.py:3234
+#: ../lib/anki/deck.py:3270
 msgid "Checking integrity..."
 msgstr "בודק שלמות..."
 
-#: ../lib/anki/deck.py:3244
+#: ../lib/anki/deck.py:3280
 msgid "Checking schema..."
 msgstr "בודק מתאר..."
 
@@ -334,11 +341,11 @@ msgstr "לא ניתן לאבחן מבנה או קובץ."
 msgid "CueCard Deck (*.wcu)"
 msgstr "חפיסת CueCard (*.wcu)"
 
-#: ../lib/anki/deck.py:4477
+#: ../lib/anki/deck.py:4523
 msgid "Custom failed cards handling"
 msgstr "טיפול ידני בחפיסות כושלות"
 
-#: ../lib/anki/deck.py:3237
+#: ../lib/anki/deck.py:3273
 msgid ""
 "Database file is damaged.\n"
 "Please restore from automatic backup (see FAQ)."
@@ -355,7 +362,7 @@ msgstr "סטטיסטיקות חפיסה"
 msgid "Deck created: <b>%s</b> ago<br>"
 msgstr "החפיסה נוצרה לפני: <b>%s</b> <br>"
 
-#: ../lib/anki/deck.py:4427
+#: ../lib/anki/deck.py:4473
 msgid "Deck is corrupt."
 msgstr "חפיסה לא תקינה."
 
@@ -363,66 +370,41 @@ msgstr "חפיסה לא תקינה."
 msgid "Deck life"
 msgstr "חיי החפיסה"
 
-#: ../lib/anki/deck.py:3661
+#: ../lib/anki/deck.py:3694
 msgid "Deck missing core table"
 msgstr "חסרה בחפיסה הטבלה המרכזית"
 
-#: ../lib/anki/deck.py:3247
+#: ../lib/anki/deck.py:3283
 msgid "Deck was missing a model"
 msgstr "בחפיסה היתה חסרה תבנית"
 
-#: ../lib/anki/deck.py:3282
-#, python-format
-msgid "Deleted %d card with missing fact"
-msgid_plural "Deleted %d cards with missing fact"
-msgstr[0] "נמחק %d קלף עם עובדה חסרה"
-msgstr[1] "נמחקו %d קלפים עם עובדה חסרה"
-
-#: ../lib/anki/deck.py:3294
-#, python-format
-msgid "Deleted %d card with no card template"
-msgid_plural "Deleted %d cards with no card template"
-msgstr[0] "נמחק %d קלף ללא תבנית קלף"
-msgstr[1] "נמחקו %d קלפים ללא תבנית קלף"
-
-#: ../lib/anki/deck.py:3307
-#, python-format
-msgid "Deleted %d card with wrong card template"
-msgid_plural "Deleted %d cards with wrong card template"
-msgstr[0] ""
-msgstr[1] ""
-
-#: ../lib/anki/deck.py:3322
+#: ../lib/anki/deck.py:3352
 #, python-format
 msgid "Deleted %d dangling field"
 msgid_plural "Deleted %d dangling fields"
 msgstr[0] "נמחק %d שדה שלא היה בשימוש"
 msgstr[1] "נמחקו %d שדות שלא היו בשימוש"
 
-#: ../lib/anki/deck.py:3271
+#: ../lib/anki/deck.py:3307
 #, python-format
 msgid "Deleted %d fact with missing fields"
 msgid_plural "Deleted %d facts with missing fields"
 msgstr[0] "נמחקה %d עובדה עם שדות חסרים"
 msgstr[1] "נמחקו %d עובדות עם שדות חסרים"
 
-#: ../lib/anki/deck.py:3313
+#: ../lib/anki/deck.py:3343
 #, python-format
 msgid "Deleted %d fact with no cards"
 msgid_plural "Deleted %d facts with no cards"
 msgstr[0] "נמחקה %d עובדה ללא קלפים"
 msgstr[1] "נמחקו %d עובדות ללא קלפים"
 
-#: ../lib/anki/deck.py:3261
+#: ../lib/anki/deck.py:3297
 #, python-format
 msgid "Deleted %d field with missing field model"
 msgid_plural "Deleted %d fields with missing field model"
 msgstr[0] "נמחק %d שדה מחוסר דגם שדה"
 msgstr[1] "נמחקו %d שדות מחוסרי דגם שדה"
-
-#: ../lib/anki/deck.py:3326
-msgid "Deleted: "
-msgstr "נמחק: "
 
 #: ../lib/anki/importing/__init__.py:372
 msgid "DingsBums?! Deck (*.dbxml)"
@@ -450,12 +432,12 @@ msgstr "מייצא..."
 msgid "Facts in tab-separated text file (*.txt)"
 msgstr "עובדות בקובץ טקסט מופרד טאבים (*.txt)"
 
-#: ../lib/anki/media.py:220
+#: ../lib/anki/media.py:221
 #, python-format
 msgid "File %d..."
 msgstr ""
 
-#: ../lib/anki/deck.py:3715
+#: ../lib/anki/deck.py:3748
 msgid "File is in use by another process"
 msgstr "הקובץ בשימוש ע\"י תכנה אחרת"
 
@@ -560,7 +542,7 @@ msgstr "חפיסת Mnemosyne (*.mem)"
 msgid "Model Tags"
 msgstr "תגיות דגם"
 
-#: ../lib/anki/deck.py:1118
+#: ../lib/anki/deck.py:1127
 msgid "No cards are due."
 msgstr "אין קלפי יעד נוספים."
 
@@ -572,19 +554,19 @@ msgstr "נא להוסיף קודם קלפים."
 msgid "Please save in UTF-8 format. Click help for info."
 msgstr ""
 
-#: ../lib/anki/deck.py:3512
+#: ../lib/anki/deck.py:3545
 msgid "Processing..."
 msgstr "מעבד..."
 
-#: ../lib/anki/deck.py:3347
+#: ../lib/anki/deck.py:3375
 msgid "Rebuilding QA cache..."
 msgstr "בונה מחדש מטמון QA..."
 
-#: ../lib/anki/deck.py:3336
+#: ../lib/anki/deck.py:3364
 msgid "Rebuilding tag cache..."
 msgstr "בונה מחדש מטמון תגיות..."
 
-#: ../lib/anki/deck.py:3365
+#: ../lib/anki/deck.py:3393
 msgid "Rebuilding types..."
 msgstr "בונה מחדש סוגים..."
 
@@ -592,19 +574,44 @@ msgstr "בונה מחדש סוגים..."
 msgid "Recent Work"
 msgstr "עבודה שנעסתה לאחרונה"
 
-#: ../lib/anki/deck.py:4464
+#: ../lib/anki/deck.py:3316
+#, python-format
+msgid "Recovered %d card with missing fact"
+msgid_plural "Recovered %d cards with missing fact"
+msgstr[0] ""
+msgstr[1] ""
+
+#: ../lib/anki/deck.py:3326
+#, python-format
+msgid "Recovered %d card with no card template"
+msgid_plural "Recovered %d cards with no card template"
+msgstr[0] ""
+msgstr[1] ""
+
+#: ../lib/anki/deck.py:3337
+#, python-format
+msgid "Recovered %d card with wrong card template"
+msgid_plural "Recovered %d cards with wrong card template"
+msgstr[0] ""
+msgstr[1] ""
+
+#: ../lib/anki/stdmodels.py:46
+msgid "Recovery"
+msgstr ""
+
+#: ../lib/anki/deck.py:4510
 msgid "Review cards from largest interval"
 msgstr "סקירת קלפים בעלי המרווחים הגדולים ביותר"
 
-#: ../lib/anki/deck.py:4465
+#: ../lib/anki/deck.py:4511
 msgid "Review cards from smallest interval"
 msgstr "סקירת קלפים בעלי המרווחים הקטנים ביותר"
 
-#: ../lib/anki/deck.py:4466
+#: ../lib/anki/deck.py:4512
 msgid "Review cards in order due"
 msgstr "סקירת קלפים בסדר המיועד"
 
-#: ../lib/anki/deck.py:4467
+#: ../lib/anki/deck.py:4513
 msgid "Review cards in random order"
 msgstr "סקירת קלפים בסדר אקראי"
 
@@ -616,47 +623,47 @@ msgstr "סקירות"
 msgid "Right"
 msgstr "ימין"
 
-#: ../lib/anki/deck.py:4473
+#: ../lib/anki/deck.py:4519
 msgid "Show failed cards at end"
 msgstr "הצג קלפים שכשלו בסוף"
 
-#: ../lib/anki/deck.py:4474
+#: ../lib/anki/deck.py:4520
 msgid "Show failed cards in 10 minutes"
 msgstr "הצג קלפים שכשלו תוך 10 דקות"
 
-#: ../lib/anki/deck.py:4476
+#: ../lib/anki/deck.py:4522
 msgid "Show failed cards in 3 days"
 msgstr "הצג קלפים שכשלו תוך 3 ימים"
 
-#: ../lib/anki/deck.py:4475
+#: ../lib/anki/deck.py:4521
 msgid "Show failed cards in 8 hours"
 msgstr "הצג קלפים שכשלו תוך 8 שעות"
 
-#: ../lib/anki/deck.py:4472
+#: ../lib/anki/deck.py:4518
 msgid "Show failed cards soon"
 msgstr "הצג קלפים שכשלו בקרוב"
 
-#: ../lib/anki/deck.py:4458
+#: ../lib/anki/deck.py:4504
 msgid "Show new cards after all other cards"
 msgstr "הצג קלפים חדשים אחרי כל השאר"
 
-#: ../lib/anki/deck.py:4459
+#: ../lib/anki/deck.py:4505
 msgid "Show new cards before reviews"
 msgstr "הצג קלפים חדשים לפני סקירות חוזרות"
 
-#: ../lib/anki/deck.py:4451
+#: ../lib/anki/deck.py:4497
 msgid "Show new cards in order added"
 msgstr "הצג קלפים חדשים בסדר הוספתם"
 
-#: ../lib/anki/deck.py:4450
+#: ../lib/anki/deck.py:4496
 msgid "Show new cards in random order"
 msgstr "הצג קלפים חדשים בסדר אקראי"
 
-#: ../lib/anki/deck.py:4452
+#: ../lib/anki/deck.py:4498
 msgid "Show new cards in reverse order added"
 msgstr "הצג קלפים חדשים בסדר הפוך להוספתם"
 
-#: ../lib/anki/deck.py:4457
+#: ../lib/anki/deck.py:4503
 msgid "Spread new cards out through reviews"
 msgstr "פזר קלפים חדשים בין כל הסקירות"
 
@@ -680,7 +687,7 @@ msgstr ""
 "שיטת הייבוא כרגע תומך בייבוא של תבנית פעילה אחת בלבד. נא לנטרל כל התבניות "
 "פרט לאחת."
 
-#: ../lib/anki/deck.py:3253
+#: ../lib/anki/deck.py:3289
 msgid "The current model didn't exist"
 msgstr "הדגם הנוכחי לא נמצא"
 
@@ -688,40 +695,40 @@ msgstr "הדגם הנוכחי לא נמצא"
 msgid "The file was not in UTF8 format."
 msgstr "הקובץ לא היה בתצורת UTF8."
 
-#: ../lib/anki/deck.py:1115
+#: ../lib/anki/deck.py:1124
 #, python-format
 msgid "The next review is in <b>%s</b>."
 msgstr "הסקירה הבאה בתוך <b>%s</b>."
 
-#: ../lib/anki/deck.py:1160
+#: ../lib/anki/deck.py:1169
 #, python-format
 msgid "There is %d delayed new card."
 msgid_plural "There are %d delayed new cards."
 msgstr[0] "קיים %d קלף חדש מושהה."
 msgstr[1] "קיימים %d קלפים חדשים מושהים."
 
-#: ../lib/anki/deck.py:1181
+#: ../lib/anki/deck.py:1190
 #, python-format
 msgid "There is %d leech."
 msgid_plural "There are %d leeches."
 msgstr[0] "קיימת %d עלוקה."
 msgstr[1] "קיימות %d עלוקות."
 
-#: ../lib/anki/deck.py:1167
+#: ../lib/anki/deck.py:1176
 #, python-format
 msgid "There is %d suspended card."
 msgid_plural "There are %d suspended cards."
 msgstr[0] "קיים %d קלף מושהה."
 msgstr[1] "קיימים %d קלפים מושהים."
 
-#: ../lib/anki/deck.py:1108
+#: ../lib/anki/deck.py:1117
 #, python-format
 msgid "There will be <b>%d new</b> card."
 msgid_plural "There will be <b>%d new</b> cards."
 msgstr[0] "יהיה <b>%d קלף</b> חדש."
 msgstr[1] "יהיו <b>%d קלפים</b> חדשים."
 
-#: ../lib/anki/deck.py:1111
+#: ../lib/anki/deck.py:1120
 #, python-format
 msgid "There will be <b>%s review</b>."
 msgid_plural "There will be <b>%s reviews</b>."
@@ -740,7 +747,7 @@ msgstr "מספר קלפים כולל:"
 msgid "Total number of facts:"
 msgstr "מספר עובדות כולל:"
 
-#: ../lib/anki/deck.py:1400
+#: ../lib/anki/deck.py:1409
 msgid "Unknown"
 msgstr "לא ידוע"
 
@@ -748,11 +755,11 @@ msgstr "לא ידוע"
 msgid "Unseen cards:"
 msgstr "קלפים שלא נצפו"
 
-#: ../lib/anki/deck.py:3342
+#: ../lib/anki/deck.py:3370
 msgid "Updating ordinals..."
 msgstr "מעדכן מספרי סידור..."
 
-#: ../lib/anki/deck.py:3339
+#: ../lib/anki/deck.py:3367
 msgid "Updating priorities..."
 msgstr "עדכון עדיפויות..."
 
@@ -760,11 +767,11 @@ msgstr "עדכון עדיפויות..."
 msgid "Updating..."
 msgstr ""
 
-#: ../lib/anki/deck.py:3927
+#: ../lib/anki/deck.py:3960
 msgid "Upgrading Deck..."
 msgstr "עדכון חפיסה..."
 
-#: ../lib/anki/deck.py:4304
+#: ../lib/anki/deck.py:4337
 #, python-format
 msgid ""
 "When syncing, Anki now uses the same deck name on the server as the deck "
@@ -817,7 +824,7 @@ msgid_plural "reps"
 msgstr[0] "מאגר"
 msgstr[1] "מאגרים"
 
-#: ../lib/anki/deck.py:1146
+#: ../lib/anki/deck.py:1155
 msgid "unknown"
 msgstr "לא ידוע"
 
@@ -850,6 +857,18 @@ msgstr "לא ידוע"
 #~ msgstr "מחק קבצים שאינם בשימוש..."
 
 #, python-format
+#~ msgid "Deleted %d card with no card template"
+#~ msgid_plural "Deleted %d cards with no card template"
+#~ msgstr[0] "נמחק %d קלף ללא תבנית קלף"
+#~ msgstr[1] "נמחקו %d קלפים ללא תבנית קלף"
+
+#, python-format
+#~ msgid "Deleted %d card with missing fact"
+#~ msgid_plural "Deleted %d cards with missing fact"
+#~ msgstr[0] "נמחק %d קלף עם עובדה חסרה"
+#~ msgstr[1] "נמחקו %d קלפים עם עובדה חסרה"
+
+#, python-format
 #~ msgid ""
 #~ "Error executing 'latex' or 'dvipng'.\n"
 #~ "A log file is available here:\n"
@@ -862,6 +881,9 @@ msgstr "לא ידוע"
 #, python-format
 #~ msgid "Downloading %(a)d of %(b)d..."
 #~ msgstr "מוריד %(a)d מתוך %(b)d..."
+
+#~ msgid "Deleted: "
+#~ msgstr "נמחק: "
 
 #~ msgid "Inactive cards:"
 #~ msgstr "קלפים לא פעילים:"

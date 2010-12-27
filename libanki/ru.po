@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: 0.9.9.8.4\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2010-12-13 04:29+0900\n"
+"POT-Creation-Date: 2010-12-17 01:50+0900\n"
 "PO-Revision-Date: 2010-09-03 07:25+0000\n"
 "Last-Translator: Damien Elmes <Unknown>\n"
 "Language-Team: JKL\n"
@@ -12,7 +12,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
 "n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
-"X-Launchpad-Export-Date: 2010-12-13 05:07+0000\n"
+"X-Launchpad-Export-Date: 2010-12-17 05:59+0000\n"
 "X-Generator: Launchpad (build Unknown)\n"
 "Language: ru\n"
 
@@ -39,7 +39,7 @@ msgstr ""
 msgid "%s ago"
 msgstr "%s назад"
 
-#: ../lib/anki/deck.py:1731
+#: ../lib/anki/deck.py:1740
 #, python-format
 msgid "%s copy"
 msgstr "%s копировать"
@@ -188,7 +188,7 @@ msgstr "<b>%(a)d</b> (<b>%(b)s</b>/day)"
 msgid "<b>%(a)s</b>/day, <b>%(b)s</b>/mon"
 msgstr "<b>%(a)s</b>/day, <b>%(b)s</b>/mon"
 
-#: ../lib/anki/deck.py:1186
+#: ../lib/anki/deck.py:1195
 #, python-format
 msgid ""
 "<div style=\"white-space: normal;\">\n"
@@ -203,7 +203,7 @@ msgstr ""
 "%(spaceSusp)s\n"
 "</div>"
 
-#: ../lib/anki/deck.py:1103
+#: ../lib/anki/deck.py:1112
 #, python-format
 msgid ""
 "<style>b { color: #00f; }</style>\n"
@@ -246,7 +246,7 @@ msgstr "Добавлена"
 msgid "Anki Deck (*.anki)"
 msgstr "Колода формата 'Anki' (*.anki)"
 
-#: ../lib/anki/deck.py:803
+#: ../lib/anki/deck.py:805
 msgid "Answer Card"
 msgstr "Отвеченных карт"
 
@@ -279,7 +279,7 @@ msgstr "Средний интервал: "
 msgid "Basic"
 msgstr "Основная"
 
-#: ../lib/anki/deck.py:3211
+#: ../lib/anki/deck.py:3220
 #, python-format
 msgid ""
 "Because '%s' has been moved or copied, automatic synchronisation has been "
@@ -305,6 +305,13 @@ msgid "Cards in tab-separated text file (*.txt)"
 msgstr ""
 "Текстовый файл с карточками разделёнными символом табуляции TAB (*.txt)"
 
+#: ../lib/anki/deck.py:3403
+msgid ""
+"Cards with corrupt or missing facts have been placed into new facts. Your "
+"scheduling info and card content has been preserved, but the original layout "
+"of the facts has been lost."
+msgstr ""
+
 #: ../lib/anki/models.py:28
 msgid "Center"
 msgstr "В центре"
@@ -313,11 +320,11 @@ msgstr "В центре"
 msgid "Changed"
 msgstr "Изменена"
 
-#: ../lib/anki/deck.py:1794
+#: ../lib/anki/deck.py:1803
 msgid "Changing cards..."
 msgstr "Изменение карточек..."
 
-#: ../lib/anki/deck.py:1754
+#: ../lib/anki/deck.py:1763
 msgid "Changing fields..."
 msgstr "Изменение полей..."
 
@@ -325,11 +332,11 @@ msgstr "Изменение полей..."
 msgid "Check Media DB"
 msgstr "Проверка аудиовизуальной БД"
 
-#: ../lib/anki/deck.py:3234
+#: ../lib/anki/deck.py:3270
 msgid "Checking integrity..."
 msgstr "Контроль целостности..."
 
-#: ../lib/anki/deck.py:3244
+#: ../lib/anki/deck.py:3280
 msgid "Checking schema..."
 msgstr "Проверка логической структуры базы данных..."
 
@@ -345,11 +352,11 @@ msgstr "Невозможно определить формат данного ф
 msgid "CueCard Deck (*.wcu)"
 msgstr "Колода формата 'CueCard' (*.wcu)"
 
-#: ../lib/anki/deck.py:4477
+#: ../lib/anki/deck.py:4523
 msgid "Custom failed cards handling"
 msgstr "Пользовательская обработка неудавшихся карт"
 
-#: ../lib/anki/deck.py:3237
+#: ../lib/anki/deck.py:3273
 msgid ""
 "Database file is damaged.\n"
 "Please restore from automatic backup (see FAQ)."
@@ -367,7 +374,7 @@ msgstr "Статистика колоды"
 msgid "Deck created: <b>%s</b> ago<br>"
 msgstr "Колода создана: <b>%s</b> назад<br>"
 
-#: ../lib/anki/deck.py:4427
+#: ../lib/anki/deck.py:4473
 msgid "Deck is corrupt."
 msgstr "Колода повреждена."
 
@@ -375,38 +382,15 @@ msgstr "Колода повреждена."
 msgid "Deck life"
 msgstr "Время жизни колоды"
 
-#: ../lib/anki/deck.py:3661
+#: ../lib/anki/deck.py:3694
 msgid "Deck missing core table"
 msgstr "В колоде отсутствует главная таблица"
 
-#: ../lib/anki/deck.py:3247
+#: ../lib/anki/deck.py:3283
 msgid "Deck was missing a model"
 msgstr "В колоде отсутствовала модель"
 
-#: ../lib/anki/deck.py:3282
-#, python-format
-msgid "Deleted %d card with missing fact"
-msgid_plural "Deleted %d cards with missing fact"
-msgstr[0] "Удалена %d карточка с отсутсвующими данными"
-msgstr[1] "Удалено %d карточки с отсутсвующими данными"
-msgstr[2] "Удалено %d карточек с отсутсвующими данными"
-
-#: ../lib/anki/deck.py:3294
-#, python-format
-msgid "Deleted %d card with no card template"
-msgid_plural "Deleted %d cards with no card template"
-msgstr[0] "Удалена %d карточка не имеющей шаблона"
-msgstr[1] "Удалено %d карточки не имеющих шаблона"
-msgstr[2] "Удалено %d карточек не имеющих шаблона"
-
-#: ../lib/anki/deck.py:3307
-#, python-format
-msgid "Deleted %d card with wrong card template"
-msgid_plural "Deleted %d cards with wrong card template"
-msgstr[0] ""
-msgstr[1] ""
-
-#: ../lib/anki/deck.py:3322
+#: ../lib/anki/deck.py:3352
 #, python-format
 msgid "Deleted %d dangling field"
 msgid_plural "Deleted %d dangling fields"
@@ -414,7 +398,7 @@ msgstr[0] "Удалено %d ненужное поле"
 msgstr[1] "Удалено %d ненужных поля"
 msgstr[2] "Удалено %d ненужных полей"
 
-#: ../lib/anki/deck.py:3271
+#: ../lib/anki/deck.py:3307
 #, python-format
 msgid "Deleted %d fact with missing fields"
 msgid_plural "Deleted %d facts with missing fields"
@@ -422,7 +406,7 @@ msgstr[0] "Удалена %d группа с отсутствующими зап
 msgstr[1] "Удалено %d группы с отсутствующими записями"
 msgstr[2] "Удалено %d групп с отсутствующими записями"
 
-#: ../lib/anki/deck.py:3313
+#: ../lib/anki/deck.py:3343
 #, python-format
 msgid "Deleted %d fact with no cards"
 msgid_plural "Deleted %d facts with no cards"
@@ -430,17 +414,13 @@ msgstr[0] "Удалена %d группа не имеющей карточек"
 msgstr[1] "Удалено %d группы не имеющих карточек"
 msgstr[2] "Удалено %d групп не имеющих карточек"
 
-#: ../lib/anki/deck.py:3261
+#: ../lib/anki/deck.py:3297
 #, python-format
 msgid "Deleted %d field with missing field model"
 msgid_plural "Deleted %d fields with missing field model"
 msgstr[0] "Удалена %d запись с отсутсвующей моделью"
 msgstr[1] "Удалено %d записи с отсутсвующими моделями"
 msgstr[2] "Удалено %d записей с отсутсвующими моделями"
-
-#: ../lib/anki/deck.py:3326
-msgid "Deleted: "
-msgstr "Удалено: "
 
 #: ../lib/anki/importing/__init__.py:372
 msgid "DingsBums?! Deck (*.dbxml)"
@@ -469,12 +449,12 @@ msgid "Facts in tab-separated text file (*.txt)"
 msgstr ""
 "Текстовый файл содержащий группы разделёнными символом табуляции TAB (*.txt)"
 
-#: ../lib/anki/media.py:220
+#: ../lib/anki/media.py:221
 #, python-format
 msgid "File %d..."
 msgstr ""
 
-#: ../lib/anki/deck.py:3715
+#: ../lib/anki/deck.py:3748
 msgid "File is in use by another process"
 msgstr "Файл занят или используется другим процессом"
 
@@ -579,7 +559,7 @@ msgstr "Колода формата 'Mnemosyne' (*.mem)"
 msgid "Model Tags"
 msgstr "Метки модели"
 
-#: ../lib/anki/deck.py:1118
+#: ../lib/anki/deck.py:1127
 msgid "No cards are due."
 msgstr "Больше нет ожидающих карт."
 
@@ -594,19 +574,19 @@ msgstr ""
 msgid "Please save in UTF-8 format. Click help for info."
 msgstr ""
 
-#: ../lib/anki/deck.py:3512
+#: ../lib/anki/deck.py:3545
 msgid "Processing..."
 msgstr "Обработка данных..."
 
-#: ../lib/anki/deck.py:3347
+#: ../lib/anki/deck.py:3375
 msgid "Rebuilding QA cache..."
 msgstr "Перестройка QA кэша..."
 
-#: ../lib/anki/deck.py:3336
+#: ../lib/anki/deck.py:3364
 msgid "Rebuilding tag cache..."
 msgstr "Пересборка кэша заметок..."
 
-#: ../lib/anki/deck.py:3365
+#: ../lib/anki/deck.py:3393
 msgid "Rebuilding types..."
 msgstr "Восстановление шрифтов..."
 
@@ -614,19 +594,44 @@ msgstr "Восстановление шрифтов..."
 msgid "Recent Work"
 msgstr "Последняя работа"
 
-#: ../lib/anki/deck.py:4464
+#: ../lib/anki/deck.py:3316
+#, python-format
+msgid "Recovered %d card with missing fact"
+msgid_plural "Recovered %d cards with missing fact"
+msgstr[0] ""
+msgstr[1] ""
+
+#: ../lib/anki/deck.py:3326
+#, python-format
+msgid "Recovered %d card with no card template"
+msgid_plural "Recovered %d cards with no card template"
+msgstr[0] ""
+msgstr[1] ""
+
+#: ../lib/anki/deck.py:3337
+#, python-format
+msgid "Recovered %d card with wrong card template"
+msgid_plural "Recovered %d cards with wrong card template"
+msgstr[0] ""
+msgstr[1] ""
+
+#: ../lib/anki/stdmodels.py:46
+msgid "Recovery"
+msgstr ""
+
+#: ../lib/anki/deck.py:4510
 msgid "Review cards from largest interval"
 msgstr "Повторение карточек из наибольшего интервала"
 
-#: ../lib/anki/deck.py:4465
+#: ../lib/anki/deck.py:4511
 msgid "Review cards from smallest interval"
 msgstr "Повторение карточек из наименьшего интервала"
 
-#: ../lib/anki/deck.py:4466
+#: ../lib/anki/deck.py:4512
 msgid "Review cards in order due"
 msgstr "Повторение карточек в порядке их ожидания"
 
-#: ../lib/anki/deck.py:4467
+#: ../lib/anki/deck.py:4513
 msgid "Review cards in random order"
 msgstr "Повторение карточек в случайном порядке"
 
@@ -638,47 +643,47 @@ msgstr "Просматривать"
 msgid "Right"
 msgstr "Справа"
 
-#: ../lib/anki/deck.py:4473
+#: ../lib/anki/deck.py:4519
 msgid "Show failed cards at end"
 msgstr "Показать неудавшиеся карточки в конце"
 
-#: ../lib/anki/deck.py:4474
+#: ../lib/anki/deck.py:4520
 msgid "Show failed cards in 10 minutes"
 msgstr "Показать неудавшиеся карточки через 10 минут"
 
-#: ../lib/anki/deck.py:4476
+#: ../lib/anki/deck.py:4522
 msgid "Show failed cards in 3 days"
 msgstr "Показать неудавшиеся карточки через 3 дня"
 
-#: ../lib/anki/deck.py:4475
+#: ../lib/anki/deck.py:4521
 msgid "Show failed cards in 8 hours"
 msgstr "Показать неудавшиеся карточки через 8 часов"
 
-#: ../lib/anki/deck.py:4472
+#: ../lib/anki/deck.py:4518
 msgid "Show failed cards soon"
 msgstr "Показать неудачные карточки в ближайшее время"
 
-#: ../lib/anki/deck.py:4458
+#: ../lib/anki/deck.py:4504
 msgid "Show new cards after all other cards"
 msgstr "Показывать новые карточки после всех других"
 
-#: ../lib/anki/deck.py:4459
+#: ../lib/anki/deck.py:4505
 msgid "Show new cards before reviews"
 msgstr "Показывать новые карточки перед просмотром"
 
-#: ../lib/anki/deck.py:4451
+#: ../lib/anki/deck.py:4497
 msgid "Show new cards in order added"
 msgstr "Показывать новые карточки в порядке их добавления"
 
-#: ../lib/anki/deck.py:4450
+#: ../lib/anki/deck.py:4496
 msgid "Show new cards in random order"
 msgstr "Показывать новые карточки в случайном порядке"
 
-#: ../lib/anki/deck.py:4452
+#: ../lib/anki/deck.py:4498
 msgid "Show new cards in reverse order added"
 msgstr "Показывать новые карточки в обратном порядке как они были добавлены"
 
-#: ../lib/anki/deck.py:4457
+#: ../lib/anki/deck.py:4503
 msgid "Spread new cards out through reviews"
 msgstr "Разбрасывание новых карт на основе просмотров"
 
@@ -702,7 +707,7 @@ msgstr ""
 "Текущий мастер импорта поддерживает шаблон только с одной активной "
 "карточкой. Пожалуйста, отключите все шаблоны с более чем одной карточкой"
 
-#: ../lib/anki/deck.py:3253
+#: ../lib/anki/deck.py:3289
 msgid "The current model didn't exist"
 msgstr "Текущая модель больше не существует"
 
@@ -710,12 +715,12 @@ msgstr "Текущая модель больше не существует"
 msgid "The file was not in UTF8 format."
 msgstr "Формат этого файла не UTF8"
 
-#: ../lib/anki/deck.py:1115
+#: ../lib/anki/deck.py:1124
 #, python-format
 msgid "The next review is in <b>%s</b>."
 msgstr "Следующее повторение через <b>%s</b>."
 
-#: ../lib/anki/deck.py:1160
+#: ../lib/anki/deck.py:1169
 #, python-format
 msgid "There is %d delayed new card."
 msgid_plural "There are %d delayed new cards."
@@ -723,7 +728,7 @@ msgstr[0] "Существует %d отложенная новая карта."
 msgstr[1] "Есть %d отложенных новых карточки."
 msgstr[2] "Остаётся %d отложенных новых карточек."
 
-#: ../lib/anki/deck.py:1181
+#: ../lib/anki/deck.py:1190
 #, python-format
 msgid "There is %d leech."
 msgid_plural "There are %d leeches."
@@ -731,7 +736,7 @@ msgstr[0] "Существует %d личер."
 msgstr[1] "Есть %d личера."
 msgstr[2] "Остаётся %d личеров."
 
-#: ../lib/anki/deck.py:1167
+#: ../lib/anki/deck.py:1176
 #, python-format
 msgid "There is %d suspended card."
 msgid_plural "There are %d suspended cards."
@@ -739,7 +744,7 @@ msgstr[0] "Существует %d отложенная карта."
 msgstr[1] "Есть %d отложенных карточки."
 msgstr[2] "Остаётся %d отложенных карточек."
 
-#: ../lib/anki/deck.py:1108
+#: ../lib/anki/deck.py:1117
 #, python-format
 msgid "There will be <b>%d new</b> card."
 msgid_plural "There will be <b>%d new</b> cards."
@@ -747,7 +752,7 @@ msgstr[0] "Там будет <b>%d новая</b> карточка."
 msgstr[1] "Там будет <b>%d новых</b> карточки."
 msgstr[2] "Там будет <b>%d новых</b> карточек."
 
-#: ../lib/anki/deck.py:1111
+#: ../lib/anki/deck.py:1120
 #, python-format
 msgid "There will be <b>%s review</b>."
 msgid_plural "There will be <b>%s reviews</b>."
@@ -767,7 +772,7 @@ msgstr "Общее количество карточек:"
 msgid "Total number of facts:"
 msgstr "Общее число групп:"
 
-#: ../lib/anki/deck.py:1400
+#: ../lib/anki/deck.py:1409
 msgid "Unknown"
 msgstr "Неизвестно"
 
@@ -775,11 +780,11 @@ msgstr "Неизвестно"
 msgid "Unseen cards:"
 msgstr "Непросмотренных карточек:"
 
-#: ../lib/anki/deck.py:3342
+#: ../lib/anki/deck.py:3370
 msgid "Updating ordinals..."
 msgstr "Обновление порядковых номеров"
 
-#: ../lib/anki/deck.py:3339
+#: ../lib/anki/deck.py:3367
 msgid "Updating priorities..."
 msgstr "Обновление очерёдности..."
 
@@ -787,11 +792,11 @@ msgstr "Обновление очерёдности..."
 msgid "Updating..."
 msgstr ""
 
-#: ../lib/anki/deck.py:3927
+#: ../lib/anki/deck.py:3960
 msgid "Upgrading Deck..."
 msgstr "Обновление Колоды..."
 
-#: ../lib/anki/deck.py:4304
+#: ../lib/anki/deck.py:4337
 #, python-format
 msgid ""
 "When syncing, Anki now uses the same deck name on the server as the deck "
@@ -845,7 +850,7 @@ msgid_plural "reps"
 msgstr[0] ""
 msgstr[1] ""
 
-#: ../lib/anki/deck.py:1146
+#: ../lib/anki/deck.py:1155
 msgid "unknown"
 msgstr "неизвестно"
 
@@ -863,6 +868,23 @@ msgstr "неизвестно"
 
 #~ msgid "Delete unused files..."
 #~ msgstr "Удаление ненужных файлов..."
+
+#, python-format
+#~ msgid "Deleted %d card with missing fact"
+#~ msgid_plural "Deleted %d cards with missing fact"
+#~ msgstr[0] "Удалена %d карточка с отсутсвующими данными"
+#~ msgstr[1] "Удалено %d карточки с отсутсвующими данными"
+#~ msgstr[2] "Удалено %d карточек с отсутсвующими данными"
+
+#, python-format
+#~ msgid "Deleted %d card with no card template"
+#~ msgid_plural "Deleted %d cards with no card template"
+#~ msgstr[0] "Удалена %d карточка не имеющей шаблона"
+#~ msgstr[1] "Удалено %d карточки не имеющих шаблона"
+#~ msgstr[2] "Удалено %d карточек не имеющих шаблона"
+
+#~ msgid "Deleted: "
+#~ msgstr "Удалено: "
 
 #, python-format
 #~ msgid "Downloading %(a)d of %(b)d..."
