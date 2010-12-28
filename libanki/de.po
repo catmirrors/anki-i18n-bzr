@@ -7,18 +7,18 @@ msgid ""
 msgstr ""
 "Project-Id-Version: libanki_de_DE\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2010-12-17 01:50+0900\n"
-"PO-Revision-Date: 2010-12-01 07:06+0000\n"
-"Last-Translator: Damien Elmes <Unknown>\n"
+"POT-Creation-Date: 2010-12-28 01:25+0900\n"
+"PO-Revision-Date: 2010-12-27 20:44+0000\n"
+"Last-Translator: Immanuel Asmus <Unknown>\n"
 "Language-Team: Deutsch <de@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Launchpad-Export-Date: 2010-12-17 05:59+0000\n"
+"X-Launchpad-Export-Date: 2010-12-28 04:52+0000\n"
 "X-Generator: Launchpad (build Unknown)\n"
 
-#: ../lib/anki/sound.py:259
+#: ../lib/anki/sound.py:278
 msgid ""
 "\n"
 "Error processing audio.\n"
@@ -41,7 +41,7 @@ msgstr ""
 msgid "%s ago"
 msgstr "vor %s"
 
-#: ../lib/anki/deck.py:1740
+#: ../lib/anki/deck.py:1717
 #, python-format
 msgid "%s copy"
 msgstr "%s kopieren"
@@ -178,7 +178,7 @@ msgstr "<b>%(a)d</b> (<b>%(b)s</b>/Tag)"
 msgid "<b>%(a)s</b>/day, <b>%(b)s</b>/mon"
 msgstr "<b>%(a)s</b>/Tag, <b>%(b)s</b>/Monat"
 
-#: ../lib/anki/deck.py:1195
+#: ../lib/anki/deck.py:1182
 #, python-format
 msgid ""
 "<div style=\"white-space: normal;\">\n"
@@ -193,7 +193,7 @@ msgstr ""
 "%(spaceSusp)s\n"
 "</div>"
 
-#: ../lib/anki/deck.py:1112
+#: ../lib/anki/deck.py:1114
 #, python-format
 msgid ""
 "<style>b { color: #00f; }</style>\n"
@@ -206,7 +206,7 @@ msgstr ""
 "%(wait)s<br>\n"
 "%(new)s"
 
-#: ../lib/anki/sync.py:249
+#: ../lib/anki/sync.py:250
 #, python-format
 msgid ""
 "<table>\n"
@@ -236,7 +236,7 @@ msgstr "Hinzugefügt"
 msgid "Anki Deck (*.anki)"
 msgstr "Anki-Stapel"
 
-#: ../lib/anki/deck.py:805
+#: ../lib/anki/deck.py:820
 msgid "Answer Card"
 msgstr "Antwortkarte"
 
@@ -269,7 +269,7 @@ msgstr "Durchschnittliches Intervall: "
 msgid "Basic"
 msgstr "Einfach"
 
-#: ../lib/anki/deck.py:3220
+#: ../lib/anki/deck.py:3197
 #, python-format
 msgid ""
 "Because '%s' has been moved or copied, automatic synchronisation has been "
@@ -277,6 +277,10 @@ msgid ""
 "\n"
 "You can disable this check in Settings>Preferences>Network."
 msgstr ""
+"'%s' wurde verschoben oder kopiert, deshalb ist die automatische "
+"Synchronisation deaktiviert (ERR-0100).<br>\n"
+"<br>\n"
+"Sie können diese Überprüfung ausschalten über Eistellungen>Optionen>Netzwerk."
 
 #: ../lib/anki/stats.py:464
 msgid "Card Ease"
@@ -294,12 +298,15 @@ msgstr "Kartenvorlage"
 msgid "Cards in tab-separated text file (*.txt)"
 msgstr "Karten in Tabulator-getrennter Textdatei (*.txt)"
 
-#: ../lib/anki/deck.py:3403
+#: ../lib/anki/deck.py:3383
 msgid ""
 "Cards with corrupt or missing facts have been placed into new facts. Your "
 "scheduling info and card content has been preserved, but the original layout "
 "of the facts has been lost."
 msgstr ""
+"Karten, deren Fakten beschädigt sind oder Fehlen, wurden als neue Fakten "
+"eingefügt. Der Karteninhalt und die Information über die Fälligkeit sind "
+"erhalten, aber das ursprüngliche Layout der Fakten ging verloren."
 
 #: ../lib/anki/models.py:28
 msgid "Center"
@@ -309,23 +316,23 @@ msgstr "Zentriert"
 msgid "Changed"
 msgstr "Geändert"
 
-#: ../lib/anki/deck.py:1803
+#: ../lib/anki/deck.py:1780
 msgid "Changing cards..."
 msgstr "Ändere Karten..."
 
-#: ../lib/anki/deck.py:1763
+#: ../lib/anki/deck.py:1740
 msgid "Changing fields..."
 msgstr "Ändere Felder..."
 
-#: ../lib/anki/media.py:136
+#: ../lib/anki/media.py:140
 msgid "Check Media DB"
 msgstr "Medien-Datenbank prüfen"
 
-#: ../lib/anki/deck.py:3270
+#: ../lib/anki/deck.py:3250
 msgid "Checking integrity..."
 msgstr "Prüfe Integrität..."
 
-#: ../lib/anki/deck.py:3280
+#: ../lib/anki/deck.py:3260
 msgid "Checking schema..."
 msgstr "Prüfe Schema..."
 
@@ -341,11 +348,11 @@ msgstr "Konnte das Format der Datei nicht bestimmen."
 msgid "CueCard Deck (*.wcu)"
 msgstr "CueCard-Stapel (*.wcu)"
 
-#: ../lib/anki/deck.py:4523
+#: ../lib/anki/deck.py:4505
 msgid "Custom failed cards handling"
 msgstr "Angepasste Behandlung fehlgeschlagener Karten"
 
-#: ../lib/anki/deck.py:3273
+#: ../lib/anki/deck.py:3253
 msgid ""
 "Database file is damaged.\n"
 "Please restore from automatic backup (see FAQ)."
@@ -362,7 +369,7 @@ msgstr "Stapelstatistik"
 msgid "Deck created: <b>%s</b> ago<br>"
 msgstr "Stapel erstellt: vor <b>%s</b><br>"
 
-#: ../lib/anki/deck.py:4473
+#: ../lib/anki/deck.py:4455
 msgid "Deck is corrupt."
 msgstr "Das Deck ist beschädigt."
 
@@ -370,36 +377,36 @@ msgstr "Das Deck ist beschädigt."
 msgid "Deck life"
 msgstr "Alter des Stapels"
 
-#: ../lib/anki/deck.py:3694
+#: ../lib/anki/deck.py:3674
 msgid "Deck missing core table"
 msgstr "Dem Stapel fehlt eine wichtige Datenbanktabelle"
 
-#: ../lib/anki/deck.py:3283
+#: ../lib/anki/deck.py:3263
 msgid "Deck was missing a model"
 msgstr "Dem Stapel fehlte ein Modell"
 
-#: ../lib/anki/deck.py:3352
+#: ../lib/anki/deck.py:3332
 #, python-format
 msgid "Deleted %d dangling field"
 msgid_plural "Deleted %d dangling fields"
 msgstr[0] "%d ungenutztes Feld gelöscht"
 msgstr[1] "%d ungenutzte Felder gelöscht"
 
-#: ../lib/anki/deck.py:3307
+#: ../lib/anki/deck.py:3287
 #, python-format
 msgid "Deleted %d fact with missing fields"
 msgid_plural "Deleted %d facts with missing fields"
 msgstr[0] "%d Fakt mit fehlenden Feldern gelöscht"
 msgstr[1] "%d Fakten mit fehlenden Feldern gelöscht"
 
-#: ../lib/anki/deck.py:3343
+#: ../lib/anki/deck.py:3323
 #, python-format
 msgid "Deleted %d fact with no cards"
 msgid_plural "Deleted %d facts with no cards"
 msgstr[0] "%d Fakt ohne Karten gelöscht"
 msgstr[1] "%d Fakten ohne Karten gelöscht"
 
-#: ../lib/anki/deck.py:3297
+#: ../lib/anki/deck.py:3277
 #, python-format
 msgid "Deleted %d field with missing field model"
 msgid_plural "Deleted %d fields with missing field model"
@@ -408,6 +415,11 @@ msgstr[1] "%d Felder mit fehlenden Stapelmodell gelöscht"
 
 #: ../lib/anki/importing/__init__.py:372
 msgid "DingsBums?! Deck (*.dbxml)"
+msgstr ""
+
+#: ../lib/anki/media.py:254
+#, python-format
+msgid "Download %d..."
 msgstr ""
 
 #: ../lib/anki/stats.py:275
@@ -432,12 +444,12 @@ msgstr "Exportiere..."
 msgid "Facts in tab-separated text file (*.txt)"
 msgstr "Fakten in Tabulator-getrennter Textdatei (*.txt)"
 
-#: ../lib/anki/media.py:221
+#: ../lib/anki/media.py:225
 #, python-format
 msgid "File %d..."
-msgstr ""
+msgstr "Datei %d..."
 
-#: ../lib/anki/deck.py:3748
+#: ../lib/anki/deck.py:3728
 msgid "File is in use by another process"
 msgstr "Die Datei wird von einem anderen Prozess benutzt"
 
@@ -542,7 +554,7 @@ msgstr "Mnemosyne-Stapel (*.mem)"
 msgid "Model Tags"
 msgstr "Modell-Tags"
 
-#: ../lib/anki/deck.py:1127
+#: ../lib/anki/deck.py:1129
 msgid "No cards are due."
 msgstr "Keine Karten sind fällig."
 
@@ -555,19 +567,19 @@ msgid "Please save in UTF-8 format. Click help for info."
 msgstr ""
 "Bitte speichere im UTF-8-Format. Klicke für weitere Informationen auf Hilfe."
 
-#: ../lib/anki/deck.py:3545
+#: ../lib/anki/deck.py:3525
 msgid "Processing..."
 msgstr "Verarbeite..."
 
-#: ../lib/anki/deck.py:3375
+#: ../lib/anki/deck.py:3355
 msgid "Rebuilding QA cache..."
 msgstr "Cache neu anlegen..."
 
-#: ../lib/anki/deck.py:3364
+#: ../lib/anki/deck.py:3344
 msgid "Rebuilding tag cache..."
 msgstr "Cache für Tags neu anlegen..."
 
-#: ../lib/anki/deck.py:3393
+#: ../lib/anki/deck.py:3373
 msgid "Rebuilding types..."
 msgstr "Typen neu anlegen..."
 
@@ -575,21 +587,21 @@ msgstr "Typen neu anlegen..."
 msgid "Recent Work"
 msgstr "Kürzliche Arbeiten"
 
-#: ../lib/anki/deck.py:3316
+#: ../lib/anki/deck.py:3296
 #, python-format
 msgid "Recovered %d card with missing fact"
 msgid_plural "Recovered %d cards with missing fact"
 msgstr[0] ""
 msgstr[1] ""
 
-#: ../lib/anki/deck.py:3326
+#: ../lib/anki/deck.py:3306
 #, python-format
 msgid "Recovered %d card with no card template"
 msgid_plural "Recovered %d cards with no card template"
 msgstr[0] ""
 msgstr[1] ""
 
-#: ../lib/anki/deck.py:3337
+#: ../lib/anki/deck.py:3317
 #, python-format
 msgid "Recovered %d card with wrong card template"
 msgid_plural "Recovered %d cards with wrong card template"
@@ -598,21 +610,21 @@ msgstr[1] ""
 
 #: ../lib/anki/stdmodels.py:46
 msgid "Recovery"
-msgstr ""
+msgstr "Wiederherstellung"
 
-#: ../lib/anki/deck.py:4510
+#: ../lib/anki/deck.py:4492
 msgid "Review cards from largest interval"
 msgstr "Älteste Karten zuerst wiederholen"
 
-#: ../lib/anki/deck.py:4511
+#: ../lib/anki/deck.py:4493
 msgid "Review cards from smallest interval"
 msgstr "Jüngste Karten zuerst wiederholen"
 
-#: ../lib/anki/deck.py:4512
+#: ../lib/anki/deck.py:4494
 msgid "Review cards in order due"
 msgstr "Karten nach Fälligkeit geordnet wiederholen"
 
-#: ../lib/anki/deck.py:4513
+#: ../lib/anki/deck.py:4495
 msgid "Review cards in random order"
 msgstr "Karten in zufälliger Reihenfolge wiederholen"
 
@@ -624,48 +636,52 @@ msgstr "Wiederholungen"
 msgid "Right"
 msgstr "Rechts"
 
-#: ../lib/anki/deck.py:4519
+#: ../lib/anki/deck.py:4501
 msgid "Show failed cards at end"
 msgstr "Zeige fehlgeschlagene Karten am Ende"
 
-#: ../lib/anki/deck.py:4520
+#: ../lib/anki/deck.py:4502
 msgid "Show failed cards in 10 minutes"
 msgstr "Zeige fehlgeschlagene Karten nach 10 Minuten"
 
-#: ../lib/anki/deck.py:4522
+#: ../lib/anki/deck.py:4504
 msgid "Show failed cards in 3 days"
 msgstr "Zeige fehlgeschlagene Karten nach 3 Tagen"
 
-#: ../lib/anki/deck.py:4521
+#: ../lib/anki/deck.py:4503
 msgid "Show failed cards in 8 hours"
 msgstr "Zeige fehlgeschlagene Karten nach 8 Stunden"
 
-#: ../lib/anki/deck.py:4518
+#: ../lib/anki/deck.py:4500
 msgid "Show failed cards soon"
 msgstr "Zeige fehlgeschlagene Karten bald an"
 
-#: ../lib/anki/deck.py:4504
+#: ../lib/anki/deck.py:4486
 msgid "Show new cards after all other cards"
 msgstr "Zeige neue Karten nach allen anderen Karten"
 
-#: ../lib/anki/deck.py:4505
+#: ../lib/anki/deck.py:4487
 msgid "Show new cards before reviews"
 msgstr "Zeige neue Karten vor den Wiederholungen"
 
-#: ../lib/anki/deck.py:4497
+#: ../lib/anki/deck.py:4479
 msgid "Show new cards in order added"
 msgstr "Zeige neue Karten in der Reihenfolge, in der sie hinzugefügt wurden"
 
-#: ../lib/anki/deck.py:4496
+#: ../lib/anki/deck.py:4478
 msgid "Show new cards in random order"
 msgstr "Zeige neue Karten in zufälliger Reihenfolge"
 
-#: ../lib/anki/deck.py:4498
+#: ../lib/anki/deck.py:4480
 msgid "Show new cards in reverse order added"
 msgstr ""
 "Zeige neue Karten in umgekehrter Reihenfolge, in der sie hinzugefügt wurden"
 
-#: ../lib/anki/deck.py:4503
+#: ../lib/anki/deck.py:1179
+msgid "Some cards are inactive or suspended."
+msgstr "Einige Karten sind inaktiv oder ausgesetzt."
+
+#: ../lib/anki/deck.py:4485
 msgid "Spread new cards out through reviews"
 msgstr "Verteile neue Karten über die Wiederholungen"
 
@@ -689,7 +705,7 @@ msgstr ""
 "Der momentane Import unterstützt nur eine aktive Kartenvorlage. Bitte "
 "deaktiviere alle Kartenvorlagen bis auf eine."
 
-#: ../lib/anki/deck.py:3289
+#: ../lib/anki/deck.py:3269
 msgid "The current model didn't exist"
 msgstr "Das aktuelle Modell war nicht vorhanden"
 
@@ -697,40 +713,26 @@ msgstr "Das aktuelle Modell war nicht vorhanden"
 msgid "The file was not in UTF8 format."
 msgstr "Die Datei ist nicht im UTF8-Format."
 
-#: ../lib/anki/deck.py:1124
+#: ../lib/anki/deck.py:1126
 #, python-format
 msgid "The next review is in <b>%s</b>."
 msgstr "Die nächste Wiederholung ist in <b>%s</b>."
 
-#: ../lib/anki/deck.py:1169
+#: ../lib/anki/deck.py:1172
 #, python-format
-msgid "There is %d delayed new card."
-msgid_plural "There are %d delayed new cards."
-msgstr[0] "Es gibt <b>%d</b> aufgeschobene neue Karte."
-msgstr[1] "Es gibt <b>%d</b> aufgeschobene neue Karten."
+msgid "There is <b>%d delayed</b> card."
+msgid_plural "There are <b>%d delayed</b> cards."
+msgstr[0] "<b>%d Karte</b> wurde zurückgestellt."
+msgstr[1] "<b>%d Karten</b> wurden zurückgestellt."
 
-#: ../lib/anki/deck.py:1190
-#, python-format
-msgid "There is %d leech."
-msgid_plural "There are %d leeches."
-msgstr[0] "Es gibt <b>%d</b> Lernbremse."
-msgstr[1] "Es gibt <b>%d</b> Lernbremsen."
-
-#: ../lib/anki/deck.py:1176
-#, python-format
-msgid "There is %d suspended card."
-msgid_plural "There are %d suspended cards."
-msgstr[0] "Es gibt <b>%d</b> ausgesetzte Karte."
-msgstr[1] "Es gibt <b>%d</b> ausgesetzte Karten."
-
-#: ../lib/anki/deck.py:1117
+#: ../lib/anki/deck.py:1119
 #, python-format
 msgid "There will be <b>%d new</b> card."
 msgid_plural "There will be <b>%d new</b> cards."
 msgstr[0] "<b>%d neue</b> Karte wird vorhanden sein."
 msgstr[1] "<b>%d neue</b> Karten werden vorhanden sein."
 
-#: ../lib/anki/deck.py:1120
+#: ../lib/anki/deck.py:1122
 #, python-format
 msgid "There will be <b>%s review</b>."
 msgid_plural "There will be <b>%s reviews</b>."
@@ -749,7 +751,7 @@ msgstr "Gesamtanzahl Karten:"
 msgid "Total number of facts:"
 msgstr "Gesamtanzahl Fakten:"
 
-#: ../lib/anki/deck.py:1409
+#: ../lib/anki/deck.py:1386
 msgid "Unknown"
 msgstr "Unbekannt"
 
@@ -757,23 +759,31 @@ msgstr "Unbekannt"
 msgid "Unseen cards:"
 msgstr "Nicht gesehene Karten:"
 
-#: ../lib/anki/deck.py:3370
+#: ../lib/anki/media.py:260
+msgid "Updating cards..."
+msgstr ""
+
+#: ../lib/anki/deck.py:3350
 msgid "Updating ordinals..."
 msgstr "Aktualisiere die Ordnungszahlen..."
 
-#: ../lib/anki/deck.py:3367
+#: ../lib/anki/deck.py:3347
 msgid "Updating priorities..."
 msgstr "Aktualisiere Prioritäten..."
+
+#: ../lib/anki/media.py:259
+msgid "Updating references..."
+msgstr ""
 
 #: ../lib/anki/importing/__init__.py:79
 msgid "Updating..."
 msgstr "Aktualisiere..."
 
-#: ../lib/anki/deck.py:3960
+#: ../lib/anki/deck.py:3940
 msgid "Upgrading Deck..."
 msgstr "Aktualisiere Stapel..."
 
-#: ../lib/anki/deck.py:4337
+#: ../lib/anki/deck.py:4317
 #, python-format
 msgid ""
 "When syncing, Anki now uses the same deck name on the server as the deck "
@@ -784,19 +794,26 @@ msgid ""
 "File>Download>Personal Deck to download the online version.\n"
 "\n"
 "If you want to keep the version on your computer, please enable syncing "
-"again via Settings>Deck Properties>Synchronsiation. (ERR-0101)"
+"again via Settings>Deck Properties>Synchronsiation.\n"
+"\n"
+"If you have syncing disabled in the preferences, you can ignore this "
+"message. (ERR-0101)"
 msgstr ""
-"Beim Synchronisieren benutzt Anki nun den gleichen Stapelnamen auf dem "
-"Server wie auf dem Computer. Weil für '%(dname)s' die Synchronisierung mit "
-"dem Namen '%(sname)s' gewählt wurde, wurde die Synchronisierung "
-"vorübergehend deaktiviert.\n"
+"Für die Synchronisation verwendet Anki jetzt denselben Decknamen auf dem "
+"Server wie auf Ihrem Computer. Weil Sie eingestellt haben, dass '%(dname)s' "
+"auf Ihrem PC mit '%(sname)s' auf dem Server synchronisiert werden soll, "
+"wurde die Synchronisation vorläufig ausgesetzt.\n"
 "\n"
-"Wenn du die Änderungen der Online-Version behalten möchtest, wähle "
-"Datei>Download>Persönlicher Stapel, um die Online-Version herunterzuladen.\n"
+"Wenn Sie die Änderungen, die Sie online durchgeführt haben, behalten "
+"möchten, laden Sie sich bitte die Onlineversion über "
+"Datei>Herunterladen>Eigener Stapel herunter.\n"
 "\n"
-"Wenn du die Version auf dem Computer behalten möchtest, aktiviere die "
-"Synchronisierung erneut unter "
-"Einstellungen>Stapeleinstellungen>Synchronisierung. (ERR-0101)"
+"Möchten Sie stattdessen die Version auf Ihrem Computer behalten, aktivieren "
+"Sie die Synchronisation über "
+"Einstellungen>Stapeleinstellungen>Synchronisation erneut.\n"
+"\n"
+"Wenn Sie in Ihren Einstellungen die Synchronisation deaktiviert haben, "
+"können Sie diese Nachricht ignorieren. (ERR-0101)"
 
 #: ../lib/anki/stats.py:338
 msgid "Young cards: <!--card count-->"
@@ -806,7 +823,7 @@ msgstr "Junge Karten:"
 msgid "Young cards: <!--correct answers-->"
 msgstr "Junge Karten:"
 
-#: ../lib/anki/sync.py:240 ../lib/anki/sync.py:244
+#: ../lib/anki/sync.py:241 ../lib/anki/sync.py:245
 msgid "all"
 msgstr "Alle"
 
@@ -837,7 +854,7 @@ msgid_plural "reps"
 msgstr[0] "Wdh."
 msgstr[1] "Wdh."
 
-#: ../lib/anki/deck.py:1155
+#: ../lib/anki/deck.py:1157
 msgid "unknown"
 msgstr "unbekannt"
 
@@ -947,6 +964,12 @@ msgstr "unbekannt"
 #~ msgstr[0] "Es gibt <b>%d</b> inaktive Karte."
 #~ msgstr[1] "Es gibt <b>%d</b> inaktive Karten."
 
+#, python-format
+#~ msgid "There is %d suspended card."
+#~ msgid_plural "There are %d suspended cards."
+#~ msgstr[0] "Es gibt <b>%d</b> ausgesetzte Karte."
+#~ msgstr[1] "Es gibt <b>%d</b> ausgesetzte Karten."
+
 #~ msgid "Update tags..."
 #~ msgstr "Aktualisiere Tags..."
 
@@ -1024,6 +1047,12 @@ msgstr "unbekannt"
 #~ msgid "Suspended cards:"
 #~ msgstr "Ausgesetzte Karten:"
 
+#, python-format
+#~ msgid "There is %d leech."
+#~ msgid_plural "There are %d leeches."
+#~ msgstr[0] "Es gibt <b>%d</b> Lernbremse."
+#~ msgstr[1] "Es gibt <b>%d</b> Lernbremsen."
+
 #~ msgid "File is not encoded in UTF-8"
 #~ msgstr "Die Datei ist nicht UTF-8 kodiert"
 
@@ -1045,6 +1074,12 @@ msgstr "unbekannt"
 #~ msgstr[0] "%d Karte mit fehlendem Fakt gelöscht"
 #~ msgstr[1] "%d Karten mit fehlendem Fakt gelöscht"
 
+#, python-format
+#~ msgid "There is %d delayed new card."
+#~ msgid_plural "There are %d delayed new cards."
+#~ msgstr[0] "Es gibt <b>%d</b> aufgeschobene neue Karte."
+#~ msgstr[1] "Es gibt <b>%d</b> aufgeschobene neue Karten."
+
 #~ msgid "Average Reviews"
 #~ msgstr "Durchschnittliche Wiederholungen"
 
@@ -1061,6 +1096,30 @@ msgstr "unbekannt"
 #~ msgstr ""
 #~ "Eine Logdatei befindet sich hier:\n"
 #~ "%s"
+
+#, python-format
+#~ msgid ""
+#~ "When syncing, Anki now uses the same deck name on the server as the deck "
+#~ "name on your computer. Because you had '%(dname)s' set to sync to "
+#~ "'%(sname)s' on the server, syncing has been temporarily disabled.\n"
+#~ "\n"
+#~ "If you want to keep your changes to the online version, please use "
+#~ "File>Download>Personal Deck to download the online version.\n"
+#~ "\n"
+#~ "If you want to keep the version on your computer, please enable syncing "
+#~ "again via Settings>Deck Properties>Synchronsiation. (ERR-0101)"
+#~ msgstr ""
+#~ "Beim Synchronisieren benutzt Anki nun den gleichen Stapelnamen auf dem "
+#~ "Server wie auf dem Computer. Weil für '%(dname)s' die Synchronisierung mit "
+#~ "dem Namen '%(sname)s' gewählt wurde, wurde die Synchronisierung "
+#~ "vorübergehend deaktiviert.\n"
+#~ "\n"
+#~ "Wenn du die Änderungen der Online-Version behalten möchtest, wähle "
+#~ "Datei>Download>Persönlicher Stapel, um die Online-Version herunterzuladen.\n"
+#~ "\n"
+#~ "Wenn du die Version auf dem Computer behalten möchtest, aktiviere die "
+#~ "Synchronisierung erneut unter "
+#~ "Einstellungen>Stapeleinstellungen>Synchronisierung. (ERR-0101)"
 
 #, python-format
 #~ msgid ""
