@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: libanki_pl_PL\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2010-12-28 01:25+0900\n"
-"PO-Revision-Date: 2010-12-13 10:03+0000\n"
+"PO-Revision-Date: 2011-01-01 16:18+0000\n"
 "Last-Translator: Piotr Kubowicz <derbeth@interia.pl>\n"
 "Language-Team: polski <pl@li.org>\n"
 "MIME-Version: 1.0\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=n==1 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 "
 "|| n%100>=20) ? 1 : 2;\n"
-"X-Launchpad-Export-Date: 2010-12-28 04:52+0000\n"
+"X-Launchpad-Export-Date: 2011-01-02 05:06+0000\n"
 "X-Generator: Launchpad (build Unknown)\n"
 
 #: ../lib/anki/sound.py:278
@@ -316,6 +316,9 @@ msgid ""
 "scheduling info and card content has been preserved, but the original layout "
 "of the facts has been lost."
 msgstr ""
+"Karty z zepsutymi lub brakującymi faktami zostały przeniesione do nowych "
+"faktów. Informacja o planowaniu i zawartość karty są zachowane, ale "
+"oryginalny układ faktów został stracony."
 
 #: ../lib/anki/models.py:28
 msgid "Center"
@@ -433,7 +436,7 @@ msgstr "Talia DingsBums?! (*.dbxml)"
 #: ../lib/anki/media.py:254
 #, python-format
 msgid "Download %d..."
-msgstr ""
+msgstr "Ściąganie %d..."
 
 #: ../lib/anki/stats.py:275
 msgid "Due"
@@ -604,26 +607,29 @@ msgstr "Ostatnia praca"
 #, python-format
 msgid "Recovered %d card with missing fact"
 msgid_plural "Recovered %d cards with missing fact"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Odzyskano %d kartę z brakującym faktem"
+msgstr[1] "Odzyskano %d karty z brakującym faktem"
+msgstr[2] "Odzyskano %d kart z brakującym faktem"
 
 #: ../lib/anki/deck.py:3306
 #, python-format
 msgid "Recovered %d card with no card template"
 msgid_plural "Recovered %d cards with no card template"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Odzyskano %d kartę bez szablonu karty"
+msgstr[1] "Odzyskano %d karty bez szablonu karty"
+msgstr[2] "Odzyskano %d kart bez szablonu karty"
 
 #: ../lib/anki/deck.py:3317
 #, python-format
 msgid "Recovered %d card with wrong card template"
 msgid_plural "Recovered %d cards with wrong card template"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Odzyskano %d kartę ze złym szablonem karty"
+msgstr[1] "Odzyskano %d karty ze złym szablonem karty"
+msgstr[2] "Odzyskano %d kart ze złym szablonem karty"
 
 #: ../lib/anki/stdmodels.py:46
 msgid "Recovery"
-msgstr ""
+msgstr "Odzyskiwanie"
 
 #: ../lib/anki/deck.py:4492
 msgid "Review cards from largest interval"
@@ -691,7 +697,7 @@ msgstr "Pokaż nowe karty w odwóconej kolejności dodania"
 
 #: ../lib/anki/deck.py:1179
 msgid "Some cards are inactive or suspended."
-msgstr ""
+msgstr "Niektóre karty są nieaktywne lub zawieszone."
 
 #: ../lib/anki/deck.py:4485
 msgid "Spread new cards out through reviews"
@@ -734,8 +740,9 @@ msgstr "Następna powtórka za <b>%s</b>."
 #, python-format
 msgid "There is <b>%d delayed</b> card."
 msgid_plural "There are <b>%d delayed</b> cards."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Jest <b>%d odroczona</b> karta."
+msgstr[1] "Są <b>%d odroczone</b> karty."
+msgstr[2] "Jest <b>%d odroczonych</b> kart."
 
 #: ../lib/anki/deck.py:1119
 #, python-format
@@ -775,7 +782,7 @@ msgstr "Nieprzejrzane karty:"
 
 #: ../lib/anki/media.py:260
 msgid "Updating cards..."
-msgstr ""
+msgstr "Aktualizowanie kart..."
 
 #: ../lib/anki/deck.py:3350
 msgid "Updating ordinals..."
@@ -787,7 +794,7 @@ msgstr "Aktualizacja priorytetów..."
 
 #: ../lib/anki/media.py:259
 msgid "Updating references..."
-msgstr ""
+msgstr "Aktualizowanie referencji..."
 
 #: ../lib/anki/importing/__init__.py:79
 msgid "Updating..."
@@ -813,6 +820,19 @@ msgid ""
 "If you have syncing disabled in the preferences, you can ignore this "
 "message. (ERR-0101)"
 msgstr ""
+"Obecnie podczas synchronizacji Anki używa tej samej nazwy dla talii na "
+"serwerze i talii na twoim komputerze. U ciebie talia '%(dname)s' jest "
+"ustawiona do synchronizacji z '%(sname)s'  na serwerze, dlatego "
+"synchronizacja została tymczasowo wyłączona.\n"
+"\n"
+"Jeśli chcesz zachować zmiany w wersji z serwera, wybierz Plik->Pobierz-"
+">Własną talię by pobrać wersję online.\n"
+"\n"
+"Jeśli chcesz zachować wersję z twojego komputera, ponownie uaktywnij "
+"synchronizację przez Ustawienia->Właściwości talii->Synchronizacja.\n"
+"\n"
+"Jeśli synchronizacja jest wyłączona w twoich ustawieniach, po prostu "
+"zignoruj ten komunikat. (ERR-0101)"
 
 #: ../lib/anki/stats.py:338
 msgid "Young cards: <!--card count-->"
