@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: anki\n"
 "Report-Msgid-Bugs-To: FULL NAME <EMAIL@ADDRESS>\n"
-"POT-Creation-Date: 2010-12-17 01:50+0900\n"
+"POT-Creation-Date: 2010-12-28 01:25+0900\n"
 "PO-Revision-Date: 2010-12-01 07:11+0000\n"
 "Last-Translator: Ddorda <Ddorda@ubuntu.com>\n"
 "Language-Team: Hebrew <he@li.org>\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Launchpad-Export-Date: 2010-12-17 05:57+0000\n"
+"X-Launchpad-Export-Date: 2010-12-28 04:49+0000\n"
 "X-Generator: Launchpad (build Unknown)\n"
 
 #: ../qt/ankiqt/ui/status.py:245
@@ -50,12 +50,12 @@ msgstr ""
 msgid "  Stop"
 msgstr "  עצור"
 
-#: ../qt/ankiqt/ui/main.py:1281
+#: ../qt/ankiqt/ui/main.py:1299
 #, python-format
 msgid " (Alt+%d)"
 msgstr " (Alt+%d)"
 
-#: ../qt/ankiqt/ui/main.py:1278
+#: ../qt/ankiqt/ui/main.py:1296
 #, python-format
 msgid " (Command+Option+%d)"
 msgstr " (Command+Option+%d)"
@@ -68,19 +68,23 @@ msgstr " <b>בעת עריכה (מבטל תוכן מלמעלה):</b>"
 msgid " <b>When reviewing and editing:</b>"
 msgstr " <b>בעת סקירה ועריכה:</b>"
 
-#: ../qt/ankiqt/ui/main.py:516
+#: ../qt/ankiqt/ui/main.py:517
 msgid " It has been suspended."
 msgstr " מושעה"
 
-#: ../qt/ankiqt/ui/main.py:2598
+#: ../qt/ankiqt/ui/main.py:2615
 msgid " Please ensure it is set correctly and then restart Anki."
 msgstr " נא לוודא נכונות ההגדרות ולהפעיל את אנקי מחדש."
+
+#: ../qt/ankiqt/ui/main.py:2677
+msgid " Please visit Settings>Preferences."
+msgstr ""
 
 #: ../qt/ankiqt/forms/deckproperties.py:456
 msgid "%"
 msgstr ""
 
-#: ../qt/ankiqt/ui/cardlist.py:1133
+#: ../qt/ankiqt/ui/cardlist.py:1137
 #, python-format
 msgid "%(a)d of %(b)d fact updated"
 msgid_plural "%(a)d of %(b)d facts updated"
@@ -92,7 +96,7 @@ msgstr[1] "%(a)d מתוך %(b)d עובדות עודכנו"
 msgid "%(name)s [%(cards)d facts%(status)s]"
 msgstr ""
 
-#: ../qt/ankiqt/ui/deckproperties.py:81
+#: ../qt/ankiqt/ui/deckproperties.py:78
 #, python-format
 msgid "%(name)s [%(facts)d fact]"
 msgid_plural "%(name)s [%(facts)d facts]"
@@ -106,12 +110,12 @@ msgstr[1] "%(name)s [%(facts)d עובדות]"
 msgid "%(partOf)d of %(totalSum)d"
 msgstr "%(partOf)d מתוך %(totalSum)d"
 
-#: ../qt/ankiqt/ui/main.py:2510
+#: ../qt/ankiqt/ui/main.py:2527
 #, python-format
 msgid "%(path)s (%(due)d of %(cards)d due) - %(title)s"
 msgstr "%(path)s (%(due)d מתוך %(cards)d להשלים) - %(title)s"
 
-#: ../qt/ankiqt/ui/getshared.py:105
+#: ../qt/ankiqt/ui/getshared.py:110
 #, python-format
 msgid "%6d day ago"
 msgid_plural "%6d days ago"
@@ -123,7 +127,7 @@ msgstr[1] "לפני %6d ימים"
 msgid "%d exported."
 msgstr "%d יוצא."
 
-#: ../qt/ankiqt/ui/main.py:3089
+#: ../qt/ankiqt/ui/main.py:3121
 #, python-format
 msgid "%d missing."
 msgstr ""
@@ -135,17 +139,27 @@ msgid_plural "%d selected"
 msgstr[0] "%d נבחר"
 msgstr[1] "%d נבחרו"
 
-#: ../qt/ankiqt/ui/main.py:3087
+#: ../qt/ankiqt/ui/main.py:3128
+#, python-format
+msgid "%d successfully downloaded."
+msgstr ""
+
+#: ../qt/ankiqt/ui/main.py:3119
 #, python-format
 msgid "%d successfully retrieved."
 msgstr "%d נשלפו בחצלחה."
 
-#: ../qt/ankiqt/ui/cardlist.py:237 ../qt/ankiqt/ui/main.py:1250
+#: ../qt/ankiqt/ui/clayout.py:227
+#, python-format
+msgid "%s (current)"
+msgstr ""
+
+#: ../qt/ankiqt/ui/cardlist.py:237 ../qt/ankiqt/ui/main.py:1268
 #, python-format
 msgid "%s ago"
 msgstr "לפני %s"
 
-#: ../qt/ankiqt/forms/main.py:1531
+#: ../qt/ankiqt/forms/main.py:1534
 msgid "&About..."
 msgstr "אודות"
 
@@ -153,12 +167,12 @@ msgstr "אודות"
 msgid "&Actions"
 msgstr "&פעולות"
 
-#: ../qt/ankiqt/forms/clayout.py:308 ../qt/ankiqt/forms/deckproperties.py:424
+#: ../qt/ankiqt/forms/clayout.py:307 ../qt/ankiqt/forms/deckproperties.py:424
 #: ../qt/ankiqt/forms/modelproperties.py:108
 msgid "&Add"
 msgstr "&הוסף"
 
-#: ../qt/ankiqt/forms/main.py:1518
+#: ../qt/ankiqt/forms/main.py:1521
 msgid "&Add Items..."
 msgstr "&הוסף פריטים"
 
@@ -166,23 +180,23 @@ msgstr "&הוסף פריטים"
 msgid "&Add Tags..."
 msgstr "&הוסף תוויות"
 
-#: ../qt/ankiqt/forms/main.py:1583
+#: ../qt/ankiqt/forms/main.py:1586
 msgid "&Bury Fact"
 msgstr "&קבור עובדה"
 
-#: ../qt/ankiqt/forms/main.py:1532
+#: ../qt/ankiqt/forms/main.py:1535
 msgid "&Card Statistics"
 msgstr "&סטטיסטיקות הקלף"
 
-#: ../qt/ankiqt/forms/main.py:1462 ../qt/ankiqt/forms/main.py:1468
+#: ../qt/ankiqt/forms/main.py:1465 ../qt/ankiqt/forms/main.py:1471
 msgid "&Change"
 msgstr ""
 
-#: ../qt/ankiqt/forms/main.py:1586
+#: ../qt/ankiqt/forms/main.py:1589
 msgid "&Check Database..."
 msgstr ""
 
-#: ../qt/ankiqt/forms/main.py:1510
+#: ../qt/ankiqt/forms/main.py:1513
 msgid "&Close"
 msgstr "&סגור"
 
@@ -190,24 +204,24 @@ msgstr "&סגור"
 msgid "&Cram..."
 msgstr "&העמס..."
 
-#: ../qt/ankiqt/forms/main.py:1567
+#: ../qt/ankiqt/forms/main.py:1570
 msgid "&Current Fact..."
 msgstr ""
 
-#: ../qt/ankiqt/forms/main.py:1534
+#: ../qt/ankiqt/forms/main.py:1537
 msgid "&Deck Properties..."
 msgstr "&מאפייני החפיסה"
 
-#: ../qt/ankiqt/forms/main.py:1525
+#: ../qt/ankiqt/forms/main.py:1528
 msgid "&Deck Statistics"
 msgstr "&סטטיסטיקות החפיסה"
 
-#: ../qt/ankiqt/forms/clayout.py:313 ../qt/ankiqt/forms/deckproperties.py:426
+#: ../qt/ankiqt/forms/clayout.py:312 ../qt/ankiqt/forms/deckproperties.py:426
 #: ../qt/ankiqt/forms/modelproperties.py:114
 msgid "&Delete"
 msgstr "&מחק"
 
-#: ../qt/ankiqt/forms/main.py:1570
+#: ../qt/ankiqt/forms/main.py:1573
 msgid "&Delete Card"
 msgstr "&מחק קלף"
 
@@ -215,7 +229,7 @@ msgstr "&מחק קלף"
 msgid "&Delete Tags..."
 msgstr "&מחק תויות"
 
-#: ../qt/ankiqt/forms/main.py:1564
+#: ../qt/ankiqt/forms/main.py:1567
 msgid "&Disable All Plugins"
 msgstr "&נטרל את כל התוספות"
 
@@ -223,24 +237,24 @@ msgstr "&נטרל את כל התוספות"
 msgid "&Documentation"
 msgstr "&תיעוד"
 
-#: ../qt/ankiqt/forms/main.py:1574
+#: ../qt/ankiqt/forms/main.py:1577
 msgid "&Donate..."
 msgstr "&תרומה..."
 
-#: ../qt/ankiqt/forms/main.py:1498
+#: ../qt/ankiqt/forms/main.py:1501
 msgid "&Download"
 msgstr "&הורד"
 
-#: ../qt/ankiqt/forms/cardlist.py:321 ../qt/ankiqt/forms/clayout.py:299
-#: ../qt/ankiqt/forms/deckproperties.py:425 ../qt/ankiqt/forms/main.py:1496
+#: ../qt/ankiqt/forms/cardlist.py:321 ../qt/ankiqt/forms/clayout.py:298
+#: ../qt/ankiqt/forms/deckproperties.py:425 ../qt/ankiqt/forms/main.py:1499
 msgid "&Edit"
 msgstr "&עריכה"
 
-#: ../qt/ankiqt/forms/main.py:1563
+#: ../qt/ankiqt/forms/main.py:1566
 msgid "&Enable All Plugins"
 msgstr "&הפעל את כל התוספות"
 
-#: ../qt/ankiqt/forms/main.py:1497
+#: ../qt/ankiqt/forms/main.py:1500
 msgid "&File"
 msgstr "&קובץ"
 
@@ -248,11 +262,11 @@ msgstr "&קובץ"
 msgid "&Find"
 msgstr "&חיפוש"
 
-#: ../qt/ankiqt/forms/main.py:1541
+#: ../qt/ankiqt/forms/main.py:1544
 msgid "&Fonts and Colours..."
 msgstr "&גופנים וצבעים"
 
-#: ../qt/ankiqt/forms/main.py:1552
+#: ../qt/ankiqt/forms/main.py:1555
 msgid "&Forum..."
 msgstr "&קבוצת דיון"
 
@@ -264,11 +278,11 @@ msgstr "&צור קלפים"
 msgid "&Go"
 msgstr "&עבור"
 
-#: ../qt/ankiqt/forms/main.py:1538
+#: ../qt/ankiqt/forms/main.py:1541
 msgid "&Graphs..."
 msgstr "&גרפים..."
 
-#: ../qt/ankiqt/forms/cardlist.py:324 ../qt/ankiqt/forms/main.py:1495
+#: ../qt/ankiqt/forms/cardlist.py:324 ../qt/ankiqt/forms/main.py:1498
 msgid "&Help"
 msgstr "&עזרה"
 
@@ -276,7 +290,7 @@ msgstr "&עזרה"
 msgid "&Import"
 msgstr "&ייבוא"
 
-#: ../qt/ankiqt/forms/main.py:1536
+#: ../qt/ankiqt/forms/main.py:1539
 msgid "&Import..."
 msgstr "&ייבוא..."
 
@@ -288,15 +302,15 @@ msgstr "&הפוך בחירה"
 msgid "&Last Card"
 msgstr "&קלף אחרון"
 
-#: ../qt/ankiqt/forms/main.py:1478
+#: ../qt/ankiqt/forms/main.py:1481
 msgid "&Learn More"
 msgstr "&למד עוד"
 
-#: ../qt/ankiqt/forms/main.py:1543
+#: ../qt/ankiqt/forms/main.py:1546
 msgid "&Mark Fact"
 msgstr "&סמן עובדה"
 
-#: ../qt/ankiqt/forms/main.py:1506
+#: ../qt/ankiqt/forms/main.py:1509
 msgid "&New"
 msgstr "&חדש"
 
@@ -304,19 +318,19 @@ msgstr "&חדש"
 msgid "&Next Card"
 msgstr "&קלף הבא"
 
-#: ../qt/ankiqt/forms/main.py:1562
+#: ../qt/ankiqt/forms/main.py:1565
 msgid "&Open Plugin Folder..."
 msgstr "&פתח תיקיית תוספות..."
 
-#: ../qt/ankiqt/forms/main.py:1508
+#: ../qt/ankiqt/forms/main.py:1511
 msgid "&Open..."
 msgstr "&פתח..."
 
-#: ../qt/ankiqt/forms/main.py:1555
+#: ../qt/ankiqt/forms/main.py:1558
 msgid "&Optimize Database"
 msgstr "&ייעול מאגר המידע"
 
-#: ../qt/ankiqt/forms/main.py:1522
+#: ../qt/ankiqt/forms/main.py:1525
 msgid "&Preferences"
 msgstr "&העדפות"
 
@@ -324,11 +338,11 @@ msgstr "&העדפות"
 msgid "&Previous Card"
 msgstr "&קלף קודם"
 
-#: ../qt/ankiqt/forms/main.py:1575
+#: ../qt/ankiqt/forms/main.py:1578
 msgid "&Record Noise Profile..."
 msgstr "&הקלט דוגמת רעשי רקע..."
 
-#: ../qt/ankiqt/forms/cardlist.py:334 ../qt/ankiqt/forms/main.py:1569
+#: ../qt/ankiqt/forms/cardlist.py:334 ../qt/ankiqt/forms/main.py:1572
 msgid "&Redo"
 msgstr "&בצע שוב"
 
@@ -336,7 +350,7 @@ msgstr "&בצע שוב"
 msgid "&Rename"
 msgstr ""
 
-#: ../qt/ankiqt/forms/main.py:1529
+#: ../qt/ankiqt/forms/main.py:1532
 msgid "&Report Bug..."
 msgstr "&דווח על שגיאה..."
 
@@ -344,11 +358,11 @@ msgstr "&דווח על שגיאה..."
 msgid "&Reschedule..."
 msgstr "&קבע מועד חדש..."
 
-#: ../qt/ankiqt/forms/main.py:1476
+#: ../qt/ankiqt/forms/main.py:1479
 msgid "&Review"
 msgstr ""
 
-#: ../qt/ankiqt/forms/main.py:1512
+#: ../qt/ankiqt/forms/main.py:1515
 msgid "&Save"
 msgstr "&שמור"
 
@@ -356,7 +370,7 @@ msgstr "&שמור"
 msgid "&Search"
 msgstr ""
 
-#: ../qt/ankiqt/forms/main.py:1501
+#: ../qt/ankiqt/forms/main.py:1504
 msgid "&Settings"
 msgstr "&הגדרות"
 
@@ -364,11 +378,11 @@ msgstr "&הגדרות"
 msgid "&Sort"
 msgstr "&מיון"
 
-#: ../qt/ankiqt/forms/main.py:1573
+#: ../qt/ankiqt/forms/main.py:1576
 msgid "&Study Options..."
 msgstr "&אפשרויות למידה..."
 
-#: ../qt/ankiqt/forms/main.py:1545
+#: ../qt/ankiqt/forms/main.py:1548
 msgid "&Suspend Card"
 msgstr "&השעה קלף"
 
@@ -376,11 +390,11 @@ msgstr "&השעה קלף"
 msgid "&Suspend Cards"
 msgstr "&השעה קלפים"
 
-#: ../qt/ankiqt/forms/main.py:1499
+#: ../qt/ankiqt/forms/main.py:1502
 msgid "&Tools"
 msgstr "&כלים"
 
-#: ../qt/ankiqt/forms/cardlist.py:333 ../qt/ankiqt/forms/main.py:1550
+#: ../qt/ankiqt/forms/cardlist.py:333 ../qt/ankiqt/forms/main.py:1553
 msgid "&Undo"
 msgstr "&בטל"
 
@@ -388,7 +402,7 @@ msgstr "&בטל"
 msgid "&Unsuspend Cards"
 msgstr "&החזר קלפים לפעולה"
 
-#: ../qt/ankiqt/forms/clayout.py:310 ../qt/ankiqt/forms/modelproperties.py:111
+#: ../qt/ankiqt/forms/clayout.py:309 ../qt/ankiqt/forms/modelproperties.py:111
 msgid "&Up"
 msgstr ""
 
@@ -413,7 +427,7 @@ msgstr ""
 msgid "; disabled"
 msgstr "; הושעה"
 
-#: ../qt/ankiqt/forms/preferences.py:383
+#: ../qt/ankiqt/forms/preferences.py:388
 msgid "<a href=\"backups\">Open backup folder</a>"
 msgstr "<a href=\"backups\">פתח תקיית גיבוי</a>"
 
@@ -429,14 +443,14 @@ msgstr ""
 msgid "<a href='http://ichi2.net/anki/'>Visit website</a>"
 msgstr "<a href='http://ichi2.net/anki/'>לביקור באתר</a>"
 
-#: ../qt/ankiqt/ui/main.py:1350
+#: ../qt/ankiqt/ui/main.py:1368
 #, python-format
 msgid "<b>%d</b> new card"
 msgid_plural "<b>%d</b> new cards"
 msgstr[0] ""
 msgstr[1] ""
 
-#: ../qt/ankiqt/ui/main.py:2245
+#: ../qt/ankiqt/ui/main.py:2261
 #, python-format
 msgid ""
 "<b>%s</b> has been changed on both\n"
@@ -444,25 +458,25 @@ msgid ""
 "you want to do?"
 msgstr ""
 
-#: ../qt/ankiqt/ui/main.py:510
+#: ../qt/ankiqt/ui/main.py:511
 #, python-format
 msgid ""
 "<b>%s</b>... is a <a href=\"http://ichi2.net/anki/wiki/Leeches\">leech</a>."
 msgstr ""
 "<b>%s</b>... הוא <a href=\"http://ichi2.net/anki/wiki/Leeches\">עלוקה</a>."
 
-#: ../qt/ankiqt/ui/main.py:1347
+#: ../qt/ankiqt/ui/main.py:1365
 #, python-format
 msgid "<b><font color=#0000ff>%d</font></b> review"
 msgid_plural "<b><font color=#0000ff>%d</font></b> reviews"
 msgstr[0] ""
 msgstr[1] ""
 
-#: ../qt/ankiqt/forms/preferences.py:374
+#: ../qt/ankiqt/forms/preferences.py:379
 msgid "<b>Autosaving</b>"
 msgstr ""
 
-#: ../qt/ankiqt/forms/preferences.py:380
+#: ../qt/ankiqt/forms/preferences.py:385
 msgid ""
 "<b>Backups</b><br>Decks are backed up when they are opened or synchronised, "
 "and only if they have been modified since the last backup."
@@ -472,15 +486,15 @@ msgstr ""
 msgid "<b>Cards</b>:"
 msgstr "<b>קלפים</b>:"
 
-#: ../qt/ankiqt/ui/main.py:1234
+#: ../qt/ankiqt/ui/main.py:1252
 msgid "<b>Deck</b>"
 msgstr "<b>חפיסה</b>"
 
-#: ../qt/ankiqt/forms/main.py:1460 ../qt/ankiqt/forms/main.py:1466
+#: ../qt/ankiqt/forms/main.py:1463 ../qt/ankiqt/forms/main.py:1469
 msgid "<b>Display Order:</b>"
 msgstr ""
 
-#: ../qt/ankiqt/ui/main.py:1236
+#: ../qt/ankiqt/ui/main.py:1254
 msgid "<b>Due<br>Today</b>"
 msgstr "<b>לביצוע<br>היום</b>"
 
@@ -504,7 +518,7 @@ msgstr "<b>גופן</b>:"
 msgid "<b>In</b>:"
 msgstr "<b>בתוך</b>:"
 
-#: ../qt/ankiqt/forms/preferences.py:350
+#: ../qt/ankiqt/forms/preferences.py:354
 msgid "<b>Language</b>"
 msgstr ""
 
@@ -516,11 +530,11 @@ msgstr "<b>מגבלת תגיות</b>:"
 msgid "<b>Line Size</b>:"
 msgstr "<b>גודל קו</b>:"
 
-#: ../qt/ankiqt/forms/main.py:1465
+#: ../qt/ankiqt/forms/main.py:1468
 msgid "<b>Max Failed Cards:</b>"
 msgstr ""
 
-#: ../qt/ankiqt/forms/preferences.py:357
+#: ../qt/ankiqt/forms/preferences.py:362
 msgid "<b>Media</b>"
 msgstr ""
 
@@ -532,7 +546,7 @@ msgstr "<b>דגם</b>:"
 msgid "<b>Models</b>"
 msgstr ""
 
-#: ../qt/ankiqt/forms/main.py:1459
+#: ../qt/ankiqt/forms/main.py:1462
 msgid "<b>New Cards/Day:</b>"
 msgstr ""
 
@@ -540,7 +554,7 @@ msgstr ""
 msgid "<b>New Model</b>:"
 msgstr "<b>דגם חדש</b>:"
 
-#: ../qt/ankiqt/ui/main.py:1240
+#: ../qt/ankiqt/ui/main.py:1258
 msgid "<b>New<br>Today</b>"
 msgstr "<b>חדש<br>היום</b>"
 
@@ -552,7 +566,7 @@ msgstr "<b>דגם ישן</b>:"
 msgid "<b>Priorities</b>"
 msgstr ""
 
-#: ../qt/ankiqt/forms/preferences.py:367
+#: ../qt/ankiqt/forms/preferences.py:372
 msgid "<b>Proxy</b>"
 msgstr ""
 
@@ -560,23 +574,23 @@ msgstr ""
 msgid "<b>Replace With</b>:"
 msgstr "<b>החלף עם</b>:"
 
-#: ../qt/ankiqt/forms/preferences.py:351
+#: ../qt/ankiqt/forms/preferences.py:355
 msgid "<b>Reviewing</b>"
 msgstr ""
 
-#: ../qt/ankiqt/forms/main.py:1461 ../qt/ankiqt/forms/main.py:1467
+#: ../qt/ankiqt/forms/main.py:1464 ../qt/ankiqt/forms/main.py:1470
 msgid "<b>Selective Study:</b>"
 msgstr ""
 
-#: ../qt/ankiqt/forms/main.py:1472
+#: ../qt/ankiqt/forms/main.py:1475
 msgid "<b>Session limit (minutes):</b>"
 msgstr "<b>מגבלת שיעור (דקות):</b>"
 
-#: ../qt/ankiqt/forms/main.py:1474
+#: ../qt/ankiqt/forms/main.py:1477
 msgid "<b>Session limit (questions):</b>"
 msgstr ""
 
-#: ../qt/ankiqt/forms/preferences.py:361
+#: ../qt/ankiqt/forms/preferences.py:366
 msgid ""
 "<b>Synchronisation</b><a href=\"http://anki.ichi2.net/\"><br>Create a free "
 "account</a>."
@@ -586,7 +600,7 @@ msgstr ""
 msgid "<b>Synchronization</b>"
 msgstr ""
 
-#: ../qt/ankiqt/ui/getshared.py:127
+#: ../qt/ankiqt/ui/getshared.py:132
 #, python-format
 msgid ""
 "<b>Title</b>: %(title)s<br>\n"
@@ -605,7 +619,7 @@ msgstr ""
 "<b>שונו</b>: %(mod)s ago<br>\n"
 "<br>%(description)s"
 
-#: ../qt/ankiqt/ui/getshared.py:32
+#: ../qt/ankiqt/ui/getshared.py:35
 #, python-format
 msgid ""
 "<b>Unable to connect to the server.<br><br>\n"
@@ -618,7 +632,7 @@ msgstr ""
 "<br>\n"
 "השגיאה שהתרחשה:<pre>%s</pre>"
 
-#: ../qt/ankiqt/ui/main.py:1355
+#: ../qt/ankiqt/ui/main.py:1373
 msgid ""
 "<br>\n"
 "<font size=+1>\n"
@@ -656,15 +670,15 @@ msgstr ""
 msgid "<h1>Cumulative Due</h1>"
 msgstr "<h1>הגבלת הצטברות</h1>"
 
-#: ../qt/ankiqt/ui/main.py:1823
+#: ../qt/ankiqt/ui/main.py:1841
 msgid "<h1>Current card</h1>"
 msgstr "<h1>קלף נוכחי</h1>"
 
-#: ../qt/ankiqt/forms/main.py:1481
+#: ../qt/ankiqt/forms/main.py:1484
 msgid "<h1>Decks</h1>"
 msgstr "<h1>חפיסות</h1>"
 
-#: ../qt/ankiqt/ui/sync.py:286
+#: ../qt/ankiqt/ui/sync.py:287
 msgid "<h1>Download Personal Deck</h1>"
 msgstr ""
 
@@ -690,15 +704,15 @@ msgstr "<h1>הראשון שנענה</h1>"
 msgid "<h1>Intervals</h1>"
 msgstr "<h1>מרווחים</h1>"
 
-#: ../qt/ankiqt/ui/main.py:1826
+#: ../qt/ankiqt/ui/main.py:1844
 msgid "<h1>Last card</h1>"
 msgstr "<h1>קלף אחרון</h1>"
 
-#: ../qt/ankiqt/ui/main.py:2104
+#: ../qt/ankiqt/ui/main.py:2123
 msgid "<h1>Learning More</h1>Click the stopwatch at the top to finish."
 msgstr "<h1>למד עוד</h1>לחצו על שעון-העצר למעלה כדי לסיים."
 
-#: ../qt/ankiqt/ui/main.py:934
+#: ../qt/ankiqt/ui/main.py:952
 msgid ""
 "<h1>Online Account</h1>To use your free <a "
 "href=\"http://anki.ichi2.net/\">online account</a>,<br>please enter your "
@@ -717,7 +731,7 @@ msgstr "<h1>הישנות</h1>"
 msgid "<h1>Review Time</h1>"
 msgstr "<h1>זמן הסקירה</h1>"
 
-#: ../qt/ankiqt/ui/main.py:2110
+#: ../qt/ankiqt/ui/main.py:2129
 msgid "<h1>Reviewing Early</h1>Click the stopwatch at the top to finish."
 msgstr "<h1>סקירה מוקדמת</h1>לחצו על שעון-העצר למעלה כדי לסיים."
 
@@ -725,11 +739,11 @@ msgstr "<h1>סקירה מוקדמת</h1>לחצו על שעון-העצר למעל
 msgid "<h1>Select Target Field</h1>"
 msgstr "<h1>בחר שדה מטרה</h1>"
 
-#: ../qt/ankiqt/forms/main.py:1457
+#: ../qt/ankiqt/forms/main.py:1460
 msgid "<h1>Study Options</h1>"
 msgstr "<h1>אפשרויות למידה</h1>"
 
-#: ../qt/ankiqt/ui/main.py:1065
+#: ../qt/ankiqt/ui/main.py:1083
 msgid ""
 "<h1>Unsaved Deck</h1>\n"
 "Careful. You're editing an unsaved deck.<br>\n"
@@ -764,7 +778,7 @@ msgid ""
 "and donations."
 msgstr "תודה גדולה לכל מי שסיפק הצעות, תיקוני באגים ותרומות."
 
-#: ../qt/ankiqt/ui/main.py:2961
+#: ../qt/ankiqt/ui/main.py:2993
 msgid ""
 "A file called right-click-me.txt has been placed in DropBox's public folder. "
 "After clicking OK, this folder will appear. Please right click on the file "
@@ -776,7 +790,7 @@ msgstr ""
 msgid "About Anki"
 msgstr "אודות אנקי"
 
-#: ../qt/ankiqt/forms/main.py:1500
+#: ../qt/ankiqt/forms/main.py:1503
 msgid "Ad&vanced"
 msgstr "&מתקדם"
 
@@ -805,7 +819,7 @@ msgstr "הוסף פריטים"
 msgid "Add Items - %s"
 msgstr "הוסף פריטים - %s"
 
-#: ../qt/ankiqt/ui/view.py:264
+#: ../qt/ankiqt/ui/view.py:270
 msgid "Add Material"
 msgstr "הוסף חומר"
 
@@ -813,7 +827,7 @@ msgstr "הוסף חומר"
 msgid "Add Model"
 msgstr "הוסף דגם"
 
-#: ../qt/ankiqt/ui/cardlist.py:838
+#: ../qt/ankiqt/ui/cardlist.py:841
 msgid "Add Tags"
 msgstr "הוסף תגיות"
 
@@ -833,7 +847,7 @@ msgstr "הוסף קול"
 msgid "Add audio/video (F4)"
 msgstr "הוסף קול/סרטון (F4)"
 
-#: ../qt/ankiqt/forms/preferences.py:390
+#: ../qt/ankiqt/forms/preferences.py:395
 msgid "Add hidden char to text (fixes Thai on OSX)"
 msgstr "הוסף תו נסתר לטקסט (מתקן תאילנדית על OSX)"
 
@@ -852,19 +866,19 @@ msgid "Added %(num)d card(s) for <a href=\"%(id)d\">%(str)s</a>."
 msgstr "נוספו %(num)d קלפים עבור <a href=\"%(id)d\">%(str)s</a>."
 
 #: ../qt/ankiqt/forms/deckproperties.py:459
-#: ../qt/ankiqt/forms/preferences.py:398
+#: ../qt/ankiqt/forms/preferences.py:403
 msgid "Advanced"
 msgstr "מתקדם"
 
-#: ../qt/ankiqt/forms/main.py:1488
+#: ../qt/ankiqt/forms/main.py:1491
 msgid "Again"
 msgstr "שוב"
 
-#: ../qt/ankiqt/forms/clayout.py:303
+#: ../qt/ankiqt/forms/clayout.py:302
 msgid "Alignment"
 msgstr ""
 
-#: ../qt/ankiqt/ui/cardlist.py:1101
+#: ../qt/ankiqt/ui/cardlist.py:1105
 msgid "All Fields"
 msgstr "כל השדות"
 
@@ -872,28 +886,32 @@ msgstr "כל השדות"
 msgid "All Reviews"
 msgstr "כל הסקירות"
 
-#: ../qt/ankiqt/forms/clayout.py:306
+#: ../qt/ankiqt/ui/clayout.py:82
+msgid "All templates:"
+msgstr ""
+
+#: ../qt/ankiqt/forms/clayout.py:305
 msgid "Allow the answer to be blank"
 msgstr "אפשר תשובות ריקות"
 
-#: ../qt/ankiqt/ui/main.py:1282
+#: ../qt/ankiqt/ui/main.py:1300
 #, python-format
 msgid "Alt+%d"
 msgstr "Alt+%d"
 
-#: ../qt/ankiqt/ui/main.py:3106
+#: ../qt/ankiqt/ui/main.py:3145
 msgid "Alt+m"
 msgstr "Alt+m"
 
-#: ../qt/ankiqt/forms/preferences.py:387
+#: ../qt/ankiqt/forms/preferences.py:392
 msgid "Alternative theme"
 msgstr "נושא חלופי"
 
-#: ../qt/ankiqt/forms/preferences.py:391
+#: ../qt/ankiqt/forms/preferences.py:396
 msgid "Always open last deck on startup"
 msgstr "תמיד לפתוח חפיסה אחרונה באתחול"
 
-#: ../qt/ankiqt/ui/facteditor.py:1020
+#: ../qt/ankiqt/ui/facteditor.py:1023
 #, python-format
 msgid "An error occured while opening %s"
 msgstr "אירעה שגיאה בעת פתיחת %s"
@@ -916,7 +934,7 @@ msgstr ""
 "האם ברצונך לבדוק את תקינות החפיסה?\n"
 "בדיקה זו עשויה להמשך מעט זמן."
 
-#: ../qt/ankiqt/ui/main.py:3033 ../qt/ankiqt/forms/main.py:1454
+#: ../qt/ankiqt/ui/main.py:3065 ../qt/ankiqt/forms/main.py:1457
 #: ../qt/ankiqt/forms/syncdeck.py:43
 msgid "Anki"
 msgstr "אנקי"
@@ -929,7 +947,7 @@ msgstr ""
 "אנקי היא מערכת ידידותית ואינטליגנטית ללימוד מרווח. היא חינמית ומבוססת על קוד "
 "פתוח."
 
-#: ../qt/ankiqt/ui/main.py:1416
+#: ../qt/ankiqt/ui/main.py:1434
 #, python-format
 msgid ""
 "Anki was unable to save your configuration file:\n"
@@ -939,7 +957,7 @@ msgstr ""
 "%s"
 
 #: ../qt/ankiqt/ui/cardlist.py:61 ../qt/ankiqt/ui/cardlist.py:490
-#: ../qt/ankiqt/forms/clayout.py:302
+#: ../qt/ankiqt/forms/clayout.py:301
 msgid "Answer"
 msgstr "תשובה"
 
@@ -959,7 +977,7 @@ msgstr "גופן התשובה"
 msgid "Answer size"
 msgstr "גודל התשובה"
 
-#: ../qt/ankiqt/ui/cardlist.py:1465
+#: ../qt/ankiqt/ui/cardlist.py:1469
 msgid ""
 "Any cards with templates mapped to nothing will be deleted.\n"
 "If a fact has no remaining cards, it will be lost.\n"
@@ -968,11 +986,11 @@ msgstr ""
 "קלפים ללא תבניות יימחקו. אם עובדה אינו משוייך לקלף, אזי הוא ייעבד לנצח. "
 "ברצונך להמשיך?"
 
-#: ../qt/ankiqt/ui/clayout.py:279
+#: ../qt/ankiqt/ui/clayout.py:303
 msgid "Applying changes..."
 msgstr ""
 
-#: ../qt/ankiqt/ui/sync.py:246
+#: ../qt/ankiqt/ui/sync.py:247
 msgid "Applying reply..."
 msgstr "מיישם תגובה..."
 
@@ -985,15 +1003,19 @@ msgstr "גלה תבנית הקובץ באופן עצמאי"
 msgid "Auto-detected &delimiter: %s"
 msgstr "גלה &תוחם באופן עצמאי: %s"
 
+#: ../qt/ankiqt/forms/preferences.py:361
+msgid "Automatically play audio"
+msgstr ""
+
 #: ../qt/ankiqt/ui/status.py:229 ../qt/ankiqt/ui/status.py:234
 msgid "Average time per answer: "
 msgstr "זמן תשובה ממוצע: "
 
-#: ../qt/ankiqt/ui/view.py:266
+#: ../qt/ankiqt/ui/view.py:272
 msgid "Back to Deck Browser"
 msgstr "חזרה לדפדפן החפיסה"
 
-#: ../qt/ankiqt/forms/clayout.py:304
+#: ../qt/ankiqt/forms/clayout.py:303
 msgid "Background"
 msgstr ""
 
@@ -1002,7 +1024,7 @@ msgid "Background colour"
 msgstr "צבע רקע"
 
 #: ../qt/ankiqt/forms/deckproperties.py:431
-#: ../qt/ankiqt/forms/preferences.py:360
+#: ../qt/ankiqt/forms/preferences.py:365
 msgid "Basic"
 msgstr ""
 
@@ -1010,7 +1032,7 @@ msgstr ""
 msgid "Bold text (Ctrl+b)"
 msgstr "גופן מודגש (Ctrl+b)"
 
-#: ../qt/ankiqt/ui/main.py:119
+#: ../qt/ankiqt/ui/main.py:116
 #, python-format
 msgid ""
 "Broken plugin:\n"
@@ -1021,7 +1043,7 @@ msgstr ""
 "\n"
 "%s"
 
-#: ../qt/ankiqt/forms/main.py:1520
+#: ../qt/ankiqt/forms/main.py:1523
 msgid "Brows&e Items..."
 msgstr "דפד&ף פריטים..."
 
@@ -1044,7 +1066,7 @@ msgstr "גופן הדפדפן"
 msgid "Building Index..."
 msgstr "בונה אינדקס..."
 
-#: ../qt/ankiqt/ui/main.py:1890
+#: ../qt/ankiqt/ui/main.py:1908
 msgid "Bury"
 msgstr "קבור"
 
@@ -1066,20 +1088,20 @@ msgstr ""
 "לדוגמא טאב, פסיק, וכו'. באם התו אובחן לא נכון,\n"
 "ניתן להזין אותו כאן. הקלד \\t כדי לייצג טאב."
 
-#: ../qt/ankiqt/forms/main.py:1559
+#: ../qt/ankiqt/forms/main.py:1562
 msgid "C&ram..."
 msgstr "ע&ומס יתר..."
 
-#: ../qt/ankiqt/ui/cardlist.py:991
+#: ../qt/ankiqt/ui/cardlist.py:995
 msgid "Can only change one model at a time."
 msgstr "ניתן לשנות רק דגם אחד ברגע נתון."
 
-#: ../qt/ankiqt/ui/cardlist.py:950 ../qt/ankiqt/ui/cardlist.py:1093
+#: ../qt/ankiqt/ui/cardlist.py:954 ../qt/ankiqt/ui/cardlist.py:1097
 msgid "Can only operate on one model at a time."
 msgstr "ניתן לפעול רק על דגם אחד ברגע נתון."
 
-#: ../qt/ankiqt/ui/main.py:2251 ../qt/ankiqt/ui/main.py:2268
-#: ../qt/ankiqt/ui/main.py:3049
+#: ../qt/ankiqt/ui/main.py:2267 ../qt/ankiqt/ui/main.py:2284
+#: ../qt/ankiqt/ui/main.py:3081
 msgid "Cancel"
 msgstr "ביטול"
 
@@ -1091,7 +1113,7 @@ msgstr ""
 msgid "Card Layout"
 msgstr ""
 
-#: ../qt/ankiqt/forms/main.py:1590
+#: ../qt/ankiqt/forms/main.py:1593
 msgid "Card Layout..."
 msgstr ""
 
@@ -1099,7 +1121,7 @@ msgstr ""
 msgid "Card List"
 msgstr "רשימת קלפים"
 
-#: ../qt/ankiqt/forms/clayout.py:307 ../qt/ankiqt/forms/modelproperties.py:107
+#: ../qt/ankiqt/forms/clayout.py:306 ../qt/ankiqt/forms/modelproperties.py:107
 msgid "Card Templates"
 msgstr "תבניות קלף"
 
@@ -1115,11 +1137,11 @@ msgstr "קלפים"
 msgid "Cards are waiting"
 msgstr "קלפים בהמתנה"
 
-#: ../qt/ankiqt/ui/main.py:1668
+#: ../qt/ankiqt/ui/main.py:1686
 msgid "Cards/day:"
 msgstr "קלפים ליום:"
 
-#: ../qt/ankiqt/ui/main.py:1667
+#: ../qt/ankiqt/ui/main.py:1685
 msgid "Cards/session:"
 msgstr "קלפים לשיעור:"
 
@@ -1127,7 +1149,7 @@ msgstr "קלפים לשיעור:"
 msgid "Change"
 msgstr "שינוי"
 
-#: ../qt/ankiqt/ui/cardlist.py:1384
+#: ../qt/ankiqt/ui/cardlist.py:1388
 #, python-format
 msgid "Change %s to:"
 msgstr "שנה %s ל:"
@@ -1136,23 +1158,23 @@ msgstr "שנה %s ל:"
 msgid "Change &Model..."
 msgstr "שנה &דגם..."
 
-#: ../qt/ankiqt/ui/cardlist.py:998 ../qt/ankiqt/forms/changemodel.py:75
+#: ../qt/ankiqt/ui/cardlist.py:1002 ../qt/ankiqt/forms/changemodel.py:75
 msgid "Change Model"
 msgstr "שנה דגם"
 
-#: ../qt/ankiqt/forms/main.py:1557
+#: ../qt/ankiqt/forms/main.py:1560
 msgid "Check &Media Database..."
 msgstr ""
 
-#: ../qt/ankiqt/ui/main.py:1309
+#: ../qt/ankiqt/ui/main.py:1327
 msgid "Check due counts again (F5)"
 msgstr "בדוק מחדש את ערכי התפוגה (F5)"
 
-#: ../qt/ankiqt/forms/main.py:1558
+#: ../qt/ankiqt/forms/main.py:1561
 msgid "Check the files in the media directory"
 msgstr "בדיקת הקבצים בתיקיית המדיה"
 
-#: ../qt/ankiqt/ui/main.py:1150
+#: ../qt/ankiqt/ui/main.py:1168
 #, python-format
 msgid "Checking deck %(x)d of %(y)d..."
 msgstr "בודק חפיסה %(x)d מתוך %(y)d..."
@@ -1161,7 +1183,7 @@ msgstr "בודק חפיסה %(x)d מתוך %(y)d..."
 msgid "Choose file to export to"
 msgstr "בחר שם קובץ ליצוא"
 
-#: ../qt/ankiqt/forms/main.py:1566
+#: ../qt/ankiqt/forms/main.py:1569
 msgid "Choose the categories to show during review"
 msgstr "בחר קטגוריות לצפיה בעת הסקירה"
 
@@ -1189,20 +1211,20 @@ msgstr "סגירה תוך השלכת השינויים?"
 msgid "Cloze (F9)"
 msgstr "סגור (F9)"
 
-#: ../qt/ankiqt/forms/clayout.py:317
+#: ../qt/ankiqt/forms/clayout.py:316
 msgid "Color"
 msgstr ""
 
-#: ../qt/ankiqt/forms/preferences.py:394
+#: ../qt/ankiqt/forms/preferences.py:399
 msgid "Colour next times"
 msgstr ""
 
-#: ../qt/ankiqt/ui/clayout.py:197
+#: ../qt/ankiqt/ui/clayout.py:212
 #, python-format
 msgid "Compare with field '%s'"
 msgstr "השווה עם שדה '%s'"
 
-#: ../qt/ankiqt/forms/main.py:1523
+#: ../qt/ankiqt/forms/main.py:1526
 msgid "Configure interface language and options"
 msgstr "הגדרת שפה ואפשרויות ממשק"
 
@@ -1210,7 +1232,7 @@ msgstr "הגדרת שפה ואפשרויות ממשק"
 msgid "Connecting..."
 msgstr "מתחבר..."
 
-#: ../qt/ankiqt/forms/main.py:1456
+#: ../qt/ankiqt/forms/main.py:1459
 msgid "Continue Reviewing"
 msgstr "המשך סקירה"
 
@@ -1235,11 +1257,15 @@ msgstr "נענה נכונה היום: "
 msgid "Correct young: "
 msgstr "נענה נכונה צעיר: "
 
+#: ../qt/ankiqt/ui/main.py:3130
+msgid "Couldn't find:"
+msgstr ""
+
 #: ../qt/ankiqt/ui/main.py:237
 msgid "Couldn't play sound. Please install mplayer."
 msgstr "לא ניתן לנגן קובץ קול. נא להתקין mplayer."
 
-#: ../qt/ankiqt/forms/main.py:1483
+#: ../qt/ankiqt/forms/main.py:1486
 msgid "Create"
 msgstr "צור"
 
@@ -1247,20 +1273,20 @@ msgstr "צור"
 msgid "Created"
 msgstr "נוצר"
 
-#: ../qt/ankiqt/ui/main.py:1279
+#: ../qt/ankiqt/ui/main.py:1297
 #, python-format
 msgid "Ctrl+Alt+%d"
 msgstr "Ctrl+Alt+%d"
 
-#: ../qt/ankiqt/forms/cardlist.py:362 ../qt/ankiqt/forms/main.py:1519
+#: ../qt/ankiqt/forms/cardlist.py:362 ../qt/ankiqt/forms/main.py:1522
 msgid "Ctrl+D"
 msgstr "Ctrl+D"
 
-#: ../qt/ankiqt/forms/cardlist.py:327 ../qt/ankiqt/forms/main.py:1572
+#: ../qt/ankiqt/forms/cardlist.py:327 ../qt/ankiqt/forms/main.py:1575
 msgid "Ctrl+Del"
 msgstr "Ctrl+Del"
 
-#: ../qt/ankiqt/forms/main.py:1568
+#: ../qt/ankiqt/forms/main.py:1571
 msgid "Ctrl+E"
 msgstr "Ctrl+E"
 
@@ -1272,7 +1298,7 @@ msgstr "Ctrl+End"
 msgid "Ctrl+Enter"
 msgstr "Ctrl+Enter"
 
-#: ../qt/ankiqt/forms/cardlist.py:337 ../qt/ankiqt/forms/main.py:1521
+#: ../qt/ankiqt/forms/cardlist.py:337 ../qt/ankiqt/forms/main.py:1524
 msgid "Ctrl+F"
 msgstr "Ctrl+F"
 
@@ -1284,27 +1310,27 @@ msgstr "Ctrl+F9"
 msgid "Ctrl+Home"
 msgstr "Ctrl+Home"
 
-#: ../qt/ankiqt/forms/main.py:1544
+#: ../qt/ankiqt/forms/main.py:1547
 msgid "Ctrl+M"
 msgstr "Ctrl+M"
 
-#: ../qt/ankiqt/forms/cardlist.py:341 ../qt/ankiqt/forms/main.py:1507
+#: ../qt/ankiqt/forms/cardlist.py:341 ../qt/ankiqt/forms/main.py:1510
 msgid "Ctrl+N"
 msgstr "Ctrl+N"
 
-#: ../qt/ankiqt/forms/main.py:1509
+#: ../qt/ankiqt/forms/main.py:1512
 msgid "Ctrl+O"
 msgstr "Ctrl+O"
 
-#: ../qt/ankiqt/forms/cardlist.py:343 ../qt/ankiqt/forms/main.py:1524
+#: ../qt/ankiqt/forms/cardlist.py:343 ../qt/ankiqt/forms/main.py:1527
 msgid "Ctrl+P"
 msgstr "Ctrl+P"
 
-#: ../qt/ankiqt/forms/main.py:1505
+#: ../qt/ankiqt/forms/main.py:1508
 msgid "Ctrl+Q"
 msgstr "Ctrl+Q"
 
-#: ../qt/ankiqt/forms/main.py:1588
+#: ../qt/ankiqt/forms/main.py:1591
 msgid "Ctrl+R"
 msgstr "Ctrl+R"
 
@@ -1312,11 +1338,11 @@ msgstr "Ctrl+R"
 msgid "Ctrl+Return"
 msgstr "Ctrl+Return"
 
-#: ../qt/ankiqt/forms/main.py:1514
+#: ../qt/ankiqt/forms/main.py:1517
 msgid "Ctrl+S"
 msgstr "Ctrl+S"
 
-#: ../qt/ankiqt/forms/main.py:1585
+#: ../qt/ankiqt/forms/main.py:1588
 msgid "Ctrl+Shift+B"
 msgstr "Ctrl+Shift+B"
 
@@ -1328,11 +1354,11 @@ msgstr "Ctrl+Shift+F"
 msgid "Ctrl+Shift+L"
 msgstr ""
 
-#: ../qt/ankiqt/forms/cardlist.py:360 ../qt/ankiqt/forms/main.py:1547
+#: ../qt/ankiqt/forms/cardlist.py:360 ../qt/ankiqt/forms/main.py:1550
 msgid "Ctrl+Shift+S"
 msgstr "Ctrl+Shift+S"
 
-#: ../qt/ankiqt/forms/main.py:1517
+#: ../qt/ankiqt/forms/main.py:1520
 msgid "Ctrl+Shift+Y"
 msgstr "Ctrl+Shift+Y"
 
@@ -1340,11 +1366,11 @@ msgstr "Ctrl+Shift+Y"
 msgid "Ctrl+T"
 msgstr "Ctrl+T"
 
-#: ../qt/ankiqt/forms/main.py:1511
+#: ../qt/ankiqt/forms/main.py:1514
 msgid "Ctrl+W"
 msgstr "Ctrl+W"
 
-#: ../qt/ankiqt/forms/main.py:1551
+#: ../qt/ankiqt/forms/main.py:1554
 msgid "Ctrl+Z"
 msgstr "Ctrl+Z"
 
@@ -1384,15 +1410,15 @@ msgstr "קלף נוכחי"
 msgid "Customize Models"
 msgstr "התאמה אישית של דגמים"
 
-#: ../qt/ankiqt/forms/main.py:1542
+#: ../qt/ankiqt/forms/main.py:1545
 msgid "Customize fonts, colours and alignment"
 msgstr "התאמה אישית של גופנים, צבעים ויישור"
 
-#: ../qt/ankiqt/forms/main.py:1535
+#: ../qt/ankiqt/forms/main.py:1538
 msgid "Customize syncing, scheduling, priorities and models"
 msgstr "התאמה אישית של סינכרון, קביעת מועדים, עדיפויות ודגמים"
 
-#: ../qt/ankiqt/ui/main.py:3029
+#: ../qt/ankiqt/ui/main.py:3061
 #, python-format
 msgid ""
 "Database optimized.\n"
@@ -1405,25 +1431,25 @@ msgstr ""
 msgid "Deck Graphs"
 msgstr "תרשימי החפיסה"
 
-#: ../qt/ankiqt/ui/deckproperties.py:160
+#: ../qt/ankiqt/ui/deckproperties.py:157
 #: ../qt/ankiqt/forms/deckproperties.py:417
 msgid "Deck Properties"
 msgstr "מאפייני החפיסה"
 
-#: ../qt/ankiqt/ui/main.py:992 ../qt/ankiqt/ui/main.py:1087
+#: ../qt/ankiqt/ui/main.py:1010 ../qt/ankiqt/ui/main.py:1105
 msgid "Deck files (*.anki)"
 msgstr "מסמכי החפיסה (*.anki)"
 
-#: ../qt/ankiqt/ui/main.py:736
+#: ../qt/ankiqt/ui/main.py:737
 msgid "Deck is already open."
 msgstr "החפיסה כבר פתוחה."
 
-#: ../qt/ankiqt/ui/main.py:1302 ../qt/ankiqt/ui/main.py:1880
+#: ../qt/ankiqt/ui/main.py:1320 ../qt/ankiqt/ui/main.py:1898
 #: ../qt/ankiqt/forms/cardlist.py:326
 msgid "Delete"
 msgstr "מחק"
 
-#: ../qt/ankiqt/ui/main.py:1381
+#: ../qt/ankiqt/ui/main.py:1399
 #, python-format
 msgid ""
 "Delete %s? If this deck is synchronized the online version will not be "
@@ -1434,23 +1460,23 @@ msgstr ""
 msgid "Delete Cards"
 msgstr "מחק קלפים"
 
-#: ../qt/ankiqt/ui/cardlist.py:855
+#: ../qt/ankiqt/ui/cardlist.py:858
 msgid "Delete Tags"
 msgstr "מחק תגיות"
 
-#: ../qt/ankiqt/forms/preferences.py:393
+#: ../qt/ankiqt/forms/preferences.py:398
 msgid "Delete original media on add"
 msgstr "מחק מדיה מקורית בעת ההוספה"
 
-#: ../qt/ankiqt/forms/main.py:1571
+#: ../qt/ankiqt/forms/main.py:1574
 msgid "Delete the currently displayed card"
 msgstr "מחק את הקלף המוצג כרגע"
 
-#: ../qt/ankiqt/ui/main.py:3069
+#: ../qt/ankiqt/ui/main.py:3101
 msgid "Deleted unused:"
 msgstr ""
 
-#: ../qt/ankiqt/ui/sync.py:237
+#: ../qt/ankiqt/ui/sync.py:238
 msgid "Determining differences..."
 msgstr "מאבחן הבדלים..."
 
@@ -1458,7 +1484,7 @@ msgstr "מאבחן הבדלים..."
 msgid "Disa&ble"
 msgstr "שת&ק"
 
-#: ../qt/ankiqt/forms/preferences.py:366
+#: ../qt/ankiqt/forms/preferences.py:371
 msgid "Disable sync when deck moved"
 msgstr ""
 
@@ -1466,65 +1492,65 @@ msgstr ""
 msgid "Discard field"
 msgstr "שתק שדה"
 
-#: ../qt/ankiqt/forms/main.py:1560
+#: ../qt/ankiqt/forms/main.py:1563
 msgid "Do an extra review of specified cards before a test"
 msgstr "ביצוע סקירה נוספת של הקלפים שצויינו לפני הבדיקה"
 
-#: ../qt/ankiqt/forms/main.py:1527
+#: ../qt/ankiqt/forms/main.py:1530
 msgid "Documentation"
 msgstr "תיעוד"
 
-#: ../qt/ankiqt/ui/clayout.py:196
+#: ../qt/ankiqt/ui/clayout.py:211
 msgid "Don't ask me to type in the answer"
 msgstr "ביטול בקשה להקלדת תשובה"
 
-#: ../qt/ankiqt/forms/clayout.py:312 ../qt/ankiqt/forms/modelproperties.py:113
+#: ../qt/ankiqt/forms/clayout.py:311 ../qt/ankiqt/forms/modelproperties.py:113
 msgid "Dow&n"
 msgstr ""
 
-#: ../qt/ankiqt/forms/main.py:1482
+#: ../qt/ankiqt/forms/main.py:1485
 msgid "Download"
 msgstr "הורדה"
 
-#: ../qt/ankiqt/forms/main.py:1589
+#: ../qt/ankiqt/forms/main.py:1592
 msgid "Download Missing Media"
 msgstr "הורדת מדיה חסרה"
 
-#: ../qt/ankiqt/ui/getshared.py:41
+#: ../qt/ankiqt/ui/getshared.py:44
 msgid "Download Shared Deck"
 msgstr "הורדת חפיסה משותפת"
 
-#: ../qt/ankiqt/ui/getshared.py:43
+#: ../qt/ankiqt/ui/getshared.py:46
 msgid "Download Shared Plugin"
 msgstr "הורדת תוסף משותף"
 
-#: ../qt/ankiqt/forms/main.py:1580
+#: ../qt/ankiqt/forms/main.py:1583
 msgid "Download a deck that people have shared publicly"
 msgstr "הורדת חפיסה המשותפת לכולם"
 
-#: ../qt/ankiqt/forms/main.py:1578
+#: ../qt/ankiqt/forms/main.py:1581
 msgid "Download a deck that you synced from another computer"
 msgstr "הורדת חפיסה שסינכרנת ממחשב אחר"
 
-#: ../qt/ankiqt/forms/main.py:1582
+#: ../qt/ankiqt/forms/main.py:1585
 msgid "Download a plugin to add new features or change Anki's behaviour"
 msgstr "הורדת תוסף המוסיף או משנה את התנהגותה של אנקי"
 
-#: ../qt/ankiqt/ui/getshared.py:187
+#: ../qt/ankiqt/ui/getshared.py:192
 #, python-format
 msgid "Downloaded %dKB"
 msgstr "%dKB בהורדה"
 
-#: ../qt/ankiqt/ui/main.py:2410
+#: ../qt/ankiqt/ui/main.py:2426
 #, python-format
 msgid "Downloaded %dKB from server..."
 msgstr "%dKB בהורדה מהשרת"
 
-#: ../qt/ankiqt/ui/sync.py:232
+#: ../qt/ankiqt/ui/sync.py:233
 msgid "Downloading..."
 msgstr "מוריד..."
 
-#: ../qt/ankiqt/ui/getshared.py:155 ../qt/ankiqt/ui/getshared.py:159
+#: ../qt/ankiqt/ui/getshared.py:160 ../qt/ankiqt/ui/getshared.py:164
 msgid "Downloads"
 msgstr "הורדות"
 
@@ -1534,17 +1560,17 @@ msgstr "הורדות"
 msgid "Due"
 msgstr "יעד"
 
-#: ../qt/ankiqt/ui/main.py:1351
+#: ../qt/ankiqt/ui/main.py:1369
 #, python-format
 msgid "Due: %(rev)s, %(new)s"
 msgstr ""
 
-#: ../qt/ankiqt/ui/cardlist.py:1199
+#: ../qt/ankiqt/ui/cardlist.py:1203
 #, python-format
 msgid "Duplicate Groups: %d"
 msgstr ""
 
-#: ../qt/ankiqt/forms/main.py:1504
+#: ../qt/ankiqt/forms/main.py:1507
 msgid "E&xit"
 msgstr "יצי&אה"
 
@@ -1561,8 +1587,8 @@ msgstr "קלות"
 msgid "Eases"
 msgstr "קושי הקלף"
 
-#: ../qt/ankiqt/ui/main.py:674 ../qt/ankiqt/ui/main.py:679
-#: ../qt/ankiqt/forms/main.py:1494
+#: ../qt/ankiqt/ui/main.py:675 ../qt/ankiqt/ui/main.py:680
+#: ../qt/ankiqt/forms/main.py:1497
 msgid "Easy"
 msgstr "קל"
 
@@ -1574,7 +1600,7 @@ msgstr "עריכה"
 msgid "Edit how cards are displayed (F2)"
 msgstr ""
 
-#: ../qt/ankiqt/forms/clayout.py:319
+#: ../qt/ankiqt/forms/clayout.py:318
 msgid "Editing"
 msgstr ""
 
@@ -1582,15 +1608,15 @@ msgstr ""
 msgid "Ena&ble"
 msgstr "הפע&ל"
 
-#: ../qt/ankiqt/ui/cardlist.py:834
+#: ../qt/ankiqt/ui/cardlist.py:837
 msgid "Enter tags to add:"
 msgstr "הזן תגיות להוספה:"
 
-#: ../qt/ankiqt/ui/cardlist.py:851
+#: ../qt/ankiqt/ui/cardlist.py:854
 msgid "Enter tags to delete:"
 msgstr "הזן תגיות למחיקה:"
 
-#: ../qt/ankiqt/forms/main.py:1539
+#: ../qt/ankiqt/forms/main.py:1542
 msgid "Expor&t..."
 msgstr "ייצ&וא..."
 
@@ -1610,11 +1636,11 @@ msgstr "ע&ובדה"
 msgid "F&irst Card"
 msgstr "ק&לף ראשון"
 
-#: ../qt/ankiqt/forms/cardlist.py:349 ../qt/ankiqt/forms/main.py:1528
+#: ../qt/ankiqt/forms/cardlist.py:349 ../qt/ankiqt/forms/main.py:1531
 msgid "F1"
 msgstr "F1"
 
-#: ../qt/ankiqt/ui/facteditor.py:132 ../qt/ankiqt/forms/main.py:1591
+#: ../qt/ankiqt/ui/facteditor.py:132 ../qt/ankiqt/forms/main.py:1594
 msgid "F2"
 msgstr "F2"
 
@@ -1626,8 +1652,8 @@ msgstr "F3"
 msgid "F4"
 msgstr "F4"
 
-#: ../qt/ankiqt/ui/facteditor.py:261 ../qt/ankiqt/ui/main.py:1310
-#: ../qt/ankiqt/forms/main.py:1549
+#: ../qt/ankiqt/ui/facteditor.py:261 ../qt/ankiqt/ui/main.py:1328
+#: ../qt/ankiqt/forms/main.py:1552
 msgid "F5"
 msgstr "F5"
 
@@ -1643,7 +1669,7 @@ msgstr "F9"
 msgid "Fact Created"
 msgstr "עובדה נוצרה"
 
-#: ../qt/ankiqt/ui/getshared.py:155
+#: ../qt/ankiqt/ui/getshared.py:160
 msgid "Facts"
 msgstr "עובדות"
 
@@ -1653,23 +1679,23 @@ msgid ""
 "error."
 msgstr ""
 
-#: ../qt/ankiqt/ui/main.py:2395
+#: ../qt/ankiqt/ui/main.py:2411
 msgid "Failed to upload media. Please run 'check media db'."
 msgstr "טעינת מדיה נכשלה. נא להריץ 'check media db'."
 
-#: ../qt/ankiqt/ui/sync.py:199
+#: ../qt/ankiqt/ui/sync.py:200
 msgid "Fetching summary from server..."
 msgstr "טוען סיכום מהשרת..."
 
-#: ../qt/ankiqt/forms/main.py:1480
+#: ../qt/ankiqt/forms/main.py:1483
 msgid "Fi&nish"
 msgstr "סיו&ם"
 
-#: ../qt/ankiqt/ui/clayout.py:387
+#: ../qt/ankiqt/ui/clayout.py:411
 msgid "Field"
 msgstr ""
 
-#: ../qt/ankiqt/ui/clayout.py:449
+#: ../qt/ankiqt/ui/clayout.py:473
 #, python-format
 msgid "Field %d"
 msgstr "שדה %d"
@@ -1691,7 +1717,7 @@ msgstr ""
 msgid "Field mapping"
 msgstr "מיפוי שדות"
 
-#: ../qt/ankiqt/forms/changemodel.py:79 ../qt/ankiqt/forms/clayout.py:326
+#: ../qt/ankiqt/forms/changemodel.py:79 ../qt/ankiqt/forms/clayout.py:325
 #: ../qt/ankiqt/forms/displayproperties.py:380
 msgid "Fields"
 msgstr "שדות"
@@ -1700,7 +1726,7 @@ msgstr "שדות"
 msgid "Fil&ters"
 msgstr "מס&ננים"
 
-#: ../qt/ankiqt/ui/main.py:740
+#: ../qt/ankiqt/ui/main.py:741
 #, python-format
 msgid ""
 "File is corrupt or not an Anki database. Click help for more info.\n"
@@ -1732,11 +1758,11 @@ msgstr ""
 msgid "Find and Re&place..."
 msgstr "חפש וה&חלף..."
 
-#: ../qt/ankiqt/ui/cardlist.py:1106 ../qt/ankiqt/forms/findreplace.py:60
+#: ../qt/ankiqt/ui/cardlist.py:1110 ../qt/ankiqt/forms/findreplace.py:60
 msgid "Find and Replace"
 msgstr "חפש והחלף"
 
-#: ../qt/ankiqt/ui/cardlist.py:1196
+#: ../qt/ankiqt/ui/cardlist.py:1200
 msgid "Finding..."
 msgstr ""
 
@@ -1748,11 +1774,11 @@ msgstr "נענה ראשון"
 msgid "First Review"
 msgstr "סקירה ראשונה"
 
-#: ../qt/ankiqt/forms/clayout.py:301
+#: ../qt/ankiqt/forms/clayout.py:300
 msgid "Flip"
 msgstr ""
 
-#: ../qt/ankiqt/forms/clayout.py:315
+#: ../qt/ankiqt/forms/clayout.py:314
 msgid "Font"
 msgstr ""
 
@@ -1768,7 +1794,7 @@ msgstr "גופנים וצבעים"
 msgid "Footer"
 msgstr ""
 
-#: ../qt/ankiqt/ui/main.py:1319
+#: ../qt/ankiqt/ui/main.py:1337
 msgid "Forget Inaccessible Decks"
 msgstr "שכח מחפיסות בלתי נגישות"
 
@@ -1776,11 +1802,11 @@ msgstr "שכח מחפיסות בלתי נגישות"
 msgid "General"
 msgstr ""
 
-#: ../qt/ankiqt/ui/cardlist.py:960 ../qt/ankiqt/forms/addcardmodels.py:34
+#: ../qt/ankiqt/ui/cardlist.py:964 ../qt/ankiqt/forms/addcardmodels.py:34
 msgid "Generate Cards"
 msgstr "יצר קלפים"
 
-#: ../qt/ankiqt/ui/cardlist.py:966
+#: ../qt/ankiqt/ui/cardlist.py:970
 msgid "Generating Cards..."
 msgstr "מייצר קלפים..."
 
@@ -1788,8 +1814,8 @@ msgstr "מייצר קלפים..."
 msgid "Get Shared Decks/Plugins"
 msgstr "הוסף קלפים/תוספים משותפים"
 
-#: ../qt/ankiqt/ui/main.py:673 ../qt/ankiqt/ui/main.py:678
-#: ../qt/ankiqt/forms/main.py:1492
+#: ../qt/ankiqt/ui/main.py:674 ../qt/ankiqt/ui/main.py:679
+#: ../qt/ankiqt/forms/main.py:1495
 msgid "Good"
 msgstr "טוב"
 
@@ -1801,7 +1827,7 @@ msgstr "עורך HTML"
 msgid "HTML Editor (Ctrl+F9)"
 msgstr "עורך HTML (Ctrl+F9)"
 
-#: ../qt/ankiqt/ui/main.py:677 ../qt/ankiqt/forms/main.py:1490
+#: ../qt/ankiqt/ui/main.py:678 ../qt/ankiqt/forms/main.py:1493
 msgid "Hard"
 msgstr "קשה"
 
@@ -1809,18 +1835,18 @@ msgstr "קשה"
 msgid "Header"
 msgstr ""
 
-#: ../qt/ankiqt/ui/addcards.py:84 ../qt/ankiqt/ui/utils.py:97
-#: ../qt/ankiqt/ui/utils.py:98 ../qt/ankiqt/forms/displayproperties.py:381
-#: ../qt/ankiqt/forms/main.py:1477
+#: ../qt/ankiqt/ui/addcards.py:84 ../qt/ankiqt/ui/utils.py:101
+#: ../qt/ankiqt/ui/utils.py:102 ../qt/ankiqt/forms/displayproperties.py:381
+#: ../qt/ankiqt/forms/main.py:1480
 msgid "Help"
 msgstr "עזרה"
 
-#: ../qt/ankiqt/ui/main.py:1372
+#: ../qt/ankiqt/ui/main.py:1390
 #, python-format
 msgid "Hide %s from the list? You can File>Open it again later."
 msgstr ""
 
-#: ../qt/ankiqt/ui/main.py:1298
+#: ../qt/ankiqt/ui/main.py:1316
 msgid "Hide From List"
 msgstr "הסתר מהרשימה"
 
@@ -1828,7 +1854,7 @@ msgstr "הסתר מהרשימה"
 msgid "Hide cards with these tags:"
 msgstr ""
 
-#: ../qt/ankiqt/forms/clayout.py:305
+#: ../qt/ankiqt/forms/clayout.py:304
 msgid "Hide the question when showing answer"
 msgstr "הסתר את השאלה בעת הצגת התשובה"
 
@@ -1836,7 +1862,7 @@ msgstr "הסתר את השאלה בעת הצגת התשובה"
 msgid "High priority"
 msgstr ""
 
-#: ../qt/ankiqt/forms/preferences.py:368
+#: ../qt/ankiqt/forms/preferences.py:373
 msgid "Host"
 msgstr "שרת מארח"
 
@@ -1855,13 +1881,13 @@ msgstr "תמונות"
 
 #: ../qt/ankiqt/ui/importing.py:105 ../qt/ankiqt/ui/importing.py:193
 #: ../qt/ankiqt/forms/changemap.py:39 ../qt/ankiqt/forms/importing.py:92
-#: ../qt/ankiqt/forms/main.py:1484
+#: ../qt/ankiqt/forms/main.py:1487
 msgid "Import"
 msgstr "יבוא"
 
-#: ../qt/ankiqt/forms/main.py:1537
-msgid "Import cards from text files, Anki files and more"
-msgstr "יבא קלפים מקבצי טקסט, קבצי אנקי ועוד"
+#: ../qt/ankiqt/forms/main.py:1540
+msgid "Import cards into the current deck"
+msgstr ""
 
 #: ../qt/ankiqt/ui/importing.py:203
 msgid "Import failed.\n"
@@ -1876,6 +1902,14 @@ msgstr "אפשרויות יבוא"
 msgid "Importing complete. %(num)d facts imported from %(file)s.\n"
 msgstr "יבוא הסתיים. %(num)d עובדות יובאו מתוך %(file)s.\n"
 
+#: ../qt/ankiqt/ui/main.py:1964
+msgid ""
+"Importing copies cards to the current deck,\n"
+"so we need to create a new deck first.\n"
+"\n"
+"Please give your deck a name:"
+msgstr ""
+
 #: ../qt/ankiqt/ui/importing.py:198
 msgid "Importing failed.\n"
 msgstr "יבוא נכשל.\n"
@@ -1884,11 +1918,11 @@ msgstr "יבוא נכשל.\n"
 msgid "Importing..."
 msgstr "מייבא..."
 
-#: ../qt/ankiqt/ui/main.py:3072
+#: ../qt/ankiqt/ui/main.py:3104
 msgid "In media folder but not used by any cards:"
 msgstr ""
 
-#: ../qt/ankiqt/forms/main.py:1565
+#: ../qt/ankiqt/forms/main.py:1568
 msgid "Inactive &Tags..."
 msgstr "תגיות &לא פעילות..."
 
@@ -1917,18 +1951,18 @@ msgstr ""
 msgid "Interval"
 msgstr "מרווחים"
 
-#: ../qt/ankiqt/ui/cardlist.py:1124
+#: ../qt/ankiqt/ui/cardlist.py:1128
 msgid "Invalid regular expression."
 msgstr "ביטוי רגולרי לא תקף."
 
-#: ../qt/ankiqt/ui/main.py:2595
+#: ../qt/ankiqt/ui/main.py:2612
 #, python-format
 msgid "It is %(sec)d second %(type)s.\n"
 msgid_plural "It is %(sec)d seconds %(type)s.\n"
 msgstr[0] "כבר %(sec)d שניה%(type)s.\n"
 msgstr[1] "כבר %(sec)d שניות%(type)s.\n"
 
-#: ../qt/ankiqt/ui/main.py:2357
+#: ../qt/ankiqt/ui/main.py:2373
 #, python-format
 msgid ""
 "It is off by %d second.\n"
@@ -1947,15 +1981,15 @@ msgstr[1] ""
 msgid "Italic text (Ctrl+i)"
 msgstr "טקסט נטוי (Ctrl+i)"
 
-#: ../qt/ankiqt/forms/preferences.py:381
+#: ../qt/ankiqt/forms/preferences.py:386
 msgid "Keep"
 msgstr "השאר"
 
-#: ../qt/ankiqt/ui/main.py:2249 ../qt/ankiqt/ui/main.py:2254
+#: ../qt/ankiqt/ui/main.py:2265 ../qt/ankiqt/ui/main.py:2270
 msgid "Keep Local"
 msgstr ""
 
-#: ../qt/ankiqt/ui/main.py:2250 ../qt/ankiqt/ui/main.py:2256
+#: ../qt/ankiqt/ui/main.py:2266 ../qt/ankiqt/ui/main.py:2272
 msgid "Keep Remote"
 msgstr ""
 
@@ -1999,21 +2033,25 @@ msgstr "עלוקה"
 msgid "Leech threshold"
 msgstr ""
 
-#: ../qt/ankiqt/ui/main.py:1537
+#: ../qt/ankiqt/ui/main.py:1555
 msgid "Limit New Cards"
 msgstr ""
 
-#: ../qt/ankiqt/ui/main.py:1541
+#: ../qt/ankiqt/ui/main.py:1559
 msgid "Limit Reviews"
 msgstr ""
 
-#: ../qt/ankiqt/ui/main.py:1838
+#: ../qt/ankiqt/ui/main.py:1856
 msgid "Loading graphs (may take time)..."
 msgstr "טוען גרף (עשוי להמשך זמן מה)..."
 
 #: ../qt/ankiqt/forms/getshared.py:90
 msgid "Loading..."
 msgstr "טוען..."
+
+#: ../qt/ankiqt/forms/main.py:1595
+msgid "Localize Media"
+msgstr ""
 
 #: ../qt/ankiqt/ui/importing.py:216
 msgid "Log of import:\n"
@@ -2049,7 +2087,7 @@ msgstr ""
 msgid "Max"
 msgstr "מירבי"
 
-#: ../qt/ankiqt/forms/preferences.py:396
+#: ../qt/ankiqt/forms/preferences.py:401
 msgid "Max deck name length in deck browser:"
 msgstr "אורך שם חפיסה מירבי בדפדפן החפיסות"
 
@@ -2071,11 +2109,11 @@ msgid "Model Properties"
 msgstr "מאפייני דגם"
 
 #: ../qt/ankiqt/ui/cardlist.py:265 ../qt/ankiqt/ui/cardlist.py:492
-#: ../qt/ankiqt/ui/getshared.py:155 ../qt/ankiqt/ui/getshared.py:159
+#: ../qt/ankiqt/ui/getshared.py:160 ../qt/ankiqt/ui/getshared.py:164
 msgid "Modified"
 msgstr "עבר שינוי"
 
-#: ../qt/ankiqt/ui/main.py:1292 ../qt/ankiqt/ui/main.py:1316
+#: ../qt/ankiqt/ui/main.py:1310 ../qt/ankiqt/ui/main.py:1334
 msgid "More"
 msgstr "עוד"
 
@@ -2087,24 +2125,28 @@ msgstr "הזז דגם קלף בחור מטה"
 msgid "Move selected card model up"
 msgstr "הזז דגם קלף בחור מעלה"
 
-#: ../qt/ankiqt/forms/clayout.py:311
+#: ../qt/ankiqt/forms/clayout.py:310
 msgid "Move selected field down"
 msgstr "הזז שדה בחור מטה"
 
-#: ../qt/ankiqt/forms/clayout.py:309
+#: ../qt/ankiqt/forms/clayout.py:308
 msgid "Move selected field up"
 msgstr "הזז שדה בחור מעלה"
 
-#: ../qt/ankiqt/forms/clayout.py:314 ../qt/ankiqt/forms/modelproperties.py:106
+#: ../qt/ankiqt/forms/clayout.py:313 ../qt/ankiqt/forms/modelproperties.py:106
 msgid "Name"
 msgstr "שם"
 
-#: ../qt/ankiqt/forms/preferences.py:373
+#: ../qt/ankiqt/forms/preferences.py:378
 msgid "Network"
 msgstr "רשת"
 
-#: ../qt/ankiqt/forms/main.py:1464
+#: ../qt/ankiqt/forms/main.py:1467
 msgid "New Cards"
+msgstr ""
+
+#: ../qt/ankiqt/ui/main.py:926
+msgid "New Deck"
 msgstr ""
 
 #: ../qt/ankiqt/forms/deckproperties.py:453
@@ -2115,11 +2157,11 @@ msgstr ""
 msgid "New name?"
 msgstr ""
 
-#: ../qt/ankiqt/ui/main.py:1671
+#: ../qt/ankiqt/ui/main.py:1689
 msgid "New today:"
 msgstr "חדש היום:"
 
-#: ../qt/ankiqt/ui/main.py:1672
+#: ../qt/ankiqt/ui/main.py:1690
 msgid "New total:"
 msgstr "חדש בכלל:"
 
@@ -2127,19 +2169,19 @@ msgstr "חדש בכלל:"
 msgid "Next field must be blank."
 msgstr "השדה הבא חייב להיות ריק."
 
-#: ../qt/ankiqt/ui/main.py:2016 ../qt/ankiqt/ui/main.py:2023
+#: ../qt/ankiqt/ui/main.py:2035 ../qt/ankiqt/ui/main.py:2042
 msgid "No cards matched the provided tags."
 msgstr "לא נמצאו קלפים התואמים את התגית המבוקשת."
 
-#: ../qt/ankiqt/ui/clayout.py:254
+#: ../qt/ankiqt/ui/clayout.py:278
 msgid "No cards to preview."
 msgstr "לא נמצאו קלפים לצפיה."
 
-#: ../qt/ankiqt/ui/sync.py:257
+#: ../qt/ankiqt/ui/sync.py:258
 msgid "No changes found."
 msgstr "לא נמצאו שינויים."
 
-#: ../qt/ankiqt/ui/main.py:1829
+#: ../qt/ankiqt/ui/main.py:1847
 msgid "No current card or last card."
 msgstr "לא נמצא קלף נוכחי או אחרון."
 
@@ -2147,60 +2189,60 @@ msgstr "לא נמצא קלף נוכחי או אחרון."
 msgid "No fact tags"
 msgstr "לא נמצאו תגיות עובדה"
 
-#: ../qt/ankiqt/ui/main.py:3081
+#: ../qt/ankiqt/ui/main.py:3113
 msgid "No media URL defined for this deck."
 msgstr ""
 
-#: ../qt/ankiqt/ui/main.py:3008
+#: ../qt/ankiqt/ui/main.py:3040
 msgid "No problems found."
 msgstr "לא נמצאו בעיות."
 
-#: ../qt/ankiqt/ui/main.py:3075
+#: ../qt/ankiqt/ui/main.py:3107
 msgid "No unused or missing files found."
 msgstr ""
 
-#: ../qt/ankiqt/ui/cardlist.py:1380
+#: ../qt/ankiqt/ui/cardlist.py:1384
 msgid "Nothing"
 msgstr "כלום"
 
-#: ../qt/ankiqt/ui/getshared.py:123
+#: ../qt/ankiqt/ui/getshared.py:128
 msgid "Nothing selected."
 msgstr "לא בוצעה בחירה."
 
-#: ../qt/ankiqt/ui/main.py:1275
+#: ../qt/ankiqt/ui/main.py:1293
 msgid "Open"
 msgstr "פתיחה"
 
-#: ../qt/ankiqt/ui/main.py:811
+#: ../qt/ankiqt/ui/main.py:810
 msgid "Open Recent Deck"
 msgstr "פתח חפיסה אחרונה"
 
-#: ../qt/ankiqt/forms/main.py:1587
+#: ../qt/ankiqt/forms/main.py:1590
 msgid "Open Recent..."
 msgstr "פתח אחרונה..."
 
-#: ../qt/ankiqt/ui/main.py:994
+#: ../qt/ankiqt/ui/main.py:1012
 msgid "Open deck"
 msgstr "פתח חפיסה"
 
-#: ../qt/ankiqt/forms/main.py:1530
+#: ../qt/ankiqt/forms/main.py:1533
 msgid "Open the bug tracker"
 msgstr "פתח מעקב אחרי באגים"
 
-#: ../qt/ankiqt/ui/main.py:1285
+#: ../qt/ankiqt/ui/main.py:1303
 #, python-format
 msgid "Open this deck%s"
 msgstr "פתח חפיסה זו%s"
 
-#: ../qt/ankiqt/forms/clayout.py:320
+#: ../qt/ankiqt/forms/clayout.py:319
 msgid "Options"
 msgstr ""
 
-#: ../qt/ankiqt/ui/main.py:1598
+#: ../qt/ankiqt/ui/main.py:1616
 msgid "Ordering..."
 msgstr "מזמין..."
 
-#: ../qt/ankiqt/forms/main.py:1502
+#: ../qt/ankiqt/forms/main.py:1505
 msgid "P&lugins"
 msgstr "תוס&פים"
 
@@ -2208,15 +2250,15 @@ msgstr "תוס&פים"
 msgid "Packaged Anki Deck (*.zip)"
 msgstr "חפיסת אנקי מכווצת (*.zip)"
 
-#: ../qt/ankiqt/forms/preferences.py:362 ../qt/ankiqt/forms/preferences.py:370
+#: ../qt/ankiqt/forms/preferences.py:367 ../qt/ankiqt/forms/preferences.py:375
 msgid "Password"
 msgstr "סיסמא"
 
-#: ../qt/ankiqt/ui/main.py:946
+#: ../qt/ankiqt/ui/main.py:964
 msgid "Password:"
 msgstr "ססמה:"
 
-#: ../qt/ankiqt/ui/main.py:2968
+#: ../qt/ankiqt/ui/main.py:3000
 msgid "Paste path here:"
 msgstr ""
 
@@ -2228,11 +2270,11 @@ msgstr ""
 msgid "Performance"
 msgstr "ביצועים"
 
-#: ../qt/ankiqt/forms/main.py:1577
+#: ../qt/ankiqt/forms/main.py:1580
 msgid "Personal Deck..."
 msgstr "חפיסה אישית..."
 
-#: ../qt/ankiqt/ui/clayout.py:479
+#: ../qt/ankiqt/ui/clayout.py:503
 msgid "Please add a new field first."
 msgstr "נא להוסיף שדה חדש תחילה."
 
@@ -2240,15 +2282,9 @@ msgstr "נא להוסיף שדה חדש תחילה."
 msgid "Please add a new template first."
 msgstr "נא להוסיף תבנית חדשה תחילה."
 
-#: ../qt/ankiqt/ui/deckproperties.py:122
+#: ../qt/ankiqt/ui/deckproperties.py:119
 msgid "Please add another model first."
 msgstr "נא להוסיף דגם תחילה."
-
-#: ../qt/ankiqt/ui/main.py:1948
-msgid ""
-"Please choose a name for this deck. After saving, the importing window will "
-"open."
-msgstr ""
 
 #: ../qt/ankiqt/ui/sync.py:72
 msgid "Please double-check your username/password."
@@ -2258,15 +2294,19 @@ msgstr "נא לוודא שנית שם משתמש וסיסמא."
 msgid "Please enable a different template first."
 msgstr "נא להפעיל תבנית אחרת תחילה."
 
-#: ../qt/ankiqt/ui/cardlist.py:932
+#: ../qt/ankiqt/ui/cardlist.py:936
 msgid "Please enter a valid range."
 msgstr "נא להזין טווח תקף."
 
-#: ../qt/ankiqt/ui/clayout.py:63
+#: ../qt/ankiqt/ui/clayout.py:69
 msgid "Please enter some text first."
 msgstr ""
 
-#: ../qt/ankiqt/ui/facteditor.py:995
+#: ../qt/ankiqt/ui/main.py:924
+msgid "Please give your deck a name:"
+msgstr ""
+
+#: ../qt/ankiqt/ui/facteditor.py:998
 msgid ""
 "Please install <a href=\"http://www.thalictrum.com/software/lame-"
 "3.97.dmg.gz\">lame</a>\n"
@@ -2276,55 +2316,51 @@ msgstr ""
 "3.97.dmg.gz\">lame</a>\n"
 "בכדי לאפשר הקלטה."
 
-#: ../qt/ankiqt/ui/main.py:1856
+#: ../qt/ankiqt/ui/main.py:1874
 msgid "Please install python-matplotlib to access graphs."
 msgstr "כדי להשתמש בגרפים, יש להתקין את python-matplotlib."
 
-#: ../qt/ankiqt/ui/main.py:2994
+#: ../qt/ankiqt/ui/main.py:3026
 msgid "Please restart Anki before checking the DB."
 msgstr "נא לאתחל את אנקי לפני בדיקת מאגר הנתונים."
 
-#: ../qt/ankiqt/ui/deckproperties.py:25 ../qt/ankiqt/ui/main.py:2173
-msgid "Please save the deck first."
-msgstr ""
-
-#: ../qt/ankiqt/ui/getshared.py:246
+#: ../qt/ankiqt/ui/getshared.py:251
 msgid "Plugin downloaded. Please restart Anki."
 msgstr "הורדת תוסף הסתיימה. נא לאתחל את אנקי."
 
-#: ../qt/ankiqt/forms/preferences.py:371
+#: ../qt/ankiqt/forms/preferences.py:376
 msgid "Port"
 msgstr "פתחה"
 
-#: ../qt/ankiqt/forms/preferences.py:349
+#: ../qt/ankiqt/forms/preferences.py:353
 msgid "Preferences"
 msgstr "העדפות"
 
-#: ../qt/ankiqt/forms/preferences.py:358
+#: ../qt/ankiqt/forms/preferences.py:363
 msgid "Prefix:"
 msgstr ""
 
-#: ../qt/ankiqt/ui/sync.py:203
+#: ../qt/ankiqt/ui/sync.py:204
 msgid "Preparing full sync..."
 msgstr "מתכונן לסנכרון מלא..."
 
-#: ../qt/ankiqt/forms/clayout.py:325
+#: ../qt/ankiqt/forms/clayout.py:324
 msgid "Preserve whitespace"
 msgstr ""
 
-#: ../qt/ankiqt/forms/clayout.py:324
+#: ../qt/ankiqt/forms/clayout.py:323
 msgid "Prevent duplicates"
 msgstr "המנע מכפילויות"
 
-#: ../qt/ankiqt/forms/preferences.py:356
+#: ../qt/ankiqt/forms/preferences.py:360
 msgid "Prevent edits until answer shown"
 msgstr "מניעת עריכה עד להצגת התשובה"
 
-#: ../qt/ankiqt/forms/clayout.py:323
+#: ../qt/ankiqt/forms/clayout.py:322
 msgid "Prevent empty entries"
 msgstr "מניעת השארת שדה זה ריק"
 
-#: ../qt/ankiqt/forms/clayout.py:327
+#: ../qt/ankiqt/forms/clayout.py:326
 #: ../qt/ankiqt/forms/displayproperties.py:384
 msgid "Preview"
 msgstr "תצוגה מקדימה"
@@ -2333,7 +2369,7 @@ msgstr "תצוגה מקדימה"
 msgid "Preview Cards"
 msgstr "תצוגה מקדימה של הקלפים"
 
-#: ../qt/ankiqt/ui/main.py:3010
+#: ../qt/ankiqt/ui/main.py:3042
 #, python-format
 msgid ""
 "Problems found:\n"
@@ -2343,16 +2379,16 @@ msgstr ""
 "%s"
 
 #: ../qt/ankiqt/ui/graphs.py:255 ../qt/ankiqt/ui/graphs.py:286
-#: ../qt/ankiqt/ui/utils.py:297
+#: ../qt/ankiqt/ui/utils.py:306
 msgid "Processing..."
 msgstr "מבצע..."
 
-#: ../qt/ankiqt/forms/preferences.py:353
+#: ../qt/ankiqt/forms/preferences.py:357
 msgid "Put space between question and answer"
 msgstr "ריווח בין שאלה לתשובה"
 
 #: ../qt/ankiqt/ui/cardlist.py:60 ../qt/ankiqt/ui/cardlist.py:489
-#: ../qt/ankiqt/forms/clayout.py:300
+#: ../qt/ankiqt/forms/clayout.py:299
 msgid "Question"
 msgstr "שאלה"
 
@@ -2372,15 +2408,15 @@ msgstr "גופן שאלה"
 msgid "Question size"
 msgstr "גודל שאלה"
 
-#: ../qt/ankiqt/ui/main.py:1605
+#: ../qt/ankiqt/ui/main.py:1623
 msgid "Randomizing..."
 msgstr "מסדר מחדש באקראי..."
 
-#: ../qt/ankiqt/forms/main.py:1479
+#: ../qt/ankiqt/forms/main.py:1482
 msgid "Re&view Early"
 msgstr "סק&ירה מוקדמת"
 
-#: ../qt/ankiqt/forms/main.py:1576
+#: ../qt/ankiqt/forms/main.py:1579
 msgid ""
 "Record 10 seconds of silence so that the record function can cancel noise"
 msgstr "הקלט 10 שניות של שקט, בכדי שמנגנון ההקלטה יוכל לבטל רעשי רקע."
@@ -2394,16 +2430,16 @@ msgstr "הקלט קול (F5)"
 msgid "Recording...<br>Time: %0.1f"
 msgstr "מקליט...<br>משך: %0.1f"
 
-#: ../qt/ankiqt/ui/cardlist.py:611 ../qt/ankiqt/ui/main.py:2569
+#: ../qt/ankiqt/ui/cardlist.py:611 ../qt/ankiqt/ui/main.py:2586
 #, python-format
 msgid "Redo %s"
 msgstr "בצע מחדש %s"
 
-#: ../qt/ankiqt/ui/graphs.py:238 ../qt/ankiqt/ui/main.py:1308
+#: ../qt/ankiqt/ui/graphs.py:238 ../qt/ankiqt/ui/main.py:1326
 msgid "Refresh"
 msgstr "רענון"
 
-#: ../qt/ankiqt/forms/main.py:1561
+#: ../qt/ankiqt/forms/main.py:1564
 msgid "Release Notes..."
 msgstr "הערות מהדורה..."
 
@@ -2415,11 +2451,11 @@ msgstr "קלפים נותרים"
 msgid "Remaining: "
 msgstr "נותרו: "
 
-#: ../qt/ankiqt/forms/main.py:1556
+#: ../qt/ankiqt/forms/main.py:1559
 msgid "Remove unused space, making the database file smaller"
 msgstr "הסרת שטחים שאינם בשימוש, להקטנת קובץ מאגר הנתונים"
 
-#: ../qt/ankiqt/forms/main.py:1548
+#: ../qt/ankiqt/forms/main.py:1551
 msgid "Repeat &Audio"
 msgstr "חזרת קובץ &קול"
 
@@ -2427,7 +2463,7 @@ msgstr "חזרת קובץ &קול"
 msgid "Repetitions"
 msgstr "חזרות"
 
-#: ../qt/ankiqt/ui/cardlist.py:1109
+#: ../qt/ankiqt/ui/cardlist.py:1113
 msgid "Replacing..."
 msgstr "מחליף..."
 
@@ -2435,7 +2471,7 @@ msgstr "מחליף..."
 msgid "Reps"
 msgstr "חזרות"
 
-#: ../qt/ankiqt/ui/cardlist.py:916 ../qt/ankiqt/forms/reschedule.py:72
+#: ../qt/ankiqt/ui/cardlist.py:920 ../qt/ankiqt/forms/reschedule.py:72
 msgid "Reschedule"
 msgstr "קביעת מועד חדש"
 
@@ -2447,11 +2483,11 @@ msgstr "קבע מועד חדש כקלפים חדשים"
 msgid "Reschedule with initial interval in range:"
 msgstr "קבע מועד חדש במרווח ראשוני בטווח:"
 
-#: ../qt/ankiqt/forms/clayout.py:321
+#: ../qt/ankiqt/forms/clayout.py:320
 msgid "Reverse text direction (RTL)"
 msgstr ""
 
-#: ../qt/ankiqt/ui/main.py:1981
+#: ../qt/ankiqt/ui/main.py:2000
 msgid "Review Mode"
 msgstr ""
 
@@ -2459,15 +2495,15 @@ msgstr ""
 msgid "Review Time"
 msgstr "משך הסקירה"
 
-#: ../qt/ankiqt/forms/clayout.py:318
+#: ../qt/ankiqt/forms/clayout.py:317
 msgid "Reviewing"
 msgstr ""
 
-#: ../qt/ankiqt/forms/main.py:1470
+#: ../qt/ankiqt/forms/main.py:1473
 msgid "Reviews"
 msgstr ""
 
-#: ../qt/ankiqt/ui/main.py:1670
+#: ../qt/ankiqt/ui/main.py:1688
 msgid "Reviews due:"
 msgstr "מועד יעד הסקירה:"
 
@@ -2479,7 +2515,7 @@ msgstr "סקירות היות"
 msgid "Right to Left (RTL)"
 msgstr "מימין לשמאל"
 
-#: ../qt/ankiqt/forms/main.py:1515
+#: ../qt/ankiqt/forms/main.py:1518
 msgid "S&ync"
 msgstr "סנ&כרון"
 
@@ -2488,47 +2524,47 @@ msgstr "סנ&כרון"
 msgid "Sampling silence...<br>Time: %0.1f"
 msgstr "דוגם שקט...<br>משך: %0.1f"
 
-#: ../qt/ankiqt/forms/main.py:1553
+#: ../qt/ankiqt/forms/main.py:1556
 msgid "Save &As..."
 msgstr "שמירה &בשם..."
 
-#: ../qt/ankiqt/ui/main.py:1080
+#: ../qt/ankiqt/ui/main.py:1098
 msgid "Save Deck As"
 msgstr "שמור חפיסה בשם"
 
-#: ../qt/ankiqt/forms/preferences.py:376
+#: ../qt/ankiqt/forms/preferences.py:381
 msgid "Save after adding"
 msgstr "שמור לאחר הוספה"
 
-#: ../qt/ankiqt/forms/preferences.py:375
+#: ../qt/ankiqt/forms/preferences.py:380
 msgid "Save after answering"
 msgstr "שמור לאחר מענה"
 
-#: ../qt/ankiqt/forms/main.py:1540
+#: ../qt/ankiqt/forms/main.py:1543
 msgid "Save cards in a new deck or text file for sharing with others"
 msgstr "שמור קלפים בחפיסה חדשה או בקובץ טקסט לאחר שיתוף עם אחרים"
 
-#: ../qt/ankiqt/forms/main.py:1513
+#: ../qt/ankiqt/forms/main.py:1516
 msgid "Save this deck now"
 msgstr "שמירת חפיסה זו כעת"
 
-#: ../qt/ankiqt/forms/main.py:1554
+#: ../qt/ankiqt/forms/main.py:1557
 msgid "Save this deck, giving it a new name"
 msgstr "שמירת חפיסה זו תחת שם חדש"
 
-#: ../qt/ankiqt/forms/preferences.py:377
+#: ../qt/ankiqt/forms/preferences.py:382
 msgid "Save when closing"
 msgstr "שמור בעת הסגירה"
 
-#: ../qt/ankiqt/forms/preferences.py:385
+#: ../qt/ankiqt/forms/preferences.py:390
 msgid "Saving"
 msgstr "שומר"
 
-#: ../qt/ankiqt/ui/main.py:3045
+#: ../qt/ankiqt/ui/main.py:3077
 msgid "Scan"
 msgstr ""
 
-#: ../qt/ankiqt/ui/main.py:3047
+#: ../qt/ankiqt/ui/main.py:3079
 msgid "Scan+Delete"
 msgstr ""
 
@@ -2549,7 +2585,7 @@ msgstr "בחר &עובדות"
 msgid "Selective Study"
 msgstr ""
 
-#: ../qt/ankiqt/ui/main.py:1704
+#: ../qt/ankiqt/ui/main.py:1722
 msgid "Session Statistics"
 msgstr "סטטיסטיקות שיעור"
 
@@ -2557,11 +2593,11 @@ msgstr "סטטיסטיקות שיעור"
 msgid "Set colour (F7; repeat to choose next; F6 to use)"
 msgstr ""
 
-#: ../qt/ankiqt/forms/main.py:1579
+#: ../qt/ankiqt/forms/main.py:1582
 msgid "Shared Deck..."
 msgstr "חפיסה משותפת..."
 
-#: ../qt/ankiqt/forms/main.py:1581
+#: ../qt/ankiqt/forms/main.py:1584
 msgid "Shared Plugin..."
 msgstr "תוסף משותף..."
 
@@ -2581,15 +2617,15 @@ msgstr "Shift+Alt+m"
 msgid "Show All Cards"
 msgstr "הצג את כל הקלפים"
 
-#: ../qt/ankiqt/ui/main.py:1612
+#: ../qt/ankiqt/ui/main.py:1630
 msgid "Show All Due Cards"
 msgstr ""
 
-#: ../qt/ankiqt/ui/main.py:643 ../qt/ankiqt/forms/main.py:1486
+#: ../qt/ankiqt/ui/main.py:644 ../qt/ankiqt/forms/main.py:1489
 msgid "Show Answer"
 msgstr "הצג תשובה"
 
-#: ../qt/ankiqt/ui/main.py:1613
+#: ../qt/ankiqt/ui/main.py:1631
 msgid "Show Chosen Categories"
 msgstr ""
 
@@ -2597,15 +2633,15 @@ msgstr ""
 msgid "Show advanced options"
 msgstr "הצג אפשרויות מתקדמות"
 
-#: ../qt/ankiqt/forms/preferences.py:392
+#: ../qt/ankiqt/forms/preferences.py:397
 msgid "Show decks with cards due first in browser"
 msgstr "הצג בדפדפן חפיסות עם הקלפים שנועדו להופיע ראשונים"
 
-#: ../qt/ankiqt/forms/preferences.py:352
+#: ../qt/ankiqt/forms/preferences.py:356
 msgid "Show divider between question and answer"
 msgstr "הצג קו מפריד בין שאלה לתשובה"
 
-#: ../qt/ankiqt/forms/preferences.py:355
+#: ../qt/ankiqt/forms/preferences.py:359
 msgid "Show due count and progress during review"
 msgstr "הצג מספר היעד והתקדמות במהלך הסקירה"
 
@@ -2613,19 +2649,19 @@ msgstr "הצג מספר היעד והתקדמות במהלך הסקירה"
 msgid "Show failed cards early"
 msgstr ""
 
-#: ../qt/ankiqt/ui/main.py:1989
+#: ../qt/ankiqt/ui/main.py:2008
 msgid "Show in order added"
 msgstr ""
 
-#: ../qt/ankiqt/ui/main.py:1991
+#: ../qt/ankiqt/ui/main.py:2010
 msgid "Show in random order"
 msgstr ""
 
-#: ../qt/ankiqt/forms/preferences.py:354
+#: ../qt/ankiqt/forms/preferences.py:358
 msgid "Show next time before answer"
 msgstr "הצג את זמן היעד הבא לפני התשובה"
 
-#: ../qt/ankiqt/ui/main.py:1985
+#: ../qt/ankiqt/ui/main.py:2004
 msgid "Show oldest modified first"
 msgstr ""
 
@@ -2637,31 +2673,31 @@ msgstr ""
 msgid "Show preview"
 msgstr "צפיה בתצוגה מקדימה"
 
-#: ../qt/ankiqt/forms/main.py:1526
+#: ../qt/ankiqt/forms/main.py:1529
 msgid "Show some textual statistics about your deck"
 msgstr "הצג מילולית נתונים סטטיסטיים לגבי החפיסה"
 
-#: ../qt/ankiqt/forms/main.py:1533
+#: ../qt/ankiqt/forms/main.py:1536
 msgid "Show statistics about the current card and last card"
 msgstr "הצג נתונים סטטיסטיים לגבי הקלף הנוכחי ולגבי הקלף האחרון"
 
-#: ../qt/ankiqt/forms/preferences.py:388
+#: ../qt/ankiqt/forms/preferences.py:393
 msgid "Show study options on deck load"
 msgstr "הצג אפשרויות למידה עם טעינת חפיסה"
 
-#: ../qt/ankiqt/forms/main.py:1485
+#: ../qt/ankiqt/forms/main.py:1488
 msgid "Show the answer (shortcut key: space or enter)"
 msgstr "הצג את התשובה (קיצור מקלדת: מקש הרווח או enter)"
 
-#: ../qt/ankiqt/forms/main.py:1487
+#: ../qt/ankiqt/forms/main.py:1490
 msgid "Show this card again soon (shortcut key: 1)"
 msgstr "הצג קלף זה שוב בקרוב (קיצור מקלדת: 1)"
 
-#: ../qt/ankiqt/forms/preferences.py:386
+#: ../qt/ankiqt/forms/preferences.py:391
 msgid "Show timer"
 msgstr "הצג שעון"
 
-#: ../qt/ankiqt/forms/preferences.py:389
+#: ../qt/ankiqt/forms/preferences.py:394
 msgid "Show tray icon"
 msgstr "הצג סמל במגש המערכת"
 
@@ -2669,7 +2705,7 @@ msgstr "הצג סמל במגש המערכת"
 msgid "Show/Hide"
 msgstr "הצג/הסתר"
 
-#: ../qt/ankiqt/ui/main.py:2359
+#: ../qt/ankiqt/ui/main.py:2375
 msgid ""
 "Since this can cause many problems with syncing,\n"
 "syncing is disabled until you fix the problem."
@@ -2677,7 +2713,7 @@ msgstr ""
 "מאחר וזה עשוי לגרום לבעיות רבות בסנכרון,\n"
 "יכולת הסינכרון תשותק עד לתיקון הבעיות."
 
-#: ../qt/ankiqt/forms/clayout.py:316
+#: ../qt/ankiqt/forms/clayout.py:315
 msgid "Size"
 msgstr ""
 
@@ -2685,16 +2721,16 @@ msgstr ""
 msgid "Some fields are missing or not unique."
 msgstr "מספר שדות חסרים, או שאינם יחודיים."
 
-#: ../qt/ankiqt/forms/preferences.py:359 ../qt/ankiqt/forms/preferences.py:372
-#: ../qt/ankiqt/forms/preferences.py:384 ../qt/ankiqt/forms/preferences.py:397
+#: ../qt/ankiqt/forms/preferences.py:364 ../qt/ankiqt/forms/preferences.py:377
+#: ../qt/ankiqt/forms/preferences.py:389 ../qt/ankiqt/forms/preferences.py:402
 msgid "Some settings will take effect after you restart Anki."
 msgstr "מספר הגדרות יחולו רק לאחר איתחול אנקי."
 
-#: ../qt/ankiqt/ui/main.py:699
+#: ../qt/ankiqt/ui/main.py:700
 msgid "Soon"
 msgstr "בקרוב"
 
-#: ../qt/ankiqt/forms/clayout.py:322
+#: ../qt/ankiqt/forms/clayout.py:321
 msgid "Sort as numbers in browser"
 msgstr ""
 
@@ -2706,11 +2742,11 @@ msgstr "הסדר:"
 msgid "Sounds/Videos"
 msgstr "צלילים / סרטונים"
 
-#: ../qt/ankiqt/ui/view.py:265
+#: ../qt/ankiqt/ui/view.py:271
 msgid "Start adding your own material."
 msgstr "התחל בהוספת חומרים משלך."
 
-#: ../qt/ankiqt/forms/main.py:1503
+#: ../qt/ankiqt/forms/main.py:1506
 msgid "Startup"
 msgstr "הפעלה"
 
@@ -2718,22 +2754,22 @@ msgstr "הפעלה"
 msgid "Status"
 msgstr "מצב"
 
-#: ../qt/ankiqt/forms/main.py:1546
+#: ../qt/ankiqt/forms/main.py:1549
 msgid "Stop reviewing this card until it's unsuspended in the browser"
 msgstr "חדל מסקירת קלף זה עד שתבוטל השהייתו בדפדפן"
 
-#: ../qt/ankiqt/forms/preferences.py:395
+#: ../qt/ankiqt/forms/preferences.py:400
 msgid "Strip HTML when pasting text"
 msgstr ""
 
-#: ../qt/ankiqt/ui/main.py:1340
+#: ../qt/ankiqt/ui/main.py:1358
 #, python-format
 msgid "Studied <b>%(reps)d card</b> in <b>%(time)s</b> today."
 msgid_plural "Studied <b>%(reps)d cards</b> in <b>%(time)s</b> today."
 msgstr[0] "למדת <b>%(reps)d קלף</b> במשך <b>%(time)s</b> היום."
 msgstr[1] "למדת <b>%(reps)d קלפים</b> במשך <b>%(time)s</b> היום."
 
-#: ../qt/ankiqt/ui/cardlist.py:880 ../qt/ankiqt/ui/main.py:1873
+#: ../qt/ankiqt/ui/cardlist.py:883 ../qt/ankiqt/ui/main.py:1891
 msgid "Suspend"
 msgstr "השהה"
 
@@ -2741,7 +2777,7 @@ msgstr "השהה"
 msgid "Suspend leeches"
 msgstr ""
 
-#: ../qt/ankiqt/forms/main.py:1584
+#: ../qt/ankiqt/forms/main.py:1587
 msgid "Suspend the current fact until the deck is closed and opened again"
 msgstr "השהה עובדה זו עד לסגירת החפיסה ופתיחתה מחדש"
 
@@ -2749,19 +2785,19 @@ msgstr "השהה עובדה זו עד לסגירת החפיסה ופתיחתה �
 msgid "Suspended"
 msgstr "מושהה"
 
-#: ../qt/ankiqt/ui/sync.py:119
+#: ../qt/ankiqt/ui/sync.py:118
 msgid "Sync Finished."
 msgstr ""
 
-#: ../qt/ankiqt/ui/sync.py:234 ../qt/ankiqt/ui/sync.py:253
+#: ../qt/ankiqt/ui/sync.py:235 ../qt/ankiqt/ui/sync.py:254
 msgid "Sync complete."
 msgstr "הסנכרון הסתיים."
 
-#: ../qt/ankiqt/forms/preferences.py:364
+#: ../qt/ankiqt/forms/preferences.py:369
 msgid "Sync on deck open/close"
 msgstr ""
 
-#: ../qt/ankiqt/forms/preferences.py:365
+#: ../qt/ankiqt/forms/preferences.py:370
 msgid "Sync on program open/close"
 msgstr ""
 
@@ -2769,20 +2805,20 @@ msgstr ""
 msgid "Synchronize this deck with AnkiWeb"
 msgstr ""
 
-#: ../qt/ankiqt/forms/main.py:1516
+#: ../qt/ankiqt/forms/main.py:1519
 msgid "Synchronize with Anki Online"
 msgstr ""
 
-#: ../qt/ankiqt/ui/sync.py:187
+#: ../qt/ankiqt/ui/sync.py:186
 #, python-format
 msgid "Syncing <b>%s</b>..."
 msgstr ""
 
-#: ../qt/ankiqt/ui/main.py:2373 ../qt/ankiqt/ui/main.py:2375
+#: ../qt/ankiqt/ui/main.py:2389 ../qt/ankiqt/ui/main.py:2391
 msgid "Syncing Media..."
 msgstr "מסנכרן מדיה..."
 
-#: ../qt/ankiqt/ui/main.py:2177
+#: ../qt/ankiqt/ui/main.py:2193
 msgid ""
 "Syncing sounds and images requires a free file synchronization service like "
 "DropBox. Click help to learn more, and OK to continue syncing."
@@ -2792,17 +2828,13 @@ msgstr ""
 msgid "Tags"
 msgstr "תגיות"
 
-#: ../qt/ankiqt/ui/main.py:1979
+#: ../qt/ankiqt/ui/main.py:1998
 msgid "Tags to cram:"
 msgstr "תגיות לדחיסה:"
 
-#: ../qt/ankiqt/ui/cardlist.py:1462
+#: ../qt/ankiqt/ui/cardlist.py:1466
 msgid "Targets must be unique."
 msgstr "מטרות חייבות להיות יחודיות."
-
-#: ../qt/ankiqt/forms/clayout.py:298
-msgid "Template"
-msgstr ""
 
 #: ../qt/ankiqt/ui/modelproperties.py:159
 #, python-format
@@ -2813,17 +2845,34 @@ msgstr ""
 msgid "Templates"
 msgstr "תבניות"
 
-#: ../qt/ankiqt/forms/main.py:1463 ../qt/ankiqt/forms/main.py:1469
+#: ../qt/ankiqt/ui/clayout.py:79
+msgid "Templates that will be created:"
+msgstr ""
+
+#: ../qt/ankiqt/ui/clayout.py:76
+msgid "Templates used by fact:"
+msgstr ""
+
+#: ../qt/ankiqt/forms/main.py:1466 ../qt/ankiqt/forms/main.py:1472
 msgid "TextLabel"
 msgstr ""
 
-#: ../qt/ankiqt/ui/main.py:2976
+#: ../qt/ankiqt/ui/main.py:933
+msgid "That deck already exists. Overwrite?"
+msgstr ""
+
+#: ../qt/ankiqt/ui/main.py:3008
 msgid ""
 "That doesn't appear to be a public link. You'll be asked again when the "
 "deckis next loaded."
 msgstr ""
 
-#: ../qt/ankiqt/forms/main.py:1471
+#: ../qt/ankiqt/ui/main.py:2673
+#, python-format
+msgid "The %s plugin has been disabled, as Anki supports "
+msgstr ""
+
+#: ../qt/ankiqt/forms/main.py:1474
 msgid ""
 "The <b>number of minutes in a session</b>. When a session is finished, this "
 "screen will be shown again, allowing you to start another session. Choose 0 "
@@ -2832,7 +2881,7 @@ msgstr ""
 "<b>מספר הדקות בשיעור</b>. כאשר מסתיים שיעור, מסך זה יופיע שוב, ויאפשר לך "
 "להתחיל בשיעור נוסף. בחרו 0 כדי לבטל את ההגבלה."
 
-#: ../qt/ankiqt/forms/main.py:1473
+#: ../qt/ankiqt/forms/main.py:1476
 msgid ""
 "The <b>number of questions in a session</b>. When a session is finished, "
 "this screen will be shown again, allowing you to start another session. "
@@ -2840,12 +2889,6 @@ msgid ""
 msgstr ""
 "<b>מספר השאלות בשיעור</b>. כאשר מסתיים שיעור, מסך זה יופיע שוב, ויאפשר לך "
 "להתחיל בשיעור נוסף. בחרו 0 כדי לבטל את ההגבלה."
-
-#: ../qt/ankiqt/ui/main.py:2656
-msgid ""
-"The custom media folder plugin has been disabled, as Anki supports this "
-"natively now. Please visit the preferences screen."
-msgstr ""
 
 #: ../qt/ankiqt/ui/addcards.py:147
 msgid ""
@@ -2855,7 +2898,13 @@ msgstr ""
 "הנתון שהזנת יגרום לשאלה או תשובה\n"
 "ריקות בכל הקלפים."
 
-#: ../qt/ankiqt/forms/main.py:1458
+#: ../qt/ankiqt/ui/main.py:2684
+msgid ""
+"The learn mode plugin has been disabled because it needs to be rewritten to "
+"work with this version of Anki."
+msgstr ""
+
+#: ../qt/ankiqt/forms/main.py:1461
 msgid ""
 "The maximum number of <b>new cards shown per day</b>. The default is 20, to "
 "ensure you don't get overwhelmed with reviews after a few days."
@@ -2863,29 +2912,29 @@ msgstr ""
 "המספר המירבי של <b>קלפים חדשים המוצגים מדי יום</b>. ברירת המחדל נקבעה על 20, "
 "בכדי לוודא שלא תחושו מועמסים יתר על המידה לאחר מספר ימים."
 
-#: ../qt/ankiqt/ui/main.py:1711
+#: ../qt/ankiqt/ui/main.py:1729
 msgid "The number of cards that are waiting to be reviewed today"
 msgstr "מספר הקלפים הממתינים לסקירה היום"
 
-#: ../qt/ankiqt/ui/main.py:1705
+#: ../qt/ankiqt/ui/main.py:1723
 msgid ""
 "The number of cards you studied in the current session (blue) and previous "
 "session (black)"
 msgstr "מספר הקלפים שלמדת בסקירה הנוכחית (כחול) ובסקירה הקודמת (שחור)"
 
-#: ../qt/ankiqt/ui/main.py:1707
+#: ../qt/ankiqt/ui/main.py:1725
 msgid "The number of cards you studied today (blue) and yesterday (black)"
 msgstr "מספר הקלפים שלמדת היום (כחול) ואתמול (שחור)"
 
-#: ../qt/ankiqt/ui/main.py:1709
+#: ../qt/ankiqt/ui/main.py:1727
 msgid "The number of minutes you studied today (blue) and yesterday (black)"
 msgstr "מספר הדקות שלמדת היום (כחול) ואתמול (שחור)"
 
-#: ../qt/ankiqt/ui/main.py:1713
+#: ../qt/ankiqt/ui/main.py:1731
 msgid "The number of new cards that are waiting to be learnt today"
 msgstr "מספר הקלפים הממתינים לך היום"
 
-#: ../qt/ankiqt/ui/main.py:2659
+#: ../qt/ankiqt/ui/main.py:2679
 msgid ""
 "The regenerate reading field plugin has been disabled, as the Japanese "
 "support plugin supports this now. Please download the latest version."
@@ -2901,11 +2950,11 @@ msgstr ""
 msgid "The sync protocol has changed. Please upgrade."
 msgstr "פרוטוקול הסנכרון השתנה. אנא שדרג."
 
-#: ../qt/ankiqt/ui/main.py:2356 ../qt/ankiqt/ui/main.py:2594
+#: ../qt/ankiqt/ui/main.py:2372 ../qt/ankiqt/ui/main.py:2611
 msgid "The time or date on your computer is not correct.\n"
 msgstr "השעה או התאריך במחשב שלך אינם נכונים\n"
 
-#: ../qt/ankiqt/ui/main.py:1715
+#: ../qt/ankiqt/ui/main.py:1733
 msgid "The total number of new cards in the deck"
 msgstr "המספר הכולל של קלפים חדשים בחפיסה"
 
@@ -2953,16 +3002,16 @@ msgid ""
 "Debugging info: %s"
 msgstr ""
 
-#: ../qt/ankiqt/ui/view.py:229
+#: ../qt/ankiqt/ui/view.py:235
 #, python-format
 msgid "This card was due in %s."
 msgstr "קלף זה נועד לסקירה חוזרת בתוך %s."
 
-#: ../qt/ankiqt/ui/main.py:2331
+#: ../qt/ankiqt/ui/main.py:2347
 msgid "This deck already exists on your computer. Overwrite the local copy?"
 msgstr ""
 
-#: ../qt/ankiqt/ui/clayout.py:486
+#: ../qt/ankiqt/ui/clayout.py:510
 #, python-format
 msgid ""
 "This field is used by %d cards. If you delete it,\n"
@@ -2974,11 +3023,11 @@ msgstr ""
 "\n"
 "למחוק בכל זאת?"
 
-#: ../qt/ankiqt/ui/utils.py:200
+#: ../qt/ankiqt/ui/utils.py:209
 msgid "This file exists. Are you sure you want to overwrite it?"
 msgstr "קובץ זה קיים האם ברצונך לשכתב אותו?"
 
-#: ../qt/ankiqt/ui/deckproperties.py:134
+#: ../qt/ankiqt/ui/deckproperties.py:131
 #, python-format
 msgid ""
 "This model is used by %d facts.\n"
@@ -2989,7 +3038,7 @@ msgstr ""
 "אתה בטוח שברצונך למחוקו?\n"
 "אם יימחק, אזי קלפים אלו יועבדו."
 
-#: ../qt/ankiqt/ui/deckproperties.py:127
+#: ../qt/ankiqt/ui/deckproperties.py:124
 #, python-format
 msgid ""
 "This model is used by deck source:\n"
@@ -3000,7 +3049,7 @@ msgstr ""
 "%s\n"
 "עליך להסיר את המקור לפני שתוכל להמשיך."
 
-#: ../qt/ankiqt/ui/main.py:3035
+#: ../qt/ankiqt/ui/main.py:3067
 msgid ""
 "This operation looks through the content of your cards for media, and "
 "registers it so that it can be used with the online and mobile clients.\n"
@@ -3012,7 +3061,7 @@ msgid ""
 "this. Please make a backup if in doubt."
 msgstr ""
 
-#: ../qt/ankiqt/ui/main.py:2996
+#: ../qt/ankiqt/ui/main.py:3028
 msgid ""
 "This operation will find and fix some common problems.<br>\n"
 "<br>\n"
@@ -3047,19 +3096,19 @@ msgstr ""
 "\n"
 "למחוק בכל זאת?"
 
-#: ../qt/ankiqt/ui/main.py:1669
+#: ../qt/ankiqt/ui/main.py:1687
 msgid "Time/day:"
 msgstr "זמן/יום:"
 
-#: ../qt/ankiqt/forms/main.py:1475
+#: ../qt/ankiqt/forms/main.py:1478
 msgid "Timeboxing"
 msgstr ""
 
-#: ../qt/ankiqt/ui/getshared.py:155 ../qt/ankiqt/ui/getshared.py:159
+#: ../qt/ankiqt/ui/getshared.py:160 ../qt/ankiqt/ui/getshared.py:164
 msgid "Title"
 msgstr "כותרת"
 
-#: ../qt/ankiqt/ui/main.py:1848
+#: ../qt/ankiqt/ui/main.py:1866
 msgid ""
 "To display graphs, Anki needs a .dll file which\n"
 "you don't have. Please install:\n"
@@ -3071,7 +3120,7 @@ msgstr ""
 msgid "Today's reviews are finished"
 msgstr "תמו סקירותינו להיום"
 
-#: ../qt/ankiqt/ui/cardlist.py:910 ../qt/ankiqt/ui/cardlist.py:913
+#: ../qt/ankiqt/ui/cardlist.py:914 ../qt/ankiqt/ui/cardlist.py:917
 #: ../qt/ankiqt/forms/cardlist.py:364
 msgid "Toggle Mark"
 msgstr "החלף מצב סימון"
@@ -3080,7 +3129,7 @@ msgstr "החלף מצב סימון"
 msgid "Toggle Suspend"
 msgstr "החלף מצב השהיה"
 
-#: ../qt/ankiqt/ui/cardlist.py:369 ../qt/ankiqt/ui/main.py:1801
+#: ../qt/ankiqt/ui/cardlist.py:369 ../qt/ankiqt/ui/main.py:1819
 msgid "Toggle Toolbar"
 msgstr "החלף מצב סרגל כלים"
 
@@ -3092,7 +3141,7 @@ msgstr "בסך הכל נכון: "
 msgid "Total review time: "
 msgstr "סך זמן הסקירה: "
 
-#: ../qt/ankiqt/ui/sync.py:243
+#: ../qt/ankiqt/ui/sync.py:244
 msgid "Transferring payload..."
 msgstr "מעביר תוכן..."
 
@@ -3109,14 +3158,14 @@ msgstr "סוג:"
 msgid "Unable to add media: %s"
 msgstr ""
 
-#: ../qt/ankiqt/ui/main.py:3091
+#: ../qt/ankiqt/ui/main.py:3123
 #, python-format
 msgid ""
 "Unable to download %s\n"
 "Download aborted."
 msgstr ""
 
-#: ../qt/ankiqt/ui/main.py:1002
+#: ../qt/ankiqt/ui/main.py:1020
 msgid "Unable to load file."
 msgstr "לא ניתן לטעון את הקובץ."
 
@@ -3139,7 +3188,7 @@ msgstr "לא ניתן לשחזור. טעינת החפיסה נכשלה."
 msgid "Underline text (Ctrl+u)"
 msgstr "קו תחתון (Ctrl+u)"
 
-#: ../qt/ankiqt/ui/cardlist.py:605 ../qt/ankiqt/ui/main.py:2563
+#: ../qt/ankiqt/ui/cardlist.py:605 ../qt/ankiqt/ui/main.py:2580
 #, python-format
 msgid "Undo %s"
 msgstr "בטל %s"
@@ -3149,7 +3198,7 @@ msgstr "בטל %s"
 msgid "Unknown error: %s"
 msgstr "שגיאה לא ידועה: %s"
 
-#: ../qt/ankiqt/ui/cardlist.py:891
+#: ../qt/ankiqt/ui/cardlist.py:894
 msgid "Unsuspend"
 msgstr "ביטול השהיה"
 
@@ -3161,7 +3210,7 @@ msgstr ""
 msgid "Update your deck based on matching entries in the file."
 msgstr ""
 
-#: ../qt/ankiqt/ui/main.py:2603
+#: ../qt/ankiqt/ui/main.py:2620
 msgid ""
 "Updating Anki...\n"
 " - you can keep studying\n"
@@ -3171,16 +3220,16 @@ msgstr ""
 " - ניתן להמשיך ללמוד\n"
 " - נא לא לסגור חלון זה"
 
-#: ../qt/ankiqt/ui/main.py:2267 ../qt/ankiqt/ui/main.py:2271
+#: ../qt/ankiqt/ui/main.py:2283 ../qt/ankiqt/ui/main.py:2287
 msgid "Upload"
 msgstr ""
 
-#: ../qt/ankiqt/ui/main.py:2407
+#: ../qt/ankiqt/ui/main.py:2423
 #, python-format
 msgid "Uploaded %dKB to server..."
 msgstr "הועלו %dKB אל השרת..."
 
-#: ../qt/ankiqt/ui/sync.py:229
+#: ../qt/ankiqt/ui/sync.py:230
 msgid "Uploading..."
 msgstr "מעלה..."
 
@@ -3198,15 +3247,15 @@ msgstr "בחירת גופן"
 msgid "Use custom size"
 msgstr "בחירת גודל"
 
-#: ../qt/ankiqt/ui/main.py:3063
+#: ../qt/ankiqt/ui/main.py:3095
 msgid "Used on cards but missing from media folder:"
 msgstr ""
 
-#: ../qt/ankiqt/forms/preferences.py:363 ../qt/ankiqt/forms/preferences.py:369
+#: ../qt/ankiqt/forms/preferences.py:368 ../qt/ankiqt/forms/preferences.py:374
 msgid "Username"
 msgstr "שם משתמש"
 
-#: ../qt/ankiqt/ui/main.py:942
+#: ../qt/ankiqt/ui/main.py:960
 msgid "Username:"
 msgstr "שם משתמש:"
 
@@ -3215,7 +3264,7 @@ msgstr "שם משתמש:"
 msgid "Version %s"
 msgstr "גרסה %s"
 
-#: ../qt/ankiqt/ui/main.py:675
+#: ../qt/ankiqt/ui/main.py:676
 msgid "Very Easy"
 msgstr "קל מאוד"
 
@@ -3223,19 +3272,19 @@ msgstr "קל מאוד"
 msgid "Very high priority"
 msgstr ""
 
-#: ../qt/ankiqt/forms/main.py:1489
+#: ../qt/ankiqt/forms/main.py:1492
 msgid "Wait a little longer next time (shortcut key: 2)"
 msgstr "חכה מעט יותר בפעם הבאה (קיצור מקלדת: 2)"
 
-#: ../qt/ankiqt/forms/main.py:1493
+#: ../qt/ankiqt/forms/main.py:1496
 msgid "Wait a lot longer next time (shortcut key: 4)"
 msgstr "חכה הרבה יותר בפעם הבאה (קיצור מקלדת: 4)"
 
-#: ../qt/ankiqt/forms/main.py:1491
+#: ../qt/ankiqt/forms/main.py:1494
 msgid "Wait longer next time (shortcut key: 3)"
 msgstr "חכה יותר בפעם הבאה  (קיצור מקלדת: 3)"
 
-#: ../qt/ankiqt/ui/view.py:263
+#: ../qt/ankiqt/ui/view.py:269
 msgid "Welcome to Anki!"
 msgstr "ברוכים הבאים לאנקי!"
 
@@ -3250,11 +3299,11 @@ msgid ""
 "from:<p>%(cont)s"
 msgstr "נכתב ע\"י דאמיאן אלמס, עם תיקונים, תרגום ועיצוב מאת:<p>%(cont)s"
 
-#: ../qt/ankiqt/forms/main.py:1455
+#: ../qt/ankiqt/forms/main.py:1458
 msgid "X"
 msgstr "X"
 
-#: ../qt/ankiqt/ui/main.py:2262
+#: ../qt/ankiqt/ui/main.py:2278
 #, python-format
 msgid ""
 "You are about to upload <b>%s</b>\n"
@@ -3267,17 +3316,17 @@ msgstr ""
 msgid "You didn't specify anything to occlude."
 msgstr "לא ציינת מה לחסום."
 
-#: ../qt/ankiqt/ui/main.py:1853
+#: ../qt/ankiqt/ui/main.py:1871
 msgid ""
 "Your version of Matplotlib is broken.\n"
 "Please see http://ichi2.net/anki/wiki/MatplotlibBroken"
 msgstr "גרסת Matplotlib שבשימוש שבורה."
 
-#: ../qt/ankiqt/forms/preferences.py:382
+#: ../qt/ankiqt/forms/preferences.py:387
 msgid "backups of each deck"
 msgstr "גיבוי כל החפיסות"
 
-#: ../qt/ankiqt/forms/preferences.py:378
+#: ../qt/ankiqt/forms/preferences.py:383
 msgid "cards"
 msgstr "קלפים"
 
@@ -3289,11 +3338,11 @@ msgstr "קלפים"
 msgid "days"
 msgstr "ימים"
 
-#: ../qt/ankiqt/ui/main.py:2592
+#: ../qt/ankiqt/ui/main.py:2609
 msgid "early"
 msgstr "מוקדם"
 
-#: ../qt/ankiqt/forms/preferences.py:379
+#: ../qt/ankiqt/forms/preferences.py:384
 msgid "facts"
 msgstr "עובדות"
 
@@ -3314,7 +3363,7 @@ msgstr "בעוד %s"
 msgid "label"
 msgstr "תוית"
 
-#: ../qt/ankiqt/ui/main.py:2590
+#: ../qt/ankiqt/ui/main.py:2607
 msgid "late"
 msgstr "מאוחר"
 
@@ -3330,6 +3379,10 @@ msgstr "ממופה ל-<b>תגיות</b>"
 #: ../qt/ankiqt/forms/deckproperties.py:447
 #: ../qt/ankiqt/forms/deckproperties.py:454
 msgid "minutes"
+msgstr ""
+
+#: ../qt/ankiqt/ui/main.py:926
+msgid "mydeck"
 msgstr ""
 
 #: ../qt/ankiqt/forms/cardlist.py:325
@@ -3691,6 +3744,9 @@ msgstr ""
 
 #~ msgid "ID"
 #~ msgstr "ID"
+
+#~ msgid "Import cards from text files, Anki files and more"
+#~ msgstr "יבא קלפים מקבצי טקסט, קבצי אנקי ועוד"
 
 #~ msgid "Inactive Tags"
 #~ msgstr "תגיות לא פעילות"
