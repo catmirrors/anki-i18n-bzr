@@ -8,14 +8,14 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2011-01-03 13:49+0900\n"
-"PO-Revision-Date: 2011-01-02 07:32+0000\n"
-"Last-Translator: Damien Elmes <Unknown>\n"
+"PO-Revision-Date: 2011-01-04 03:16+0000\n"
+"Last-Translator: jnnk <Unknown>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Launchpad-Export-Date: 2011-01-03 05:10+0000\n"
+"X-Launchpad-Export-Date: 2011-01-04 14:18+0000\n"
 "X-Generator: Launchpad (build Unknown)\n"
 
 #: ../lib/anki/sound.py:252
@@ -190,7 +190,7 @@ msgid ""
 "%(new)s"
 msgstr ""
 "<style>b { color: #00f; }</style>\n"
-"내일 이맘때 예정된 카드:<br>\n"
+"내일 이 시간에는:<br>\n"
 "%(wait)s<br>\n"
 "%(new)s"
 
@@ -402,7 +402,7 @@ msgstr "DingsBums?! 묶음 (*.dbxml)"
 #: ../lib/anki/media.py:254
 #, python-format
 msgid "Download %d..."
-msgstr ""
+msgstr "%d개 다운로드..."
 
 #: ../lib/anki/stats.py:275
 msgid "Due"
@@ -697,20 +697,19 @@ msgstr "다음 복습 예정일은 <b>%s</b> 뒤입니다."
 #, python-format
 msgid "There is <b>%d delayed</b> card."
 msgid_plural "There are <b>%d delayed</b> cards."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "현재 <b>연기된 카드 %d개</b>가 있습니다."
 
 #: ../lib/anki/deck.py:1118
 #, python-format
 msgid "There will be <b>%d new</b> card."
 msgid_plural "There will be <b>%d new</b> cards."
-msgstr[0] "새 카드 <b>%d개</b>."
+msgstr[0] "<b>새 카드 %d개</b>가 예정되었습니다."
 
 #: ../lib/anki/deck.py:1121
 #, python-format
 msgid "There will be <b>%s review</b>."
 msgid_plural "There will be <b>%s reviews</b>."
-msgstr[0] "복습할 카드 <b>%s개</b>."
+msgstr[0] "<b>복습할 카드 %s개</b>가 예정되었습니다."
 
 #: ../lib/anki/stats.py:291
 msgid "Total Time"
@@ -772,6 +771,14 @@ msgid ""
 "If you have syncing disabled in the preferences, you can ignore this "
 "message. (ERR-0101)"
 msgstr ""
+"동기화를 할 때, 앙키는 서버와 사용자 컴퓨터 사이에 같은 묶음 이름을 사용합니다. '%(dname)s' 묶음을 서버의 "
+"'%(sname)s' 묶음과 동기화하도록 설정했기 때문에 동기화가 임시 중단되었습니다.\n"
+"\n"
+"온라인에 있는 묶음의 변경 사항을 유지하고 싶다면, 파일>다운로드>개인 묶음을 선택해서 온라인 버전을 다운로드하세요.\n"
+"\n"
+"현재 컴퓨터에 있는 묶음을 유지하고 싶다면, 설정>묶음 속성>동기화를 활성화시키세요.\n"
+"\n"
+"동기화를 하지 않도록 설정해 놓은 상태라면, 이 메시지를 무시해도 괜찮습니다. (ERR-0101)"
 
 #: ../lib/anki/stats.py:338
 msgid "Young cards: <!--card count-->"
