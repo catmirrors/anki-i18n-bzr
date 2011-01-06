@@ -7,18 +7,18 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2010-12-28 01:25+0900\n"
-"PO-Revision-Date: 2011-01-01 12:23+0000\n"
-"Last-Translator: jnnk <Unknown>\n"
+"POT-Creation-Date: 2011-01-03 13:49+0900\n"
+"PO-Revision-Date: 2011-01-04 20:37+0000\n"
+"Last-Translator: Damien Elmes <Unknown>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Launchpad-Export-Date: 2011-01-02 05:06+0000\n"
+"X-Launchpad-Export-Date: 2011-01-05 04:52+0000\n"
 "X-Generator: Launchpad (build Unknown)\n"
 
-#: ../lib/anki/sound.py:278
+#: ../lib/anki/sound.py:252
 msgid ""
 "\n"
 "Error processing audio.\n"
@@ -41,7 +41,7 @@ msgstr ""
 msgid "%s ago"
 msgstr "%s 전"
 
-#: ../lib/anki/deck.py:1717
+#: ../lib/anki/deck.py:1720
 #, python-format
 msgid "%s copy"
 msgstr "%s 복사"
@@ -166,7 +166,7 @@ msgstr "<b>%(a)d</b> (<b>%(b)s</b>/일)"
 msgid "<b>%(a)s</b>/day, <b>%(b)s</b>/mon"
 msgstr "<b>%(a)s</b>/일, <b>%(b)s</b>/월"
 
-#: ../lib/anki/deck.py:1182
+#: ../lib/anki/deck.py:1181
 #, python-format
 msgid ""
 "<div style=\"white-space: normal;\">\n"
@@ -181,7 +181,7 @@ msgstr ""
 "%(spaceSusp)s\n"
 "</div>"
 
-#: ../lib/anki/deck.py:1114
+#: ../lib/anki/deck.py:1113
 #, python-format
 msgid ""
 "<style>b { color: #00f; }</style>\n"
@@ -190,7 +190,7 @@ msgid ""
 "%(new)s"
 msgstr ""
 "<style>b { color: #00f; }</style>\n"
-"내일 이맘때 예정된 카드:<br>\n"
+"내일 이 시간에는:<br>\n"
 "%(wait)s<br>\n"
 "%(new)s"
 
@@ -257,7 +257,7 @@ msgstr "평균 간격: "
 msgid "Basic"
 msgstr "Basic"
 
-#: ../lib/anki/deck.py:3197
+#: ../lib/anki/deck.py:3212
 #, python-format
 msgid ""
 "Because '%s' has been moved or copied, automatic synchronisation has been "
@@ -285,7 +285,7 @@ msgstr "카드 서식"
 msgid "Cards in tab-separated text file (*.txt)"
 msgstr "탭으로 구분한 카드 텍스트 파일 (*.txt)"
 
-#: ../lib/anki/deck.py:3383
+#: ../lib/anki/deck.py:3401
 msgid ""
 "Cards with corrupt or missing facts have been placed into new facts. Your "
 "scheduling info and card content has been preserved, but the original layout "
@@ -302,11 +302,11 @@ msgstr "가운데"
 msgid "Changed"
 msgstr "변경"
 
-#: ../lib/anki/deck.py:1780
+#: ../lib/anki/deck.py:1783
 msgid "Changing cards..."
 msgstr "카드 바꾸는 중..."
 
-#: ../lib/anki/deck.py:1740
+#: ../lib/anki/deck.py:1743
 msgid "Changing fields..."
 msgstr "필드 바꾸는 중..."
 
@@ -314,11 +314,11 @@ msgstr "필드 바꾸는 중..."
 msgid "Check Media DB"
 msgstr "미디어 DB 검사"
 
-#: ../lib/anki/deck.py:3250
+#: ../lib/anki/deck.py:3268
 msgid "Checking integrity..."
 msgstr "완전성 검사 중..."
 
-#: ../lib/anki/deck.py:3260
+#: ../lib/anki/deck.py:3278
 msgid "Checking schema..."
 msgstr "스키마 검사 중..."
 
@@ -334,11 +334,11 @@ msgstr "파일 형식을 판단할 수 없습니다."
 msgid "CueCard Deck (*.wcu)"
 msgstr "CueCard 묶음 (*.wcu)"
 
-#: ../lib/anki/deck.py:4505
+#: ../lib/anki/deck.py:4523
 msgid "Custom failed cards handling"
 msgstr "틀린 카드는 따로 정한 대로 처리"
 
-#: ../lib/anki/deck.py:3253
+#: ../lib/anki/deck.py:3271
 msgid ""
 "Database file is damaged.\n"
 "Please restore from automatic backup (see FAQ)."
@@ -355,7 +355,7 @@ msgstr "묶음 통계"
 msgid "Deck created: <b>%s</b> ago<br>"
 msgstr "묶음 생성: <b>%s</b> 전<br>"
 
-#: ../lib/anki/deck.py:4455
+#: ../lib/anki/deck.py:4473
 msgid "Deck is corrupt."
 msgstr "묶음이 손상됐습니다."
 
@@ -363,33 +363,33 @@ msgstr "묶음이 손상됐습니다."
 msgid "Deck life"
 msgstr "만든 날부터"
 
-#: ../lib/anki/deck.py:3674
+#: ../lib/anki/deck.py:3692
 msgid "Deck missing core table"
 msgstr "묶음에 핵심 테이블이 없음"
 
-#: ../lib/anki/deck.py:3263
+#: ../lib/anki/deck.py:3281
 msgid "Deck was missing a model"
 msgstr "묶음에 모델이 없었음"
 
-#: ../lib/anki/deck.py:3332
+#: ../lib/anki/deck.py:3350
 #, python-format
 msgid "Deleted %d dangling field"
 msgid_plural "Deleted %d dangling fields"
 msgstr[0] "찌꺼기 필드 %d개 삭제"
 
-#: ../lib/anki/deck.py:3287
+#: ../lib/anki/deck.py:3305
 #, python-format
 msgid "Deleted %d fact with missing fields"
 msgid_plural "Deleted %d facts with missing fields"
 msgstr[0] "필드가 없는 지식 %d개 삭제"
 
-#: ../lib/anki/deck.py:3323
+#: ../lib/anki/deck.py:3341
 #, python-format
 msgid "Deleted %d fact with no cards"
 msgid_plural "Deleted %d facts with no cards"
 msgstr[0] "카드가 없는 지식 %d개 삭제"
 
-#: ../lib/anki/deck.py:3277
+#: ../lib/anki/deck.py:3295
 #, python-format
 msgid "Deleted %d field with missing field model"
 msgid_plural "Deleted %d fields with missing field model"
@@ -402,7 +402,7 @@ msgstr "DingsBums?! 묶음 (*.dbxml)"
 #: ../lib/anki/media.py:254
 #, python-format
 msgid "Download %d..."
-msgstr ""
+msgstr "%d개 다운로드..."
 
 #: ../lib/anki/stats.py:275
 msgid "Due"
@@ -431,7 +431,7 @@ msgstr "탭으로 구분한 지식 텍스트 파일 (*.txt)"
 msgid "File %d..."
 msgstr "%d 파일..."
 
-#: ../lib/anki/deck.py:3728
+#: ../lib/anki/deck.py:3746
 msgid "File is in use by another process"
 msgstr "다른 프로세스가 파일을 사용하고 있습니다."
 
@@ -536,7 +536,7 @@ msgstr "Mnemosyne 묶음 (*.mem)"
 msgid "Model Tags"
 msgstr "모델 태그"
 
-#: ../lib/anki/deck.py:1129
+#: ../lib/anki/deck.py:1128
 msgid "No cards are due."
 msgstr "예정된 카드가 없습니다."
 
@@ -548,19 +548,19 @@ msgstr "먼저 카드를 등록하세요."
 msgid "Please save in UTF-8 format. Click help for info."
 msgstr "UTF-8 형식으로 저장하세요. 도움말을 보려면 클릭하세요."
 
-#: ../lib/anki/deck.py:3525
+#: ../lib/anki/deck.py:3543
 msgid "Processing..."
 msgstr "처리 중..."
 
-#: ../lib/anki/deck.py:3355
+#: ../lib/anki/deck.py:3373
 msgid "Rebuilding QA cache..."
 msgstr "QA 캐시 재구성 중..."
 
-#: ../lib/anki/deck.py:3344
+#: ../lib/anki/deck.py:3362
 msgid "Rebuilding tag cache..."
 msgstr "태그 캐시 재구성 중..."
 
-#: ../lib/anki/deck.py:3373
+#: ../lib/anki/deck.py:3391
 msgid "Rebuilding types..."
 msgstr "형식 다시 재구성 중..."
 
@@ -568,19 +568,19 @@ msgstr "형식 다시 재구성 중..."
 msgid "Recent Work"
 msgstr "최근 복습 횟수"
 
-#: ../lib/anki/deck.py:3296
+#: ../lib/anki/deck.py:3314
 #, python-format
 msgid "Recovered %d card with missing fact"
 msgid_plural "Recovered %d cards with missing fact"
 msgstr[0] "지식을 찾을 수 없는 카드 %d개 복구 완료"
 
-#: ../lib/anki/deck.py:3306
+#: ../lib/anki/deck.py:3324
 #, python-format
 msgid "Recovered %d card with no card template"
 msgid_plural "Recovered %d cards with no card template"
 msgstr[0] "카드 서식이 없는 카드 %d개 복구 완료"
 
-#: ../lib/anki/deck.py:3317
+#: ../lib/anki/deck.py:3335
 #, python-format
 msgid "Recovered %d card with wrong card template"
 msgid_plural "Recovered %d cards with wrong card template"
@@ -590,19 +590,19 @@ msgstr[0] "카드 서식이 잘못된 카드 %d개 복구 완료"
 msgid "Recovery"
 msgstr "복구"
 
-#: ../lib/anki/deck.py:4492
+#: ../lib/anki/deck.py:4510
 msgid "Review cards from largest interval"
 msgstr "복습할 카드는 간격이 넓은 것부터"
 
-#: ../lib/anki/deck.py:4493
+#: ../lib/anki/deck.py:4511
 msgid "Review cards from smallest interval"
 msgstr "복습할 카드는 간격이 좁은 것부터"
 
-#: ../lib/anki/deck.py:4494
+#: ../lib/anki/deck.py:4512
 msgid "Review cards in order due"
 msgstr "복습할 카드는 예정된 순서대로"
 
-#: ../lib/anki/deck.py:4495
+#: ../lib/anki/deck.py:4513
 msgid "Review cards in random order"
 msgstr "복습할 카드는 무작위로"
 
@@ -614,51 +614,51 @@ msgstr "복습 횟수"
 msgid "Right"
 msgstr "오른쪽"
 
-#: ../lib/anki/deck.py:4501
+#: ../lib/anki/deck.py:4519
 msgid "Show failed cards at end"
 msgstr "틀린 카드는 마지막에 다시 보기"
 
-#: ../lib/anki/deck.py:4502
+#: ../lib/anki/deck.py:4520
 msgid "Show failed cards in 10 minutes"
 msgstr "틀린 카드는 10분 뒤에 보기"
 
-#: ../lib/anki/deck.py:4504
+#: ../lib/anki/deck.py:4522
 msgid "Show failed cards in 3 days"
 msgstr "틀린 카드는 3일 뒤에 보기"
 
-#: ../lib/anki/deck.py:4503
+#: ../lib/anki/deck.py:4521
 msgid "Show failed cards in 8 hours"
 msgstr "틀린 카드는 8시간 뒤에 보기"
 
-#: ../lib/anki/deck.py:4500
+#: ../lib/anki/deck.py:4518
 msgid "Show failed cards soon"
 msgstr "틀린 카드는 곧 다시 보기"
 
-#: ../lib/anki/deck.py:4486
+#: ../lib/anki/deck.py:4504
 msgid "Show new cards after all other cards"
 msgstr "새 카드는 복습할 카드 다음에"
 
-#: ../lib/anki/deck.py:4487
+#: ../lib/anki/deck.py:4505
 msgid "Show new cards before reviews"
 msgstr "새 카드는 복습할 카드보다 먼저"
 
-#: ../lib/anki/deck.py:4479
+#: ../lib/anki/deck.py:4497
 msgid "Show new cards in order added"
 msgstr "새 카드는 추가한 순서대로"
 
-#: ../lib/anki/deck.py:4478
+#: ../lib/anki/deck.py:4496
 msgid "Show new cards in random order"
 msgstr "새 카드는 무작위로"
 
-#: ../lib/anki/deck.py:4480
+#: ../lib/anki/deck.py:4498
 msgid "Show new cards in reverse order added"
 msgstr "새 카드는 추가한 순서의 반대로"
 
-#: ../lib/anki/deck.py:1179
+#: ../lib/anki/deck.py:1178
 msgid "Some cards are inactive or suspended."
 msgstr "일부 카드가 비활성화돼 있거나 보류 중입니다."
 
-#: ../lib/anki/deck.py:4485
+#: ../lib/anki/deck.py:4503
 msgid "Spread new cards out through reviews"
 msgstr "새 카드와 복습할 카드를 섞기"
 
@@ -680,7 +680,7 @@ msgid ""
 "disable all but one card template."
 msgstr "현재 가져오기 기능은 카드 서식이 하나만 활성화되있을 때만 작동합니다. 카드 서식 하나만 빼고 나머지는 전부 꺼주세요."
 
-#: ../lib/anki/deck.py:3269
+#: ../lib/anki/deck.py:3287
 msgid "The current model didn't exist"
 msgstr "현재 모델은 존재하지 않습니다"
 
@@ -688,29 +688,28 @@ msgstr "현재 모델은 존재하지 않습니다"
 msgid "The file was not in UTF8 format."
 msgstr "파일 포맷이 UTF8가 아닙니다."
 
-#: ../lib/anki/deck.py:1126
+#: ../lib/anki/deck.py:1125
 #, python-format
 msgid "The next review is in <b>%s</b>."
 msgstr "다음 복습 예정일은 <b>%s</b> 뒤입니다."
 
-#: ../lib/anki/deck.py:1172
+#: ../lib/anki/deck.py:1171
 #, python-format
 msgid "There is <b>%d delayed</b> card."
 msgid_plural "There are <b>%d delayed</b> cards."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "현재 <b>연기된 카드 %d개</b>가 있습니다."
 
-#: ../lib/anki/deck.py:1119
+#: ../lib/anki/deck.py:1118
 #, python-format
 msgid "There will be <b>%d new</b> card."
 msgid_plural "There will be <b>%d new</b> cards."
-msgstr[0] "새 카드 <b>%d개</b>."
+msgstr[0] "<b>새 카드 %d개</b>가 예정되었습니다."
 
-#: ../lib/anki/deck.py:1122
+#: ../lib/anki/deck.py:1121
 #, python-format
 msgid "There will be <b>%s review</b>."
 msgid_plural "There will be <b>%s reviews</b>."
-msgstr[0] "복습할 카드 <b>%s개</b>."
+msgstr[0] "<b>복습할 카드 %s개</b>가 예정되었습니다."
 
 #: ../lib/anki/stats.py:291
 msgid "Total Time"
@@ -724,7 +723,7 @@ msgstr "전체 카드:"
 msgid "Total number of facts:"
 msgstr "전체 지식:"
 
-#: ../lib/anki/deck.py:1386
+#: ../lib/anki/deck.py:1389
 msgid "Unknown"
 msgstr "알 수 없음"
 
@@ -736,11 +735,11 @@ msgstr "본 적 없는 카드:"
 msgid "Updating cards..."
 msgstr "카드 업데이트 중..."
 
-#: ../lib/anki/deck.py:3350
+#: ../lib/anki/deck.py:3368
 msgid "Updating ordinals..."
 msgstr "서수 갱신..."
 
-#: ../lib/anki/deck.py:3347
+#: ../lib/anki/deck.py:3365
 msgid "Updating priorities..."
 msgstr "우선 순위 업데이트 중..."
 
@@ -752,11 +751,11 @@ msgstr "참조 문구 업데이트 중..."
 msgid "Updating..."
 msgstr "업데이트 중..."
 
-#: ../lib/anki/deck.py:3940
+#: ../lib/anki/deck.py:3958
 msgid "Upgrading Deck..."
 msgstr "묶음 업그레이드 중..."
 
-#: ../lib/anki/deck.py:4317
+#: ../lib/anki/deck.py:4335
 #, python-format
 msgid ""
 "When syncing, Anki now uses the same deck name on the server as the deck "
@@ -772,6 +771,14 @@ msgid ""
 "If you have syncing disabled in the preferences, you can ignore this "
 "message. (ERR-0101)"
 msgstr ""
+"동기화를 할 때, 앙키는 서버와 사용자 컴퓨터 사이에 같은 묶음 이름을 사용합니다. '%(dname)s' 묶음을 서버의 "
+"'%(sname)s' 묶음과 동기화하도록 설정했기 때문에 동기화가 임시 중단되었습니다.\n"
+"\n"
+"온라인에 있는 묶음의 변경 사항을 유지하고 싶다면, 파일>다운로드>개인 묶음을 선택해서 온라인 버전을 다운로드하세요.\n"
+"\n"
+"현재 컴퓨터에 있는 묶음을 유지하고 싶다면, 설정>묶음 속성>동기화를 활성화시키세요.\n"
+"\n"
+"동기화를 하지 않도록 설정해 놓은 상태라면, 이 메시지를 무시해도 괜찮습니다. (ERR-0101)"
 
 #: ../lib/anki/stats.py:338
 msgid "Young cards: <!--card count-->"
@@ -810,7 +817,7 @@ msgid "rep"
 msgid_plural "reps"
 msgstr[0] "반복"
 
-#: ../lib/anki/deck.py:1157
+#: ../lib/anki/deck.py:1156
 msgid "unknown"
 msgstr "알 수 없음"
 
