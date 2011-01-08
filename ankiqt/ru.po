@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: 0.9.9.8.4\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2011-01-06 14:24+0900\n"
-"PO-Revision-Date: 2011-01-06 23:08+0000\n"
+"PO-Revision-Date: 2011-01-07 15:01+0000\n"
 "Last-Translator: Evgeny <Unknown>\n"
 "Language-Team: JKL\n"
 "MIME-Version: 1.0\n"
@@ -12,7 +12,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
 "n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
-"X-Launchpad-Export-Date: 2011-01-07 05:11+0000\n"
+"X-Launchpad-Export-Date: 2011-01-08 05:10+0000\n"
 "X-Generator: Launchpad (build Unknown)\n"
 "Language: ru\n"
 
@@ -151,8 +151,9 @@ msgstr[2] "%d групп"
 #, python-format
 msgid "%d missing."
 msgid_plural "%d missing."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d отсутствует."
+msgstr[1] "%d отсутствует."
+msgstr[2] "%d отсутствует."
 
 #: ../qt/ankiqt/ui/cardlist.py:600
 #, python-format
@@ -429,7 +430,7 @@ msgstr "&Вернуть отложенные карточки"
 
 #: ../qt/ankiqt/forms/clayout.py:309 ../qt/ankiqt/forms/modelproperties.py:111
 msgid "&Up"
-msgstr ""
+msgstr "&Выше"
 
 #: ../qt/ankiqt/forms/importing.py:102
 msgid "&Update"
@@ -472,8 +473,9 @@ msgstr "<a href='http://ichi2.net/anki/'>Посетить веб-сайт про
 #, python-format
 msgid "<b>%d</b> new card"
 msgid_plural "<b>%d</b> new cards"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "<b>%d</b> новая карточка"
+msgstr[1] "<b>%d</b> новые карточки"
+msgstr[2] "<b>%d</b> новых карточек"
 
 #: ../qt/ankiqt/ui/main.py:2261
 #, python-format
@@ -498,8 +500,9 @@ msgstr ""
 #, python-format
 msgid "<b><font color=#0000ff>%d</font></b> review"
 msgid_plural "<b><font color=#0000ff>%d</font></b> reviews"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "<b><font color=#0000ff>%d</font></b> повторение"
+msgstr[1] "<b><font color=#0000ff>%d</font></b> повторения"
+msgstr[2] "<b><font color=#0000ff>%d</font></b> повторений"
 
 #: ../qt/ankiqt/forms/preferences.py:379
 msgid "<b>Autosaving</b>"
@@ -510,6 +513,9 @@ msgid ""
 "<b>Backups</b><br>Decks are backed up when they are opened or synchronised, "
 "and only if they have been modified since the last backup."
 msgstr ""
+"<b>Резервные копии</b><br>Резервные копии колод создаются, когда они "
+"открываются или синхронизируются, и только в том случае, если колоды были "
+"изменены после предыдущего резервного копирования."
 
 #: ../qt/ankiqt/ui/modelchooser.py:51
 msgid "<b>Cards</b>:"
@@ -521,7 +527,7 @@ msgstr "<b>Колода</b>"
 
 #: ../qt/ankiqt/forms/main.py:1463 ../qt/ankiqt/forms/main.py:1469
 msgid "<b>Display Order:</b>"
-msgstr ""
+msgstr "<b>Порядок отображения:</b>"
 
 #: ../qt/ankiqt/ui/main.py:1254
 msgid "<b>Due<br>Today</b>"
@@ -561,7 +567,7 @@ msgstr "<b>Высота линий</b>:"
 
 #: ../qt/ankiqt/forms/main.py:1468
 msgid "<b>Max Failed Cards:</b>"
-msgstr ""
+msgstr "<b>Неотвеченных карточек до:</b>"
 
 #: ../qt/ankiqt/forms/preferences.py:362
 msgid "<b>Media</b>"
@@ -609,7 +615,7 @@ msgstr "<b>Повторение</b>"
 
 #: ../qt/ankiqt/forms/main.py:1464 ../qt/ankiqt/forms/main.py:1470
 msgid "<b>Selective Study:</b>"
-msgstr ""
+msgstr "<b>Выборочное изучение:</b>"
 
 #: ../qt/ankiqt/forms/main.py:1475
 msgid "<b>Session limit (minutes):</b>"
@@ -624,6 +630,8 @@ msgid ""
 "<b>Synchronisation</b><a href=\"http://anki.ichi2.net/\"><br>Create a free "
 "account</a>."
 msgstr ""
+"<b>Синхронизация</b><a href=\"http://anki.ichi2.net/\"><br>Бесплатно "
+"зарегистрироваться</a>."
 
 #: ../qt/ankiqt/forms/deckproperties.py:429
 msgid "<b>Synchronization</b>"
@@ -720,7 +728,7 @@ msgstr "<h1>Обозреватель колод</h1>"
 
 #: ../qt/ankiqt/ui/sync.py:287
 msgid "<h1>Download Personal Deck</h1>"
-msgstr ""
+msgstr "<h1>Загрузить личную колоду</h1>"
 
 #: ../qt/ankiqt/ui/graphs.py:193
 msgid "<h1>Due</h1>"
@@ -869,6 +877,10 @@ msgid ""
 "(command+click on a Mac), choose DropBox>Copy Public Link, and paste the "
 "link into Anki."
 msgstr ""
+"Файл, названный right-click-me.txt, был помещён в общедоступную папку "
+"DropBox. После щелчка на OK будет показана эта папка. Пожалуйста, щёлкните "
+"на этом файле правой кнопкой (Command+щелчок для Mac), выберите DropBox>Copy "
+"Public Link и вставьте эту ссылку в Anki."
 
 #: ../qt/ankiqt/forms/about.py:42
 msgid "About Anki"
@@ -962,7 +974,7 @@ msgstr "Не помню"
 
 #: ../qt/ankiqt/forms/clayout.py:302
 msgid "Alignment"
-msgstr ""
+msgstr "Выравнивание"
 
 #: ../qt/ankiqt/ui/cardlist.py:1105
 msgid "All Fields"
@@ -974,7 +986,7 @@ msgstr "Все повторения"
 
 #: ../qt/ankiqt/ui/clayout.py:82
 msgid "All templates:"
-msgstr ""
+msgstr "Все шаблоны:"
 
 #: ../qt/ankiqt/forms/clayout.py:305
 msgid "Allow the answer to be blank"
@@ -1602,7 +1614,7 @@ msgstr "Не просить меня вводить ответ"
 
 #: ../qt/ankiqt/forms/clayout.py:311 ../qt/ankiqt/forms/modelproperties.py:113
 msgid "Dow&n"
-msgstr ""
+msgstr "&Ниже"
 
 #: ../qt/ankiqt/forms/main.py:1485
 msgid "Download"
@@ -1665,7 +1677,7 @@ msgstr "Ожидающие"
 #: ../qt/ankiqt/ui/main.py:1369
 #, python-format
 msgid "Due: %(rev)s, %(new)s"
-msgstr ""
+msgstr "Ожидается: %(rev)s, %(new)s"
 
 #: ../qt/ankiqt/ui/cardlist.py:1203
 #, python-format
@@ -1887,7 +1899,7 @@ msgstr "Первый просмотр"
 
 #: ../qt/ankiqt/forms/clayout.py:300
 msgid "Flip"
-msgstr ""
+msgstr "Отразить"
 
 #: ../qt/ankiqt/forms/clayout.py:314
 msgid "Font"
@@ -2037,6 +2049,8 @@ msgstr "Импортирование..."
 #: ../qt/ankiqt/ui/main.py:3106
 msgid "In media folder but not used by any cards:"
 msgstr ""
+"Есть в папке для изображений и звуков, но не используются ни в одной из "
+"карточек:"
 
 #: ../qt/ankiqt/forms/main.py:1568
 msgid "Inactive &Tags..."
@@ -2056,7 +2070,7 @@ msgstr ""
 
 #: ../qt/ankiqt/forms/deckproperties.py:436
 msgid "Initial button 3 interval"
-msgstr ""
+msgstr "Изначальная зарежка для кнопки 3"
 
 #: ../qt/ankiqt/forms/deckproperties.py:435
 msgid "Initial button 4 interval"
@@ -2201,7 +2215,7 @@ msgstr "Отмеченные"
 
 #: ../qt/ankiqt/forms/deckproperties.py:446
 msgid "Mature bonus"
-msgstr ""
+msgstr "Вознаграждение для старых карточек"
 
 #: ../qt/ankiqt/forms/reschedule.py:77
 msgid "Max"
@@ -2613,7 +2627,7 @@ msgstr "Перепланировать с первоначальным инте�
 
 #: ../qt/ankiqt/forms/clayout.py:320
 msgid "Reverse text direction (RTL)"
-msgstr ""
+msgstr "Направлеине текста справа-налево"
 
 #: ../qt/ankiqt/ui/main.py:2000
 msgid "Review Mode"
@@ -2692,11 +2706,11 @@ msgstr "Сохранение"
 
 #: ../qt/ankiqt/ui/main.py:3079
 msgid "Scan"
-msgstr ""
+msgstr "Просмотреть"
 
 #: ../qt/ankiqt/ui/main.py:3081
 msgid "Scan+Delete"
-msgstr ""
+msgstr "Просмотреть+Удалить"
 
 #: ../qt/ankiqt/forms/cardlist.py:317 ../qt/ankiqt/forms/getshared.py:89
 #: ../qt/ankiqt/forms/share.py:75
@@ -2988,7 +3002,7 @@ msgstr "Цели должны быть уникальными."
 #: ../qt/ankiqt/ui/modelproperties.py:160
 #, python-format
 msgid "Template_%d"
-msgstr ""
+msgstr "Шаблон_%d"
 
 #: ../qt/ankiqt/forms/changemodel.py:78
 msgid "Templates"
@@ -3000,11 +3014,11 @@ msgstr "Шаблоны, которые будут созданы:"
 
 #: ../qt/ankiqt/ui/clayout.py:76
 msgid "Templates used by fact:"
-msgstr ""
+msgstr "Используемые шаблоны:"
 
 #: ../qt/ankiqt/forms/main.py:1466 ../qt/ankiqt/forms/main.py:1472
 msgid "TextLabel"
-msgstr ""
+msgstr "Текст"
 
 #: ../qt/ankiqt/ui/main.py:933
 msgid "That deck already exists. Overwrite?"
@@ -3019,7 +3033,7 @@ msgstr ""
 #: ../qt/ankiqt/ui/main.py:2675
 #, python-format
 msgid "The %s plugin has been disabled, as Anki supports "
-msgstr ""
+msgstr "Плагин %s был отключён, поскольку Anki поддерживает "
 
 #: ../qt/ankiqt/forms/main.py:1474
 msgid ""
@@ -3054,6 +3068,8 @@ msgid ""
 "The learn mode plugin has been disabled because it needs to be rewritten to "
 "work with this version of Anki."
 msgstr ""
+"Блок режима обучения был отключён, поскольку требуется его переписать для "
+"того, чтобы он работал с этой версией Anki."
 
 #: ../qt/ankiqt/forms/main.py:1461
 msgid ""
@@ -3097,6 +3113,9 @@ msgid ""
 "The regenerate reading field plugin has been disabled, as the Japanese "
 "support plugin supports this now. Please download the latest version."
 msgstr ""
+"Блок преобразования области чтения был отключён, поскольку теперь это "
+"обеспечивается блоком поддержки японского. Пожалуйста, загрузите последнюю "
+"версию."
 
 #: ../qt/ankiqt/ui/sync.py:77
 msgid ""
@@ -3166,6 +3185,12 @@ msgid ""
 "\n"
 "Debugging info: %s"
 msgstr ""
+"Произошла ошибка соединения. Если это неоднократно повторяется, то, "
+"пожалуйста, \n"
+"попробуйте временно отключить Ваш сетевой экран, или соединиться из другого "
+"места.\n"
+"\n"
+"Сведения для отладки: %s"
 
 #: ../qt/ankiqt/ui/view.py:235
 #, python-format
@@ -3226,6 +3251,17 @@ msgid ""
 "is not on your cards, the media will be deleted, and there is no way to undo "
 "this. Please make a backup if in doubt."
 msgstr ""
+"Эта процедура просматривает содержимое Ваших карточек на наличие изображений "
+"и звуков и отмечает их таким образом, что они могут быть использованы с "
+"сетевой и мобильной версиями.\n"
+"\n"
+"Если Вы выберите Просмотреть+Удалить, то все изображения и звуки в Вашей "
+"папке для таких файлов, которые не используются в карточках будут удалены. "
+"Пожалуйста, помните, что файл считаются использованными только в том случае, "
+"когда он применяется на стороне вопроса или ответа карточки. Если файл "
+"применяется в области, которая не находится на ваших карточках, то он будет "
+"удалён и его нельзя будет обратно вернуть. Пожалуйста, сделайте резервную "
+"копию, если у Вас есть сомнения."
 
 #: ../qt/ankiqt/ui/main.py:3030
 msgid ""
@@ -3271,7 +3307,7 @@ msgstr "Время/день:"
 
 #: ../qt/ankiqt/forms/main.py:1478
 msgid "Timeboxing"
-msgstr ""
+msgstr "Временны́е рамки"
 
 #: ../qt/ankiqt/ui/getshared.py:160 ../qt/ankiqt/ui/getshared.py:164
 msgid "Title"
@@ -3333,6 +3369,8 @@ msgid ""
 "Unable to download %s\n"
 "Download aborted."
 msgstr ""
+"Не удаётся загрузить %s\n"
+"Загрузка отменена."
 
 #: ../qt/ankiqt/ui/main.py:1020
 msgid "Unable to load file."
@@ -3378,6 +3416,7 @@ msgstr ""
 #: ../qt/ankiqt/forms/importup.py:54
 msgid "Update your deck based on matching entries in the file."
 msgstr ""
+"Обновить Вашу колоду на основе совпадающих записей в указанном файле."
 
 #: ../qt/ankiqt/ui/main.py:2622
 msgid ""
@@ -3419,6 +3458,7 @@ msgstr "Использовать пользовательский масштаб
 #: ../qt/ankiqt/ui/main.py:3097
 msgid "Used on cards but missing from media folder:"
 msgstr ""
+"Использовано в карточках, но отсутствует в папке для изображений и звуков:"
 
 #: ../qt/ankiqt/forms/preferences.py:368 ../qt/ankiqt/forms/preferences.py:374
 msgid "Username"
@@ -3500,6 +3540,10 @@ msgid ""
 "the online copy of this deck.\n"
 "Are you sure?"
 msgstr ""
+"Вы собираетесь загрузить <b>%s</b>\n"
+"в AnkiOnline. Это действие перезапишет\n"
+"копию колоды в Сети.\n"
+"Вы уверены?"
 
 #: ../qt/ankiqt/ui/facteditor.py:862
 msgid "You didn't specify anything to occlude."
@@ -3574,7 +3618,7 @@ msgstr ""
 
 #: ../qt/ankiqt/ui/main.py:926
 msgid "mydeck"
-msgstr ""
+msgstr "моя колода"
 
 #: ../qt/ankiqt/forms/cardlist.py:325
 msgid "toolBar"
