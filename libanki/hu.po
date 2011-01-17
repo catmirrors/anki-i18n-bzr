@@ -7,18 +7,18 @@ msgid ""
 msgstr ""
 "Project-Id-Version: anki\n"
 "Report-Msgid-Bugs-To: FULL NAME <EMAIL@ADDRESS>\n"
-"POT-Creation-Date: 2011-01-12 16:33+0900\n"
-"PO-Revision-Date: 2010-09-04 08:30+0000\n"
-"Last-Translator: Damien Elmes <Unknown>\n"
+"POT-Creation-Date: 2011-01-14 02:56+0900\n"
+"PO-Revision-Date: 2011-01-15 12:16+0000\n"
+"Last-Translator: TheBigT <Unknown>\n"
 "Language-Team: Hungarian <hu@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Launchpad-Export-Date: 2011-01-13 04:57+0000\n"
+"X-Launchpad-Export-Date: 2011-01-16 05:10+0000\n"
 "X-Generator: Launchpad (build 12177)\n"
 
-#: ../lib/anki/sound.py:254
+#: ../lib/anki/sound.py:275
 msgid ""
 "\n"
 "Error processing audio.\n"
@@ -269,7 +269,7 @@ msgstr "Átlagos intervallum: "
 msgid "Basic"
 msgstr "Alap"
 
-#: ../lib/anki/deck.py:3162
+#: ../lib/anki/deck.py:3173
 #, python-format
 msgid ""
 "Because '%s' has been moved or copied, automatic synchronisation has been "
@@ -277,6 +277,11 @@ msgid ""
 "\n"
 "You can disable this check in Settings>Preferences>Network."
 msgstr ""
+"Mivel a '%s' csomag átmozgatásra vagy átmásolásra került, az automatikus "
+"szinkronizálást kikapcsoltam (ERR-0100).\n"
+"\n"
+"Kikapcsolhatod ezt az ellenőrzést a Beállítások>Beállítások>Hálózat "
+"képernyőn."
 
 #: ../lib/anki/stats.py:464
 msgid "Card Ease"
@@ -294,12 +299,15 @@ msgstr "Kártyasablon"
 msgid "Cards in tab-separated text file (*.txt)"
 msgstr "Kártyák tab-bal tördelt szövegfájlban (*.txt)"
 
-#: ../lib/anki/deck.py:3351
+#: ../lib/anki/deck.py:3362
 msgid ""
 "Cards with corrupt or missing facts have been placed into new facts. Your "
 "scheduling info and card content has been preserved, but the original layout "
 "of the facts has been lost."
 msgstr ""
+"A sérült vagy hiányzó tényekre hivatkozó kártyákhoz új tényeket hoztam "
+"létre. A korábbi időzítési információ és kártyatartalom megmaradt, de a "
+"tények egyes részletei elveszhettek."
 
 #: ../lib/anki/models.py:28
 msgid "Center"
@@ -321,11 +329,11 @@ msgstr "Mezők módosítása..."
 msgid "Check Media DB"
 msgstr "Media DB ellenőrzése"
 
-#: ../lib/anki/deck.py:3218
+#: ../lib/anki/deck.py:3229
 msgid "Checking integrity..."
 msgstr "Integritás vizsgálata..."
 
-#: ../lib/anki/deck.py:3228
+#: ../lib/anki/deck.py:3239
 msgid "Checking schema..."
 msgstr "Séma ellenőrzése..."
 
@@ -341,11 +349,11 @@ msgstr "Nem sikerült megállapítani a fájlformátumot."
 msgid "CueCard Deck (*.wcu)"
 msgstr "CueCard Csomag (*.wcu)"
 
-#: ../lib/anki/deck.py:4473
+#: ../lib/anki/deck.py:4499
 msgid "Custom failed cards handling"
 msgstr "Az elrontott kártyákat egyedi módon kezeli"
 
-#: ../lib/anki/deck.py:3221
+#: ../lib/anki/deck.py:3232
 msgid ""
 "Database file is damaged.\n"
 "Please restore from automatic backup (see FAQ)."
@@ -362,44 +370,44 @@ msgstr "Csomagstatisztikák"
 msgid "Deck created: <b>%s</b> ago<br>"
 msgstr "Csomag kora: <b>%s</b><br>"
 
-#: ../lib/anki/deck.py:4423
+#: ../lib/anki/deck.py:4449
 msgid "Deck is corrupt."
-msgstr "A pakli sérült."
+msgstr "A csomag sérült."
 
 #: ../lib/anki/stats.py:390 ../lib/anki/stats.py:400 ../lib/anki/stats.py:423
 msgid "Deck life"
 msgstr "A kezdetektől"
 
-#: ../lib/anki/deck.py:3642
+#: ../lib/anki/deck.py:3653
 msgid "Deck missing core table"
-msgstr "A pakli központi táblája hiányzik"
+msgstr "A csomag központi táblája hiányzik"
 
-#: ../lib/anki/deck.py:3231
+#: ../lib/anki/deck.py:3242
 msgid "Deck was missing a model"
 msgstr "A csomagból hiányzott egy modell"
 
-#: ../lib/anki/deck.py:3300
+#: ../lib/anki/deck.py:3311
 #, python-format
 msgid "Deleted %d dangling field"
 msgid_plural "Deleted %d dangling fields"
 msgstr[0] "%d csellengő mező törölve"
 msgstr[1] "%d csellengő mező törölve"
 
-#: ../lib/anki/deck.py:3255
+#: ../lib/anki/deck.py:3266
 #, python-format
 msgid "Deleted %d fact with missing fields"
 msgid_plural "Deleted %d facts with missing fields"
 msgstr[0] "%d tény törölve hiányzó mezők miatt"
 msgstr[1] "%d tény törölve hiányzó mezők miatt"
 
-#: ../lib/anki/deck.py:3291
+#: ../lib/anki/deck.py:3302
 #, python-format
 msgid "Deleted %d fact with no cards"
 msgid_plural "Deleted %d facts with no cards"
 msgstr[0] "%d kártya nélküli tétel törölve"
 msgstr[1] "%d kártya nélküli tétel törölve"
 
-#: ../lib/anki/deck.py:3245
+#: ../lib/anki/deck.py:3256
 #, python-format
 msgid "Deleted %d field with missing field model"
 msgid_plural "Deleted %d fields with missing field model"
@@ -410,10 +418,10 @@ msgstr[1] "%d modell nélküli mező törölve"
 msgid "DingsBums?! Deck (*.dbxml)"
 msgstr ""
 
-#: ../lib/anki/media.py:254
+#: ../lib/anki/media.py:256
 #, python-format
 msgid "Download %d..."
-msgstr ""
+msgstr "Letöltés %d..."
 
 #: ../lib/anki/stats.py:275
 msgid "Due"
@@ -437,12 +445,12 @@ msgstr "Exportálás..."
 msgid "Facts in tab-separated text file (*.txt)"
 msgstr "Tételek tabulátorral tagolt szövegfájlban (*.txt)"
 
-#: ../lib/anki/media.py:225
+#: ../lib/anki/media.py:227
 #, python-format
 msgid "File %d..."
-msgstr ""
+msgstr "File %d..."
 
-#: ../lib/anki/deck.py:3696
+#: ../lib/anki/deck.py:3707
 msgid "File is in use by another process"
 msgstr "A fájlt másik folyamat használja"
 
@@ -558,20 +566,22 @@ msgstr "Kérlek, előbb adj hozzá néhány kártyát."
 #: ../lib/anki/importing/csvfile.py:45
 msgid "Please save in UTF-8 format. Click help for info."
 msgstr ""
+"Kérlek UTF-8 formátumban ments. Klikkelj a Segítség gombra további "
+"információért."
 
-#: ../lib/anki/deck.py:3493
+#: ../lib/anki/deck.py:3504
 msgid "Processing..."
 msgstr "Feldolgozás..."
 
-#: ../lib/anki/deck.py:3323
+#: ../lib/anki/deck.py:3334
 msgid "Rebuilding QA cache..."
 msgstr "QA gyorsítótár újraépítése..."
 
-#: ../lib/anki/deck.py:3312
+#: ../lib/anki/deck.py:3323
 msgid "Rebuilding tag cache..."
 msgstr "Címkegyorsítótár újraépítése..."
 
-#: ../lib/anki/deck.py:3341
+#: ../lib/anki/deck.py:3352
 msgid "Rebuilding types..."
 msgstr "Típusok újraépítése..."
 
@@ -579,44 +589,44 @@ msgstr "Típusok újraépítése..."
 msgid "Recent Work"
 msgstr "Legutóbbi munka"
 
-#: ../lib/anki/deck.py:3264
+#: ../lib/anki/deck.py:3275
 #, python-format
 msgid "Recovered %d card with missing fact"
 msgid_plural "Recovered %d cards with missing fact"
-msgstr[0] ""
-msgstr[1] ""
-
-#: ../lib/anki/deck.py:3274
-#, python-format
-msgid "Recovered %d card with no card template"
-msgid_plural "Recovered %d cards with no card template"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Rendbehoztam %d kártyát, amelyek hiányzó tényre hivatkoztak"
+msgstr[1] "Rendbehoztam %d kártyát, amelyek hiányzó tényre hivatkoztak"
 
 #: ../lib/anki/deck.py:3285
 #, python-format
+msgid "Recovered %d card with no card template"
+msgid_plural "Recovered %d cards with no card template"
+msgstr[0] "Rendbehoztam %d kártyát, amelyek hiányzó sablonra hivatkoztak"
+msgstr[1] "Rendbehoztam %d kártyát, amelyek hiányzó sablonra hivatkoztak"
+
+#: ../lib/anki/deck.py:3296
+#, python-format
 msgid "Recovered %d card with wrong card template"
 msgid_plural "Recovered %d cards with wrong card template"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Rendbehoztam %d kártyát, amelyek hibás sablonra hivatkoztak"
+msgstr[1] "Rendbehoztam %d kártyát, amelyek hibás sablonra hivatkoztak"
 
 #: ../lib/anki/stdmodels.py:46
 msgid "Recovery"
-msgstr ""
+msgstr "Rendbehozatal"
 
-#: ../lib/anki/deck.py:4460
+#: ../lib/anki/deck.py:4486
 msgid "Review cards from largest interval"
 msgstr "A régebben látott kártyát hamarabb mutassa"
 
-#: ../lib/anki/deck.py:4461
+#: ../lib/anki/deck.py:4487
 msgid "Review cards from smallest interval"
 msgstr "A kevésbé rég látott kártyákat mutassa előbb"
 
-#: ../lib/anki/deck.py:4462
+#: ../lib/anki/deck.py:4488
 msgid "Review cards in order due"
 msgstr "A kártyákat esedékesség szerint mutassa"
 
-#: ../lib/anki/deck.py:4463
+#: ../lib/anki/deck.py:4489
 msgid "Review cards in random order"
 msgstr "A kártyákat véletlen sorrendben mutassa"
 
@@ -628,51 +638,51 @@ msgstr "Megtekintve"
 msgid "Right"
 msgstr "Jobb"
 
-#: ../lib/anki/deck.py:4469
+#: ../lib/anki/deck.py:4495
 msgid "Show failed cards at end"
 msgstr "Az elrontott kártyákat a végén mutassa"
 
-#: ../lib/anki/deck.py:4470
+#: ../lib/anki/deck.py:4496
 msgid "Show failed cards in 10 minutes"
 msgstr "Az elrontott kártyákat 10 perc múlva mutassa"
 
-#: ../lib/anki/deck.py:4472
+#: ../lib/anki/deck.py:4498
 msgid "Show failed cards in 3 days"
 msgstr "Az elrontott kártyákat 3 nap múlva mutassa"
 
-#: ../lib/anki/deck.py:4471
+#: ../lib/anki/deck.py:4497
 msgid "Show failed cards in 8 hours"
 msgstr "Az elrontott kártyákat 8 óra múlva mutassa"
 
-#: ../lib/anki/deck.py:4468
+#: ../lib/anki/deck.py:4494
 msgid "Show failed cards soon"
 msgstr "Az elrontott kártyákat azonnal mutassa"
 
-#: ../lib/anki/deck.py:4454
+#: ../lib/anki/deck.py:4480
 msgid "Show new cards after all other cards"
 msgstr "Az új kártyákat a többi kártya után mutassa"
 
-#: ../lib/anki/deck.py:4455
+#: ../lib/anki/deck.py:4481
 msgid "Show new cards before reviews"
 msgstr "Az új kártyákat a többi kártya előtt mutassa"
 
-#: ../lib/anki/deck.py:4447
+#: ../lib/anki/deck.py:4473
 msgid "Show new cards in order added"
 msgstr "Az újakat a hozzáadás sorrendjében mutassa"
 
-#: ../lib/anki/deck.py:4446
+#: ../lib/anki/deck.py:4472
 msgid "Show new cards in random order"
 msgstr "Az újakat véletlen sorrendben mutassa"
 
-#: ../lib/anki/deck.py:4448
+#: ../lib/anki/deck.py:4474
 msgid "Show new cards in reverse order added"
 msgstr "Az újakat a hozzáadás fordított sorrendjében mutassa"
 
 #: ../lib/anki/deck.py:1128
 msgid "Some cards are inactive or suspended."
-msgstr ""
+msgstr "Egyes kártyák inaktívak vagy fel vannak függesztve."
 
-#: ../lib/anki/deck.py:4453
+#: ../lib/anki/deck.py:4479
 msgid "Spread new cards out through reviews"
 msgstr "Az új kártyákat keverje a leckébe"
 
@@ -696,7 +706,7 @@ msgstr ""
 "A jelenlegi importáló csak egyetlen aktív kártyasablont támogat. Tiltsd le "
 "egy kivételével az összes kártyasablont."
 
-#: ../lib/anki/deck.py:3237
+#: ../lib/anki/deck.py:3248
 msgid "The current model didn't exist"
 msgstr "A jelenlegi modell nem létezett"
 
@@ -713,8 +723,8 @@ msgstr "A következő lecke <b>%s</b> múlva lesz."
 #, python-format
 msgid "There is <b>%d delayed</b> card."
 msgid_plural "There are <b>%d delayed</b> cards."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Van még <b>%d darab</b> késleltetett kártya."
+msgstr[1] "Van még <b>%d darab</b> késleltetett kártya."
 
 #: ../lib/anki/deck.py:1058
 #, python-format
@@ -750,31 +760,31 @@ msgstr "Ismeretlen"
 msgid "Unseen cards:"
 msgstr "Nem látott kártyák:"
 
-#: ../lib/anki/media.py:260
+#: ../lib/anki/media.py:262
 msgid "Updating cards..."
-msgstr ""
+msgstr "Kártyák frissítése folyamatban..."
 
-#: ../lib/anki/deck.py:3318
+#: ../lib/anki/deck.py:3329
 msgid "Updating ordinals..."
 msgstr "Sorszámok feltöltése..."
 
-#: ../lib/anki/deck.py:3315
+#: ../lib/anki/deck.py:3326
 msgid "Updating priorities..."
 msgstr "Prioritások frissítése..."
 
-#: ../lib/anki/media.py:259
+#: ../lib/anki/media.py:261
 msgid "Updating references..."
-msgstr ""
+msgstr "Hivatkozások frissítése folyamatban..."
 
 #: ../lib/anki/importing/__init__.py:79
 msgid "Updating..."
-msgstr ""
+msgstr "Frissítés folyamatban..."
 
-#: ../lib/anki/deck.py:3908
+#: ../lib/anki/deck.py:3911
 msgid "Upgrading Deck..."
 msgstr "Csomag frissítése..."
 
-#: ../lib/anki/deck.py:4285
+#: ../lib/anki/deck.py:4288
 #, python-format
 msgid ""
 "When syncing, Anki now uses the same deck name on the server as the deck "
@@ -790,6 +800,21 @@ msgid ""
 "If you have syncing disabled in the preferences, you can ignore this "
 "message. (ERR-0101)"
 msgstr ""
+"A szinkronizálás során az Anki mostantól mindig ugyanazt a csomag nevet "
+"használja a szerveren és a helyi számítógépen. Mivel korábban a '%(dname)s' "
+"csomag a szerveren levő '%(sname)s' csomaggal szinkronizálódott, a csomag "
+"szinkronizálását átmenetileg kikapcsoltam.\n"
+"\n"
+"Ha meg akarod tartani a változásokat a szerveren levő változatban, használd "
+"a Fájl>Letöltés>Saját csomagok opciót és töltsd le a szerveren levő "
+"verziót.\n"
+"\n"
+"Ha a helyi számítógépen levő változatot szeretnéd megtartani, akkor "
+"egyszerűen kapcsold vissza a szinkronizálást a Beállítások>Csomag "
+"tulajdonságai>Szinkronizálás képernyőn.\n"
+"\n"
+"Ha a szinkronizálást korábban kikapcsoltad, figyelmen kívül hagyhatod ezt az "
+"üzenetet. (ERR-0101)"
 
 #: ../lib/anki/stats.py:338
 msgid "Young cards: <!--card count-->"
