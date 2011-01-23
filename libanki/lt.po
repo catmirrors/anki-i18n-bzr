@@ -8,15 +8,15 @@ msgstr ""
 "Project-Id-Version: anki\n"
 "Report-Msgid-Bugs-To: FULL NAME <EMAIL@ADDRESS>\n"
 "POT-Creation-Date: 2011-01-21 08:40+0900\n"
-"PO-Revision-Date: 2011-01-12 09:18+0000\n"
-"Last-Translator: Damien Elmes <Unknown>\n"
+"PO-Revision-Date: 2011-01-22 20:10+0000\n"
+"Last-Translator: Immanuel Asmus <Unknown>\n"
 "Language-Team: Lithuanian <lt@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
 "(n%100<10 || n%100>=20) ? 1 : 2;\n"
-"X-Launchpad-Export-Date: 2011-01-22 05:05+0000\n"
+"X-Launchpad-Export-Date: 2011-01-23 05:03+0000\n"
 "X-Generator: Launchpad (build 12177)\n"
 
 #: ../lib/anki/sound.py:278
@@ -40,7 +40,7 @@ msgstr ""
 #: ../lib/anki/stats.py:272 ../lib/anki/stats.py:279 ../lib/anki/stats.py:302
 #, python-format
 msgid "%s ago"
-msgstr "%s atgal"
+msgstr "prieš %s"
 
 #: ../lib/anki/deck.py:1675
 #, python-format
@@ -53,13 +53,15 @@ msgid "%s day"
 msgid_plural "%s days"
 msgstr[0] "%s diena"
 msgstr[1] "%s dienos"
+msgstr[2] "%s dienų"
 
 #: ../lib/anki/utils.py:44
 #, python-format
 msgid "%s day<!--after>"
 msgid_plural "%s days<!--after>"
-msgstr[0] "%s diena<!--after>"
-msgstr[1] "%s dienos<!--after>"
+msgstr[0] "%s dienos"
+msgstr[1] "%s dienų"
+msgstr[2] "%s dienų"
 
 #: ../lib/anki/utils.py:36
 #, python-format
@@ -67,13 +69,15 @@ msgid "%s hour"
 msgid_plural "%s hours"
 msgstr[0] "%s valanda"
 msgstr[1] "%s valandos"
+msgstr[2] "%s valandų"
 
 #: ../lib/anki/utils.py:45
 #, python-format
 msgid "%s hour<!--after>"
 msgid_plural "%s hours<!--after>"
-msgstr[0] "%s valanda<!--after>"
-msgstr[1] "%s valandos<!--after>"
+msgstr[0] "%s valandos"
+msgstr[1] "%s valandų"
+msgstr[2] "%s valandų"
 
 #: ../lib/anki/utils.py:37
 #, python-format
@@ -81,13 +85,15 @@ msgid "%s minute"
 msgid_plural "%s minutes"
 msgstr[0] "%s minutė"
 msgstr[1] "%s minutės"
+msgstr[2] "%s minučių"
 
 #: ../lib/anki/utils.py:46
 #, python-format
 msgid "%s minute<!--after>"
 msgid_plural "%s minutes<!--after>"
-msgstr[0] "%s minutė<!--after>"
-msgstr[1] "%s minutės<!--after>"
+msgstr[0] "%s minutės"
+msgstr[1] "%s minučių"
+msgstr[2] "%s minučių"
 
 #: ../lib/anki/utils.py:34
 #, python-format
@@ -95,13 +101,15 @@ msgid "%s month"
 msgid_plural "%s months"
 msgstr[0] "%s mėnuo"
 msgstr[1] "%s mėnesiai"
+msgstr[2] "mėnesių"
 
 #: ../lib/anki/utils.py:43
 #, python-format
 msgid "%s month<!--after>"
 msgid_plural "%s months<!--after>"
-msgstr[0] "%s mėnuo<!--after>"
-msgstr[1] "%s mėnesai<!--after>"
+msgstr[0] "%s mėnesio"
+msgstr[1] "%s mėnesių"
+msgstr[2] "%s mėnesių"
 
 #: ../lib/anki/utils.py:38
 #, python-format
@@ -109,13 +117,15 @@ msgid "%s second"
 msgid_plural "%s seconds"
 msgstr[0] "%s sekundė"
 msgstr[1] "%s sekundės"
+msgstr[2] "%s sekundžių"
 
 #: ../lib/anki/utils.py:47
 #, python-format
 msgid "%s second<!--after>"
 msgid_plural "%s seconds<!--after>"
-msgstr[0] "%s sekundė<!--after>"
-msgstr[1] "%s sekundės<!--after>"
+msgstr[0] "%s sekundės"
+msgstr[1] "%s sekundžių"
+msgstr[2] "%s sekundžių"
 
 #: ../lib/anki/utils.py:33
 #, python-format
@@ -123,13 +133,15 @@ msgid "%s year"
 msgid_plural "%s years"
 msgstr[0] "%s metai"
 msgstr[1] "%s metai"
+msgstr[2] "%s metų"
 
 #: ../lib/anki/utils.py:42
 #, python-format
 msgid "%s year<!--after>"
 msgid_plural "%s years<!--after>"
-msgstr[0] "%s metai<!--after>"
-msgstr[1] "%s metai<!--after>"
+msgstr[0] "%s metų"
+msgstr[1] "%s metų"
+msgstr[2] "%s metų"
 
 #: ../lib/anki/utils.py:53
 #, python-format
@@ -239,7 +251,7 @@ msgstr "Anki kaladė (*.anki)"
 
 #: ../lib/anki/deck.py:765
 msgid "Answer Card"
-msgstr "Atsakytų kortelių"
+msgstr "Atsakymo kortelė"
 
 #: ../lib/anki/stats.py:418
 msgid "Average Added"
@@ -264,7 +276,7 @@ msgstr "Vidutinis koeficientas: %.2f"
 
 #: ../lib/anki/stats.py:344
 msgid "Average interval: "
-msgstr "Intervalo vidurkis: "
+msgstr "Intervalų vidurkis: "
 
 #: ../lib/anki/stdmodels.py:31
 msgid "Basic"
@@ -278,6 +290,10 @@ msgid ""
 "\n"
 "You can disable this check in Settings>Preferences>Network."
 msgstr ""
+"'%s' perkelta arba kopijuota, todėl automatinė sinchronizacija išjungta (ERR-"
+"0100).\n"
+"\n"
+"Jūs galite išjungti šį patikrinimą per Settings>Preferences>Network."
 
 #: ../lib/anki/stats.py:464
 msgid "Card Ease"
@@ -301,6 +317,8 @@ msgid ""
 "scheduling info and card content has been preserved, but the original layout "
 "of the facts has been lost."
 msgstr ""
+"Kortelės priklausiančios sugedusiems ar trūkstantiems faktams buvo įdėta į "
+"naujus faktus. Kortelių intervales ir turinį išsaugojo, bet išvaizda pamesta."
 
 #: ../lib/anki/models.py:28
 msgid "Center"
@@ -336,7 +354,7 @@ msgstr "Teisingų atsakymų"
 
 #: ../lib/anki/importing/csvfile.py:91
 msgid "Couldn't determine format of file."
-msgstr "Nepavyko nustatyti failo formatą"
+msgstr "Nepavyko nustatyti failo formatą."
 
 #: ../lib/anki/importing/__init__.py:370
 msgid "CueCard Deck (*.wcu)"
@@ -361,7 +379,7 @@ msgstr "Kaladės statistika"
 #: ../lib/anki/stats.py:320
 #, python-format
 msgid "Deck created: <b>%s</b> ago<br>"
-msgstr "Kaladė sukurta: <b>%s</b> atgal<br>"
+msgstr "Kaladė sukurta: prieš <b>%s</b> <br>"
 
 #: ../lib/anki/deck.py:4453
 msgid "Deck is corrupt."
@@ -385,6 +403,7 @@ msgid "Deleted %d dangling field"
 msgid_plural "Deleted %d dangling fields"
 msgstr[0] "Panaikintas %d nereikalingas laukas"
 msgstr[1] "Panaikinti %d nereikalingi laukai"
+msgstr[2] "Panaikinti %d nereikalingų laukų"
 
 #: ../lib/anki/deck.py:3271
 #, python-format
@@ -392,6 +411,7 @@ msgid "Deleted %d fact with missing fields"
 msgid_plural "Deleted %d facts with missing fields"
 msgstr[0] "Panaikintas %d faktas su nenurodytais laukais"
 msgstr[1] "Panaikinti %d faktai su nenurodytais laukais"
+msgstr[2] "Panaikinti %d faktų su nenurodytais laukais"
 
 #: ../lib/anki/deck.py:3307
 #, python-format
@@ -399,6 +419,7 @@ msgid "Deleted %d fact with no cards"
 msgid_plural "Deleted %d facts with no cards"
 msgstr[0] "Panaikintas %d faktas be kortelių"
 msgstr[1] "Panaikinti %d faktai be kortelių"
+msgstr[2] "Panaikinti %d faktų be kortelių"
 
 #: ../lib/anki/deck.py:3261
 #, python-format
@@ -406,15 +427,16 @@ msgid "Deleted %d field with missing field model"
 msgid_plural "Deleted %d fields with missing field model"
 msgstr[0] "Panaikintas %d laukas be modelio"
 msgstr[1] "Panaikinti %d laukai be modelio"
+msgstr[2] "Panaikinti %d laukų be modelio"
 
 #: ../lib/anki/importing/__init__.py:372
 msgid "DingsBums?! Deck (*.dbxml)"
-msgstr ""
+msgstr "DingsBums?! Kaladė (*.dbxml)"
 
 #: ../lib/anki/media.py:261
 #, python-format
 msgid "Download %d..."
-msgstr ""
+msgstr "Atsisiunčiama %d..."
 
 #: ../lib/anki/stats.py:275
 msgid "Due"
@@ -441,7 +463,7 @@ msgstr "Faktai tekstiniame tabuliacijos ženklais sudalytame faile (*.txt)"
 #: ../lib/anki/media.py:232
 #, python-format
 msgid "File %d..."
-msgstr ""
+msgstr "Failas %d..."
 
 #: ../lib/anki/deck.py:3712
 msgid "File is in use by another process"
@@ -492,7 +514,7 @@ msgstr "Praėjusią savaitę"
 #: ../lib/anki/stats.py:387 ../lib/anki/stats.py:414 ../lib/anki/stats.py:438
 #: ../lib/anki/stats.py:460
 msgid "In last year"
-msgstr "Pernai"
+msgstr "Praėjusiais metais"
 
 #: ../lib/anki/stats.py:404
 msgid "In next month"
@@ -529,11 +551,11 @@ msgstr "Mažiausiais koeficientas: %.2f"
 
 #: ../lib/anki/stats.py:336
 msgid "Mature cards: <!--card count-->"
-msgstr "Išmoktų kortelių: <!--card count-->"
+msgstr "Išmoktų kortelių:"
 
 #: ../lib/anki/stats.py:348
 msgid "Mature cards: <!--correct answers-->"
-msgstr "Išmoktų kortelių: <!--correct answers-->"
+msgstr "Išmoktos kortelės:"
 
 #: ../lib/anki/importing/__init__.py:202
 #, python-format
@@ -550,7 +572,7 @@ msgstr "Modelio žymės"
 
 #: ../lib/anki/deck.py:1072
 msgid "No cards are due."
-msgstr "Daugiau nėra laukiančių kortelių"
+msgstr "Nėra laukiančių kortelių"
 
 #: ../lib/anki/stats.py:317
 msgid "Please add some cards first."
@@ -558,7 +580,7 @@ msgstr "Pirmiau pridėkite keletą kortelių."
 
 #: ../lib/anki/importing/csvfile.py:45
 msgid "Please save in UTF-8 format. Click help for info."
-msgstr ""
+msgstr "Sukaupkite UTF-8 koduote. Informacija rasite pagalboje."
 
 #: ../lib/anki/deck.py:3509
 msgid "Processing..."
@@ -566,7 +588,7 @@ msgstr "Apdorojama..."
 
 #: ../lib/anki/deck.py:3339
 msgid "Rebuilding QA cache..."
-msgstr "Rekonstruojamas klausimų-atsakymų kešas..."
+msgstr ""
 
 #: ../lib/anki/deck.py:3328
 msgid "Rebuilding tag cache..."
@@ -584,26 +606,29 @@ msgstr "Paskutinė veikla"
 #, python-format
 msgid "Recovered %d card with missing fact"
 msgid_plural "Recovered %d cards with missing fact"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Atstačiau &d kortelę be fakto"
+msgstr[1] "Atstačiau &d korteles be fakto"
+msgstr[2] "Atstačiau &d kortelių be fakto"
 
 #: ../lib/anki/deck.py:3290
 #, python-format
 msgid "Recovered %d card with no card template"
 msgid_plural "Recovered %d cards with no card template"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Atstačiau &d kortelę be šablono"
+msgstr[1] "Atstačiau &d korteles be šablono"
+msgstr[2] "Atstačiau &d kortelių be šablono"
 
 #: ../lib/anki/deck.py:3301
 #, python-format
 msgid "Recovered %d card with wrong card template"
 msgid_plural "Recovered %d cards with wrong card template"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Atstačiau &d kortelę su klaidingu šablonu"
+msgstr[1] "Atstačiau &d korteles su klaidingu šablonu"
+msgstr[2] "Atstačiau &d kortelių su klaidingu šablonu"
 
 #: ../lib/anki/stdmodels.py:46
 msgid "Recovery"
-msgstr ""
+msgstr "Atstatymas"
 
 #: ../lib/anki/deck.py:4490
 msgid "Review cards from largest interval"
@@ -671,7 +696,7 @@ msgstr "Parodyti naujas korteles atvirkščia jų pridėjimo tvarka"
 
 #: ../lib/anki/deck.py:1132
 msgid "Some cards are inactive or suspended."
-msgstr ""
+msgstr "Yra inaktyvių ar nutrauktų kortelių."
 
 #: ../lib/anki/deck.py:4483
 msgid "Spread new cards out through reviews"
@@ -694,8 +719,8 @@ msgid ""
 "The current importer only supports a single active card template. Please "
 "disable all but one card template."
 msgstr ""
-"Parinktas importo filtras palaiko tik šabloną su vienintele aktyvia kortele. "
-"Išunkite visus šablonus su daugiau nei viena kortele."
+"Parinktas importo filtras palaiko tik vieną aktyvią kortelių šabloną. "
+"Išjunkite visus šablonus išskyrius vieną."
 
 #: ../lib/anki/deck.py:3253
 msgid "The current model didn't exist"
@@ -714,15 +739,17 @@ msgstr "Kita peržiūra po <b>%s</b>."
 #, python-format
 msgid "There is <b>%d delayed</b> card."
 msgid_plural "There are <b>%d delayed</b> cards."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Yra <b>%d atidėta</b> kortelė."
+msgstr[1] "Yra <b>%d atidėtaos</b> kortelės."
+msgstr[2] "Yra <b>%d atidėtų</b> kortelių."
 
 #: ../lib/anki/deck.py:1062
 #, python-format
 msgid "There will be <b>%d new</b> card."
 msgid_plural "There will be <b>%d new</b> cards."
 msgstr[0] "Bus <b>%d nauja</b> kortelė."
-msgstr[1] "Bus <b>%d naujų</b> kortelės."
+msgstr[1] "Bus <b>%d naujos</b> kortelės."
+msgstr[2] "Bus <b>%d naujų</b> kortelių."
 
 #: ../lib/anki/deck.py:1065
 #, python-format
@@ -730,10 +757,11 @@ msgid "There will be <b>%s review</b>."
 msgid_plural "There will be <b>%s reviews</b>."
 msgstr[0] "Bus <b>%s kartojimas</b>."
 msgstr[1] "Bus <b>%s kartojimai</b>."
+msgstr[2] "Bus <b>%s kartojimų</b>."
 
 #: ../lib/anki/stats.py:291
 msgid "Total Time"
-msgstr "Bendras laikas"
+msgstr "Laikas iš viso"
 
 #: ../lib/anki/stats.py:332
 msgid "Total number of cards:"
@@ -753,7 +781,7 @@ msgstr "Nematytos kortelės:"
 
 #: ../lib/anki/media.py:267
 msgid "Updating cards..."
-msgstr ""
+msgstr "Atnaujinamos kortelės..."
 
 #: ../lib/anki/deck.py:3334
 msgid "Updating ordinals..."
@@ -765,11 +793,11 @@ msgstr "Atnaujinami prioritetai..."
 
 #: ../lib/anki/media.py:266
 msgid "Updating references..."
-msgstr ""
+msgstr "Atnaujinamos nuorodos..."
 
 #: ../lib/anki/importing/__init__.py:79
 msgid "Updating..."
-msgstr ""
+msgstr "Atnaujinama..."
 
 #: ../lib/anki/deck.py:3916
 msgid "Upgrading Deck..."
@@ -791,14 +819,26 @@ msgid ""
 "If you have syncing disabled in the preferences, you can ignore this "
 "message. (ERR-0101)"
 msgstr ""
+"Sinchronizuodamas Anki dabar naudoja tą patį kaladės vardą serveryje bei "
+"jūsų kompiuteryje. Nes pagal jūsų pastatymus '%(dname)s' sinchronizuodavo su "
+"'%(sname)s' serveryje, sinchronizacija laikinai išjungta.\n"
+"\n"
+"Jeigu norite išsaugoti jūsų pakeitimus online versijoje, "
+"File>Download>Personal Deck atsisiųs online versiją.\n"
+"\n"
+"Jeigu norite išsaugoti jūsę kompiuterio versiją, vėl įjunkite "
+"sinchronizacija per Settings>Deck Properties>Synchronisation.\n"
+"\n"
+"Jeigu pagal jūsų pastatymus sinchronizacija buvo išjungta, galite nepaisyti "
+"šią žinutę. (ERR-0101)"
 
 #: ../lib/anki/stats.py:338
 msgid "Young cards: <!--card count-->"
-msgstr "Naujų kortelių: <!--card count-->"
+msgstr "Naujų kortelių:"
 
 #: ../lib/anki/stats.py:352
 msgid "Young cards: <!--correct answers-->"
-msgstr "Naujų kortelių: <!--correct answers-->"
+msgstr "Naujos kortelės:"
 
 #: ../lib/anki/sync.py:241 ../lib/anki/sync.py:245
 msgid "all"
@@ -813,12 +853,13 @@ msgstr "kortelių per dieną"
 #: ../lib/anki/stats.py:367
 msgid "day"
 msgid_plural "days"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "diena"
+msgstr[1] "dienos"
+msgstr[2] "dienų"
 
 #: ../lib/anki/stats.py:344
 msgid "days"
-msgstr "dienos"
+msgstr "dienų"
 
 #: ../lib/anki/stats.py:274
 #, python-format
@@ -828,8 +869,9 @@ msgstr "po %s"
 #: ../lib/anki/stats.py:366
 msgid "rep"
 msgid_plural "reps"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "kart."
+msgstr[1] "kart."
+msgstr[2] "kart."
 
 #: ../lib/anki/deck.py:1100
 msgid "unknown"
