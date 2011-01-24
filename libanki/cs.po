@@ -7,15 +7,15 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2011-01-21 08:40+0900\n"
-"PO-Revision-Date: 2009-12-26 05:47+0000\n"
-"Last-Translator: Kuvaly [LCT] <kuvaly@seznam.cz>\n"
+"POT-Creation-Date: 2011-01-24 09:08+0900\n"
+"PO-Revision-Date: 2011-01-23 15:55+0000\n"
+"Last-Translator: Radek Šprta <Unknown>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
-"X-Launchpad-Export-Date: 2011-01-22 05:04+0000\n"
+"X-Launchpad-Export-Date: 2011-01-24 05:02+0000\n"
 "X-Generator: Launchpad (build 12177)\n"
 
 #: ../lib/anki/sound.py:278
@@ -29,9 +29,9 @@ msgid ""
 "Command was:\n"
 msgstr ""
 "\n"
-"Chyba zpracování zvuku.\n"
+"Chyba při zpracování zvuku.\n"
 "\n"
-"Pokud používáte linux a nemáte knihovnu sox verze 14.1+,\n"
+"Pokud používáte Linux a nemáte knihovnu sox verze 14.1+,\n"
 "vypněte normalizaci zvuku. Více info na wiki.\n"
 "\n"
 "Příkaz:\n"
@@ -218,7 +218,7 @@ msgstr ""
 "%(wait)s<br>\n"
 "%(new)s"
 
-#: ../lib/anki/sync.py:250
+#: ../lib/anki/sync.py:252
 #, python-format
 msgid ""
 "<table>\n"
@@ -258,7 +258,7 @@ msgstr "Průměrně přidáno"
 
 #: ../lib/anki/stats.py:395
 msgid "Average Daily Reviews"
-msgstr ""
+msgstr "Průměrně opakování za den"
 
 #: ../lib/anki/stats.py:442
 msgid "Average New Seen"
@@ -289,6 +289,10 @@ msgid ""
 "\n"
 "You can disable this check in Settings>Preferences>Network."
 msgstr ""
+"Protože '%s' byl zkopírován nebo přesunut, automatická synchronizace byla "
+"zablokována (ERR-0100).\n"
+"\n"
+"Tuto kontrolu můžete vypnout přes Nastavení -> Předvolby -> Síť."
 
 #: ../lib/anki/stats.py:464
 msgid "Card Ease"
@@ -312,6 +316,9 @@ msgid ""
 "scheduling info and card content has been preserved, but the original layout "
 "of the facts has been lost."
 msgstr ""
+"Karty s poškozenými nebo chybějícími fakty byly přesunuty do nových faktů. "
+"Obsah karet a jejich naplánování byl zachováno, ale původní rozvržení faktů "
+"bylo ztraceno."
 
 #: ../lib/anki/models.py:28
 msgid "Center"
@@ -353,7 +360,7 @@ msgstr "Nemohu určit formát souboru."
 msgid "CueCard Deck (*.wcu)"
 msgstr "balík CueCard (*.wcu)"
 
-#: ../lib/anki/deck.py:4503
+#: ../lib/anki/deck.py:4501
 msgid "Custom failed cards handling"
 msgstr "Vlastní obsluha nezvládnutých karet"
 
@@ -374,9 +381,9 @@ msgstr "Statistiky balíku"
 msgid "Deck created: <b>%s</b> ago<br>"
 msgstr "Balík vytvořen před: <b>%s</b><br>"
 
-#: ../lib/anki/deck.py:4453
+#: ../lib/anki/deck.py:4451
 msgid "Deck is corrupt."
-msgstr ""
+msgstr "Balík je poškozen."
 
 #: ../lib/anki/stats.py:390 ../lib/anki/stats.py:400 ../lib/anki/stats.py:423
 msgid "Deck life"
@@ -424,12 +431,12 @@ msgstr[2] "Odstraňeno %d polí s chybějícím modelem"
 
 #: ../lib/anki/importing/__init__.py:372
 msgid "DingsBums?! Deck (*.dbxml)"
-msgstr ""
+msgstr "Balík DingsBums?! (*.dbxml)"
 
 #: ../lib/anki/media.py:261
 #, python-format
 msgid "Download %d..."
-msgstr ""
+msgstr "Stáhnout %d..."
 
 #: ../lib/anki/stats.py:275
 msgid "Due"
@@ -442,7 +449,7 @@ msgstr "Obtížnost"
 #: ../lib/anki/latex.py:90
 #, python-format
 msgid "Error executing %s.\n"
-msgstr ""
+msgstr "Chyba pří vykonávání %s.\n"
 
 #: ../lib/anki/exporting.py:82 ../lib/anki/exporting.py:193
 #: ../lib/anki/exporting.py:232
@@ -456,7 +463,7 @@ msgstr "Fakty v textovém souboru oddělené tabulátory (*.txt)"
 #: ../lib/anki/media.py:232
 #, python-format
 msgid "File %d..."
-msgstr ""
+msgstr "Soubor %d..."
 
 #: ../lib/anki/deck.py:3712
 msgid "File is in use by another process"
@@ -573,7 +580,7 @@ msgstr "Nejdřív přidejte karty."
 
 #: ../lib/anki/importing/csvfile.py:45
 msgid "Please save in UTF-8 format. Click help for info."
-msgstr ""
+msgstr "Ukládejte ve formátu UTF-8 prosím. Více informací v nápovědě."
 
 #: ../lib/anki/deck.py:3509
 msgid "Processing..."
@@ -593,46 +600,49 @@ msgstr "Obnovuji typy..."
 
 #: ../lib/anki/stats.py:370
 msgid "Recent Work"
-msgstr ""
+msgstr "Nedávno zopakováno"
 
 #: ../lib/anki/deck.py:3280
 #, python-format
 msgid "Recovered %d card with missing fact"
 msgid_plural "Recovered %d cards with missing fact"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Obnovena %d karta s chybějícími fakty"
+msgstr[1] "Obnoveny %d karty s chybějícími fakty"
+msgstr[2] "Obnoveno %d karet s chybějícími fakty"
 
 #: ../lib/anki/deck.py:3290
 #, python-format
 msgid "Recovered %d card with no card template"
 msgid_plural "Recovered %d cards with no card template"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Obnovena %d karta bez šablony"
+msgstr[1] "Obnoveny %d karty bez šablony"
+msgstr[2] "Obnoveno %d karet bez šablony"
 
 #: ../lib/anki/deck.py:3301
 #, python-format
 msgid "Recovered %d card with wrong card template"
 msgid_plural "Recovered %d cards with wrong card template"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Obnovena %d karta se špatnou šablonou"
+msgstr[1] "Obnoveny %d karty se špatnou šablonou"
+msgstr[2] "Obnoveno %d karet se špatnou šablonou"
 
 #: ../lib/anki/stdmodels.py:46
 msgid "Recovery"
-msgstr ""
+msgstr "Obnova"
 
-#: ../lib/anki/deck.py:4490
+#: ../lib/anki/deck.py:4488
 msgid "Review cards from largest interval"
 msgstr "Opakuj karty s nejdelším intervalem"
 
-#: ../lib/anki/deck.py:4491
+#: ../lib/anki/deck.py:4489
 msgid "Review cards from smallest interval"
 msgstr "Opakuj karty s nejkratším intervalem"
 
-#: ../lib/anki/deck.py:4492
+#: ../lib/anki/deck.py:4490
 msgid "Review cards in order due"
 msgstr "Opakovat karty v pořadí dle data opakování"
 
-#: ../lib/anki/deck.py:4493
+#: ../lib/anki/deck.py:4491
 msgid "Review cards in random order"
 msgstr "Opakovat karty v náhodném pořadí"
 
@@ -644,51 +654,51 @@ msgstr "Opakování"
 msgid "Right"
 msgstr "Správně"
 
-#: ../lib/anki/deck.py:4499
+#: ../lib/anki/deck.py:4497
 msgid "Show failed cards at end"
 msgstr "Zobraz nezvládnuté karty jako poslední"
 
-#: ../lib/anki/deck.py:4500
+#: ../lib/anki/deck.py:4498
 msgid "Show failed cards in 10 minutes"
 msgstr "Zobraz nezvládnuté karty za 10 minut"
 
-#: ../lib/anki/deck.py:4502
+#: ../lib/anki/deck.py:4500
 msgid "Show failed cards in 3 days"
 msgstr "Zobraz nezvládnuté karty za 3 dny"
 
-#: ../lib/anki/deck.py:4501
+#: ../lib/anki/deck.py:4499
 msgid "Show failed cards in 8 hours"
 msgstr "Zobraz nezvládnuté karty za 8 hodin"
 
-#: ../lib/anki/deck.py:4498
+#: ../lib/anki/deck.py:4496
 msgid "Show failed cards soon"
 msgstr "Zobraz nezvládnuté karty brzy"
 
-#: ../lib/anki/deck.py:4484
+#: ../lib/anki/deck.py:4482
 msgid "Show new cards after all other cards"
 msgstr "Zobraz nové karty jako poslední"
 
-#: ../lib/anki/deck.py:4485
+#: ../lib/anki/deck.py:4483
 msgid "Show new cards before reviews"
 msgstr "Zobraz nové karty před opakováním"
 
-#: ../lib/anki/deck.py:4477
+#: ../lib/anki/deck.py:4475
 msgid "Show new cards in order added"
 msgstr "Zobraz nové karty v pořadí přidání"
 
-#: ../lib/anki/deck.py:4476
+#: ../lib/anki/deck.py:4474
 msgid "Show new cards in random order"
 msgstr "Zobraz nové karty v náhodném pořadí"
 
-#: ../lib/anki/deck.py:4478
+#: ../lib/anki/deck.py:4476
 msgid "Show new cards in reverse order added"
 msgstr "Zobraz nové karty v opačném pořadí"
 
 #: ../lib/anki/deck.py:1132
 msgid "Some cards are inactive or suspended."
-msgstr ""
+msgstr "Některé karty jsou neaktívní nebo odložené."
 
-#: ../lib/anki/deck.py:4483
+#: ../lib/anki/deck.py:4481
 msgid "Spread new cards out through reviews"
 msgstr "Rozprostři nové karty v průběhu opakování"
 
@@ -709,6 +719,8 @@ msgid ""
 "The current importer only supports a single active card template. Please "
 "disable all but one card template."
 msgstr ""
+"Import podporuje jen jednu aktivní šablonu karet. Zablokujte prosím všechny "
+"až na jednu."
 
 #: ../lib/anki/deck.py:3253
 msgid "The current model didn't exist"
@@ -727,8 +739,9 @@ msgstr "Příští opakování za <b>%s</b>."
 #, python-format
 msgid "There is <b>%d delayed</b> card."
 msgid_plural "There are <b>%d delayed</b> cards."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "<b>%d posunutá</b> karta."
+msgstr[1] "<b>%d posunuté</b> karty."
+msgstr[2] "<b>%d posunutých</b> karet."
 
 #: ../lib/anki/deck.py:1062
 #, python-format
@@ -768,11 +781,11 @@ msgstr "Neviděné karty:"
 
 #: ../lib/anki/media.py:267
 msgid "Updating cards..."
-msgstr ""
+msgstr "Aktualizuji karty..."
 
 #: ../lib/anki/deck.py:3334
 msgid "Updating ordinals..."
-msgstr ""
+msgstr "Aktualizuji pořadí..."
 
 #: ../lib/anki/deck.py:3331
 msgid "Updating priorities..."
@@ -780,11 +793,11 @@ msgstr "Aktualizuji priority..."
 
 #: ../lib/anki/media.py:266
 msgid "Updating references..."
-msgstr ""
+msgstr "Aktualizuji odkazy..."
 
 #: ../lib/anki/importing/__init__.py:79
 msgid "Updating..."
-msgstr ""
+msgstr "Aktualizuji..."
 
 #: ../lib/anki/deck.py:3916
 msgid "Upgrading Deck..."
@@ -801,7 +814,7 @@ msgid ""
 "File>Download>Personal Deck to download the online version.\n"
 "\n"
 "If you want to keep the version on your computer, please enable syncing "
-"again via Settings>Deck Properties>Synchronsiation.\n"
+"again via Settings>Deck Properties>Synchronisation.\n"
 "\n"
 "If you have syncing disabled in the preferences, you can ignore this "
 "message. (ERR-0101)"
@@ -815,7 +828,7 @@ msgstr "Mladé karty: <!--card count-->"
 msgid "Young cards: <!--correct answers-->"
 msgstr "Mladé karty: <!--correct answers-->"
 
-#: ../lib/anki/sync.py:241 ../lib/anki/sync.py:245
+#: ../lib/anki/sync.py:243 ../lib/anki/sync.py:247
 msgid "all"
 msgstr "vše"
 
@@ -828,8 +841,9 @@ msgstr "karet/den"
 #: ../lib/anki/stats.py:367
 msgid "day"
 msgid_plural "days"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "den"
+msgstr[1] "dny"
+msgstr[2] "dní"
 
 #: ../lib/anki/stats.py:344
 msgid "days"
@@ -843,8 +857,9 @@ msgstr "za %s"
 #: ../lib/anki/stats.py:366
 msgid "rep"
 msgid_plural "reps"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "opakování"
+msgstr[1] "opakování"
+msgstr[2] "opakování"
 
 #: ../lib/anki/deck.py:1100
 msgid "unknown"
@@ -1221,3 +1236,22 @@ msgstr "neznámý"
 
 #~ msgid "Young"
 #~ msgstr "Mladé"
+
+#, python-format
+#~ msgid ""
+#~ "When syncing, Anki now uses the same deck name on the server as the deck "
+#~ "name on your computer. Because you had '%(dname)s' set to sync to "
+#~ "'%(sname)s' on the server, syncing has been temporarily disabled.\n"
+#~ "\n"
+#~ "If you want to keep your changes to the online version, please use "
+#~ "File>Download>Personal Deck to download the online version.\n"
+#~ "\n"
+#~ "If you want to keep the version on your computer, please enable syncing "
+#~ "again via Settings>Deck Properties>Synchronsiation.\n"
+#~ "\n"
+#~ "If you have syncing disabled in the preferences, you can ignore this "
+#~ "message. (ERR-0101)"
+#~ msgstr ""
+#~ "Anki nyní při synchronizaci používá na serveru stejné jméno balíku jako na "
+#~ "Vašem počítači. Protože máte nastavenou synchronizaci Because '%(dname)s' s "
+#~ "'%(sname)s' na serveru, bylo synchronizace dočasně zablokována."
