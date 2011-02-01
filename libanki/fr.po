@@ -3,14 +3,14 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2011-01-27 08:14+0900\n"
-"PO-Revision-Date: 2011-01-16 01:07+0000\n"
-"Last-Translator: EminoMeneko <Unknown>\n"
+"PO-Revision-Date: 2011-01-31 07:07+0000\n"
+"Last-Translator: Jack Allgood <Unknown>\n"
 "Language-Team: LMS <anki_tradu@laurentsteffan.com>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
-"X-Launchpad-Export-Date: 2011-01-28 04:54+0000\n"
+"X-Launchpad-Export-Date: 2011-02-01 04:46+0000\n"
 "X-Generator: Launchpad (build 12177)\n"
 "X-Poedit-Country: FRANCE\n"
 "X-Poedit-Language: French\n"
@@ -170,12 +170,12 @@ msgstr "(%(partOf)d sur %(totalSum)d)"
 #: ../lib/anki/stats.py:460
 #, python-format
 msgid "<b>%(a)d</b> (<b>%(b)s</b>/day)"
-msgstr "<b>%(a)d</b> (<b>%(b)s</b>/jour)"
+msgstr "<b>%(a)d</b> (<b>%(b)s</b> par jour)"
 
 #: ../lib/anki/stats.py:423
 #, python-format
 msgid "<b>%(a)s</b>/day, <b>%(b)s</b>/mon"
-msgstr "<b>%(a)s</b>/jour, <b>%(b)s</b>/mois"
+msgstr "<b>%(a)s</b> par jour, <b>%(b)s</b> par mois"
 
 #: ../lib/anki/deck.py:1139
 #, python-format
@@ -187,7 +187,7 @@ msgid ""
 "</div>"
 msgstr ""
 "<div style=\"white-space: normal;\">\n"
-"<h1>Félicitations !</h1>Vous avez terminé pour l'instant.<br><br>\n"
+"<h1>FÉLICITATIONS !</h1>Vous avez terminé… pour l'instant !<br><br>\n"
 "%(next)s\n"
 "%(spaceSusp)s\n"
 "</div>"
@@ -201,7 +201,7 @@ msgid ""
 "%(new)s"
 msgstr ""
 "<style>b { color: #00f; }</style>\n"
-"Demain, au même moment :<br>\n"
+"Demain…<br>\n"
 "%(wait)s<br>\n"
 "%(new)s"
 
@@ -218,12 +218,12 @@ msgid ""
 "</table>"
 msgstr ""
 "<table>\n"
-"<tr><td><b>Ajoutés/Modifiés&nbsp;&nbsp;&nbsp;</b></td>\n"
-"<td><b>Ici&nbsp;&nbsp;&nbsp;</b></td><td><b>Sur le serveur</b></td></tr>\n"
+"<tr><td><b>À échanger entre&nbsp;&nbsp;&nbsp;</b></td>\n"
+"<td><b>Ce poste&nbsp;&nbsp;&nbsp;</b></td><td><b>Le serveur</b></td></tr>\n"
 "<tr><td>Cartes</td><td>%(lc)d</td><td>%(rc)d</td></tr>\n"
 "<tr><td>Formulaires</td><td>%(lf)d</td><td>%(rf)d</td></tr>\n"
 "<tr><td>Modèles</td><td>%(lm)d</td><td>%(rm)d</td></tr>\n"
-"<tr><td>Stats</td><td>%(ls)s</td><td>%(rs)s</td></tr>\n"
+"<tr><td>Données statistiques</td><td>%(ls)s</td><td>%(rs)s</td></tr>\n"
 "</table>"
 
 # JPT genre
@@ -246,7 +246,7 @@ msgstr "Moyenne des ajouts"
 
 #: ../lib/anki/stats.py:395
 msgid "Average Daily Reviews"
-msgstr "Revues quotidiennes moyennes"
+msgstr ""
 
 #: ../lib/anki/stats.py:442
 msgid "Average New Seen"
@@ -278,9 +278,9 @@ msgid ""
 "You can disable this check in Settings>Preferences>Network."
 msgstr ""
 "Parce-que '%s' a été déplacé ou copié, la synchronisation automatique a été "
-"désactivé (ERR-0100).\n"
+"désactivée (code ERR-0100).\n"
 "\n"
-"Vous pouvez désactiver ce contrôle dans Paramètre>Préférences>Réseau."
+"Vous pouvez désactiver ce contrôle dans Configuration > Préférences > Réseau."
 
 # j'ai un doute
 #: ../lib/anki/stats.py:464
@@ -289,7 +289,7 @@ msgstr "Facilité des cartes"
 
 #: ../lib/anki/stats.py:335
 msgid "Card Maturity"
-msgstr "Maturité des cartes"
+msgstr "Ancienneté des cartes"
 
 #: ../lib/anki/stats.py:293
 msgid "Card Template"
@@ -297,8 +297,7 @@ msgstr "Modèle de cartes"
 
 #: ../lib/anki/exporting.py:272
 msgid "Cards in tab-separated text file (*.txt)"
-msgstr ""
-"Cartes dans un fichier texte avec la tabulation comme séparateur (*.txt)"
+msgstr "Fichier texte reliant les cartes avec des tabulations (*.txt)"
 
 #: ../lib/anki/deck.py:3371
 msgid ""
@@ -306,9 +305,9 @@ msgid ""
 "scheduling info and card content has been preserved, but the original layout "
 "of the facts has been lost."
 msgstr ""
-"Les cartes avec des formulaires corrompus ou manquants ont été placés dans "
-"de nouveaux formulaires. Vos informations de révision et le contenu des "
-"cartes ont été préservées, mais la présentation originale des formulaires à "
+"Les cartes dont les formulaires sont corrompus ou manquants ont été placées "
+"dans de nouveaux formulaires. Les données pour la  planification, le contenu "
+"des cartes ont été préservés. La présentation des formulaires a en revanche "
 "été perdue."
 
 #: ../lib/anki/models.py:28
@@ -346,7 +345,7 @@ msgstr "Réponses correctes"
 
 #: ../lib/anki/importing/csvfile.py:91
 msgid "Couldn't determine format of file."
-msgstr "Le format de fichier n'a pas pu être déterminé."
+msgstr "Le format du fichier n'a pu être reconnu."
 
 #: ../lib/anki/importing/__init__.py:370
 msgid "CueCard Deck (*.wcu)"
@@ -366,12 +365,12 @@ msgstr ""
 
 #: ../lib/anki/stats.py:319
 msgid "Deck Statistics"
-msgstr "Statistiques du paquet"
+msgstr "Données statistiques du paquet"
 
 #: ../lib/anki/stats.py:320
 #, python-format
 msgid "Deck created: <b>%s</b> ago<br>"
-msgstr "Paquet créé : il y a <b>%s</b><br>"
+msgstr "Paquet créé il y a <b>%s</b><br>."
 
 #: ../lib/anki/deck.py:4461
 msgid "Deck is corrupt."
@@ -383,7 +382,7 @@ msgstr "Jusqu'à maintenant"
 
 #: ../lib/anki/deck.py:3662
 msgid "Deck missing core table"
-msgstr "Il manque la table centrale du paquet"
+msgstr "Il manque au paquet son tableau central"
 
 #: ../lib/anki/deck.py:3251
 msgid "Deck was missing a model"
@@ -443,12 +442,11 @@ msgstr "Une erreur s'est produite en exécutant %s.\n"
 #: ../lib/anki/exporting.py:82 ../lib/anki/exporting.py:193
 #: ../lib/anki/exporting.py:232
 msgid "Exporting..."
-msgstr "Exportation en cours..."
+msgstr "Exportation en cours…"
 
 #: ../lib/anki/exporting.py:273
 msgid "Facts in tab-separated text file (*.txt)"
-msgstr ""
-"Formulaires dans un fichier texte avec la tabulation comme séparateur (*.txt)"
+msgstr "Fichier texte reliant les formulaires avec des tabulations (*.txt)"
 
 #: ../lib/anki/media.py:234
 #, python-format
@@ -469,7 +467,7 @@ msgstr "Première révision"
 
 #: ../lib/anki/stats.py:356
 msgid "First-seen cards:"
-msgstr "Cartes vues en premier :"
+msgstr "À la première rencontre :"
 
 #: ../lib/anki/stats.py:469
 #, python-format
@@ -484,27 +482,27 @@ msgstr "Importation en cours..."
 #: ../lib/anki/stats.py:381 ../lib/anki/stats.py:410 ../lib/anki/stats.py:432
 #: ../lib/anki/stats.py:454
 msgid "In last 3 months"
-msgstr "Au cours des 3 derniers mois"
+msgstr "Ces 3 derniers mois"
 
 #: ../lib/anki/stats.py:384 ../lib/anki/stats.py:412 ../lib/anki/stats.py:435
 #: ../lib/anki/stats.py:457
 msgid "In last 6 months"
-msgstr "Au cours des 6 derniers mois"
+msgstr "Sur un semestre"
 
 #: ../lib/anki/stats.py:378 ../lib/anki/stats.py:408 ../lib/anki/stats.py:429
 #: ../lib/anki/stats.py:451
 msgid "In last month"
-msgstr "Le mois dernier"
+msgstr "Sur un mois"
 
 #: ../lib/anki/stats.py:375 ../lib/anki/stats.py:406 ../lib/anki/stats.py:426
 #: ../lib/anki/stats.py:448
 msgid "In last week"
-msgstr "La semaine dernière"
+msgstr "Sur une semaine"
 
 #: ../lib/anki/stats.py:387 ../lib/anki/stats.py:414 ../lib/anki/stats.py:438
 #: ../lib/anki/stats.py:460
 msgid "In last year"
-msgstr "Au cours de l'année passée"
+msgstr "Sur un an"
 
 #: ../lib/anki/stats.py:404
 msgid "In next month"
@@ -541,16 +539,16 @@ msgstr "Facteur minimum : %.2f"
 
 #: ../lib/anki/stats.py:336
 msgid "Mature cards: <!--card count-->"
-msgstr "Cartes mûres : <!--nombre de cartes-->"
+msgstr "Cartes anciennes : <!--nombre de cartes-->"
 
 #: ../lib/anki/stats.py:348
 msgid "Mature cards: <!--correct answers-->"
-msgstr "Cartes mûres : <!-- réponses correctes-->"
+msgstr "Cartes anciennes : <!-- réponses correctes-->"
 
 #: ../lib/anki/importing/__init__.py:202
 #, python-format
 msgid "Missing required/unique field '%(field)s'"
-msgstr "Le champ obligatoire/unique '%(field)s' est manquant"
+msgstr "Il faut remplir un champ '%(field)s'"
 
 #: ../lib/anki/importing/__init__.py:369
 msgid "Mnemosyne Deck (*.mem)"
@@ -566,13 +564,13 @@ msgstr "Pas de cartes prévues."
 
 #: ../lib/anki/stats.py:317
 msgid "Please add some cards first."
-msgstr "Veuillez d'abord ajouter des cartes."
+msgstr ""
 
 #: ../lib/anki/importing/csvfile.py:45
 msgid "Please save in UTF-8 format. Click help for info."
 msgstr ""
-"Merci de sauver dans le format UTF-8. Cliquez sur aide pour plus "
-"d'information."
+"Merci d'enregistrer le fichier au format UTF-8. Cliquez sur le bouton aide "
+"pour en savoir plus."
 
 #: ../lib/anki/deck.py:3513
 msgid "Processing..."
@@ -580,15 +578,15 @@ msgstr "Traitement en cours..."
 
 #: ../lib/anki/deck.py:3343
 msgid "Rebuilding QA cache..."
-msgstr "Reconstruction du cache de Questions/Réponses en cours..."
+msgstr "Reconstruction de l'antémémoire pour les Questions-Réponses…"
 
 #: ../lib/anki/deck.py:3332
 msgid "Rebuilding tag cache..."
-msgstr "Reconstruction du cache des marqueurs en cours..."
+msgstr "Reconstruction de l'antémémoire pour les marqueurs…"
 
 #: ../lib/anki/deck.py:3361
 msgid "Rebuilding types..."
-msgstr "Reconstruction des types en cours..."
+msgstr "Reconstruction des types…"
 
 #: ../lib/anki/stats.py:370
 msgid "Recent Work"
@@ -621,19 +619,19 @@ msgstr "Restauration"
 
 #: ../lib/anki/deck.py:4498
 msgid "Review cards from largest interval"
-msgstr "Réviser d'abord les cartes les plus espacées"
+msgstr "Les cartes les plus anciennes en haut de la pile"
 
 #: ../lib/anki/deck.py:4499
 msgid "Review cards from smallest interval"
-msgstr "Réviser d'abord les cartes les moins espacées"
+msgstr "Les cartes les plus récentes en haut de la pile"
 
 #: ../lib/anki/deck.py:4500
 msgid "Review cards in order due"
-msgstr "Réviser les cartes par ordre d'échéance"
+msgstr "Les cartes les plus urgentes en haut de la pile"
 
 #: ../lib/anki/deck.py:4501
 msgid "Review cards in random order"
-msgstr "Réviser les cartes dans le désordre"
+msgstr "Battre les cartes au hasard"
 
 #: ../lib/anki/stats.py:286
 msgid "Reviews"
