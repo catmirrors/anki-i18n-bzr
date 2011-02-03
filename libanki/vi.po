@@ -7,15 +7,15 @@ msgid ""
 msgstr ""
 "Project-Id-Version: anki\n"
 "Report-Msgid-Bugs-To: FULL NAME <EMAIL@ADDRESS>\n"
-"POT-Creation-Date: 2011-02-01 18:58+0900\n"
-"PO-Revision-Date: 2010-05-02 06:09+0000\n"
-"Last-Translator: Damien Elmes <Unknown>\n"
+"POT-Creation-Date: 2011-02-03 00:23+0900\n"
+"PO-Revision-Date: 2011-02-03 03:46+0000\n"
+"Last-Translator: Nguyễn Hào Khôi <nguyenhaokhoi@yahoo.com.vn>\n"
 "Language-Team: Vietnamese <vi@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Launchpad-Export-Date: 2011-02-02 04:51+0000\n"
+"X-Launchpad-Export-Date: 2011-02-03 05:00+0000\n"
 "X-Generator: Launchpad (build 12177)\n"
 
 #: ../lib/anki/sound.py:278
@@ -29,10 +29,10 @@ msgid ""
 "Command was:\n"
 msgstr ""
 "\n"
-"Error xử lý âm thanh.\n"
+"Có lỗi khi xử lý âm thanh.\n"
 "\n"
-"Nếu bạn dùng Linux và không có sox 14.1+, bạn\n"
-"cần tắt normalization. Xem wiki.\n"
+"Nếu bạn đang dùng Linux mà không có sox 14.1+,\n"
+"bạn cần vô hiệu tính năng chuẩn hóa. Xem wiki.\n"
 "\n"
 "Lệnh đã dùng:\n"
 
@@ -41,10 +41,10 @@ msgstr ""
 msgid "%s ago"
 msgstr "%s trước"
 
-#: ../lib/anki/deck.py:1680
+#: ../lib/anki/deck.py:1684
 #, python-format
 msgid "%s copy"
-msgstr "%s copy"
+msgstr "%s bản sao"
 
 #: ../lib/anki/utils.py:35
 #, python-format
@@ -56,8 +56,7 @@ msgstr[0] "%s ngày"
 #, python-format
 msgid "%s day<!--after-->"
 msgid_plural "%s days<!--after-->"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%s ngày<!--sau-->"
 
 #: ../lib/anki/utils.py:36
 #, python-format
@@ -69,8 +68,7 @@ msgstr[0] "%s giờ"
 #, python-format
 msgid "%s hour<!--after-->"
 msgid_plural "%s hours<!--after-->"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%s giờ<!--sau-->"
 
 #: ../lib/anki/utils.py:37
 #, python-format
@@ -82,8 +80,7 @@ msgstr[0] "%s phút"
 #, python-format
 msgid "%s minute<!--after-->"
 msgid_plural "%s minutes<!--after-->"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%s phút<!--sau-->"
 
 #: ../lib/anki/utils.py:34
 #, python-format
@@ -95,8 +92,7 @@ msgstr[0] "%s tháng"
 #, python-format
 msgid "%s month<!--after-->"
 msgid_plural "%s months<!--after-->"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%s tháng<!--sau-->"
 
 #: ../lib/anki/utils.py:38
 #, python-format
@@ -108,8 +104,7 @@ msgstr[0] "%s giây"
 #, python-format
 msgid "%s second<!--after-->"
 msgid_plural "%s seconds<!--after-->"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%s giây<!--sau-->"
 
 #: ../lib/anki/utils.py:33
 #, python-format
@@ -121,8 +116,7 @@ msgstr[0] "%s năm"
 #, python-format
 msgid "%s year<!--after-->"
 msgid_plural "%s years<!--after-->"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%s năm<!--sau-->"
 
 #: ../lib/anki/utils.py:53
 #, python-format
@@ -152,12 +146,12 @@ msgstr "%sy"
 #: ../lib/anki/importing/csvfile.py:48
 #, python-format
 msgid "'%(row)s' had %(num1)d fields, expected %(num2)d"
-msgstr ""
+msgstr "'%(row)s' chỉ có %(num1)d trường, yêu cầu %(num2)d"
 
 #: ../lib/anki/stats.py:349 ../lib/anki/stats.py:353 ../lib/anki/stats.py:357
 #, python-format
 msgid "(%(partOf)d of %(totalSum)d)"
-msgstr ""
+msgstr "(%(partOf)d trên %(totalSum)d)"
 
 #: ../lib/anki/stats.py:426 ../lib/anki/stats.py:429 ../lib/anki/stats.py:432
 #: ../lib/anki/stats.py:435 ../lib/anki/stats.py:438 ../lib/anki/stats.py:448
@@ -165,14 +159,14 @@ msgstr ""
 #: ../lib/anki/stats.py:460
 #, python-format
 msgid "<b>%(a)d</b> (<b>%(b)s</b>/day)"
-msgstr ""
+msgstr "<b>%(a)d</b> (<b>%(b)s</b>/ngày)"
 
 #: ../lib/anki/stats.py:423
 #, python-format
 msgid "<b>%(a)s</b>/day, <b>%(b)s</b>/mon"
-msgstr ""
+msgstr "<b>%(a)s</b>/ngày, <b>%(b)s</b>/tháng"
 
-#: ../lib/anki/deck.py:1140
+#: ../lib/anki/deck.py:1144
 #, python-format
 msgid ""
 "<div style=\"white-space: normal;\">\n"
@@ -181,8 +175,13 @@ msgid ""
 "%(spaceSusp)s\n"
 "</div>"
 msgstr ""
+"<div style=\"white-space: normal;\">\n"
+"<h1>Xin chúc mừng!</h1>Hiện giờ bạn đã học xong.<br><br>\n"
+"%(next)s\n"
+"%(spaceSusp)s\n"
+"</div>"
 
-#: ../lib/anki/deck.py:1062
+#: ../lib/anki/deck.py:1066
 #, python-format
 msgid ""
 "<style>b { color: #00f; }</style>\n"
@@ -190,6 +189,10 @@ msgid ""
 "%(wait)s<br>\n"
 "%(new)s"
 msgstr ""
+"<style>b { color: #00f; }</style>\n"
+"Vào lúc này ngày mai:<br>\n"
+"%(wait)s<br>\n"
+"%(new)s"
 
 #: ../lib/anki/sync.py:252
 #, python-format
@@ -203,50 +206,58 @@ msgid ""
 "<tr><td>Stats</td><td>%(ls)s</td><td>%(rs)s</td></tr>\n"
 "</table>"
 msgstr ""
+"<table>\n"
+"<tr><td><b>Thêm/Thay đổi&nbsp;&nbsp;&nbsp;</b></td>\n"
+"<td><b>Cục bộ&nbsp;&nbsp;&nbsp;</b></td><td><b>Máy chủ</b></td></tr>\n"
+"<tr><td>Thẻ</td><td>%(lc)d</td><td>%(rc)d</td></tr>\n"
+"<tr><td>Thông tin</td><td>%(lf)d</td><td>%(rf)d</td></tr>\n"
+"<tr><td>Mô hình</td><td>%(lm)d</td><td>%(rm)d</td></tr>\n"
+"<tr><td>Thống kê</td><td>%(ls)s</td><td>%(rs)s</td></tr>\n"
+"</table>"
 
 #: ../lib/anki/stats.py:265
 msgid "Added"
 msgstr "Đã thêm"
 
-#: ../lib/anki/exporting.py:69 ../lib/anki/exporting.py:271
+#: ../lib/anki/exporting.py:69 ../lib/anki/exporting.py:272
 #: ../lib/anki/importing/__init__.py:368
 msgid "Anki Deck (*.anki)"
-msgstr "Tệp Anki (*.anki)"
+msgstr "Bộ thẻ Anki (*.anki)"
 
-#: ../lib/anki/deck.py:766
+#: ../lib/anki/deck.py:773
 msgid "Answer Card"
-msgstr "Thẻ Trả lời"
+msgstr "Thẻ Đáp án"
 
 #: ../lib/anki/stats.py:418
 msgid "Average Added"
-msgstr ""
+msgstr "Lượng thêm vào trung bình"
 
 #: ../lib/anki/stats.py:395
 msgid "Average Daily Reviews"
-msgstr ""
+msgstr "Lượng ôn tập hàng ngày trung bình"
 
 #: ../lib/anki/stats.py:442
 msgid "Average New Seen"
-msgstr ""
+msgstr "Lượng thông tin mới xem trung bình"
 
 #: ../lib/anki/stats.py:289
 msgid "Average Time"
-msgstr "Thời gian trung bình"
+msgstr "Lượng thời gian trung bình"
 
 #: ../lib/anki/stats.py:467
 #, python-format
 msgid "Average factor: %.2f"
-msgstr ""
+msgstr "Trung bình: %.2f"
 
 #: ../lib/anki/stats.py:344
 msgid "Average interval: "
-msgstr "Khoảng cách trung bình "
+msgstr "Khoảng thời gian trung bình "
 
 #: ../lib/anki/stdmodels.py:31
 msgid "Basic"
 msgstr "Cơ bản"
 
-#: ../lib/anki/deck.py:3179
+#: ../lib/anki/deck.py:3186
 #, python-format
 msgid ""
 "Because '%s' has been moved or copied, automatic synchronisation has been "
@@ -254,29 +265,36 @@ msgid ""
 "\n"
 "You can disable this check in Settings>Preferences>Network."
 msgstr ""
+"Quá trình đồng bộ hóa tự động đã bị vô hiệu hóa do '%s' bị di chuyển hoặc "
+"sao chép (ERR-0100).\n"
+"\n"
+"Bạn có thể tắt bước kiểm tra này trong Thiết lập>Tùy chỉnh>Mạng."
 
 #: ../lib/anki/stats.py:464
 msgid "Card Ease"
-msgstr ""
+msgstr "Độ dễ của thẻ"
 
 #: ../lib/anki/stats.py:335
 msgid "Card Maturity"
-msgstr ""
+msgstr "Độ trưởng thành của thẻ"
 
 #: ../lib/anki/stats.py:293
 msgid "Card Template"
-msgstr ""
+msgstr "Mẫu thẻ"
 
-#: ../lib/anki/exporting.py:272
+#: ../lib/anki/exporting.py:273
 msgid "Cards in tab-separated text file (*.txt)"
-msgstr "Thẻ trong tệp text (*.txt) ngăn cách bởi tab"
+msgstr "Thẻ trong tập tin văn bản (*.txt) ngăn cách bởi tab"
 
-#: ../lib/anki/deck.py:3367
+#: ../lib/anki/deck.py:3374
 msgid ""
 "Cards with corrupt or missing facts have been placed into new facts. Your "
 "scheduling info and card content has been preserved, but the original layout "
 "of the facts has been lost."
 msgstr ""
+"Các thẻ với thông tin bị lỗi hoặc thiếu thông tin đã được đặt vào thông tin "
+"mới. Thông tin tiến độ của bạn và nội dung thẻ được bảo quản, tuy nhiên bố "
+"cục gốc của thông tin đã bị mất."
 
 #: ../lib/anki/models.py:28
 msgid "Center"
@@ -286,29 +304,29 @@ msgstr "Giữa"
 msgid "Changed"
 msgstr "Đã thay đổi"
 
-#: ../lib/anki/deck.py:1743
+#: ../lib/anki/deck.py:1747
 msgid "Changing cards..."
-msgstr "Thay đổi thẻ..."
+msgstr "Đang thay đổi thẻ..."
 
-#: ../lib/anki/deck.py:1703
+#: ../lib/anki/deck.py:1707
 msgid "Changing fields..."
-msgstr "Thay đổi miền..."
+msgstr "Đang thay đổi trường..."
 
-#: ../lib/anki/media.py:140
+#: ../lib/anki/media.py:151
 msgid "Check Media DB"
-msgstr "Kiểm tra cơ sở dữ liệu đa phương tiện"
+msgstr "Kiểm tra CSDL Đa phương tiện"
 
-#: ../lib/anki/deck.py:3234
+#: ../lib/anki/deck.py:3241
 msgid "Checking integrity..."
-msgstr "Kiểm tra tính toàn vẹn"
+msgstr "Đang kiểm tra tính toàn vẹn,,,"
 
-#: ../lib/anki/deck.py:3244
+#: ../lib/anki/deck.py:3251
 msgid "Checking schema..."
-msgstr ""
+msgstr "Đang kiểm tra lược đồ..."
 
 #: ../lib/anki/stats.py:347
 msgid "Correct Answers"
-msgstr "Câu trả lời đúng"
+msgstr "Số trả lời đúng"
 
 #: ../lib/anki/importing/csvfile.py:91
 msgid "Couldn't determine format of file."
@@ -316,80 +334,77 @@ msgstr "Không xác định được định dạng tập tin"
 
 #: ../lib/anki/importing/__init__.py:370
 msgid "CueCard Deck (*.wcu)"
-msgstr ""
+msgstr "Bộ thẻ CueCard (*.wcu)"
 
-#: ../lib/anki/deck.py:4506
+#: ../lib/anki/deck.py:4513
 msgid "Custom failed cards handling"
-msgstr ""
+msgstr "Xử lý tùy biến cho thẻ trả lời hỏng"
 
-#: ../lib/anki/deck.py:3237
+#: ../lib/anki/deck.py:3244
 msgid ""
 "Database file is damaged.\n"
 "Please restore from automatic backup (see FAQ)."
 msgstr ""
-"Cơ sở dữ liệu hỏng.\n"
-"Hãy phục hồi lại. (Xem FAQ)."
+"Tập tin cơ sở dữ liệu đã bị hư tổn.\n"
+"Xin vui lòng phục hồi lại từ bộ sao lưu tự động (xem Hỏi đáp)."
 
 #: ../lib/anki/stats.py:319
 msgid "Deck Statistics"
-msgstr "Dữ liệu Tệp"
+msgstr "Thông tin thống kê Bộ thẻ"
 
 #: ../lib/anki/stats.py:320
 #, python-format
 msgid "Deck created: <b>%s</b> ago<br>"
-msgstr "Tệp được tạo: <b>%s</b> trước<br>"
+msgstr "Bộ thẻ đã được tạo: <b>%s</b> trước<br>"
 
-#: ../lib/anki/deck.py:4456
+#: ../lib/anki/deck.py:4463
 msgid "Deck is corrupt."
-msgstr ""
+msgstr "Bộ thẻ bị hỏng."
 
 #: ../lib/anki/stats.py:390 ../lib/anki/stats.py:400 ../lib/anki/stats.py:423
 msgid "Deck life"
-msgstr "Tuổi thọ của Tệp"
+msgstr "Chu trình của bộ thẻ"
 
-#: ../lib/anki/deck.py:3658
+#: ../lib/anki/deck.py:3665
 msgid "Deck missing core table"
-msgstr ""
+msgstr "Bộ thẻ thiếu bảng dữ liệu hạt nhân"
 
-#: ../lib/anki/deck.py:3247
+#: ../lib/anki/deck.py:3254
 msgid "Deck was missing a model"
-msgstr ""
+msgstr "Bộ thẻ thiếu mô hình"
 
-#: ../lib/anki/deck.py:3316
+#: ../lib/anki/deck.py:3323
 #, python-format
 msgid "Deleted %d dangling field"
 msgid_plural "Deleted %d dangling fields"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Đã xóa %d trường dữ liệu có liên kết hỏng"
 
-#: ../lib/anki/deck.py:3271
+#: ../lib/anki/deck.py:3278
 #, python-format
 msgid "Deleted %d fact with missing fields"
 msgid_plural "Deleted %d facts with missing fields"
-msgstr[0] "Xóa %d nội dung thiếu miền"
+msgstr[0] "Đã xóa %d thông tin có trường bị thiếu"
 
-#: ../lib/anki/deck.py:3307
+#: ../lib/anki/deck.py:3314
 #, python-format
 msgid "Deleted %d fact with no cards"
 msgid_plural "Deleted %d facts with no cards"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Đã xóa %d thông tin không liên kết với thẻ nào"
 
-#: ../lib/anki/deck.py:3261
+#: ../lib/anki/deck.py:3268
 #, python-format
 msgid "Deleted %d field with missing field model"
 msgid_plural "Deleted %d fields with missing field model"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Đã xóa %d trường thiếu mô hình trường"
 
 #: ../lib/anki/importing/__init__.py:372
 msgid "DingsBums?! Deck (*.dbxml)"
-msgstr ""
+msgstr "Bộ thẻ DingsBums?! (*.dbxml)"
 
-#: ../lib/anki/media.py:263
+#: ../lib/anki/media.py:271
 #, python-format
 msgid "Download %d..."
-msgstr ""
+msgstr "Tải xuống %d..."
 
 #: ../lib/anki/stats.py:275
 msgid "Due"
@@ -397,51 +412,51 @@ msgstr "Đến hạn"
 
 #: ../lib/anki/stats.py:277
 msgid "Ease"
-msgstr ""
+msgstr "Độ dễ"
 
 #: ../lib/anki/latex.py:91
 #, python-format
 msgid "Error executing %s.\n"
-msgstr ""
+msgstr "Có lỗi trong quá trình thực thi %s.\n"
 
-#: ../lib/anki/exporting.py:82 ../lib/anki/exporting.py:193
-#: ../lib/anki/exporting.py:232
+#: ../lib/anki/exporting.py:82 ../lib/anki/exporting.py:194
+#: ../lib/anki/exporting.py:233
 msgid "Exporting..."
 msgstr "Đang xuất..."
 
-#: ../lib/anki/exporting.py:273
+#: ../lib/anki/exporting.py:274
 msgid "Facts in tab-separated text file (*.txt)"
-msgstr ""
+msgstr "Thông tin trong tập tin văn bản (*.txt) phân cách bởi tab"
 
-#: ../lib/anki/media.py:234
+#: ../lib/anki/media.py:242
 #, python-format
 msgid "File %d..."
-msgstr ""
+msgstr "Tập tin %d..."
 
-#: ../lib/anki/deck.py:3713
+#: ../lib/anki/deck.py:3720
 msgid "File is in use by another process"
-msgstr "Tập tin đang được sử dụng bởi một ứng dụng khác"
+msgstr "Một tiến trình khác đang sử dụng tập tin"
 
 #: ../lib/anki/importing/csvfile.py:97
 msgid "File is not encoded in UTF-8."
-msgstr "Tập tin không được mã hóa UTF-8"
+msgstr "Tập tin không được mã hóa dưới dạng UTF-8"
 
 #: ../lib/anki/stats.py:267
 msgid "First Review"
-msgstr ""
+msgstr "Ôn tập lần đầu"
 
 #: ../lib/anki/stats.py:356
 msgid "First-seen cards:"
-msgstr ""
+msgstr "Thẻ mới thấy lần đầu:"
 
 #: ../lib/anki/latex.py:96
 msgid "Have you installed latex and dvipng?"
-msgstr ""
+msgstr "Bạn đã cài latex và dvipng chưa?"
 
 #: ../lib/anki/stats.py:469
 #, python-format
 msgid "Highest factor: %.2f"
-msgstr ""
+msgstr "Cao nhất: %.2f"
 
 #: ../lib/anki/importing/anki10.py:30 ../lib/anki/importing/dingsbums.py:200
 #: ../lib/anki/importing/__init__.py:62
@@ -451,51 +466,51 @@ msgstr "Đang nhập..."
 #: ../lib/anki/stats.py:381 ../lib/anki/stats.py:410 ../lib/anki/stats.py:432
 #: ../lib/anki/stats.py:454
 msgid "In last 3 months"
-msgstr ""
+msgstr "3 tháng gần nhất"
 
 #: ../lib/anki/stats.py:384 ../lib/anki/stats.py:412 ../lib/anki/stats.py:435
 #: ../lib/anki/stats.py:457
 msgid "In last 6 months"
-msgstr ""
+msgstr "6 tháng gần nhất"
 
 #: ../lib/anki/stats.py:378 ../lib/anki/stats.py:408 ../lib/anki/stats.py:429
 #: ../lib/anki/stats.py:451
 msgid "In last month"
-msgstr "Trong tháng trước"
+msgstr "Tháng trước"
 
 #: ../lib/anki/stats.py:375 ../lib/anki/stats.py:406 ../lib/anki/stats.py:426
 #: ../lib/anki/stats.py:448
 msgid "In last week"
-msgstr "Trong tuần trước"
+msgstr "Ttuần trước"
 
 #: ../lib/anki/stats.py:387 ../lib/anki/stats.py:414 ../lib/anki/stats.py:438
 #: ../lib/anki/stats.py:460
 msgid "In last year"
-msgstr ""
+msgstr "Năm ngoái"
 
 #: ../lib/anki/stats.py:404
 msgid "In next month"
-msgstr "Trong tháng tới"
+msgstr "Tháng sau"
 
 #: ../lib/anki/stats.py:402
 msgid "In next week"
-msgstr "Trong tuần tới"
+msgstr "Tuần sau"
 
 #: ../lib/anki/stats.py:276
 msgid "Interval"
-msgstr ""
+msgstr "Khoảng thời gian"
 
 #: ../lib/anki/stats.py:280
 msgid "Last Due"
-msgstr ""
+msgstr "Đến hạn gần nhất"
 
 #: ../lib/anki/stats.py:284
 msgid "Last Ease"
-msgstr ""
+msgstr "Độ dễ gần nhất"
 
 #: ../lib/anki/stats.py:283
 msgid "Last Interval"
-msgstr ""
+msgstr "Khoảng thời gian gần nhất"
 
 #: ../lib/anki/models.py:29
 msgid "Left"
@@ -504,255 +519,252 @@ msgstr "Trái"
 #: ../lib/anki/stats.py:465
 #, python-format
 msgid "Lowest factor: %.2f"
-msgstr ""
+msgstr "Thấp nhất: %.2f"
 
 #: ../lib/anki/stats.py:336
 msgid "Mature cards: <!--card count-->"
-msgstr ""
+msgstr "Số thẻ trưởng thành: <!--số thẻ-->"
 
 #: ../lib/anki/stats.py:348
 msgid "Mature cards: <!--correct answers-->"
-msgstr ""
+msgstr "Số thẻ trưởng thành: <!--số trả lời đúng-->"
 
 #: ../lib/anki/importing/__init__.py:202
 #, python-format
 msgid "Missing required/unique field '%(field)s'"
-msgstr ""
+msgstr "Thiếu trường đơn nhất/bắt buộc '%(field)s'"
 
 #: ../lib/anki/importing/__init__.py:369
 msgid "Mnemosyne Deck (*.mem)"
-msgstr ""
+msgstr "Bộ thẻ Mnemosyne (*.mem)"
 
 #: ../lib/anki/stats.py:292
 msgid "Model Tags"
-msgstr ""
+msgstr "Nhãn Mô hình"
 
-#: ../lib/anki/deck.py:1077
+#: ../lib/anki/deck.py:1081
 msgid "No cards are due."
-msgstr "Không có thẻ hết hạn."
+msgstr "Không có thẻ đến hạn."
 
 #: ../lib/anki/stats.py:317
 msgid "Please add some cards first."
-msgstr "Đầu tiên hãy tạo vài thẻ."
+msgstr "Vui lòng tạo vài thẻ trước."
 
 #: ../lib/anki/importing/csvfile.py:45
 msgid "Please save in UTF-8 format. Click help for info."
 msgstr ""
+"Xin vui lòng lưu dưới dạng UTF-8. Nhấp trợ giúp để xem thêm thông tin."
 
-#: ../lib/anki/deck.py:3509
+#: ../lib/anki/deck.py:3516
 msgid "Processing..."
 msgstr "Đang xử lý..."
 
-#: ../lib/anki/deck.py:3339
+#: ../lib/anki/deck.py:3346
 msgid "Rebuilding QA cache..."
-msgstr "Tái dựng cache QA...."
+msgstr "Đang dựng lại bộ đệm QA"
 
-#: ../lib/anki/deck.py:3328
+#: ../lib/anki/deck.py:3335
 msgid "Rebuilding tag cache..."
-msgstr ""
+msgstr "Đang dựng lại bộ đệm nhãn..."
 
-#: ../lib/anki/deck.py:3357
+#: ../lib/anki/deck.py:3364
 msgid "Rebuilding types..."
-msgstr ""
+msgstr "Đang dựng lại các kiểu dữ liệu..."
 
 #: ../lib/anki/stats.py:370
 msgid "Recent Work"
-msgstr ""
+msgstr "Hoạt động gần đây"
 
-#: ../lib/anki/deck.py:3280
+#: ../lib/anki/deck.py:3287
 #, python-format
 msgid "Recovered %d card with missing fact"
 msgid_plural "Recovered %d cards with missing fact"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Đã phục hồi %d thẻ thiếu thông tin"
 
-#: ../lib/anki/deck.py:3290
+#: ../lib/anki/deck.py:3297
 #, python-format
 msgid "Recovered %d card with no card template"
 msgid_plural "Recovered %d cards with no card template"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Đã phục hồi %d thẻ không có mẫu"
 
-#: ../lib/anki/deck.py:3301
+#: ../lib/anki/deck.py:3308
 #, python-format
 msgid "Recovered %d card with wrong card template"
 msgid_plural "Recovered %d cards with wrong card template"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Đã phục hồi %d thẻ sai mẫu"
 
 #: ../lib/anki/stdmodels.py:46
 msgid "Recovery"
-msgstr ""
+msgstr "Phục hồi"
 
-#: ../lib/anki/deck.py:4493
+#: ../lib/anki/deck.py:4500
 msgid "Review cards from largest interval"
-msgstr ""
+msgstr "Ôn tập các thẻ có khoảng thời gian lâu nhất"
 
-#: ../lib/anki/deck.py:4494
+#: ../lib/anki/deck.py:4501
 msgid "Review cards from smallest interval"
-msgstr ""
+msgstr "Ôn tập các thẻ có khoảng thời gian ngắn nhất"
 
-#: ../lib/anki/deck.py:4495
+#: ../lib/anki/deck.py:4502
 msgid "Review cards in order due"
-msgstr ""
+msgstr "Ôn tập các thẻ theo thứ tự đến hạn"
 
-#: ../lib/anki/deck.py:4496
+#: ../lib/anki/deck.py:4503
 msgid "Review cards in random order"
-msgstr ""
+msgstr "Ôn tập các thẻ theo thứ tự ngẫu nhiên"
 
 #: ../lib/anki/stats.py:286
 msgid "Reviews"
-msgstr ""
+msgstr "Ôn tập"
 
 #: ../lib/anki/models.py:30
 msgid "Right"
-msgstr ""
+msgstr "Phải"
 
-#: ../lib/anki/deck.py:4502
+#: ../lib/anki/deck.py:4509
 msgid "Show failed cards at end"
-msgstr ""
+msgstr "Hiện các thẻ trả lời hỏng sau cùng"
 
-#: ../lib/anki/deck.py:4503
+#: ../lib/anki/deck.py:4510
 msgid "Show failed cards in 10 minutes"
-msgstr ""
+msgstr "Hiện các thẻ trả lời hỏng sau 10 phút"
 
-#: ../lib/anki/deck.py:4505
+#: ../lib/anki/deck.py:4512
 msgid "Show failed cards in 3 days"
-msgstr ""
+msgstr "Hiện các thẻ trả lời hỏng sau 3 ngày"
 
-#: ../lib/anki/deck.py:4504
+#: ../lib/anki/deck.py:4511
 msgid "Show failed cards in 8 hours"
-msgstr ""
+msgstr "Hiện các thẻ trả lời hỏng sau 8 giờ"
 
-#: ../lib/anki/deck.py:4501
+#: ../lib/anki/deck.py:4508
 msgid "Show failed cards soon"
-msgstr ""
+msgstr "Hiện các thẻ trả lời hỏng sớm"
+
+#: ../lib/anki/deck.py:4494
+msgid "Show new cards after all other cards"
+msgstr "Hiện các thẻ mới sau các thẻ khác"
+
+#: ../lib/anki/deck.py:4495
+msgid "Show new cards before reviews"
+msgstr "Hiện các thẻ mới trước khi ôn tập"
 
 #: ../lib/anki/deck.py:4487
-msgid "Show new cards after all other cards"
-msgstr ""
-
-#: ../lib/anki/deck.py:4488
-msgid "Show new cards before reviews"
-msgstr ""
-
-#: ../lib/anki/deck.py:4480
 msgid "Show new cards in order added"
-msgstr ""
-
-#: ../lib/anki/deck.py:4479
-msgid "Show new cards in random order"
-msgstr ""
-
-#: ../lib/anki/deck.py:4481
-msgid "Show new cards in reverse order added"
-msgstr ""
-
-#: ../lib/anki/deck.py:1137
-msgid "Some cards are inactive or suspended."
-msgstr ""
+msgstr "Hiện các thẻ mới theo thứ tự thêm vào"
 
 #: ../lib/anki/deck.py:4486
+msgid "Show new cards in random order"
+msgstr "Hiện các thẻ mới theo thứ tự ngẫu nhiên"
+
+#: ../lib/anki/deck.py:4488
+msgid "Show new cards in reverse order added"
+msgstr "Hiện các thẻ mới theo thứ tự ngược với khi thêm vào"
+
+#: ../lib/anki/deck.py:1141
+msgid "Some cards are inactive or suspended."
+msgstr "Hiện những thẻ đang bị vô hiệu hóa hoặc hoãn."
+
+#: ../lib/anki/deck.py:4493
 msgid "Spread new cards out through reviews"
-msgstr ""
+msgstr "Phân bố thẻ mới trong khắp quá trình ôn tập"
 
 #: ../lib/anki/importing/__init__.py:371
 msgid "Supermemo XML export (*.xml)"
-msgstr ""
+msgstr "Tập tin xuất XML của Sumermemo (*.xml)"
 
-#: ../lib/anki/exporting.py:182 ../lib/anki/exporting.py:222
+#: ../lib/anki/exporting.py:183 ../lib/anki/exporting.py:223
 msgid "Text files (*.txt)"
-msgstr ""
+msgstr "Tập tin văn bản (*.txt)"
 
 #: ../lib/anki/importing/__init__.py:367
 msgid "Text separated by tabs or semicolons (*)"
-msgstr ""
+msgstr "Văn bản phân cách bởi tab hoặc dấu chấm phẩy (*)"
 
 #: ../lib/anki/importing/__init__.py:209
 msgid ""
 "The current importer only supports a single active card template. Please "
 "disable all but one card template."
 msgstr ""
+"Trình nhập dữ liệu hiện tại chỉ hỗ trợ một mẫu thẻ hoạt hóa duy nhất. Xin "
+"vui lòng vô hiệu hóa tất cả những mẫu thẻ khác ngoài mẫu thẻ đó."
 
-#: ../lib/anki/deck.py:3253
+#: ../lib/anki/deck.py:3260
 msgid "The current model didn't exist"
-msgstr ""
+msgstr "Mô hình hiện tại không tồn tại"
 
 #: ../lib/anki/importing/wcu.py:29
 msgid "The file was not in UTF8 format."
-msgstr ""
+msgstr "Tập tin không ở dạng UTF-8"
 
-#: ../lib/anki/deck.py:1074
+#: ../lib/anki/deck.py:1078
 #, python-format
 msgid "The next review is in <b>%s</b>."
-msgstr ""
+msgstr "Buổi ôn tập kế tiếp vào <b>%s</b>."
 
-#: ../lib/anki/deck.py:1130
+#: ../lib/anki/deck.py:1134
 #, python-format
 msgid "There is <b>%d delayed</b> card."
 msgid_plural "There are <b>%d delayed</b> cards."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Có <b>%d</b> thẻ bị <b>hoãn</b>"
 
-#: ../lib/anki/deck.py:1067
+#: ../lib/anki/deck.py:1071
 #, python-format
 msgid "There will be <b>%d new</b> card."
 msgid_plural "There will be <b>%d new</b> cards."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Sẽ có <b>%d</b> thẻ <b>mới</b>"
 
-#: ../lib/anki/deck.py:1070
+#: ../lib/anki/deck.py:1074
 #, python-format
 msgid "There will be <b>%s review</b>."
 msgid_plural "There will be <b>%s reviews</b>."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Sẽ có <b>%s thẻ ôn tập</b>"
 
 #: ../lib/anki/stats.py:291
 msgid "Total Time"
-msgstr ""
+msgstr "Tổng thời gian"
 
 #: ../lib/anki/stats.py:332
 msgid "Total number of cards:"
-msgstr ""
+msgstr "Tổng số thẻ"
 
 #: ../lib/anki/stats.py:333
 msgid "Total number of facts:"
-msgstr ""
+msgstr "Tổng số thông tin:"
 
-#: ../lib/anki/deck.py:1349
+#: ../lib/anki/deck.py:1353
 msgid "Unknown"
-msgstr ""
+msgstr "Không xác định"
 
 #: ../lib/anki/stats.py:340
 msgid "Unseen cards:"
-msgstr ""
+msgstr "Thẻ chưa thấy"
 
-#: ../lib/anki/media.py:269
+#: ../lib/anki/media.py:277
 msgid "Updating cards..."
-msgstr ""
+msgstr "Đang cập nhật thẻ..."
 
-#: ../lib/anki/deck.py:3334
+#: ../lib/anki/deck.py:3341
 msgid "Updating ordinals..."
-msgstr ""
+msgstr "Đang cập nhật thứ tự..."
 
-#: ../lib/anki/deck.py:3331
+#: ../lib/anki/deck.py:3338
 msgid "Updating priorities..."
-msgstr ""
+msgstr "Đang cập nhật độ ưu tiên..."
 
-#: ../lib/anki/media.py:268
+#: ../lib/anki/media.py:276
 msgid "Updating references..."
-msgstr ""
+msgstr "Đang cập nhật tham chiếu..."
 
 #: ../lib/anki/importing/__init__.py:79
 msgid "Updating..."
-msgstr ""
+msgstr "Đang cập nhật..."
 
-#: ../lib/anki/deck.py:3921
+#: ../lib/anki/deck.py:3928
 msgid "Upgrading Deck..."
-msgstr ""
+msgstr "Đang cập nhật Bộ thẻ..."
 
-#: ../lib/anki/deck.py:4298
+#: ../lib/anki/deck.py:4305
 #, python-format
 msgid ""
 "When syncing, Anki now uses the same deck name on the server as the deck "
@@ -768,49 +780,59 @@ msgid ""
 "If you have syncing disabled in the preferences, you can ignore this "
 "message. (ERR-0101)"
 msgstr ""
+"Hiện nay khi đồng hóa Anki sẽ dùng cùng tên bộ thẻ trên máy chủ như tên bộ "
+"thẻ trong máy của bạn. Do bạn đã đặt cho '%(dname)s' đồng bộ với '%(sname)s' "
+"trên máy chủ nên quá trình đồng bộ hóa tạm thời bị vô hiệu hóa.\n"
+"\n"
+"Nếu bạn muốn giữ các thay đổi của phiên bản trực tuyến, xin vui lòng dùng "
+"chức năng Tập tin>Tải xuống>Bộ thẻ Cá nhân để tải xuống bản trực tuyến.\n"
+"\n"
+"Nếu bạn muốn giữ phiên bản trên máy của bạn, xin vui lòng bật lại đồng bộ "
+"hóa trong Thiết lập>Thuộc tính Bộ thẻ>Đồng bộ hóa.\n"
+"\n"
+"Nếu tính năng đồng bộ hóa đã bị vô hiệu hóa trong tùy chỉnh, bạn có thể bỏ "
+"qua thông báo này. (ERR-0101)"
 
 #: ../lib/anki/stats.py:338
 msgid "Young cards: <!--card count-->"
-msgstr ""
+msgstr "Thẻ trẻ: <!--số thẻ-->"
 
 #: ../lib/anki/stats.py:352
 msgid "Young cards: <!--correct answers-->"
-msgstr ""
+msgstr "Thẻ trẻ: <!--số trả lời đúng-->"
 
 #: ../lib/anki/sync.py:243 ../lib/anki/sync.py:247
 msgid "all"
-msgstr ""
+msgstr "tất cả"
 
 #: ../lib/anki/stats.py:401 ../lib/anki/stats.py:403 ../lib/anki/stats.py:405
 #: ../lib/anki/stats.py:407 ../lib/anki/stats.py:409 ../lib/anki/stats.py:411
 #: ../lib/anki/stats.py:413 ../lib/anki/stats.py:415
 msgid "cards/day"
-msgstr ""
+msgstr "thẻ/ngày"
 
 #: ../lib/anki/stats.py:367
 msgid "day"
 msgid_plural "days"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "ngày"
 
 #: ../lib/anki/stats.py:344
 msgid "days"
-msgstr ""
+msgstr "ngày"
 
 #: ../lib/anki/stats.py:274
 #, python-format
 msgid "in %s"
-msgstr ""
+msgstr "trong %s"
 
 #: ../lib/anki/stats.py:366
 msgid "rep"
 msgid_plural "reps"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "trả lời"
 
-#: ../lib/anki/deck.py:1105
+#: ../lib/anki/deck.py:1109
 msgid "unknown"
-msgstr ""
+msgstr "Chưa xác định"
 
 #, python-format
 #~ msgid "%s month<!--after>"
