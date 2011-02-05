@@ -9,14 +9,14 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2011-02-03 00:23+0900\n"
-"PO-Revision-Date: 2011-02-02 05:47+0000\n"
-"Last-Translator: baisong <get.oren@gmail.com>\n"
+"PO-Revision-Date: 2011-02-04 21:56+0000\n"
+"Last-Translator: notepad <Unknown>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Launchpad-Export-Date: 2011-02-03 05:01+0000\n"
+"X-Launchpad-Export-Date: 2011-02-05 05:06+0000\n"
 "X-Generator: Launchpad (build 12177)\n"
 
 #: ../lib/anki/sound.py:278
@@ -57,7 +57,7 @@ msgstr[0] "%s天"
 #, python-format
 msgid "%s day<!--after-->"
 msgid_plural "%s days<!--after-->"
-msgstr[0] "%s天"
+msgstr[0] "%s天<!--after>"
 
 #: ../lib/anki/utils.py:36
 #, python-format
@@ -69,7 +69,7 @@ msgstr[0] "%s小时"
 #, python-format
 msgid "%s hour<!--after-->"
 msgid_plural "%s hours<!--after-->"
-msgstr[0] "%s小时"
+msgstr[0] "%s小时<!--after>"
 
 #: ../lib/anki/utils.py:37
 #, python-format
@@ -81,7 +81,7 @@ msgstr[0] "%s分钟"
 #, python-format
 msgid "%s minute<!--after-->"
 msgid_plural "%s minutes<!--after-->"
-msgstr[0] "%s分钟"
+msgstr[0] "%s分钟<!--after>"
 
 #: ../lib/anki/utils.py:34
 #, python-format
@@ -93,7 +93,7 @@ msgstr[0] "%s个月"
 #, python-format
 msgid "%s month<!--after-->"
 msgid_plural "%s months<!--after-->"
-msgstr[0] "%s个月"
+msgstr[0] "%s个月<!--after>"
 
 #: ../lib/anki/utils.py:38
 #, python-format
@@ -105,7 +105,7 @@ msgstr[0] "%s秒钟"
 #, python-format
 msgid "%s second<!--after-->"
 msgid_plural "%s seconds<!--after-->"
-msgstr[0] "%s秒"
+msgstr[0] "%s秒<!--after>"
 
 #: ../lib/anki/utils.py:33
 #, python-format
@@ -117,7 +117,7 @@ msgstr[0] "%s年"
 #, python-format
 msgid "%s year<!--after-->"
 msgid_plural "%s years<!--after-->"
-msgstr[0] "%s年"
+msgstr[0] "%s年<!--after>"
 
 #: ../lib/anki/utils.py:53
 #, python-format
@@ -177,7 +177,7 @@ msgid ""
 "</div>"
 msgstr ""
 "<div style=\"white-space: normal;\">\n"
-"<h1>祝贺你 ！</h1><h3>目前没有任务。</h3><br>\n"
+"<h1>祝贺你！</h1><h3>目前没有学习任务</h3><br>\n"
 "%(next)s\n"
 "%(spaceSusp)s\n"
 "</div>"
@@ -191,7 +191,7 @@ msgid ""
 "%(new)s"
 msgstr ""
 "<style>b { color: #00f; }</style>\n"
-"<h3>明天这个时候 : </h3><br>\n"
+"<h3>明天这个时候: </h3><br>\n"
 "%(wait)s<br>\n"
 "%(new)s"
 
@@ -231,15 +231,15 @@ msgstr "回答卡片"
 
 #: ../lib/anki/stats.py:418
 msgid "Average Added"
-msgstr "平均增加"
+msgstr "平均添加"
 
 #: ../lib/anki/stats.py:395
 msgid "Average Daily Reviews"
-msgstr "每天平均复习"
+msgstr "平均复习"
 
 #: ../lib/anki/stats.py:442
 msgid "Average New Seen"
-msgstr "平均新学数目"
+msgstr "平均新学卡片"
 
 #: ../lib/anki/stats.py:289
 msgid "Average Time"
@@ -252,7 +252,7 @@ msgstr "平均因子: %.2f"
 
 #: ../lib/anki/stats.py:344
 msgid "Average interval: "
-msgstr "平均间隔: "
+msgstr "平均复习间隔: "
 
 #: ../lib/anki/stdmodels.py:31
 msgid "Basic"
@@ -323,7 +323,7 @@ msgstr "检查纲要..."
 
 #: ../lib/anki/stats.py:347
 msgid "Correct Answers"
-msgstr "卡片正确率"
+msgstr "卡片有效学习"
 
 #: ../lib/anki/importing/csvfile.py:91
 msgid "Couldn't determine format of file."
@@ -444,7 +444,7 @@ msgstr "首次学习"
 
 #: ../lib/anki/stats.py:356
 msgid "First-seen cards:"
-msgstr "首次学习:"
+msgstr "新卡片:"
 
 #: ../lib/anki/latex.py:96
 msgid "Have you installed latex and dvipng?"
@@ -520,11 +520,11 @@ msgstr "最低因子: %.2f"
 
 #: ../lib/anki/stats.py:336
 msgid "Mature cards: <!--card count-->"
-msgstr "基本熟悉(复习间隔>=21天): <!--card count-->"
+msgstr "基本熟悉: <!--card count-->"
 
 #: ../lib/anki/stats.py:348
 msgid "Mature cards: <!--correct answers-->"
-msgstr "基本熟悉(复习间隔>=21天): <!--correct answers-->"
+msgstr "基本熟悉: <!--correct answers-->"
 
 #: ../lib/anki/importing/__init__.py:202
 #, python-format
@@ -663,11 +663,11 @@ msgstr "部分卡片是非活跃或不复习的。"
 
 #: ../lib/anki/deck.py:4493
 msgid "Spread new cards out through reviews"
-msgstr "将学习与复习穿插进行"
+msgstr "将学习新卡片与复习穿插进行"
 
 #: ../lib/anki/importing/__init__.py:371
 msgid "Supermemo XML export (*.xml)"
-msgstr "输出Supermemo XML (*.xml)"
+msgstr "Supermemo XML (*.xml)"
 
 #: ../lib/anki/exporting.py:183 ../lib/anki/exporting.py:223
 msgid "Text files (*.txt)"
@@ -700,19 +700,19 @@ msgstr "下次复习在<b>%s</b>后."
 #, python-format
 msgid "There is <b>%d delayed</b> card."
 msgid_plural "There are <b>%d delayed</b> cards."
-msgstr[0] "有<b>%d张超过复习期的</b>卡片。"
+msgstr[0] "有%d张超过复习期的卡片。"
 
 #: ../lib/anki/deck.py:1071
 #, python-format
 msgid "There will be <b>%d new</b> card."
 msgid_plural "There will be <b>%d new</b> cards."
-msgstr[0] "你的学习任务是 <b>%d 张</b> 新卡片。"
+msgstr[0] "要学习 <b>%d 张</b> 新卡片。"
 
 #: ../lib/anki/deck.py:1074
 #, python-format
 msgid "There will be <b>%s review</b>."
 msgid_plural "There will be <b>%s reviews</b>."
-msgstr[0] "你的复习任务是 <b>%s 张</b> 已学习卡片。<br>"
+msgstr[0] "要复习 <b>%s 张</b> 卡片。<br>"
 
 #: ../lib/anki/stats.py:291
 msgid "Total Time"
@@ -732,7 +732,7 @@ msgstr "未知的"
 
 #: ../lib/anki/stats.py:340
 msgid "Unseen cards:"
-msgstr "未学卡片:"
+msgstr "新卡片(未学):"
 
 #: ../lib/anki/media.py:277
 msgid "Updating cards..."
@@ -774,14 +774,17 @@ msgid ""
 "If you have syncing disabled in the preferences, you can ignore this "
 "message. (ERR-0101)"
 msgstr ""
+"同步时Anki使用服务器端的记忆库名作为本机记忆库名。由于本机记忆库名称 '%(dname)s'与服务器端 '%(sname)s'不同，同步不能进行。\n"
+"\n"
+"如果要与在线记忆库保持一致，请点击\"文件>下载>个人记忆库\",下载在线版本。"
 
 #: ../lib/anki/stats.py:338
 msgid "Young cards: <!--card count-->"
-msgstr "有待熟悉(21天>复习间隔>0天): <!--card count-->"
+msgstr "有待熟悉: <!--card count-->"
 
 #: ../lib/anki/stats.py:352
 msgid "Young cards: <!--correct answers-->"
-msgstr "有待熟悉(21天>复习间隔>0天): <!--correct answers-->"
+msgstr "有待熟悉: <!--correct answers-->"
 
 #: ../lib/anki/sync.py:243 ../lib/anki/sync.py:247
 msgid "all"
