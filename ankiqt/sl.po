@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: anki\n"
 "Report-Msgid-Bugs-To: FULL NAME <EMAIL@ADDRESS>\n"
 "POT-Creation-Date: 2011-03-29 22:58+0900\n"
-"PO-Revision-Date: 2011-10-16 15:05+0000\n"
+"PO-Revision-Date: 2011-10-17 19:22+0000\n"
 "Last-Translator: Gregor Skumavc <Unknown>\n"
 "Language-Team: Slovenian <sl@li.org>\n"
 "MIME-Version: 1.0\n"
@@ -16,8 +16,8 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=4; plural=(n%100==1 ? 1 : n%100==2 ? 2 : n%100==3 || "
 "n%100==4 ? 3 : 0);\n"
-"X-Launchpad-Export-Date: 2011-10-17 04:46+0000\n"
-"X-Generator: Launchpad (build 14155)\n"
+"X-Launchpad-Export-Date: 2011-10-18 04:55+0000\n"
+"X-Generator: Launchpad (build 14157)\n"
 
 #: ../qt/ankiqt/ui/status.py:245
 msgid ""
@@ -161,6 +161,8 @@ msgid "%d successfully downloaded."
 msgid_plural "%d successfully downloaded."
 msgstr[0] "%d uspešno prenešeni."
 msgstr[1] "%d uspešno prenešenih."
+msgstr[2] "%d uspešno prenešenih."
+msgstr[3] "%d uspešno prenešenih."
 
 #: ../qt/ankiqt/ui/main.py:3155
 #, python-format
@@ -208,11 +210,11 @@ msgstr "&Statistika kartic"
 
 #: ../qt/ankiqt/forms/main.py:1466 ../qt/ankiqt/forms/main.py:1472
 msgid "&Change"
-msgstr ""
+msgstr "&Spremeni"
 
 #: ../qt/ankiqt/forms/main.py:1590
 msgid "&Check Database..."
-msgstr ""
+msgstr "Preglej &bazo podatkov"
 
 #: ../qt/ankiqt/forms/main.py:1514
 msgid "&Close"
@@ -220,11 +222,11 @@ msgstr "&Zapri"
 
 #: ../qt/ankiqt/forms/cardlist.py:353
 msgid "&Cram..."
-msgstr ""
+msgstr "&Stisni"
 
 #: ../qt/ankiqt/forms/main.py:1571
 msgid "&Current Fact..."
-msgstr ""
+msgstr "&Trenutno dejstvo"
 
 #: ../qt/ankiqt/forms/main.py:1538
 msgid "&Deck Properties..."
@@ -346,7 +348,7 @@ msgstr "&Odpri..."
 
 #: ../qt/ankiqt/forms/main.py:1559
 msgid "&Optimize Database"
-msgstr ""
+msgstr "&Optimiraj podatkovno bazo"
 
 #: ../qt/ankiqt/forms/main.py:1526
 msgid "&Preferences"
@@ -366,7 +368,7 @@ msgstr "&Uveljavi"
 
 #: ../qt/ankiqt/forms/modelproperties.py:109
 msgid "&Rename"
-msgstr ""
+msgstr "Pre&imenuj"
 
 #: ../qt/ankiqt/forms/main.py:1533
 msgid "&Report Bug..."
@@ -378,7 +380,7 @@ msgstr "&Ponovno razvrsti..."
 
 #: ../qt/ankiqt/forms/main.py:1480
 msgid "&Review"
-msgstr ""
+msgstr "&Preglej"
 
 #: ../qt/ankiqt/forms/main.py:1516
 msgid "&Save"
@@ -386,7 +388,7 @@ msgstr "&Shrani"
 
 #: ../qt/ankiqt/forms/finddupes.py:61
 msgid "&Search"
-msgstr ""
+msgstr "&Išči"
 
 #: ../qt/ankiqt/forms/main.py:1505
 msgid "&Settings"
@@ -422,16 +424,16 @@ msgstr "&Kartice, ki niso bile opuščene"
 
 #: ../qt/ankiqt/forms/clayout.py:314 ../qt/ankiqt/forms/modelproperties.py:111
 msgid "&Up"
-msgstr ""
+msgstr "&Gor"
 
 #: ../qt/ankiqt/forms/importing.py:102
 msgid "&Update"
-msgstr ""
+msgstr "&Posodobi"
 
 #: ../qt/ankiqt/ui/cardlist.py:502
 #, python-format
 msgid "'%s'"
-msgstr ""
+msgstr "'%s'"
 
 #: ../qt/ankiqt/ui/cardlist.py:235 ../qt/ankiqt/ui/cardlist.py:310
 msgid "(new card)"
@@ -439,7 +441,7 @@ msgstr "(nova kartica)"
 
 #: ../qt/ankiqt/ui/facteditor.py:708
 msgid "+"
-msgstr ""
+msgstr "+"
 
 #: ../qt/ankiqt/ui/modelproperties.py:89
 msgid "; disabled"
@@ -465,8 +467,10 @@ msgstr "<a href='http://ichi2.net/anki/'>Obišči spletno stran</a>"
 #, python-format
 msgid "<b>%d</b> new card"
 msgid_plural "<b>%d</b> new cards"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "<b>%d</b> nova kartica"
+msgstr[1] "<b>%d</b> novi kartici"
+msgstr[2] "<b>%d</b> nove kartice"
+msgstr[3] "<b>%d</b> nove kartice"
 
 #: ../qt/ankiqt/ui/main.py:2279
 #, python-format
@@ -475,6 +479,9 @@ msgid ""
 "the local and remote side. What do\n"
 "you want to do?"
 msgstr ""
+"<b>%s</b> je bilo spremenjeno na\n"
+"lokalni in strežniški ravni. Kaj želite\n"
+"storiti?"
 
 #: ../qt/ankiqt/ui/main.py:516
 #, python-format
@@ -487,18 +494,23 @@ msgstr ""
 #, python-format
 msgid "<b><font color=#0000ff>%d</font></b> review"
 msgid_plural "<b><font color=#0000ff>%d</font></b> reviews"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "<b><font color=#0000ff>%d</font></b> pregled"
+msgstr[1] "<b><font color=#0000ff>%d</font></b> pregleda"
+msgstr[2] "<b><font color=#0000ff>%d</font></b> pregledi"
+msgstr[3] "<b><font color=#0000ff>%d</font></b> pregledi/ov"
 
 #: ../qt/ankiqt/forms/preferences.py:383
 msgid "<b>Autosaving</b>"
-msgstr ""
+msgstr "<b>Samodejno shranjevanje</b>"
 
 #: ../qt/ankiqt/forms/preferences.py:389
 msgid ""
 "<b>Backups</b><br>Decks are backed up when they are opened or synchronised, "
 "and only if they have been modified since the last backup."
 msgstr ""
+"<b>Varnostne kopije</b><br>Skupine kartic so varnostno kopirane pri "
+"odpiranju ali sinhronizaciji, le če so bile spremenjene v času od zadnjega "
+"varnostnega kopiranja."
 
 #: ../qt/ankiqt/ui/modelchooser.py:51
 msgid "<b>Cards</b>:"
@@ -510,7 +522,7 @@ msgstr "<b>Skupina</b>"
 
 #: ../qt/ankiqt/forms/main.py:1464 ../qt/ankiqt/forms/main.py:1470
 msgid "<b>Display Order:</b>"
-msgstr ""
+msgstr "<b>Vrstni red prikaza:</b>"
 
 #: ../qt/ankiqt/ui/main.py:1268
 msgid "<b>Due<br>Today</b>"
@@ -538,7 +550,7 @@ msgstr "<b>V</b>"
 
 #: ../qt/ankiqt/forms/preferences.py:358
 msgid "<b>Language</b>"
-msgstr ""
+msgstr "<b>Jezik</b>"
 
 #: ../qt/ankiqt/forms/exporting.py:56
 msgid "<b>Limit to tags</b>:"
@@ -550,73 +562,75 @@ msgstr "<b>Velikost črte</b>"
 
 #: ../qt/ankiqt/forms/main.py:1469
 msgid "<b>Max Failed Cards:</b>"
-msgstr ""
+msgstr "<b>Največje število nerešenih kartic:</b>"
 
 #: ../qt/ankiqt/forms/preferences.py:366
 msgid "<b>Media</b>"
-msgstr ""
+msgstr "<b>Medij</b>"
 
 #: ../qt/ankiqt/ui/modelchooser.py:26
 msgid "<b>Model</b>:"
-msgstr ""
+msgstr "<b>Model</b>:"
 
 #: ../qt/ankiqt/forms/deckproperties.py:433
 msgid "<b>Models</b>"
-msgstr ""
+msgstr "<b>Modeli</b>"
 
 #: ../qt/ankiqt/forms/main.py:1463
 msgid "<b>New Cards/Day:</b>"
-msgstr ""
+msgstr "<b>Nove kartice/dan:</b>"
 
 #: ../qt/ankiqt/forms/changemodel.py:77
 msgid "<b>New Model</b>:"
-msgstr ""
+msgstr "<b>Nov model</b>:"
 
 #: ../qt/ankiqt/ui/main.py:1272
 msgid "<b>New<br>Today</b>"
-msgstr ""
+msgstr "<b>Novo<br>Danes</b>"
 
 #: ../qt/ankiqt/forms/changemodel.py:76
 msgid "<b>Old Model</b>:"
-msgstr ""
+msgstr "<b>Stari model</b>:"
 
 #: ../qt/ankiqt/forms/deckproperties.py:429
 msgid "<b>Priorities</b>"
-msgstr ""
+msgstr "<b>Prioritete</b>"
 
 #: ../qt/ankiqt/forms/preferences.py:376
 msgid "<b>Proxy</b>"
-msgstr ""
+msgstr "<b>Proxy</b>"
 
 #: ../qt/ankiqt/forms/findreplace.py:62
 msgid "<b>Replace With</b>:"
-msgstr ""
+msgstr "<b>Zamenjaj z</b>:"
 
 #: ../qt/ankiqt/forms/preferences.py:359
 msgid "<b>Reviewing</b>"
-msgstr ""
+msgstr "<b>Pregledovanje</b>"
 
 #: ../qt/ankiqt/forms/main.py:1465 ../qt/ankiqt/forms/main.py:1471
 msgid "<b>Selective Study:</b>"
-msgstr ""
+msgstr "<b>Selektivno učenje:</b>"
 
 #: ../qt/ankiqt/forms/main.py:1476
 msgid "<b>Session limit (minutes):</b>"
-msgstr ""
+msgstr "<b>Obseg ponavljanja (minute):</b>"
 
 #: ../qt/ankiqt/forms/main.py:1478
 msgid "<b>Session limit (questions):</b>"
-msgstr ""
+msgstr "<b>Obseg ponavljanja (vprašanja):</b>"
 
 #: ../qt/ankiqt/forms/preferences.py:370
 msgid ""
 "<b>Synchronisation</b><a href=\"http://anki.ichi2.net/\"><br>Create a free "
 "account</a>."
 msgstr ""
+"<b>Sinhronizacija</b><a href=\"http://anki.ichi2.net/\"><br>Izdelajte si "
+"brezplačen uporabniški račun</a>."
 
 #: ../qt/ankiqt/forms/deckproperties.py:439
 msgid "<b>Synchronization</b>"
-msgstr ""
+msgstr "<b>Sinhronizacija</b>"
 
 #: ../qt/ankiqt/ui/getshared.py:138
 #, python-format
@@ -652,7 +666,7 @@ msgstr ""
 
 #: ../qt/ankiqt/ui/graphs.py:208
 msgid "<h1>Added</h1>"
-msgstr ""
+msgstr "<h1>Dodano</h1>"
 
 #: ../qt/ankiqt/ui/update.py:57
 #, python-format
