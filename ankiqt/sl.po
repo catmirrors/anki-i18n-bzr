@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: anki\n"
 "Report-Msgid-Bugs-To: FULL NAME <EMAIL@ADDRESS>\n"
 "POT-Creation-Date: 2011-03-29 22:58+0900\n"
-"PO-Revision-Date: 2011-10-17 19:22+0000\n"
+"PO-Revision-Date: 2011-10-18 19:49+0000\n"
 "Last-Translator: Gregor Skumavc <Unknown>\n"
 "Language-Team: Slovenian <sl@li.org>\n"
 "MIME-Version: 1.0\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=4; plural=(n%100==1 ? 1 : n%100==2 ? 2 : n%100==3 || "
 "n%100==4 ? 3 : 0);\n"
-"X-Launchpad-Export-Date: 2011-10-18 04:55+0000\n"
+"X-Launchpad-Export-Date: 2011-10-19 05:56+0000\n"
 "X-Generator: Launchpad (build 14157)\n"
 
 #: ../qt/ankiqt/ui/status.py:245
@@ -643,6 +643,13 @@ msgid ""
 "<b>Modified</b>: %(mod)s ago<br>\n"
 "<br>%(description)s"
 msgstr ""
+"<b>Naslov</b>: %(title)s<br>\n"
+"<b>Oznake</b>: %(tags)s<br>\n"
+"<b>Velikost</b>: %(size)0.2fKB<br>\n"
+"<b>Naložil</b>: %(author)s<br>\n"
+"<b>Prenosov</b>: %(count)s<br>\n"
+"<b>Spremenjeno</b>: %(mod)s ago<br>\n"
+"<br>%(description)s"
 
 #: ../qt/ankiqt/ui/getshared.py:35
 #, python-format
@@ -652,6 +659,11 @@ msgid ""
 "<br>\n"
 "Error was:<pre>%s</pre>"
 msgstr ""
+"<b>Ni se bilo možno povezati s strežnikom.<br><br>\n"
+"Prosimo preverite vašo mrežno povezavo in poskusite ponovno čez nekaj "
+"minut.</b><br>\n"
+"<br>\n"
+"Opis napake:<pre>%s</pre>"
 
 #: ../qt/ankiqt/ui/main.py:1389
 msgid ""
@@ -683,41 +695,43 @@ msgstr ""
 
 #: ../qt/ankiqt/forms/main.py:1485
 msgid "<h1>Decks</h1>"
-msgstr ""
+msgstr "<h1>Skupine kartic</h1>"
 
 #: ../qt/ankiqt/ui/sync.py:302
 msgid "<h1>Download Personal Deck</h1>"
-msgstr ""
+msgstr "<h1>Naloži osebno skupino kartic</h1>"
 
 #: ../qt/ankiqt/ui/graphs.py:193
 msgid "<h1>Due</h1>"
-msgstr ""
+msgstr "<h1>Veljavnost</h1>"
 
 #: ../qt/ankiqt/ui/graphs.py:229
 msgid "<h1>Eases</h1>"
-msgstr ""
+msgstr "<h1>Težavnosti</h1>"
 
 #: ../qt/ankiqt/ui/status.py:106
 msgid ""
 "<h1>Estimated time</h1>This is how long it will take to complete the current "
 "mode at your current pace."
 msgstr ""
+"<h1>Ocenjeni čas</h1>To je čas, ki ga potrebujete, da ob trenutni hitrosti "
+"reševanja dokončate nalogo."
 
 #: ../qt/ankiqt/ui/graphs.py:214
 msgid "<h1>First Answered</h1>"
-msgstr ""
+msgstr "<h1>Prvič odgovorjeno</h1>"
 
 #: ../qt/ankiqt/ui/graphs.py:224
 msgid "<h1>Intervals</h1>"
-msgstr ""
+msgstr "<h1>Intervali</h1>"
 
 #: ../qt/ankiqt/ui/main.py:1859
 msgid "<h1>Last card</h1>"
-msgstr ""
+msgstr "<h1>Zadnja kartica</h1>"
 
 #: ../qt/ankiqt/ui/main.py:2135
 msgid "<h1>Learning More</h1>Click the stopwatch at the top to finish."
-msgstr ""
+msgstr "<h1>Dodatno učenje</h1>Kliknite štoparico na vrhu da zaključite."
 
 #: ../qt/ankiqt/ui/main.py:966
 msgid ""
@@ -729,23 +743,24 @@ msgstr ""
 
 #: ../qt/ankiqt/ui/graphs.py:198
 msgid "<h1>Reps</h1>"
-msgstr ""
+msgstr "<h1>Ponovitve</h1>"
 
 #: ../qt/ankiqt/ui/graphs.py:203
 msgid "<h1>Review Time</h1>"
-msgstr ""
+msgstr "<h1>Čas reševanja</h1>"
 
 #: ../qt/ankiqt/ui/main.py:2141
 msgid "<h1>Reviewing Early</h1>Click the stopwatch at the top to finish."
 msgstr ""
+"<h1>Zgodnje reševanje</h1>Kliknite na štoparico na vrhu da zaključite."
 
 #: ../qt/ankiqt/forms/changemap.py:40
 msgid "<h1>Select Target Field</h1>"
-msgstr ""
+msgstr "<h1>Izberite ciljno polje</h1>"
 
 #: ../qt/ankiqt/forms/main.py:1461
 msgid "<h1>Study Options</h1>"
-msgstr ""
+msgstr "<h1>Možnosti učenja</h1>"
 
 #: ../qt/ankiqt/ui/main.py:1097
 msgid ""
@@ -754,6 +769,10 @@ msgid ""
 "Choose File -> Save to start autosaving<br>\n"
 "your deck."
 msgstr ""
+"<h1>Neshranjena skupina kartic</h1>\n"
+"Pozor! Urejate neshranjeno skupino kartic.<br>\n"
+"Izberite Datoteka>Shrani za začetek samodejnega shranjevanja<br>\n"
+"vaše skupine kartic."
 
 #: ../qt/ankiqt/ui/unsaved.py:13
 msgid ""
@@ -764,17 +783,19 @@ msgstr ""
 
 #: ../qt/ankiqt/ui/importing.py:286
 msgid "<ignored>"
-msgstr ""
+msgstr "<ignorirano>"
 
 #: ../qt/ankiqt/ui/help.py:66
 msgid "<p><a href=hide:>Hide this</a>"
-msgstr ""
+msgstr "<p><a href=hide:>Skrij to</a>"
 
 #: ../qt/ankiqt/ui/about.py:35
 msgid ""
 "A big thanks to all the people who have provided suggestions, bug reports "
 "and donations."
 msgstr ""
+"Najlepša hvala vsem, ki ste prispevali predloge, opozorila o napakah in "
+"donacije."
 
 #: ../qt/ankiqt/ui/main.py:3029
 msgid ""
@@ -786,15 +807,15 @@ msgstr ""
 
 #: ../qt/ankiqt/forms/about.py:42
 msgid "About Anki"
-msgstr ""
+msgstr "O programu Anki"
 
 #: ../qt/ankiqt/forms/main.py:1504
 msgid "Ad&vanced"
-msgstr ""
+msgstr "&Napredno"
 
 #: ../qt/ankiqt/ui/addcards.py:69 ../qt/ankiqt/ui/addcards.py:172
 msgid "Add"
-msgstr ""
+msgstr "Dodaj"
 
 #: ../qt/ankiqt/forms/cardlist.py:361
 msgid "Add &Items"
