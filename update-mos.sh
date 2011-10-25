@@ -23,7 +23,7 @@ echo "ankiqt..."
 for file in ankiqt/*.po
 do
     outdir=$(echo $file | \
-        perl -pe 's%.*/(.*)\.po%../qt/ankiqt/locale/\1/LC_MESSAGES%')
+        perl -pe 's%.*/(.*)\.po%../qt/aqt/locale/\1/LC_MESSAGES%')
     outfile="$outdir/ankiqt.mo"
     mkdir -p $outdir
     msgfmt $file --output-file=$outfile

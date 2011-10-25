@@ -20,7 +20,7 @@ rm $all
 
 all=ankiqt.files
 echo "Updating ankiqt template..."
-for i in ../qt/ankiqt/{*.py,ui/*.py,forms/*.py}
+for i in ../qt/aqt/{*.py,forms/*.py}
 do
     echo $i >> $all
 done
