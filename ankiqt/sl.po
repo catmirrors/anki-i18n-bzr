@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: anki\n"
 "Report-Msgid-Bugs-To: FULL NAME <EMAIL@ADDRESS>\n"
 "POT-Creation-Date: 2011-03-29 22:58+0900\n"
-"PO-Revision-Date: 2011-10-25 08:01+0000\n"
+"PO-Revision-Date: 2011-10-28 20:12+0000\n"
 "Last-Translator: Gregor Skumavc <Unknown>\n"
 "Language-Team: Slovenian <sl@li.org>\n"
 "MIME-Version: 1.0\n"
@@ -16,8 +16,8 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=4; plural=(n%100==1 ? 1 : n%100==2 ? 2 : n%100==3 || "
 "n%100==4 ? 3 : 0);\n"
-"X-Launchpad-Export-Date: 2011-10-26 05:15+0000\n"
-"X-Generator: Launchpad (build 14189)\n"
+"X-Launchpad-Export-Date: 2011-10-29 05:19+0000\n"
+"X-Generator: Launchpad (build 14197)\n"
 
 #: ../qt/ankiqt/ui/status.py:245
 msgid ""
@@ -2007,8 +2007,10 @@ msgstr "Nepravilen splošni izraz."
 #, python-format
 msgid "It is %(sec)d second %(type)s.\n"
 msgid_plural "It is %(sec)d seconds %(type)s.\n"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Je %(sec)d sekunda %(type)s.\n"
+msgstr[1] "Je %(sec)d sekundi %(type)s.\n"
+msgstr[2] "Je %(sec)d sekunde %(type)s.\n"
+msgstr[3] "Je %(sec)d sekunde %(type)s.\n"
 
 #: ../qt/ankiqt/ui/main.py:2393
 #, python-format
@@ -2065,7 +2067,7 @@ msgstr "LaTeX"
 
 #: ../qt/ankiqt/ui/cardlist.py:273 ../qt/ankiqt/ui/cardlist.py:498
 msgid "Lapses"
-msgstr ""
+msgstr "Zapade"
 
 #: ../qt/ankiqt/ui/facteditor.py:284
 msgid "Latex (Ctrl+l then l)"
@@ -2808,8 +2810,10 @@ msgstr "Odstrani HTML pri lepljenju besedila."
 #, python-format
 msgid "Studied <b>%(reps)d card</b> in <b>%(time)s</b> today."
 msgid_plural "Studied <b>%(reps)d cards</b> in <b>%(time)s</b> today."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Danes rešena <b>%(reps)d kartica</b> v <b>%(time)s</b>."
+msgstr[1] "Danes rešeni <b>%(reps)d kartici</b> v <b>%(time)s</b>."
+msgstr[2] "Danes rešene <b>%(reps)d kartice</b> v <b>%(time)s</b>."
+msgstr[3] "Danes rešene <b>%(reps)d kartice</b> v <b>%(time)s</b>."
 
 #: ../qt/ankiqt/ui/cardlist.py:883 ../qt/ankiqt/ui/main.py:1906
 msgid "Suspend"
@@ -2822,6 +2826,7 @@ msgstr "Odstrani \"pijavke\""
 #: ../qt/ankiqt/forms/main.py:1588
 msgid "Suspend the current fact until the deck is closed and opened again"
 msgstr ""
+"Odstrani trenutno dejstvo dokler skupina ni zaprta in ponovno odprta."
 
 #: ../qt/ankiqt/ui/cardlist.py:446
 msgid "Suspended"
@@ -2925,6 +2930,9 @@ msgid ""
 "screen will be shown again, allowing you to start another session. Choose 0 "
 "for no limit."
 msgstr ""
+"<b>Število minut v seji.</b> Ko je seja zaključena, bo ta zaslon zopet "
+"prikazan. Od tu boste lahko začeli naslednjo sejo. Izberite 0, da odstranite "
+"časovno omejitev."
 
 #: ../qt/ankiqt/forms/main.py:1477
 msgid ""
@@ -2932,6 +2940,9 @@ msgid ""
 "this screen will be shown again, allowing you to start another session. "
 "Choose 0 for no limit."
 msgstr ""
+"<b>Število vprašanj v seji.</b> Ko je seja zaključena, bo ta zaslon zopet "
+"prikazan. Od tu boste lahko začeli naslednjo sejo. Izberite 0, da odstranite "
+"časovno omejitev."
 
 #: ../qt/ankiqt/ui/main.py:2710
 msgid ""
@@ -3174,6 +3185,9 @@ msgid ""
 "your media folder, and convert the links to local ones. It can take a long "
 "time. Proceed?"
 msgstr ""
+"S tem boste sprožili iskanje za slike in zvoke na vaših karticah, ki so na "
+"spletu. Te bomo prenesli v vašo mapo medijskih datotek in povezave sprmenili "
+"v lokalne. Ta postopek lahko traja dlje časa. Ali želite nadaljevati?"
 
 #: ../qt/ankiqt/ui/main.py:1701
 msgid "Time/day:"
@@ -3181,7 +3195,7 @@ msgstr "Čas/dan:"
 
 #: ../qt/ankiqt/forms/main.py:1479
 msgid "Timeboxing"
-msgstr ""
+msgstr "\"Timeboxing\" - časovno predalčkanje"
 
 #: ../qt/ankiqt/ui/getshared.py:166 ../qt/ankiqt/ui/getshared.py:170
 msgid "Title"
@@ -3380,10 +3394,14 @@ msgid ""
 "the online copy of this deck.\n"
 "Are you sure?"
 msgstr ""
+"Ste pred nalaganjem <b>%s</b>\n"
+"na AnkiOnline. To bo prepisalo\n"
+"spletno kopijo te skupine kartic.\n"
+"Ali ste prepričani?"
 
 #: ../qt/ankiqt/ui/facteditor.py:862
 msgid "You didn't specify anything to occlude."
-msgstr ""
+msgstr "Niste določili ničesar za zaprtje."
 
 #: ../qt/ankiqt/ui/main.py:1886
 msgid ""
