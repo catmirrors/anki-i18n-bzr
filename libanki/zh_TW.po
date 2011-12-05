@@ -8,15 +8,15 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2011-04-07 17:58+0900\n"
-"PO-Revision-Date: 2011-10-03 10:07+0000\n"
-"Last-Translator: otniap <Unknown>\n"
+"PO-Revision-Date: 2011-12-04 17:13+0000\n"
+"Last-Translator: Alex Griffin <Unknown>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Launchpad-Export-Date: 2011-10-04 05:03+0000\n"
-"X-Generator: Launchpad (build 14071)\n"
+"X-Launchpad-Export-Date: 2011-12-05 05:23+0000\n"
+"X-Generator: Launchpad (build 14418)\n"
 
 #: ../lib/anki/sound.py:278
 msgid ""
@@ -146,12 +146,12 @@ msgstr "%sy"
 #: ../lib/anki/importing/csvfile.py:48
 #, python-format
 msgid "'%(row)s' had %(num1)d fields, expected %(num2)d"
-msgstr ""
+msgstr "'%(row)s' 行有 %(num1)d 個字段, 預期 %(num2)d"
 
 #: ../lib/anki/stats.py:349 ../lib/anki/stats.py:353 ../lib/anki/stats.py:357
 #, python-format
 msgid "(%(partOf)d of %(totalSum)d)"
-msgstr ""
+msgstr "(%(partOf)d/%(totalSum)d)"
 
 #: ../lib/anki/stats.py:426 ../lib/anki/stats.py:429 ../lib/anki/stats.py:432
 #: ../lib/anki/stats.py:435 ../lib/anki/stats.py:438 ../lib/anki/stats.py:448
@@ -159,12 +159,12 @@ msgstr ""
 #: ../lib/anki/stats.py:460
 #, python-format
 msgid "<b>%(a)d</b> (<b>%(b)s</b>/day)"
-msgstr ""
+msgstr "<b>%(a)d</b> (<b>%(b)s</b>/天)"
 
 #: ../lib/anki/stats.py:423
 #, python-format
 msgid "<b>%(a)s</b>/day, <b>%(b)s</b>/mon"
-msgstr ""
+msgstr "<b>%(a)s</b>/天, <b>%(b)s</b>/月"
 
 #: ../lib/anki/deck.py:1148
 #, python-format
@@ -206,6 +206,14 @@ msgid ""
 "<tr><td>Stats</td><td>%(ls)s</td><td>%(rs)s</td></tr>\n"
 "</table>"
 msgstr ""
+"<table>\n"
+"<tr><td><b>增加/改變&nbsp;&nbsp;&nbsp;</b></td>\n"
+"<td><b>這裡有&nbsp;&nbsp;&nbsp;</b></td><td><b>Server</b></td></tr>\n"
+"<tr><td>卡片</td><td>%(lc)d</td><td>%(rc)d</td></tr>\n"
+"<tr><td>條目</td><td>%(lf)d</td><td>%(rf)d</td></tr>\n"
+"<tr><td>模型</td><td>%(lm)d</td><td>%(rm)d</td></tr>\n"
+"<tr><td>統計</td><td>%(ls)s</td><td>%(rs)s</td></tr>\n"
+"</table>"
 
 #: ../lib/anki/stats.py:265
 msgid "Added"
@@ -214,7 +222,7 @@ msgstr "已新增"
 #: ../lib/anki/exporting.py:69 ../lib/anki/exporting.py:272
 #: ../lib/anki/importing/__init__.py:368
 msgid "Anki Deck (*.anki)"
-msgstr ""
+msgstr "Anki 記憶庫 (*.anki)"
 
 #: ../lib/anki/deck.py:774
 msgid "Answer Card"
@@ -222,15 +230,15 @@ msgstr "答案卡"
 
 #: ../lib/anki/stats.py:418
 msgid "Average Added"
-msgstr ""
+msgstr "平均添加"
 
 #: ../lib/anki/stats.py:395
 msgid "Average Daily Reviews"
-msgstr ""
+msgstr "平均複習"
 
 #: ../lib/anki/stats.py:442
 msgid "Average New Seen"
-msgstr ""
+msgstr "平均新學卡片"
 
 #: ../lib/anki/stats.py:289
 msgid "Average Time"
@@ -239,7 +247,7 @@ msgstr "平均時間"
 #: ../lib/anki/stats.py:467
 #, python-format
 msgid "Average factor: %.2f"
-msgstr ""
+msgstr "平均因子: %.2f"
 
 #: ../lib/anki/stats.py:344
 msgid "Average interval: "
@@ -370,31 +378,28 @@ msgstr[0] "刪除 %d 不連接的欄位"
 #, python-format
 msgid "Deleted %d fact with missing fields"
 msgid_plural "Deleted %d facts with missing fields"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "刪除了 %d 個沒有字段的條目"
 
 #: ../lib/anki/deck.py:3318
 #, python-format
 msgid "Deleted %d fact with no cards"
 msgid_plural "Deleted %d facts with no cards"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "刪除了 %d 個沒有卡片的條目"
 
 #: ../lib/anki/deck.py:3272
 #, python-format
 msgid "Deleted %d field with missing field model"
 msgid_plural "Deleted %d fields with missing field model"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "刪除了 %d 個沒有模型的字段"
 
 #: ../lib/anki/importing/__init__.py:372
 msgid "DingsBums?! Deck (*.dbxml)"
-msgstr ""
+msgstr "DingsBums記憶庫 (*. dbxml)"
 
 #: ../lib/anki/media.py:274
 #, python-format
 msgid "Download %d..."
-msgstr ""
+msgstr "正在下載%d…"
 
 #: ../lib/anki/stats.py:275
 msgid "Due"
@@ -407,7 +412,7 @@ msgstr "難度係數"
 #: ../lib/anki/latex.py:91
 #, python-format
 msgid "Error executing %s.\n"
-msgstr ""
+msgstr "錯誤執行 %s.\n"
 
 #: ../lib/anki/exporting.py:82 ../lib/anki/exporting.py:194
 #: ../lib/anki/exporting.py:233
@@ -416,12 +421,12 @@ msgstr "輸出中..."
 
 #: ../lib/anki/exporting.py:274
 msgid "Facts in tab-separated text file (*.txt)"
-msgstr ""
+msgstr "製表符分割條目的文本文件 (*.txt)"
 
 #: ../lib/anki/media.py:245
 #, python-format
 msgid "File %d..."
-msgstr ""
+msgstr "文件 %d..."
 
 #: ../lib/anki/deck.py:3724
 msgid "File is in use by another process"
@@ -437,16 +442,16 @@ msgstr "首次復習日期"
 
 #: ../lib/anki/stats.py:356
 msgid "First-seen cards:"
-msgstr ""
+msgstr "新卡片:"
 
 #: ../lib/anki/latex.py:96
 msgid "Have you installed latex and dvipng?"
-msgstr ""
+msgstr "LaTeX和dvipng已經安裝好了嗎？"
 
 #: ../lib/anki/stats.py:469
 #, python-format
 msgid "Highest factor: %.2f"
-msgstr ""
+msgstr "最高因子: %.2f"
 
 #: ../lib/anki/importing/anki10.py:30 ../lib/anki/importing/dingsbums.py:200
 #: ../lib/anki/importing/__init__.py:62
@@ -456,17 +461,17 @@ msgstr "正在導入..."
 #: ../lib/anki/stats.py:381 ../lib/anki/stats.py:410 ../lib/anki/stats.py:432
 #: ../lib/anki/stats.py:454
 msgid "In last 3 months"
-msgstr ""
+msgstr "過去3個月"
 
 #: ../lib/anki/stats.py:384 ../lib/anki/stats.py:412 ../lib/anki/stats.py:435
 #: ../lib/anki/stats.py:457
 msgid "In last 6 months"
-msgstr ""
+msgstr "過去半年"
 
 #: ../lib/anki/stats.py:378 ../lib/anki/stats.py:408 ../lib/anki/stats.py:429
 #: ../lib/anki/stats.py:451
 msgid "In last month"
-msgstr ""
+msgstr "上個月"
 
 #: ../lib/anki/stats.py:375 ../lib/anki/stats.py:406 ../lib/anki/stats.py:426
 #: ../lib/anki/stats.py:448
@@ -476,15 +481,15 @@ msgstr "在最後一個星期"
 #: ../lib/anki/stats.py:387 ../lib/anki/stats.py:414 ../lib/anki/stats.py:438
 #: ../lib/anki/stats.py:460
 msgid "In last year"
-msgstr ""
+msgstr "過去一年"
 
 #: ../lib/anki/stats.py:404
 msgid "In next month"
-msgstr ""
+msgstr "下個月"
 
 #: ../lib/anki/stats.py:402
 msgid "In next week"
-msgstr ""
+msgstr "下個星期"
 
 #: ../lib/anki/stats.py:276
 msgid "Interval"
@@ -492,11 +497,11 @@ msgstr "複習區間"
 
 #: ../lib/anki/stats.py:280
 msgid "Last Due"
-msgstr ""
+msgstr "上次任務安排"
 
 #: ../lib/anki/stats.py:284
 msgid "Last Ease"
-msgstr ""
+msgstr "上次難度係數"
 
 #: ../lib/anki/stats.py:283
 msgid "Last Interval"
@@ -504,29 +509,29 @@ msgstr "上次復習區間"
 
 #: ../lib/anki/models.py:29
 msgid "Left"
-msgstr ""
+msgstr "左對齊"
 
 #: ../lib/anki/stats.py:465
 #, python-format
 msgid "Lowest factor: %.2f"
-msgstr ""
+msgstr "最低係數： %.2f"
 
 #: ../lib/anki/stats.py:336
 msgid "Mature cards: <!--card count-->"
-msgstr ""
+msgstr "基本熟悉: <!--card count-->"
 
 #: ../lib/anki/stats.py:348
 msgid "Mature cards: <!--correct answers-->"
-msgstr ""
+msgstr "基本熟悉: <!--correct answers-->"
 
 #: ../lib/anki/importing/__init__.py:202
 #, python-format
 msgid "Missing required/unique field '%(field)s'"
-msgstr ""
+msgstr "缺失要求的/唯一的字段 '%(field)s'"
 
 #: ../lib/anki/importing/__init__.py:369
 msgid "Mnemosyne Deck (*.mem)"
-msgstr ""
+msgstr "Mnemosyne 記憶庫 (*.mem)"
 
 #: ../lib/anki/stats.py:292
 msgid "Model Tags"
@@ -542,7 +547,7 @@ msgstr "請先添加一些卡片。"
 
 #: ../lib/anki/importing/csvfile.py:45
 msgid "Please save in UTF-8 format. Click help for info."
-msgstr ""
+msgstr "請保存為 UTF-8 格式。點擊幫助獲得有關信息。"
 
 #: ../lib/anki/deck.py:3520
 msgid "Processing..."
@@ -558,44 +563,41 @@ msgstr "正在重建標籤快取..."
 
 #: ../lib/anki/deck.py:3368
 msgid "Rebuilding types..."
-msgstr ""
+msgstr "重建類型..."
 
 #: ../lib/anki/stats.py:370
 msgid "Recent Work"
-msgstr ""
+msgstr "近期學習情況"
 
 #: ../lib/anki/deck.py:3291
 #, python-format
 msgid "Recovered %d card with missing fact"
 msgid_plural "Recovered %d cards with missing fact"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "恢復%d張缺少條目的卡片"
 
 #: ../lib/anki/deck.py:3301
 #, python-format
 msgid "Recovered %d card with no card template"
 msgid_plural "Recovered %d cards with no card template"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "恢復%d張沒有模板的卡片"
 
 #: ../lib/anki/deck.py:3312
 #, python-format
 msgid "Recovered %d card with wrong card template"
 msgid_plural "Recovered %d cards with wrong card template"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "恢復%d張錯誤模板的卡片"
 
 #: ../lib/anki/stdmodels.py:46
 msgid "Recovery"
-msgstr ""
+msgstr "恢復"
 
 #: ../lib/anki/deck.py:4504
 msgid "Review cards from largest interval"
-msgstr ""
+msgstr "先複習間隔時間最長的卡片"
 
 #: ../lib/anki/deck.py:4505
 msgid "Review cards from smallest interval"
-msgstr ""
+msgstr "先複習間隔時間最短的卡片"
 
 #: ../lib/anki/deck.py:4506
 msgid "Review cards in order due"
@@ -635,7 +637,7 @@ msgstr "立即顯示忘記的卡片"
 
 #: ../lib/anki/deck.py:4498
 msgid "Show new cards after all other cards"
-msgstr ""
+msgstr "先複習，再學習新卡片"
 
 #: ../lib/anki/deck.py:4499
 msgid "Show new cards before reviews"
@@ -655,7 +657,7 @@ msgstr "按創建的倒序學習新卡片"
 
 #: ../lib/anki/deck.py:1145
 msgid "Some cards are inactive or suspended."
-msgstr ""
+msgstr "部分卡片是非活躍或不復習的。"
 
 #: ../lib/anki/deck.py:4497
 msgid "Spread new cards out through reviews"
@@ -677,7 +679,7 @@ msgstr "使用tab或分號分隔的文字檔 (*)"
 msgid ""
 "The current importer only supports a single active card template. Please "
 "disable all but one card template."
-msgstr ""
+msgstr "當前導入僅支持單個活躍卡片模板。請取去除此之外的所有模板。"
 
 #: ../lib/anki/deck.py:3264
 msgid "The current model didn't exist"
@@ -696,8 +698,7 @@ msgstr "下一個複習在<b>%s</b>."
 #, python-format
 msgid "There is <b>%d delayed</b> card."
 msgid_plural "There are <b>%d delayed</b> cards."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "有%d張超過複習期的卡片。"
 
 #: ../lib/anki/deck.py:1075
 #, python-format
@@ -721,7 +722,7 @@ msgstr "總卡片數"
 
 #: ../lib/anki/stats.py:333
 msgid "Total number of facts:"
-msgstr ""
+msgstr "條目總數:"
 
 #: ../lib/anki/deck.py:1357
 msgid "Unknown"
@@ -729,15 +730,15 @@ msgstr "不明"
 
 #: ../lib/anki/stats.py:340
 msgid "Unseen cards:"
-msgstr ""
+msgstr "新卡片(未學):"
 
 #: ../lib/anki/media.py:280
 msgid "Updating cards..."
-msgstr ""
+msgstr "正在更新卡片…"
 
 #: ../lib/anki/deck.py:3345
 msgid "Updating ordinals..."
-msgstr ""
+msgstr "正在更新序數..."
 
 #: ../lib/anki/deck.py:3342
 msgid "Updating priorities..."
@@ -745,15 +746,15 @@ msgstr "更新優先權..."
 
 #: ../lib/anki/media.py:279
 msgid "Updating references..."
-msgstr ""
+msgstr "正在更新索引…"
 
 #: ../lib/anki/importing/__init__.py:79
 msgid "Updating..."
-msgstr ""
+msgstr "正在更新..."
 
 #: ../lib/anki/deck.py:3932
 msgid "Upgrading Deck..."
-msgstr ""
+msgstr "更新記憶庫..."
 
 #: ../lib/anki/deck.py:4309
 #, python-format
@@ -771,14 +772,18 @@ msgid ""
 "If you have syncing disabled in the preferences, you can ignore this "
 "message. (ERR-0101)"
 msgstr ""
+"同步時Anki使用服務器端的記憶庫名作為本機記憶庫名。由於本機記憶庫名稱 '%(dname)s' 與服務器端 '%(sname)s' "
+"不同，同步不能進行。\n"
+"\n"
+"如果要與在線記憶庫保持一致，請點擊\"文件>下載>個人記憶庫\",下載在線版本。"
 
 #: ../lib/anki/stats.py:338
 msgid "Young cards: <!--card count-->"
-msgstr ""
+msgstr "有待熟悉: <!--card count-->"
 
 #: ../lib/anki/stats.py:352
 msgid "Young cards: <!--correct answers-->"
-msgstr ""
+msgstr "有待熟悉: <!--correct answers-->"
 
 #: ../lib/anki/sync.py:243 ../lib/anki/sync.py:247
 msgid "all"
@@ -807,8 +812,7 @@ msgstr "在 %s"
 #: ../lib/anki/stats.py:366
 msgid "rep"
 msgid_plural "reps"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "次復習"
 
 #: ../lib/anki/deck.py:1113
 msgid "unknown"
