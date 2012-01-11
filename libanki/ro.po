@@ -8,16 +8,16 @@ msgstr ""
 "Project-Id-Version: anki\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2011-04-07 17:58+0900\n"
-"PO-Revision-Date: 2010-11-22 07:38+0000\n"
-"Last-Translator: Damien Elmes <Unknown>\n"
+"PO-Revision-Date: 2011-11-02 22:20+0000\n"
+"Last-Translator: cighir.victor <cighir.victor@gmail.com>\n"
 "Language-Team: Romanian <ro@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n == 1 ? 0: (((n % 100 > 19) || ((n % 100 "
 "== 0) && (n != 0))) ? 2: 1));\n"
-"X-Launchpad-Export-Date: 2011-04-08 04:51+0000\n"
-"X-Generator: Launchpad (build 12735)\n"
+"X-Launchpad-Export-Date: 2011-11-03 05:25+0000\n"
+"X-Generator: Launchpad (build 14214)\n"
 
 # What is "normalize" in Romanian?
 #: ../lib/anki/sound.py:278
@@ -46,7 +46,7 @@ msgstr "acum %s"
 #: ../lib/anki/deck.py:1688
 #, python-format
 msgid "%s copy"
-msgstr "%s copie"
+msgstr "Copie a %s"
 
 #: ../lib/anki/utils.py:35
 #, python-format
@@ -60,8 +60,9 @@ msgstr[2] "%s de zile"
 #, python-format
 msgid "%s day<!--after-->"
 msgid_plural "%s days<!--after-->"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%s zi<!--after-->"
+msgstr[1] "%s zile<!--after-->"
+msgstr[2] "%s de zile<!--after-->"
 
 #: ../lib/anki/utils.py:36
 #, python-format
@@ -75,8 +76,9 @@ msgstr[2] "%s de ore"
 #, python-format
 msgid "%s hour<!--after-->"
 msgid_plural "%s hours<!--after-->"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%s oră<!--after-->"
+msgstr[1] "%s ore<!--after-->"
+msgstr[2] "%s de ore<!--after-->"
 
 #: ../lib/anki/utils.py:37
 #, python-format
@@ -90,8 +92,9 @@ msgstr[2] "%s de minute"
 #, python-format
 msgid "%s minute<!--after-->"
 msgid_plural "%s minutes<!--after-->"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%s minut<!--after-->"
+msgstr[1] "%s minute<!--after-->"
+msgstr[2] "%s de minute<!--after-->"
 
 #: ../lib/anki/utils.py:34
 #, python-format
@@ -105,8 +108,9 @@ msgstr[2] "%s de luni"
 #, python-format
 msgid "%s month<!--after-->"
 msgid_plural "%s months<!--after-->"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%s lună<!--after-->"
+msgstr[1] "%s luni<!--after-->"
+msgstr[2] "%s de luni<!--after-->"
 
 #: ../lib/anki/utils.py:38
 #, python-format
@@ -120,8 +124,9 @@ msgstr[2] "%s de secunde"
 #, python-format
 msgid "%s second<!--after-->"
 msgid_plural "%s seconds<!--after-->"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%s secundă<!--after-->"
+msgstr[1] "%s secunde<!--after-->"
+msgstr[2] "%s de secunde<!--after-->"
 
 #: ../lib/anki/utils.py:33
 #, python-format
@@ -135,8 +140,9 @@ msgstr[2] "%s de ani"
 #, python-format
 msgid "%s year<!--after-->"
 msgid_plural "%s years<!--after-->"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%s an<!--after-->"
+msgstr[1] "%s ani<!--after-->"
+msgstr[2] "%s de ani<!--after-->"
 
 #: ../lib/anki/utils.py:53
 #, python-format
@@ -229,7 +235,7 @@ msgstr ""
 "<table>\n"
 "<tr><td><b>Adăugate/Schimbate&nbsp;&nbsp;&nbsp;</b></td>\n"
 "<td><b>Aici&nbsp;&nbsp;&nbsp;</b></td><td><b>Server</b></td></tr>\n"
-"<tr><td>Cartele</td><td>%(lc)d</td><td>%(rc)d</td></tr>\n"
+"<tr><td>Cărți</td><td>%(lc)d</td><td>%(rc)d</td></tr>\n"
 "<tr><td>Fapte</td><td>%(lf)d</td><td>%(rf)d</td></tr>\n"
 "<tr><td>Modele</td><td>%(lm)d</td><td>%(rm)d</td></tr>\n"
 "<tr><td>Statistici</td><td>%(ls)s</td><td>%(rs)s</td></tr>\n"
@@ -237,7 +243,7 @@ msgstr ""
 
 #: ../lib/anki/stats.py:265
 msgid "Added"
-msgstr "Adăugată"
+msgstr "Adăugate"
 
 #: ../lib/anki/exporting.py:69 ../lib/anki/exporting.py:272
 #: ../lib/anki/importing/__init__.py:368
@@ -246,11 +252,11 @@ msgstr "Pachet Anki (*.anki)"
 
 #: ../lib/anki/deck.py:774
 msgid "Answer Card"
-msgstr "răspuns cartelă"
+msgstr "Carte de răspuns"
 
 #: ../lib/anki/stats.py:418
 msgid "Average Added"
-msgstr "Medie adăugate"
+msgstr "Adăugate în medie"
 
 #: ../lib/anki/stats.py:395
 msgid "Average Daily Reviews"
@@ -258,7 +264,7 @@ msgstr "Medie recapitulări zilnice"
 
 #: ../lib/anki/stats.py:442
 msgid "Average New Seen"
-msgstr "Medie nou văzute"
+msgstr "Medie la prima vedere"
 
 #: ../lib/anki/stats.py:289
 msgid "Average Time"
@@ -285,22 +291,26 @@ msgid ""
 "\n"
 "You can disable this check in Settings>Preferences>Network."
 msgstr ""
+"Deoarece „%s” s-a mutat sau copiat, sincronizarea automată a fost "
+"dezactivată (ERR-0100).\n"
+"\n"
+"Puteți dezactiva această verificare mergând la Setări>Preferințe>Rețea."
 
 #: ../lib/anki/stats.py:464
 msgid "Card Ease"
-msgstr "Ușurință cartele"
+msgstr "Ușurință carte"
 
 #: ../lib/anki/stats.py:335
 msgid "Card Maturity"
-msgstr "Maturitate cartelă"
+msgstr "Maturitate carte"
 
 #: ../lib/anki/stats.py:293
 msgid "Card Template"
-msgstr "Șablon cartelă"
+msgstr "Șablon carte"
 
 #: ../lib/anki/exporting.py:273
 msgid "Cards in tab-separated text file (*.txt)"
-msgstr "Cartele separate prin taburi într-un fișier text (*.txt)"
+msgstr "Fișier text cu cărți separate de tabulatori (*.txt)"
 
 #: ../lib/anki/deck.py:3378
 msgid ""
@@ -308,18 +318,21 @@ msgid ""
 "scheduling info and card content has been preserved, but the original layout "
 "of the facts has been lost."
 msgstr ""
+"Cărțile cu date alterate sau lipsă au fost puse în date noi. Planificarea și "
+"conținutul cărților au fost păstrate, dar aranjarea originală a datelor s-a "
+"pierdut."
 
 #: ../lib/anki/models.py:28
 msgid "Center"
-msgstr "Centru"
+msgstr "Centrat"
 
 #: ../lib/anki/stats.py:268
 msgid "Changed"
-msgstr "Modificată"
+msgstr "Modificat"
 
 #: ../lib/anki/deck.py:1751
 msgid "Changing cards..."
-msgstr "Se modifică cartelele..."
+msgstr "Se modifică cărțile"
 
 #: ../lib/anki/deck.py:1711
 msgid "Changing fields..."
@@ -351,15 +364,15 @@ msgstr "Pachet CueCard (*.wcu)"
 
 #: ../lib/anki/deck.py:4517
 msgid "Custom failed cards handling"
-msgstr "Opțiuni pentru cartelele greșite"
+msgstr "Gestionare cărți proprii eșuate"
 
 #: ../lib/anki/deck.py:3248
 msgid ""
 "Database file is damaged.\n"
 "Please restore from automatic backup (see FAQ)."
 msgstr ""
-"Baza de date este defectivă.\n"
-"Vă rog restaurați dintr-un backup automat (vedeți FAQ)."
+"Baza de date este deteriorată.\n"
+"Restaurați folosind backup automat (vedeți întrebările frecvente)."
 
 #: ../lib/anki/stats.py:319
 msgid "Deck Statistics"
@@ -372,7 +385,7 @@ msgstr "Pachet creat: acum <b>%s</b><br>"
 
 #: ../lib/anki/deck.py:4467
 msgid "Deck is corrupt."
-msgstr "Pachetul este defect."
+msgstr "Pachetul este deteriorat."
 
 #: ../lib/anki/stats.py:390 ../lib/anki/stats.py:400 ../lib/anki/stats.py:423
 msgid "Deck life"
@@ -380,7 +393,7 @@ msgstr "Viața pachetului"
 
 #: ../lib/anki/deck.py:3669
 msgid "Deck missing core table"
-msgstr "Tabel de bază lipsă din pachet"
+msgstr "Tabelul de bază lipsește din pachet"
 
 #: ../lib/anki/deck.py:3258
 msgid "Deck was missing a model"
@@ -406,17 +419,17 @@ msgstr[2] "S-au șters %d fapte cu câmpuri lipsă"
 #, python-format
 msgid "Deleted %d fact with no cards"
 msgid_plural "Deleted %d facts with no cards"
-msgstr[0] "S-a șters %d fapt fără cartele"
-msgstr[1] "S-au șters %d fapte fără cartele"
-msgstr[2] "S-au șters %d de fapte fără cartele"
+msgstr[0] "S-a șters %d fapt fără carte"
+msgstr[1] "S-au șters %d fapte fără cărți"
+msgstr[2] "S-au șters %d de fapte fără cărți"
 
 #: ../lib/anki/deck.py:3272
 #, python-format
 msgid "Deleted %d field with missing field model"
 msgid_plural "Deleted %d fields with missing field model"
-msgstr[0] "S-a șters %d câmp fără model de câmp"
-msgstr[1] "S-au șters %d câmpuri fără model de câmp"
-msgstr[2] "S-au șters %d de câmpuri fără model de câmp"
+msgstr[0] "S-a șters %d câmp fără model corespondent"
+msgstr[1] "S-a șters %d câmpuri fără model corespondent"
+msgstr[2] "S-a șters %d de câmpuri fără model corespondent"
 
 #: ../lib/anki/importing/__init__.py:372
 msgid "DingsBums?! Deck (*.dbxml)"
@@ -425,11 +438,11 @@ msgstr "Pachet DingsBums?! (*.dbxml)"
 #: ../lib/anki/media.py:274
 #, python-format
 msgid "Download %d..."
-msgstr ""
+msgstr "Descărcare %d..."
 
 #: ../lib/anki/stats.py:275
 msgid "Due"
-msgstr "Plănuită"
+msgstr "Plănuite"
 
 #: ../lib/anki/stats.py:277
 msgid "Ease"
@@ -443,16 +456,16 @@ msgstr "Eroare la executare %s.\n"
 #: ../lib/anki/exporting.py:82 ../lib/anki/exporting.py:194
 #: ../lib/anki/exporting.py:233
 msgid "Exporting..."
-msgstr "Export..."
+msgstr "Se exportă..."
 
 #: ../lib/anki/exporting.py:274
 msgid "Facts in tab-separated text file (*.txt)"
-msgstr "Fapte separate cu taburi într-un fișier text (*.txt)"
+msgstr "Fișier text cu fapte separate de tabulatori (*.txt)"
 
 #: ../lib/anki/media.py:245
 #, python-format
 msgid "File %d..."
-msgstr ""
+msgstr "Fișierul %d..."
 
 #: ../lib/anki/deck.py:3724
 msgid "File is in use by another process"
@@ -460,7 +473,7 @@ msgstr "Fișier utilizat de un alt proces"
 
 #: ../lib/anki/importing/csvfile.py:97
 msgid "File is not encoded in UTF-8."
-msgstr "Fișierul nu este încodat în UTF-8."
+msgstr "Fișierul nu este codat UTF-8."
 
 #: ../lib/anki/stats.py:267
 msgid "First Review"
@@ -468,16 +481,16 @@ msgstr "Prima recapitulare"
 
 #: ../lib/anki/stats.py:356
 msgid "First-seen cards:"
-msgstr "Cartele văzute prima dată:"
+msgstr "Cărți la prima vedere:"
 
 #: ../lib/anki/latex.py:96
 msgid "Have you installed latex and dvipng?"
-msgstr ""
+msgstr "Aveți instalate latex și dvipng?"
 
 #: ../lib/anki/stats.py:469
 #, python-format
 msgid "Highest factor: %.2f"
-msgstr "Cel mai mare factor: %.2f"
+msgstr "Factorul cel mai mare: %.2f"
 
 #: ../lib/anki/importing/anki10.py:30 ../lib/anki/importing/dingsbums.py:200
 #: ../lib/anki/importing/__init__.py:62
@@ -540,20 +553,20 @@ msgstr "Stânga"
 #: ../lib/anki/stats.py:465
 #, python-format
 msgid "Lowest factor: %.2f"
-msgstr "Cel mai mic factor: %.2f"
+msgstr "Factorul cel mai mic: %.2f"
 
 #: ../lib/anki/stats.py:336
 msgid "Mature cards: <!--card count-->"
-msgstr "Cartele mature: <!--card count-->"
+msgstr "Cărți la maturitate: <!--card count-->"
 
 #: ../lib/anki/stats.py:348
 msgid "Mature cards: <!--correct answers-->"
-msgstr "Cartele mature: <!--correct answers-->"
+msgstr "Cărți la maturitate: <!--correct answers-->"
 
 #: ../lib/anki/importing/__init__.py:202
 #, python-format
 msgid "Missing required/unique field '%(field)s'"
-msgstr "Câmp necesar/unic lipsă '%(field)s'"
+msgstr "Câmp necesar/unic lipsă „%(field)s”"
 
 #: ../lib/anki/importing/__init__.py:369
 msgid "Mnemosyne Deck (*.mem)"
@@ -565,11 +578,11 @@ msgstr "Etichete model"
 
 #: ../lib/anki/deck.py:1085
 msgid "No cards are due."
-msgstr "Nu există cartele plănuite."
+msgstr "Nu există cărți plănuite."
 
 #: ../lib/anki/stats.py:317
 msgid "Please add some cards first."
-msgstr "Adăugați niște cartele întâi."
+msgstr "Întâi adăugați câteva cărți."
 
 #: ../lib/anki/importing/csvfile.py:45
 msgid "Please save in UTF-8 format. Click help for info."
@@ -577,15 +590,15 @@ msgstr "Salvați în format UTF-8. Clic pe ,,ajutor'' pentru informații."
 
 #: ../lib/anki/deck.py:3520
 msgid "Processing..."
-msgstr "Se procesează..."
+msgstr "Se prelucrează..."
 
 #: ../lib/anki/deck.py:3350
 msgid "Rebuilding QA cache..."
-msgstr "Se reface cache-ul de ÎR..."
+msgstr "Se reface cacheul ÎR..."
 
 #: ../lib/anki/deck.py:3339
 msgid "Rebuilding tag cache..."
-msgstr "Se reface cache-ul de etichete..."
+msgstr "Se reface cacheul etichetelor"
 
 #: ../lib/anki/deck.py:3368
 msgid "Rebuilding types..."
@@ -593,48 +606,51 @@ msgstr "Se reconstruiesc tipurile..."
 
 #: ../lib/anki/stats.py:370
 msgid "Recent Work"
-msgstr "Muncă recentă"
+msgstr "Munca recentă"
 
 #: ../lib/anki/deck.py:3291
 #, python-format
 msgid "Recovered %d card with missing fact"
 msgid_plural "Recovered %d cards with missing fact"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "S-a recuperat %d carte cu fapt lipsă"
+msgstr[1] "S-au recuperat %d cărți cu fapt lipsă"
+msgstr[2] "S-au recuperat %d de cărți cu fapt lipsă"
 
 #: ../lib/anki/deck.py:3301
 #, python-format
 msgid "Recovered %d card with no card template"
 msgid_plural "Recovered %d cards with no card template"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "S-a recuperat %d carte fără șablon de carte"
+msgstr[1] "S-au recuperat %d cărți fără șablon de carte"
+msgstr[2] "S-au recuperat %d de cărți fără șablon de carte"
 
 #: ../lib/anki/deck.py:3312
 #, python-format
 msgid "Recovered %d card with wrong card template"
 msgid_plural "Recovered %d cards with wrong card template"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "S-a recuperat %d carte cu șablon de carte greșit"
+msgstr[1] "S-au recuperat %d cărți cu șablon de carte greșit"
+msgstr[2] "S-au recuperat %d de cărți cu șablon de carte greșit"
 
 #: ../lib/anki/stdmodels.py:46
 msgid "Recovery"
-msgstr ""
+msgstr "Recuperare"
 
 #: ../lib/anki/deck.py:4504
 msgid "Review cards from largest interval"
-msgstr "Recapituați cartelele incepând cu intervalul cel mai mare"
+msgstr "Recapitulați cărți incepând din intervalul cel mai mare"
 
 #: ../lib/anki/deck.py:4505
 msgid "Review cards from smallest interval"
-msgstr "Recapituați cartelele incepând cu intervalul cel mai mic"
+msgstr "Recapitulați cărți incepând din intervalul cel mai mic"
 
 #: ../lib/anki/deck.py:4506
 msgid "Review cards in order due"
-msgstr "Recapituați cartelele în ordine normală"
+msgstr "Recapitulați cărți în ordinea scadentă"
 
 #: ../lib/anki/deck.py:4507
 msgid "Review cards in random order"
-msgstr "Recapituați cartelele în ordine aleatoare"
+msgstr "Recapitulați cărți în ordine aleatoare"
 
 #: ../lib/anki/stats.py:286
 msgid "Reviews"
@@ -646,51 +662,51 @@ msgstr "Dreapta"
 
 #: ../lib/anki/deck.py:4513
 msgid "Show failed cards at end"
-msgstr "Arată cartelele greșite la sfârșit"
+msgstr "Arată cărțile eșuate la sfârșit"
 
 #: ../lib/anki/deck.py:4514
 msgid "Show failed cards in 10 minutes"
-msgstr "Arată cartelele greșite în 10 minute"
+msgstr "Arată cărțile eșuate în 10 minute"
 
 #: ../lib/anki/deck.py:4516
 msgid "Show failed cards in 3 days"
-msgstr "Arată cartelele greșite în 3 zile"
+msgstr "Arată cărțile eșuate în 3 zile"
 
 #: ../lib/anki/deck.py:4515
 msgid "Show failed cards in 8 hours"
-msgstr "Arată cartelele greșite în 8 ore"
+msgstr "Arată cărțile eșuate în 8 ore"
 
 #: ../lib/anki/deck.py:4512
 msgid "Show failed cards soon"
-msgstr "Arată cartelele greșite în curând"
+msgstr "Arată cărțile eșuate în curând"
 
 #: ../lib/anki/deck.py:4498
 msgid "Show new cards after all other cards"
-msgstr "Arată cartelele noi după restul cartelelor"
+msgstr "Arată cărțile noi după toate celelalte cărți"
 
 #: ../lib/anki/deck.py:4499
 msgid "Show new cards before reviews"
-msgstr "Arată cartelele noi înaintea recapitulării"
+msgstr "Arată cărțile noi înaintea recapitulării"
 
 #: ../lib/anki/deck.py:4491
 msgid "Show new cards in order added"
-msgstr "Arată cartelele noi în ordinea adăugării"
+msgstr "Arată cărțile noi în ordinea adăugării"
 
 #: ../lib/anki/deck.py:4490
 msgid "Show new cards in random order"
-msgstr "Arată cartelele noi în ordine aleatoare"
+msgstr "Arată cărțile noi în ordine aleatoare"
 
 #: ../lib/anki/deck.py:4492
 msgid "Show new cards in reverse order added"
-msgstr "Arată cartelele noi în ordinea inversă adaugării"
+msgstr "Arată cărțile noi în ordinea inversă adăugării"
 
 #: ../lib/anki/deck.py:1145
 msgid "Some cards are inactive or suspended."
-msgstr ""
+msgstr "Unele cărți sunt inactive sau suspendate."
 
 #: ../lib/anki/deck.py:4497
 msgid "Spread new cards out through reviews"
-msgstr "Împrăștie cartelele noi prin recapitulări"
+msgstr "Împrăștie cărțile noi printre recapitulări"
 
 #: ../lib/anki/importing/__init__.py:371
 msgid "Supermemo XML export (*.xml)"
@@ -709,8 +725,8 @@ msgid ""
 "The current importer only supports a single active card template. Please "
 "disable all but one card template."
 msgstr ""
-"Importatorul curent suportă un singur șablon activ. Dezactivați toate "
-"șabloanele cu excepția unuia singur."
+"Importatorul curent suportă un singur șablon de carte activ. Dezactivați "
+"toate șabloanele mai puțin unul."
 
 #: ../lib/anki/deck.py:3264
 msgid "The current model didn't exist"
@@ -729,16 +745,17 @@ msgstr "Următoarea recapitulare este în <b>%s</b>."
 #, python-format
 msgid "There is <b>%d delayed</b> card."
 msgid_plural "There are <b>%d delayed</b> cards."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Aveți <b>%d</b> carte <b>întârziată</b>"
+msgstr[1] "Aveți <b>%d</b> cărți <b>întârziate</b>"
+msgstr[2] "Aveți <b>%d</b> de cărți <b>întârziate</b>"
 
 #: ../lib/anki/deck.py:1075
 #, python-format
 msgid "There will be <b>%d new</b> card."
 msgid_plural "There will be <b>%d new</b> cards."
-msgstr[0] "Va fi <b>%d</b> cartelă <b>nouă</b>."
-msgstr[1] "Vor fi <b>%d</b> cartele <b>noi</b>."
-msgstr[2] "Vor fi <b>%d</b> de cartele <b>noi</b>."
+msgstr[0] "Va fi <b>%d</b> carte <b>nouă</b>."
+msgstr[1] "Vor fi <b>%d</b> cărți <b>noi</b>."
+msgstr[2] "Vor fi <b>%d</b> de cărți <b>noi</b>."
 
 #: ../lib/anki/deck.py:1078
 #, python-format
@@ -754,7 +771,7 @@ msgstr "Timp total"
 
 #: ../lib/anki/stats.py:332
 msgid "Total number of cards:"
-msgstr "Număr total de cartele:"
+msgstr "Număr total de cărți:"
 
 #: ../lib/anki/stats.py:333
 msgid "Total number of facts:"
@@ -766,11 +783,11 @@ msgstr "Necunoscut"
 
 #: ../lib/anki/stats.py:340
 msgid "Unseen cards:"
-msgstr "Cartele care nu au fost văzute:"
+msgstr "Cărți nevăzute:"
 
 #: ../lib/anki/media.py:280
 msgid "Updating cards..."
-msgstr ""
+msgstr "Actualizare cărți..."
 
 #: ../lib/anki/deck.py:3345
 msgid "Updating ordinals..."
@@ -782,11 +799,11 @@ msgstr "Se actualizează prioritățile..."
 
 #: ../lib/anki/media.py:279
 msgid "Updating references..."
-msgstr ""
+msgstr "Actualizare referințe..."
 
 #: ../lib/anki/importing/__init__.py:79
 msgid "Updating..."
-msgstr ""
+msgstr "Se actualizează..."
 
 #: ../lib/anki/deck.py:3932
 msgid "Upgrading Deck..."
@@ -808,14 +825,26 @@ msgid ""
 "If you have syncing disabled in the preferences, you can ignore this "
 "message. (ERR-0101)"
 msgstr ""
+"La sincronizarea pachetelor, Anki utilizează acum același nume pe server ca "
+"și pe calculatorul dumneavoastră. Deoarece „%(dname)s” era sincronizat cu "
+"„%(sname)s” de pe server, sincronizarea a fost dezactivată temporar.\n"
+"\n"
+"Dacă doriți să păstrați modificările din fișierul de pe server, accesați "
+"comanda Fișier>Descărcare>Pachet personal.\n"
+"\n"
+"Dacă doriți să păstrați versiunea de pe calculatorul dumneavoastră, activați "
+"din nou sincronizarea din Setări>Proprietăți pachet>Sincronizare\n"
+"\n"
+"Dacă sincronizarea este dezactivată în preferințe puteți ignora acest mesaj. "
+"(ERR-0101)"
 
 #: ../lib/anki/stats.py:338
 msgid "Young cards: <!--card count-->"
-msgstr "Cartele necoapte: <!--card count-->"
+msgstr "Cărți necoapte: <!--card count-->"
 
 #: ../lib/anki/stats.py:352
 msgid "Young cards: <!--correct answers-->"
-msgstr "Cartele necoapte: <!--correct answers-->"
+msgstr "Cărți necoapte: <!--correct answers-->"
 
 #: ../lib/anki/sync.py:243 ../lib/anki/sync.py:247
 msgid "all"
@@ -825,7 +854,7 @@ msgstr "tot"
 #: ../lib/anki/stats.py:407 ../lib/anki/stats.py:409 ../lib/anki/stats.py:411
 #: ../lib/anki/stats.py:413 ../lib/anki/stats.py:415
 msgid "cards/day"
-msgstr "cartele/zi"
+msgstr "cărți/zi"
 
 #: ../lib/anki/stats.py:367
 msgid "day"
@@ -853,242 +882,3 @@ msgstr[2] "de repetiții"
 #: ../lib/anki/deck.py:1113
 msgid "unknown"
 msgstr "necunoscut"
-
-#~ msgid ""
-#~ "\n"
-#~ "The current importer only supports a single active card template. Please "
-#~ "disable\n"
-#~ "all but one card template."
-#~ msgstr ""
-#~ "\n"
-#~ "Importatorul curent nu suportă decât un șablon activ de cartele. Lăsați "
-#~ "activ numai\n"
-#~ "un șablon de cartelă."
-
-#, python-format
-#~ msgid "%(partOf)d of %(totalSum)d"
-#~ msgstr "%(partOf)d din %(totalSum)d"
-
-#, python-format
-#~ msgid "%s day<!--after>"
-#~ msgid_plural "%s days<!--after>"
-#~ msgstr[0] "%s zi<!--after>"
-#~ msgstr[1] "%s zile<!--after>"
-#~ msgstr[2] "%s de zile<!--after>"
-
-#, python-format
-#~ msgid "%s hour<!--after>"
-#~ msgid_plural "%s hours<!--after>"
-#~ msgstr[0] "%s oră<!--after>"
-#~ msgstr[1] "%s ore<!--after>"
-#~ msgstr[2] "%s de ore<!--after>"
-
-#, python-format
-#~ msgid "%s minute<!--after>"
-#~ msgid_plural "%s minutes<!--after>"
-#~ msgstr[0] "%s minute<!--after>"
-#~ msgstr[1] "%s minute<!--after>"
-#~ msgstr[2] "%s de minute<!--after>"
-
-#, python-format
-#~ msgid "%s month<!--after>"
-#~ msgid_plural "%s months<!--after>"
-#~ msgstr[0] "%s lună<!--after>"
-#~ msgstr[1] "%s luni<!--after>"
-#~ msgstr[2] "%s de luni<!--after>"
-
-#, python-format
-#~ msgid "%s second<!--after>"
-#~ msgid_plural "%s seconds<!--after>"
-#~ msgstr[0] "%s secunde<!--after>"
-#~ msgstr[1] "%s secunde<!--after>"
-#~ msgstr[2] "%s de secunde<!--after>"
-
-#, python-format
-#~ msgid "%s year<!--after>"
-#~ msgid_plural "%s years<!--after>"
-#~ msgstr[0] "%s an<!--after>"
-#~ msgstr[1] "%s ani<!--after>"
-#~ msgstr[2] "%s de ani<!--after>"
-
-#~ msgid "Added last month"
-#~ msgstr "Adăugate luna trecută"
-
-#~ msgid "Added last week"
-#~ msgstr "Adăugate săptămâna trecută"
-
-#~ msgid "Averages"
-#~ msgstr "Medii"
-
-#~ msgid "Card counts"
-#~ msgstr "Sume cartele"
-
-#~ msgid "Checksum files..."
-#~ msgstr "Sumă de control pentru fișiere..."
-
-#, python-format
-#~ msgid "Deleted %d card with missing fact"
-#~ msgid_plural "Deleted %d cards with missing fact"
-#~ msgstr[0] "S-a șters %d cartelă cu fapt lipsă"
-#~ msgstr[1] "S-au șters %d cartele cu fapte lipsă"
-#~ msgstr[2] "S-au șters %d de cartele cu fapte lipsă"
-
-#, python-format
-#~ msgid "Deleted %d card with no card template"
-#~ msgid_plural "Deleted %d cards with no card template"
-#~ msgstr[0] "S-a șters %d cartelă fără șablon"
-#~ msgstr[1] "S-au șters %d cartele fără șablon"
-#~ msgstr[2] "S-au șters %d de cartele fără șablon"
-
-#~ msgid "Deleted: "
-#~ msgstr "Șterse: "
-
-#, python-format
-#~ msgid "Downloading %(a)d of %(b)d..."
-#~ msgstr "Se descarcă %(a)d din %(b)d..."
-
-#, python-format
-#~ msgid ""
-#~ "Error executing 'latex' or 'dvipng'.\n"
-#~ "A log file is available here:\n"
-#~ "%s"
-#~ msgstr ""
-#~ "Eroare la execuția 'latex' sau 'dvipng'.\n"
-#~ "Un jurnal poate fi găsit aici:\n"
-#~ "%s"
-
-#~ msgid "First last month"
-#~ msgstr "Prima dată luna trecută"
-
-#~ msgid "First last week"
-#~ msgstr "Prima dată săptămâna trecută"
-
-#~ msgid "MediaMissing"
-#~ msgstr "MultimediaLipsă"
-
-#~ msgid "Modify fields..."
-#~ msgstr "Modifică câmpuri..."
-
-#~ msgid "Rebuilding counts..."
-#~ msgstr "Se reconstruiesc sumele..."
-
-#~ msgid "Reps last month"
-#~ msgstr "Reprize luna trecută"
-
-#~ msgid "Reps last week"
-#~ msgstr "Reprize săptămâna trecută"
-
-#~ msgid "Reps next month"
-#~ msgstr "Reprize luna viitoare"
-
-#~ msgid "Reps next week"
-#~ msgstr "Reprize săptămâna viitoare"
-
-#~ msgid "Scan fields..."
-#~ msgstr "Se scanează câmpurile..."
-
-#, python-format
-#~ msgid "There is %d delayed new card."
-#~ msgid_plural "There are %d delayed new cards."
-#~ msgstr[0] "Există %d cartelă nouă amânată."
-#~ msgstr[1] "Există %d cartele noi amânate."
-#~ msgstr[2] "Există %d de cartele noi amânate."
-
-#, python-format
-#~ msgid "There is %d inactive card."
-#~ msgid_plural "There are %d inactive cards."
-#~ msgstr[0] "Există %d cartelă inactivă."
-#~ msgstr[1] "Există %d cartele inactive."
-#~ msgstr[2] "Există %d de cartele inactive."
-
-#, python-format
-#~ msgid "There is %d leech."
-#~ msgid_plural "There are %d leeches."
-#~ msgstr[0] "Există %d parazit."
-#~ msgstr[1] "Există %d paraziți."
-#~ msgstr[2] "Există %d de paraziți."
-
-#, python-format
-#~ msgid "There is %d suspended card."
-#~ msgid_plural "There are %d suspended cards."
-#~ msgstr[0] "Există %d cartelă suspendată."
-#~ msgstr[1] "Există %d cartele suspendate."
-#~ msgstr[2] "Există %d de cartele suspendate."
-
-#~ msgid "[invalid question/answer format]"
-#~ msgstr "[format întrebare/răspuns invalid]"
-
-#~ msgid "Card State"
-#~ msgstr "Stare cartelă"
-
-#~ msgid "Active cards:"
-#~ msgstr "Cartele active:"
-
-#~ msgid "Average Reviews"
-#~ msgstr "Medie recapitulări"
-
-#~ msgid "Average reps"
-#~ msgstr "Medie reprize"
-
-#~ msgid "Avg. added"
-#~ msgstr "Medie adăugate"
-
-#~ msgid "Correct answers"
-#~ msgstr "Răspnsuri corecte"
-
-#~ msgid "Delete stale references..."
-#~ msgstr "Se șterg referințe perimate..."
-
-#~ msgid "Delete unused files..."
-#~ msgstr "Se șterg fișierele nefolosite..."
-
-#~ msgid "Mature"
-#~ msgstr "Mature"
-
-#~ msgid "New"
-#~ msgstr "Noi"
-
-#~ msgid "Update tags..."
-#~ msgstr "Se actualizează etichetele..."
-
-#~ msgid "Young"
-#~ msgstr "Necoapte"
-
-#, python-format
-#~ msgid "Average factor: %.1fx"
-#~ msgstr "Factor mediu: %.1fx"
-
-#~ msgid "File is not encoded in UTF-8"
-#~ msgstr "Fișierul nu este în codare UTF-8"
-
-#, python-format
-#~ msgid "Lowest factor: %.1fx"
-#~ msgstr "Factor minim: %.1fx"
-
-#, python-format
-#~ msgid "Highest factor: %.1fx"
-#~ msgstr "Factor maxim: %.1fx"
-
-#~ msgid "Inactive cards:"
-#~ msgstr "Cartele inactive:"
-
-#~ msgid "Suspended cards:"
-#~ msgstr "Cartele suspendate:"
-
-#~ msgid "DingsBums?! Deck (*.xml)"
-#~ msgstr "Pachet DingsBums?! (*.xml)"
-
-#, python-format
-#~ msgid ""
-#~ "A log file is available here:\n"
-#~ "%s"
-#~ msgstr ""
-#~ "Jurnal disponibil aici:\n"
-#~ "%s"
-
-#, python-format
-#~ msgid "Deleted %d card with wrong card template"
-#~ msgid_plural "Deleted %d cards with wrong card template"
-#~ msgstr[0] "Am șters %d cartelă cu șablon greșit"
-#~ msgstr[1] "Am șters %d cartele cu șablon greșit"
-#~ msgstr[2] "Am șters %d de cartele cu șablon greșit"

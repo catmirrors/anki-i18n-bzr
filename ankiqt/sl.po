@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: anki\n"
 "Report-Msgid-Bugs-To: FULL NAME <EMAIL@ADDRESS>\n"
 "POT-Creation-Date: 2011-03-29 22:58+0900\n"
-"PO-Revision-Date: 2011-10-23 17:58+0000\n"
+"PO-Revision-Date: 2011-10-31 18:49+0000\n"
 "Last-Translator: Gregor Skumavc <Unknown>\n"
 "Language-Team: Slovenian <sl@li.org>\n"
 "MIME-Version: 1.0\n"
@@ -16,8 +16,8 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=4; plural=(n%100==1 ? 1 : n%100==2 ? 2 : n%100==3 || "
 "n%100==4 ? 3 : 0);\n"
-"X-Launchpad-Export-Date: 2011-10-24 05:15+0000\n"
-"X-Generator: Launchpad (build 14185)\n"
+"X-Launchpad-Export-Date: 2011-11-01 05:07+0000\n"
+"X-Generator: Launchpad (build 14197)\n"
 
 #: ../qt/ankiqt/ui/status.py:245
 msgid ""
@@ -2007,8 +2007,10 @@ msgstr "Nepravilen splošni izraz."
 #, python-format
 msgid "It is %(sec)d second %(type)s.\n"
 msgid_plural "It is %(sec)d seconds %(type)s.\n"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Je %(sec)d sekunda %(type)s.\n"
+msgstr[1] "Je %(sec)d sekundi %(type)s.\n"
+msgstr[2] "Je %(sec)d sekunde %(type)s.\n"
+msgstr[3] "Je %(sec)d sekunde %(type)s.\n"
 
 #: ../qt/ankiqt/ui/main.py:2393
 #, python-format
@@ -2019,7 +2021,17 @@ msgid_plural ""
 "It is off by %d seconds.\n"
 "\n"
 msgstr[0] ""
+"Premaknjeno je za %d sek.\n"
+"\n"
 msgstr[1] ""
+"Premaknjeno je za %d sek.\n"
+"\n"
+msgstr[2] ""
+"Premaknjeno je za %d sek.\n"
+"\n"
+msgstr[3] ""
+"Premaknjeno je za %d sek.\n"
+"\n"
 
 #: ../qt/ankiqt/ui/facteditor.py:177
 msgid "Italic text (Ctrl+i)"
@@ -2055,7 +2067,7 @@ msgstr "LaTeX"
 
 #: ../qt/ankiqt/ui/cardlist.py:273 ../qt/ankiqt/ui/cardlist.py:498
 msgid "Lapses"
-msgstr ""
+msgstr "Zapade"
 
 #: ../qt/ankiqt/ui/facteditor.py:284
 msgid "Latex (Ctrl+l then l)"
@@ -2087,11 +2099,11 @@ msgstr "Nalaganje …"
 
 #: ../qt/ankiqt/forms/main.py:1596
 msgid "Localize Media"
-msgstr ""
+msgstr "Lokaliziraj medijske datoteke"
 
 #: ../qt/ankiqt/ui/importing.py:223
 msgid "Log of import:\n"
-msgstr ""
+msgstr "Zapisnik uvažanja:\n"
 
 #: ../qt/ankiqt/forms/deckproperties.py:432
 msgid "Low priority"
@@ -2750,7 +2762,7 @@ msgstr "Nekatera polja manjkajo ali niso unikatna."
 #: ../qt/ankiqt/forms/preferences.py:368 ../qt/ankiqt/forms/preferences.py:381
 #: ../qt/ankiqt/forms/preferences.py:393 ../qt/ankiqt/forms/preferences.py:407
 msgid "Some settings will take effect after you restart Anki."
-msgstr ""
+msgstr "Nekatere nastavitve bodo pričele delovati po ponovnem zagonu Ankija."
 
 #: ../qt/ankiqt/ui/main.py:699
 msgid "Soon"
@@ -2760,22 +2772,23 @@ msgstr "Kmalu"
 #, python-format
 msgid "Sorry, '%s' can't be used in deck names."
 msgstr ""
+"Oprostite, znaka(ov) '%s' ni dovoljeno uporabiti v imenu skupine kartic."
 
 #: ../qt/ankiqt/forms/clayout.py:326
 msgid "Sort as numbers in browser"
-msgstr ""
+msgstr "Razvrsti kot številke v brskalniku"
 
 #: ../qt/ankiqt/forms/cardlist.py:319
 msgid "Sort:"
-msgstr ""
+msgstr "Razvrsti:"
 
 #: ../qt/ankiqt/ui/facteditor.py:950
 msgid "Sounds/Videos"
-msgstr ""
+msgstr "Zvoki/Video"
 
 #: ../qt/ankiqt/ui/view.py:330
 msgid "Start adding your own material."
-msgstr ""
+msgstr "Začnite dodajati svoje gradivo."
 
 #: ../qt/ankiqt/forms/main.py:1507
 msgid "Startup"
@@ -2791,14 +2804,16 @@ msgstr "Ne rešuj te kartice dokler ni omogočena v brskalniku"
 
 #: ../qt/ankiqt/forms/preferences.py:404
 msgid "Strip HTML when pasting text"
-msgstr ""
+msgstr "Odstrani HTML pri lepljenju besedila."
 
 #: ../qt/ankiqt/ui/main.py:1374
 #, python-format
 msgid "Studied <b>%(reps)d card</b> in <b>%(time)s</b> today."
 msgid_plural "Studied <b>%(reps)d cards</b> in <b>%(time)s</b> today."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Danes rešena <b>%(reps)d kartica</b> v <b>%(time)s</b>."
+msgstr[1] "Danes rešeni <b>%(reps)d kartici</b> v <b>%(time)s</b>."
+msgstr[2] "Danes rešene <b>%(reps)d kartice</b> v <b>%(time)s</b>."
+msgstr[3] "Danes rešene <b>%(reps)d kartice</b> v <b>%(time)s</b>."
 
 #: ../qt/ankiqt/ui/cardlist.py:883 ../qt/ankiqt/ui/main.py:1906
 msgid "Suspend"
@@ -2806,11 +2821,12 @@ msgstr "Zaustavitev"
 
 #: ../qt/ankiqt/forms/deckproperties.py:465
 msgid "Suspend leeches"
-msgstr ""
+msgstr "Odstrani \"pijavke\""
 
 #: ../qt/ankiqt/forms/main.py:1588
 msgid "Suspend the current fact until the deck is closed and opened again"
 msgstr ""
+"Odstrani trenutno dejstvo dokler skupina ni zaprta in ponovno odprta."
 
 #: ../qt/ankiqt/ui/cardlist.py:446
 msgid "Suspended"
@@ -2818,42 +2834,45 @@ msgstr "Zaustavljen"
 
 #: ../qt/ankiqt/ui/sync.py:124
 msgid "Sync Finished."
-msgstr ""
+msgstr "Sinhronizacija zaključena."
 
 #: ../qt/ankiqt/ui/sync.py:248 ../qt/ankiqt/ui/sync.py:267
 msgid "Sync complete."
-msgstr ""
+msgstr "Sinhronizacija dokončana."
 
 #: ../qt/ankiqt/forms/preferences.py:373
 msgid "Sync on deck open/close"
-msgstr ""
+msgstr "Sinhroniziraj ob odpiranju/zapiranju skupine kartic"
 
 #: ../qt/ankiqt/forms/preferences.py:374
 msgid "Sync on program open/close"
-msgstr ""
+msgstr "Sinhroniziraj ob odpiranju/zapiranju programa"
 
 #: ../qt/ankiqt/forms/deckproperties.py:437
 msgid "Synchronize this deck with AnkiWeb"
-msgstr ""
+msgstr "To skupino kartic sinhroniziraj z AnkiWeb-om"
 
 #: ../qt/ankiqt/forms/main.py:1520
 msgid "Synchronize with Anki Online"
-msgstr ""
+msgstr "Sinhroniziraj z Anki Online"
 
 #: ../qt/ankiqt/ui/sync.py:192
 #, python-format
 msgid "Syncing <b>%s</b>..."
-msgstr ""
+msgstr "Sinhronizacija <b>%s</b>..."
 
 #: ../qt/ankiqt/ui/main.py:2409 ../qt/ankiqt/ui/main.py:2411
 msgid "Syncing Media..."
-msgstr ""
+msgstr "Sinhroniziranje medijskih datotek"
 
 #: ../qt/ankiqt/ui/main.py:2205
 msgid ""
 "Syncing sounds and images requires a free file synchronization service like "
 "DropBox. Click help to learn more, and OK to continue syncing."
 msgstr ""
+"Sinhronizacija zvoka in slik zahteva brezplačno storitev sinhroniziranja "
+"datotek (kot je Dropbox). Kliknite Pomoč za več informacij, ali V redu za "
+"nadaljevanje sinhronizacije."
 
 #: ../qt/ankiqt/ui/facteditor.py:145
 msgid "Tags"
@@ -2861,16 +2880,16 @@ msgstr "Oznake"
 
 #: ../qt/ankiqt/ui/main.py:2016
 msgid "Tags to cram:"
-msgstr ""
+msgstr "Oznake za krčenje:"
 
 #: ../qt/ankiqt/ui/cardlist.py:1466
 msgid "Targets must be unique."
-msgstr ""
+msgstr "Cilji morajo biti unikatni."
 
 #: ../qt/ankiqt/ui/modelproperties.py:164
 #, python-format
 msgid "Template_%d"
-msgstr ""
+msgstr "Predloga_%d"
 
 #: ../qt/ankiqt/forms/changemodel.py:78
 msgid "Templates"
@@ -2878,11 +2897,11 @@ msgstr "Predloge"
 
 #: ../qt/ankiqt/ui/clayout.py:81
 msgid "Templates that will be created:"
-msgstr ""
+msgstr "Ustvarjene bodo predloge:"
 
 #: ../qt/ankiqt/ui/clayout.py:78
 msgid "Templates used by fact:"
-msgstr ""
+msgstr "Dejstvo uporablja predloge:"
 
 #: ../qt/ankiqt/forms/main.py:1467 ../qt/ankiqt/forms/main.py:1473
 msgid "TextLabel"
@@ -2897,11 +2916,13 @@ msgid ""
 "That doesn't appear to be a public link. You'll be asked again when the deck "
 "is next loaded."
 msgstr ""
+"To ni javna povezava. Ob naslednjem zagonu skupine kartic boste ponovno "
+"pozvani."
 
 #: ../qt/ankiqt/ui/main.py:2698
 #, python-format
 msgid "The %s plugin has been disabled, as Anki supports "
-msgstr ""
+msgstr "Vtičnik %s je bil onemogočen, ker Anki podpira "
 
 #: ../qt/ankiqt/forms/main.py:1475
 msgid ""
@@ -2909,6 +2930,9 @@ msgid ""
 "screen will be shown again, allowing you to start another session. Choose 0 "
 "for no limit."
 msgstr ""
+"<b>Število minut v seji.</b> Ko je seja zaključena, bo ta zaslon zopet "
+"prikazan. Od tu boste lahko začeli naslednjo sejo. Izberite 0, da odstranite "
+"časovno omejitev."
 
 #: ../qt/ankiqt/forms/main.py:1477
 msgid ""
@@ -2916,23 +2940,31 @@ msgid ""
 "this screen will be shown again, allowing you to start another session. "
 "Choose 0 for no limit."
 msgstr ""
+"<b>Število vprašanj v seji.</b> Ko je seja zaključena, bo ta zaslon zopet "
+"prikazan. Od tu boste lahko začeli naslednjo sejo. Izberite 0, da odstranite "
+"časovno omejitev."
 
 #: ../qt/ankiqt/ui/main.py:2710
 msgid ""
 "The incremental reading plugin has been disabled because it needs updates."
 msgstr ""
+"Vtičnik za inkrementalno branje je bil onemogočen, ker potrebuje nadgradnjo."
 
 #: ../qt/ankiqt/ui/addcards.py:147
 msgid ""
 "The input you have provided would make an empty\n"
 "question or answer on all cards."
 msgstr ""
+"Vaš vnos bi povzročil prazne\n"
+"odgovore ali vprašanja na vseh karticah."
 
 #: ../qt/ankiqt/ui/main.py:2712
 msgid ""
 "The learn mode plugin has been disabled because it needs to be rewritten to "
 "work with this version of Anki."
 msgstr ""
+"Vtičnik za učni način je bil onemogočen ker mora biti na novo napisan, da bo "
+"deloval s to različico Ankija."
 
 #: ../qt/ankiqt/forms/main.py:1462
 msgid ""
@@ -2951,30 +2983,38 @@ msgid ""
 "The number of cards you studied in the current session (blue) and previous "
 "session (black)"
 msgstr ""
+"Število kartic, ki ste jih reševali v trenutni seji (modre) in v prejšnji "
+"seji (črne)."
 
 #: ../qt/ankiqt/ui/main.py:1739
 msgid "The number of cards you studied today (blue) and yesterday (black)"
-msgstr ""
+msgstr "Število kartic, ki ste jih reševali danes (modre) in včeraj (črne)."
 
 #: ../qt/ankiqt/ui/main.py:1741
 msgid "The number of minutes you studied today (blue) and yesterday (black)"
 msgstr ""
+"Število minut, ki ste jih porabili za reševanje v trenutni seji (modre) in v "
+"prejšnji seji (črne)."
 
 #: ../qt/ankiqt/ui/main.py:1745
 msgid "The number of new cards that are waiting to be learnt today"
-msgstr ""
+msgstr "Števil novih kartic, ki čakajo na današnje učenje."
 
 #: ../qt/ankiqt/ui/main.py:2704
 msgid ""
 "The regenerate reading field plugin has been disabled, as the Japanese "
 "support plugin supports this now. Please download the latest version."
 msgstr ""
+"Vtičnik za regeneracijo bralnih polj je bil onemogočen, saj vtičnik za "
+"japonščino to sedaj podpira. Prosimo, prenesite zadnjo različico."
 
 #: ../qt/ankiqt/ui/sync.py:80
 msgid ""
 "The server didn't reply. Please try again shortly, and if the problem "
 "persists, please report it on the forums."
 msgstr ""
+"Strežnik se ni odzval. Prosimo, poskusite ponovno v kratkem. Če se težava "
+"ponavlja, to sporočite v forumih."
 
 #: ../qt/ankiqt/ui/sync.py:75
 msgid "The sync protocol has changed. Please upgrade."
@@ -2982,11 +3022,11 @@ msgstr "Protokol sinhronizacije se je spremenil. Prosimo, nadgradite."
 
 #: ../qt/ankiqt/ui/main.py:2392 ../qt/ankiqt/ui/main.py:2636
 msgid "The time or date on your computer is not correct.\n"
-msgstr ""
+msgstr "Čas ali datum vašega računalnika ni točen.\n"
 
 #: ../qt/ankiqt/ui/main.py:1747
 msgid "The total number of new cards in the deck"
-msgstr ""
+msgstr "Skupno število novih kartic v skupini"
 
 #: ../qt/ankiqt/ui/status.py:198
 #, python-format
@@ -3001,29 +3041,45 @@ msgstr[3] "<b>%d</b> kartic čaka reševanje."
 #, python-format
 msgid "There is <b>%d</b> delayed card."
 msgid_plural "There are <b>%d</b> delayed cards."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Obstaja <b>%d</b> zamaknjena kartica."
+msgstr[1] "Obstajata <b>%d</b> zamaknjeni kartici."
+msgstr[2] "Obstajajo <b>%d</b> zamaknjene kartice."
+msgstr[3] "Obstajajo <b>%d</b> zamaknjene kartice."
 
 #: ../qt/ankiqt/ui/status.py:195
 #, python-format
 msgid "There is <b>%d</b> failed card due soon."
 msgid_plural "There are <b>%d</b> failed cards due soon."
 msgstr[0] ""
+"Obstaja <b>%d</b> nepravilno rešena kartica, ki se ji bliža rok zapadlosti."
 msgstr[1] ""
+"Obstajata <b>%d</b> nepravilno rešeni kartici, ki se jima bliža rok "
+"zapadlosti."
+msgstr[2] ""
+"Obstajajo <b>%d</b> nepravilno rešene kartice, ki se jim bliža rok "
+"zapadlosti."
+msgstr[3] ""
+"Obstajajo <b>%d</b> nepravilno rešene kartice, ki se jim bliža rok "
+"zapadlosti."
 
 #: ../qt/ankiqt/ui/status.py:201
 #, python-format
 msgid "There is <b>%d</b> new card due today."
 msgid_plural "There are <b>%d</b> new cards due today."
-msgstr[0] ""
+msgstr[0] "Obstaja <b>%d</b> nova kartica, ki se ji bliža rok zapadlosti."
 msgstr[1] ""
+"Obstajata <b>%d</b> novi kartici, ki se jima bliža rok zapadlosti."
+msgstr[2] "Obstajajo <b>%d</b> nove kartice, ki se jim bliža rok zapadlosti."
+msgstr[3] "Obstajajo <b>%d</b> nove kartice, ki se jim bliža rok zapadlosti."
 
 #: ../qt/ankiqt/ui/status.py:204
 #, python-format
 msgid "There is <b>%d</b> new card in total."
 msgid_plural "There are <b>%d</b> new cards in total."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Skupno obstaja <b>%d</b> nova kartica."
+msgstr[1] "Skupno obstajata <b>%d</b> novi kartici."
+msgstr[2] "Skupno obstajajo <b>%d</b> nove kartice."
+msgstr[3] "Skupno obstajajo <b>%d</b> nove kartice."
 
 #: ../qt/ankiqt/ui/sync.py:84
 #, python-format
@@ -3033,15 +3089,21 @@ msgid ""
 "\n"
 "Debugging info: %s"
 msgstr ""
+"Prišlo je do težav s povezavo. Če se težava ponavlja, poskusite onemogočiti "
+"vaš\n"
+"požarni zid (začasno) ali poskusite ponovno na drugi mreži.\n"
+"\n"
+"Informacije za razhroščevanje: %s"
 
 #: ../qt/ankiqt/ui/view.py:294
 #, python-format
 msgid "This card was due in %s."
-msgstr ""
+msgstr "Ta kartica je zapadla v %s."
 
 #: ../qt/ankiqt/ui/main.py:2365
 msgid "This deck already exists on your computer. Overwrite the local copy?"
 msgstr ""
+"Ta skupina kartic na vašem računalniku že obstaja. Prepišem lokalno kopijo?"
 
 #: ../qt/ankiqt/ui/clayout.py:514
 #, python-format
@@ -3051,10 +3113,14 @@ msgid ""
 "\n"
 "Really delete this field?"
 msgstr ""
+"To polje uporablja %d kartic. Če ga izbrišete,\n"
+"bodo vsi podatki v tem polju izgubljeni.\n"
+"\n"
+"Resnično izbrišem to polje?"
 
 #: ../qt/ankiqt/ui/utils.py:209
 msgid "This file exists. Are you sure you want to overwrite it?"
-msgstr ""
+msgstr "Ta datoteka obstaja. Ali ste prepričani, da jo želite prepisati?"
 
 #: ../qt/ankiqt/ui/deckproperties.py:132
 #, python-format
@@ -3063,6 +3129,9 @@ msgid ""
 "Are you sure you want to delete it?\n"
 "If you delete it, these cards will be lost."
 msgstr ""
+"Ta model uporablja %d dejstev.\n"
+"Ali ste prepričani, da ga želite izbrisati?\n"
+"Če ga izbrišete, bodo te kartice izgubljene."
 
 #: ../qt/ankiqt/ui/deckproperties.py:125
 #, python-format
@@ -3071,6 +3140,9 @@ msgid ""
 "%s\n"
 "You will need to remove the source first."
 msgstr ""
+"Ta model uporabljajo sredstva skupine:\n"
+"%s\n"
+"Najprej boste morali odstraniti sredstva."
 
 #: ../qt/ankiqt/ui/main.py:3103
 msgid ""
@@ -3083,6 +3155,14 @@ msgid ""
 "is not on your cards, the media will be deleted, and there is no way to undo "
 "this. Please make a backup if in doubt."
 msgstr ""
+"Ta postopek pregleda vsebino vaših kartic za medijske datoteke in jih "
+"registrira tako, da so uporabne v spletni verziji in na mobilnih napravah.\n"
+"\n"
+"Če izberete \"Skeniraj in izbriši\", bodo vse medijske datoteke, ki niso v "
+"uporabi na karticah, izbrisane. Prosimo, upoštevajte, da se datoteka msatra "
+"za uporabljeno le, če se pojavi v vprašanju ali odgovoru na kartici. Če je "
+"datoteka v polju, ki ni na kartici, bo izbrisana in tega ni možno "
+"preklicati.  V primeru dvomov prosimo naredite varnostno kopijo."
 
 #: ../qt/ankiqt/ui/main.py:3064
 msgid ""
@@ -3094,6 +3174,13 @@ msgid ""
 "<b>This operation is not undoable.</b><br>\n"
 "Proceed?"
 msgstr ""
+"To dejanje poišče in popravi nekatere znane težave.<br>\n"
+"<br>\n"
+"Pri naslednji sinhronizaciji bodo vse kartice poslane na strežnik.<br>\n"
+"Vse spremembe na strežniku od prejšnje sinhronizacije bodo izgubljene.<br>\n"
+"<br>\n"
+"<b>To dejanje je nepreklicno!</b><br>\n"
+"Nadaljujem?"
 
 #: ../qt/ankiqt/ui/modelproperties.py:189
 #, python-format
@@ -3106,6 +3193,12 @@ msgid ""
 "\n"
 "Really delete these cards?"
 msgstr ""
+"To predlogo uporablja %d kartic. Če jo izbrišete,\n"
+"bodo izbrisane tudi vse kartice. Čeželite le\n"
+"preprečiti izdelavo kartic po tej predlogi,\n"
+"prosimo uporabite gumb \"izklopi\".\n"
+"\n"
+"Resnično izbrišem te kartice?"
 
 #: ../qt/ankiqt/ui/main.py:3163
 msgid ""
@@ -3113,14 +3206,17 @@ msgid ""
 "your media folder, and convert the links to local ones. It can take a long "
 "time. Proceed?"
 msgstr ""
+"S tem boste sprožili iskanje za slike in zvoke na vaših karticah, ki so na "
+"spletu. Te bomo prenesli v vašo mapo medijskih datotek in povezave sprmenili "
+"v lokalne. Ta postopek lahko traja dlje časa. Ali želite nadaljevati?"
 
 #: ../qt/ankiqt/ui/main.py:1701
 msgid "Time/day:"
-msgstr ""
+msgstr "Čas/dan:"
 
 #: ../qt/ankiqt/forms/main.py:1479
 msgid "Timeboxing"
-msgstr ""
+msgstr "\"Timeboxing\" - časovno predalčkanje"
 
 #: ../qt/ankiqt/ui/getshared.py:166 ../qt/ankiqt/ui/getshared.py:170
 msgid "Title"
@@ -3131,6 +3227,8 @@ msgid ""
 "To display graphs, Anki needs a .dll file which\n"
 "you don't have. Please install:\n"
 msgstr ""
+"Za izpis diagramov Anki potrebuje datoteko .dll, ki\n"
+"je nimate. Prosimo, namestite:\n"
 
 #: ../qt/ankiqt/ui/tray.py:91
 msgid "Today's reviews are finished"
@@ -3139,19 +3237,19 @@ msgstr "Za danes ste z reševanjem končali."
 #: ../qt/ankiqt/ui/cardlist.py:914 ../qt/ankiqt/ui/cardlist.py:917
 #: ../qt/ankiqt/forms/cardlist.py:364
 msgid "Toggle Mark"
-msgstr ""
+msgstr "Preklopi oznako"
 
 #: ../qt/ankiqt/forms/cardlist.py:363
 msgid "Toggle Suspend"
-msgstr ""
+msgstr "Preklopi odstranjevanje"
 
 #: ../qt/ankiqt/ui/cardlist.py:369 ../qt/ankiqt/ui/main.py:1834
 msgid "Toggle Toolbar"
-msgstr ""
+msgstr "Preklopi orodno vrstico"
 
 #: ../qt/ankiqt/ui/status.py:240
 msgid "Total correct: "
-msgstr ""
+msgstr "Skupno pravilnih: "
 
 #: ../qt/ankiqt/ui/status.py:230 ../qt/ankiqt/ui/status.py:235
 msgid "Total review time: "
@@ -3159,11 +3257,11 @@ msgstr "Skupni čas reševanja "
 
 #: ../qt/ankiqt/ui/sync.py:257
 msgid "Transferring payload..."
-msgstr ""
+msgstr "Prenos paketa..."
 
 #: ../qt/ankiqt/forms/findreplace.py:63
 msgid "Treat input as regular expression"
-msgstr ""
+msgstr "Obravnavaj vnos kot običajno izjavo"
 
 #: ../qt/ankiqt/forms/share.py:76
 msgid "Type:"
@@ -3172,7 +3270,7 @@ msgstr "Vrsta:"
 #: ../qt/ankiqt/ui/facteditor.py:944
 #, python-format
 msgid "Unable to add media: %s"
-msgstr ""
+msgstr "Ni bilo možno dodati medijskih datotek: %s"
 
 #: ../qt/ankiqt/ui/main.py:3159
 #, python-format
@@ -3180,10 +3278,12 @@ msgid ""
 "Unable to download %s\n"
 "Download aborted."
 msgstr ""
+"Ni bilo možno prenesti %s\n"
+"Prenos prekinjen."
 
 #: ../qt/ankiqt/ui/main.py:1034
 msgid "Unable to load file."
-msgstr ""
+msgstr "Ni bilo možno naložiti datoteke."
 
 #: ../qt/ankiqt/ui/importing.py:253
 #, python-format
@@ -3192,14 +3292,17 @@ msgid ""
 "\n"
 "%(info)s"
 msgstr ""
+"Ni bilo možno prebrati datoteke.\n"
+"\n"
+"%(info)s"
 
 #: ../qt/ankiqt/ui/main.py:767
 msgid "Unable to recover. Deck load failed."
-msgstr ""
+msgstr "Ni bilo možno obnoviti. Nalaganje skupine kartic je spodletelo."
 
 #: ../qt/ankiqt/ui/facteditor.py:190
 msgid "Underline text (Ctrl+u)"
-msgstr ""
+msgstr "Podčrtaj besedilo (Ctrl+U)"
 
 #: ../qt/ankiqt/ui/cardlist.py:605 ../qt/ankiqt/ui/main.py:2601
 #, python-format
@@ -3213,15 +3316,15 @@ msgstr "Neznana napaka: %s"
 
 #: ../qt/ankiqt/ui/cardlist.py:894
 msgid "Unsuspend"
-msgstr ""
+msgstr "Prekliči odstranitev"
 
 #: ../qt/ankiqt/forms/importup.py:53
 msgid "Update Facts"
-msgstr ""
+msgstr "Posodobi dejstva"
 
 #: ../qt/ankiqt/forms/importup.py:54
 msgid "Update your deck based on matching entries in the file."
-msgstr ""
+msgstr "Posodobi skupino kartic glede na ujemajoče vnose v datoteki."
 
 #: ../qt/ankiqt/ui/main.py:2645
 msgid ""
@@ -3229,6 +3332,9 @@ msgid ""
 " - you can keep studying\n"
 " - please don't close this"
 msgstr ""
+"Posodabljam Anki...\n"
+" - lahko nadaljujete z učenjem\n"
+" - prosimo, tega okna ne zaprite"
 
 #: ../qt/ankiqt/ui/main.py:2301 ../qt/ankiqt/ui/main.py:2305
 msgid "Upload"
@@ -3237,7 +3343,7 @@ msgstr "Naloži"
 #: ../qt/ankiqt/ui/main.py:2443
 #, python-format
 msgid "Uploaded %dKB to server..."
-msgstr ""
+msgstr "Na strežnik prenešeno %dKB..."
 
 #: ../qt/ankiqt/ui/sync.py:243
 msgid "Uploading..."
@@ -3245,7 +3351,7 @@ msgstr "Pošiljanje ..."
 
 #: ../qt/ankiqt/ui/main.py:3131
 msgid "Used on cards but missing from media folder:"
-msgstr ""
+msgstr "Uporabljeno na karticah, a manjka v mapi medijskih datotek:"
 
 #: ../qt/ankiqt/forms/preferences.py:372 ../qt/ankiqt/forms/preferences.py:378
 msgid "Username"
@@ -3270,15 +3376,15 @@ msgstr "Zelo visoka prioriteta"
 
 #: ../qt/ankiqt/forms/main.py:1493
 msgid "Wait a little longer next time (shortcut key: 2)"
-msgstr ""
+msgstr "Naslednjič čakaj malo dlje (bližnjični gumb: 2)"
 
 #: ../qt/ankiqt/forms/main.py:1497
 msgid "Wait a lot longer next time (shortcut key: 4)"
-msgstr ""
+msgstr "Naslednjič čakaj veliko dlje (bližnjični gumb: 4)"
 
 #: ../qt/ankiqt/forms/main.py:1495
 msgid "Wait longer next time (shortcut key: 3)"
-msgstr ""
+msgstr "Naslednjič čakaj dlje (bližnjični gumb: 3)"
 
 #: ../qt/ankiqt/ui/view.py:328
 msgid "Welcome to Anki!"
@@ -3286,7 +3392,7 @@ msgstr "Dobrodošli v Ankiju!"
 
 #: ../qt/ankiqt/ui/update.py:62
 msgid "Would you like to download it now?"
-msgstr ""
+msgstr "Ali ga želite prenesti sedaj?"
 
 #: ../qt/ankiqt/ui/about.py:19
 #, python-format
@@ -3294,6 +3400,8 @@ msgid ""
 "Written by Damien Elmes, with patches, translation, testing and design "
 "from:<p>%(cont)s"
 msgstr ""
+"Napisal ga je Damien Elmes, dodatke, prevode, testiranje in oblikovanje pa "
+"so opravili:<p>%(cont)s"
 
 #: ../qt/ankiqt/forms/main.py:1459
 msgid "X"
@@ -3307,20 +3415,26 @@ msgid ""
 "the online copy of this deck.\n"
 "Are you sure?"
 msgstr ""
+"Ste pred nalaganjem <b>%s</b>\n"
+"na AnkiOnline. To bo prepisalo\n"
+"spletno kopijo te skupine kartic.\n"
+"Ali ste prepričani?"
 
 #: ../qt/ankiqt/ui/facteditor.py:862
 msgid "You didn't specify anything to occlude."
-msgstr ""
+msgstr "Niste določili ničesar za zaprtje."
 
 #: ../qt/ankiqt/ui/main.py:1886
 msgid ""
 "Your version of Matplotlib is broken.\n"
 "Please see http://ichi2.net/anki/wiki/MatplotlibBroken"
 msgstr ""
+"Vaša različica Matplotlib-a je okvarjena.\n"
+"Prosimo, obiščite http://ichi2.net/anki/wiki/MatplotlibBroken"
 
 #: ../qt/ankiqt/forms/preferences.py:391
 msgid "backups of each deck"
-msgstr ""
+msgstr "varnostnih kopij posamezne skupine"
 
 #: ../qt/ankiqt/forms/preferences.py:387
 msgid "cards"
@@ -3383,10 +3497,10 @@ msgstr "moja skupina"
 
 #: ../qt/ankiqt/forms/cardlist.py:325
 msgid "toolBar"
-msgstr ""
+msgstr "Orodna vrstica"
 
 #: ../qt/ankiqt/forms/deckproperties.py:447
 #: ../qt/ankiqt/forms/deckproperties.py:448
 #: ../qt/ankiqt/forms/deckproperties.py:449
 msgid "~"
-msgstr ""
+msgstr "~"

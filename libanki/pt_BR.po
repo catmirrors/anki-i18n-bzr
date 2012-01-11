@@ -8,15 +8,15 @@ msgstr ""
 "Project-Id-Version: Anki 0.9.7.7\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2011-04-07 17:58+0900\n"
-"PO-Revision-Date: 2010-06-10 04:25+0000\n"
-"Last-Translator: Abinoam Jr <abinoam@gmail.com>\n"
+"PO-Revision-Date: 2011-12-09 02:53+0000\n"
+"Last-Translator: Fred Ulisses Maranhão <fred.maranhao@gmail.com>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
-"X-Launchpad-Export-Date: 2011-04-08 04:51+0000\n"
-"X-Generator: Launchpad (build 12735)\n"
+"X-Launchpad-Export-Date: 2011-12-10 05:00+0000\n"
+"X-Generator: Launchpad (build 14450)\n"
 "X-Poedit-Country: BRAZIL\n"
 "X-Poedit-Language: Portugues\n"
 
@@ -33,7 +33,7 @@ msgstr ""
 "\n"
 "Erro ao processar o áudio.\n"
 "\n"
-"Se você está rodando Linux e não tem sox14.1+,\n"
+"Se você está rodando Linux e não tem sox 14.1+,\n"
 "você precisa desabilitar a normalização. Veja nossa wiki.\n"
 "\n"
 "O comando foi:\n"
@@ -59,8 +59,8 @@ msgstr[1] "%s dias"
 #, python-format
 msgid "%s day<!--after-->"
 msgid_plural "%s days<!--after-->"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%s dia<!--after-->"
+msgstr[1] "%s dias<!--after-->"
 
 #: ../lib/anki/utils.py:36
 #, python-format
@@ -73,8 +73,8 @@ msgstr[1] "%s horas"
 #, python-format
 msgid "%s hour<!--after-->"
 msgid_plural "%s hours<!--after-->"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%s hora<!--after-->"
+msgstr[1] "%s horas<!--after-->"
 
 #: ../lib/anki/utils.py:37
 #, python-format
@@ -87,8 +87,8 @@ msgstr[1] "%s minutos"
 #, python-format
 msgid "%s minute<!--after-->"
 msgid_plural "%s minutes<!--after-->"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%s minuto<!--after-->"
+msgstr[1] "%s minutos<!--after-->"
 
 #: ../lib/anki/utils.py:34
 #, python-format
@@ -101,8 +101,8 @@ msgstr[1] "%s meses"
 #, python-format
 msgid "%s month<!--after-->"
 msgid_plural "%s months<!--after-->"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%s mês<!--after-->"
+msgstr[1] "%s meses<!--after-->"
 
 #: ../lib/anki/utils.py:38
 #, python-format
@@ -115,8 +115,8 @@ msgstr[1] "%s segundos"
 #, python-format
 msgid "%s second<!--after-->"
 msgid_plural "%s seconds<!--after-->"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%s segundo<!--after-->"
+msgstr[1] "%s segundos<!--after-->"
 
 #: ../lib/anki/utils.py:33
 #, python-format
@@ -129,8 +129,8 @@ msgstr[1] "%s anos"
 #, python-format
 msgid "%s year<!--after-->"
 msgid_plural "%s years<!--after-->"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%s ano<!--after-->"
+msgstr[1] "%s anos<!--after-->"
 
 #: ../lib/anki/utils.py:53
 #, python-format
@@ -223,7 +223,7 @@ msgstr ""
 "<table>\n"
 "<tr><td><b>Adicionado/Mudado&nbsp;&nbsp;&nbsp;</b></td>\n"
 "<td><b>Aqui&nbsp;&nbsp;&nbsp;</b></td><td><b>Server</b></td></tr>\n"
-"<tr><td>Cartas</td><td>%(lc)d</td><td>%(rc)d</td></tr>\n"
+"<tr><td>Cartões</td><td>%(lc)d</td><td>%(rc)d</td></tr>\n"
 "<tr><td>Fatos</td><td>%(lf)d</td><td>%(rf)d</td></tr>\n"
 "<tr><td>Modelos</td><td>%(lm)d</td><td>%(rm)d</td></tr>\n"
 "<tr><td>Estatísticas</td><td>%(ls)s</td><td>%(rs)s</td></tr>\n"
@@ -240,7 +240,7 @@ msgstr "Deck do Anki (*.anki)"
 
 #: ../lib/anki/deck.py:774
 msgid "Answer Card"
-msgstr "Resposta"
+msgstr "Resposta do Cartão"
 
 #: ../lib/anki/stats.py:418
 msgid "Average Added"
@@ -279,22 +279,26 @@ msgid ""
 "\n"
 "You can disable this check in Settings>Preferences>Network."
 msgstr ""
+"Como '%s' foi movido ou copiado, a sincronização automática foi desativada "
+"(ERR-0100).\n"
+"\n"
+"Você pode desativar esta configuração em Configurações>Preferências>Rede."
 
 #: ../lib/anki/stats.py:464
 msgid "Card Ease"
-msgstr "Facilidade"
+msgstr "Cartão Fácil"
 
 #: ../lib/anki/stats.py:335
 msgid "Card Maturity"
-msgstr "Maturidade do Card"
+msgstr "Maturidade do Cartão"
 
 #: ../lib/anki/stats.py:293
 msgid "Card Template"
-msgstr "Template de Card"
+msgstr "Template de Cartão"
 
 #: ../lib/anki/exporting.py:273
 msgid "Cards in tab-separated text file (*.txt)"
-msgstr "Cards em um arquivo de texto separado por tab (*.txt)"
+msgstr "Cartões em um arquivo de texto separado por tab (*.txt)"
 
 #: ../lib/anki/deck.py:3378
 msgid ""
@@ -302,6 +306,9 @@ msgid ""
 "scheduling info and card content has been preserved, but the original layout "
 "of the facts has been lost."
 msgstr ""
+"Cartões com fatos corrompidos ou faltando foram colocados em novos fatos. "
+"Sua informações de agendamento e conteúdo de cartão foi preservada, mas o "
+"arranjo original dos fatos foi perdido."
 
 #: ../lib/anki/models.py:28
 msgid "Center"
@@ -313,7 +320,7 @@ msgstr "Alterado"
 
 #: ../lib/anki/deck.py:1751
 msgid "Changing cards..."
-msgstr "Mudando cards..."
+msgstr "Mudando cartões..."
 
 #: ../lib/anki/deck.py:1711
 msgid "Changing fields..."
@@ -345,7 +352,7 @@ msgstr "Deque CueCard (*.wcu)"
 
 #: ../lib/anki/deck.py:4517
 msgid "Custom failed cards handling"
-msgstr "Gerenciamento customizado de cartas erradas"
+msgstr "Gerenciamento customizado de cartões errados"
 
 #: ../lib/anki/deck.py:3248
 msgid ""
@@ -399,8 +406,8 @@ msgstr[1] "Deletados %d fatos com campos incompetos"
 #, python-format
 msgid "Deleted %d fact with no cards"
 msgid_plural "Deleted %d facts with no cards"
-msgstr[0] "Deletado %d fato sem cartas"
-msgstr[1] "Deletados %d fatos sem cartas"
+msgstr[0] "Deletado %d fato sem cartões"
+msgstr[1] "Deletados %d fatos sem cartões"
 
 #: ../lib/anki/deck.py:3272
 #, python-format
@@ -416,7 +423,7 @@ msgstr ""
 #: ../lib/anki/media.py:274
 #, python-format
 msgid "Download %d..."
-msgstr ""
+msgstr "Baixar %d..."
 
 #: ../lib/anki/stats.py:275
 msgid "Due"
@@ -443,7 +450,7 @@ msgstr "Fatos em um arquivo de texto separado por tab (*.txt)"
 #: ../lib/anki/media.py:245
 #, python-format
 msgid "File %d..."
-msgstr ""
+msgstr "Arquivo %d..."
 
 #: ../lib/anki/deck.py:3724
 msgid "File is in use by another process"
@@ -459,11 +466,11 @@ msgstr "Primeia Revisão"
 
 #: ../lib/anki/stats.py:356
 msgid "First-seen cards:"
-msgstr "Cartas vistas primeiro:"
+msgstr "Cartões vistos primeiro:"
 
 #: ../lib/anki/latex.py:96
 msgid "Have you installed latex and dvipng?"
-msgstr ""
+msgstr "Você instalou o latex e o dvipng?"
 
 #: ../lib/anki/stats.py:469
 #, python-format
@@ -535,11 +542,11 @@ msgstr "Menor fator: %.2f"
 
 #: ../lib/anki/stats.py:336
 msgid "Mature cards: <!--card count-->"
-msgstr "Cartas maduras: <!--card count-->"
+msgstr "Cartões maduros: <!--card count-->"
 
 #: ../lib/anki/stats.py:348
 msgid "Mature cards: <!--correct answers-->"
-msgstr "Cartas maduras: <!--correct answers-->"
+msgstr "Cartões maduros: <!--correct answers-->"
 
 #: ../lib/anki/importing/__init__.py:202
 #, python-format
@@ -556,15 +563,15 @@ msgstr "Tags de Modelo"
 
 #: ../lib/anki/deck.py:1085
 msgid "No cards are due."
-msgstr "Nenhum card está programado."
+msgstr "Nenhum cartão está programado."
 
 #: ../lib/anki/stats.py:317
 msgid "Please add some cards first."
-msgstr "Por favor, adicione alguns cards primeiro."
+msgstr "Por favor, adicione alguns cartões primeiro."
 
 #: ../lib/anki/importing/csvfile.py:45
 msgid "Please save in UTF-8 format. Click help for info."
-msgstr ""
+msgstr "Favor gravar no formato UTF-8. Clique em Ajuda para informações."
 
 #: ../lib/anki/deck.py:3520
 msgid "Processing..."
@@ -590,42 +597,42 @@ msgstr "Trabalho Recente"
 #, python-format
 msgid "Recovered %d card with missing fact"
 msgid_plural "Recovered %d cards with missing fact"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Recuperei %d cartão sem fato"
+msgstr[1] "Recuperei %d cartões sem fato"
 
 #: ../lib/anki/deck.py:3301
 #, python-format
 msgid "Recovered %d card with no card template"
 msgid_plural "Recovered %d cards with no card template"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Recuperei %d cartão sem template"
+msgstr[1] "Recuperei %d cartões sem template"
 
 #: ../lib/anki/deck.py:3312
 #, python-format
 msgid "Recovered %d card with wrong card template"
 msgid_plural "Recovered %d cards with wrong card template"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Recuperei %d cartão com template errado"
+msgstr[1] "Recuperei %d cartões com template errado"
 
 #: ../lib/anki/stdmodels.py:46
 msgid "Recovery"
-msgstr ""
+msgstr "Recuperação"
 
 #: ../lib/anki/deck.py:4504
 msgid "Review cards from largest interval"
-msgstr "Revisar cards de maior intervalo"
+msgstr "Revisar cartões de maior intervalo"
 
 #: ../lib/anki/deck.py:4505
 msgid "Review cards from smallest interval"
-msgstr "Revisar cards de menor intervalo"
+msgstr "Revisar cartões de menor intervalo"
 
 #: ../lib/anki/deck.py:4506
 msgid "Review cards in order due"
-msgstr "Revisar cards na ordem programada"
+msgstr "Revisar cartões na ordem programada"
 
 #: ../lib/anki/deck.py:4507
 msgid "Review cards in random order"
-msgstr "Revisar cards em ordem aleatória"
+msgstr "Revisar cartões em ordem aleatória"
 
 #: ../lib/anki/stats.py:286
 msgid "Reviews"
@@ -637,51 +644,51 @@ msgstr "Direita"
 
 #: ../lib/anki/deck.py:4513
 msgid "Show failed cards at end"
-msgstr "Mostrar cartas erradas no final"
+msgstr "Mostrar cartões falhados no final"
 
 #: ../lib/anki/deck.py:4514
 msgid "Show failed cards in 10 minutes"
-msgstr "Mostrar cartas erradas em 10 minutos"
+msgstr "Mostrar cartões falhados em 10 minutos"
 
 #: ../lib/anki/deck.py:4516
 msgid "Show failed cards in 3 days"
-msgstr "Mostrar cartas erradas em 3 dias"
+msgstr "Mostrar cartões falhados em 3 dias"
 
 #: ../lib/anki/deck.py:4515
 msgid "Show failed cards in 8 hours"
-msgstr "Mostrar cartas erradas em 8 horas"
+msgstr "Mostrar cartões falhados em 8 horas"
 
 #: ../lib/anki/deck.py:4512
 msgid "Show failed cards soon"
-msgstr "Mostrar cartas falhadas logo"
+msgstr "Mostrar cartões falhados logo"
 
 #: ../lib/anki/deck.py:4498
 msgid "Show new cards after all other cards"
-msgstr "Mostrar novos cards antes de todos os outros cards"
+msgstr "Mostrar novos cartões antes de todos os outros cartões"
 
 #: ../lib/anki/deck.py:4499
 msgid "Show new cards before reviews"
-msgstr "Mostrar novos cards antes das revisões"
+msgstr "Mostrar novos cartões antes das revisões"
 
 #: ../lib/anki/deck.py:4491
 msgid "Show new cards in order added"
-msgstr "Mostrar novos cards na ordem em que foram adicionados"
+msgstr "Mostrar novos cartões na ordem em que foram adicionados"
 
 #: ../lib/anki/deck.py:4490
 msgid "Show new cards in random order"
-msgstr "Mostrar novos cards em ordem aleatória"
+msgstr "Mostrar novos cartões em ordem aleatória"
 
 #: ../lib/anki/deck.py:4492
 msgid "Show new cards in reverse order added"
-msgstr "Mostrar novos cards na ordem inversa em que foram adicionados"
+msgstr "Mostrar novos cartões na ordem inversa em que foram adicionados"
 
 #: ../lib/anki/deck.py:1145
 msgid "Some cards are inactive or suspended."
-msgstr ""
+msgstr "Alguns cartões estão inativos ou suspensos."
 
 #: ../lib/anki/deck.py:4497
 msgid "Spread new cards out through reviews"
-msgstr "Espalhar novos cards entre as revisões"
+msgstr "Espalhar novos cartões entre as revisões"
 
 #: ../lib/anki/importing/__init__.py:371
 msgid "Supermemo XML export (*.xml)"
@@ -700,8 +707,8 @@ msgid ""
 "The current importer only supports a single active card template. Please "
 "disable all but one card template."
 msgstr ""
-"O importador atual somente suporta um único modelo de carta. Por favor deixe "
-"apenas um modelo habilitado."
+"O importador atual somente suporta um único template de cartão. Por favor "
+"deixe apenas um modelo habilitado."
 
 #: ../lib/anki/deck.py:3264
 msgid "The current model didn't exist"
@@ -720,15 +727,15 @@ msgstr "A próxima revisão é em <b>%s</b>."
 #, python-format
 msgid "There is <b>%d delayed</b> card."
 msgid_plural "There are <b>%d delayed</b> cards."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Existe <b>%d</b> cartão <b>atrasado</b>."
+msgstr[1] "Existem <b>%d</b> cartões <b>atrasados</b>."
 
 #: ../lib/anki/deck.py:1075
 #, python-format
 msgid "There will be <b>%d new</b> card."
 msgid_plural "There will be <b>%d new</b> cards."
-msgstr[0] "Haverá <b>%d novo</b> card."
-msgstr[1] "Haverá <b>%d novos</b> cards."
+msgstr[0] "Haverá <b>%d novo</b> cartão."
+msgstr[1] "Haverá <b>%d novos</b> cartões."
 
 #: ../lib/anki/deck.py:1078
 #, python-format
@@ -743,7 +750,7 @@ msgstr "Tempo Total"
 
 #: ../lib/anki/stats.py:332
 msgid "Total number of cards:"
-msgstr "Número total de cards:"
+msgstr "Número total de cartões:"
 
 #: ../lib/anki/stats.py:333
 msgid "Total number of facts:"
@@ -755,11 +762,11 @@ msgstr "Desconhecido"
 
 #: ../lib/anki/stats.py:340
 msgid "Unseen cards:"
-msgstr "Cards não vistos:"
+msgstr "Cartões não vistos:"
 
 #: ../lib/anki/media.py:280
 msgid "Updating cards..."
-msgstr ""
+msgstr "atualizando cartões..."
 
 #: ../lib/anki/deck.py:3345
 msgid "Updating ordinals..."
@@ -771,11 +778,11 @@ msgstr "Atualizando prioridades..."
 
 #: ../lib/anki/media.py:279
 msgid "Updating references..."
-msgstr ""
+msgstr "Atualizando referências..."
 
 #: ../lib/anki/importing/__init__.py:79
 msgid "Updating..."
-msgstr ""
+msgstr "Atualizando..."
 
 #: ../lib/anki/deck.py:3932
 msgid "Upgrading Deck..."
@@ -797,14 +804,27 @@ msgid ""
 "If you have syncing disabled in the preferences, you can ignore this "
 "message. (ERR-0101)"
 msgstr ""
+"Ao sincronizar, Anki agora usa o mesmo nome de deque do servidor como o nome "
+"de deque do seu computador. Como você tem '%(dname)s' configurado para "
+"sincronizar com '%(sname)s' no servidor, a sincronização foi temporariamente "
+"desativada.\n"
+"\n"
+"Se você quer manter suas mudanças na versão online, favor usar "
+"Arquivo>Baixar>Deque Pessoal para baixar a versão online.\n"
+"\n"
+"Se você quer manter a versão no seu computador, favor reativar sincronização "
+"via Configurações>Propriedades do Deque>Sincronização.\n"
+"\n"
+"Se em preferências, sua sincronização está desativada, você pode ignorar "
+"esta mensagem. (ERR-0101)"
 
 #: ../lib/anki/stats.py:338
 msgid "Young cards: <!--card count-->"
-msgstr "Cartas jovens: <!--card count-->"
+msgstr "Cartões jovens: <!--card count-->"
 
 #: ../lib/anki/stats.py:352
 msgid "Young cards: <!--correct answers-->"
-msgstr "Cartas jovens: <!--correct answers-->"
+msgstr "Cartões jovens: <!--correct answers-->"
 
 #: ../lib/anki/sync.py:243 ../lib/anki/sync.py:247
 msgid "all"
@@ -814,7 +834,7 @@ msgstr "todos"
 #: ../lib/anki/stats.py:407 ../lib/anki/stats.py:409 ../lib/anki/stats.py:411
 #: ../lib/anki/stats.py:413 ../lib/anki/stats.py:415
 msgid "cards/day"
-msgstr "cards/dia"
+msgstr "cartões/dia"
 
 #: ../lib/anki/stats.py:367
 msgid "day"
@@ -840,323 +860,3 @@ msgstr[1] "reps"
 #: ../lib/anki/deck.py:1113
 msgid "unknown"
 msgstr "desconhecido"
-
-#~ msgid "Added last month"
-#~ msgstr "Adicionado no último mês"
-
-#~ msgid "Added last week"
-#~ msgstr "Adicionado na última semana"
-
-#~ msgid "Average reps"
-#~ msgstr "Média de reps"
-
-#~ msgid "Avg. added"
-#~ msgstr "Média de adições"
-
-#~ msgid "Checksum files..."
-#~ msgstr "Calculando checksum..."
-
-#~ msgid "Delete unused files..."
-#~ msgstr "Delete arquivos não usados..."
-
-#, python-format
-#~ msgid ""
-#~ "Error executing 'latex' or 'dvipng'.\n"
-#~ "A log file is available here:\n"
-#~ "%s"
-#~ msgstr ""
-#~ "Erro executando 'latex' ou 'dvipng'.\n"
-#~ "Um arquivo de log está disponível aqui:\n"
-#~ "%s"
-
-#~ msgid "First last month"
-#~ msgstr "Primeiro no último mês"
-
-#~ msgid "First last week"
-#~ msgstr "Primeiro na última semana"
-
-#~ msgid "Mature"
-#~ msgstr "Maduro"
-
-#~ msgid "Modify fields..."
-#~ msgstr "Modificar campos..."
-
-#~ msgid "New"
-#~ msgstr "Novo"
-
-#~ msgid "Rebuilding counts..."
-#~ msgstr "Reconstruindo contagens..."
-
-#~ msgid "Reps last month"
-#~ msgstr "Reps no último mês"
-
-#~ msgid "Reps last week"
-#~ msgstr "Reps na última semana"
-
-#~ msgid "Reps next month"
-#~ msgstr "Reps no próximo mês"
-
-#~ msgid "Reps next week"
-#~ msgstr "Reps na próxima semana"
-
-#~ msgid "Update tags..."
-#~ msgstr "Atualizar tags..."
-
-#~ msgid "Young"
-#~ msgstr "Jovem"
-
-#~ msgid "[invalid question/answer format]"
-#~ msgstr "[questão/resposta em formato inválido]"
-
-#~ msgid ""
-#~ "\n"
-#~ "There is <b>%d</b>\n"
-#~ "<a href=\"http://ichi2.net/anki/wiki/Key_Terms_and_Concepts#head-"
-#~ "37d2db274e6caa23aef55e29655a6b806901774b\">\n"
-#~ "suspended</a> card."
-#~ msgid_plural ""
-#~ "\n"
-#~ "There are <b>%d</b>\n"
-#~ "<a href=\"http://ichi2.net/anki/wiki/Key_Terms_and_Concepts#head-"
-#~ "37d2db274e6caa23aef55e29655a6b806901774b\">\n"
-#~ "suspended</a> cards."
-#~ msgstr[0] ""
-#~ "\n"
-#~ "Há <b>%d</b>\n"
-#~ "card <a href=\"http://ichi2.net/anki/wiki/Key_Terms_and_Concepts#head-"
-#~ "37d2db274e6caa23aef55e29655a6b806901774b\">\n"
-#~ "suspenso</a>."
-#~ msgstr[1] ""
-#~ "\n"
-#~ "Há <b>%d</b>\n"
-#~ "cards <a href=\"http://ichi2.net/anki/wiki/Key_Terms_and_Concepts#head-"
-#~ "37d2db274e6caa23aef55e29655a6b806901774b\">\n"
-#~ "suspensos</a>."
-
-#~ msgid ""
-#~ "\n"
-#~ "There is <b>%d</b>\n"
-#~ "<a href=\"http://ichi2.net/anki/wiki/Key_Terms_and_Concepts#head-"
-#~ "787faa3eb21d7962f7719dc2722d34b7d74035ae\">\n"
-#~ "spaced</a> card."
-#~ msgid_plural ""
-#~ "\n"
-#~ "There are <b>%d</b>\n"
-#~ "<a href=\"http://ichi2.net/anki/wiki/Key_Terms_and_Concepts#head-"
-#~ "787faa3eb21d7962f7719dc2722d34b7d74035ae\">\n"
-#~ "spaced</a> cards."
-#~ msgstr[0] ""
-#~ "\n"
-#~ "Há <b>%d</b>\n"
-#~ "card <a href=\"http://ichi2.net/anki/wiki/Key_Terms_and_Concepts#head-"
-#~ "787faa3eb21d7962f7719dc2722d34b7d74035ae\">\n"
-#~ "espaçado</a>."
-#~ msgstr[1] ""
-#~ "\n"
-#~ "Há <b>%d</b>\n"
-#~ "cards <a href=\"http://ichi2.net/anki/wiki/Key_Terms_and_Concepts#head-"
-#~ "787faa3eb21d7962f7719dc2722d34b7d74035ae\">\n"
-#~ "espaçados</a>."
-
-#~ msgid "%(gradename)s: %(count)s of %(total)s (%(percent)0.1f%%)."
-#~ msgstr "%(gradename)s: %(count)s de %(total)s (%(percent)0.1f%%)."
-
-#~ msgid "%0.1f seconds"
-#~ msgstr "%0.1f segundos"
-
-#~ msgid "<b>%0.0f</b> days"
-#~ msgstr "<b>%0.0f</b> dias"
-
-#~ msgid "<b>%0.1f</b> cards/day"
-#~ msgstr "<b>%0.1f</b> cards/dia"
-
-#~ msgid "<b>Averages</b><br>"
-#~ msgstr "<b>Médias</b><br>"
-
-#~ msgid "<h1>Kanji statistics</h1>The %d seen cards in this deck contain:"
-#~ msgstr "<h1>Estatísticas de Kanji</h1>Os %d cards vistos neste deck contém:"
-
-#~ msgid "<li>%d total unique kanji.</li>"
-#~ msgstr "<li>%d kanjis únicos no total.</li>"
-
-#~ msgid "Anki deck (*.anki)"
-#~ msgstr "Deck do Anki (*.anki)"
-
-#~ msgid "Anki decks (*.anki)"
-#~ msgstr "Decks do Anki (*.anki)"
-
-#~ msgid "Cantonese"
-#~ msgstr "Cantonês"
-
-#~ msgid ""
-#~ "First-seen cards: <b>%(gNewYes%)0.1f%%</b> (<b>%(gNewYes)d</b> of "
-#~ "<b>%(gNewTotal)d</b>)<br><br>"
-#~ msgstr ""
-#~ "Cards visto pela primeira vez: <b>%(gNewYes%)0.1f%%</b> (<b>%(gNewYes)d</b> "
-#~ "de <b>%(gNewTotal)d</b>)<br><br>"
-
-#~ msgid "Japanese"
-#~ msgstr "Japonês"
-
-#~ msgid "Jouyou levels:"
-#~ msgstr "Níveis Jouyou:"
-
-#~ msgid ""
-#~ "Mature cards: <b>%(gMatureYes%)0.1f%%</b> (<b>%(gMatureYes)d</b> of "
-#~ "<b>%(gMatureTotal)d</b>)<br>"
-#~ msgstr ""
-#~ "Cards maduros: <b>%(gMatureYes%)0.1f%%</b> (<b>%(gMatureYes)d</b> de "
-#~ "<b>%(gMatureTotal)d</b>)<br>"
-
-#~ msgid "Mature cards: <b>%(old)d</b> (<b>%(oldP)0.2f%%</b>)<br>"
-#~ msgstr "Cards maduros: <b>%(old)d</b> (<b>%(oldP)0.2f%%</b>)<br>"
-
-#~ msgid "Model '%s' has wrong card template count"
-#~ msgstr "Modelo '%s' tem contagem de templates errada"
-
-#~ msgid "Model '%s' has wrong field count"
-#~ msgstr "Modelo '%s' tem contagem de campos errada"
-
-#~ msgid "Rebuilding queue..."
-#~ msgstr "Reconstruindo fila..."
-
-#~ msgid "Review newest cards first"
-#~ msgstr "Revisar cards mais novos primeiro"
-
-#~ msgid "Review oldest cards first"
-#~ msgstr "Revisar cards mais velhos primeiro"
-
-#~ msgid "Spaced cards will be shown soon."
-#~ msgstr "Cards espaçados serão exibidos em breve"
-
-#~ msgid "There will be <b>%d</b> new card waiting for review."
-#~ msgid_plural "There will be <b>%d</b> new cards waiting for review."
-#~ msgstr[0] "Haverá <b>%d</b> novo card aguardando revisão."
-#~ msgstr[1] "Haverá <b>%d</b> novos cards aguardando revisão."
-
-#~ msgid "Unseen cards: <b>%(new)d</b> (<b>%(newP)0.2f%%</b>)<br><br>"
-#~ msgstr "Cards não vistos: <b>%(new)d</b> (<b>%(newP)0.2f%%</b>)<br><br>"
-
-#~ msgid ""
-#~ "Young cards: <b>%(gYoungYes%)0.1f%%</b> (<b>%(gYoungYes)d</b> of "
-#~ "<b>%(gYoungTotal)d</b>)<br>"
-#~ msgstr ""
-#~ "Cards jovens: <b>%(gYoungYes%)0.1f%%</b> (<b>%(gYoungYes)d</b> de "
-#~ "<b>%(gYoungTotal)d</b>)<br>"
-
-#~ msgid "Young cards: <b>%(young)d</b> (<b>%(youngP)0.2f%%</b>)<br>"
-#~ msgstr "Cards jovens: <b>%(young)d</b> (<b>%(youngP)0.2f%%</b>)<br>"
-
-#~ msgid "Active cards:"
-#~ msgstr "Cards ativos"
-
-#~ msgid "Average Reviews"
-#~ msgstr "Méda de Revisões"
-
-#~ msgid "Inactive cards:"
-#~ msgstr "Cards inativos:"
-
-#~ msgid "Suspended cards:"
-#~ msgstr "Cards suspendidos:"
-
-#, python-format
-#~ msgid "There is %d suspended card."
-#~ msgid_plural "There are %d suspended cards."
-#~ msgstr[0] "Há %d card suspendido."
-#~ msgstr[1] "Há %d cards suspendidos."
-
-#, python-format
-#~ msgid "There is %d inactive card."
-#~ msgid_plural "There are %d inactive cards."
-#~ msgstr[0] "Há %d card inativo."
-#~ msgstr[1] "Há %d cards inativos."
-
-#, python-format
-#~ msgid "There is %d delayed new card."
-#~ msgid_plural "There are %d delayed new cards."
-#~ msgstr[0] "Há %d card novo atrasado."
-#~ msgstr[1] "Há %d cards novos atrasados."
-
-#, python-format
-#~ msgid "%s day<!--after>"
-#~ msgid_plural "%s days<!--after>"
-#~ msgstr[0] "%s dia<!--after>"
-#~ msgstr[1] "%s dias<!--after>"
-
-#, python-format
-#~ msgid "%s hour<!--after>"
-#~ msgid_plural "%s hours<!--after>"
-#~ msgstr[0] "%s hora<!--after>"
-#~ msgstr[1] "%s horas<!--after>"
-
-#, python-format
-#~ msgid "%s minute<!--after>"
-#~ msgid_plural "%s minutes<!--after>"
-#~ msgstr[0] "%s minuto<!--after>"
-#~ msgstr[1] "%s minutos<!--after>"
-
-#, python-format
-#~ msgid "%s month<!--after>"
-#~ msgid_plural "%s months<!--after>"
-#~ msgstr[0] "%s mês<!--after>"
-#~ msgstr[1] "%s meses<!--after>"
-
-#, python-format
-#~ msgid "%s second<!--after>"
-#~ msgid_plural "%s seconds<!--after>"
-#~ msgstr[0] "%s segundo<!--after>"
-#~ msgstr[1] "%s segundos<!--after>"
-
-#, python-format
-#~ msgid "%s year<!--after>"
-#~ msgid_plural "%s years<!--after>"
-#~ msgstr[0] "%s ano<!--after>"
-#~ msgstr[1] "%s anos<!--after>"
-
-#, python-format
-#~ msgid "Deleted %d card with no card template"
-#~ msgid_plural "Deleted %d cards with no card template"
-#~ msgstr[0] "Foi deletado %d card sem modelo(template)"
-#~ msgstr[1] "Foram deletados %d cards sem modelo(template)"
-
-#, python-format
-#~ msgid "Deleted %d card with missing fact"
-#~ msgid_plural "Deleted %d cards with missing fact"
-#~ msgstr[0] "Foi deletado %d card sem fato"
-#~ msgstr[1] "Foram deletados %d cards sem fato"
-
-#~ msgid "Card State"
-#~ msgstr "Status da Carta"
-
-#~ msgid "Delete stale references..."
-#~ msgstr "Deletar referências inválidas..."
-
-#~ msgid "Deleted: "
-#~ msgstr "Excluída: "
-
-#, python-format
-#~ msgid "Downloading %(a)d of %(b)d..."
-#~ msgstr "Baixando %(a)d de %(b)d..."
-
-#~ msgid "Scan fields..."
-#~ msgstr "Escanear campos..."
-
-#~ msgid "DingsBums?! Deck (*.xml)"
-#~ msgstr "Deque DingsBums?! (*.xml)"
-
-#, python-format
-#~ msgid "There is %d leech."
-#~ msgid_plural "There are %d leeches."
-#~ msgstr[0] "Tem %d sanguessuga."
-#~ msgstr[1] "Tens %d sanguessugas."
-
-#~ msgid "MediaMissing"
-#~ msgstr "MediaPendente"
-
-#, python-format
-#~ msgid ""
-#~ "A log file is available here:\n"
-#~ "%s"
-#~ msgstr ""
-#~ "Um arquivo de registro (log) encontra-se aqui:\n"
-#~ "%s"
