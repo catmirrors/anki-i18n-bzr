@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: anki\n"
 "Report-Msgid-Bugs-To: FULL NAME <EMAIL@ADDRESS>\n"
-"POT-Creation-Date: 2011-03-29 22:58+0900\n"
+"POT-Creation-Date: 2012-01-11 17:33+0900\n"
 "PO-Revision-Date: 2011-01-28 17:11+0000\n"
 "Last-Translator: Immanuel Asmus <Unknown>\n"
 "Language-Team: Lithuanian <lt@li.org>\n"
@@ -16,87 +16,42 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
 "(n%100<10 || n%100>=20) ? 1 : 2;\n"
-"X-Launchpad-Export-Date: 2011-04-08 04:49+0000\n"
-"X-Generator: Launchpad (build 12735)\n"
+"X-Launchpad-Export-Date: 2012-01-12 05:46+0000\n"
+"X-Generator: Launchpad (build 14640)\n"
 
-#: ../qt/ankiqt/ui/status.py:245
-msgid ""
-"\n"
-"<h1>Time</h1>\n"
-"Anki tracks how long you spend looking at a card.<br>\n"
-"This time is used to calculate the ETA, but not used<br>\n"
-"for scheduling.<br><br>\n"
-"You should aim to answer each question within<br>\n"
-"10 seconds. Click the timer to learn more."
-msgstr ""
-
-#: ../qt/ankiqt/ui/main.py:249
-msgid ""
-"\n"
-"An error occurred. It may have been caused by a harmless bug, <br>\n"
-"or your deck may have a problem.\n"
-"<p>To confirm it's not a problem with your deck, please <b>restart<br>\n"
-"Anki</b> and run <b>Tools > Advanced > Check Database</b>.\n"
-"\n"
-"<p>If that doesn't fix the problem, please copy the following<br>\n"
-"into a bug report:<br>\n"
-msgstr ""
-
-#: ../qt/ankiqt/ui/sound.py:19
+#: ../qt/aqt/sound.py:18
 msgid "  Stop"
 msgstr ""
 
-#: ../qt/ankiqt/ui/main.py:1315
-#, python-format
-msgid " (Alt+%d)"
-msgstr " (Alt+%d)"
-
-#: ../qt/ankiqt/ui/main.py:522
+#: ../qt/aqt/reviewer.py:481
 msgid " It has been suspended."
 msgstr ""
 
-#: ../qt/ankiqt/ui/main.py:2640
-msgid " Please ensure it is set correctly and then restart Anki."
-msgstr ""
-
-#: ../qt/ankiqt/ui/main.py:2702
-msgid " Please visit Settings>Preferences."
-msgstr ""
-
-#: ../qt/ankiqt/forms/deckproperties.py:466
-#: ../qt/ankiqt/forms/deckproperties.py:470
+#: ../qt/aqt/forms/cram.py:85 ../qt/aqt/forms/dconf.py:354
+#: ../qt/aqt/forms/dconf.py:358 ../qt/aqt/forms/dconf.py:362
+#: ../qt/aqt/forms/dconf.py:365 ../qt/aqt/forms/dconf.py:368
+#: ../qt/aqt/forms/dconf.py:380
 msgid "%"
 msgstr "%"
 
-#: ../qt/ankiqt/ui/cardlist.py:1137
+#: ../qt/aqt/browser.py:1116
 #, python-format
-msgid "%(a)d of %(b)d fact updated"
-msgid_plural "%(a)d of %(b)d facts updated"
-msgstr[0] "%(a)d iš %(b)d faktų atnaujintas"
-msgstr[1] "%(a)d iš %(b)d faktų atnaujinti"
-msgstr[2] "%(a)d iš %(b)d faktų atnaujinta"
+msgid "%(a)d of %(b)d note updated"
+msgid_plural "%(a)d of %(b)d notes updated"
+msgstr[0] ""
+msgstr[1] ""
 
-#: ../qt/ankiqt/ui/deckproperties.py:79
+#: ../qt/aqt/sync.py:54
 #, python-format
-msgid "%(name)s [%(facts)d fact]"
-msgid_plural "%(name)s [%(facts)d facts]"
-msgstr[0] "%(name)s [%(facts)d faktas]"
-msgstr[1] "%(name)s [%(facts)d faktai]"
-msgstr[2] "%(name)s [%(facts)d faktų]"
-
-#: ../qt/ankiqt/ui/status.py:226 ../qt/ankiqt/ui/status.py:228
-#: ../qt/ankiqt/ui/status.py:233 ../qt/ankiqt/ui/status.py:237
-#: ../qt/ankiqt/ui/status.py:239 ../qt/ankiqt/ui/status.py:241
-#, python-format
-msgid "%(partOf)d of %(totalSum)d"
-msgstr "%(partOf)d iš %(totalSum)d"
-
-#: ../qt/ankiqt/ui/main.py:2548
-#, python-format
-msgid "%(path)s (%(due)d of %(cards)d due) - %(title)s"
+msgid "%(a)dKB up, %(b)dKB down"
 msgstr ""
 
-#: ../qt/ankiqt/ui/getshared.py:116
+#: ../qt/aqt/models.py:63
+#, python-format
+msgid "%(name)s [%(notes)d notes]"
+msgstr ""
+
+#: ../qt/aqt/getshared.py:115
 #, python-format
 msgid "%6d day ago"
 msgid_plural "%6d days ago"
@@ -104,28 +59,12 @@ msgstr[0] "prieš %6d dieną"
 msgstr[1] "prieš %6d dienas"
 msgstr[2] "prieš %6d dienų"
 
-#: ../qt/ankiqt/ui/exporting.py:76
+#: ../qt/aqt/exporting.py:74
 #, python-format
 msgid "%d exported."
 msgstr "%d eksportuota."
 
-#: ../qt/ankiqt/ui/modelproperties.py:95
-#, python-format
-msgid "%d fact"
-msgid_plural "%d facts"
-msgstr[0] "%d faktas"
-msgstr[1] "%d faktai"
-msgstr[2] "%d faktų"
-
-#: ../qt/ankiqt/ui/main.py:3157
-#, python-format
-msgid "%d missing."
-msgid_plural "%d missing."
-msgstr[0] "Trūksta %d."
-msgstr[1] "Trūksta %d."
-msgstr[2] "Trūksta %d."
-
-#: ../qt/ankiqt/ui/cardlist.py:600
+#: ../qt/aqt/browser.py:458
 #, python-format
 msgid "%d selected"
 msgid_plural "%d selected"
@@ -133,467 +72,231 @@ msgstr[0] "Pasirinkta %d"
 msgstr[1] "Pasirinktos %d"
 msgstr[2] "Pasirinkta %d"
 
-#: ../qt/ankiqt/ui/main.py:3170
+#: ../qt/aqt/clayout.py:33
 #, python-format
-msgid "%d successfully downloaded."
-msgid_plural "%d successfully downloaded."
-msgstr[0] ""
-msgstr[1] ""
-
-#: ../qt/ankiqt/ui/main.py:3155
-#, python-format
-msgid "%d successfully retrieved."
+msgid "%s Layout"
 msgstr ""
 
-#: ../qt/ankiqt/ui/clayout.py:234
-#, python-format
-msgid "%s (current)"
-msgstr "%s (aktiv)"
-
-#: ../qt/ankiqt/ui/cardlist.py:237 ../qt/ankiqt/ui/main.py:1282
-#, python-format
-msgid "%s ago"
-msgstr "prieš %s"
-
-#: ../qt/ankiqt/forms/main.py:1535
+#: ../qt/aqt/forms/main.py:134
 msgid "&About..."
 msgstr "&Apie..."
 
-#: ../qt/ankiqt/forms/cardlist.py:322
-msgid "&Actions"
-msgstr "&Veiksmai"
-
-#: ../qt/ankiqt/forms/clayout.py:312 ../qt/ankiqt/forms/deckproperties.py:434
-#: ../qt/ankiqt/forms/modelproperties.py:108
-msgid "&Add"
-msgstr "&Pridėti"
-
-#: ../qt/ankiqt/forms/main.py:1522
-msgid "&Add Items..."
-msgstr "Pri&dėti korteles..."
-
-#: ../qt/ankiqt/forms/cardlist.py:328
-msgid "&Add Tags..."
+#: ../qt/aqt/forms/main.py:127
+msgid "&Add-ons"
 msgstr ""
 
-#: ../qt/ankiqt/forms/main.py:1587
-msgid "&Bury Fact"
-msgstr "Į&kasti faktą"
-
-#: ../qt/ankiqt/forms/main.py:1536
-msgid "&Card Statistics"
-msgstr "Kortelių &statistika"
-
-#: ../qt/ankiqt/forms/main.py:1466 ../qt/ankiqt/forms/main.py:1472
-msgid "&Change"
-msgstr "Pa&keisti"
-
-#: ../qt/ankiqt/forms/main.py:1590
-msgid "&Check Database..."
+#: ../qt/aqt/forms/main.py:135
+msgid "&Card Info"
 msgstr ""
 
-#: ../qt/ankiqt/forms/main.py:1514
-msgid "&Close"
+#: ../qt/aqt/forms/main.py:148
+msgid "&Check DB..."
 msgstr ""
 
-#: ../qt/ankiqt/forms/cardlist.py:353
+#: ../qt/aqt/forms/browser.py:265
 msgid "&Cram..."
 msgstr ""
 
-#: ../qt/ankiqt/forms/main.py:1571
-msgid "&Current Fact..."
+#: ../qt/aqt/forms/main.py:144
+msgid "&Disable All"
 msgstr ""
 
-#: ../qt/ankiqt/forms/main.py:1538
-msgid "&Deck Properties..."
-msgstr ""
-
-#: ../qt/ankiqt/forms/main.py:1529
-msgid "&Deck Statistics"
-msgstr ""
-
-#: ../qt/ankiqt/forms/clayout.py:317 ../qt/ankiqt/forms/deckproperties.py:436
-#: ../qt/ankiqt/forms/modelproperties.py:114
-msgid "&Delete"
-msgstr "&Pašalinti"
-
-#: ../qt/ankiqt/forms/main.py:1574
-msgid "&Delete Card"
-msgstr "&Pašalinti kortelę"
-
-#: ../qt/ankiqt/forms/cardlist.py:329
-msgid "&Delete Tags..."
-msgstr ""
-
-#: ../qt/ankiqt/forms/main.py:1568
-msgid "&Disable All Plugins"
-msgstr ""
-
-#: ../qt/ankiqt/forms/cardlist.py:348
-msgid "&Documentation"
-msgstr ""
-
-#: ../qt/ankiqt/forms/main.py:1578
-msgid "&Donate..."
-msgstr ""
-
-#: ../qt/ankiqt/forms/main.py:1502
-msgid "&Download"
-msgstr "&Atsiųsti"
-
-#: ../qt/ankiqt/forms/cardlist.py:321 ../qt/ankiqt/forms/clayout.py:303
-#: ../qt/ankiqt/forms/deckproperties.py:435 ../qt/ankiqt/forms/main.py:1500
+#: ../qt/aqt/forms/browser.py:242 ../qt/aqt/forms/main.py:124
 msgid "&Edit"
 msgstr ""
 
-#: ../qt/ankiqt/forms/main.py:1567
-msgid "&Enable All Plugins"
+#: ../qt/aqt/forms/main.py:143
+msgid "&Enable All"
 msgstr ""
 
-#: ../qt/ankiqt/forms/main.py:1501
+#: ../qt/aqt/forms/main.py:125
 msgid "&File"
 msgstr "&Failas"
 
-#: ../qt/ankiqt/forms/cardlist.py:336
+#: ../qt/aqt/forms/browser.py:249
 msgid "&Find"
 msgstr "&Ieškoti"
 
-#: ../qt/ankiqt/forms/main.py:1545
-msgid "&Fonts and Colours..."
-msgstr "Š&riftai ir spalvos..."
-
-#: ../qt/ankiqt/forms/main.py:1556
-msgid "&Forum..."
-msgstr ""
-
-#: ../qt/ankiqt/forms/cardlist.py:330
-msgid "&Generate Cards..."
-msgstr ""
-
-#: ../qt/ankiqt/forms/cardlist.py:323
+#: ../qt/aqt/forms/browser.py:243
 msgid "&Go"
 msgstr ""
 
-#: ../qt/ankiqt/forms/main.py:1542
-msgid "&Graphs..."
+#: ../qt/aqt/forms/browser.py:257
+msgid "&Guide"
 msgstr ""
 
-#: ../qt/ankiqt/forms/cardlist.py:324 ../qt/ankiqt/forms/main.py:1499
+#: ../qt/aqt/forms/main.py:149
+msgid "&Guide..."
+msgstr ""
+
+#: ../qt/aqt/forms/browser.py:244 ../qt/aqt/forms/main.py:123
 msgid "&Help"
 msgstr ""
 
-#: ../qt/ankiqt/forms/importing.py:101
+#: ../qt/aqt/forms/importing.py:106
 msgid "&Import"
 msgstr ""
 
-#: ../qt/ankiqt/forms/main.py:1540
-msgid "&Import..."
-msgstr ""
-
-#: ../qt/ankiqt/forms/cardlist.py:335
+#: ../qt/aqt/forms/browser.py:248
 msgid "&Invert Selection"
 msgstr ""
 
-#: ../qt/ankiqt/forms/cardlist.py:346
-msgid "&Last Card"
-msgstr ""
-
-#: ../qt/ankiqt/forms/main.py:1482
-msgid "&Learn More"
-msgstr ""
-
-#: ../qt/ankiqt/forms/main.py:1547
-msgid "&Mark Fact"
-msgstr ""
-
-#: ../qt/ankiqt/forms/main.py:1510
-msgid "&New"
-msgstr ""
-
-#: ../qt/ankiqt/forms/cardlist.py:340
+#: ../qt/aqt/forms/browser.py:253
 msgid "&Next Card"
 msgstr ""
 
-#: ../qt/ankiqt/forms/main.py:1566
-msgid "&Open Plugin Folder..."
+#: ../qt/aqt/forms/main.py:142
+msgid "&Open Add-ons Folder..."
 msgstr ""
 
-#: ../qt/ankiqt/forms/main.py:1512
-msgid "&Open..."
+#: ../qt/aqt/forms/main.py:131
+msgid "&Preferences..."
 msgstr ""
 
-#: ../qt/ankiqt/forms/main.py:1559
-msgid "&Optimize Database"
-msgstr ""
-
-#: ../qt/ankiqt/forms/main.py:1526
-msgid "&Preferences"
-msgstr ""
-
-#: ../qt/ankiqt/forms/cardlist.py:342
+#: ../qt/aqt/forms/browser.py:255
 msgid "&Previous Card"
 msgstr ""
 
-#: ../qt/ankiqt/forms/main.py:1579
-msgid "&Record Noise Profile..."
-msgstr ""
-
-#: ../qt/ankiqt/forms/cardlist.py:334 ../qt/ankiqt/forms/main.py:1573
-msgid "&Redo"
-msgstr ""
-
-#: ../qt/ankiqt/forms/modelproperties.py:109
-msgid "&Rename"
-msgstr ""
-
-#: ../qt/ankiqt/forms/main.py:1533
-msgid "&Report Bug..."
-msgstr ""
-
-#: ../qt/ankiqt/forms/cardlist.py:331
+#: ../qt/aqt/forms/browser.py:245
 msgid "&Reschedule..."
 msgstr ""
 
-#: ../qt/ankiqt/forms/main.py:1480
-msgid "&Review"
-msgstr ""
-
-#: ../qt/ankiqt/forms/main.py:1516
-msgid "&Save"
-msgstr ""
-
-#: ../qt/ankiqt/forms/finddupes.py:61
+#: ../qt/aqt/forms/finddupes.py:66
 msgid "&Search"
 msgstr ""
 
-#: ../qt/ankiqt/forms/main.py:1505
-msgid "&Settings"
+#: ../qt/aqt/forms/main.py:145
+msgid "&Support Anki..."
 msgstr ""
 
-#: ../qt/ankiqt/forms/cardlist.py:359
-msgid "&Sort"
+#: ../qt/aqt/forms/main.py:151
+msgid "&Switch Profile..."
 msgstr ""
 
-#: ../qt/ankiqt/forms/main.py:1577
-msgid "&Study Options..."
-msgstr ""
-
-#: ../qt/ankiqt/forms/main.py:1549
-msgid "&Suspend Card"
-msgstr ""
-
-#: ../qt/ankiqt/forms/cardlist.py:355
-msgid "&Suspend Cards"
-msgstr ""
-
-#: ../qt/ankiqt/forms/main.py:1503
+#: ../qt/aqt/forms/main.py:126
 msgid "&Tools"
 msgstr ""
 
-#: ../qt/ankiqt/forms/cardlist.py:333 ../qt/ankiqt/forms/main.py:1554
+#: ../qt/aqt/forms/browser.py:247 ../qt/aqt/forms/main.py:138
 msgid "&Undo"
 msgstr ""
 
-#: ../qt/ankiqt/forms/cardlist.py:356
-msgid "&Unsuspend Cards"
+#: ../qt/aqt/forms/main.py:140
+msgid "&Unused Media..."
 msgstr ""
 
-#: ../qt/ankiqt/forms/clayout.py:314 ../qt/ankiqt/forms/modelproperties.py:111
-msgid "&Up"
-msgstr ""
-
-#: ../qt/ankiqt/forms/importing.py:102
+#: ../qt/aqt/forms/importing.py:107
 msgid "&Update"
 msgstr ""
 
-#: ../qt/ankiqt/ui/cardlist.py:502
-#, python-format
-msgid "'%s'"
+#: ../qt/aqt/browser.py:223 ../qt/aqt/browser.py:227
+msgid "(new)"
 msgstr ""
 
-#: ../qt/ankiqt/ui/cardlist.py:235 ../qt/ankiqt/ui/cardlist.py:310
-msgid "(new card)"
+#: ../qt/aqt/browser.py:257
+msgid "(susp.)"
 msgstr ""
 
-#: ../qt/ankiqt/ui/facteditor.py:708
+#: ../qt/aqt/clayout.py:185
+msgid "(text is typed in here)"
+msgstr ""
+
+#: ../qt/aqt/clayout.py:187
+msgid "(typing comparison appears here)"
+msgstr ""
+
+#: ../qt/aqt/editor.py:645
 msgid "+"
 msgstr ""
 
-#: ../qt/ankiqt/ui/modelproperties.py:89
-msgid "; disabled"
+#: ../qt/aqt/browser.py:782
+msgid "0d"
 msgstr ""
 
-#: ../qt/ankiqt/forms/preferences.py:392
+#: ../qt/aqt/forms/stats.py:80
+msgid "1 month"
+msgstr ""
+
+#: ../qt/aqt/forms/stats.py:81
+msgid "1 year"
+msgstr ""
+
+#: ../qt/aqt/forms/preferences.py:273
 msgid "<a href=\"backups\">Open backup folder</a>"
 msgstr ""
 
-#: ../qt/ankiqt/forms/deckproperties.py:428
-msgid ""
-"<a "
-"href=\"http://ichi2.net/anki/wiki/DeckProperties#Synchronization\">Help</a>"
-msgstr ""
-
-#: ../qt/ankiqt/ui/about.py:17
-msgid "<a href='http://ichi2.net/anki/'>Visit website</a>"
-msgstr ""
-
-#: ../qt/ankiqt/ui/main.py:1384
+#: ../qt/aqt/about.py:17
 #, python-format
-msgid "<b>%d</b> new card"
-msgid_plural "<b>%d</b> new cards"
-msgstr[0] ""
-msgstr[1] ""
+msgid "<a href='%s'>Visit website</a>"
+msgstr ""
 
-#: ../qt/ankiqt/ui/main.py:2279
-#, python-format
+#: ../qt/aqt/browser.py:763
+msgid "<b>%Y-%m-%d</b> @ %H:%M"
+msgstr ""
+
+#: ../qt/aqt/forms/preferences.py:270
 msgid ""
-"<b>%s</b> has been changed on both\n"
-"the local and remote side. What do\n"
-"you want to do?"
+"<b>Backups</b><br>Anki will create a backup of your collection each time it "
+"is closed or synchronized."
 msgstr ""
 
-#: ../qt/ankiqt/ui/main.py:516
-#, python-format
-msgid ""
-"<b>%s</b>... is a <a href=\"http://ichi2.net/anki/wiki/Leeches\">leech</a>."
-msgstr ""
-
-#: ../qt/ankiqt/ui/main.py:1381
-#, python-format
-msgid "<b><font color=#0000ff>%d</font></b> review"
-msgid_plural "<b><font color=#0000ff>%d</font></b> reviews"
-msgstr[0] ""
-msgstr[1] ""
-
-#: ../qt/ankiqt/forms/preferences.py:383
-msgid "<b>Autosaving</b>"
-msgstr ""
-
-#: ../qt/ankiqt/forms/preferences.py:389
-msgid ""
-"<b>Backups</b><br>Decks are backed up when they are opened or synchronised, "
-"and only if they have been modified since the last backup."
-msgstr ""
-
-#: ../qt/ankiqt/ui/modelchooser.py:51
-msgid "<b>Cards</b>:"
-msgstr ""
-
-#: ../qt/ankiqt/ui/main.py:1266
-msgid "<b>Deck</b>"
-msgstr ""
-
-#: ../qt/ankiqt/forms/main.py:1464 ../qt/ankiqt/forms/main.py:1470
-msgid "<b>Display Order:</b>"
-msgstr ""
-
-#: ../qt/ankiqt/ui/main.py:1268
-msgid "<b>Due<br>Today</b>"
-msgstr ""
-
-#: ../qt/ankiqt/forms/exporting.py:55
+#: ../qt/aqt/forms/exporting.py:60
 msgid "<b>Export format</b>:"
 msgstr ""
 
-#: ../qt/ankiqt/forms/findreplace.py:61
+#: ../qt/aqt/forms/findreplace.py:71
 msgid "<b>Find</b>:"
 msgstr ""
 
-#: ../qt/ankiqt/forms/editfont.py:61
+#: ../qt/aqt/forms/browseropts.py:73
 msgid "<b>Font Size</b>:"
 msgstr ""
 
-#: ../qt/ankiqt/forms/editfont.py:60
+#: ../qt/aqt/forms/browseropts.py:72
 msgid "<b>Font</b>:"
 msgstr ""
 
-#: ../qt/ankiqt/forms/findreplace.py:64
+#: ../qt/aqt/forms/findreplace.py:73
 msgid "<b>In</b>:"
 msgstr ""
 
-#: ../qt/ankiqt/forms/preferences.py:358
-msgid "<b>Language</b>"
-msgstr ""
-
-#: ../qt/ankiqt/forms/exporting.py:56
+#: ../qt/aqt/forms/exporting.py:61
 msgid "<b>Limit to tags</b>:"
 msgstr ""
 
-#: ../qt/ankiqt/forms/editfont.py:62
+#: ../qt/aqt/forms/browseropts.py:74
 msgid "<b>Line Size</b>:"
 msgstr ""
 
-#: ../qt/ankiqt/forms/main.py:1469
-msgid "<b>Max Failed Cards:</b>"
-msgstr ""
-
-#: ../qt/ankiqt/forms/preferences.py:366
-msgid "<b>Media</b>"
-msgstr ""
-
-#: ../qt/ankiqt/ui/modelchooser.py:26
-msgid "<b>Model</b>:"
-msgstr ""
-
-#: ../qt/ankiqt/forms/deckproperties.py:433
-msgid "<b>Models</b>"
-msgstr ""
-
-#: ../qt/ankiqt/forms/main.py:1463
-msgid "<b>New Cards/Day:</b>"
-msgstr ""
-
-#: ../qt/ankiqt/forms/changemodel.py:77
+#: ../qt/aqt/forms/changemodel.py:114
 msgid "<b>New Model</b>:"
 msgstr ""
 
-#: ../qt/ankiqt/ui/main.py:1272
-msgid "<b>New<br>Today</b>"
-msgstr ""
-
-#: ../qt/ankiqt/forms/changemodel.py:76
+#: ../qt/aqt/forms/changemodel.py:113
 msgid "<b>Old Model</b>:"
 msgstr ""
 
-#: ../qt/ankiqt/forms/deckproperties.py:429
-msgid "<b>Priorities</b>"
+#: ../qt/aqt/forms/preferences.py:263
+msgid ""
+"<b>Proxy</b><br>If your system needs a proxy to access the internet, enter "
+"your details below. Leave \"Host\" blank to disable proxy support."
 msgstr ""
 
-#: ../qt/ankiqt/forms/preferences.py:376
-msgid "<b>Proxy</b>"
-msgstr ""
-
-#: ../qt/ankiqt/forms/findreplace.py:62
+#: ../qt/aqt/forms/findreplace.py:72
 msgid "<b>Replace With</b>:"
 msgstr ""
 
-#: ../qt/ankiqt/forms/preferences.py:359
-msgid "<b>Reviewing</b>"
+#: ../qt/aqt/forms/preferences.py:259
+msgid "<b>Synchronisation</b>"
 msgstr ""
 
-#: ../qt/ankiqt/forms/main.py:1465 ../qt/ankiqt/forms/main.py:1471
-msgid "<b>Selective Study:</b>"
-msgstr ""
-
-#: ../qt/ankiqt/forms/main.py:1476
-msgid "<b>Session limit (minutes):</b>"
-msgstr ""
-
-#: ../qt/ankiqt/forms/main.py:1478
-msgid "<b>Session limit (questions):</b>"
-msgstr ""
-
-#: ../qt/ankiqt/forms/preferences.py:370
+#: ../qt/aqt/preferences.py:121
 msgid ""
-"<b>Synchronisation</b><a href=\"http://anki.ichi2.net/\"><br>Create a free "
-"account</a>."
+"<b>Synchronization</b><br>\n"
+"Not currently enabled; click the sync button in the main window to enable."
 msgstr ""
 
-#: ../qt/ankiqt/forms/deckproperties.py:439
-msgid "<b>Synchronization</b>"
-msgstr ""
-
-#: ../qt/ankiqt/ui/getshared.py:138
+#: ../qt/aqt/getshared.py:137
 #, python-format
 msgid ""
 "<b>Title</b>: %(title)s<br>\n"
@@ -605,7 +308,7 @@ msgid ""
 "<br>%(description)s"
 msgstr ""
 
-#: ../qt/ankiqt/ui/getshared.py:35
+#: ../qt/aqt/getshared.py:34
 #, python-format
 msgid ""
 "<b>Unable to connect to the server.<br><br>\n"
@@ -614,1051 +317,661 @@ msgid ""
 "Error was:<pre>%s</pre>"
 msgstr ""
 
-#: ../qt/ankiqt/ui/main.py:1389
+#: ../qt/aqt/sync.py:129
 msgid ""
-"<br>\n"
-"<font size=+1>\n"
-"Welcome to Anki! Click <b>'Download'</b> to get started. You can return "
-"here\n"
-"later by using File>Close.\n"
-"</font>\n"
-"<br>\n"
+"<h1>Account Required</h1>\n"
+"A free account is required to keep your collection synchronized. Please <a "
+"href=\"http://ankiweb.net/account/login\">sign up</a> for an account, then "
+"enter your details below."
 msgstr ""
 
-#: ../qt/ankiqt/ui/graphs.py:208
-msgid "<h1>Added</h1>"
-msgstr ""
-
-#: ../qt/ankiqt/ui/update.py:57
+#: ../qt/aqt/update.py:55
 #, python-format
 msgid "<h1>Anki Updated</h1>Anki %s has been released.<br><br>"
 msgstr ""
 
-#: ../qt/ankiqt/ui/graphs.py:219
-msgid "<h1>Cumulative Due</h1>"
+#: ../qt/aqt/stats.py:52
+msgid "<h1>Current</h1>"
 msgstr ""
 
-#: ../qt/ankiqt/ui/main.py:1856
-msgid "<h1>Current card</h1>"
+#: ../qt/aqt/stats.py:56
+msgid "<h1>Last</h1>"
 msgstr ""
 
-#: ../qt/ankiqt/forms/main.py:1485
-msgid "<h1>Decks</h1>"
-msgstr ""
-
-#: ../qt/ankiqt/ui/sync.py:302
-msgid "<h1>Download Personal Deck</h1>"
-msgstr ""
-
-#: ../qt/ankiqt/ui/graphs.py:193
-msgid "<h1>Due</h1>"
-msgstr ""
-
-#: ../qt/ankiqt/ui/graphs.py:229
-msgid "<h1>Eases</h1>"
-msgstr ""
-
-#: ../qt/ankiqt/ui/status.py:106
-msgid ""
-"<h1>Estimated time</h1>This is how long it will take to complete the current "
-"mode at your current pace."
-msgstr ""
-
-#: ../qt/ankiqt/ui/graphs.py:214
-msgid "<h1>First Answered</h1>"
-msgstr ""
-
-#: ../qt/ankiqt/ui/graphs.py:224
-msgid "<h1>Intervals</h1>"
-msgstr ""
-
-#: ../qt/ankiqt/ui/main.py:1859
-msgid "<h1>Last card</h1>"
-msgstr ""
-
-#: ../qt/ankiqt/ui/main.py:2135
-msgid "<h1>Learning More</h1>Click the stopwatch at the top to finish."
-msgstr ""
-
-#: ../qt/ankiqt/ui/main.py:966
-msgid ""
-"<h1>Online Account</h1>To use your free <a "
-"href=\"http://anki.ichi2.net/\">online account</a>,<br>please enter your "
-"details below.<br><br>You can change your details later with<br>Settings-"
-">Preferences->Sync<br>"
-msgstr ""
-
-#: ../qt/ankiqt/ui/graphs.py:198
-msgid "<h1>Reps</h1>"
-msgstr ""
-
-#: ../qt/ankiqt/ui/graphs.py:203
-msgid "<h1>Review Time</h1>"
-msgstr ""
-
-#: ../qt/ankiqt/ui/main.py:2141
-msgid "<h1>Reviewing Early</h1>Click the stopwatch at the top to finish."
-msgstr ""
-
-#: ../qt/ankiqt/forms/changemap.py:40
+#: ../qt/aqt/forms/changemap.py:45
 msgid "<h1>Select Target Field</h1>"
 msgstr ""
 
-#: ../qt/ankiqt/forms/main.py:1461
-msgid "<h1>Study Options</h1>"
-msgstr ""
-
-#: ../qt/ankiqt/ui/main.py:1097
-msgid ""
-"<h1>Unsaved Deck</h1>\n"
-"Careful. You're editing an unsaved deck.<br>\n"
-"Choose File -> Save to start autosaving<br>\n"
-"your deck."
-msgstr ""
-
-#: ../qt/ankiqt/ui/unsaved.py:13
-msgid ""
-"<h1>Unsaved changes</h1>There are unsaved\n"
-"        changes. Would you like to save them, discard your\n"
-"        changes, or cancel?"
-msgstr ""
-
-#: ../qt/ankiqt/ui/importing.py:286
+#: ../qt/aqt/importing.py:285
 msgid "<ignored>"
 msgstr ""
 
-#: ../qt/ankiqt/ui/help.py:66
-msgid "<p><a href=hide:>Hide this</a>"
-msgstr ""
-
-#: ../qt/ankiqt/ui/about.py:35
+#: ../qt/aqt/about.py:40
 msgid ""
 "A big thanks to all the people who have provided suggestions, bug reports "
 "and donations."
 msgstr ""
 
-#: ../qt/ankiqt/ui/main.py:3029
-msgid ""
-"A file called right-click-me.txt has been placed in DropBox's public folder. "
-"After clicking OK, this folder will appear. Please right click on the file "
-"(command+click on a Mac), choose DropBox>Copy Public Link, and paste the "
-"link into Anki."
-msgstr ""
-
-#: ../qt/ankiqt/forms/about.py:42
+#: ../qt/aqt/forms/about.py:47
 msgid "About Anki"
 msgstr ""
 
-#: ../qt/ankiqt/forms/main.py:1504
-msgid "Ad&vanced"
-msgstr ""
-
-#: ../qt/ankiqt/ui/addcards.py:69 ../qt/ankiqt/ui/addcards.py:172
+#: ../qt/aqt/addcards.py:25 ../qt/aqt/addcards.py:56 ../qt/aqt/deckconf.py:67
+#: ../qt/aqt/models.py:33 ../qt/aqt/toolbar.py:40
+#: ../qt/aqt/forms/addcards.py:63 ../qt/aqt/forms/fields.py:103
+#: ../qt/aqt/forms/profiles.py:68
 msgid "Add"
 msgstr ""
 
-#: ../qt/ankiqt/forms/cardlist.py:361
-msgid "Add &Items"
+#: ../qt/aqt/addcards.py:58
+msgid "Add (shortcut: ctrl+enter)"
 msgstr ""
 
-#: ../qt/ankiqt/ui/addcards.py:74
-msgid "Add (shortcut: command+return)"
+#: ../qt/aqt/editor.py:703
+msgid "Add Media"
 msgstr ""
 
-#: ../qt/ankiqt/ui/addcards.py:76
-msgid "Add (shortcut: ctrl+return)"
+#: ../qt/aqt/forms/addmodel.py:49
+msgid "Add Note Type"
 msgstr ""
 
-#: ../qt/ankiqt/forms/addcards.py:88
-msgid "Add Items"
-msgstr ""
-
-#: ../qt/ankiqt/ui/addcards.py:36
-#, python-format
-msgid "Add Items - %s"
-msgstr ""
-
-#: ../qt/ankiqt/ui/view.py:329
-msgid "Add Material"
-msgstr ""
-
-#: ../qt/ankiqt/forms/addmodel.py:44
-msgid "Add Model"
-msgstr ""
-
-#: ../qt/ankiqt/ui/cardlist.py:841
+#: ../qt/aqt/browser.py:920 ../qt/aqt/browser.py:1427
 msgid "Add Tags"
 msgstr ""
 
-#: ../qt/ankiqt/ui/facteditor.py:240
-msgid "Add a picture (F3)"
-msgstr ""
-
-#: ../qt/ankiqt/ui/facteditor.py:914
-msgid "Add an image"
-msgstr ""
-
-#: ../qt/ankiqt/ui/facteditor.py:953
-msgid "Add audio"
-msgstr ""
-
-#: ../qt/ankiqt/ui/facteditor.py:252
-msgid "Add audio/video (F4)"
-msgstr ""
-
-#: ../qt/ankiqt/forms/preferences.py:399
-msgid "Add hidden char to text (fixes Thai on OSX)"
-msgstr ""
-
-#: ../qt/ankiqt/ui/modelchooser.py:179
+#: ../qt/aqt/models.py:137
 #, python-format
 msgid "Add: %s"
 msgstr ""
 
-#: ../qt/ankiqt/ui/graphs.py:153
-msgid "Added"
-msgstr ""
-
-#: ../qt/ankiqt/ui/addcards.py:130
-#, python-format
-msgid "Added %(num)d card(s) for <a href=\"%(id)d\">%(str)s</a>."
-msgstr ""
-
-#: ../qt/ankiqt/forms/deckproperties.py:471
-#: ../qt/ankiqt/forms/preferences.py:408
-msgid "Advanced"
-msgstr ""
-
-#: ../qt/ankiqt/forms/main.py:1492
+#: ../qt/aqt/reviewer.py:440 ../qt/aqt/reviewer.py:442
 msgid "Again"
 msgstr ""
 
-#: ../qt/ankiqt/forms/clayout.py:307
-msgid "Alignment"
-msgstr ""
-
-#: ../qt/ankiqt/ui/cardlist.py:1105
+#: ../qt/aqt/browser.py:1086
 msgid "All Fields"
 msgstr ""
 
-#: ../qt/ankiqt/ui/status.py:231
-msgid "All Reviews"
-msgstr ""
-
-#: ../qt/ankiqt/ui/clayout.py:84
-msgid "All templates:"
-msgstr ""
-
-#: ../qt/ankiqt/forms/clayout.py:310
-msgid "Allow the answer to be blank"
-msgstr ""
-
-#: ../qt/ankiqt/ui/main.py:1316
-#, python-format
-msgid "Alt+%d"
-msgstr ""
-
-#: ../qt/ankiqt/ui/main.py:3188
-msgid "Alt+m"
-msgstr ""
-
-#: ../qt/ankiqt/forms/preferences.py:396
-msgid "Alternative theme"
-msgstr ""
-
-#: ../qt/ankiqt/forms/preferences.py:400
-msgid "Always open last deck on startup"
-msgstr ""
-
-#: ../qt/ankiqt/ui/facteditor.py:1019
+#: ../qt/aqt/editor.py:803
 #, python-format
 msgid "An error occured while opening %s"
 msgstr ""
 
-#: ../qt/ankiqt/ui/main.py:259
+#: ../qt/aqt/errors.py:55
 msgid ""
 "An error occurred in a plugin. Please contact the plugin author.<br>\n"
 "Please do not file a bug report with Anki.<br>"
 msgstr ""
 
-#: ../qt/ankiqt/ui/main.py:758
+#: ../qt/aqt/errors.py:48
 msgid ""
-"An error occurred while trying to build the queue.\n"
-"Would you like to try check the deck for errors?\n"
-"This may take some time."
+"An error occurred. It may have been caused by a harmless bug, <br>\n"
+"or your deck may have a problem.\n"
+"<p>To confirm it's not a problem with your deck, please run\n"
+"<b>Tools > Advanced > Check Database</b>.\n"
+"<p>If that doesn't fix the problem, please copy the following<br>\n"
+"into a bug report:"
 msgstr ""
 
-#: ../qt/ankiqt/ui/main.py:3101 ../qt/ankiqt/forms/main.py:1458
-#: ../qt/ankiqt/forms/syncdeck.py:43
+#: ../qt/aqt/forms/main.py:122 ../qt/aqt/forms/setgroup.py:55
+#: ../qt/aqt/forms/setlang.py:41
 msgid "Anki"
 msgstr ""
 
-#: ../qt/ankiqt/ui/about.py:14
+#: ../qt/aqt/upgrade.py:91
+msgid ""
+"Anki 2 stores your decks in a new format. This wizard will automatically\n"
+"convert your decks to that format. Your decks will be backed up before\n"
+"the upgrade, so if you need to revert to the previous version of Anki, your\n"
+"decks will still be usable."
+msgstr ""
+
+#: ../qt/aqt/about.py:14
 msgid ""
 "Anki is a friendly, intelligent spaced learning system. It's free and open "
 "source."
 msgstr ""
 
-#: ../qt/ankiqt/ui/main.py:1450
-#, python-format
-msgid ""
-"Anki was unable to save your configuration file:\n"
-"%s"
+#: ../qt/aqt/sync.py:62
+msgid "AnkiWeb ID or password was incorrect; please try again."
 msgstr ""
 
-#: ../qt/ankiqt/ui/sync.py:77
-msgid ""
-"AnkiWeb is under heavy load at the moment. Please try again in a little "
-"while."
+#: ../qt/aqt/sync.py:139
+msgid "AnkiWeb ID:"
 msgstr ""
 
-#: ../qt/ankiqt/ui/cardlist.py:61 ../qt/ankiqt/ui/cardlist.py:490
-#: ../qt/ankiqt/forms/clayout.py:306
+#: ../qt/aqt/sync.py:112
+msgid ""
+"AnkiWeb encountered an error. Please try again in a few minutes, and if the "
+"problem persists, please file a bug report."
+msgstr ""
+
+#: ../qt/aqt/sync.py:121
+msgid "AnkiWeb is too busy at the moment. Please try again in a few minutes."
+msgstr ""
+
+#: ../qt/aqt/browser.py:395
 msgid "Answer"
 msgstr ""
 
-#: ../qt/ankiqt/ui/cardlist.py:1469
+#: ../qt/aqt/browser.py:1380
 msgid ""
-"Any cards with templates mapped to nothing will be deleted.\n"
-"If a fact has no remaining cards, it will be lost.\n"
-"Are you sure you want to continue?"
+"Any cards with templates mapped to nothing will be deleted. If a note has no "
+"remaining cards, it will be lost. Are you sure you want to continue?"
 msgstr ""
 
-#: ../qt/ankiqt/ui/clayout.py:303
-msgid "Applying changes..."
+#: ../qt/aqt/deckbrowser.py:132
+#, python-format
+msgid "Are you sure you wish to delete all of the cards in %s?"
 msgstr ""
 
-#: ../qt/ankiqt/ui/sync.py:260
-msgid "Applying reply..."
+#: ../qt/aqt/forms/dconf.py:366
+msgid "Assumed forgetting index"
 msgstr ""
 
-#: ../qt/ankiqt/forms/importing.py:99
+#: ../qt/aqt/deckconf.py:192
+msgid "At least one step is required."
+msgstr ""
+
+#: ../qt/aqt/editor.py:311
+msgid "Attach pictures/audio/video (F3)"
+msgstr ""
+
+#: ../qt/aqt/forms/importing.py:104
 msgid "Auto-detect file format"
 msgstr ""
 
-#: ../qt/ankiqt/ui/importing.py:182
+#: ../qt/aqt/importing.py:181
 #, python-format
 msgid "Auto-detected &delimiter: %s"
 msgstr ""
 
-#: ../qt/ankiqt/forms/preferences.py:365
+#: ../qt/aqt/forms/dconf.py:385
 msgid "Automatically play audio"
 msgstr ""
 
-#: ../qt/ankiqt/ui/status.py:229 ../qt/ankiqt/ui/status.py:234
-msgid "Average time per answer: "
+#: ../qt/aqt/forms/preferences.py:261
+msgid "Automatically sync on profile open/close"
 msgstr ""
 
-#: ../qt/ankiqt/ui/view.py:331
-msgid "Back to Deck Browser"
+#: ../qt/aqt/forms/preview.py:57
+msgid "Back Preview"
 msgstr ""
 
-#: ../qt/ankiqt/forms/clayout.py:308
-msgid "Background"
+#: ../qt/aqt/forms/template.py:111
+msgid "Back Template"
 msgstr ""
 
-#: ../qt/ankiqt/forms/deckproperties.py:441
-#: ../qt/ankiqt/forms/preferences.py:369
+#: ../qt/aqt/forms/preferences.py:276
+msgid "Backups"
+msgstr ""
+
+#: ../qt/aqt/forms/preferences.py:258
 msgid "Basic"
 msgstr ""
 
-#: ../qt/ankiqt/ui/facteditor.py:164
+#: ../qt/aqt/editor.py:292
 msgid "Bold text (Ctrl+b)"
 msgstr ""
 
-#: ../qt/ankiqt/forms/activetags.py:86
-msgid "Both"
+#: ../qt/aqt/forms/cram.py:83
+msgid "Boost regular interval"
 msgstr ""
 
-#: ../qt/ankiqt/ui/main.py:120
+#: ../qt/aqt/toolbar.py:41
+msgid "Browse"
+msgstr ""
+
+#: ../qt/aqt/forms/browser.py:240
+msgid "Browser"
+msgstr ""
+
+#: ../qt/aqt/browser.py:454
 #, python-format
-msgid ""
-"Broken plugin:\n"
-"\n"
-"%s"
-msgstr ""
-
-#: ../qt/ankiqt/forms/main.py:1524
-msgid "Brows&e Items..."
-msgstr ""
-
-#: ../qt/ankiqt/forms/cardlist.py:316
-msgid "Browse Items"
-msgstr ""
-
-#: ../qt/ankiqt/ui/cardlist.py:594
-#, python-format
-msgid "Browser (%(cur)d of %(tot)d card shown; %(sel)s)"
-msgid_plural "Browser (%(cur)d of %(tot)d cards shown; %(sel)s)"
+msgid "Browser (%(cur)d card shown; %(sel)s)"
+msgid_plural "Browser (%(cur)d cards shown; %(sel)s)"
 msgstr[0] ""
 msgstr[1] ""
 
-#: ../qt/ankiqt/forms/editfont.py:59
-msgid "Browser Font"
+#: ../qt/aqt/forms/browseropts.py:71
+msgid "Browser Options"
 msgstr ""
 
-#: ../qt/ankiqt/ui/cardlist.py:562
-msgid "Building Index..."
+#: ../qt/aqt/forms/browser.py:266
+msgid "Browser Options..."
 msgstr ""
 
-#: ../qt/ankiqt/ui/main.py:1923
+#: ../qt/aqt/main.py:605
 msgid "Bury"
 msgstr ""
 
-#: ../qt/ankiqt/forms/deckproperties.py:451
-msgid "Button 1 delay"
+#: ../qt/aqt/reviewer.py:492
+msgid "Bury Note"
 msgstr ""
 
-#: ../qt/ankiqt/forms/deckproperties.py:455
-msgid "Button 1 multiplier"
-msgstr ""
-
-#: ../qt/ankiqt/ui/importing.py:147
+#: ../qt/aqt/importing.py:146
 msgid ""
 "By default, Anki will detect the character between fields, such as\n"
 "a tab, comma, and so on. If Anki is detecting the character incorrectly,\n"
 "you can enter it here. Use \\t to represent tab."
 msgstr ""
 
-#: ../qt/ankiqt/forms/main.py:1563
-msgid "C&ram..."
-msgstr ""
-
-#: ../qt/ankiqt/ui/cardlist.py:995
-msgid "Can only change one model at a time."
-msgstr ""
-
-#: ../qt/ankiqt/ui/cardlist.py:954 ../qt/ankiqt/ui/cardlist.py:1097
-msgid "Can only operate on one model at a time."
-msgstr ""
-
-#: ../qt/ankiqt/ui/main.py:2285 ../qt/ankiqt/ui/main.py:2302
-#: ../qt/ankiqt/ui/main.py:3117
+#: ../qt/aqt/sync.py:173
 msgid "Cancel"
 msgstr ""
 
-#: ../qt/ankiqt/forms/modelproperties.py:115
-msgid "Card &Layout"
+#: ../qt/aqt/browser.py:396
+msgid "Card"
 msgstr ""
 
-#: ../qt/ankiqt/ui/facteditor.py:124 ../qt/ankiqt/forms/clayout.py:302
+#: ../qt/aqt/browser.py:397
+msgid "Card Deck"
+msgstr ""
+
+#: ../qt/aqt/stats.py:30
+msgid "Card Info"
+msgstr ""
+
+#: ../qt/aqt/clayout.py:26
 msgid "Card Layout"
 msgstr ""
 
-#: ../qt/ankiqt/forms/main.py:1594
-msgid "Card Layout..."
-msgstr ""
-
-#: ../qt/ankiqt/forms/cardlist.py:365
+#: ../qt/aqt/forms/browser.py:269
 msgid "Card List"
 msgstr ""
 
-#: ../qt/ankiqt/forms/clayout.py:311 ../qt/ankiqt/forms/modelproperties.py:107
-msgid "Card Templates"
+#: ../qt/aqt/reviewer.py:477
+#, python-format
+msgid "Card was a <a href=\"%s\">leech</a>."
 msgstr ""
 
-#: ../qt/ankiqt/ui/main.py:1934
-msgid "Card placed back in queue."
+#: ../qt/aqt/editor.py:289
+msgid "Cards..."
 msgstr ""
 
-#: ../qt/ankiqt/ui/tray.py:93
-msgid "Cards are waiting"
-msgstr ""
-
-#: ../qt/ankiqt/ui/main.py:1700
-msgid "Cards/day:"
-msgstr ""
-
-#: ../qt/ankiqt/ui/main.py:1699
-msgid "Cards/session:"
-msgstr ""
-
-#: ../qt/ankiqt/ui/importing.py:288
+#: ../qt/aqt/importing.py:287
 msgid "Change"
 msgstr ""
 
-#: ../qt/ankiqt/ui/cardlist.py:1388
+#: ../qt/aqt/browser.py:1303
 #, python-format
 msgid "Change %s to:"
 msgstr ""
 
-#: ../qt/ankiqt/forms/cardlist.py:350
-msgid "Change &Model..."
+#: ../qt/aqt/browser.py:1426
+msgid "Change Deck"
 msgstr ""
 
-#: ../qt/ankiqt/ui/cardlist.py:1002 ../qt/ankiqt/forms/changemodel.py:75
+#: ../qt/aqt/forms/browser.py:259
+msgid "Change Fact Type..."
+msgstr ""
+
+#: ../qt/aqt/browser.py:1385 ../qt/aqt/forms/changemodel.py:112
 msgid "Change Model"
 msgstr ""
 
-#: ../qt/ankiqt/forms/activetags.py:83
-msgid "Change settings for:"
-msgstr ""
-
-#: ../qt/ankiqt/forms/main.py:1561
-msgid "Check &Media Database..."
-msgstr ""
-
-#: ../qt/ankiqt/ui/main.py:1343
-msgid "Check due counts again (F5)"
-msgstr ""
-
-#: ../qt/ankiqt/forms/main.py:1562
+#: ../qt/aqt/forms/main.py:141
 msgid "Check the files in the media directory"
 msgstr ""
 
-#: ../qt/ankiqt/ui/main.py:1182
-#, python-format
-msgid "Checking deck %(x)d of %(y)d..."
+#: ../qt/aqt/sync.py:79
+msgid "Checking..."
 msgstr ""
 
-#: ../qt/ankiqt/ui/clayout.py:271
-msgid "Choose Color"
+#: ../qt/aqt/browser.py:725
+msgid "Choose field to sort this model by:"
 msgstr ""
 
-#: ../qt/ankiqt/ui/exporting.py:66
+#: ../qt/aqt/exporting.py:64
 msgid "Choose file to export to"
 msgstr ""
 
-#: ../qt/ankiqt/forms/main.py:1570
-msgid "Choose the categories to show during review"
+#: ../qt/aqt/models.py:142
+#, python-format
+msgid "Clone: %s"
 msgstr ""
 
-#: ../qt/ankiqt/ui/status.py:223
-msgid "Click the bars to learn more."
-msgstr ""
-
-#: ../qt/ankiqt/ui/tray.py:96
-msgid "Click to hide Anki"
-msgstr ""
-
-#: ../qt/ankiqt/ui/tray.py:98
-msgid "Click to show Anki"
-msgstr ""
-
-#: ../qt/ankiqt/ui/addcards.py:80
+#: ../qt/aqt/addcards.py:61 ../qt/aqt/clayout.py:131
 msgid "Close"
 msgstr ""
 
-#: ../qt/ankiqt/ui/addcards.py:216
+#: ../qt/aqt/addcards.py:180
 msgid "Close and lose current input?"
 msgstr ""
 
-#: ../qt/ankiqt/ui/facteditor.py:224
-msgid "Cloze (F9)"
+#: ../qt/aqt/main.py:340
+msgid "Close the browser to resume."
 msgstr ""
 
-#: ../qt/ankiqt/forms/clayout.py:321
-msgid "Color"
+#: ../qt/aqt/editor.py:307
+msgid "Cloze (Ctrl+Shift+c)"
 msgstr ""
 
-#: ../qt/ankiqt/forms/preferences.py:403
-msgid "Colour next times"
+#: ../qt/aqt/editor.py:567
+msgid "Cloze deletion requires a Cloze note type."
 msgstr ""
 
-#: ../qt/ankiqt/ui/clayout.py:219
-#, python-format
-msgid "Compare with field '%s'"
-msgstr ""
-
-#: ../qt/ankiqt/forms/main.py:1527
+#: ../qt/aqt/forms/main.py:132
 msgid "Configure interface language and options"
 msgstr ""
 
-#: ../qt/ankiqt/ui/sync.py:101
+#: ../qt/aqt/preferences.py:174
+msgid "Confirm password:"
+msgstr ""
+
+#: ../qt/aqt/sync.py:41
 msgid "Connecting..."
 msgstr ""
 
-#: ../qt/ankiqt/forms/main.py:1460
-msgid "Continue Reviewing"
+#: ../qt/aqt/sync.py:104
+msgid ""
+"Couldn't connect to AnkiWeb. Please check your network connection and try "
+"again."
 msgstr ""
 
-#: ../qt/ankiqt/ui/modelchooser.py:185
-#, python-format
-msgid "Copy: %s"
+#: ../qt/aqt/editor.py:733
+msgid "Couldn't record audio. Have you installed lame and sox?"
 msgstr ""
 
-#: ../qt/ankiqt/ui/status.py:238
-msgid "Correct first time: "
+#: ../qt/aqt/browser.py:765 ../qt/aqt/overview.py:147
+msgid "Cram"
 msgstr ""
 
-#: ../qt/ankiqt/ui/status.py:227 ../qt/ankiqt/ui/status.py:232
-msgid "Correct mature: "
-msgstr ""
-
-#: ../qt/ankiqt/ui/status.py:225
-msgid "Correct today: "
-msgstr ""
-
-#: ../qt/ankiqt/ui/status.py:236
-msgid "Correct young: "
-msgstr ""
-
-#: ../qt/ankiqt/ui/main.py:3173
-msgid "Couldn't find:"
-msgstr ""
-
-#: ../qt/ankiqt/ui/main.py:241
-msgid "Couldn't play sound. Please install mplayer."
-msgstr ""
-
-#: ../qt/ankiqt/forms/main.py:1487
-msgid "Create"
-msgstr ""
-
-#: ../qt/ankiqt/ui/cardlist.py:263 ../qt/ankiqt/ui/cardlist.py:491
+#: ../qt/aqt/browser.py:400
 msgid "Created"
 msgstr ""
 
-#: ../qt/ankiqt/forms/cardlist.py:362 ../qt/ankiqt/forms/main.py:1523
-msgid "Ctrl+D"
+#: ../qt/aqt/forms/browser.py:264
+msgid "Ctrl+Alt+F"
 msgstr ""
 
-#: ../qt/ankiqt/forms/cardlist.py:327 ../qt/ankiqt/forms/main.py:1576
-msgid "Ctrl+Del"
-msgstr ""
-
-#: ../qt/ankiqt/forms/main.py:1572
-msgid "Ctrl+E"
-msgstr ""
-
-#: ../qt/ankiqt/forms/cardlist.py:347
-msgid "Ctrl+End"
-msgstr ""
-
-#: ../qt/ankiqt/ui/addcards.py:77
-msgid "Ctrl+Enter"
-msgstr ""
-
-#: ../qt/ankiqt/forms/cardlist.py:337 ../qt/ankiqt/forms/main.py:1525
+#: ../qt/aqt/forms/browser.py:250
 msgid "Ctrl+F"
 msgstr ""
 
-#: ../qt/ankiqt/ui/facteditor.py:326
-msgid "Ctrl+F9"
-msgstr ""
-
-#: ../qt/ankiqt/forms/cardlist.py:345
-msgid "Ctrl+Home"
-msgstr ""
-
-#: ../qt/ankiqt/forms/main.py:1548
-msgid "Ctrl+M"
-msgstr ""
-
-#: ../qt/ankiqt/forms/cardlist.py:341 ../qt/ankiqt/forms/main.py:1511
+#: ../qt/aqt/forms/browser.py:254
 msgid "Ctrl+N"
 msgstr ""
 
-#: ../qt/ankiqt/forms/main.py:1513
-msgid "Ctrl+O"
-msgstr ""
-
-#: ../qt/ankiqt/forms/cardlist.py:343 ../qt/ankiqt/forms/main.py:1528
+#: ../qt/aqt/forms/browser.py:256 ../qt/aqt/forms/main.py:133
 msgid "Ctrl+P"
 msgstr ""
 
-#: ../qt/ankiqt/forms/main.py:1509
+#: ../qt/aqt/forms/main.py:130
 msgid "Ctrl+Q"
 msgstr ""
 
-#: ../qt/ankiqt/forms/main.py:1592
-msgid "Ctrl+R"
+#: ../qt/aqt/forms/browser.py:262
+msgid "Ctrl+Shift+A"
 msgstr ""
 
-#: ../qt/ankiqt/ui/addcards.py:72
-msgid "Ctrl+Return"
-msgstr ""
-
-#: ../qt/ankiqt/forms/main.py:1518
-msgid "Ctrl+S"
-msgstr ""
-
-#: ../qt/ankiqt/forms/main.py:1589
-msgid "Ctrl+Shift+B"
-msgstr ""
-
-#: ../qt/ankiqt/forms/cardlist.py:339
+#: ../qt/aqt/forms/browser.py:252
 msgid "Ctrl+Shift+F"
 msgstr ""
 
-#: ../qt/ankiqt/forms/cardlist.py:366
+#: ../qt/aqt/forms/browser.py:270
 msgid "Ctrl+Shift+L"
 msgstr ""
 
-#: ../qt/ankiqt/forms/cardlist.py:360 ../qt/ankiqt/forms/main.py:1551
-msgid "Ctrl+Shift+S"
+#: ../qt/aqt/forms/browser.py:260
+msgid "Ctrl+Shift+M"
 msgstr ""
 
-#: ../qt/ankiqt/forms/main.py:1521
-msgid "Ctrl+Shift+Y"
+#: ../qt/aqt/forms/browser.py:268
+msgid "Ctrl+Shift+T"
 msgstr ""
 
-#: ../qt/ankiqt/forms/cardlist.py:358
-msgid "Ctrl+T"
-msgstr ""
-
-#: ../qt/ankiqt/forms/main.py:1515
-msgid "Ctrl+W"
-msgstr ""
-
-#: ../qt/ankiqt/forms/main.py:1555
+#: ../qt/aqt/forms/main.py:139
 msgid "Ctrl+Z"
 msgstr ""
 
-#: ../qt/ankiqt/ui/facteditor.py:165
-msgid "Ctrl+b"
+#: ../qt/aqt/browser.py:646
+msgid "Current Deck"
 msgstr ""
 
-#: ../qt/ankiqt/ui/facteditor.py:178
-msgid "Ctrl+i"
+#: ../qt/aqt/editor.py:288
+msgid "Customize Card Layout (Ctrl+l)"
 msgstr ""
 
-#: ../qt/ankiqt/ui/facteditor.py:298
-msgid "Ctrl+l, e"
+#: ../qt/aqt/editor.py:285
+msgid "Customize Fields"
 msgstr ""
 
-#: ../qt/ankiqt/ui/facteditor.py:285
-msgid "Ctrl+l, l"
-msgstr ""
-
-#: ../qt/ankiqt/ui/facteditor.py:311
-msgid "Ctrl+l, m"
-msgstr ""
-
-#: ../qt/ankiqt/ui/facteditor.py:191
-msgid "Ctrl+u"
-msgstr ""
-
-#: ../qt/ankiqt/ui/graphs.py:151
-msgid "Cumulative"
-msgstr ""
-
-#: ../qt/ankiqt/forms/cardlist.py:320
-msgid "Current Card"
-msgstr ""
-
-#: ../qt/ankiqt/ui/modelchooser.py:43
+#: ../qt/aqt/modelchooser.py:47
 msgid "Customize Models"
 msgstr ""
 
-#: ../qt/ankiqt/forms/main.py:1546
-msgid "Customize fonts, colours and alignment"
+#: ../qt/aqt/browser.py:757
+msgid "Date"
 msgstr ""
 
-#: ../qt/ankiqt/forms/main.py:1539
-msgid "Customize syncing, scheduling, priorities and models"
+#: ../qt/aqt/forms/preferences.py:262
+msgid "Deauthorize"
 msgstr ""
 
-#: ../qt/ankiqt/ui/main.py:3097
-#, python-format
-msgid ""
-"Database optimized.\n"
-"Shrunk by %dKB"
+#: ../qt/aqt/editor.py:501
+msgid "Deck"
 msgstr ""
 
-#: ../qt/ankiqt/ui/graphs.py:166
-msgid "Deck Graphs"
-msgstr ""
-
-#: ../qt/ankiqt/ui/deckproperties.py:158
-#: ../qt/ankiqt/forms/deckproperties.py:427
-msgid "Deck Properties"
-msgstr ""
-
-#: ../qt/ankiqt/ui/main.py:1024 ../qt/ankiqt/ui/main.py:1119
-msgid "Deck files (*.anki)"
-msgstr ""
-
-#: ../qt/ankiqt/ui/main.py:736
+#: ../qt/aqt/main.py:459
 msgid "Deck is already open."
 msgstr ""
 
-#: ../qt/ankiqt/ui/main.py:1336 ../qt/ankiqt/ui/main.py:1913
-#: ../qt/ankiqt/forms/cardlist.py:326
+#: ../qt/aqt/clayout.py:126
+msgid "Deck..."
+msgstr ""
+
+#: ../qt/aqt/deckbrowser.py:67 ../qt/aqt/toolbar.py:38
+msgid "Decks"
+msgstr ""
+
+#: ../qt/aqt/browser.py:1429 ../qt/aqt/deckbrowser.py:110
+#: ../qt/aqt/deckconf.py:69 ../qt/aqt/main.py:599 ../qt/aqt/models.py:37
+#: ../qt/aqt/forms/fields.py:104 ../qt/aqt/forms/profiles.py:69
 msgid "Delete"
 msgstr ""
 
-#: ../qt/ankiqt/ui/main.py:1415
-#, python-format
-msgid ""
-"Delete %s? If this deck is synchronized the online version will not be "
-"touched."
+#: ../qt/aqt/deckbrowser.py:128
+msgid "Delete Deck"
 msgstr ""
 
-#: ../qt/ankiqt/ui/cardlist.py:815
-msgid "Delete Cards"
+#: ../qt/aqt/reviewer.py:494
+msgid "Delete Note"
 msgstr ""
 
-#: ../qt/ankiqt/ui/cardlist.py:858
+#: ../qt/aqt/browser.py:853
+msgid "Delete Notes"
+msgstr ""
+
+#: ../qt/aqt/browser.py:929
 msgid "Delete Tags"
 msgstr ""
 
-#: ../qt/ankiqt/forms/preferences.py:402
-msgid "Delete original media on add"
+#: ../qt/aqt/models.py:89
+msgid "Delete this model and all its cards?"
 msgstr ""
 
-#: ../qt/ankiqt/forms/main.py:1575
-msgid "Delete the currently displayed card"
+#: ../qt/aqt/main.py:871
+msgid "Delete unused media? This operation can not be undone."
 msgstr ""
 
-#: ../qt/ankiqt/ui/main.py:3137
-msgid "Deleted unused:"
+#: ../qt/aqt/main.py:860
+msgid "Deleted Unused"
 msgstr ""
 
-#: ../qt/ankiqt/ui/sync.py:251
-msgid "Determining differences..."
+#: ../qt/aqt/forms/dconf.py:388
+msgid "Description"
 msgstr ""
 
-#: ../qt/ankiqt/ui/modelproperties.py:142
-msgid "Disa&ble"
+#: ../qt/aqt/forms/dconf.py:387
+msgid "Description to show on study screen:"
 msgstr ""
 
-#: ../qt/ankiqt/forms/preferences.py:375
-msgid "Disable sync when deck moved"
+#: ../qt/aqt/forms/dconf.py:364
+msgid "Desired forgetting index"
 msgstr ""
 
-#: ../qt/ankiqt/ui/sync.py:271
-msgid "Disabled by upgrade."
+#: ../qt/aqt/forms/cram.py:78 ../qt/aqt/forms/editcurrent.py:40
+msgid "Dialog"
 msgstr ""
 
-#: ../qt/ankiqt/ui/importing.py:31
+#: ../qt/aqt/importing.py:30
 msgid "Discard field"
 msgstr ""
 
-#: ../qt/ankiqt/forms/main.py:1564
-msgid "Do an extra review of specified cards before a test"
+#: ../qt/aqt/getshared.py:43
+msgid "Download Shared Col"
 msgstr ""
 
-#: ../qt/ankiqt/forms/main.py:1531
-msgid "Documentation"
-msgstr ""
-
-#: ../qt/ankiqt/ui/clayout.py:218
-msgid "Don't ask me to type in the answer"
-msgstr ""
-
-#: ../qt/ankiqt/forms/clayout.py:316 ../qt/ankiqt/forms/modelproperties.py:113
-msgid "Dow&n"
-msgstr ""
-
-#: ../qt/ankiqt/forms/main.py:1486
-msgid "Download"
-msgstr ""
-
-#: ../qt/ankiqt/forms/main.py:1593
-msgid "Download Missing Media"
-msgstr ""
-
-#: ../qt/ankiqt/ui/getshared.py:44
-msgid "Download Shared Deck"
-msgstr ""
-
-#: ../qt/ankiqt/ui/getshared.py:46
+#: ../qt/aqt/getshared.py:45
 msgid "Download Shared Plugin"
 msgstr ""
 
-#: ../qt/ankiqt/forms/main.py:1584
-msgid "Download a deck that people have shared publicly"
-msgstr ""
-
-#: ../qt/ankiqt/forms/main.py:1582
-msgid "Download a deck that you synced from another computer"
-msgstr ""
-
-#: ../qt/ankiqt/forms/main.py:1586
+#: ../qt/aqt/forms/main.py:147
 msgid "Download a plugin to add new features or change Anki's behaviour"
 msgstr ""
 
-#: ../qt/ankiqt/ui/getshared.py:198
+#: ../qt/aqt/sync.py:172 ../qt/aqt/sync.py:178
+msgid "Download from AnkiWeb"
+msgstr ""
+
+#: ../qt/aqt/getshared.py:198
 #, python-format
 msgid "Downloaded %dKB"
 msgstr ""
 
-#: ../qt/ankiqt/ui/main.py:2446
-#, python-format
-msgid "Downloaded %dKB from server..."
+#: ../qt/aqt/sync.py:77
+msgid "Downloading from AnkiWeb..."
 msgstr ""
 
-#: ../qt/ankiqt/ui/sync.py:246
-msgid "Downloading..."
-msgstr ""
-
-#: ../qt/ankiqt/ui/getshared.py:166 ../qt/ankiqt/ui/getshared.py:170
+#: ../qt/aqt/getshared.py:165 ../qt/aqt/getshared.py:169
 msgid "Downloads"
 msgstr ""
 
-#: ../qt/ankiqt/ui/cardlist.py:62 ../qt/ankiqt/ui/cardlist.py:279
-#: ../qt/ankiqt/ui/cardlist.py:448 ../qt/ankiqt/ui/cardlist.py:493
-#: ../qt/ankiqt/ui/graphs.py:150
+#: ../qt/aqt/browser.py:403
 msgid "Due"
 msgstr ""
 
-#: ../qt/ankiqt/ui/main.py:1385
-#, python-format
-msgid "Due: %(rev)s, %(new)s"
-msgstr ""
-
-#: ../qt/ankiqt/ui/cardlist.py:1203
+#: ../qt/aqt/browser.py:1184
 #, python-format
 msgid "Duplicate Groups: %d"
 msgstr ""
 
-#: ../qt/ankiqt/forms/main.py:1508
+#: ../qt/aqt/forms/main.py:129
 msgid "E&xit"
 msgstr ""
 
-#: ../qt/ankiqt/ui/status.py:211
-#, python-format
-msgid "ETA: <b>%(timeLeft)s</b>"
-msgstr ""
-
-#: ../qt/ankiqt/ui/cardlist.py:271 ../qt/ankiqt/ui/cardlist.py:496
+#: ../qt/aqt/browser.py:405 ../qt/aqt/browser.py:759
 msgid "Ease"
 msgstr ""
 
-#: ../qt/ankiqt/ui/graphs.py:155
-msgid "Eases"
-msgstr ""
-
-#: ../qt/ankiqt/ui/main.py:674 ../qt/ankiqt/ui/main.py:679
-#: ../qt/ankiqt/forms/main.py:1498
+#: ../qt/aqt/reviewer.py:440 ../qt/aqt/reviewer.py:442
+#: ../qt/aqt/forms/dconf.py:350
 msgid "Easy"
 msgstr ""
 
-#: ../qt/ankiqt/ui/facteditor.py:464
+#: ../qt/aqt/forms/dconf.py:361
+msgid "Easy bonus"
+msgstr ""
+
+#: ../qt/aqt/reviewer.py:398
 msgid "Edit"
 msgstr ""
 
-#: ../qt/ankiqt/ui/facteditor.py:131
-msgid "Edit how cards are displayed (F2)"
+#: ../qt/aqt/addcards.py:118
+#, python-format
+msgid "Edit %s"
 msgstr ""
 
-#: ../qt/ankiqt/forms/clayout.py:323
-msgid "Editing"
+#: ../qt/aqt/editcurrent.py:17
+msgid "Edit Current"
 msgstr ""
 
-#: ../qt/ankiqt/ui/modelproperties.py:144
-msgid "Ena&ble"
+#: ../qt/aqt/editor.py:749
+msgid "Edit HTML"
 msgstr ""
 
-#: ../qt/ankiqt/ui/cardlist.py:837
+#: ../qt/aqt/browser.py:401
+msgid "Edited"
+msgstr ""
+
+#: ../qt/aqt/forms/fields.py:107
+msgid "Editing Font"
+msgstr ""
+
+#: ../qt/aqt/clayout.py:242
+#, python-format
+msgid "Enter deck to place new %s cards in, or leave blank:"
+msgstr ""
+
+#: ../qt/aqt/clayout.py:208
+#, python-format
+msgid "Enter new card position (1...%s):"
+msgstr ""
+
+#: ../qt/aqt/browser.py:910
 msgid "Enter tags to add:"
 msgstr ""
 
-#: ../qt/ankiqt/ui/cardlist.py:854
+#: ../qt/aqt/browser.py:930
 msgid "Enter tags to delete:"
 msgstr ""
 
-#: ../qt/ankiqt/forms/main.py:1543
-msgid "Expor&t..."
-msgstr ""
-
-#: ../qt/ankiqt/forms/exporting.py:54
+#: ../qt/aqt/forms/exporting.py:59
 msgid "Export"
 msgstr ""
 
-#: ../qt/ankiqt/ui/exporting.py:48
+#: ../qt/aqt/exporting.py:46
 msgid "Export..."
 msgstr ""
 
-#: ../qt/ankiqt/forms/cardlist.py:338
-msgid "F&act"
-msgstr ""
-
-#: ../qt/ankiqt/forms/cardlist.py:344
-msgid "F&irst Card"
-msgstr ""
-
-#: ../qt/ankiqt/forms/cardlist.py:349 ../qt/ankiqt/forms/main.py:1532
+#: ../qt/aqt/forms/browser.py:258 ../qt/aqt/forms/main.py:150
 msgid "F1"
 msgstr ""
 
-#: ../qt/ankiqt/ui/facteditor.py:132 ../qt/ankiqt/forms/main.py:1595
-msgid "F2"
+#: ../qt/aqt/browser.py:759
+msgid "Factor"
 msgstr ""
 
-#: ../qt/ankiqt/ui/facteditor.py:237
-msgid "F3"
-msgstr ""
-
-#: ../qt/ankiqt/ui/facteditor.py:249
-msgid "F4"
-msgstr ""
-
-#: ../qt/ankiqt/ui/facteditor.py:261 ../qt/ankiqt/ui/main.py:1344
-#: ../qt/ankiqt/forms/main.py:1553
-msgid "F5"
-msgstr ""
-
-#: ../qt/ankiqt/ui/facteditor.py:201
-msgid "F7"
-msgstr ""
-
-#: ../qt/ankiqt/ui/facteditor.py:219
-msgid "F9"
-msgstr ""
-
-#: ../qt/ankiqt/ui/cardlist.py:277 ../qt/ankiqt/ui/cardlist.py:497
-msgid "Fact Created"
-msgstr ""
-
-#: ../qt/ankiqt/ui/getshared.py:166
+#: ../qt/aqt/getshared.py:165
 msgid "Facts"
 msgstr ""
 
-#: ../qt/ankiqt/ui/sync.py:92
-msgid ""
-"Facts were missing after sync, so the sync was aborted. Please report this "
-"error."
-msgstr ""
-
-#: ../qt/ankiqt/ui/main.py:2431
-msgid "Failed to upload media. Please run 'check media db'."
-msgstr ""
-
-#: ../qt/ankiqt/ui/sync.py:213
-msgid "Fetching summary from server..."
-msgstr ""
-
-#: ../qt/ankiqt/forms/main.py:1484
-msgid "Fi&nish"
-msgstr ""
-
-#: ../qt/ankiqt/ui/clayout.py:412
-msgid "Field"
-msgstr ""
-
-#: ../qt/ankiqt/ui/clayout.py:477
-#, python-format
-msgid "Field %d"
-msgstr ""
-
-#: ../qt/ankiqt/ui/importing.py:279
+#: ../qt/aqt/importing.py:278
 #, python-format
 msgid "Field <b>%d</b> of file is:"
 msgstr ""
 
-#: ../qt/ankiqt/forms/importup.py:56
+#: ../qt/aqt/forms/importup.py:61
 msgid "Field in Deck:"
 msgstr ""
 
-#: ../qt/ankiqt/forms/importup.py:55
+#: ../qt/aqt/forms/importup.py:60
 msgid "Field in File:"
 msgstr ""
 
-#: ../qt/ankiqt/forms/importing.py:100
+#: ../qt/aqt/forms/importing.py:105
 msgid "Field mapping"
 msgstr ""
 
-#: ../qt/ankiqt/forms/changemodel.py:79 ../qt/ankiqt/forms/clayout.py:330
+#: ../qt/aqt/fields.py:81
+msgid "Field name:"
+msgstr ""
+
+#: ../qt/aqt/fields.py:20 ../qt/aqt/forms/changemodel.py:116
+#: ../qt/aqt/forms/fields.py:102
 msgid "Fields"
 msgstr ""
 
-#: ../qt/ankiqt/forms/cardlist.py:357
+#: ../qt/aqt/editor.py:285
+msgid "Fields..."
+msgstr ""
+
+#: ../qt/aqt/forms/browser.py:267
 msgid "Fil&ters"
 msgstr ""
 
-#: ../qt/ankiqt/ui/main.py:740
+#: ../qt/aqt/main.py:461
 #, python-format
 msgid ""
 "File is corrupt or not an Anki database. Click help for more info.\n"
@@ -1667,1385 +980,975 @@ msgid ""
 "%s"
 msgstr ""
 
-#: ../qt/ankiqt/forms/cardlist.py:318
-msgid "Filter:"
+#: ../qt/aqt/upgrade.py:233
+msgid "File was missing."
 msgstr ""
 
-#: ../qt/ankiqt/forms/cardlist.py:367
+#: ../qt/aqt/forms/browser.py:271
 msgid "Find &Duplicates..."
 msgstr ""
 
-#: ../qt/ankiqt/forms/finddupes.py:59
+#: ../qt/aqt/forms/finddupes.py:64
 msgid "Find Duplicates"
 msgstr ""
 
-#: ../qt/ankiqt/forms/finddupes.py:60
+#: ../qt/aqt/forms/finddupes.py:65
 msgid "Find Duplicates in:"
 msgstr ""
 
-#: ../qt/ankiqt/forms/cardlist.py:352
+#: ../qt/aqt/forms/browser.py:263
 msgid "Find and Re&place..."
 msgstr ""
 
-#: ../qt/ankiqt/ui/cardlist.py:1110 ../qt/ankiqt/forms/findreplace.py:60
+#: ../qt/aqt/browser.py:1095 ../qt/aqt/forms/findreplace.py:70
 msgid "Find and Replace"
 msgstr ""
 
-#: ../qt/ankiqt/ui/cardlist.py:1200
+#: ../qt/aqt/browser.py:1181
 msgid "Finding..."
 msgstr ""
 
-#: ../qt/ankiqt/ui/cardlist.py:275 ../qt/ankiqt/ui/graphs.py:154
-msgid "First Answered"
-msgstr ""
-
-#: ../qt/ankiqt/ui/cardlist.py:499
-msgid "First Review"
-msgstr ""
-
-#: ../qt/ankiqt/forms/clayout.py:305
-msgid "Flip"
-msgstr ""
-
-#: ../qt/ankiqt/forms/clayout.py:319
-msgid "Font"
-msgstr ""
-
-#: ../qt/ankiqt/forms/cardlist.py:354
-msgid "Font..."
-msgstr ""
-
-#: ../qt/ankiqt/forms/deckproperties.py:443
+#: ../qt/aqt/forms/modelopts.py:64
 msgid "Footer"
 msgstr ""
 
-#: ../qt/ankiqt/ui/main.py:1353
-msgid "Forget Inaccessible Decks"
+#: ../qt/aqt/forms/preview.py:55 ../qt/aqt/forms/template.py:108
+msgid "Form"
 msgstr ""
 
-#: ../qt/ankiqt/forms/modelproperties.py:105
+#: ../qt/aqt/forms/preview.py:56
+msgid "Front Preview"
+msgstr ""
+
+#: ../qt/aqt/forms/template.py:109
+msgid "Front Template"
+msgstr ""
+
+#: ../qt/aqt/forms/dconf.py:386
 msgid "General"
 msgstr ""
 
-#: ../qt/ankiqt/ui/cardlist.py:964 ../qt/ankiqt/forms/addcardmodels.py:34
-msgid "Generate Cards"
+#: ../qt/aqt/forms/main.py:146
+msgid "Get Add-ons..."
 msgstr ""
 
-#: ../qt/ankiqt/ui/cardlist.py:970
-msgid "Generating Cards..."
+#: ../qt/aqt/deckbrowser.py:144
+msgid "Get Shared"
 msgstr ""
 
-#: ../qt/ankiqt/forms/share.py:74
-msgid "Get Shared Decks/Plugins"
-msgstr ""
-
-#: ../qt/ankiqt/ui/main.py:673 ../qt/ankiqt/ui/main.py:678
-#: ../qt/ankiqt/forms/main.py:1496
+#: ../qt/aqt/reviewer.py:440 ../qt/aqt/reviewer.py:442
 msgid "Good"
 msgstr ""
 
-#: ../qt/ankiqt/forms/edithtml.py:34
+#: ../qt/aqt/forms/dconf.py:349
+msgid "Graduating interval"
+msgstr ""
+
+#: ../qt/aqt/forms/edithtml.py:39
 msgid "HTML Editor"
 msgstr ""
 
-#: ../qt/ankiqt/ui/facteditor.py:325
-msgid "HTML Editor (Ctrl+F9)"
-msgstr ""
-
-#: ../qt/ankiqt/ui/main.py:677 ../qt/ankiqt/forms/main.py:1494
+#: ../qt/aqt/reviewer.py:440
 msgid "Hard"
 msgstr ""
 
-#: ../qt/ankiqt/forms/deckproperties.py:442
+#: ../qt/aqt/forms/modelopts.py:63
 msgid "Header"
 msgstr ""
 
-#: ../qt/ankiqt/ui/addcards.py:84 ../qt/ankiqt/ui/utils.py:101
-#: ../qt/ankiqt/ui/utils.py:102 ../qt/ankiqt/forms/main.py:1481
+#: ../qt/aqt/addcards.py:66 ../qt/aqt/clayout.py:113 ../qt/aqt/utils.py:110
+#: ../qt/aqt/utils.py:111
 msgid "Help"
 msgstr ""
 
-#: ../qt/ankiqt/ui/main.py:1406
-#, python-format
-msgid "Hide %s from the list? You can File>Open it again later."
+#: ../qt/aqt/addcards.py:73
+msgid "History"
 msgstr ""
 
-#: ../qt/ankiqt/ui/main.py:1332
-msgid "Hide From List"
-msgstr ""
-
-#: ../qt/ankiqt/forms/activetags.py:82
-msgid "Hide cards with any of these tags:"
-msgstr ""
-
-#: ../qt/ankiqt/forms/clayout.py:309
-msgid "Hide the question when showing answer"
-msgstr ""
-
-#: ../qt/ankiqt/forms/deckproperties.py:431
-msgid "High priority"
-msgstr ""
-
-#: ../qt/ankiqt/forms/preferences.py:377
+#: ../qt/aqt/forms/preferences.py:264
 msgid "Host"
 msgstr ""
 
-#: ../qt/ankiqt/ui/about.py:33
+#: ../qt/aqt/about.py:38
 msgid ""
 "If you have contributed and are not on this list, please get in touch."
 msgstr ""
 
-#: ../qt/ankiqt/ui/update.py:63
+#: ../qt/aqt/forms/dconf.py:382
+msgid "Ignore answer times longer than"
+msgstr ""
+
+#: ../qt/aqt/forms/findreplace.py:75
+msgid "Ignore case"
+msgstr ""
+
+#: ../qt/aqt/update.py:61
 msgid "Ignore this update"
 msgstr ""
 
-#: ../qt/ankiqt/ui/facteditor.py:912
-msgid "Images"
-msgstr ""
-
-#: ../qt/ankiqt/ui/importing.py:112 ../qt/ankiqt/ui/importing.py:200
-#: ../qt/ankiqt/forms/changemap.py:39 ../qt/ankiqt/forms/importing.py:97
-#: ../qt/ankiqt/forms/main.py:1488
+#: ../qt/aqt/importing.py:111 ../qt/aqt/importing.py:199
+#: ../qt/aqt/forms/changemap.py:44 ../qt/aqt/forms/importing.py:102
 msgid "Import"
 msgstr ""
 
-#: ../qt/ankiqt/forms/main.py:1541
-msgid "Import cards into the current deck"
+#: ../qt/aqt/deckbrowser.py:145
+msgid "Import File"
 msgstr ""
 
-#: ../qt/ankiqt/ui/importing.py:210
+#: ../qt/aqt/importing.py:209
 msgid "Import failed.\n"
 msgstr ""
 
-#: ../qt/ankiqt/forms/importing.py:98
+#: ../qt/aqt/forms/importing.py:103
 msgid "Import options"
 msgstr ""
 
-#: ../qt/ankiqt/ui/importing.py:218
+#: ../qt/aqt/importing.py:217
 #, python-format
-msgid "Importing complete. %(num)d facts imported from %(file)s.\n"
+msgid "Importing complete. %(num)d notes imported from %(file)s.\n"
 msgstr ""
 
-#: ../qt/ankiqt/ui/main.py:1982
+#: ../qt/aqt/main.py:688
 msgid ""
 "Importing copies cards to the current deck,\n"
-"so we need to create a new deck first.\n"
+"and since you have no deck open, we need to\n"
+"create a new deck first.\n"
 "\n"
-"Please give your deck a name:"
+"Please choose a new deck name:"
 msgstr ""
 
-#: ../qt/ankiqt/ui/importing.py:205
+#: ../qt/aqt/importing.py:204
 msgid "Importing failed.\n"
 msgstr ""
 
-#: ../qt/ankiqt/ui/importing.py:196
+#: ../qt/aqt/importing.py:195
 msgid "Importing..."
 msgstr ""
 
-#: ../qt/ankiqt/ui/main.py:3140
+#: ../qt/aqt/main.py:839
 msgid "In media folder but not used by any cards:"
 msgstr ""
 
-#: ../qt/ankiqt/forms/main.py:1569
-msgid "Inactive &Tags..."
-msgstr ""
-
-#: ../qt/ankiqt/forms/exporting.py:57
+#: ../qt/aqt/forms/exporting.py:62
 msgid "Include scheduling information"
 msgstr ""
 
-#: ../qt/ankiqt/forms/exporting.py:58
+#: ../qt/aqt/forms/exporting.py:63
 msgid "Include tags"
 msgstr ""
 
-#: ../qt/ankiqt/forms/deckproperties.py:450
-msgid "Initial button 2 interval"
+#: ../qt/aqt/browser.py:1423
+msgid "Info"
 msgstr ""
 
-#: ../qt/ankiqt/forms/deckproperties.py:446
-msgid "Initial button 3 interval"
+#: ../qt/aqt/forms/setlang.py:42
+msgid "Interface language:"
 msgstr ""
 
-#: ../qt/ankiqt/forms/deckproperties.py:445
-msgid "Initial button 4 interval"
-msgstr ""
-
-#: ../qt/ankiqt/ui/cardlist.py:267 ../qt/ankiqt/ui/cardlist.py:494
-#: ../qt/ankiqt/ui/graphs.py:152
+#: ../qt/aqt/browser.py:404 ../qt/aqt/browser.py:759
 msgid "Interval"
 msgstr ""
 
-#: ../qt/ankiqt/ui/cardlist.py:1128
+#: ../qt/aqt/main.py:141
+msgid "Invalid password."
+msgstr ""
+
+#: ../qt/aqt/browser.py:1106
 msgid "Invalid regular expression."
 msgstr ""
 
-#: ../qt/ankiqt/ui/main.py:2637
-#, python-format
-msgid "It is %(sec)d second %(type)s.\n"
-msgid_plural "It is %(sec)d seconds %(type)s.\n"
-msgstr[0] ""
-msgstr[1] ""
-
-#: ../qt/ankiqt/ui/main.py:2393
-#, python-format
-msgid ""
-"It is off by %d second.\n"
-"\n"
-msgid_plural ""
-"It is off by %d seconds.\n"
-"\n"
-msgstr[0] ""
-msgstr[1] ""
-
-#: ../qt/ankiqt/ui/facteditor.py:177
+#: ../qt/aqt/editor.py:294
 msgid "Italic text (Ctrl+i)"
 msgstr ""
 
-#: ../qt/ankiqt/forms/preferences.py:390
+#: ../qt/aqt/webview.py:109
+#, python-format
+msgid "JS error on line %(a)d: %(b)s"
+msgstr ""
+
+#: ../qt/aqt/forms/preferences.py:271
 msgid "Keep"
 msgstr ""
 
-#: ../qt/ankiqt/ui/main.py:2283 ../qt/ankiqt/ui/main.py:2288
-msgid "Keep Local"
-msgstr ""
-
-#: ../qt/ankiqt/ui/main.py:2284 ../qt/ankiqt/ui/main.py:2290
-msgid "Keep Remote"
-msgstr ""
-
-#: ../qt/ankiqt/ui/preferences.py:113
-msgid "Keep media in DropBox"
-msgstr ""
-
-#: ../qt/ankiqt/ui/preferences.py:114
-msgid "Keep media in custom folder"
-msgstr ""
-
-#: ../qt/ankiqt/ui/preferences.py:112
-msgid "Keep media next to deck"
-msgstr ""
-
-#: ../qt/ankiqt/forms/deckproperties.py:444
+#: ../qt/aqt/editor.py:743 ../qt/aqt/forms/modelopts.py:65
 msgid "LaTeX"
 msgstr ""
 
-#: ../qt/ankiqt/ui/cardlist.py:273 ../qt/ankiqt/ui/cardlist.py:498
+#: ../qt/aqt/editor.py:745
+msgid "LaTeX Equation"
+msgstr ""
+
+#: ../qt/aqt/editor.py:747
+msgid "LaTeX Math Env."
+msgstr ""
+
+#: ../qt/aqt/forms/preferences.py:246
+msgid "Language:"
+msgstr ""
+
+#: ../qt/aqt/browser.py:407 ../qt/aqt/forms/dconf.py:381
 msgid "Lapses"
 msgstr ""
 
-#: ../qt/ankiqt/ui/facteditor.py:284
-msgid "Latex (Ctrl+l then l)"
+#: ../qt/aqt/browser.py:765
+msgid "Learn"
 msgstr ""
 
-#: ../qt/ankiqt/ui/facteditor.py:297
-msgid "Latex equation (Ctrl+l then e)"
+#: ../qt/aqt/forms/preferences.py:252
+msgid "Learn ahead limit"
 msgstr ""
 
-#: ../qt/ankiqt/ui/facteditor.py:310
-msgid "Latex math environment (Ctrl+l then m)"
+#: ../qt/aqt/browser.py:648 ../qt/aqt/overview.py:103
+msgid "Learning"
 msgstr ""
 
-#: ../qt/ankiqt/ui/cardlist.py:450
+#: ../qt/aqt/browser.py:652
 msgid "Leech"
 msgstr ""
 
-#: ../qt/ankiqt/forms/deckproperties.py:461
-msgid "Leech threshold"
+#: ../qt/aqt/forms/dconf.py:374
+msgid "Leech Action"
 msgstr ""
 
-#: ../qt/ankiqt/ui/main.py:1871
-msgid "Loading graphs (may take time)..."
+#: ../qt/aqt/forms/dconf.py:372
+msgid "Leech Threshold"
 msgstr ""
 
-#: ../qt/ankiqt/forms/getshared.py:90
-msgid "Loading..."
+#: ../qt/aqt/preferences.py:167
+msgid "Lock account with password, or leave blank:"
 msgstr ""
 
-#: ../qt/ankiqt/forms/main.py:1596
-msgid "Localize Media"
-msgstr ""
-
-#: ../qt/ankiqt/ui/importing.py:223
+#: ../qt/aqt/importing.py:222
 msgid "Log of import:\n"
 msgstr ""
 
-#: ../qt/ankiqt/forms/deckproperties.py:432
-msgid "Low priority"
-msgstr ""
-
-#: ../qt/ankiqt/ui/importing.py:180
+#: ../qt/aqt/importing.py:179
 #, python-format
 msgid "Manual &delimiter: %s"
 msgstr ""
 
-#: ../qt/ankiqt/ui/importing.py:24
+#: ../qt/aqt/importing.py:23
 #, python-format
 msgid "Map to %s"
 msgstr ""
 
-#: ../qt/ankiqt/ui/importing.py:30
+#: ../qt/aqt/importing.py:29
 msgid "Map to Tags"
 msgstr ""
 
-#: ../qt/ankiqt/ui/cardlist.py:444
+#: ../qt/aqt/browser.py:1424
+msgid "Mark"
+msgstr ""
+
+#: ../qt/aqt/reviewer.py:491
+msgid "Mark Note"
+msgstr ""
+
+#: ../qt/aqt/browser.py:650
 msgid "Marked"
 msgstr ""
 
-#: ../qt/ankiqt/forms/deckproperties.py:456
-msgid "Mature bonus"
+#: ../qt/aqt/forms/dconf.py:367
+msgid "Maximum reviews/day"
 msgstr ""
 
-#: ../qt/ankiqt/forms/reschedule.py:77
-msgid "Max"
+#: ../qt/aqt/editor.py:697
+msgid "Media"
 msgstr ""
 
-#: ../qt/ankiqt/forms/preferences.py:406
-msgid "Max deck name length in deck browser:"
+#: ../qt/aqt/forms/cram.py:82
+msgid "Minimal interval"
 msgstr ""
 
-#: ../qt/ankiqt/forms/deckproperties.py:440
-msgid "Media URL"
+#: ../qt/aqt/forms/dconf.py:375
+msgid "Minimum Interval"
 msgstr ""
 
-#: ../qt/ankiqt/forms/reschedule.py:75
-msgid "Min"
+#: ../qt/aqt/forms/dconf.py:359
+msgid "Minimum sibling range"
 msgstr ""
 
-#: ../qt/ankiqt/ui/modelproperties.py:268
-msgid "Model"
+#: ../qt/aqt/models.py:17
+msgid "Models"
 msgstr ""
 
-#: ../qt/ankiqt/ui/modelproperties.py:31
-#: ../qt/ankiqt/forms/modelproperties.py:104
-msgid "Model Properties"
-msgstr ""
-
-#: ../qt/ankiqt/ui/cardlist.py:265 ../qt/ankiqt/ui/cardlist.py:492
-#: ../qt/ankiqt/ui/getshared.py:166 ../qt/ankiqt/ui/getshared.py:170
+#: ../qt/aqt/getshared.py:165 ../qt/aqt/getshared.py:169
 msgid "Modified"
 msgstr ""
 
-#: ../qt/ankiqt/ui/main.py:1326 ../qt/ankiqt/ui/main.py:1350
+#: ../qt/aqt/reviewer.py:399
 msgid "More"
 msgstr ""
 
-#: ../qt/ankiqt/forms/modelproperties.py:112
-msgid "Move selected card model down"
+#: ../qt/aqt/forms/setgroup.py:56
+msgid "Move card(s) to deck:"
 msgstr ""
 
-#: ../qt/ankiqt/forms/modelproperties.py:110
-msgid "Move selected card model up"
+#: ../qt/aqt/forms/setgroup.py:58
+msgid "Move card(s) to their note's deck"
 msgstr ""
 
-#: ../qt/ankiqt/forms/clayout.py:315
-msgid "Move selected field down"
+#: ../qt/aqt/forms/setgroup.py:57
+msgid "Move notes too"
 msgstr ""
 
-#: ../qt/ankiqt/forms/clayout.py:313
-msgid "Move selected field up"
+#: ../qt/aqt/forms/browser.py:251
+msgid "N&ote"
 msgstr ""
 
-#: ../qt/ankiqt/forms/clayout.py:318 ../qt/ankiqt/forms/modelproperties.py:106
-msgid "Name"
+#: ../qt/aqt/clayout.py:226 ../qt/aqt/models.py:77
+msgid "Name:"
 msgstr ""
 
-#: ../qt/ankiqt/forms/preferences.py:382
+#: ../qt/aqt/forms/preferences.py:269
 msgid "Network"
 msgstr ""
 
-#: ../qt/ankiqt/forms/activetags.py:84 ../qt/ankiqt/forms/main.py:1468
+#: ../qt/aqt/browser.py:647 ../qt/aqt/overview.py:102
+msgid "New"
+msgstr ""
+
+#: ../qt/aqt/forms/dconf.py:356
 msgid "New Cards"
 msgstr ""
 
-#: ../qt/ankiqt/ui/main.py:928
-msgid "New Deck"
+#: ../qt/aqt/forms/dconf.py:371
+msgid "New Interval"
 msgstr ""
 
-#: ../qt/ankiqt/ui/modelproperties.py:70
-msgid "New name?"
+#: ../qt/aqt/forms/dconf.py:348
+msgid "New cards/day"
 msgstr ""
 
-#: ../qt/ankiqt/ui/main.py:1703
-msgid "New today:"
+#: ../qt/aqt/deckbrowser.py:118
+msgid "New deck name:"
 msgstr ""
 
-#: ../qt/ankiqt/ui/main.py:1704
-msgid "New total:"
+#: ../qt/aqt/forms/cram.py:80
+msgid "New interval"
 msgstr ""
 
-#: ../qt/ankiqt/ui/facteditor.py:855
-msgid "Next field must be blank."
+#: ../qt/aqt/clayout.py:194 ../qt/aqt/deckconf.py:106 ../qt/aqt/fields.py:70
+#: ../qt/aqt/models.py:49
+msgid "New name:"
 msgstr ""
 
-#: ../qt/ankiqt/ui/main.py:2053 ../qt/ankiqt/ui/main.py:2060
+#: ../qt/aqt/deckconf.py:85
+msgid "New options group name:"
+msgstr ""
+
+#: ../qt/aqt/fields.py:104
+#, python-format
+msgid "New position (1...%d):"
+msgstr ""
+
+#: ../qt/aqt/forms/preferences.py:251
+msgid "Next day starts at"
+msgstr ""
+
+#: ../qt/aqt/cram.py:46 ../qt/aqt/share.py:23
 msgid "No cards matched the provided tags."
 msgstr ""
 
-#: ../qt/ankiqt/ui/sync.py:273
-msgid "No changes found."
-msgstr ""
-
-#: ../qt/ankiqt/ui/main.py:1862
+#: ../qt/aqt/stats.py:59
 msgid "No current card or last card."
 msgstr ""
 
-#: ../qt/ankiqt/ui/cardlist.py:452
-msgid "No fact tags"
-msgstr ""
-
-#: ../qt/ankiqt/ui/main.py:3149
-msgid "No media URL defined for this deck."
-msgstr ""
-
-#: ../qt/ankiqt/ui/main.py:3076
-msgid "No problems found."
-msgstr ""
-
-#: ../qt/ankiqt/ui/main.py:3143
+#: ../qt/aqt/main.py:848
 msgid "No unused or missing files found."
 msgstr ""
 
-#: ../qt/ankiqt/ui/cardlist.py:1384
+#: ../qt/aqt/browser.py:398
+msgid "Note Deck"
+msgstr ""
+
+#: ../qt/aqt/modelchooser.py:29
+msgid "Note Type:"
+msgstr ""
+
+#: ../qt/aqt/forms/models.py:56
+msgid "Note Types"
+msgstr ""
+
+#: ../qt/aqt/forms/preferences.py:274
+msgid ""
+"Note: Media is not backed up. Please create a periodic backup of your "
+"Documents/Anki folder to be safe."
+msgstr ""
+
+#: ../qt/aqt/browser.py:794
+msgid ""
+"Note: Some of the history is missing. For more information, please see the "
+"browser documentation."
+msgstr ""
+
+#: ../qt/aqt/fields.py:94
+msgid "Notes require at least two fields."
+msgstr ""
+
+#: ../qt/aqt/browser.py:1300
 msgid "Nothing"
 msgstr ""
 
-#: ../qt/ankiqt/ui/getshared.py:134
+#: ../qt/aqt/getshared.py:133
 msgid "Nothing selected."
 msgstr ""
 
-#: ../qt/ankiqt/ui/main.py:1307
+#: ../qt/aqt/browser.py:971
+msgid "Only new cards can be repositioned."
+msgstr ""
+
+#: ../qt/aqt/forms/profiles.py:67
 msgid "Open"
 msgstr ""
 
-#: ../qt/ankiqt/ui/main.py:809
-msgid "Open Recent Deck"
+#: ../qt/aqt/main.py:263
+msgid "Optimizing..."
 msgstr ""
 
-#: ../qt/ankiqt/forms/main.py:1591
-msgid "Open Recent..."
-msgstr ""
-
-#: ../qt/ankiqt/ui/main.py:1026
-msgid "Open deck"
-msgstr ""
-
-#: ../qt/ankiqt/forms/main.py:1534
-msgid "Open the bug tracker"
-msgstr ""
-
-#: ../qt/ankiqt/ui/main.py:1319
-#, python-format
-msgid "Open this deck%s"
-msgstr ""
-
-#: ../qt/ankiqt/forms/preferences.py:405
-msgid "Optimize for small screens"
-msgstr ""
-
-#: ../qt/ankiqt/forms/clayout.py:324
+#: ../qt/aqt/deckconf.py:18 ../qt/aqt/overview.py:146
+#: ../qt/aqt/forms/fields.py:110
 msgid "Options"
 msgstr ""
 
-#: ../qt/ankiqt/ui/main.py:1630
-msgid "Ordering..."
+#: ../qt/aqt/deckconf.py:30 ../qt/aqt/models.py:102
+#, python-format
+msgid "Options for %s"
 msgstr ""
 
-#: ../qt/ankiqt/forms/main.py:1506
-msgid "P&lugins"
+#: ../qt/aqt/forms/dconf.py:345
+msgid "Options group:"
 msgstr ""
 
-#: ../qt/ankiqt/ui/exporting.py:17
+#: ../qt/aqt/models.py:39
+msgid "Options..."
+msgstr ""
+
+#: ../qt/aqt/forms/dconf.py:346 ../qt/aqt/forms/dconf.py:363
+msgid "Order"
+msgstr ""
+
+#: ../qt/aqt/exporting.py:16
 msgid "Packaged Anki Deck (*.zip)"
 msgstr ""
 
-#: ../qt/ankiqt/forms/preferences.py:371 ../qt/ankiqt/forms/preferences.py:379
+#: ../qt/aqt/forms/preferences.py:267
 msgid "Password"
 msgstr ""
 
-#: ../qt/ankiqt/ui/main.py:978
+#: ../qt/aqt/sync.py:143 ../qt/aqt/forms/profiles.py:66
 msgid "Password:"
 msgstr ""
 
-#: ../qt/ankiqt/ui/main.py:3036
-msgid "Paste path here:"
+#: ../qt/aqt/preferences.py:178
+msgid "Passwords didn't match"
 msgstr ""
 
-#: ../qt/ankiqt/forms/deckproperties.py:460
-msgid "Per-day scheduling"
+#: ../qt/aqt/forms/reschedule.py:76
+msgid "Place at end of new card queue"
 msgstr ""
 
-#: ../qt/ankiqt/ui/status.py:222
-msgid "Performance"
+#: ../qt/aqt/forms/reschedule.py:77
+msgid "Place in review queue with interval between:"
 msgstr ""
 
-#: ../qt/ankiqt/forms/main.py:1581
-msgid "Personal Deck..."
-msgstr ""
-
-#: ../qt/ankiqt/ui/clayout.py:507
-msgid "Please add a new field first."
-msgstr ""
-
-#: ../qt/ankiqt/ui/modelproperties.py:182
-msgid "Please add a new template first."
-msgstr ""
-
-#: ../qt/ankiqt/ui/deckproperties.py:120
+#: ../qt/aqt/models.py:85
 msgid "Please add another model first."
 msgstr ""
 
-#: ../qt/ankiqt/ui/sync.py:72
-msgid "Please double-check your username/password."
+#: ../qt/aqt/upgrade.py:145
+msgid "Please be patient; this can take a while."
 msgstr ""
 
-#: ../qt/ankiqt/ui/modelproperties.py:210
-msgid "Please enable a different template first."
+#: ../qt/aqt/browser.py:826
+msgid "Please select cards from only one model."
 msgstr ""
 
-#: ../qt/ankiqt/ui/cardlist.py:936
-msgid "Please enter a valid range."
+#: ../qt/aqt/sync.py:116
+msgid "Please upgrade to the latest version of Anki."
 msgstr ""
 
-#: ../qt/ankiqt/ui/clayout.py:70
-msgid "Please enter some text first."
-msgstr ""
-
-#: ../qt/ankiqt/ui/main.py:925
-msgid "Please give your deck a name:"
-msgstr ""
-
-#: ../qt/ankiqt/ui/facteditor.py:989
-msgid ""
-"Please install <a href=\"http://www.thalictrum.com/software/lame-"
-"3.97.dmg.gz\">lame</a>\n"
-"to enable recording."
-msgstr ""
-
-#: ../qt/ankiqt/ui/main.py:1889
-msgid "Please install python-matplotlib to access graphs."
-msgstr ""
-
-#: ../qt/ankiqt/ui/main.py:2220
-msgid ""
-"Please open a deck and run File>Sync. After you do this once, the deck will "
-"sync automatically from then on."
-msgstr ""
-
-#: ../qt/ankiqt/ui/main.py:3062
-msgid "Please restart Anki before checking the DB."
-msgstr ""
-
-#: ../qt/ankiqt/ui/getshared.py:257
+#: ../qt/aqt/getshared.py:257
 msgid "Plugin downloaded. Please restart Anki."
 msgstr ""
 
-#: ../qt/ankiqt/forms/preferences.py:380
+#: ../qt/aqt/forms/preferences.py:265
 msgid "Port"
 msgstr ""
 
-#: ../qt/ankiqt/forms/preferences.py:357
+#: ../qt/aqt/forms/preferences.py:245
 msgid "Preferences"
 msgstr ""
 
-#: ../qt/ankiqt/forms/preferences.py:367
-msgid "Prefix:"
-msgstr ""
-
-#: ../qt/ankiqt/ui/sync.py:217
-msgid "Preparing full sync..."
-msgstr ""
-
-#: ../qt/ankiqt/forms/clayout.py:329
-msgid "Preserve whitespace"
-msgstr ""
-
-#: ../qt/ankiqt/forms/clayout.py:328
-msgid "Prevent duplicates"
-msgstr ""
-
-#: ../qt/ankiqt/forms/preferences.py:364
-msgid "Prevent edits until answer shown"
-msgstr ""
-
-#: ../qt/ankiqt/forms/clayout.py:327
-msgid "Prevent empty entries"
-msgstr ""
-
-#: ../qt/ankiqt/forms/clayout.py:331
-msgid "Preview"
-msgstr ""
-
-#: ../qt/ankiqt/ui/main.py:3078
-#, python-format
-msgid ""
-"Problems found:\n"
-"%s"
-msgstr ""
-
-#: ../qt/ankiqt/ui/graphs.py:255 ../qt/ankiqt/ui/graphs.py:286
-#: ../qt/ankiqt/ui/utils.py:313
+#: ../qt/aqt/progress.py:87
 msgid "Processing..."
 msgstr ""
 
-#: ../qt/ankiqt/forms/preferences.py:361
-msgid "Put space between question and answer"
+#: ../qt/aqt/forms/preferences.py:257
+msgid "Profile Password..."
 msgstr ""
 
-#: ../qt/ankiqt/ui/cardlist.py:60 ../qt/ankiqt/ui/cardlist.py:489
-#: ../qt/ankiqt/forms/clayout.py:304
+#: ../qt/aqt/forms/profiles.py:65
+msgid "Profile:"
+msgstr ""
+
+#: ../qt/aqt/forms/profiles.py:64
+msgid "Profiles"
+msgstr ""
+
+#: ../qt/aqt/browser.py:394
 msgid "Question"
 msgstr ""
 
-#: ../qt/ankiqt/ui/main.py:1637
-msgid "Randomizing..."
+#: ../qt/aqt/browser.py:979
+#, python-format
+msgid "Queue bottom: %d"
 msgstr ""
 
-#: ../qt/ankiqt/forms/main.py:1483
-msgid "Re&view Early"
+#: ../qt/aqt/browser.py:978
+#, python-format
+msgid "Queue top: %d"
 msgstr ""
 
-#: ../qt/ankiqt/forms/main.py:1580
-msgid ""
-"Record 10 seconds of silence so that the record function can cancel noise"
+#: ../qt/aqt/forms/profiles.py:70
+msgid "Quit"
 msgstr ""
 
-#: ../qt/ankiqt/ui/facteditor.py:264
+#: ../qt/aqt/forms/reposition.py:75
+msgid "Randomize order"
+msgstr ""
+
+#: ../qt/aqt/upgrade.py:112
+msgid "Ready to Upgrade"
+msgstr ""
+
+#: ../qt/aqt/editor.py:312
 msgid "Record audio (F5)"
 msgstr ""
 
-#: ../qt/ankiqt/ui/sound.py:27
+#: ../qt/aqt/sound.py:26
 #, python-format
 msgid "Recording...<br>Time: %0.1f"
 msgstr ""
 
-#: ../qt/ankiqt/ui/cardlist.py:611 ../qt/ankiqt/ui/main.py:2607
-#, python-format
-msgid "Redo %s"
+#: ../qt/aqt/browser.py:765
+msgid "Relearn"
 msgstr ""
 
-#: ../qt/ankiqt/ui/graphs.py:238 ../qt/ankiqt/ui/main.py:1342
-msgid "Refresh"
+#: ../qt/aqt/forms/fields.py:109
+msgid "Remember last input when adding"
 msgstr ""
 
-#: ../qt/ankiqt/forms/main.py:1565
-msgid "Release Notes..."
+#: ../qt/aqt/browser.py:1428
+msgid "Remove Tags"
 msgstr ""
 
-#: ../qt/ankiqt/ui/status.py:194
-msgid "Remaining cards"
+#: ../qt/aqt/clayout.py:102
+msgid ""
+"Removing this card would cause one or more notes to be deleted. Please "
+"create a new card first."
 msgstr ""
 
-#: ../qt/ankiqt/ui/status.py:162
-msgid "Remaining: "
+#: ../qt/aqt/deckbrowser.py:108 ../qt/aqt/deckconf.py:71
+#: ../qt/aqt/models.py:35 ../qt/aqt/forms/fields.py:105
+msgid "Rename"
 msgstr ""
 
-#: ../qt/ankiqt/forms/main.py:1560
-msgid "Remove unused space, making the database file smaller"
+#: ../qt/aqt/deckbrowser.py:115
+msgid "Rename Deck"
 msgstr ""
 
-#: ../qt/ankiqt/forms/main.py:1552
-msgid "Repeat &Audio"
+#: ../qt/aqt/clayout.py:118
+msgid "Rename..."
 msgstr ""
 
-#: ../qt/ankiqt/ui/graphs.py:156
-msgid "Repetitions"
+#: ../qt/aqt/reviewer.py:490
+msgid "Replay Audio"
 msgstr ""
 
-#: ../qt/ankiqt/ui/cardlist.py:1113
-msgid "Replacing..."
+#: ../qt/aqt/browser.py:984 ../qt/aqt/forms/fields.py:106
+msgid "Reposition"
 msgstr ""
 
-#: ../qt/ankiqt/ui/cardlist.py:269 ../qt/ankiqt/ui/cardlist.py:495
-msgid "Reps"
+#: ../qt/aqt/forms/reposition.py:72
+msgid "Reposition New Cards"
 msgstr ""
 
-#: ../qt/ankiqt/ui/cardlist.py:920 ../qt/ankiqt/forms/reschedule.py:72
+#: ../qt/aqt/clayout.py:122 ../qt/aqt/forms/browser.py:272
+msgid "Reposition..."
+msgstr ""
+
+#: ../qt/aqt/browser.py:766
+msgid "Resched"
+msgstr ""
+
+#: ../qt/aqt/browser.py:1003 ../qt/aqt/forms/reschedule.py:75
 msgid "Reschedule"
 msgstr ""
 
-#: ../qt/ankiqt/forms/reschedule.py:73
-msgid "Reschedule as new cards"
+#: ../qt/aqt/forms/dconf.py:379
+msgid "Reset as New"
 msgstr ""
 
-#: ../qt/ankiqt/forms/reschedule.py:74
-msgid "Reschedule with initial interval in range:"
+#: ../qt/aqt/forms/cram.py:81
+msgid "Reset interval of cards failed during cram"
 msgstr ""
 
-#: ../qt/ankiqt/forms/clayout.py:325
+#: ../qt/aqt/main.py:341
+msgid "Resume Now"
+msgstr ""
+
+#: ../qt/aqt/forms/fields.py:108
 msgid "Reverse text direction (RTL)"
 msgstr ""
 
-#: ../qt/ankiqt/ui/main.py:2018
+#: ../qt/aqt/browser.py:649 ../qt/aqt/browser.py:765
+msgid "Review"
+msgstr ""
+
+#: ../qt/aqt/cram.py:11
 msgid "Review Mode"
 msgstr ""
 
-#: ../qt/ankiqt/ui/graphs.py:157
-msgid "Review Time"
+#: ../qt/aqt/browser.py:402
+msgid "Reviewed"
 msgstr ""
 
-#: ../qt/ankiqt/forms/clayout.py:322
-msgid "Reviewing"
-msgstr ""
-
-#: ../qt/ankiqt/forms/activetags.py:85 ../qt/ankiqt/forms/main.py:1474
+#: ../qt/aqt/browser.py:406 ../qt/aqt/forms/dconf.py:369
 msgid "Reviews"
 msgstr ""
 
-#: ../qt/ankiqt/ui/main.py:1702
-msgid "Reviews due:"
+#: ../qt/aqt/stats.py:82
+msgid "Save Image"
 msgstr ""
 
-#: ../qt/ankiqt/ui/status.py:224
-msgid "Reviews today"
+#: ../qt/aqt/forms/browser.py:241
+msgid "Search"
 msgstr ""
 
-#: ../qt/ankiqt/forms/main.py:1519
-msgid "S&ync"
+#: ../qt/aqt/forms/browseropts.py:75
+msgid "Search within formatting (slow)"
 msgstr ""
 
-#: ../qt/ankiqt/ui/sound.py:51
-#, python-format
-msgid "Sampling silence...<br>Time: %0.1f"
-msgstr ""
-
-#: ../qt/ankiqt/forms/main.py:1557
-msgid "Save &As..."
-msgstr ""
-
-#: ../qt/ankiqt/ui/main.py:1112
-msgid "Save Deck As"
-msgstr ""
-
-#: ../qt/ankiqt/forms/preferences.py:385
-msgid "Save after adding"
-msgstr ""
-
-#: ../qt/ankiqt/forms/preferences.py:384
-msgid "Save after answering"
-msgstr ""
-
-#: ../qt/ankiqt/forms/main.py:1544
-msgid "Save cards in a new deck or text file for sharing with others"
-msgstr ""
-
-#: ../qt/ankiqt/forms/main.py:1517
-msgid "Save this deck now"
-msgstr ""
-
-#: ../qt/ankiqt/forms/main.py:1558
-msgid "Save this deck, giving it a new name"
-msgstr ""
-
-#: ../qt/ankiqt/forms/preferences.py:386
-msgid "Save when closing"
-msgstr ""
-
-#: ../qt/ankiqt/forms/preferences.py:394
-msgid "Saving"
-msgstr ""
-
-#: ../qt/ankiqt/ui/main.py:3113
-msgid "Scan"
-msgstr ""
-
-#: ../qt/ankiqt/ui/main.py:3115
-msgid "Scan+Delete"
-msgstr ""
-
-#: ../qt/ankiqt/forms/cardlist.py:317 ../qt/ankiqt/forms/getshared.py:89
-#: ../qt/ankiqt/forms/share.py:75
-msgid "Search:"
-msgstr ""
-
-#: ../qt/ankiqt/forms/cardlist.py:332
+#: ../qt/aqt/forms/browser.py:246
 msgid "Select &All"
 msgstr ""
 
-#: ../qt/ankiqt/forms/cardlist.py:351
-msgid "Select &Facts"
+#: ../qt/aqt/forms/browser.py:261
+msgid "Select &Notes"
 msgstr ""
 
-#: ../qt/ankiqt/forms/activetags.py:80
-msgid "Selective Study"
+#: ../qt/aqt/browser.py:886
+msgid "Set Deck"
 msgstr ""
 
-#: ../qt/ankiqt/ui/main.py:1736
-msgid "Session Statistics"
+#: ../qt/aqt/forms/reposition.py:76
+msgid "Shift position of existing cards"
 msgstr ""
 
-#: ../qt/ankiqt/ui/main.py:373
-msgid "Session limit reached."
-msgstr ""
-
-#: ../qt/ankiqt/ui/facteditor.py:200
-msgid "Set colour (F7; repeat to choose next; F6 to use)"
-msgstr ""
-
-#: ../qt/ankiqt/forms/main.py:1583
-msgid "Shared Deck..."
-msgstr ""
-
-#: ../qt/ankiqt/forms/main.py:1585
-msgid "Shared Plugin..."
-msgstr ""
-
-#: ../qt/ankiqt/forms/deckproperties.py:462
-msgid "Shift midnight by"
-msgstr ""
-
-#: ../qt/ankiqt/ui/modelchooser.py:42
+#: ../qt/aqt/modelchooser.py:46
 msgid "Shift+Alt+e"
 msgstr ""
 
-#: ../qt/ankiqt/ui/modelchooser.py:29
+#: ../qt/aqt/modelchooser.py:33
 msgid "Shift+Alt+m"
 msgstr ""
 
-#: ../qt/ankiqt/ui/cardlist.py:442
-msgid "Show All Cards"
+#: ../qt/aqt/forms/main.py:137
+msgid "Shift+C"
 msgstr ""
 
-#: ../qt/ankiqt/ui/main.py:1644
-msgid "Show All Due Cards"
+#: ../qt/aqt/main.py:363 ../qt/aqt/toolbar.py:38 ../qt/aqt/toolbar.py:39
+#: ../qt/aqt/toolbar.py:40 ../qt/aqt/toolbar.py:41
+#, python-format
+msgid "Shortcut key: %s"
 msgstr ""
 
-#: ../qt/ankiqt/ui/main.py:643 ../qt/ankiqt/forms/main.py:1490
+#: ../qt/aqt/reviewer.py:407
 msgid "Show Answer"
 msgstr ""
 
-#: ../qt/ankiqt/ui/main.py:1645
-msgid "Show Chosen Categories"
+#: ../qt/aqt/editor.py:405
+msgid "Show Duplicates"
 msgstr ""
 
-#: ../qt/ankiqt/ui/facteditor.py:273
-msgid "Show advanced options"
+#: ../qt/aqt/forms/dconf.py:384
+msgid "Show answer timer"
 msgstr ""
 
-#: ../qt/ankiqt/forms/preferences.py:401
-msgid "Show decks with cards due first in browser"
-msgstr ""
-
-#: ../qt/ankiqt/forms/preferences.py:360
-msgid "Show divider between question and answer"
-msgstr ""
-
-#: ../qt/ankiqt/forms/preferences.py:363
-msgid "Show due count and progress during review"
-msgstr ""
-
-#: ../qt/ankiqt/forms/deckproperties.py:459
-msgid "Show failed cards early"
-msgstr ""
-
-#: ../qt/ankiqt/ui/main.py:2026
+#: ../qt/aqt/cram.py:19
 msgid "Show in order added"
 msgstr ""
 
-#: ../qt/ankiqt/ui/main.py:2028
+#: ../qt/aqt/cram.py:21
 msgid "Show in random order"
 msgstr ""
 
-#: ../qt/ankiqt/forms/preferences.py:362
-msgid "Show next time before answer"
+#: ../qt/aqt/forms/preferences.py:247
+msgid "Show next review time above answer buttons"
 msgstr ""
 
-#: ../qt/ankiqt/ui/main.py:2022
+#: ../qt/aqt/cram.py:15
 msgid "Show oldest modified first"
 msgstr ""
 
-#: ../qt/ankiqt/forms/activetags.py:81
-msgid "Show only cards with any of these tags:"
+#: ../qt/aqt/forms/preferences.py:248
+msgid "Show remaining card count during review"
 msgstr ""
 
-#: ../qt/ankiqt/forms/main.py:1530
-msgid "Show some textual statistics about your deck"
-msgstr ""
-
-#: ../qt/ankiqt/forms/main.py:1537
+#: ../qt/aqt/forms/main.py:136
 msgid "Show statistics about the current card and last card"
 msgstr ""
 
-#: ../qt/ankiqt/forms/preferences.py:397
-msgid "Show study options on deck load"
+#: ../qt/aqt/toolbar.py:31
+#, python-format
+msgid "Show statistics. Shortcut key: %s"
 msgstr ""
 
-#: ../qt/ankiqt/forms/main.py:1489
-msgid "Show the answer (shortcut key: space or enter)"
-msgstr ""
-
-#: ../qt/ankiqt/forms/main.py:1491
-msgid "Show this card again soon (shortcut key: 1)"
-msgstr ""
-
-#: ../qt/ankiqt/forms/preferences.py:395
-msgid "Show timer"
-msgstr ""
-
-#: ../qt/ankiqt/forms/preferences.py:398
-msgid "Show tray icon"
-msgstr ""
-
-#: ../qt/ankiqt/ui/graphs.py:234
-msgid "Show/Hide"
-msgstr ""
-
-#: ../qt/ankiqt/forms/deckproperties.py:463
-msgid "Sibling delay (new cards)"
-msgstr ""
-
-#: ../qt/ankiqt/forms/deckproperties.py:469
-msgid "Sibling delay (reviews)"
-msgstr ""
-
-#: ../qt/ankiqt/ui/main.py:2395
-msgid ""
-"Since this can cause many problems with syncing,\n"
-"syncing is disabled until you fix the problem."
-msgstr ""
-
-#: ../qt/ankiqt/forms/clayout.py:320
-msgid "Size"
-msgstr ""
-
-#: ../qt/ankiqt/ui/addcards.py:143
-msgid "Some fields are missing or not unique."
-msgstr ""
-
-#: ../qt/ankiqt/forms/preferences.py:368 ../qt/ankiqt/forms/preferences.py:381
-#: ../qt/ankiqt/forms/preferences.py:393 ../qt/ankiqt/forms/preferences.py:407
+#: ../qt/aqt/forms/preferences.py:268 ../qt/aqt/forms/preferences.py:275
 msgid "Some settings will take effect after you restart Anki."
 msgstr ""
 
-#: ../qt/ankiqt/ui/main.py:699
-msgid "Soon"
+#: ../qt/aqt/browser.py:399
+msgid "Sort Field"
 msgstr ""
 
-#: ../qt/ankiqt/ui/main.py:936
-#, python-format
-msgid "Sorry, '%s' can't be used in deck names."
+#: ../qt/aqt/forms/fields.py:111
+msgid "Sort by this field in the browser"
 msgstr ""
 
-#: ../qt/ankiqt/forms/clayout.py:326
-msgid "Sort as numbers in browser"
+#: ../qt/aqt/browser.py:525
+msgid "Sorting on this column is not supported. Please choose another."
 msgstr ""
 
-#: ../qt/ankiqt/forms/cardlist.py:319
-msgid "Sort:"
+#: ../qt/aqt/upgrade.py:98
+msgid "Sounds & Images"
 msgstr ""
 
-#: ../qt/ankiqt/ui/facteditor.py:950
-msgid "Sounds/Videos"
+#: ../qt/aqt/forms/dconf.py:357
+msgid "Space siblings by up to"
 msgstr ""
 
-#: ../qt/ankiqt/ui/view.py:330
-msgid "Start adding your own material."
+#: ../qt/aqt/forms/reposition.py:73
+msgid "Start position:"
 msgstr ""
 
-#: ../qt/ankiqt/forms/main.py:1507
+#: ../qt/aqt/forms/dconf.py:351
+msgid "Starting factor"
+msgstr ""
+
+#: ../qt/aqt/forms/main.py:128
 msgid "Startup"
 msgstr ""
 
-#: ../qt/ankiqt/forms/importing.py:103
+#: ../qt/aqt/forms/stats.py:77
+msgid "Statistics"
+msgstr ""
+
+#: ../qt/aqt/forms/importing.py:108
 msgid "Status"
 msgstr ""
 
-#: ../qt/ankiqt/forms/main.py:1550
-msgid "Stop reviewing this card until it's unsuspended in the browser"
+#: ../qt/aqt/forms/reposition.py:74
+msgid "Step:"
 msgstr ""
 
-#: ../qt/ankiqt/forms/preferences.py:404
+#: ../qt/aqt/forms/cram.py:79 ../qt/aqt/forms/dconf.py:347
+#: ../qt/aqt/forms/dconf.py:370
+msgid "Steps (in minutes)"
+msgstr ""
+
+#: ../qt/aqt/deckconf.py:189
+msgid "Steps must be numbers."
+msgstr ""
+
+#: ../qt/aqt/forms/preferences.py:249
 msgid "Strip HTML when pasting text"
 msgstr ""
 
-#: ../qt/ankiqt/ui/main.py:1374
-#, python-format
-msgid "Studied <b>%(reps)d card</b> in <b>%(time)s</b> today."
-msgid_plural "Studied <b>%(reps)d cards</b> in <b>%(time)s</b> today."
-msgstr[0] ""
-msgstr[1] ""
+#: ../qt/aqt/toolbar.py:39
+msgid "Study"
+msgstr ""
 
-#: ../qt/ankiqt/ui/cardlist.py:883 ../qt/ankiqt/ui/main.py:1906
+#: ../qt/aqt/overview.py:105
+msgid "Study Now"
+msgstr ""
+
+#: ../qt/aqt/forms/template.py:110
+msgid "Styling"
+msgstr ""
+
+#: ../qt/aqt/editor.py:301
+msgid "Subscript (Ctrl+Shift+=)"
+msgstr ""
+
+#: ../qt/aqt/editor.py:303
+msgid "Subscript (Ctrl+r)"
+msgstr ""
+
+#: ../qt/aqt/editor.py:299
+msgid "Superscript (Ctrl+=)"
+msgstr ""
+
+#: ../qt/aqt/browser.py:1425 ../qt/aqt/main.py:592
 msgid "Suspend"
 msgstr ""
 
-#: ../qt/ankiqt/forms/deckproperties.py:465
-msgid "Suspend leeches"
+#: ../qt/aqt/forms/dconf.py:377
+msgid "Suspend Card"
 msgstr ""
 
-#: ../qt/ankiqt/forms/main.py:1588
-msgid "Suspend the current fact until the deck is closed and opened again"
+#: ../qt/aqt/reviewer.py:493
+msgid "Suspend Note"
 msgstr ""
 
-#: ../qt/ankiqt/ui/cardlist.py:446
+#: ../qt/aqt/browser.py:651
 msgid "Suspended"
 msgstr ""
 
-#: ../qt/ankiqt/ui/sync.py:124
-msgid "Sync Finished."
+#: ../qt/aqt/forms/preferences.py:260
+msgid "Synchronize audio and images too"
 msgstr ""
 
-#: ../qt/ankiqt/ui/sync.py:248 ../qt/ankiqt/ui/sync.py:267
-msgid "Sync complete."
-msgstr ""
-
-#: ../qt/ankiqt/forms/preferences.py:373
-msgid "Sync on deck open/close"
-msgstr ""
-
-#: ../qt/ankiqt/forms/preferences.py:374
-msgid "Sync on program open/close"
-msgstr ""
-
-#: ../qt/ankiqt/forms/deckproperties.py:437
-msgid "Synchronize this deck with AnkiWeb"
-msgstr ""
-
-#: ../qt/ankiqt/forms/main.py:1520
-msgid "Synchronize with Anki Online"
-msgstr ""
-
-#: ../qt/ankiqt/ui/sync.py:192
+#: ../qt/aqt/toolbar.py:33
 #, python-format
-msgid "Syncing <b>%s</b>..."
+msgid "Synchronize with AnkiWeb. Shortcut key: %s"
 msgstr ""
 
-#: ../qt/ankiqt/ui/main.py:2409 ../qt/ankiqt/ui/main.py:2411
+#: ../qt/aqt/sync.py:81
 msgid "Syncing Media..."
 msgstr ""
 
-#: ../qt/ankiqt/ui/main.py:2205
+#: ../qt/aqt/sync.py:86
+#, python-format
 msgid ""
-"Syncing sounds and images requires a free file synchronization service like "
-"DropBox. Click help to learn more, and OK to continue syncing."
+"Syncing failed:\n"
+"%s"
 msgstr ""
 
-#: ../qt/ankiqt/ui/facteditor.py:145
+#: ../qt/aqt/sync.py:184
+msgid ""
+"Syncing requires the clock on your computer to be set correctly. Please fix "
+"the clock and try again."
+msgstr ""
+
+#: ../qt/aqt/sync.py:73
+msgid "Syncing..."
+msgstr ""
+
+#: ../qt/aqt/forms/dconf.py:378
+msgid "Tag Only"
+msgstr ""
+
+#: ../qt/aqt/editor.py:510
 msgid "Tags"
 msgstr ""
 
-#: ../qt/ankiqt/ui/main.py:2016
+#: ../qt/aqt/cram.py:9
 msgid "Tags to cram:"
 msgstr ""
 
-#: ../qt/ankiqt/ui/cardlist.py:1466
-msgid "Targets must be unique."
-msgstr ""
-
-#: ../qt/ankiqt/ui/modelproperties.py:164
-#, python-format
-msgid "Template_%d"
-msgstr ""
-
-#: ../qt/ankiqt/forms/changemodel.py:78
+#: ../qt/aqt/forms/changemodel.py:115
 msgid "Templates"
 msgstr ""
 
-#: ../qt/ankiqt/ui/clayout.py:81
-msgid "Templates that will be created:"
+#: ../qt/aqt/deckbrowser.py:123
+msgid "That deck already exists."
 msgstr ""
 
-#: ../qt/ankiqt/ui/clayout.py:78
-msgid "Templates used by fact:"
+#: ../qt/aqt/fields.py:65
+msgid "That field name is already used."
 msgstr ""
 
-#: ../qt/ankiqt/forms/main.py:1467 ../qt/ankiqt/forms/main.py:1473
-msgid "TextLabel"
+#: ../qt/aqt/clayout.py:200 ../qt/aqt/clayout.py:230
+msgid "That name is already used."
 msgstr ""
 
-#: ../qt/ankiqt/ui/main.py:946
-msgid "That deck already exists. Overwrite?"
-msgstr ""
-
-#: ../qt/ankiqt/ui/main.py:3044
+#: ../qt/aqt/sync.py:108
 msgid ""
-"That doesn't appear to be a public link. You'll be asked again when the deck "
-"is next loaded."
+"The connection to AnkiWeb timed out. Please check your network connection "
+"and try again."
 msgstr ""
 
-#: ../qt/ankiqt/ui/main.py:2698
-#, python-format
-msgid "The %s plugin has been disabled, as Anki supports "
+#: ../qt/aqt/deckconf.py:99
+msgid "The default configuration can't be removed."
 msgstr ""
 
-#: ../qt/ankiqt/forms/main.py:1475
+#: ../qt/aqt/deckbrowser.py:130
+msgid "The default deck can't be deleted."
+msgstr ""
+
+#: ../qt/aqt/addcards.py:131
+msgid "The first field is empty or not unique."
+msgstr ""
+
+#: ../qt/aqt/addcards.py:136
 msgid ""
-"The <b>number of minutes in a session</b>. When a session is finished, this "
-"screen will be shown again, allowing you to start another session. Choose 0 "
-"for no limit."
+"The input you have provided would make an empty question or answer on all "
+"cards."
 msgstr ""
 
-#: ../qt/ankiqt/forms/main.py:1477
-msgid ""
-"The <b>number of questions in a session</b>. When a session is finished, "
-"this screen will be shown again, allowing you to start another session. "
-"Choose 0 for no limit."
-msgstr ""
-
-#: ../qt/ankiqt/ui/main.py:2710
-msgid ""
-"The incremental reading plugin has been disabled because it needs updates."
-msgstr ""
-
-#: ../qt/ankiqt/ui/addcards.py:147
-msgid ""
-"The input you have provided would make an empty\n"
-"question or answer on all cards."
-msgstr ""
-
-#: ../qt/ankiqt/ui/main.py:2712
-msgid ""
-"The learn mode plugin has been disabled because it needs to be rewritten to "
-"work with this version of Anki."
-msgstr ""
-
-#: ../qt/ankiqt/forms/main.py:1462
-msgid ""
-"The maximum number of <b>new cards shown per day</b>. The default is 20, to "
-"ensure you don't get overwhelmed with reviews after a few days."
-msgstr ""
-
-#: ../qt/ankiqt/ui/main.py:1743
-msgid "The number of cards that are waiting to be reviewed today"
-msgstr ""
-
-#: ../qt/ankiqt/ui/main.py:1737
-msgid ""
-"The number of cards you studied in the current session (blue) and previous "
-"session (black)"
-msgstr ""
-
-#: ../qt/ankiqt/ui/main.py:1739
-msgid "The number of cards you studied today (blue) and yesterday (black)"
-msgstr ""
-
-#: ../qt/ankiqt/ui/main.py:1741
-msgid "The number of minutes you studied today (blue) and yesterday (black)"
-msgstr ""
-
-#: ../qt/ankiqt/ui/main.py:1745
-msgid "The number of new cards that are waiting to be learnt today"
-msgstr ""
-
-#: ../qt/ankiqt/ui/main.py:2704
-msgid ""
-"The regenerate reading field plugin has been disabled, as the Japanese "
-"support plugin supports this now. Please download the latest version."
-msgstr ""
-
-#: ../qt/ankiqt/ui/sync.py:80
-msgid ""
-"The server didn't reply. Please try again shortly, and if the problem "
-"persists, please report it on the forums."
-msgstr ""
-
-#: ../qt/ankiqt/ui/sync.py:75
-msgid "The sync protocol has changed. Please upgrade."
-msgstr ""
-
-#: ../qt/ankiqt/ui/main.py:2392 ../qt/ankiqt/ui/main.py:2636
-msgid "The time or date on your computer is not correct.\n"
-msgstr ""
-
-#: ../qt/ankiqt/ui/main.py:1747
-msgid "The total number of new cards in the deck"
-msgstr ""
-
-#: ../qt/ankiqt/ui/status.py:198
-#, python-format
-msgid "There is <b>%d</b> card awaiting review."
-msgid_plural "There are <b>%d</b> cards awaiting review."
-msgstr[0] ""
-msgstr[1] ""
-
-#: ../qt/ankiqt/ui/status.py:207
-#, python-format
-msgid "There is <b>%d</b> delayed card."
-msgid_plural "There are <b>%d</b> delayed cards."
-msgstr[0] ""
-msgstr[1] ""
-
-#: ../qt/ankiqt/ui/status.py:195
-#, python-format
-msgid "There is <b>%d</b> failed card due soon."
-msgid_plural "There are <b>%d</b> failed cards due soon."
-msgstr[0] ""
-msgstr[1] ""
-
-#: ../qt/ankiqt/ui/status.py:201
-#, python-format
-msgid "There is <b>%d</b> new card due today."
-msgid_plural "There are <b>%d</b> new cards due today."
-msgstr[0] ""
-msgstr[1] ""
-
-#: ../qt/ankiqt/ui/status.py:204
-#, python-format
-msgid "There is <b>%d</b> new card in total."
-msgid_plural "There are <b>%d</b> new cards in total."
-msgstr[0] ""
-msgstr[1] ""
-
-#: ../qt/ankiqt/ui/sync.py:84
+#: ../qt/aqt/upgrade.py:176
 #, python-format
 msgid ""
-"There was a connection error. If it persists, please try disabling your\n"
-"firewall software temporarily, or try again from a different network.\n"
-"\n"
-"Debugging info: %s"
+"The upgrade has finished, and you're ready to start using Anki 2.0.\n"
+"<p>\n"
+"Below is a log of the update:\n"
+"<p>\n"
+"%s<br><br>"
 msgstr ""
 
-#: ../qt/ankiqt/ui/view.py:294
-#, python-format
-msgid "This card was due in %s."
-msgstr ""
-
-#: ../qt/ankiqt/ui/main.py:2365
-msgid "This deck already exists on your computer. Overwrite the local copy?"
-msgstr ""
-
-#: ../qt/ankiqt/ui/clayout.py:514
-#, python-format
-msgid ""
-"This field is used by %d cards. If you delete it,\n"
-"all information in this field will be lost.\n"
-"\n"
-"Really delete this field?"
-msgstr ""
-
-#: ../qt/ankiqt/ui/utils.py:209
+#: ../qt/aqt/utils.py:258
 msgid "This file exists. Are you sure you want to overwrite it?"
 msgstr ""
 
-#: ../qt/ankiqt/ui/deckproperties.py:132
-#, python-format
+#: ../qt/aqt/main.py:804
 msgid ""
-"This model is used by %d facts.\n"
-"Are you sure you want to delete it?\n"
-"If you delete it, these cards will be lost."
+"This operation can't be merged when syncing, so if you have made changes on "
+"other devices that haven't been synced to this device yet, they will be "
+"lost. Are you sure you want to continue?"
 msgstr ""
 
-#: ../qt/ankiqt/ui/deckproperties.py:125
-#, python-format
+#: ../qt/aqt/upgrade.py:85
 msgid ""
-"This model is used by deck source:\n"
-"%s\n"
-"You will need to remove the source first."
+"This wizard will guide you through the Anki 2.0 upgrade process.\n"
+"For a smooth upgrade, please read the following pages carefully.\n"
 msgstr ""
 
-#: ../qt/ankiqt/ui/main.py:3103
-msgid ""
-"This operation looks through the content of your cards for media, and "
-"registers it so that it can be used with the online and mobile clients.\n"
-"\n"
-"If you choose Scan+Delete, any media in your media folder that is not used "
-"by cards will be deleted. Please note that media is only counted as used if "
-"it appears on the question or answer of a card. If media is in a field that "
-"is not on your cards, the media will be deleted, and there is no way to undo "
-"this. Please make a backup if in doubt."
+#: ../qt/aqt/browser.py:759
+msgid "Time"
 msgstr ""
 
-#: ../qt/ankiqt/ui/main.py:3064
-msgid ""
-"This operation will find and fix some common problems.<br>\n"
-"<br>\n"
-"On the next sync, all cards will be sent to the server.<br>\n"
-"Any changes on the server since your last sync will be lost.<br>\n"
-"<br>\n"
-"<b>This operation is not undoable.</b><br>\n"
-"Proceed?"
+#: ../qt/aqt/forms/preferences.py:254
+msgid "Timebox time limit"
 msgstr ""
 
-#: ../qt/ankiqt/ui/modelproperties.py:189
-#, python-format
-msgid ""
-"This template is used by %d cards. If you delete it,\n"
-"all the cards will be deleted too. If you just\n"
-"want to prevent the creation of future cards with\n"
-"this template, please use the 'disable'  button\n"
-"instead.\n"
-"\n"
-"Really delete these cards?"
-msgstr ""
-
-#: ../qt/ankiqt/ui/main.py:3163
-msgid ""
-"This will look for remote images and sounds on your cards, download them to "
-"your media folder, and convert the links to local ones. It can take a long "
-"time. Proceed?"
-msgstr ""
-
-#: ../qt/ankiqt/ui/main.py:1701
-msgid "Time/day:"
-msgstr ""
-
-#: ../qt/ankiqt/forms/main.py:1479
-msgid "Timeboxing"
-msgstr ""
-
-#: ../qt/ankiqt/ui/getshared.py:166 ../qt/ankiqt/ui/getshared.py:170
+#: ../qt/aqt/getshared.py:165 ../qt/aqt/getshared.py:169
 msgid "Title"
 msgstr ""
 
-#: ../qt/ankiqt/ui/main.py:1881
-msgid ""
-"To display graphs, Anki needs a .dll file which\n"
-"you don't have. Please install:\n"
+#: ../qt/aqt/overview.py:104
+msgid "To Review"
 msgstr ""
 
-#: ../qt/ankiqt/ui/tray.py:91
-msgid "Today's reviews are finished"
-msgstr ""
-
-#: ../qt/ankiqt/ui/cardlist.py:914 ../qt/ankiqt/ui/cardlist.py:917
-#: ../qt/ankiqt/forms/cardlist.py:364
-msgid "Toggle Mark"
-msgstr ""
-
-#: ../qt/ankiqt/forms/cardlist.py:363
-msgid "Toggle Suspend"
-msgstr ""
-
-#: ../qt/ankiqt/ui/cardlist.py:369 ../qt/ankiqt/ui/main.py:1834
-msgid "Toggle Toolbar"
-msgstr ""
-
-#: ../qt/ankiqt/ui/status.py:240
-msgid "Total correct: "
-msgstr ""
-
-#: ../qt/ankiqt/ui/status.py:230 ../qt/ankiqt/ui/status.py:235
-msgid "Total review time: "
-msgstr ""
-
-#: ../qt/ankiqt/ui/sync.py:257
-msgid "Transferring payload..."
-msgstr ""
-
-#: ../qt/ankiqt/forms/findreplace.py:63
+#: ../qt/aqt/forms/findreplace.py:74
 msgid "Treat input as regular expression"
 msgstr ""
 
-#: ../qt/ankiqt/forms/share.py:76
-msgid "Type:"
+#: ../qt/aqt/forms/dconf.py:355
+msgid "Try not to show sibling notes next to each other"
 msgstr ""
 
-#: ../qt/ankiqt/ui/facteditor.py:944
+#: ../qt/aqt/browser.py:759
+msgid "Type"
+msgstr ""
+
+#: ../qt/aqt/reviewer.py:252
 #, python-format
-msgid "Unable to add media: %s"
+msgid "Type answer: unknown field %s"
 msgstr ""
 
-#: ../qt/ankiqt/ui/main.py:3159
-#, python-format
-msgid ""
-"Unable to download %s\n"
-"Download aborted."
-msgstr ""
-
-#: ../qt/ankiqt/ui/main.py:1034
-msgid "Unable to load file."
-msgstr ""
-
-#: ../qt/ankiqt/ui/importing.py:253
+#: ../qt/aqt/importing.py:252
 #, python-format
 msgid ""
 "Unable to read file.\n"
@@ -3053,200 +1956,184 @@ msgid ""
 "%(info)s"
 msgstr ""
 
-#: ../qt/ankiqt/ui/main.py:767
-msgid "Unable to recover. Deck load failed."
-msgstr ""
-
-#: ../qt/ankiqt/ui/facteditor.py:190
+#: ../qt/aqt/editor.py:297
 msgid "Underline text (Ctrl+u)"
 msgstr ""
 
-#: ../qt/ankiqt/ui/cardlist.py:605 ../qt/ankiqt/ui/main.py:2601
+#: ../qt/aqt/main.py:625
+msgid "Undo"
+msgstr ""
+
+#: ../qt/aqt/main.py:620
 #, python-format
 msgid "Undo %s"
 msgstr ""
 
-#: ../qt/ankiqt/ui/sync.py:95
-#, python-format
-msgid "Unknown error: %s"
-msgstr ""
-
-#: ../qt/ankiqt/ui/cardlist.py:894
-msgid "Unsuspend"
-msgstr ""
-
-#: ../qt/ankiqt/forms/importup.py:53
+#: ../qt/aqt/forms/importup.py:58
 msgid "Update Facts"
 msgstr ""
 
-#: ../qt/ankiqt/forms/importup.py:54
+#: ../qt/aqt/forms/importup.py:59
 msgid "Update your deck based on matching entries in the file."
 msgstr ""
 
-#: ../qt/ankiqt/ui/main.py:2645
-msgid ""
-"Updating Anki...\n"
-" - you can keep studying\n"
-" - please don't close this"
+#: ../qt/aqt/upgrade.py:175
+msgid "Upgrade Complete"
 msgstr ""
 
-#: ../qt/ankiqt/ui/main.py:2301 ../qt/ankiqt/ui/main.py:2305
-msgid "Upload"
+#: ../qt/aqt/upgrade.py:136
+msgid "Upgrading"
 msgstr ""
 
-#: ../qt/ankiqt/ui/main.py:2443
+#: ../qt/aqt/upgrade.py:224
 #, python-format
-msgid "Uploaded %dKB to server..."
+msgid ""
+"Upgrading deck %(a)s of %(b)s...\n"
+"%(c)s"
 msgstr ""
 
-#: ../qt/ankiqt/ui/sync.py:243
-msgid "Uploading..."
+#: ../qt/aqt/sync.py:171 ../qt/aqt/sync.py:176
+msgid "Upload to AnkiWeb"
 msgstr ""
 
-#: ../qt/ankiqt/ui/main.py:3131
+#: ../qt/aqt/sync.py:75
+msgid "Uploading to AnkiWeb..."
+msgstr ""
+
+#: ../qt/aqt/main.py:845
 msgid "Used on cards but missing from media folder:"
 msgstr ""
 
-#: ../qt/ankiqt/forms/preferences.py:372 ../qt/ankiqt/forms/preferences.py:378
+#: ../qt/aqt/forms/preferences.py:266
 msgid "Username"
 msgstr ""
 
-#: ../qt/ankiqt/ui/main.py:974
-msgid "Username:"
-msgstr ""
-
-#: ../qt/ankiqt/ui/about.py:16
+#: ../qt/aqt/about.py:16
 #, python-format
 msgid "Version %s"
 msgstr ""
 
-#: ../qt/ankiqt/ui/main.py:675
-msgid "Very Easy"
+#: ../qt/aqt/upgrade.py:85
+msgid "Welcome"
 msgstr ""
 
-#: ../qt/ankiqt/forms/deckproperties.py:430
-msgid "Very high priority"
+#: ../qt/aqt/forms/preferences.py:250
+msgid "When adding media, move files instead of copying"
 msgstr ""
 
-#: ../qt/ankiqt/forms/main.py:1493
-msgid "Wait a little longer next time (shortcut key: 2)"
+#: ../qt/aqt/upgrade.py:114
+msgid ""
+"When you're ready to upgrade, click the commit button to continue. The "
+"upgrade\n"
+"guide will open in your browser while the upgrade proceeds. Please read it\n"
+"carefully, as a lot has changed since the previous Anki version."
 msgstr ""
 
-#: ../qt/ankiqt/forms/main.py:1497
-msgid "Wait a lot longer next time (shortcut key: 4)"
+#: ../qt/aqt/upgrade.py:98
+msgid ""
+"When your decks are upgraded, Anki will attempt to copy any sounds and "
+"images\n"
+"from the old decks. If you were using a custom DropBox folder or custom "
+"media\n"
+"folder, the upgrade process may not be able to locate your media. Later on, "
+"a\n"
+"report of the upgrade will be presented to you. If you notice media was not\n"
+"copied when it should have been, please see the upgrade guide for more\n"
+"instructions.\n"
+"<p>\n"
+"AnkiWeb now supports media syncing directly. No special setup is required, "
+"and\n"
+"media will be synchronized along with your cards when you sync to AnkiWeb."
 msgstr ""
 
-#: ../qt/ankiqt/forms/main.py:1495
-msgid "Wait longer next time (shortcut key: 3)"
+#: ../qt/aqt/browser.py:645
+msgid "Whole Collection"
 msgstr ""
 
-#: ../qt/ankiqt/ui/view.py:328
-msgid "Welcome to Anki!"
-msgstr ""
-
-#: ../qt/ankiqt/ui/update.py:62
+#: ../qt/aqt/update.py:60
 msgid "Would you like to download it now?"
 msgstr ""
 
-#: ../qt/ankiqt/ui/about.py:19
+#: ../qt/aqt/about.py:19
 #, python-format
 msgid ""
 "Written by Damien Elmes, with patches, translation, testing and design "
 "from:<p>%(cont)s"
 msgstr ""
 
-#: ../qt/ankiqt/forms/main.py:1459
-msgid "X"
+#: ../qt/aqt/upgrade.py:91
+msgid "Your Decks"
 msgstr ""
 
-#: ../qt/ankiqt/ui/main.py:2296
-#, python-format
+#: ../qt/aqt/sync.py:164
 msgid ""
-"You are about to upload <b>%s</b>\n"
-"to AnkiOnline. This will overwrite\n"
-"the online copy of this deck.\n"
-"Are you sure?"
+"Your decks here and on AnkiWeb differ in such a way that they can't be "
+"merged together, so it's necessary to overwrite the decks on one side with "
+"the decks from the other.\n"
+"\n"
+"Do you want to upload the decks from here, or download the decks from "
+"AnkiWeb?"
 msgstr ""
 
-#: ../qt/ankiqt/ui/facteditor.py:862
-msgid "You didn't specify anything to occlude."
+#: ../qt/aqt/main.py:816
+msgid "Your edits have left some cards empty. Do you want to delete them?"
 msgstr ""
 
-#: ../qt/ankiqt/ui/main.py:1886
-msgid ""
-"Your version of Matplotlib is broken.\n"
-"Please see http://ichi2.net/anki/wiki/MatplotlibBroken"
+#: ../qt/aqt/forms/preferences.py:272
+msgid "backups"
 msgstr ""
 
-#: ../qt/ankiqt/forms/preferences.py:391
-msgid "backups of each deck"
+#: ../qt/aqt/forms/stats.py:79
+msgid "collection"
 msgstr ""
 
-#: ../qt/ankiqt/forms/preferences.py:387
-msgid "cards"
-msgstr ""
-
-#: ../qt/ankiqt/forms/deckproperties.py:452
-#: ../qt/ankiqt/forms/deckproperties.py:453
-#: ../qt/ankiqt/forms/deckproperties.py:454
-#: ../qt/ankiqt/forms/deckproperties.py:458
-#: ../qt/ankiqt/forms/reschedule.py:76 ../qt/ankiqt/forms/reschedule.py:78
+#: ../qt/aqt/forms/cram.py:84 ../qt/aqt/forms/dconf.py:352
+#: ../qt/aqt/forms/dconf.py:353 ../qt/aqt/forms/dconf.py:360
+#: ../qt/aqt/forms/dconf.py:376 ../qt/aqt/forms/reschedule.py:79
 msgid "days"
 msgstr ""
 
-#: ../qt/ankiqt/ui/main.py:2634
+#: ../qt/aqt/forms/stats.py:78
+msgid "deck"
+msgstr ""
+
+#: ../qt/aqt/forms/stats.py:82
+msgid "deck life"
+msgstr ""
+
+#: ../qt/aqt/main.py:782
 msgid "early"
 msgstr ""
 
-#: ../qt/ankiqt/forms/preferences.py:388
-msgid "facts"
+#: ../qt/aqt/forms/preferences.py:256
+msgid "hours past midnight"
 msgstr ""
 
-#: ../qt/ankiqt/forms/deckproperties.py:468
-msgid "failures"
+#: ../qt/aqt/forms/dconf.py:373
+msgid "lapses"
 msgstr ""
 
-#: ../qt/ankiqt/forms/deckproperties.py:467
-msgid "hours"
-msgstr ""
-
-#: ../qt/ankiqt/ui/cardlist.py:239
-#, python-format
-msgid "in %s"
-msgstr ""
-
-#: ../qt/ankiqt/forms/deckproperties.py:438
-msgid "label"
-msgstr ""
-
-#: ../qt/ankiqt/ui/main.py:2632
+#: ../qt/aqt/main.py:780
 msgid "late"
 msgstr ""
 
-#: ../qt/ankiqt/ui/importing.py:282
+#: ../qt/aqt/importing.py:281
 #, python-format
 msgid "mapped to <b>%s</b>"
 msgstr ""
 
-#: ../qt/ankiqt/ui/importing.py:284
+#: ../qt/aqt/importing.py:283
 msgid "mapped to <b>Tags</b>"
 msgstr ""
 
-#: ../qt/ankiqt/forms/deckproperties.py:457
-#: ../qt/ankiqt/forms/deckproperties.py:464
-msgid "minutes"
+#: ../qt/aqt/forms/preferences.py:253 ../qt/aqt/forms/preferences.py:255
+msgid "mins"
 msgstr ""
 
-#: ../qt/ankiqt/ui/main.py:922
-msgid "mydeck"
+#: ../qt/aqt/forms/dconf.py:383
+msgid "seconds"
 msgstr ""
 
-#: ../qt/ankiqt/forms/cardlist.py:325
-msgid "toolBar"
-msgstr ""
-
-#: ../qt/ankiqt/forms/deckproperties.py:447
-#: ../qt/ankiqt/forms/deckproperties.py:448
-#: ../qt/ankiqt/forms/deckproperties.py:449
+#: ../qt/aqt/forms/reschedule.py:78
 msgid "~"
 msgstr ""
