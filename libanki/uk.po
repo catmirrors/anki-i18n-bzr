@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: anki\n"
 "Report-Msgid-Bugs-To: FULL NAME <EMAIL@ADDRESS>\n"
-"POT-Creation-Date: 2011-04-07 17:58+0900\n"
+"POT-Creation-Date: 2012-01-11 17:33+0900\n"
 "PO-Revision-Date: 2011-12-04 23:52+0000\n"
 "Last-Translator: V0id <Unknown>\n"
 "Language-Team: Ukrainian <uk@li.org>\n"
@@ -16,38 +16,52 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
 "n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
-"X-Launchpad-Export-Date: 2011-12-06 05:30+0000\n"
-"X-Generator: Launchpad (build 14435)\n"
+"X-Launchpad-Export-Date: 2012-01-12 05:48+0000\n"
+"X-Generator: Launchpad (build 14640)\n"
 
-#: ../lib/anki/sound.py:278
-msgid ""
-"\n"
-"Error processing audio.\n"
-"\n"
-"If you're on Linux and don't have sox 14.1+, you\n"
-"need to disable normalization. See the wiki.\n"
-"\n"
-"Command was:\n"
+#: ../lib/anki/stats.py:502
+msgid "% Correct"
 msgstr ""
-"\n"
-"Помилка обробки аудіо.\n"
-"\n"
-"Якщо ви користуєтесь Linux та не маєте sox 14.1+, вам\n"
-"необхідно відключити нормалізацію. Загляньте в wiki.\n"
-"\n"
-"Команда була:\n"
 
-#: ../lib/anki/stats.py:272 ../lib/anki/stats.py:279 ../lib/anki/stats.py:302
+#: ../lib/anki/stats.py:377
+msgid "% Total"
+msgstr ""
+
+#: ../lib/anki/stats.py:692
 #, python-format
-msgid "%s ago"
-msgstr "%s тому"
+msgid "%(a)d %(b)s/day"
+msgstr ""
 
-#: ../lib/anki/deck.py:1688
+#: ../lib/anki/stats.py:263
+#, python-format
+msgid "%(tot)s %(unit)s"
+msgstr ""
+
+#: ../lib/anki/stats.py:509
+msgid "%Correct"
+msgstr ""
+
+#: ../lib/anki/importing/anki2.py:237
+#, python-format
+msgid "%d cards imported."
+msgstr ""
+
+#: ../lib/anki/importing/anki2.py:244
+#, python-format
+msgid "%d media imported."
+msgstr ""
+
+#: ../lib/anki/stats.py:167
+#, python-format
+msgid "%d reviews"
+msgstr ""
+
+#: ../lib/anki/models.py:189
 #, python-format
 msgid "%s copy"
 msgstr "копія %s"
 
-#: ../lib/anki/utils.py:35
+#: ../lib/anki/utils.py:27
 #, python-format
 msgid "%s day"
 msgid_plural "%s days"
@@ -55,7 +69,7 @@ msgstr[0] "%s день"
 msgstr[1] "%s дні"
 msgstr[2] "%s днів"
 
-#: ../lib/anki/utils.py:44
+#: ../lib/anki/utils.py:36
 #, python-format
 msgid "%s day<!--after-->"
 msgid_plural "%s days<!--after-->"
@@ -63,7 +77,7 @@ msgstr[0] "%s день<!--after-->"
 msgstr[1] "%s дні<!--after-->"
 msgstr[2] "%s днів<!--after-->"
 
-#: ../lib/anki/utils.py:36
+#: ../lib/anki/utils.py:28
 #, python-format
 msgid "%s hour"
 msgid_plural "%s hours"
@@ -71,7 +85,7 @@ msgstr[0] "%s година"
 msgstr[1] "%s години"
 msgstr[2] "%s годин"
 
-#: ../lib/anki/utils.py:45
+#: ../lib/anki/utils.py:37
 #, python-format
 msgid "%s hour<!--after-->"
 msgid_plural "%s hours<!--after-->"
@@ -79,7 +93,7 @@ msgstr[0] "%s година<!--after-->"
 msgstr[1] "%s години<!--after-->"
 msgstr[2] "%s годин<!--after-->"
 
-#: ../lib/anki/utils.py:37
+#: ../lib/anki/utils.py:29
 #, python-format
 msgid "%s minute"
 msgid_plural "%s minutes"
@@ -87,7 +101,7 @@ msgstr[0] "%s хвилина"
 msgstr[1] "%s хвилини"
 msgstr[2] "%s хвилин"
 
-#: ../lib/anki/utils.py:46
+#: ../lib/anki/utils.py:38
 #, python-format
 msgid "%s minute<!--after-->"
 msgid_plural "%s minutes<!--after-->"
@@ -95,7 +109,7 @@ msgstr[0] "%s хвилина<!--after-->"
 msgstr[1] "%s хвилини<!--after-->"
 msgstr[2] "%s хвилин<!--after-->"
 
-#: ../lib/anki/utils.py:34
+#: ../lib/anki/utils.py:26
 #, python-format
 msgid "%s month"
 msgid_plural "%s months"
@@ -103,7 +117,7 @@ msgstr[0] "%s місяць"
 msgstr[1] "%s місяці"
 msgstr[2] "%s місяців"
 
-#: ../lib/anki/utils.py:43
+#: ../lib/anki/utils.py:35
 #, python-format
 msgid "%s month<!--after-->"
 msgid_plural "%s months<!--after-->"
@@ -111,7 +125,7 @@ msgstr[0] "%s місяць<!--after-->"
 msgstr[1] "%s місяці<!--after-->"
 msgstr[2] "%s місяців<!--after-->"
 
-#: ../lib/anki/utils.py:38
+#: ../lib/anki/utils.py:30
 #, python-format
 msgid "%s second"
 msgid_plural "%s seconds"
@@ -119,7 +133,7 @@ msgstr[0] "%s секунда"
 msgstr[1] "%s секунди"
 msgstr[2] "%s секунд"
 
-#: ../lib/anki/utils.py:47
+#: ../lib/anki/utils.py:39
 #, python-format
 msgid "%s second<!--after-->"
 msgid_plural "%s seconds<!--after-->"
@@ -127,7 +141,7 @@ msgstr[0] "%s секунда<!--after-->"
 msgstr[1] "%s секунди<!--after-->"
 msgstr[2] "%s секунд<!--after-->"
 
-#: ../lib/anki/utils.py:33
+#: ../lib/anki/utils.py:25
 #, python-format
 msgid "%s year"
 msgid_plural "%s years"
@@ -135,7 +149,7 @@ msgstr[0] "%s рік"
 msgstr[1] "%s роки"
 msgstr[2] "%s років"
 
-#: ../lib/anki/utils.py:42
+#: ../lib/anki/utils.py:34
 #, python-format
 msgid "%s year<!--after-->"
 msgid_plural "%s years<!--after-->"
@@ -143,747 +157,506 @@ msgstr[0] "%s рік<!--after-->"
 msgstr[1] "%s роки<!--after-->"
 msgstr[2] "%s років<!--after-->"
 
-#: ../lib/anki/utils.py:53
+#: ../lib/anki/utils.py:45
 #, python-format
 msgid "%sd"
 msgstr "%sd"
 
-#: ../lib/anki/utils.py:54
+#: ../lib/anki/utils.py:46
 #, python-format
 msgid "%sh"
 msgstr "%sh"
 
-#: ../lib/anki/utils.py:52 ../lib/anki/utils.py:55
+#: ../lib/anki/utils.py:47
 #, python-format
 msgid "%sm"
 msgstr "%sm"
 
-#: ../lib/anki/utils.py:56
+#: ../lib/anki/utils.py:44
+#, python-format
+msgid "%smo"
+msgstr ""
+
+#: ../lib/anki/utils.py:48
 #, python-format
 msgid "%ss"
 msgstr "%ss"
 
-#: ../lib/anki/utils.py:51
+#: ../lib/anki/utils.py:43
 #, python-format
 msgid "%sy"
 msgstr "%sy"
 
-#: ../lib/anki/importing/csvfile.py:48
+#: ../lib/anki/importing/csvfile.py:41
 #, python-format
 msgid "'%(row)s' had %(num1)d fields, expected %(num2)d"
 msgstr "'%(row)s' вміщує %(num1)d полів, очікуючих %(num2)d"
 
-#: ../lib/anki/stats.py:349 ../lib/anki/stats.py:353 ../lib/anki/stats.py:357
-#, python-format
-msgid "(%(partOf)d of %(totalSum)d)"
-msgstr "(%(partOf)d з %(totalSum)d)"
-
-#: ../lib/anki/stats.py:426 ../lib/anki/stats.py:429 ../lib/anki/stats.py:432
-#: ../lib/anki/stats.py:435 ../lib/anki/stats.py:438 ../lib/anki/stats.py:448
-#: ../lib/anki/stats.py:451 ../lib/anki/stats.py:454 ../lib/anki/stats.py:457
-#: ../lib/anki/stats.py:460
-#, python-format
-msgid "<b>%(a)d</b> (<b>%(b)s</b>/day)"
-msgstr "<b>%(a)d</b> (<b>%(b)s</b>/day)"
-
-#: ../lib/anki/stats.py:423
-#, python-format
-msgid "<b>%(a)s</b>/day, <b>%(b)s</b>/mon"
-msgstr "<b>%(a)s</b>/day, <b>%(b)s</b>/mon"
-
-#: ../lib/anki/deck.py:1148
-#, python-format
-msgid ""
-"<div style=\"white-space: normal;\">\n"
-"<h1>Congratulations!</h1>You have finished for now.<br><br>\n"
-"%(next)s\n"
-"%(spaceSusp)s\n"
-"</div>"
+#: ../lib/anki/stats.py:506
+msgid "10AM"
 msgstr ""
-"<div style=\"white-space: normal;\">\n"
-"<h1>Вітаємо!</h1>Ви завершили.<br><br>\n"
-"%(next)s\n"
-"%(spaceSusp)s\n"
-"</div>"
 
-#: ../lib/anki/deck.py:1070
-#, python-format
-msgid ""
-"<style>b { color: #00f; }</style>\n"
-"At this time tomorrow:<br>\n"
-"%(wait)s<br>\n"
-"%(new)s"
+#: ../lib/anki/stats.py:507
+msgid "10PM"
 msgstr ""
-"<style>b { color: #00f; }</style>\n"
-"Завтра в це же час:<br>\n"
-"%(wait)s<br>\n"
-"%(new)s"
 
-#: ../lib/anki/sync.py:252
-#, python-format
-msgid ""
-"<table>\n"
-"<tr><td><b>Added/Changed&nbsp;&nbsp;&nbsp;</b></td>\n"
-"<td><b>Here&nbsp;&nbsp;&nbsp;</b></td><td><b>Server</b></td></tr>\n"
-"<tr><td>Cards</td><td>%(lc)d</td><td>%(rc)d</td></tr>\n"
-"<tr><td>Facts</td><td>%(lf)d</td><td>%(rf)d</td></tr>\n"
-"<tr><td>Models</td><td>%(lm)d</td><td>%(rm)d</td></tr>\n"
-"<tr><td>Stats</td><td>%(ls)s</td><td>%(rs)s</td></tr>\n"
-"</table>"
+#: ../lib/anki/stats.py:507
+msgid "3AM"
 msgstr ""
-"<table>\n"
-"<tr><td><b>Додано/Змінено&nbsp;&nbsp;&nbsp;</b></td>\n"
-"<td><b>Here&nbsp;&nbsp;&nbsp;</b></td><td><b>Server</b></td></tr>\n"
-"<tr><td>Карток</td><td>%(lc)d</td><td>%(rc)d</td></tr>\n"
-"<tr><td>Фактів</td><td>%(lf)d</td><td>%(rf)d</td></tr>\n"
-"<tr><td>Моделей</td><td>%(lm)d</td><td>%(rm)d</td></tr>\n"
-"<tr><td>Стартів</td><td>%(ls)s</td><td>%(rs)s</td></tr>\n"
-"</table>"
 
-#: ../lib/anki/stats.py:265
+#: ../lib/anki/stats.py:506
+msgid "4AM"
+msgstr ""
+
+#: ../lib/anki/stats.py:507
+msgid "4PM"
+msgstr ""
+
+#: ../lib/anki/stats.py:256
+#, python-format
+msgid "<b>%(pct)d%%</b> (%(x)s of %(y)s)"
+msgstr ""
+
+#: ../lib/anki/stats.py:553
+msgid ""
+"A card's <i>ease factor</i> is the size of the next interval when you answer "
+"\"good\" on a review."
+msgstr ""
+
+#: ../lib/anki/stats.py:25
 msgid "Added"
 msgstr "Додано"
 
-#: ../lib/anki/exporting.py:69 ../lib/anki/exporting.py:272
-#: ../lib/anki/importing/__init__.py:368
+#: ../lib/anki/stats.py:376
+msgid "All Types"
+msgstr ""
+
+#: ../lib/anki/importing/__init__.py:14
+msgid "Anki 1.2 Deck (*.anki)"
+msgstr ""
+
+#: ../lib/anki/importing/__init__.py:13
+msgid "Anki 2.0 Collection (*.anki2)"
+msgstr ""
+
+#: ../lib/anki/exporting.py:59
+msgid "Anki Collection (*.anki)"
+msgstr ""
+
+#: ../lib/anki/exporting.py:216
 msgid "Anki Deck (*.anki)"
 msgstr "Колода формату Anki(*.anki)"
 
-#: ../lib/anki/deck.py:774
-msgid "Answer Card"
-msgstr "Карток з відповідями"
+#: ../lib/anki/stats.py:423
+msgid "Answer Buttons"
+msgstr ""
 
-#: ../lib/anki/stats.py:418
-msgid "Average Added"
-msgstr "Середнє доданих"
+#: ../lib/anki/stats.py:225 ../lib/anki/stats.py:431
+msgid "Answers"
+msgstr ""
 
-#: ../lib/anki/stats.py:395
-msgid "Average Daily Reviews"
-msgstr "Середньодобові звіти"
+#: ../lib/anki/stats.py:168
+msgid "Average"
+msgstr ""
 
-#: ../lib/anki/stats.py:442
-msgid "Average New Seen"
-msgstr "Середнє вперше побачених"
-
-#: ../lib/anki/stats.py:289
+#: ../lib/anki/stats.py:47
 msgid "Average Time"
 msgstr "Середній час"
 
-#: ../lib/anki/stats.py:467
-#, python-format
-msgid "Average factor: %.2f"
-msgstr "Середнєзначення: %.2f"
+#: ../lib/anki/stats.py:550
+msgid "Average ease factor"
+msgstr ""
 
-#: ../lib/anki/stats.py:344
-msgid "Average interval: "
-msgstr "Середній інтервал: "
+#: ../lib/anki/stats.py:383
+msgid "Average interval"
+msgstr ""
 
-#: ../lib/anki/stdmodels.py:31
+#: ../lib/anki/stats.py:268
+msgid "Average over studied"
+msgstr ""
+
+#: ../lib/anki/stdmodels.py:17
+msgid "Back"
+msgstr ""
+
+#: ../lib/anki/stdmodels.py:14 ../lib/anki/stdmodels.py:26
 msgid "Basic"
 msgstr "Основне"
 
-#: ../lib/anki/deck.py:3190
-#, python-format
-msgid ""
-"Because '%s' has been moved or copied, automatic synchronisation has been "
-"disabled (ERR-0100).\n"
-"\n"
-"You can disable this check in Settings>Preferences>Network."
+#: ../lib/anki/stats.py:53
+msgid "Card Deck"
 msgstr ""
-"Так як '%s' був переміщений чи скопійований, автоматична синхронізація була "
-"вимкнена (ERR-0100).\n"
-"\n"
-"Ви можете вимкнути цю перевірку в  Установки>Налаштування>Мережа."
 
-#: ../lib/anki/stats.py:464
-msgid "Card Ease"
-msgstr "Легкість карти"
+#: ../lib/anki/stats.py:51
+msgid "Card Type"
+msgstr ""
 
-#: ../lib/anki/stats.py:335
-msgid "Card Maturity"
-msgstr "Завершеність карт"
+#: ../lib/anki/stats.py:594
+msgid "Cards"
+msgstr ""
 
-#: ../lib/anki/stats.py:293
-msgid "Card Template"
-msgstr "Шаблон карт"
+#: ../lib/anki/stats.py:556
+msgid "Cards Types"
+msgstr ""
 
-#: ../lib/anki/exporting.py:273
+#: ../lib/anki/exporting.py:217
 msgid "Cards in tab-separated text file (*.txt)"
 msgstr ""
 "Текстовий фай з картками розділеними символом табуляції - TAB (*.txt)"
 
-#: ../lib/anki/deck.py:3378
-msgid ""
-"Cards with corrupt or missing facts have been placed into new facts. Your "
-"scheduling info and card content has been preserved, but the original layout "
-"of the facts has been lost."
-msgstr ""
-"Картки з пошкодженими чи втраченими фактами були переміщені в нові факти. "
-"Ваша інформація з планування та вмісту картки була збережена, але "
-"оригінальна прив'язка до факту була втрачена."
-
-#: ../lib/anki/models.py:28
+#: ../lib/anki/consts.py:65
 msgid "Center"
 msgstr "Центр"
 
-#: ../lib/anki/stats.py:268
-msgid "Changed"
-msgstr "Змінена"
+#: ../lib/anki/stdmodels.py:33 ../lib/anki/stdmodels.py:40
+#: ../lib/anki/stdmodels.py:53
+msgid "Cloze"
+msgstr ""
 
-#: ../lib/anki/deck.py:1751
-msgid "Changing cards..."
-msgstr "Зміна карток..."
+#: ../lib/anki/collection.py:589
+msgid "Collection is corrupt. Please see the manual."
+msgstr ""
 
-#: ../lib/anki/deck.py:1711
-msgid "Changing fields..."
-msgstr "Зміна полів..."
+#: ../lib/anki/sched.py:723
+msgid "Congratulations! You have finished for now."
+msgstr ""
 
-#: ../lib/anki/media.py:154
-msgid "Check Media DB"
-msgstr "Перевірка медіа БД"
+#: ../lib/anki/stats.py:451
+#, python-format
+msgid "Correct: <b>%(pct)0.2f%%</b><br>(%(good)d of %(tot)d)"
+msgstr ""
 
-#: ../lib/anki/deck.py:3245
-msgid "Checking integrity..."
-msgstr "Перевірка цілісності..."
-
-#: ../lib/anki/deck.py:3255
-msgid "Checking schema..."
-msgstr "Перевірка схеми..."
-
-#: ../lib/anki/stats.py:347
-msgid "Correct Answers"
-msgstr "Правильний відповідей"
-
-#: ../lib/anki/importing/csvfile.py:91
+#: ../lib/anki/importing/csvfile.py:86
 msgid "Couldn't determine format of file."
 msgstr "Неможливо визначити формат файлу."
 
-#: ../lib/anki/importing/__init__.py:370
-msgid "CueCard Deck (*.wcu)"
-msgstr "Колода формату 'CueCard' (*.wcu)"
-
-#: ../lib/anki/deck.py:4517
-msgid "Custom failed cards handling"
-msgstr "Користувацька обробка невдалих карт"
-
-#: ../lib/anki/deck.py:3248
-msgid ""
-"Database file is damaged.\n"
-"Please restore from automatic backup (see FAQ)."
+#: ../lib/anki/stats.py:222 ../lib/anki/stats.py:235
+msgid "Cram"
 msgstr ""
-"Пошкоджений файл з БД.\n"
-"Будь ласка відновіть його з бекапу\n"
-"(Процедуру відновлення дивіться в  'часто задаваємих питаннях' FAQ)."
 
-#: ../lib/anki/stats.py:319
-msgid "Deck Statistics"
-msgstr "Статистика колоди"
+#: ../lib/anki/stats.py:151
+msgid "Cumulative"
+msgstr ""
 
-#: ../lib/anki/stats.py:320
-#, python-format
-msgid "Deck created: <b>%s</b> ago<br>"
-msgstr "Колода створена: <b>%s</b> тому<br>"
+#: ../lib/anki/collection.py:603
+msgid "Database rebuilt and optimized."
+msgstr ""
 
-#: ../lib/anki/deck.py:4467
-msgid "Deck is corrupt."
-msgstr "Колода пошкоджена"
+#: ../lib/anki/stats.py:255
+msgid "Days studied"
+msgstr ""
 
-#: ../lib/anki/stats.py:390 ../lib/anki/stats.py:400 ../lib/anki/stats.py:423
-msgid "Deck life"
-msgstr "Час життя колоди"
+#: ../lib/anki/decks.py:24 ../lib/anki/storage.py:147
+msgid "Default"
+msgstr ""
 
-#: ../lib/anki/deck.py:3669
-msgid "Deck missing core table"
-msgstr "Головна таблиця в колоді відсутня"
+#: ../lib/anki/stats.py:374
+msgid "Delays until reviews are shown again."
+msgstr ""
 
-#: ../lib/anki/deck.py:3258
-msgid "Deck was missing a model"
-msgstr "В колоді відсутня модель"
-
-#: ../lib/anki/deck.py:3327
-#, python-format
-msgid "Deleted %d dangling field"
-msgid_plural "Deleted %d dangling fields"
-msgstr[0] "Видалене %d непотрібне поле"
-msgstr[1] "Видалено %d непотрібних поля"
-msgstr[2] "Видалено %d непотрібних полів"
-
-#: ../lib/anki/deck.py:3282
-#, python-format
-msgid "Deleted %d fact with missing fields"
-msgid_plural "Deleted %d facts with missing fields"
-msgstr[0] "Видалена %d група з відсутнім полем"
-msgstr[1] "Видалено %d групи з відсутніми полями"
-msgstr[2] "Видалено %d груп з відсутніми полями"
-
-#: ../lib/anki/deck.py:3318
-#, python-format
-msgid "Deleted %d fact with no cards"
-msgid_plural "Deleted %d facts with no cards"
-msgstr[0] "Видалена %d група не вміщуюча карток"
-msgstr[1] "Видалено %d групи не вміщуючі карток"
-msgstr[2] "ВИдалено %d груп не вміщуючих карток"
-
-#: ../lib/anki/deck.py:3272
-#, python-format
-msgid "Deleted %d field with missing field model"
-msgid_plural "Deleted %d fields with missing field model"
-msgstr[0] "Видалена %d запис з вітсутньою моделлю"
-msgstr[1] "ВИдалено %d записи з вітсутніми моделями"
-msgstr[2] "ВИдалено %d записів з вітсутніми моделями"
-
-#: ../lib/anki/importing/__init__.py:372
-msgid "DingsBums?! Deck (*.dbxml)"
-msgstr "Колода DingsBums?! (*.dbxml)"
-
-#: ../lib/anki/media.py:274
-#, python-format
-msgid "Download %d..."
-msgstr "Завантаження %d..."
-
-#: ../lib/anki/stats.py:275
+#: ../lib/anki/stats.py:39
 msgid "Due"
 msgstr "Очікується"
 
-#: ../lib/anki/stats.py:277
+#: ../lib/anki/stats.py:41
 msgid "Ease"
 msgstr "Легкість"
 
-#: ../lib/anki/latex.py:91
+#: ../lib/anki/latex.py:108
 #, python-format
-msgid "Error executing %s.\n"
-msgstr "Помилка при виконанні %s.\n"
+msgid "Error executing %s."
+msgstr ""
 
-#: ../lib/anki/exporting.py:82 ../lib/anki/exporting.py:194
-#: ../lib/anki/exporting.py:233
-msgid "Exporting..."
-msgstr "Експортування..."
-
-#: ../lib/anki/exporting.py:274
-msgid "Facts in tab-separated text file (*.txt)"
-msgstr "Факти розділені табуляцією 'ТАВ' в текстових файлах"
-
-#: ../lib/anki/media.py:245
+#: ../lib/anki/sound.py:210
 #, python-format
-msgid "File %d..."
-msgstr "Файл %d..."
+msgid "Error running %s"
+msgstr ""
 
-#: ../lib/anki/deck.py:3724
-msgid "File is in use by another process"
-msgstr "Файл зайнятий іншим процесом"
-
-#: ../lib/anki/importing/csvfile.py:97
+#: ../lib/anki/importing/csvfile.py:92
 msgid "File is not encoded in UTF-8."
 msgstr "Файл не підтримує UTF-8"
 
-#: ../lib/anki/stats.py:267
+#: ../lib/anki/importing/anki1.py:17
+msgid ""
+"File is old or damaged; please run Tools>Advanced>Check DB in Anki 1.2 first."
+msgstr ""
+
+#: ../lib/anki/stats.py:31
 msgid "First Review"
 msgstr "Вперше побачена"
 
-#: ../lib/anki/stats.py:356
-msgid "First-seen cards:"
-msgstr "Вперше побачені картки:"
+#: ../lib/anki/stats.py:154
+msgid "Forecast"
+msgstr ""
 
-#: ../lib/anki/latex.py:96
+#: ../lib/anki/stdmodels.py:19
+msgid "Forward"
+msgstr ""
+
+#: ../lib/anki/stdmodels.py:15
+msgid "Front"
+msgstr ""
+
+#: ../lib/anki/latex.py:115
 msgid "Have you installed latex and dvipng?"
 msgstr "Ви встановили latex та dvipng?"
 
-#: ../lib/anki/stats.py:469
-#, python-format
-msgid "Highest factor: %.2f"
-msgstr "Найбільше значення: %.2f"
+#: ../lib/anki/stats.py:551
+msgid "Highest ease factor"
+msgstr ""
 
-#: ../lib/anki/importing/anki10.py:30 ../lib/anki/importing/dingsbums.py:200
-#: ../lib/anki/importing/__init__.py:62
-msgid "Importing..."
-msgstr "Імпорт..."
+#: ../lib/anki/stats.py:499
+msgid "Hourly Retention"
+msgstr ""
 
-#: ../lib/anki/stats.py:381 ../lib/anki/stats.py:410 ../lib/anki/stats.py:432
-#: ../lib/anki/stats.py:454
-msgid "In last 3 months"
-msgstr "За останні 3 місяці"
+#: ../lib/anki/stats.py:240
+msgid "Hours"
+msgstr ""
 
-#: ../lib/anki/stats.py:384 ../lib/anki/stats.py:412 ../lib/anki/stats.py:435
-#: ../lib/anki/stats.py:457
-msgid "In last 6 months"
-msgstr "За останні 6 місяців"
+#: ../lib/anki/stats.py:270
+msgid "If you studied every day"
+msgstr ""
 
-#: ../lib/anki/stats.py:378 ../lib/anki/stats.py:408 ../lib/anki/stats.py:429
-#: ../lib/anki/stats.py:451
-msgid "In last month"
-msgstr "За останній ймісяць"
-
-#: ../lib/anki/stats.py:375 ../lib/anki/stats.py:406 ../lib/anki/stats.py:426
-#: ../lib/anki/stats.py:448
-msgid "In last week"
-msgstr "За останній тиждень"
-
-#: ../lib/anki/stats.py:387 ../lib/anki/stats.py:414 ../lib/anki/stats.py:438
-#: ../lib/anki/stats.py:460
-msgid "In last year"
-msgstr "За останній рік"
-
-#: ../lib/anki/stats.py:404
-msgid "In next month"
-msgstr "В наступному місяці"
-
-#: ../lib/anki/stats.py:402
-msgid "In next week"
-msgstr "На наступному тижні"
-
-#: ../lib/anki/stats.py:276
+#: ../lib/anki/stats.py:40
 msgid "Interval"
 msgstr "Інтервал"
 
-#: ../lib/anki/stats.py:280
-msgid "Last Due"
-msgstr "Остання очікувана"
+#: ../lib/anki/stats.py:373
+msgid "Intervals"
+msgstr ""
 
-#: ../lib/anki/stats.py:284
-msgid "Last Ease"
-msgstr "Остання легкість"
+#: ../lib/anki/stats.py:32
+msgid "Latest Review"
+msgstr ""
 
-#: ../lib/anki/stats.py:283
-msgid "Last Interval"
-msgstr "Останній інтервал"
+#: ../lib/anki/stats.py:221 ../lib/anki/stats.py:234
+msgid "Learn"
+msgstr ""
 
-#: ../lib/anki/models.py:29
+#: ../lib/anki/stats.py:426
+msgid "Learning"
+msgstr ""
+
+#: ../lib/anki/consts.py:66
 msgid "Left"
 msgstr "Зліва"
 
-#: ../lib/anki/stats.py:465
-#, python-format
-msgid "Lowest factor: %.2f"
-msgstr "Найменьше значення: %.2f"
+#: ../lib/anki/stats.py:384
+msgid "Longest interval"
+msgstr ""
 
-#: ../lib/anki/stats.py:336
-msgid "Mature cards: <!--card count-->"
-msgstr "Вивчених карток: <!--card count-->"
+#: ../lib/anki/stats.py:549
+msgid "Lowest ease factor"
+msgstr ""
 
-#: ../lib/anki/stats.py:348
-msgid "Mature cards: <!--correct answers-->"
-msgstr "Вивчених карток: <!--correct answers-->"
+#: ../lib/anki/stats.py:146 ../lib/anki/stats.py:218 ../lib/anki/stats.py:231
+#: ../lib/anki/stats.py:428 ../lib/anki/stats.py:535
+msgid "Mature"
+msgstr ""
 
-#: ../lib/anki/importing/__init__.py:202
+#: ../lib/anki/stats.py:237
+msgid "Minutes"
+msgstr ""
+
+#: ../lib/anki/importing/cardimp.py:176
 #, python-format
 msgid "Missing required/unique field '%(field)s'"
 msgstr "Не вистачає деяких унікальних полів'%(field)s'"
 
-#: ../lib/anki/importing/__init__.py:369
-msgid "Mnemosyne Deck (*.mem)"
-msgstr "Колода формату 'Mnemosyne' (*.mem)"
-
-#: ../lib/anki/stats.py:292
-msgid "Model Tags"
-msgstr "Теґи моделі"
-
-#: ../lib/anki/deck.py:1085
-msgid "No cards are due."
-msgstr "Нема більш очікуваних карт."
-
-#: ../lib/anki/stats.py:317
-msgid "Please add some cards first."
+#: ../lib/anki/consts.py:51
+msgid "Mix new cards and reviews"
 msgstr ""
-"Статистика колоди - не доступна.\n"
-"Будьласка, добавте спершу картки чи відкрийте готову колду"
 
-#: ../lib/anki/importing/csvfile.py:45
+#: ../lib/anki/stats.py:54
+msgid "Note Deck"
+msgstr ""
+
+#: ../lib/anki/stats.py:52
+msgid "Note Type"
+msgstr ""
+
+#: ../lib/anki/stdmodels.py:36
+msgid "Notes"
+msgstr ""
+
+#: ../lib/anki/exporting.py:218
+msgid "Notes in tab-separated text file (*.txt)"
+msgstr ""
+
+#: ../lib/anki/importing/csvfile.py:38
 msgid "Please save in UTF-8 format. Click help for info."
 msgstr ""
 "Будь ласка збережіть в UTF-8 форматі. натисніть 'допомогу' для інформації."
 
-#: ../lib/anki/deck.py:3520
-msgid "Processing..."
-msgstr "Обробка..."
+#: ../lib/anki/stats.py:50
+msgid "Position"
+msgstr ""
 
-#: ../lib/anki/deck.py:3350
-msgid "Rebuilding QA cache..."
-msgstr "Перебудова QA кешу..."
+#: ../lib/anki/stats.py:220 ../lib/anki/stats.py:233
+msgid "Relearn"
+msgstr ""
 
-#: ../lib/anki/deck.py:3339
-msgid "Rebuilding tag cache..."
-msgstr "Перебудова кешу теґів..."
+#: ../lib/anki/collection.py:552
+msgid "Review"
+msgstr ""
 
-#: ../lib/anki/deck.py:3368
-msgid "Rebuilding types..."
-msgstr "Перебудова типів..."
+#: ../lib/anki/stats.py:201
+msgid "Review Count"
+msgstr ""
 
-#: ../lib/anki/stats.py:370
-msgid "Recent Work"
-msgstr "Остання робота"
+#: ../lib/anki/stats.py:202
+msgid "Review Time"
+msgstr ""
 
-#: ../lib/anki/deck.py:3291
-#, python-format
-msgid "Recovered %d card with missing fact"
-msgid_plural "Recovered %d cards with missing fact"
-msgstr[0] "Відновлено %d картку з втраченим  фактом"
-msgstr[1] "Відновлено %d картки з втраченими  фактами"
-msgstr[2] "Відновлено %d карток з втраченими  фактами"
+#: ../lib/anki/stats.py:500
+msgid "Review success rate for each hour of the day."
+msgstr ""
 
-#: ../lib/anki/deck.py:3301
-#, python-format
-msgid "Recovered %d card with no card template"
-msgid_plural "Recovered %d cards with no card template"
-msgstr[0] "Відновлено %d картку з відсутнім шаблоном карт"
-msgstr[1] "Відновлено %d картки з відсутнім шаблоном карт"
-msgstr[2] "Відновлено %d карток з відсутнім шаблоном карт"
-
-#: ../lib/anki/deck.py:3312
-#, python-format
-msgid "Recovered %d card with wrong card template"
-msgid_plural "Recovered %d cards with wrong card template"
-msgstr[0] "Відновлено %d картку з неправильним шаблоном карт"
-msgstr[1] "Відновлено %d картки з неправильним шаблоном карт"
-msgstr[2] "Відновлено %d карток з неправильним шаблоном карт"
-
-#: ../lib/anki/stdmodels.py:46
-msgid "Recovery"
-msgstr "Відновлення"
-
-#: ../lib/anki/deck.py:4504
-msgid "Review cards from largest interval"
-msgstr "Повторення карток з найбільшого інтервалу"
-
-#: ../lib/anki/deck.py:4505
-msgid "Review cards from smallest interval"
-msgstr "Повторення карток з найбільшого інтервалу"
-
-#: ../lib/anki/deck.py:4506
-msgid "Review cards in order due"
-msgstr "Перегляд карток в порядку очікування"
-
-#: ../lib/anki/deck.py:4507
-msgid "Review cards in random order"
-msgstr "Перегляд карток в випадковому порядку"
-
-#: ../lib/anki/stats.py:286
+#: ../lib/anki/stats.py:42
 msgid "Reviews"
 msgstr "Переляди"
 
-#: ../lib/anki/models.py:30
+#: ../lib/anki/consts.py:67
 msgid "Right"
 msgstr "Зправа"
 
-#: ../lib/anki/deck.py:4513
-msgid "Show failed cards at end"
-msgstr "Показувати невдалі картки в кінці"
+#: ../lib/anki/collection.py:605
+#, python-format
+msgid "Saved %dKB."
+msgstr ""
 
-#: ../lib/anki/deck.py:4514
-msgid "Show failed cards in 10 minutes"
-msgstr "Відобразити невдалі картки через 10 хвилин"
+#: ../lib/anki/consts.py:52
+msgid "Show new cards after reviews"
+msgstr ""
 
-#: ../lib/anki/deck.py:4516
-msgid "Show failed cards in 3 days"
-msgstr "Показувати невдалі картки через 3 дні"
-
-#: ../lib/anki/deck.py:4515
-msgid "Show failed cards in 8 hours"
-msgstr "Показати невдалі картки через 8 годин"
-
-#: ../lib/anki/deck.py:4512
-msgid "Show failed cards soon"
-msgstr "Показати невдалі картки найближчим часом"
-
-#: ../lib/anki/deck.py:4498
-msgid "Show new cards after all other cards"
-msgstr "Показувати нові картки після всіх інших карток"
-
-#: ../lib/anki/deck.py:4499
+#: ../lib/anki/consts.py:53
 msgid "Show new cards before reviews"
 msgstr "Показувати нові картки перед переглядом"
 
-#: ../lib/anki/deck.py:4491
+#: ../lib/anki/consts.py:46
 msgid "Show new cards in order added"
 msgstr "Показувати нові картки в порядку їх додавання"
 
-#: ../lib/anki/deck.py:4490
+#: ../lib/anki/consts.py:45
 msgid "Show new cards in random order"
 msgstr "Показувати нові картки у випадковому порядку"
 
-#: ../lib/anki/deck.py:4492
-msgid "Show new cards in reverse order added"
-msgstr "Показувати нові картки в зворотньому порядку"
+#: ../lib/anki/consts.py:59
+msgid "Sort by decreasing interval (slower)"
+msgstr ""
 
-#: ../lib/anki/deck.py:1145
-msgid "Some cards are inactive or suspended."
-msgstr "Деякі картки є неактивні або скинуті"
+#: ../lib/anki/consts.py:58
+msgid "Sort by due date"
+msgstr ""
 
-#: ../lib/anki/deck.py:4497
-msgid "Spread new cards out through reviews"
-msgstr "Розкидувати нові картки на основі перегляду"
+#: ../lib/anki/consts.py:60
+msgid "Sort by increasing interval (slower)"
+msgstr ""
 
-#: ../lib/anki/importing/__init__.py:371
+#: ../lib/anki/importing/__init__.py:15
 msgid "Supermemo XML export (*.xml)"
 msgstr "Експорт в формат 'Supermemo' (*.xml)"
 
-#: ../lib/anki/exporting.py:183 ../lib/anki/exporting.py:223
+#: ../lib/anki/stats.py:538
+msgid "Suspended"
+msgstr ""
+
+#: ../lib/anki/exporting.py:134 ../lib/anki/exporting.py:171
 msgid "Text files (*.txt)"
 msgstr "Текстові файли (*.txt)"
 
-#: ../lib/anki/importing/__init__.py:367
-msgid "Text separated by tabs or semicolons (*)"
-msgstr "Текст відмежований табами ТАВ чи комами (*)"
-
-#: ../lib/anki/importing/__init__.py:209
-msgid ""
-"The current importer only supports a single active card template. Please "
-"disable all but one card template."
+#: ../lib/anki/importing/__init__.py:12
+msgid "Text separated by tabs or semicolons (*.txt,*.csv)"
 msgstr ""
-"Поточний імпорт підтримує тільки один активний шаблон картки. Будь ласка, "
-"вимкніть усі, крім одного шаблону картки."
 
-#: ../lib/anki/deck.py:3264
-msgid "The current model didn't exist"
-msgstr "Поточна модель не існує"
+#: ../lib/anki/stats.py:557
+msgid "The division of cards in your deck(s)."
+msgstr ""
 
-#: ../lib/anki/importing/wcu.py:29
-msgid "The file was not in UTF8 format."
-msgstr "Файл не в UTF8 форматі"
+#: ../lib/anki/stats.py:224
+msgid "The number of questions you have answered."
+msgstr ""
 
-#: ../lib/anki/deck.py:1082
-#, python-format
-msgid "The next review is in <b>%s</b>."
-msgstr "Наступний перегляд буде в  <b>%s</b>."
+#: ../lib/anki/stats.py:155
+msgid "The number of reviews due in the future."
+msgstr ""
 
-#: ../lib/anki/deck.py:1138
-#, python-format
-msgid "There is <b>%d delayed</b> card."
-msgid_plural "There are <b>%d delayed</b> cards."
-msgstr[0] "<b>%d скинута </b> картка."
-msgstr[1] "<b>%d скинуті </b> картки."
-msgstr[2] "<b>%d скинутих </b> карток."
+#: ../lib/anki/stats.py:424
+msgid "The number of times you have pressed each button."
+msgstr ""
 
-#: ../lib/anki/deck.py:1075
-#, python-format
-msgid "There will be <b>%d new</b> card."
-msgid_plural "There will be <b>%d new</b> cards."
-msgstr[0] "Там буде <b>%d нова</b> картка."
-msgstr[1] "Там буде <b>%d нові</b> картки."
-msgstr[2] "Там буде <b>%d нових</b> карток."
+#: ../lib/anki/stats.py:242
+msgid "The time taken to answer the questions."
+msgstr ""
 
-#: ../lib/anki/deck.py:1078
-#, python-format
-msgid "There will be <b>%s review</b>."
-msgid_plural "There will be <b>%s reviews</b>."
-msgstr[0] "Там буде <b>%s повторення</b>."
-msgstr[1] "Там буде <b>%s повторення</b>."
-msgstr[2] "Там буде <b>%s повторень</b>."
+#: ../lib/anki/sched.py:734
+msgid ""
+"There are more new cards available, but the daily limit has been\n"
+"reached. You can increase the limit in the options, but please\n"
+"bear in mind that the more new cards you introduce, the higher\n"
+"your short-term review workload will become."
+msgstr ""
 
-#: ../lib/anki/stats.py:291
+#: ../lib/anki/sched.py:729
+msgid ""
+"Today's review limit has been reached, but there are still cards\n"
+"waiting to be reviewed. For optimum memory, consider increasing\n"
+"the daily limit in the options."
+msgstr ""
+
+#: ../lib/anki/stats.py:167 ../lib/anki/stats.py:263
+msgid "Total"
+msgstr ""
+
+#: ../lib/anki/stats.py:48
 msgid "Total Time"
 msgstr "Загальний час"
 
-#: ../lib/anki/stats.py:332
-msgid "Total number of cards:"
-msgstr "Загальна кількість карток:"
-
-#: ../lib/anki/stats.py:333
-msgid "Total number of facts:"
-msgstr "Загальна кількість фактів:"
-
-#: ../lib/anki/deck.py:1357
-msgid "Unknown"
-msgstr "Невідомий"
-
-#: ../lib/anki/stats.py:340
-msgid "Unseen cards:"
-msgstr "Непереглянутих карток:"
-
-#: ../lib/anki/media.py:280
-msgid "Updating cards..."
-msgstr "Оновлення карток ..."
-
-#: ../lib/anki/deck.py:3345
-msgid "Updating ordinals..."
-msgstr "Оновлення порядкових номерів..."
-
-#: ../lib/anki/deck.py:3342
-msgid "Updating priorities..."
-msgstr "Оновлення послідовності..."
-
-#: ../lib/anki/media.py:279
-msgid "Updating references..."
-msgstr "Оновлення посилань ..."
-
-#: ../lib/anki/importing/__init__.py:79
-msgid "Updating..."
-msgstr "Триває оновлення..."
-
-#: ../lib/anki/deck.py:3932
-msgid "Upgrading Deck..."
-msgstr "Оновлення колоди ..."
-
-#: ../lib/anki/deck.py:4309
-#, python-format
-msgid ""
-"When syncing, Anki now uses the same deck name on the server as the deck "
-"name on your computer. Because you had '%(dname)s' set to sync to "
-"'%(sname)s' on the server, syncing has been temporarily disabled.\n"
-"\n"
-"If you want to keep your changes to the online version, please use "
-"File>Download>Personal Deck to download the online version.\n"
-"\n"
-"If you want to keep the version on your computer, please enable syncing "
-"again via Settings>Deck Properties>Synchronisation.\n"
-"\n"
-"If you have syncing disabled in the preferences, you can ignore this "
-"message. (ERR-0101)"
+#: ../lib/anki/stats.py:545
+msgid "Total cards"
 msgstr ""
-"Під час синхронізації Anki виявила що зараз використовуються ідентичні "
-"колоди на сервері та на вашому комп'ютері. Так як ви маєте колоду "
-"'%(dname)s' назначену для синхронізації з колодою '%(sname)s' на сервері, "
-"синхронізація була тимчасово вимкнена.Якщо ви бажаєте застосувати зміни до "
-"локальної версії колоди, будь ласка використовуйте "
-"Файл>Завантаження>Персональні колоди для завантаження онлайн версії колоди.\n"
-"\n"
-"Якщо ви бажаєте використовувати версію на вашому комп'ютері як основну, будь "
-"ласка ввімкніть синхронізацію знову через Установки>Параметри "
-"колоди>Синхронізація.\n"
-"\n"
-"Якщо ви вимкнули синхронізаці колоди в налаштуваннях, будь ласка "
-"проігноруйте дане повідомлення. (ERR-0101)"
 
-#: ../lib/anki/stats.py:338
-msgid "Young cards: <!--card count-->"
-msgstr "Нових карток: <!--card count-->"
+#: ../lib/anki/stats.py:546
+msgid "Total notes"
+msgstr ""
 
-#: ../lib/anki/stats.py:352
-msgid "Young cards: <!--correct answers-->"
-msgstr "Нових карток: <!--correct answers-->"
+#: ../lib/anki/stats.py:503
+msgid "Trend"
+msgstr ""
 
-#: ../lib/anki/sync.py:243 ../lib/anki/sync.py:247
-msgid "all"
-msgstr "всі"
+#: ../lib/anki/stats.py:537
+msgid "Unseen"
+msgstr ""
 
-#: ../lib/anki/stats.py:401 ../lib/anki/stats.py:403 ../lib/anki/stats.py:405
-#: ../lib/anki/stats.py:407 ../lib/anki/stats.py:409 ../lib/anki/stats.py:411
-#: ../lib/anki/stats.py:413 ../lib/anki/stats.py:415
-msgid "cards/day"
-msgstr "карток/день"
+#: ../lib/anki/stats.py:147 ../lib/anki/stats.py:219 ../lib/anki/stats.py:232
+#: ../lib/anki/stats.py:427
+msgid "Young"
+msgstr ""
 
-#: ../lib/anki/stats.py:367
-msgid "day"
-msgid_plural "days"
-msgstr[0] "день"
-msgstr[1] "дні"
-msgstr[2] "днів"
+#: ../lib/anki/stats.py:536
+msgid "Young+Learn"
+msgstr ""
 
-#: ../lib/anki/stats.py:344
-msgid "days"
-msgstr "днів"
+#: ../lib/anki/stats.py:607
+msgid "d"
+msgstr ""
 
-#: ../lib/anki/stats.py:274
-#, python-format
-msgid "in %s"
-msgstr "в %s"
+#: ../lib/anki/stats.py:260
+msgid "hours"
+msgstr ""
 
-#: ../lib/anki/stats.py:366
-msgid "rep"
-msgid_plural "reps"
-msgstr[0] "повтор"
-msgstr[1] "повтори"
-msgstr[2] "повторів"
+#: ../lib/anki/stats.py:607
+msgid "m"
+msgstr ""
 
-#: ../lib/anki/deck.py:1113
-msgid "unknown"
-msgstr "невідомо"
+#: ../lib/anki/stats.py:244
+msgid "minutes"
+msgstr ""
+
+#: ../lib/anki/stats.py:169 ../lib/anki/stats.py:227
+msgid "reviews"
+msgstr ""
+
+#: ../lib/anki/stats.py:607
+msgid "w"
+msgstr ""
