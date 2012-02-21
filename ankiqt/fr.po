@@ -8,15 +8,15 @@ msgstr ""
 "Project-Id-Version: Anki 0.3\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2012-02-13 17:18+0900\n"
-"PO-Revision-Date: 2011-12-23 12:20+0000\n"
-"Last-Translator: AlexR <Unknown>\n"
+"PO-Revision-Date: 2012-02-20 16:09+0000\n"
+"Last-Translator: Sylvain <sylvaindurand@free.fr>\n"
 "Language-Team: LMS <anki_tradu@laurentsteffan.com>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
-"X-Launchpad-Export-Date: 2012-02-14 05:48+0000\n"
-"X-Generator: Launchpad (build 14781)\n"
+"X-Launchpad-Export-Date: 2012-02-21 05:58+0000\n"
+"X-Generator: Launchpad (build 14838)\n"
 "X-Poedit-Country: FRANCE\n"
 "X-Poedit-Language: French\n"
 "X-Poedit-SourceCharset: utf-8\n"
@@ -41,13 +41,13 @@ msgstr "%sur 10"
 #, python-format
 msgid "%(a)d of %(b)d note updated"
 msgid_plural "%(a)d of %(b)d notes updated"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%(a)d sur %(b)d note mise à jour."
+msgstr[1] "%(a)d sur %(b)d notes mises à jour."
 
 #: ../qt/aqt/sync.py:54
 #, python-format
 msgid "%(a)dKB up, %(b)dKB down"
-msgstr ""
+msgstr "%(a)dKB montant, %(b)dKB descendant"
 
 #: ../qt/aqt/models.py:63
 #, python-format
@@ -76,7 +76,7 @@ msgstr[1] "%d sélectionnées"
 #: ../qt/aqt/clayout.py:33
 #, python-format
 msgid "%s Layout"
-msgstr ""
+msgstr "%s Présentation"
 
 #: ../qt/aqt/forms/main.py:135
 msgid "&About..."
@@ -84,15 +84,15 @@ msgstr "À &propos…"
 
 #: ../qt/aqt/forms/main.py:128
 msgid "&Add-ons"
-msgstr ""
+msgstr "&Greffons"
 
 #: ../qt/aqt/forms/main.py:136
 msgid "&Card Info"
-msgstr ""
+msgstr "Informations sur la carte"
 
 #: ../qt/aqt/forms/main.py:149
 msgid "&Check DB..."
-msgstr ""
+msgstr "&Vérifier la base de données..."
 
 #: ../qt/aqt/forms/browser.py:263
 msgid "&Cram..."
@@ -100,7 +100,7 @@ msgstr "&Bachoter..."
 
 #: ../qt/aqt/forms/main.py:145
 msgid "&Disable All"
-msgstr ""
+msgstr "&Tout désactiver"
 
 #: ../qt/aqt/forms/browser.py:240 ../qt/aqt/forms/main.py:125
 msgid "&Edit"
@@ -108,7 +108,7 @@ msgstr "&Édition"
 
 #: ../qt/aqt/forms/main.py:144
 msgid "&Enable All"
-msgstr ""
+msgstr "&Tout activer"
 
 #: ../qt/aqt/forms/main.py:126
 msgid "&File"
@@ -148,11 +148,11 @@ msgstr "Carte &suivante"
 
 #: ../qt/aqt/forms/main.py:143
 msgid "&Open Add-ons Folder..."
-msgstr ""
+msgstr "Ouvrir le dossier des greffons"
 
 #: ../qt/aqt/forms/main.py:132
 msgid "&Preferences..."
-msgstr ""
+msgstr "&Préférences..."
 
 #: ../qt/aqt/forms/browser.py:253
 msgid "&Previous Card"
@@ -168,11 +168,11 @@ msgstr "&Rechercher"
 
 #: ../qt/aqt/forms/main.py:146
 msgid "&Support Anki..."
-msgstr ""
+msgstr "&Faire un don..."
 
 #: ../qt/aqt/forms/main.py:152
 msgid "&Switch Profile..."
-msgstr ""
+msgstr "&Changer de profil..."
 
 #: ../qt/aqt/forms/main.py:127
 msgid "&Tools"
@@ -184,7 +184,7 @@ msgstr "A&nnuler"
 
 #: ../qt/aqt/forms/main.py:141
 msgid "&Unused Media..."
-msgstr ""
+msgstr "&Médias inutilisés"
 
 #: ../qt/aqt/forms/importing.py:107
 msgid "&Update"
@@ -192,19 +192,19 @@ msgstr "&Actualiser"
 
 #: ../qt/aqt/browser.py:223 ../qt/aqt/browser.py:227
 msgid "(new)"
-msgstr ""
+msgstr "(nouveau)"
 
 #: ../qt/aqt/browser.py:257
 msgid "(susp.)"
-msgstr ""
+msgstr "(susp.)"
 
 #: ../qt/aqt/clayout.py:193
 msgid "(text is typed in here)"
-msgstr ""
+msgstr "(le texte est tapé ici)"
 
 #: ../qt/aqt/clayout.py:195
 msgid "(typing comparison appears here)"
-msgstr ""
+msgstr "(la comparaison apparaît ici)"
 
 #: ../qt/aqt/editor.py:671
 msgid "+"
@@ -212,15 +212,15 @@ msgstr "+"
 
 #: ../qt/aqt/browser.py:802
 msgid "0d"
-msgstr ""
+msgstr "0j"
 
 #: ../qt/aqt/forms/stats.py:80
 msgid "1 month"
-msgstr ""
+msgstr "1 mois"
 
 #: ../qt/aqt/forms/stats.py:81
 msgid "1 year"
-msgstr ""
+msgstr "1 an"
 
 #: ../qt/aqt/forms/preferences.py:273
 msgid "<a href=\"backups\">Open backup folder</a>"
@@ -229,17 +229,19 @@ msgstr "<a href=\"backups\">Ouvrir le dossier des archives</a>"
 #: ../qt/aqt/about.py:17
 #, python-format
 msgid "<a href='%s'>Visit website</a>"
-msgstr ""
+msgstr "<a href='%s'>Visiter le site internet</a>"
 
 #: ../qt/aqt/browser.py:783
 msgid "<b>%Y-%m-%d</b> @ %H:%M"
-msgstr ""
+msgstr "<b>%d/%m/%Y</b> @ %H:%M"
 
 #: ../qt/aqt/forms/preferences.py:270
 msgid ""
 "<b>Backups</b><br>Anki will create a backup of your collection each time it "
 "is closed or synchronized."
 msgstr ""
+"<b>Sauvegardes</b><br>Anki va créer une sauvegarde de votre collection à "
+"chaque fois qu'elle est fermée ou synchronisée."
 
 #: ../qt/aqt/forms/exporting.py:60
 msgid "<b>Export format</b>:"
@@ -282,6 +284,9 @@ msgid ""
 "<b>Proxy</b><br>If your system needs a proxy to access the internet, enter "
 "your details below. Leave \"Host\" blank to disable proxy support."
 msgstr ""
+"<b>Serveur mandataire</b><br>Si votre système a besoin d'un serveur "
+"mandataire (ou proxy) pour accéder à internet, entrer les informations de "
+"connexion ci-dessous. Laissez le champs \"Serveur\" pour le désactiver."
 
 #: ../qt/aqt/forms/findreplace.py:72
 msgid "<b>Replace With</b>:"
@@ -289,13 +294,16 @@ msgstr "<b>Remplacer par</b> :"
 
 #: ../qt/aqt/forms/preferences.py:259
 msgid "<b>Synchronisation</b>"
-msgstr ""
+msgstr "<b>Synchronisation</b>"
 
 #: ../qt/aqt/preferences.py:121
 msgid ""
 "<b>Synchronization</b><br>\n"
 "Not currently enabled; click the sync button in the main window to enable."
 msgstr ""
+"<b>Synchronisation</b><br>\n"
+"Actuellement désactivé ; cliquez sur le bouton de synchronisation dans la "
+"fenêtre principale pour l'activer."
 
 #: ../qt/aqt/getshared.py:137
 #, python-format
@@ -337,6 +345,10 @@ msgid ""
 "href=\"http://ankiweb.net/account/login\">sign up</a> for an account, then "
 "enter your details below."
 msgstr ""
+"<h1>Compte requis</h1>\n"
+"Un compte, gratuit, est nécessaire pour synchroniser votre collection. Merci "
+"de vous <a href=\"http://ankiweb.net/account/login\">inscrire</a> puis de "
+"rentrer vos informations."
 
 #: ../qt/aqt/update.py:56
 #, python-format
@@ -380,15 +392,15 @@ msgstr "Ajouter"
 
 #: ../qt/aqt/addcards.py:58
 msgid "Add (shortcut: ctrl+enter)"
-msgstr ""
+msgstr "Ajouter (raccourci : ctrl+entrée)"
 
 #: ../qt/aqt/editor.py:729
 msgid "Add Media"
-msgstr ""
+msgstr "Ajouter des médias"
 
 #: ../qt/aqt/forms/addmodel.py:49
 msgid "Add Note Type"
-msgstr ""
+msgstr "Ajouter un type de note"
 
 #: ../qt/aqt/browser.py:942 ../qt/aqt/browser.py:1451
 msgid "Add Tags"
@@ -442,6 +454,10 @@ msgid ""
 "the upgrade, so if you need to revert to the previous version of Anki, your\n"
 "decks will still be usable."
 msgstr ""
+"Anki 2 stocke vos données dans un nouveau format. Cet assistant\n"
+"va automatiquement convertir vos decks dans ce format. Ils seront\n"
+"sauvegardés avant cette mise à jour, et seront donc toujours utilisables\n"
+"avec une ancienne version d'Anki."
 
 #: ../qt/aqt/about.py:14
 msgid ""
@@ -454,10 +470,12 @@ msgstr ""
 #: ../qt/aqt/sync.py:62
 msgid "AnkiWeb ID or password was incorrect; please try again."
 msgstr ""
+"Votre identifiant AnkiWeb ou votre mot de passe sont incorrects ;  merci de "
+"réessayer."
 
 #: ../qt/aqt/sync.py:139
 msgid "AnkiWeb ID:"
-msgstr ""
+msgstr "Identifiant AnkiWeb :"
 
 #: ../qt/aqt/sync.py:112
 msgid ""
@@ -482,7 +500,7 @@ msgstr ""
 #: ../qt/aqt/deckbrowser.py:207
 #, python-format
 msgid "Are you sure you wish to delete all of the cards in %s?"
-msgstr ""
+msgstr "Êtes-vous sûr(e) de vouloir supprimer toutes les cartes de %s ?"
 
 #: ../qt/aqt/forms/dconf.py:366
 msgid "Assumed forgetting index"
@@ -523,7 +541,7 @@ msgstr ""
 
 #: ../qt/aqt/forms/preferences.py:276
 msgid "Backups"
-msgstr ""
+msgstr "Sauvegardes"
 
 #: ../qt/aqt/forms/preferences.py:258
 msgid "Basic"
@@ -539,26 +557,26 @@ msgstr ""
 
 #: ../qt/aqt/toolbar.py:41
 msgid "Browse"
-msgstr ""
+msgstr "Parcourir"
 
 #: ../qt/aqt/forms/browser.py:238
 msgid "Browser"
-msgstr ""
+msgstr "Explorateur"
 
 #: ../qt/aqt/browser.py:454
 #, python-format
 msgid "Browser (%(cur)d card shown; %(sel)s)"
 msgid_plural "Browser (%(cur)d cards shown; %(sel)s)"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Explorateur (%(cur)d carte affichée ; %(sel)s)"
+msgstr[1] "Explorateur (%(cur)d cartes affichées ; %(sel)s)"
 
 #: ../qt/aqt/forms/browseropts.py:71
 msgid "Browser Options"
-msgstr ""
+msgstr "Options de l'explorateur"
 
 #: ../qt/aqt/forms/browser.py:264
 msgid "Browser Options..."
-msgstr ""
+msgstr "Options de l'exploirateur..."
 
 #: ../qt/aqt/main.py:622
 msgid "Bury"
@@ -585,15 +603,15 @@ msgstr "Annuler"
 
 #: ../qt/aqt/browser.py:396
 msgid "Card"
-msgstr ""
+msgstr "Carte"
 
 #: ../qt/aqt/browser.py:397
 msgid "Card Deck"
-msgstr ""
+msgstr "Deck de la carte"
 
 #: ../qt/aqt/stats.py:31
 msgid "Card Info"
-msgstr ""
+msgstr "Information de la carte"
 
 #: ../qt/aqt/clayout.py:26
 msgid "Card Layout"
@@ -606,11 +624,11 @@ msgstr "Liste des cartes"
 #: ../qt/aqt/reviewer.py:514
 #, python-format
 msgid "Card was a <a href=\"%s\">leech</a>."
-msgstr ""
+msgstr "La carte était <a href=\"%s\">chronophage</a>"
 
 #: ../qt/aqt/editor.py:300
 msgid "Cards..."
-msgstr ""
+msgstr "Cartes..."
 
 #: ../qt/aqt/importing.py:287
 msgid "Change"
@@ -623,7 +641,7 @@ msgstr "Transformer %s en :"
 
 #: ../qt/aqt/browser.py:1450
 msgid "Change Deck"
-msgstr ""
+msgstr "Changer de paquet"
 
 #: ../qt/aqt/forms/browser.py:257
 msgid "Change Fact Type..."
