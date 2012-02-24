@@ -8,15 +8,15 @@ msgstr ""
 "Project-Id-Version: ankiqt_de_DE\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2012-02-13 17:18+0900\n"
-"PO-Revision-Date: 2012-02-20 13:23+0000\n"
-"Last-Translator: Kurt Lettmaier <k.lettmaier@onlinehome.de>\n"
+"PO-Revision-Date: 2012-02-23 14:23+0000\n"
+"Last-Translator: Roland Sieker <Unknown>\n"
 "Language-Team: polski <pl@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Launchpad-Export-Date: 2012-02-21 05:58+0000\n"
-"X-Generator: Launchpad (build 14838)\n"
+"X-Launchpad-Export-Date: 2012-02-24 04:53+0000\n"
+"X-Generator: Launchpad (build 14860)\n"
 
 #: ../qt/aqt/sound.py:18
 msgid "  Stop"
@@ -24,7 +24,7 @@ msgstr "  Stopp"
 
 #: ../qt/aqt/reviewer.py:518
 msgid " It has been suspended."
-msgstr " Es wurde ausgesetzt."
+msgstr " Sie wurde ausgesetzt."
 
 #: ../qt/aqt/forms/cram.py:85 ../qt/aqt/forms/dconf.py:354
 #: ../qt/aqt/forms/dconf.py:358 ../qt/aqt/forms/dconf.py:362
@@ -37,18 +37,18 @@ msgstr "%"
 #, python-format
 msgid "%(a)d of %(b)d note updated"
 msgid_plural "%(a)d of %(b)d notes updated"
-msgstr[0] ""
+msgstr[0] "%(a)d von %(b)d Notiz aktualisiert"
 msgstr[1] "%(a)d von %(b)d Notizen aktualisiert"
 
 #: ../qt/aqt/sync.py:54
 #, python-format
 msgid "%(a)dKB up, %(b)dKB down"
-msgstr ""
+msgstr "%(a)dKB auf den Server, %(b)dKB vom Server geladen"
 
 #: ../qt/aqt/models.py:63
 #, python-format
 msgid "%(name)s [%(notes)d notes]"
-msgstr ""
+msgstr "%(name)s [%(notes)d Notizen]"
 
 #: ../qt/aqt/getshared.py:115
 #, python-format
@@ -152,7 +152,7 @@ msgstr "&Einstellungen…"
 
 #: ../qt/aqt/forms/browser.py:253
 msgid "&Previous Card"
-msgstr "&Vorige Karte"
+msgstr "&Vorherige Karte"
 
 #: ../qt/aqt/forms/browser.py:243
 msgid "&Reschedule..."
@@ -192,7 +192,7 @@ msgstr "(neu)"
 
 #: ../qt/aqt/browser.py:257
 msgid "(susp.)"
-msgstr ""
+msgstr "(ausges.)"
 
 #: ../qt/aqt/clayout.py:193
 msgid "(text is typed in here)"
@@ -208,7 +208,7 @@ msgstr "+"
 
 #: ../qt/aqt/browser.py:802
 msgid "0d"
-msgstr ""
+msgstr "0d"
 
 #: ../qt/aqt/forms/stats.py:80
 msgid "1 month"
@@ -329,8 +329,8 @@ msgid ""
 "Error was:<pre>%s</pre>"
 msgstr ""
 "<b>Verbindung zum Server fehlgeschlagen.<br><br>\n"
-"Bitte die Netzwerkverbindung überprüfen oder in ein paar Minuten nochmals "
-"versuchen.</b><br>\n"
+"Bitte prüfen Sie die Netzwerkverbindung oder versuchen Sie es in ein paar "
+"Minuten erneut.</b><br>\n"
 "<br>\n"
 "Der Fehler war:<pre>%s</pre>"
 
@@ -341,6 +341,10 @@ msgid ""
 "href=\"http://ankiweb.net/account/login\">sign up</a> for an account, then "
 "enter your details below."
 msgstr ""
+"<h1>Anmeldung erforderlich</h1>\n"
+"Um Ihre Sammlung zu synchronisieren, melden Sie sich kostenlos bei <a "
+"href=\"http://ankiweb.net/account/login\">AnkiWeb</a> an. Anschließend geben "
+"Sie hier Ihre Anmeldedaten ein."
 
 #: ../qt/aqt/update.py:56
 #, python-format
@@ -385,7 +389,7 @@ msgstr "Hinzufügen"
 
 #: ../qt/aqt/addcards.py:58
 msgid "Add (shortcut: ctrl+enter)"
-msgstr "Hinzufügen (Shortcut: Strg+Eingabe)"
+msgstr "Hinzufügen (Tastenkürzel: Strg+Eingabe)"
 
 #: ../qt/aqt/editor.py:729
 msgid "Add Media"
@@ -422,8 +426,9 @@ msgid ""
 "An error occurred in a plugin. Please contact the plugin author.<br>\n"
 "Please do not file a bug report with Anki.<br>"
 msgstr ""
-"In einem Plugin ist ein Fehler aufgetreten. Bitte informiere den Autor.<br>\n"
-"des Plugins. Bitte schreibe keinen Fehlerbericht an Anki.<br><br>"
+"In einem Plugin ist ein Fehler aufgetreten. Bitte informieren Sie den Autor "
+"des Plugins.<br>\n"
+"Bitte schreiben Sie keinen Fehlerbericht an Anki.<br><br>"
 
 #: ../qt/aqt/errors.py:48
 msgid ""
@@ -434,6 +439,14 @@ msgid ""
 "<p>If that doesn't fix the problem, please copy the following<br>\n"
 "into a bug report:"
 msgstr ""
+"Es ist ein Fehler aufgetreten. Dieser kann durch einen Bug im Programm <br>\n"
+"oder durch ein Problem mit Ihrem Stapel verursacht worden sein.\n"
+"<p>Um sicherzustellen, dass das Problem nicht bei Ihrem Stapel liegt, führen "
+"Sie bitte\n"
+"<b>Werkzeuge > Erweitert > Datenbank prüfen</b> aus.\n"
+"<p>Sollte dies das Problem nicht beheben, kopieren Sie bitte folgenden "
+"Text<br>\n"
+"in einen Bug-Report:"
 
 #: ../qt/aqt/forms/main.py:123 ../qt/aqt/forms/setgroup.py:55
 #: ../qt/aqt/forms/setlang.py:41
@@ -495,15 +508,17 @@ msgid ""
 "Any cards with templates mapped to nothing will be deleted. If a note has no "
 "remaining cards, it will be lost. Are you sure you want to continue?"
 msgstr ""
+"Alle Karten, die gemäß ihrer Vorlage leer sind, werden gelöscht. Verbleiben "
+"einer Notiz keine Karten, geht sie verloren. Möchten Sie wirklich fortfahren?"
 
 #: ../qt/aqt/deckbrowser.py:207
 #, python-format
 msgid "Are you sure you wish to delete all of the cards in %s?"
-msgstr ""
+msgstr "Möchten Sie wirklich alle Karten in %s löschen?"
 
 #: ../qt/aqt/forms/dconf.py:366
 msgid "Assumed forgetting index"
-msgstr ""
+msgstr "Momentan vorausgesetzte Vergessensrate"
 
 #: ../qt/aqt/deckconf.py:192
 msgid "At least one step is required."
@@ -515,7 +530,7 @@ msgstr "Bilder/Audio/Video anhängen (F3)"
 
 #: ../qt/aqt/forms/importing.py:104
 msgid "Auto-detect file format"
-msgstr "Automatische Dateierkennung"
+msgstr "Dateiformat automatisch erkennen"
 
 #: ../qt/aqt/importing.py:181
 #, python-format
@@ -532,15 +547,15 @@ msgstr "Beim Öffnen/Schließen eines Profils automatisch synchronisieren"
 
 #: ../qt/aqt/forms/preview.py:57
 msgid "Back Preview"
-msgstr ""
+msgstr "Vorschau für Rückseite"
 
 #: ../qt/aqt/forms/template.py:111
 msgid "Back Template"
-msgstr ""
+msgstr "Vorlage für Rückseite"
 
 #: ../qt/aqt/forms/preferences.py:276
 msgid "Backups"
-msgstr ""
+msgstr "Sicherungskopien"
 
 #: ../qt/aqt/forms/preferences.py:258
 msgid "Basic"
@@ -548,11 +563,11 @@ msgstr "Einfach"
 
 #: ../qt/aqt/editor.py:303
 msgid "Bold text (Ctrl+b)"
-msgstr "Fett (Ctrl+b)"
+msgstr "Fett (Strg+b)"
 
 #: ../qt/aqt/forms/cram.py:83
 msgid "Boost regular interval"
-msgstr ""
+msgstr "Planmäßiges Intervall erhöhen"
 
 #: ../qt/aqt/toolbar.py:41
 msgid "Browse"
@@ -560,30 +575,30 @@ msgstr "Durchsuchen"
 
 #: ../qt/aqt/forms/browser.py:238
 msgid "Browser"
-msgstr ""
+msgstr "Kartenübersicht"
 
 #: ../qt/aqt/browser.py:454
 #, python-format
 msgid "Browser (%(cur)d card shown; %(sel)s)"
 msgid_plural "Browser (%(cur)d cards shown; %(sel)s)"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Browser (%(cur)d Karte gezeigt; %(sel)s)"
+msgstr[1] "Browser (%(cur)d Karten gezeigt; %(sel)s)"
 
 #: ../qt/aqt/forms/browseropts.py:71
 msgid "Browser Options"
-msgstr ""
+msgstr "Browsereinstellungen"
 
 #: ../qt/aqt/forms/browser.py:264
 msgid "Browser Options..."
-msgstr ""
+msgstr "Browsereinstellungen..."
 
 #: ../qt/aqt/main.py:622
 msgid "Bury"
-msgstr "Vergraben"
+msgstr "Zurückstellen"
 
 #: ../qt/aqt/reviewer.py:528
 msgid "Bury Note"
-msgstr ""
+msgstr "Notiz zurückstellen"
 
 #: ../qt/aqt/importing.py:146
 msgid ""
@@ -592,9 +607,9 @@ msgid ""
 "you can enter it here. Use \\t to represent tab."
 msgstr ""
 "Für gewöhnlich wird Anki das Trennzeichen zwischen zwei Feldern,\n"
-" z.B. ein Komma, Tab oder Ähnliches, erkennen. Sollte Anki\n"
-" das Trennzeichen nicht korrekt erkennen, kannst du es hier eingeben.\n"
-"Verwende \\t für Tab."
+" z.B. ein Komma, Tabulator oder Ähnliches, erkennen. Sollte Anki\n"
+" das Trennzeichen nicht korrekt erkennen, können Sie es hier eingeben.\n"
+"Für einen Tabulator verwenden Sie \\t."
 
 #: ../qt/aqt/sync.py:173
 msgid "Cancel"
@@ -610,7 +625,7 @@ msgstr "Kartenstapel"
 
 #: ../qt/aqt/stats.py:31
 msgid "Card Info"
-msgstr ""
+msgstr "Karteninformationen"
 
 #: ../qt/aqt/clayout.py:26
 msgid "Card Layout"
@@ -623,7 +638,7 @@ msgstr "Kartenliste"
 #: ../qt/aqt/reviewer.py:514
 #, python-format
 msgid "Card was a <a href=\"%s\">leech</a>."
-msgstr ""
+msgstr "Karte war eine <a href=\"%s\">Lernbremse</a>."
 
 #: ../qt/aqt/editor.py:300
 msgid "Cards..."
@@ -640,11 +655,11 @@ msgstr "Ändere %s in:"
 
 #: ../qt/aqt/browser.py:1450
 msgid "Change Deck"
-msgstr ""
+msgstr "Stapel wechseln"
 
 #: ../qt/aqt/forms/browser.py:257
 msgid "Change Fact Type..."
-msgstr ""
+msgstr "Notiztyp ändern..."
 
 #: ../qt/aqt/browser.py:1408 ../qt/aqt/forms/changemodel.py:112
 msgid "Change Model"
@@ -656,11 +671,11 @@ msgstr "Überprüfe die Dateien im 'media'-Verzeichnis"
 
 #: ../qt/aqt/sync.py:79
 msgid "Checking..."
-msgstr ""
+msgstr "Überprüfe..."
 
 #: ../qt/aqt/browser.py:745
 msgid "Choose field to sort this model by:"
-msgstr ""
+msgstr "Karten dieses Modells nach folgendem Feld sortieren:"
 
 #: ../qt/aqt/exporting.py:64
 msgid "Choose file to export to"
@@ -669,7 +684,7 @@ msgstr "Datei für Export wählen"
 #: ../qt/aqt/models.py:142
 #, python-format
 msgid "Clone: %s"
-msgstr ""
+msgstr "Klone: %s"
 
 #: ../qt/aqt/addcards.py:61 ../qt/aqt/clayout.py:131
 msgid "Close"
@@ -681,15 +696,15 @@ msgstr "Schließen und aktuelle Eingabe verwerfen?"
 
 #: ../qt/aqt/main.py:357
 msgid "Close the browser to resume."
-msgstr ""
+msgstr "Schließen Sie den Browser, um fortzufahren."
 
 #: ../qt/aqt/editor.py:318
 msgid "Cloze (Ctrl+Shift+c)"
-msgstr ""
+msgstr "Lückentext (Strg+Umschalt+c)"
 
 #: ../qt/aqt/editor.py:591
 msgid "Cloze deletion requires a Cloze note type."
-msgstr ""
+msgstr "Wählen Sie einen Lückentext-Notiztyp."
 
 #: ../qt/aqt/forms/main.py:133
 msgid "Configure interface language and options"
@@ -708,10 +723,12 @@ msgid ""
 "Couldn't connect to AnkiWeb. Please check your network connection and try "
 "again."
 msgstr ""
+"Konnte keine Verbindung zu AnkiWeb aufbauen. Bitte überprüfen Sie Ihre "
+"Netzwerkverbindung und versuchen Sie es nochmal."
 
 #: ../qt/aqt/editor.py:759
 msgid "Couldn't record audio. Have you installed lame and sox?"
-msgstr ""
+msgstr "Tonaufnahme fehlgeschlagen. Haben Sie Lame und Sox installiert?"
 
 #: ../qt/aqt/browser.py:785 ../qt/aqt/overview.py:147
 msgid "Cram"
@@ -723,47 +740,47 @@ msgstr "Erstellt"
 
 #: ../qt/aqt/forms/browser.py:262
 msgid "Ctrl+Alt+F"
-msgstr ""
+msgstr "Strg+Alt+F"
 
 #: ../qt/aqt/forms/browser.py:248
 msgid "Ctrl+F"
-msgstr "Ctrl+F"
+msgstr "Strg+F"
 
 #: ../qt/aqt/forms/browser.py:252
 msgid "Ctrl+N"
-msgstr "Ctrl+N"
+msgstr "Strg+N"
 
 #: ../qt/aqt/forms/browser.py:254 ../qt/aqt/forms/main.py:134
 msgid "Ctrl+P"
-msgstr "Ctrl+P"
+msgstr "Strg+P"
 
 #: ../qt/aqt/forms/main.py:131
 msgid "Ctrl+Q"
-msgstr "Ctrl+Q"
+msgstr "Strg+Q"
 
 #: ../qt/aqt/forms/browser.py:260
 msgid "Ctrl+Shift+A"
-msgstr ""
+msgstr "Strg+Umschalt+A"
 
 #: ../qt/aqt/forms/browser.py:250
 msgid "Ctrl+Shift+F"
-msgstr "Ctrl+Umschalt+F"
+msgstr "Strg+Umschalt+F"
 
 #: ../qt/aqt/forms/browser.py:268
 msgid "Ctrl+Shift+L"
-msgstr "Ctrl + Umschalt + L"
+msgstr "Strg+Umschalt+L"
 
 #: ../qt/aqt/forms/browser.py:258
 msgid "Ctrl+Shift+M"
-msgstr ""
+msgstr "Strg+Umschalt+M"
 
 #: ../qt/aqt/forms/browser.py:266
 msgid "Ctrl+Shift+T"
-msgstr ""
+msgstr "Strg+Umschalt+T"
 
 #: ../qt/aqt/forms/main.py:140
 msgid "Ctrl+Z"
-msgstr "Ctrl+Z"
+msgstr "Strg+Z"
 
 #: ../qt/aqt/browser.py:652
 msgid "Current Deck"
@@ -771,7 +788,7 @@ msgstr "Aktueller Stapel"
 
 #: ../qt/aqt/editor.py:299
 msgid "Customize Card Layout (Ctrl+l)"
-msgstr "Karten-Layout anpassen (Ctrl+L)"
+msgstr "Karten-Layout anpassen (Strg+L)"
 
 #: ../qt/aqt/editor.py:296
 msgid "Customize Fields"
@@ -787,7 +804,7 @@ msgstr "Datum"
 
 #: ../qt/aqt/forms/preferences.py:262
 msgid "Deauthorize"
-msgstr ""
+msgstr "Autorisierung aufheben"
 
 #: ../qt/aqt/deckbrowser.py:118 ../qt/aqt/editor.py:516
 msgid "Deck"
@@ -817,11 +834,11 @@ msgstr "Stapel löschen"
 
 #: ../qt/aqt/reviewer.py:530
 msgid "Delete Note"
-msgstr ""
+msgstr "Notiz löschen"
 
 #: ../qt/aqt/browser.py:873
 msgid "Delete Notes"
-msgstr ""
+msgstr "Notizen löschen"
 
 #: ../qt/aqt/browser.py:952
 msgid "Delete Tags"
@@ -829,15 +846,17 @@ msgstr "Tags löschen"
 
 #: ../qt/aqt/models.py:89
 msgid "Delete this model and all its cards?"
-msgstr ""
+msgstr "Dieses Model und alle seine Karten löschen?"
 
 #: ../qt/aqt/main.py:892
 msgid "Delete unused media? This operation can not be undone."
 msgstr ""
+"Ungenutzte Medien löschen? Dieser Vorgang kann nicht rückgängig gemacht "
+"werden."
 
 #: ../qt/aqt/main.py:880
 msgid "Deleted Unused"
-msgstr ""
+msgstr "Ungenutztes wurde gelöscht"
 
 #: ../qt/aqt/forms/dconf.py:388
 msgid "Description"
@@ -845,15 +864,15 @@ msgstr "Beschreibung"
 
 #: ../qt/aqt/forms/dconf.py:387
 msgid "Description to show on study screen:"
-msgstr ""
+msgstr "Im Lernbildschirm zu zeigende Beschreibung:"
 
 #: ../qt/aqt/forms/dconf.py:364
 msgid "Desired forgetting index"
-msgstr ""
+msgstr "Gewünschte Vergessensrate"
 
 #: ../qt/aqt/forms/cram.py:78 ../qt/aqt/forms/editcurrent.py:40
 msgid "Dialog"
-msgstr ""
+msgstr "Dialog"
 
 #: ../qt/aqt/importing.py:30
 msgid "Discard field"
@@ -861,7 +880,7 @@ msgstr "Feld verwerfen"
 
 #: ../qt/aqt/getshared.py:43
 msgid "Download Shared Col"
-msgstr ""
+msgstr "Öffentliche Sammlung herunterladen"
 
 #: ../qt/aqt/getshared.py:45
 msgid "Download Shared Plugin"
@@ -870,8 +889,8 @@ msgstr "Freigegebenes Plugin herunterladen"
 #: ../qt/aqt/forms/main.py:148
 msgid "Download a plugin to add new features or change Anki's behaviour"
 msgstr ""
-"Lade ein Plugin herunter, um Ankis Verhalten zu ändern oder neue Funktionen "
-"hinzuzufügen"
+"Plugins herunterladen, die neue Funktionen zu Anki hinzufügen oder die "
+"Funktionsweise modifizieren"
 
 #: ../qt/aqt/sync.py:172 ../qt/aqt/sync.py:178
 msgid "Download from AnkiWeb"
@@ -897,7 +916,7 @@ msgstr "Fällig"
 #: ../qt/aqt/browser.py:1207
 #, python-format
 msgid "Duplicate Groups: %d"
-msgstr "Verdopple Gruppe: %d"
+msgstr "Identische Gruppen: %d"
 
 #: ../qt/aqt/forms/main.py:130
 msgid "E&xit"
@@ -914,7 +933,7 @@ msgstr "Leicht"
 
 #: ../qt/aqt/forms/dconf.py:361
 msgid "Easy bonus"
-msgstr ""
+msgstr "Leichtigkeitsbonus"
 
 #: ../qt/aqt/reviewer.py:429
 msgid "Edit"
@@ -923,33 +942,35 @@ msgstr "&Bearbeiten"
 #: ../qt/aqt/addcards.py:119
 #, python-format
 msgid "Edit %s"
-msgstr ""
+msgstr "%s bearbeiten"
 
 #: ../qt/aqt/editcurrent.py:17
 msgid "Edit Current"
-msgstr ""
+msgstr "Angezeigte Karte bearbeiten"
 
 #: ../qt/aqt/editor.py:775
 msgid "Edit HTML"
-msgstr ""
+msgstr "HTML eingeben"
 
 #: ../qt/aqt/browser.py:401
 msgid "Edited"
-msgstr ""
+msgstr "Bearbeitet"
 
 #: ../qt/aqt/forms/fields.py:107
 msgid "Editing Font"
-msgstr ""
+msgstr "Schrift bearbeiten"
 
 #: ../qt/aqt/clayout.py:250
 #, python-format
 msgid "Enter deck to place new %s cards in, or leave blank:"
 msgstr ""
+"Wählen Sie den Stapel, in dem neue %s-Karten hinzugefügt werden sollen (Feld "
+"kann frei bleiben):"
 
 #: ../qt/aqt/clayout.py:216
 #, python-format
 msgid "Enter new card position (1...%s):"
-msgstr ""
+msgstr "Neue Kartenposition eingeben (1...%s):"
 
 #: ../qt/aqt/browser.py:932
 msgid "Enter tags to add:"
@@ -973,7 +994,7 @@ msgstr "F1"
 
 #: ../qt/aqt/browser.py:779
 msgid "Factor"
-msgstr ""
+msgstr "Faktor"
 
 #: ../qt/aqt/getshared.py:165
 msgid "Facts"
@@ -998,7 +1019,7 @@ msgstr "Feldzuordnung"
 
 #: ../qt/aqt/fields.py:82
 msgid "Field name:"
-msgstr ""
+msgstr "Feldname:"
 
 #: ../qt/aqt/fields.py:20 ../qt/aqt/forms/changemodel.py:116
 #: ../qt/aqt/forms/fields.py:102
@@ -1007,7 +1028,7 @@ msgstr "Felder"
 
 #: ../qt/aqt/editor.py:296
 msgid "Fields..."
-msgstr ""
+msgstr "Felder..."
 
 #: ../qt/aqt/forms/browser.py:265
 msgid "Fil&ters"
@@ -1029,19 +1050,19 @@ msgstr ""
 
 #: ../qt/aqt/upgrade.py:237
 msgid "File was missing."
-msgstr ""
+msgstr "Datei war nicht vorhanden."
 
 #: ../qt/aqt/forms/browser.py:269
 msgid "Find &Duplicates..."
-msgstr "Finde &Duplikate"
+msgstr "%Duplikate suchen"
 
 #: ../qt/aqt/forms/finddupes.py:64
 msgid "Find Duplicates"
-msgstr "Finde Duplikate"
+msgstr "Duplikate suchen"
 
 #: ../qt/aqt/forms/finddupes.py:65
 msgid "Find Duplicates in:"
-msgstr "Finde Duplikate in:"
+msgstr "Duplikate suchen in:"
 
 #: ../qt/aqt/forms/browser.py:261
 msgid "Find and Re&place..."
@@ -1061,15 +1082,15 @@ msgstr "Fußzeile"
 
 #: ../qt/aqt/forms/preview.py:55 ../qt/aqt/forms/template.py:108
 msgid "Form"
-msgstr ""
+msgstr "Eingabemaske"
 
 #: ../qt/aqt/forms/preview.py:56
 msgid "Front Preview"
-msgstr ""
+msgstr "Vorschau für Vorderseite"
 
 #: ../qt/aqt/forms/template.py:109
 msgid "Front Template"
-msgstr ""
+msgstr "Vorlage für Vorderseite"
 
 #: ../qt/aqt/forms/dconf.py:386
 msgid "General"
@@ -1077,11 +1098,11 @@ msgstr "Allgemein"
 
 #: ../qt/aqt/forms/main.py:147
 msgid "Get Add-ons..."
-msgstr ""
+msgstr "Add-Ons herunterladen..."
 
 #: ../qt/aqt/deckbrowser.py:219
 msgid "Get Shared"
-msgstr ""
+msgstr "Öffentliche Sammlungen herunterladen"
 
 #: ../qt/aqt/reviewer.py:476 ../qt/aqt/reviewer.py:478
 msgid "Good"
@@ -1089,7 +1110,7 @@ msgstr "Gut"
 
 #: ../qt/aqt/forms/dconf.py:349
 msgid "Graduating interval"
-msgstr ""
+msgstr "Intervall für Aufstieg"
 
 #: ../qt/aqt/forms/edithtml.py:39
 msgid "HTML Editor"
@@ -1110,7 +1131,7 @@ msgstr "Hilfe"
 
 #: ../qt/aqt/addcards.py:73
 msgid "History"
-msgstr ""
+msgstr "Verlauf"
 
 #: ../qt/aqt/forms/preferences.py:264
 msgid "Host"
@@ -1120,16 +1141,16 @@ msgstr "Host"
 msgid ""
 "If you have contributed and are not on this list, please get in touch."
 msgstr ""
-"Wenn auch du etwas beigetragen hast und nicht in dieser Liste bist, melde "
-"dich bitte."
+"Wenn auch Sie etwas beigetragen haben und nicht in dieser Liste stehen, "
+"melden Sie sich bitte."
 
 #: ../qt/aqt/forms/dconf.py:382
 msgid "Ignore answer times longer than"
-msgstr ""
+msgstr "Ignoriere Antwortzeiten über"
 
 #: ../qt/aqt/forms/findreplace.py:75
 msgid "Ignore case"
-msgstr ""
+msgstr "Groß-/Kleinschreibung ignorieren"
 
 #: ../qt/aqt/update.py:62
 msgid "Ignore this update"
@@ -1142,7 +1163,7 @@ msgstr "Importieren"
 
 #: ../qt/aqt/deckbrowser.py:220
 msgid "Import File"
-msgstr ""
+msgstr "Datei importieren"
 
 #: ../qt/aqt/importing.py:209
 msgid "Import failed.\n"
@@ -1156,6 +1177,7 @@ msgstr "Einstellungen importieren"
 #, python-format
 msgid "Importing complete. %(num)d notes imported from %(file)s.\n"
 msgstr ""
+"Import abgeschlossen. %(num)d Notizen wurden aus %(file)s importiert.\n"
 
 #: ../qt/aqt/main.py:708
 msgid ""
@@ -1165,6 +1187,11 @@ msgid ""
 "\n"
 "Please choose a new deck name:"
 msgstr ""
+"Beim Import werden Karten dem aktuellen Kartenstapel hinzugefügt.\n"
+"Da Sie momentan keinen Stapel geöffnet haben, muss\n"
+"zuerst ein neuer Stapel eingerichtet werden.\n"
+"\n"
+"Bitte wählen Sie einen Namen für den neuen Stapel:"
 
 #: ../qt/aqt/importing.py:204
 msgid "Importing failed.\n"
@@ -1188,11 +1215,11 @@ msgstr "Tags exportieren"
 
 #: ../qt/aqt/browser.py:1447
 msgid "Info"
-msgstr ""
+msgstr "Über Anki"
 
 #: ../qt/aqt/forms/setlang.py:42
 msgid "Interface language:"
-msgstr ""
+msgstr "Sprache der Benutzeroberfläche"
 
 #: ../qt/aqt/browser.py:404 ../qt/aqt/browser.py:779
 msgid "Interval"
@@ -1200,7 +1227,7 @@ msgstr "Intervall"
 
 #: ../qt/aqt/main.py:142 ../qt/aqt/main.py:162
 msgid "Invalid password."
-msgstr ""
+msgstr "Passwort ungültig."
 
 #: ../qt/aqt/browser.py:1129
 msgid "Invalid regular expression."
@@ -1208,12 +1235,12 @@ msgstr "Ungültiger regulärer Ausdruck."
 
 #: ../qt/aqt/editor.py:305
 msgid "Italic text (Ctrl+i)"
-msgstr "Kursiv (Ctrl+i)"
+msgstr "Kursiv (Strg+i)"
 
 #: ../qt/aqt/webview.py:109
 #, python-format
 msgid "JS error on line %(a)d: %(b)s"
-msgstr ""
+msgstr "Fehler bei JS in Zeile %(a)d: %(b)s"
 
 #: ../qt/aqt/forms/preferences.py:271
 msgid "Keep"
@@ -1225,15 +1252,15 @@ msgstr "LaTeX"
 
 #: ../qt/aqt/editor.py:771
 msgid "LaTeX Equation"
-msgstr ""
+msgstr "LaTeX-Gleichung"
 
 #: ../qt/aqt/editor.py:773
 msgid "LaTeX Math Env."
-msgstr ""
+msgstr "LaTeX Mathematik-Umgebung"
 
 #: ../qt/aqt/forms/preferences.py:246
 msgid "Language:"
-msgstr ""
+msgstr "Sprache:"
 
 #: ../qt/aqt/browser.py:407 ../qt/aqt/forms/dconf.py:381
 msgid "Lapses"
@@ -1241,15 +1268,15 @@ msgstr "Fehler"
 
 #: ../qt/aqt/browser.py:785
 msgid "Learn"
-msgstr ""
+msgstr "Neue Karten lernen"
 
 #: ../qt/aqt/forms/preferences.py:252
 msgid "Learn ahead limit"
-msgstr ""
+msgstr "Grenzwert für vorzeitiges Lernen"
 
 #: ../qt/aqt/browser.py:654 ../qt/aqt/overview.py:104
 msgid "Learning"
-msgstr ""
+msgstr "Lernen"
 
 #: ../qt/aqt/browser.py:658
 msgid "Leech"
@@ -1257,19 +1284,19 @@ msgstr "Lernbremse"
 
 #: ../qt/aqt/forms/dconf.py:374
 msgid "Leech Action"
-msgstr ""
+msgstr "Aktion für Lernbremsen"
 
 #: ../qt/aqt/forms/dconf.py:372
 msgid "Leech Threshold"
-msgstr ""
+msgstr "Grenzwert für Lernbremsen"
 
 #: ../qt/aqt/utils.py:17
 msgid "Loading..."
-msgstr ""
+msgstr "Daten werden geladen..."
 
 #: ../qt/aqt/preferences.py:167
 msgid "Lock account with password, or leave blank:"
-msgstr ""
+msgstr "Profil mit Passwort schützen (kann frei bleiben):"
 
 #: ../qt/aqt/importing.py:222
 msgid "Log of import:\n"
@@ -1291,11 +1318,11 @@ msgstr "Tags zuordnen"
 
 #: ../qt/aqt/browser.py:1448
 msgid "Mark"
-msgstr ""
+msgstr "Markieren"
 
 #: ../qt/aqt/reviewer.py:527
 msgid "Mark Note"
-msgstr ""
+msgstr "Notiz markieren"
 
 #: ../qt/aqt/browser.py:656
 msgid "Marked"
@@ -1303,27 +1330,27 @@ msgstr "Markiert"
 
 #: ../qt/aqt/forms/dconf.py:367
 msgid "Maximum reviews/day"
-msgstr ""
+msgstr "Max. Wiederholungen/Tag"
 
 #: ../qt/aqt/editor.py:723
 msgid "Media"
-msgstr ""
+msgstr "Medien"
 
 #: ../qt/aqt/forms/cram.py:82
 msgid "Minimal interval"
-msgstr ""
+msgstr "Mindestintervall"
 
 #: ../qt/aqt/forms/dconf.py:375
 msgid "Minimum Interval"
-msgstr ""
+msgstr "Mindestintervall"
 
 #: ../qt/aqt/forms/dconf.py:359
 msgid "Minimum sibling range"
-msgstr ""
+msgstr "Mindestabstand zusammengehöriger Karten"
 
 #: ../qt/aqt/models.py:17
 msgid "Models"
-msgstr ""
+msgstr "Modelle"
 
 #: ../qt/aqt/getshared.py:165 ../qt/aqt/getshared.py:169
 msgid "Modified"
@@ -1335,23 +1362,23 @@ msgstr "Mehr"
 
 #: ../qt/aqt/forms/setgroup.py:56
 msgid "Move card(s) to deck:"
-msgstr ""
+msgstr "Karte(n) verschieben nach:"
 
 #: ../qt/aqt/forms/setgroup.py:58
 msgid "Move card(s) to their note's deck"
-msgstr ""
+msgstr "Karte(n) im selben Stapel wie die zugehörige Notiz ablegen"
 
 #: ../qt/aqt/forms/setgroup.py:57
 msgid "Move notes too"
-msgstr ""
+msgstr "Notizen mitverschieben"
 
 #: ../qt/aqt/forms/browser.py:249
 msgid "N&ote"
-msgstr ""
+msgstr "N&otiz"
 
 #: ../qt/aqt/clayout.py:234 ../qt/aqt/models.py:77
 msgid "Name:"
-msgstr ""
+msgstr "Name:"
 
 #: ../qt/aqt/forms/preferences.py:269
 msgid "Network"
@@ -1360,7 +1387,7 @@ msgstr "Netzwerk"
 #: ../qt/aqt/browser.py:653 ../qt/aqt/deckbrowser.py:118
 #: ../qt/aqt/overview.py:103
 msgid "New"
-msgstr ""
+msgstr "Neu"
 
 #: ../qt/aqt/forms/dconf.py:356
 msgid "New Cards"
@@ -1368,37 +1395,37 @@ msgstr "Neue Karten"
 
 #: ../qt/aqt/forms/dconf.py:371
 msgid "New Interval"
-msgstr ""
+msgstr "Neues Intervall"
 
 #: ../qt/aqt/forms/dconf.py:348
 msgid "New cards/day"
-msgstr ""
+msgstr "Neue Karten/Tag"
 
 #: ../qt/aqt/deckbrowser.py:182
 msgid "New deck name:"
-msgstr ""
+msgstr "Neuer Stapelname:"
 
 #: ../qt/aqt/forms/cram.py:80
 msgid "New interval"
-msgstr ""
+msgstr "Neues Intervall"
 
 #: ../qt/aqt/clayout.py:202 ../qt/aqt/deckconf.py:106 ../qt/aqt/fields.py:71
 #: ../qt/aqt/models.py:49
 msgid "New name:"
-msgstr ""
+msgstr "Neuer Name:"
 
 #: ../qt/aqt/deckconf.py:85
 msgid "New options group name:"
-msgstr ""
+msgstr "Name der neuen Optionengruppe:"
 
 #: ../qt/aqt/fields.py:105
 #, python-format
 msgid "New position (1...%d):"
-msgstr ""
+msgstr "Neue Position (1...%d):"
 
 #: ../qt/aqt/forms/preferences.py:251
 msgid "Next day starts at"
-msgstr ""
+msgstr "Neuer Tag beginnt um"
 
 #: ../qt/aqt/cram.py:46 ../qt/aqt/share.py:23
 msgid "No cards matched the provided tags."
@@ -1414,35 +1441,40 @@ msgstr "Keine unbenutzten oder fehlenden Dateien gefunden."
 
 #: ../qt/aqt/browser.py:398
 msgid "Note Deck"
-msgstr ""
+msgstr "Notizstapel"
 
 #: ../qt/aqt/modelchooser.py:29
 msgid "Note Type:"
-msgstr ""
+msgstr "Notiztyp:"
 
 #: ../qt/aqt/forms/models.py:56
 msgid "Note Types"
-msgstr ""
+msgstr "Notiztypen:"
 
 #: ../qt/aqt/forms/preferences.py:274
 msgid ""
 "Note: Media is not backed up. Please create a periodic backup of your "
 "Documents/Anki folder to be safe."
 msgstr ""
+"Achtung: Von Medien werden keine automatischen Sicherungskopien erstellt. "
+"Bitte erstellen Sie selbst regelmäßig Sicherungskopien Ihres Ordners Eigene "
+"Dateien/Anki."
 
 #: ../qt/aqt/browser.py:814
 msgid ""
 "Note: Some of the history is missing. For more information, please see the "
 "browser documentation."
 msgstr ""
+"Achtung: Ein Teil des Verlaufs kann nicht angezeigt werden. Für weitere "
+"Informationen konsultieren Sie bitte die Browser- Dokumentation."
 
 #: ../qt/aqt/browser.py:883
 msgid "Notes deleted."
-msgstr ""
+msgstr "Notizen wurden gelöscht."
 
 #: ../qt/aqt/fields.py:95
 msgid "Notes require at least two fields."
-msgstr ""
+msgstr "Notizen müssen mindestens zwei Felder beinhalten."
 
 #: ../qt/aqt/browser.py:1323
 msgid "Nothing"
@@ -1454,7 +1486,7 @@ msgstr "Nichts ausgewählt."
 
 #: ../qt/aqt/browser.py:994
 msgid "Only new cards can be repositioned."
-msgstr ""
+msgstr "Die Position kann nur für neue Karten geändert werden."
 
 #: ../qt/aqt/forms/profiles.py:76
 msgid "Open"
@@ -1462,7 +1494,7 @@ msgstr "&Öffnen"
 
 #: ../qt/aqt/main.py:280
 msgid "Optimizing..."
-msgstr ""
+msgstr "Optimiere..."
 
 #: ../qt/aqt/deckconf.py:18 ../qt/aqt/overview.py:146
 #: ../qt/aqt/forms/fields.py:110
@@ -1472,19 +1504,19 @@ msgstr "Optionen"
 #: ../qt/aqt/deckconf.py:30 ../qt/aqt/models.py:102
 #, python-format
 msgid "Options for %s"
-msgstr ""
+msgstr "Optionen für %s"
 
 #: ../qt/aqt/forms/dconf.py:345
 msgid "Options group:"
-msgstr ""
+msgstr "Optionengruppe:"
 
 #: ../qt/aqt/models.py:39
 msgid "Options..."
-msgstr ""
+msgstr "Einstellungen..."
 
 #: ../qt/aqt/forms/dconf.py:346 ../qt/aqt/forms/dconf.py:363
 msgid "Order"
-msgstr ""
+msgstr "Reihenfolge"
 
 #: ../qt/aqt/exporting.py:16
 msgid "Packaged Anki Deck (*.zip)"
@@ -1500,15 +1532,16 @@ msgstr "Passwort:"
 
 #: ../qt/aqt/preferences.py:178
 msgid "Passwords didn't match"
-msgstr ""
+msgstr "Passwörter stimmen nicht überein"
 
 #: ../qt/aqt/forms/reschedule.py:76
 msgid "Place at end of new card queue"
-msgstr ""
+msgstr "Am Ende der Warteschlange für neue Karten einfügen"
 
 #: ../qt/aqt/forms/reschedule.py:77
 msgid "Place in review queue with interval between:"
 msgstr ""
+"In die Warteschlange für Wiederholungen einfügen mit Intervall zwischen:"
 
 #: ../qt/aqt/models.py:85
 msgid "Please add another model first."
@@ -1517,14 +1550,15 @@ msgstr "Bitte füge zuerst ein anderes Modell hinzu."
 #: ../qt/aqt/upgrade.py:149
 msgid "Please be patient; this can take a while."
 msgstr ""
+"Dieser Vorgang kann einige Minuten dauern. Bitte haben Sie etwas Geduld."
 
 #: ../qt/aqt/browser.py:846
 msgid "Please select cards from only one model."
-msgstr ""
+msgstr "Bitte wählen Sie nur Karten desselben Modells aus."
 
 #: ../qt/aqt/sync.py:116
 msgid "Please upgrade to the latest version of Anki."
-msgstr ""
+msgstr "Verwenden Sie bitte die neueste Version von Anki."
 
 #: ../qt/aqt/getshared.py:257
 msgid "Plugin downloaded. Please restart Anki."
@@ -1544,15 +1578,15 @@ msgstr "Verarbeite..."
 
 #: ../qt/aqt/forms/preferences.py:257
 msgid "Profile Password..."
-msgstr ""
+msgstr "Profilpasswort..."
 
 #: ../qt/aqt/forms/profiles.py:74
 msgid "Profile:"
-msgstr ""
+msgstr "Profil:"
 
 #: ../qt/aqt/forms/profiles.py:73
 msgid "Profiles"
-msgstr ""
+msgstr "Profile"
 
 #: ../qt/aqt/browser.py:394
 msgid "Question"
@@ -1561,24 +1595,24 @@ msgstr "Frage"
 #: ../qt/aqt/browser.py:1002
 #, python-format
 msgid "Queue bottom: %d"
-msgstr ""
+msgstr "Ende der Warteschlange: %d"
 
 #: ../qt/aqt/browser.py:1001
 #, python-format
 msgid "Queue top: %d"
-msgstr ""
+msgstr "Anfang der Warteschlange: %d"
 
 #: ../qt/aqt/forms/profiles.py:80
 msgid "Quit"
-msgstr ""
+msgstr "Anki beenden"
 
 #: ../qt/aqt/forms/reposition.py:75
 msgid "Randomize order"
-msgstr ""
+msgstr "Zufällige Reihenfolge"
 
 #: ../qt/aqt/upgrade.py:115
 msgid "Ready to Upgrade"
-msgstr ""
+msgstr "Bereit zum Upgrade"
 
 #: ../qt/aqt/editor.py:323
 msgid "Record audio (F5)"
@@ -1591,59 +1625,61 @@ msgstr "Aufnahme läuft...<br>Zeit: %0.1f"
 
 #: ../qt/aqt/browser.py:785
 msgid "Relearn"
-msgstr ""
+msgstr "Erneut lernen"
 
 #: ../qt/aqt/forms/fields.py:109
 msgid "Remember last input when adding"
-msgstr ""
+msgstr "Beim Hinzufügen zuletzt eingegebenen Text behalten"
 
 #: ../qt/aqt/editor.py:314
 msgid "Remove Formatting (Ctrl+r)"
-msgstr ""
+msgstr "Formatierung entfernen (Strg+r)"
 
 #: ../qt/aqt/browser.py:1452
 msgid "Remove Tags"
-msgstr ""
+msgstr "Tags entfernen"
 
 #: ../qt/aqt/clayout.py:102
 msgid ""
 "Removing this card would cause one or more notes to be deleted. Please "
 "create a new card first."
 msgstr ""
+"Wenn Sie diese Karte entfernen, würden eine oder mehrere Notizen gelöscht. "
+"Bitte erstellen Sie zuerst eine neue Karte."
 
 #: ../qt/aqt/deckbrowser.py:172 ../qt/aqt/deckconf.py:71
 #: ../qt/aqt/models.py:35 ../qt/aqt/forms/fields.py:105
 #: ../qt/aqt/forms/profiles.py:78
 msgid "Rename"
-msgstr ""
+msgstr "Umbenennen"
 
 #: ../qt/aqt/deckbrowser.py:179
 msgid "Rename Deck"
-msgstr ""
+msgstr "Stapel umbenennen"
 
 #: ../qt/aqt/clayout.py:118
 msgid "Rename..."
-msgstr ""
+msgstr "Umbenennen..."
 
 #: ../qt/aqt/reviewer.py:526
 msgid "Replay Audio"
-msgstr ""
+msgstr "Erneut abspielen"
 
 #: ../qt/aqt/browser.py:1007 ../qt/aqt/forms/fields.py:106
 msgid "Reposition"
-msgstr ""
+msgstr "Position ändern"
 
 #: ../qt/aqt/forms/reposition.py:72
 msgid "Reposition New Cards"
-msgstr ""
+msgstr "Position neuer Karten ändern"
 
 #: ../qt/aqt/clayout.py:122 ../qt/aqt/forms/browser.py:270
 msgid "Reposition..."
-msgstr ""
+msgstr "Position ändern..."
 
 #: ../qt/aqt/browser.py:786
 msgid "Resched"
-msgstr ""
+msgstr "Neu planen"
 
 #: ../qt/aqt/browser.py:1026 ../qt/aqt/forms/reschedule.py:75
 msgid "Reschedule"
@@ -1651,15 +1687,15 @@ msgstr "Neu planen"
 
 #: ../qt/aqt/forms/dconf.py:379
 msgid "Reset as New"
-msgstr ""
+msgstr "Als neue Karten planen"
 
 #: ../qt/aqt/forms/cram.py:81
 msgid "Reset interval of cards failed during cram"
-msgstr ""
+msgstr "Beim Pauken Intervall fehlgeschlagener Karten zurücksetzen"
 
 #: ../qt/aqt/main.py:358
 msgid "Resume Now"
-msgstr ""
+msgstr "Jetzt fortfahren"
 
 #: ../qt/aqt/forms/fields.py:108
 msgid "Reverse text direction (RTL)"
@@ -1667,7 +1703,7 @@ msgstr "Textrichtung umdrehen"
 
 #: ../qt/aqt/browser.py:655 ../qt/aqt/browser.py:785
 msgid "Review"
-msgstr ""
+msgstr "Wiederholen"
 
 #: ../qt/aqt/cram.py:11
 msgid "Review Mode"
@@ -1675,7 +1711,7 @@ msgstr "Lernmodus"
 
 #: ../qt/aqt/browser.py:402
 msgid "Reviewed"
-msgstr ""
+msgstr "Wiederholt"
 
 #: ../qt/aqt/browser.py:406 ../qt/aqt/forms/dconf.py:369
 msgid "Reviews"
@@ -1683,15 +1719,15 @@ msgstr "Wiederholungen"
 
 #: ../qt/aqt/stats.py:91
 msgid "Save Image"
-msgstr ""
+msgstr "Bild speichern"
 
 #: ../qt/aqt/forms/browser.py:239
 msgid "Search"
-msgstr ""
+msgstr "Suchen"
 
 #: ../qt/aqt/forms/browseropts.py:75
 msgid "Search within formatting (slow)"
-msgstr ""
+msgstr "Mit Formatierung suchen (langsam)"
 
 #: ../qt/aqt/forms/browser.py:244
 msgid "Select &All"
@@ -1699,15 +1735,15 @@ msgstr "&Alle Karten markieren"
 
 #: ../qt/aqt/forms/browser.py:259
 msgid "Select &Notes"
-msgstr ""
+msgstr "&Notizen auswählen"
 
 #: ../qt/aqt/browser.py:907
 msgid "Set Deck"
-msgstr ""
+msgstr "Stapel auswählen"
 
 #: ../qt/aqt/forms/reposition.py:76
 msgid "Shift position of existing cards"
-msgstr ""
+msgstr "Position existierender Karten verändern"
 
 #: ../qt/aqt/modelchooser.py:46
 msgid "Shift+Alt+e"
@@ -1719,13 +1755,13 @@ msgstr "Umschalt+Alt+m"
 
 #: ../qt/aqt/forms/main.py:138
 msgid "Shift+C"
-msgstr ""
+msgstr "Umschalt+C"
 
 #: ../qt/aqt/main.py:380 ../qt/aqt/toolbar.py:38 ../qt/aqt/toolbar.py:39
 #: ../qt/aqt/toolbar.py:40 ../qt/aqt/toolbar.py:41
 #, python-format
 msgid "Shortcut key: %s"
-msgstr ""
+msgstr "Tastenkürzel: %s"
 
 #: ../qt/aqt/reviewer.py:438
 msgid "Show Answer"
@@ -1733,15 +1769,15 @@ msgstr "Antwort anzeigen"
 
 #: ../qt/aqt/editor.py:417
 msgid "Show Duplicates"
-msgstr ""
+msgstr "Duplikate anzeigen"
 
 #: ../qt/aqt/forms/dconf.py:384
 msgid "Show answer timer"
-msgstr ""
+msgstr "Antwortzeit anzeigen"
 
 #: ../qt/aqt/cram.py:19
 msgid "Show in order added"
-msgstr "Zeige Karten in Hinzufügungsreihenfolge"
+msgstr "Zeige Karten in der Reihenfolge, in der sie erstellt wurden"
 
 #: ../qt/aqt/cram.py:21
 msgid "Show in random order"
@@ -1749,7 +1785,7 @@ msgstr "Zeige Karten in zufälliger Reihenfolge"
 
 #: ../qt/aqt/forms/preferences.py:247
 msgid "Show next review time above answer buttons"
-msgstr ""
+msgstr "Zeit für nächste Wiederholung über Antwortschaltflächen anzeigen"
 
 #: ../qt/aqt/cram.py:15
 msgid "Show oldest modified first"
@@ -1757,7 +1793,7 @@ msgstr "Zeige Karten mit dem ältesten Änderungsdatum zuerst"
 
 #: ../qt/aqt/forms/preferences.py:248
 msgid "Show remaining card count during review"
-msgstr ""
+msgstr "Zähler für verbleibende Karten beim Lernen anzeigen"
 
 #: ../qt/aqt/forms/main.py:137
 msgid "Show statistics about the current card and last card"
@@ -1766,7 +1802,7 @@ msgstr "Zeige Statistiken über die momentane und die vorige Karte"
 #: ../qt/aqt/toolbar.py:31
 #, python-format
 msgid "Show statistics. Shortcut key: %s"
-msgstr ""
+msgstr "Statistik zeigen. Tastenkürzel: %s"
 
 #: ../qt/aqt/forms/preferences.py:268 ../qt/aqt/forms/preferences.py:275
 msgid "Some settings will take effect after you restart Anki."
@@ -1775,31 +1811,33 @@ msgstr ""
 
 #: ../qt/aqt/browser.py:399
 msgid "Sort Field"
-msgstr ""
+msgstr "Sortierfeld"
 
 #: ../qt/aqt/forms/fields.py:111
 msgid "Sort by this field in the browser"
-msgstr ""
+msgstr "In der Kartenübersicht nach diesem Feld sortieren"
 
 #: ../qt/aqt/browser.py:526
 msgid "Sorting on this column is not supported. Please choose another."
 msgstr ""
+"Nach dieser Spalte kann nicht sortiert werden. Bitte wählen Sie eine andere "
+"Spalte aus."
 
 #: ../qt/aqt/upgrade.py:101
 msgid "Sounds & Images"
-msgstr ""
+msgstr "Tonaufnahmen & Bilder"
 
 #: ../qt/aqt/forms/dconf.py:357
 msgid "Space siblings by up to"
-msgstr ""
+msgstr "Maximaler Abstand zusammengehöriger Karten"
 
 #: ../qt/aqt/forms/reposition.py:73
 msgid "Start position:"
-msgstr ""
+msgstr "Anfangsposition:"
 
 #: ../qt/aqt/forms/dconf.py:351
 msgid "Starting factor"
-msgstr ""
+msgstr "Anfänglicher Faktor"
 
 #: ../qt/aqt/forms/main.py:129
 msgid "Startup"
@@ -1807,7 +1845,7 @@ msgstr "Starten"
 
 #: ../qt/aqt/forms/stats.py:77
 msgid "Statistics"
-msgstr ""
+msgstr "Statistik"
 
 #: ../qt/aqt/forms/importing.py:108
 msgid "Status"
@@ -1815,16 +1853,16 @@ msgstr "Zustand"
 
 #: ../qt/aqt/forms/reposition.py:74
 msgid "Step:"
-msgstr ""
+msgstr "Schrittweite:"
 
 #: ../qt/aqt/forms/cram.py:79 ../qt/aqt/forms/dconf.py:347
 #: ../qt/aqt/forms/dconf.py:370
 msgid "Steps (in minutes)"
-msgstr ""
+msgstr "Lernstufen (in Minuten)"
 
 #: ../qt/aqt/deckconf.py:189
 msgid "Steps must be numbers."
-msgstr ""
+msgstr "Bitte geben Sie eine Zahl ein."
 
 #: ../qt/aqt/forms/preferences.py:249
 msgid "Strip HTML when pasting text"
@@ -1832,23 +1870,23 @@ msgstr "HTML-Code beim Text-Einfügen entfernen"
 
 #: ../qt/aqt/toolbar.py:39
 msgid "Study"
-msgstr ""
+msgstr "Lernen"
 
 #: ../qt/aqt/overview.py:106
 msgid "Study Now"
-msgstr ""
+msgstr "Jetzt lernen"
 
 #: ../qt/aqt/forms/template.py:110
 msgid "Styling"
-msgstr ""
+msgstr "Stil"
 
 #: ../qt/aqt/editor.py:312
 msgid "Subscript (Ctrl+Shift+=)"
-msgstr ""
+msgstr "Tiefgestellt (Strg+Umschalt+´)"
 
 #: ../qt/aqt/editor.py:310
 msgid "Superscript (Ctrl+=)"
-msgstr ""
+msgstr "Hochgestellt (Strg+´)"
 
 #: ../qt/aqt/browser.py:1449 ../qt/aqt/main.py:609
 msgid "Suspend"
@@ -1856,11 +1894,11 @@ msgstr "Aussetzen"
 
 #: ../qt/aqt/forms/dconf.py:377
 msgid "Suspend Card"
-msgstr ""
+msgstr "Karte aussetzen"
 
 #: ../qt/aqt/reviewer.py:529
 msgid "Suspend Note"
-msgstr ""
+msgstr "Notiz aussetzen"
 
 #: ../qt/aqt/browser.py:657
 msgid "Suspended"
@@ -1868,12 +1906,12 @@ msgstr "Ausgesetzt"
 
 #: ../qt/aqt/forms/preferences.py:260
 msgid "Synchronize audio and images too"
-msgstr ""
+msgstr "Tonaufnahmen und Bilder ebenfalls synchronisieren"
 
 #: ../qt/aqt/toolbar.py:33
 #, python-format
 msgid "Synchronize with AnkiWeb. Shortcut key: %s"
-msgstr ""
+msgstr "Mit AnkiWeb synchronisieren. Tastenkürzel: %s"
 
 #: ../qt/aqt/sync.py:81
 msgid "Syncing Media..."
@@ -1885,20 +1923,25 @@ msgid ""
 "Syncing failed:\n"
 "%s"
 msgstr ""
+"Synchronisierung fehlgeschlagen:\n"
+"%s"
 
 #: ../qt/aqt/sync.py:184
 msgid ""
 "Syncing requires the clock on your computer to be set correctly. Please fix "
 "the clock and try again."
 msgstr ""
+"Zum Synchronisieren müssen Datum und Uhrzeit Ihres Computers korrekt "
+"eingestellt sein. Bitte korrigieren Sie die Einstellungen und versuchen Sie "
+"es noch einmal."
 
 #: ../qt/aqt/sync.py:73
 msgid "Syncing..."
-msgstr ""
+msgstr "Synchronisiere..."
 
 #: ../qt/aqt/forms/dconf.py:378
 msgid "Tag Only"
-msgstr ""
+msgstr "Nur Tag"
 
 #: ../qt/aqt/editor.py:525
 msgid "Tags"
@@ -1914,35 +1957,38 @@ msgstr "Vorlagen"
 
 #: ../qt/aqt/fields.py:66
 msgid "That field name is already used."
-msgstr ""
+msgstr "Dieser Feldname ist schon vergeben."
 
 #: ../qt/aqt/clayout.py:208 ../qt/aqt/clayout.py:238
 msgid "That name is already used."
-msgstr ""
+msgstr "Dieser Name ist schon vergeben."
 
 #: ../qt/aqt/sync.py:108
 msgid ""
 "The connection to AnkiWeb timed out. Please check your network connection "
 "and try again."
 msgstr ""
+"Zeitüberschreitung bei der Verbindung mit AnkiWeb. Bitte überprüfen Sie die "
+"Netzwerkverbindung und versuchen Sie es erneut."
 
 #: ../qt/aqt/deckconf.py:99
 msgid "The default configuration can't be removed."
-msgstr ""
+msgstr "Die Standardeinstellungen können nicht gelöscht werden."
 
 #: ../qt/aqt/deckbrowser.py:205
 msgid "The default deck can't be deleted."
-msgstr ""
+msgstr "Das Stendarddeck kann nicht gelöscht werden."
 
 #: ../qt/aqt/addcards.py:132
 msgid "The first field is empty or not unique."
-msgstr ""
+msgstr "Das erste Feld ist leer oder nicht eindeutig."
 
 #: ../qt/aqt/addcards.py:137
 msgid ""
 "The input you have provided would make an empty question or answer on all "
 "cards."
 msgstr ""
+"Ihre Eingabe würde nur Karten mit leerer Frage oder Antwort erzeugen."
 
 #: ../qt/aqt/upgrade.py:180
 #, python-format
@@ -1953,11 +1999,16 @@ msgid ""
 "<p>\n"
 "%s<br><br>"
 msgstr ""
+"Die Aktualisierung wurde beendet. Sie können jetzt Anki 2.0 verwenden.\n"
+"<p>\n"
+"Es folgt das Aktualisierungsprotokoll:\n"
+"<p>\n"
+"%s<br><br>"
 
 #: ../qt/aqt/utils.py:257
 msgid "This file exists. Are you sure you want to overwrite it?"
 msgstr ""
-"Diese Datei ist bereits vorhanden. Willst Du sie wirklich überschreiben?"
+"Diese Datei ist bereits vorhanden. Möchten Sie sie wirklich überschreiben?"
 
 #: ../qt/aqt/main.py:824
 msgid ""
@@ -1965,20 +2016,26 @@ msgid ""
 "other devices that haven't been synced to this device yet, they will be "
 "lost. Are you sure you want to continue?"
 msgstr ""
+"Diese Operation ist nicht mit der Synchronisierung vereinbar. Alle "
+"Änderungen auf anderen Geräten, die noch nicht mit diesem Gerät "
+"synchronisiert wurden, gehen verloren. Möchten Sie wirklich fortfahren?"
 
 #: ../qt/aqt/upgrade.py:88
 msgid ""
 "This wizard will guide you through the Anki 2.0 upgrade process.\n"
 "For a smooth upgrade, please read the following pages carefully.\n"
 msgstr ""
+"Dieser Assistent wird sie bei der Aktualisierung auf Anki 2.0 unterstützen.\n"
+"Um einen reibungslosen Ablauf zu gewährleisten, lesen Sie bitte die "
+"folgenden Seiten sorgfältig durch.\n"
 
 #: ../qt/aqt/browser.py:779
 msgid "Time"
-msgstr ""
+msgstr "Zeit"
 
 #: ../qt/aqt/forms/preferences.py:254
 msgid "Timebox time limit"
-msgstr ""
+msgstr "Zeitbegrenzung für Sitzungen"
 
 #: ../qt/aqt/getshared.py:165 ../qt/aqt/getshared.py:169
 msgid "Title"
@@ -1986,7 +2043,7 @@ msgstr "Titel"
 
 #: ../qt/aqt/overview.py:105
 msgid "To Review"
-msgstr ""
+msgstr "Zu wiederholen"
 
 #: ../qt/aqt/forms/findreplace.py:74
 msgid "Treat input as regular expression"
@@ -1994,20 +2051,20 @@ msgstr "Eingabe als regulären Ausdruck behandeln"
 
 #: ../qt/aqt/forms/dconf.py:355
 msgid "Try not to show sibling notes next to each other"
-msgstr ""
+msgstr "Versuche, zusammengehörige Karten nicht nacheinander zu zeigen"
 
 #: ../qt/aqt/browser.py:779
 msgid "Type"
-msgstr ""
+msgstr "Eingeben"
 
 #: ../qt/aqt/reviewer.py:254
 msgid "Type answer: invalid cloze pattern"
-msgstr ""
+msgstr "Antwort eingeben: ungültiges Lückentextformat"
 
 #: ../qt/aqt/reviewer.py:271
 #, python-format
 msgid "Type answer: unknown field %s"
-msgstr ""
+msgstr "Antwort eingeben: Unbekanntes Feld %s"
 
 #: ../qt/aqt/importing.py:252
 #, python-format
@@ -2022,11 +2079,11 @@ msgstr ""
 
 #: ../qt/aqt/editor.py:308
 msgid "Underline text (Ctrl+u)"
-msgstr "Unterstreichen (Ctrl+u)"
+msgstr "Unterstreichen (Strg+u)"
 
 #: ../qt/aqt/main.py:645
 msgid "Undo"
-msgstr ""
+msgstr "Rückgängig"
 
 #: ../qt/aqt/main.py:640
 #, python-format
@@ -2040,15 +2097,16 @@ msgstr "Aktualisiere Fakten"
 #: ../qt/aqt/forms/importup.py:59
 msgid "Update your deck based on matching entries in the file."
 msgstr ""
-"Aktualisiere deinen Stapel durch Vergleich der Einträge in der Datei."
+"Karten in Ihrem Deck werden aktualisiert, wenn die Datei übereinstimmende "
+"Einträge enthält."
 
 #: ../qt/aqt/upgrade.py:179
 msgid "Upgrade Complete"
-msgstr ""
+msgstr "Aktualisierung beendet"
 
 #: ../qt/aqt/upgrade.py:140
 msgid "Upgrading"
-msgstr ""
+msgstr "Aktualisiere"
 
 #: ../qt/aqt/upgrade.py:228
 #, python-format
@@ -2056,14 +2114,16 @@ msgid ""
 "Upgrading deck %(a)s of %(b)s...\n"
 "%(c)s"
 msgstr ""
+"Aktualisiere Stapel %(a)s von %(b)s...\n"
+"%(c)s"
 
 #: ../qt/aqt/sync.py:171 ../qt/aqt/sync.py:176
 msgid "Upload to AnkiWeb"
-msgstr ""
+msgstr "Auf AnkiWeb hochladen"
 
 #: ../qt/aqt/sync.py:75
 msgid "Uploading to AnkiWeb..."
-msgstr ""
+msgstr "Lade auf AnkiWeb..."
 
 #: ../qt/aqt/main.py:865
 msgid "Used on cards but missing from media folder:"
@@ -2080,11 +2140,11 @@ msgstr "Version %s"
 
 #: ../qt/aqt/upgrade.py:88
 msgid "Welcome"
-msgstr ""
+msgstr "Willkommen"
 
 #: ../qt/aqt/forms/preferences.py:250
 msgid "When adding media, move files instead of copying"
-msgstr ""
+msgstr "Beim Hinzufügen von Medien Daten verschieben statt kopieren"
 
 #: ../qt/aqt/upgrade.py:117
 msgid ""
@@ -2093,6 +2153,12 @@ msgid ""
 "guide will open in your browser while the upgrade proceeds. Please read it\n"
 "carefully, as a lot has changed since the previous Anki version."
 msgstr ""
+"Wenn Sie Anki jetzt aktualisieren möchten, klicken Sie OK. In ihrem Browser "
+"wird sich\n"
+"ein Leitfaden zur Aktualisierung öffnen, während diese fortschreitet. Bitte "
+"lesen Sie\n"
+"diesen sorgfältig durch, da sich die neue Version von der vorigen stark "
+"unterscheidet."
 
 #: ../qt/aqt/upgrade.py:101
 msgid ""
@@ -2110,14 +2176,30 @@ msgid ""
 "and\n"
 "media will be synchronized along with your cards when you sync to AnkiWeb."
 msgstr ""
+"Bei der Aktualisierung Ihrer Kartenstapel wird Anki versuchen, alle "
+"Tonaufnahmen und Bilder\n"
+"aus den alten Stapeln zu kopieren. Wenn Sie einen eigenen DropBox- oder "
+"Medienordner verwendet\n"
+"haben, kann es sein, dass Ihre Medien bei der Aktualisierung nicht gefunden "
+"werden. Am Ende des\n"
+"Prozesses werden Sie ein Aktualisierungsprotokoll sehen. Wenn Sie "
+"feststellen, dass Medien, die kopiert\n"
+"werden sollten, nicht kopiert wurden, entnehmen Sie weitere Hinweise bitte "
+"dem Leitfaden zur\n"
+"Aktualisierung.\n"
+"<p>\n"
+"AnkiWeb unterstützt nun die direkte Synchronisierung von Medien. Dafür sind "
+"keine zusätzlichen Schritte notwendig;\n"
+"Medien werden gemeinsam mit Ihren Karten synchronisiert, wenn Sie die "
+"Synchronisierung mit AnkiWeb einschalten."
 
 #: ../qt/aqt/browser.py:651
 msgid "Whole Collection"
-msgstr ""
+msgstr "Gesamte Sammlung"
 
 #: ../qt/aqt/update.py:61
 msgid "Would you like to download it now?"
-msgstr "Möchtest du es jetzt herunterladen?"
+msgstr "Möchten Sie es jetzt herunterladen?"
 
 #: ../qt/aqt/about.py:19
 #, python-format
@@ -2130,11 +2212,11 @@ msgstr ""
 
 #: ../qt/aqt/browser.py:573
 msgid "You must have at least one column."
-msgstr ""
+msgstr "Sie müssen mindestens eine Spalte anzeigen."
 
 #: ../qt/aqt/upgrade.py:94
 msgid "Your Decks"
-msgstr ""
+msgstr "Ihre Kartenstapel"
 
 #: ../qt/aqt/sync.py:164
 msgid ""
@@ -2145,18 +2227,26 @@ msgid ""
 "Do you want to upload the decks from here, or download the decks from "
 "AnkiWeb?"
 msgstr ""
+"Ihre Kartenstapel auf diesem Gerät weichen von denen auf AnkiWeb in einem "
+"Maße ab, das es unmöglich macht, sie zu vereinigen. Darum ist es nötig, die "
+"Stapel der einen Seite mit denen der anderen zu überschreiben.\n"
+"\n"
+"Möchten Sie die Stapel von diesem Gerät hochladen oder die Stapel von "
+"AnkiWeb herunterladen?"
 
 #: ../qt/aqt/main.py:836
 msgid "Your edits have left some cards empty. Do you want to delete them?"
 msgstr ""
+"Durch die von Ihnen vorgenommenen Bearbeitungen sind einige Karten leer "
+"geworden. Möchten Sie diese Karten entfernen?"
 
 #: ../qt/aqt/forms/preferences.py:272
 msgid "backups"
-msgstr ""
+msgstr "Sicherungskopien"
 
 #: ../qt/aqt/forms/stats.py:79
 msgid "collection"
-msgstr ""
+msgstr "Sammlung"
 
 #: ../qt/aqt/forms/cram.py:84 ../qt/aqt/forms/dconf.py:352
 #: ../qt/aqt/forms/dconf.py:353 ../qt/aqt/forms/dconf.py:360
@@ -2166,11 +2256,11 @@ msgstr "Tage"
 
 #: ../qt/aqt/forms/stats.py:78
 msgid "deck"
-msgstr ""
+msgstr "Kartenstapel"
 
 #: ../qt/aqt/forms/stats.py:82
 msgid "deck life"
-msgstr ""
+msgstr "Lebensdauer des Stapels"
 
 #: ../qt/aqt/main.py:802
 msgid "early"
@@ -2178,11 +2268,11 @@ msgstr "früh"
 
 #: ../qt/aqt/forms/preferences.py:256
 msgid "hours past midnight"
-msgstr ""
+msgstr "Stunden nach Mitternacht"
 
 #: ../qt/aqt/forms/dconf.py:373
 msgid "lapses"
-msgstr ""
+msgstr "Fehler"
 
 #: ../qt/aqt/main.py:800
 msgid "late"
@@ -2199,11 +2289,11 @@ msgstr "abgebildet auf <b>Tags</b>"
 
 #: ../qt/aqt/forms/preferences.py:253 ../qt/aqt/forms/preferences.py:255
 msgid "mins"
-msgstr ""
+msgstr "min"
 
 #: ../qt/aqt/forms/dconf.py:383
 msgid "seconds"
-msgstr ""
+msgstr "Sekunden"
 
 #: ../qt/aqt/forms/reschedule.py:78
 msgid "~"
