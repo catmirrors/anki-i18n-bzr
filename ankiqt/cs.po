@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2012-04-21 00:25+0900\n"
+"POT-Creation-Date: 2012-04-23 06:44+0900\n"
 "PO-Revision-Date: 2012-02-10 12:46+0000\n"
 "Last-Translator: Radek Šprta <Unknown>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -15,16 +15,21 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
-"X-Launchpad-Export-Date: 2012-04-21 05:05+0000\n"
-"X-Generator: Launchpad (build 15120)\n"
+"X-Launchpad-Export-Date: 2012-04-23 04:57+0000\n"
+"X-Generator: Launchpad (build 15135)\n"
 
 #: ../qt/aqt/sound.py:18
 msgid "  Stop"
 msgstr "  Zastavit"
 
-#: ../qt/aqt/forms/cram.py:85 ../qt/aqt/forms/dconf.py:336
-#: ../qt/aqt/forms/dconf.py:340 ../qt/aqt/forms/dconf.py:342
-#: ../qt/aqt/forms/dconf.py:345 ../qt/aqt/forms/dconf.py:357
+#: ../qt/aqt/clayout.py:98
+#, python-format
+msgid " (1 of %d)"
+msgstr ""
+
+#: ../qt/aqt/forms/cram.py:85 ../qt/aqt/forms/dconf.py:341
+#: ../qt/aqt/forms/dconf.py:345 ../qt/aqt/forms/dconf.py:347
+#: ../qt/aqt/forms/dconf.py:350 ../qt/aqt/forms/dconf.py:362
 #: ../qt/aqt/forms/dyndconf.py:93
 msgid "%"
 msgstr "%"
@@ -39,15 +44,15 @@ msgstr[2] "%(a)d z %(b)d poznámek aktualizováno"
 
 #: ../qt/aqt/sync.py:54
 #, python-format
-msgid "%(a)dKB up, %(b)dKB down"
-msgstr "%(a)dKB upload, %(b)dKB download"
+msgid "%(a)dkB up, %(b)dkB down"
+msgstr ""
 
-#: ../qt/aqt/reviewer.py:78
+#: ../qt/aqt/reviewer.py:79
 #, python-format
 msgid "%(cards)d cards studied in %(mins)s minutes."
 msgstr ""
 
-#: ../qt/aqt/main.py:885
+#: ../qt/aqt/main.py:860
 #, python-format
 msgid ""
 "%(cnt)d cards to delete:\n"
@@ -60,12 +65,17 @@ msgstr ""
 msgid "%(name)s [%(notes)d notes]"
 msgstr "%(name)s [%(notes)d poznámek]"
 
-#: ../qt/aqt/main.py:893
+#: ../qt/aqt/main.py:868
 #, python-format
 msgid "%d cards deleted."
 msgstr ""
 
-#: ../qt/aqt/exporting.py:64
+#: ../qt/aqt/deckconf.py:88
+#, python-format
+msgid "%d decks use this options group"
+msgstr ""
+
+#: ../qt/aqt/exporting.py:66
 #, python-format
 msgid "%d exported."
 msgstr "%d exportováno."
@@ -78,15 +88,15 @@ msgstr[0] "%d vybrána."
 msgstr[1] "%d vybrány."
 msgstr[2] "%d vybráno."
 
-#: ../qt/aqt/forms/main.py:150
+#: ../qt/aqt/forms/main.py:146
 msgid "&About..."
 msgstr "&O Anki..."
 
-#: ../qt/aqt/forms/main.py:142
+#: ../qt/aqt/forms/main.py:139
 msgid "&Add-ons"
 msgstr "&Rozšíření"
 
-#: ../qt/aqt/forms/main.py:161
+#: ../qt/aqt/forms/main.py:157
 msgid "&Check Database..."
 msgstr ""
 
@@ -94,23 +104,23 @@ msgstr ""
 msgid "&Cram..."
 msgstr "&Biflovat..."
 
-#: ../qt/aqt/forms/main.py:157
+#: ../qt/aqt/forms/main.py:153
 msgid "&Disable All"
 msgstr "&Zakázat vše"
 
-#: ../qt/aqt/forms/browser.py:258 ../qt/aqt/forms/main.py:139
+#: ../qt/aqt/forms/browser.py:258 ../qt/aqt/forms/main.py:136
 msgid "&Edit"
 msgstr "&Upravit"
 
-#: ../qt/aqt/forms/main.py:156
+#: ../qt/aqt/forms/main.py:152
 msgid "&Enable All"
 msgstr "Povolit vš&e"
 
-#: ../qt/aqt/forms/main.py:166
+#: ../qt/aqt/forms/main.py:162
 msgid "&Export..."
 msgstr ""
 
-#: ../qt/aqt/forms/main.py:140
+#: ../qt/aqt/forms/main.py:137
 msgid "&File"
 msgstr "&Soubor"
 
@@ -126,11 +136,11 @@ msgstr "&Jdi na"
 msgid "&Guide"
 msgstr "&Příručka"
 
-#: ../qt/aqt/forms/main.py:162
+#: ../qt/aqt/forms/main.py:158
 msgid "&Guide..."
 msgstr "&Příručka..."
 
-#: ../qt/aqt/forms/browser.py:260 ../qt/aqt/forms/main.py:138
+#: ../qt/aqt/forms/browser.py:260 ../qt/aqt/forms/main.py:135
 msgid "&Help"
 msgstr "&Nápověda"
 
@@ -138,7 +148,7 @@ msgstr "&Nápověda"
 msgid "&Import"
 msgstr "&Importovat"
 
-#: ../qt/aqt/forms/main.py:168
+#: ../qt/aqt/forms/main.py:164
 msgid "&Import..."
 msgstr ""
 
@@ -150,11 +160,11 @@ msgstr "&Invertovat výběr"
 msgid "&Next Card"
 msgstr "&Následující karta"
 
-#: ../qt/aqt/forms/main.py:155
+#: ../qt/aqt/forms/main.py:151
 msgid "&Open Add-ons Folder..."
 msgstr "&Otevřít složku rozšíření..."
 
-#: ../qt/aqt/forms/main.py:147
+#: ../qt/aqt/forms/main.py:143
 msgid "&Preferences..."
 msgstr "&Předvolby..."
 
@@ -170,23 +180,23 @@ msgstr "&Přeplánovat..."
 msgid "&Search"
 msgstr "&Najít"
 
-#: ../qt/aqt/forms/main.py:158
+#: ../qt/aqt/forms/main.py:154
 msgid "&Support Anki..."
 msgstr "Podpořte &Anki..."
 
-#: ../qt/aqt/forms/main.py:164
+#: ../qt/aqt/forms/main.py:160
 msgid "&Switch Profile..."
 msgstr "Přepnout pro&fil..."
 
-#: ../qt/aqt/forms/main.py:141
+#: ../qt/aqt/forms/main.py:138
 msgid "&Tools"
 msgstr "Nás&troje"
 
-#: ../qt/aqt/forms/browser.py:264 ../qt/aqt/forms/main.py:151
+#: ../qt/aqt/forms/browser.py:264 ../qt/aqt/forms/main.py:147
 msgid "&Undo"
 msgstr "&Zpět"
 
-#: ../qt/aqt/forms/main.py:153
+#: ../qt/aqt/forms/main.py:149
 msgid "&Unused Media..."
 msgstr "Nepo&užívaná média..."
 
@@ -198,19 +208,15 @@ msgstr "(nový)"
 msgid "(susp.)"
 msgstr "(odlož.)"
 
-#: ../qt/aqt/clayout.py:205
+#: ../qt/aqt/clayout.py:212
 msgid "(text is typed in here)"
 msgstr "(sem pište)"
 
-#: ../qt/aqt/clayout.py:207
+#: ../qt/aqt/clayout.py:214
 msgid "(typing comparison appears here)"
 msgstr "(zde se objeví text pro porovnání)"
 
-#: ../qt/aqt/editor.py:759
-msgid "+"
-msgstr "+"
-
-#: ../qt/aqt/forms/main.py:172
+#: ../qt/aqt/forms/main.py:168
 msgid "/"
 msgstr ""
 
@@ -230,7 +236,7 @@ msgstr "1 rok"
 msgid "<!--about diag--> and"
 msgstr ""
 
-#: ../qt/aqt/forms/preferences.py:256
+#: ../qt/aqt/forms/preferences.py:261
 msgid "<a href=\"backups\">Open backup folder</a>"
 msgstr "<a href=\"backups\">Otevřít složku se zálohami</a>"
 
@@ -243,7 +249,7 @@ msgstr "<a href='%s'>Navštivte web</a>"
 msgid "<b>%Y-%m-%d</b> @ %H:%M"
 msgstr "<b>%Y-%m-%d</b> v %H:%M"
 
-#: ../qt/aqt/forms/preferences.py:253
+#: ../qt/aqt/forms/preferences.py:258
 msgid ""
 "<b>Backups</b><br>Anki will create a backup of your collection each time it "
 "is closed or synchronized."
@@ -278,7 +284,7 @@ msgstr ""
 msgid "<b>Line Size</b>:"
 msgstr "<b>Velikost řádku</b>:"
 
-#: ../qt/aqt/forms/preferences.py:246
+#: ../qt/aqt/forms/preferences.py:251
 msgid ""
 "<b>Proxy</b><br>If your system needs a proxy to access the internet, enter "
 "your details below. Leave \"Host\" blank to disable proxy support."
@@ -290,11 +296,11 @@ msgstr ""
 msgid "<b>Replace With</b>:"
 msgstr "<b>Nahradit</b>:"
 
-#: ../qt/aqt/forms/preferences.py:242
+#: ../qt/aqt/forms/preferences.py:247
 msgid "<b>Synchronisation</b>"
 msgstr "<b>Synchronizace</b>"
 
-#: ../qt/aqt/preferences.py:93
+#: ../qt/aqt/preferences.py:95
 msgid ""
 "<b>Synchronization</b><br>\n"
 "Not currently enabled; click the sync button in the main window to enable."
@@ -316,7 +322,7 @@ msgstr ""
 msgid "<h1>Anki Updated</h1>Anki %s has been released.<br><br>"
 msgstr "<h1>Anki aktualizováno</h1>Byla vydána Anki verze %s.<br><br>"
 
-#: ../qt/aqt/importing.py:212
+#: ../qt/aqt/importing.py:215
 msgid "<ignored>"
 msgstr "<ignorováno>"
 
@@ -336,18 +342,18 @@ msgstr ""
 msgid "About Anki"
 msgstr "O Anki..."
 
-#: ../qt/aqt/addcards.py:25 ../qt/aqt/addcards.py:56 ../qt/aqt/browser.py:1444
+#: ../qt/aqt/addcards.py:25 ../qt/aqt/addcards.py:55 ../qt/aqt/browser.py:1444
 #: ../qt/aqt/deckconf.py:66 ../qt/aqt/models.py:33 ../qt/aqt/toolbar.py:40
 #: ../qt/aqt/forms/addcards.py:63 ../qt/aqt/forms/fields.py:103
 #: ../qt/aqt/forms/profiles.py:77
 msgid "Add"
 msgstr "Přidat"
 
-#: ../qt/aqt/addcards.py:58
+#: ../qt/aqt/addcards.py:57
 msgid "Add (shortcut: ctrl+enter)"
 msgstr "Přidat (zkratka: ctrl+enter)"
 
-#: ../qt/aqt/editor.py:818
+#: ../qt/aqt/editor.py:761
 msgid "Add Media"
 msgstr "Přidat média"
 
@@ -372,7 +378,7 @@ msgstr "Přidat: %s"
 msgid "Added"
 msgstr ""
 
-#: ../qt/aqt/reviewer.py:531
+#: ../qt/aqt/reviewer.py:544
 msgid "Again"
 msgstr "Znovu"
 
@@ -384,12 +390,17 @@ msgstr ""
 msgid "All Fields"
 msgstr "Všechna pole"
 
-#: ../qt/aqt/editor.py:922
+#: ../qt/aqt/main.py:176
+msgid ""
+"All cards, notes, and media for this profile will be deleted. Are you sure?"
+msgstr ""
+
+#: ../qt/aqt/editor.py:865
 #, python-format
 msgid "An error occured while opening %s"
 msgstr "Při otevírání %s nastala chyba."
 
-#: ../qt/aqt/errors.py:60
+#: ../qt/aqt/errors.py:62
 msgid ""
 "An error occurred in a plugin. Please contact the plugin author.<br>\n"
 "Please do not file a bug report with Anki.<br>"
@@ -397,7 +408,7 @@ msgstr ""
 "V zásuvném modulu nastala chyba. Prosím kontaktujte autora.<br>\n"
 "Nenahlašujte chybu Anki.<br>"
 
-#: ../qt/aqt/errors.py:53
+#: ../qt/aqt/errors.py:55
 msgid ""
 "An error occurred. It may have been caused by a harmless bug, <br>\n"
 "or your deck may have a problem.\n"
@@ -407,7 +418,7 @@ msgid ""
 "into a bug report:"
 msgstr ""
 
-#: ../qt/aqt/forms/main.py:137 ../qt/aqt/forms/setgroup.py:40
+#: ../qt/aqt/forms/main.py:134 ../qt/aqt/forms/setgroup.py:40
 #: ../qt/aqt/forms/setlang.py:41
 msgid "Anki"
 msgstr "Anki"
@@ -430,6 +441,12 @@ msgid ""
 msgstr ""
 "Anki je přátelský, inteligentní systém pro opakování s prodlevami. Je zdarma "
 "a má otevřené zdrojové kódy."
+
+#: ../qt/aqt/profiles.py:106
+msgid ""
+"Anki is already running. Please close the existing copy or restart your "
+"computer."
+msgstr ""
 
 #: ../qt/aqt/upgrade.py:28
 msgid ""
@@ -469,24 +486,24 @@ msgid ""
 "cards, it will be lost. Are you sure you want to continue?"
 msgstr ""
 
-#: ../qt/aqt/deckbrowser.py:226
+#: ../qt/aqt/deckbrowser.py:230
 #, python-format
 msgid "Are you sure you wish to delete %s and all its cards?"
 msgstr ""
 
-#: ../qt/aqt/forms/dconf.py:343
+#: ../qt/aqt/forms/dconf.py:348
 msgid "Assumed forgetting index"
 msgstr ""
 
-#: ../qt/aqt/deckconf.py:189 ../qt/aqt/dyndeckconf.py:98
+#: ../qt/aqt/deckconf.py:197 ../qt/aqt/dyndeckconf.py:98
 msgid "At least one step is required."
 msgstr "Je vyžadován alespoň jeden krok."
 
-#: ../qt/aqt/clayout.py:110
+#: ../qt/aqt/clayout.py:116
 msgid "At least one template is required."
 msgstr ""
 
-#: ../qt/aqt/editor.py:381
+#: ../qt/aqt/editor.py:382
 msgid "Attach pictures/audio/video (F3)"
 msgstr "Připojit obrázek/zvuk/video (F3)"
 
@@ -499,11 +516,11 @@ msgstr "Automaticky detekovat formát souboru"
 msgid "Auto-detected &delimiter: %s"
 msgstr "Automaticky detekovat &oddělovač: %s"
 
-#: ../qt/aqt/forms/dconf.py:362
+#: ../qt/aqt/forms/dconf.py:367
 msgid "Automatically play audio"
 msgstr "Automaticky přehrát zvuk"
 
-#: ../qt/aqt/forms/preferences.py:244
+#: ../qt/aqt/forms/preferences.py:249
 msgid "Automatically sync on profile open/close"
 msgstr "Automaticky synchronizovat při otevření a zavření profilu"
 
@@ -515,15 +532,15 @@ msgstr "Náhled rubu"
 msgid "Back Template"
 msgstr "šabloba rubu"
 
-#: ../qt/aqt/forms/preferences.py:259
+#: ../qt/aqt/forms/preferences.py:264
 msgid "Backups"
 msgstr "Zálohy"
 
-#: ../qt/aqt/forms/preferences.py:241
+#: ../qt/aqt/forms/preferences.py:246
 msgid "Basic"
 msgstr "Základní"
 
-#: ../qt/aqt/editor.py:361
+#: ../qt/aqt/editor.py:356
 msgid "Bold text (Ctrl+B)"
 msgstr ""
 
@@ -531,11 +548,11 @@ msgstr ""
 msgid "Boost regular interval"
 msgstr ""
 
-#: ../qt/aqt/addons.py:154 ../qt/aqt/toolbar.py:41
+#: ../qt/aqt/addons.py:144 ../qt/aqt/toolbar.py:41
 msgid "Browse"
 msgstr "Prohlížet"
 
-#: ../qt/aqt/forms/main.py:159
+#: ../qt/aqt/forms/main.py:155
 msgid "Browse && Install..."
 msgstr ""
 
@@ -563,11 +580,11 @@ msgstr "Možnosti prohlížeče..."
 msgid "Build"
 msgstr ""
 
-#: ../qt/aqt/main.py:614
+#: ../qt/aqt/reviewer.py:635
 msgid "Bury"
 msgstr "Přeskočit"
 
-#: ../qt/aqt/reviewer.py:584
+#: ../qt/aqt/reviewer.py:597
 msgid "Bury Note"
 msgstr "Přeskočit poznámku"
 
@@ -597,7 +614,7 @@ msgstr "Balík karet"
 msgid "Card List"
 msgstr "Seznam karet"
 
-#: ../qt/aqt/reviewer.py:587
+#: ../qt/aqt/reviewer.py:600
 msgid "Card Options"
 msgstr ""
 
@@ -614,7 +631,7 @@ msgstr ""
 msgid "Card limit:"
 msgstr ""
 
-#: ../qt/aqt/reviewer.py:571
+#: ../qt/aqt/reviewer.py:584
 msgid "Card was a leech."
 msgstr ""
 
@@ -626,11 +643,11 @@ msgstr ""
 msgid "Cards can't be manually moved into a cram deck."
 msgstr ""
 
-#: ../qt/aqt/editor.py:358
+#: ../qt/aqt/editor.py:353
 msgid "Cards..."
 msgstr "Karty..."
 
-#: ../qt/aqt/importing.py:214
+#: ../qt/aqt/importing.py:217
 msgid "Change"
 msgstr "Změnit"
 
@@ -651,11 +668,15 @@ msgstr ""
 msgid "Change Note Type..."
 msgstr ""
 
+#: ../qt/aqt/editor.py:372
+msgid "Change colour (F8)"
+msgstr ""
+
 #: ../qt/aqt/browser.py:411
 msgid "Changed"
 msgstr ""
 
-#: ../qt/aqt/forms/main.py:154
+#: ../qt/aqt/forms/main.py:150
 msgid "Check the files in the media directory"
 msgstr "Zkontrolovat soubory v adresáři médií"
 
@@ -672,7 +693,7 @@ msgstr "Zvolit soubor pro export"
 msgid "Clone: %s"
 msgstr "Naklonovat: %s"
 
-#: ../qt/aqt/addcards.py:61 ../qt/aqt/clayout.py:143
+#: ../qt/aqt/addcards.py:60 ../qt/aqt/clayout.py:150
 msgid "Close"
 msgstr "Zavřít"
 
@@ -680,11 +701,7 @@ msgstr "Zavřít"
 msgid "Close and lose current input?"
 msgstr "Zavřít a zrušit momentálně vkládaná data?"
 
-#: ../qt/aqt/main.py:349
-msgid "Close the browser to resume."
-msgstr "Pro pokračování zavřete prohlížeč"
-
-#: ../qt/aqt/editor.py:377
+#: ../qt/aqt/editor.py:375
 msgid "Cloze deletion (Ctrl+Shift+C)"
 msgstr ""
 
@@ -692,11 +709,11 @@ msgstr ""
 msgid "Code:"
 msgstr ""
 
-#: ../qt/aqt/forms/main.py:148
+#: ../qt/aqt/forms/main.py:144
 msgid "Configure interface language and options"
 msgstr "Nastavit jazyk a volby prostředí"
 
-#: ../qt/aqt/preferences.py:144
+#: ../qt/aqt/preferences.py:146
 msgid "Confirm password:"
 msgstr "Potvrdit heslo:"
 
@@ -712,26 +729,26 @@ msgstr ""
 "Nepodařilo se připojit na AnkiWeb. Zkontrolujte prosím své připojení a "
 "zkuste to později."
 
-#: ../qt/aqt/editor.py:848
+#: ../qt/aqt/editor.py:791
 msgid "Couldn't record audio. Have you installed lame and sox?"
 msgstr "Nepodařilo se nahrát zvuk. Máte nainstalovány lame a sox?"
 
-#: ../qt/aqt/exporting.py:60
+#: ../qt/aqt/exporting.py:62
 #, python-format
 msgid "Couldn't save file: %s"
 msgstr ""
 
-#: ../qt/aqt/browser.py:785 ../qt/aqt/deckbrowser.py:241
+#: ../qt/aqt/browser.py:785 ../qt/aqt/deckbrowser.py:245
 #: ../qt/aqt/overview.py:180
 msgid "Cram"
 msgstr "Biflovat"
 
-#: ../qt/aqt/main.py:711 ../qt/aqt/main.py:713
+#: ../qt/aqt/main.py:673 ../qt/aqt/main.py:675
 #, python-format
 msgid "Cram %d"
 msgstr ""
 
-#: ../qt/aqt/deckbrowser.py:239
+#: ../qt/aqt/deckbrowser.py:243
 msgid "Create"
 msgstr ""
 
@@ -739,7 +756,7 @@ msgstr ""
 msgid "Created"
 msgstr "Vytvořeno"
 
-#: ../qt/aqt/editor.py:367
+#: ../qt/aqt/editor.py:362
 msgid "Ctrl+="
 msgstr ""
 
@@ -751,11 +768,15 @@ msgstr ""
 msgid "Ctrl+Alt+F"
 msgstr "Ctrl+Alt+F"
 
-#: ../qt/aqt/editor.py:361
+#: ../qt/aqt/editor.py:378
+msgid "Ctrl+Alt+Shift+C"
+msgstr ""
+
+#: ../qt/aqt/editor.py:356
 msgid "Ctrl+B"
 msgstr ""
 
-#: ../qt/aqt/forms/main.py:167
+#: ../qt/aqt/forms/main.py:163
 msgid "Ctrl+E"
 msgstr ""
 
@@ -763,11 +784,11 @@ msgstr ""
 msgid "Ctrl+F"
 msgstr "Ctrl+F"
 
-#: ../qt/aqt/editor.py:363 ../qt/aqt/forms/main.py:169
+#: ../qt/aqt/editor.py:358 ../qt/aqt/forms/main.py:165
 msgid "Ctrl+I"
 msgstr ""
 
-#: ../qt/aqt/editor.py:356
+#: ../qt/aqt/editor.py:351
 msgid "Ctrl+L"
 msgstr ""
 
@@ -775,19 +796,19 @@ msgstr ""
 msgid "Ctrl+N"
 msgstr "Ctrl+N"
 
-#: ../qt/aqt/forms/browser.py:274 ../qt/aqt/forms/main.py:149
+#: ../qt/aqt/forms/browser.py:274 ../qt/aqt/forms/main.py:145
 msgid "Ctrl+P"
 msgstr "Ctrl+P"
 
-#: ../qt/aqt/forms/main.py:146
+#: ../qt/aqt/forms/main.py:142
 msgid "Ctrl+Q"
 msgstr "Ctrl+Q"
 
-#: ../qt/aqt/editor.py:371
+#: ../qt/aqt/editor.py:366
 msgid "Ctrl+R"
 msgstr ""
 
-#: ../qt/aqt/editor.py:369
+#: ../qt/aqt/editor.py:364
 msgid "Ctrl+Shift+="
 msgstr ""
 
@@ -795,7 +816,7 @@ msgstr ""
 msgid "Ctrl+Shift+A"
 msgstr "Ctrl+Shift+A"
 
-#: ../qt/aqt/editor.py:376
+#: ../qt/aqt/editor.py:374
 msgid "Ctrl+Shift+C"
 msgstr ""
 
@@ -811,7 +832,7 @@ msgstr "Ctrl+Shift+L"
 msgid "Ctrl+Shift+M"
 msgstr "Ctrl+Shift+M"
 
-#: ../qt/aqt/forms/main.py:165
+#: ../qt/aqt/forms/main.py:161
 msgid "Ctrl+Shift+P"
 msgstr ""
 
@@ -819,11 +840,11 @@ msgstr ""
 msgid "Ctrl+Shift+T"
 msgstr "Ctrl+Shift+T"
 
-#: ../qt/aqt/editor.py:365
+#: ../qt/aqt/editor.py:360
 msgid "Ctrl+U"
 msgstr ""
 
-#: ../qt/aqt/forms/browser.py:265 ../qt/aqt/forms/main.py:152
+#: ../qt/aqt/forms/browser.py:265 ../qt/aqt/forms/main.py:148
 msgid "Ctrl+Z"
 msgstr "Ctrl+Z"
 
@@ -835,11 +856,11 @@ msgstr "Současný balík"
 msgid "Current note type:"
 msgstr ""
 
-#: ../qt/aqt/editor.py:357
+#: ../qt/aqt/editor.py:352
 msgid "Customize Cards (Ctrl+L)"
 msgstr ""
 
-#: ../qt/aqt/editor.py:354
+#: ../qt/aqt/editor.py:349
 msgid "Customize Fields"
 msgstr "Upravit pole"
 
@@ -851,7 +872,7 @@ msgstr "Přizpůsobit modely"
 msgid "Date"
 msgstr "Datum"
 
-#: ../qt/aqt/forms/preferences.py:245
+#: ../qt/aqt/forms/preferences.py:250
 msgid "Deauthorize"
 msgstr "Zrušit oprávnění"
 
@@ -859,15 +880,15 @@ msgstr "Zrušit oprávnění"
 msgid "Debug Console"
 msgstr ""
 
-#: ../qt/aqt/deckbrowser.py:137 ../qt/aqt/editor.py:599
+#: ../qt/aqt/deckbrowser.py:140 ../qt/aqt/editor.py:604
 msgid "Deck"
 msgstr "Balík"
 
-#: ../qt/aqt/main.py:469
+#: ../qt/aqt/main.py:470
 msgid "Deck is already open."
 msgstr "Balík je již otevřen."
 
-#: ../qt/aqt/clayout.py:138
+#: ../qt/aqt/clayout.py:145
 msgid "Deck..."
 msgstr "Balík..."
 
@@ -879,29 +900,34 @@ msgstr ""
 msgid "Decks"
 msgstr "Balíky"
 
-#: ../qt/aqt/importing.py:140
+#: ../qt/aqt/editor.py:636 ../qt/aqt/importing.py:140
 msgid "Default"
 msgstr ""
 
-#: ../qt/aqt/browser.py:1451 ../qt/aqt/deckbrowser.py:193
-#: ../qt/aqt/deckconf.py:68 ../qt/aqt/main.py:608 ../qt/aqt/models.py:37
+#: ../qt/aqt/browser.py:1451 ../qt/aqt/deckbrowser.py:197
+#: ../qt/aqt/deckconf.py:68 ../qt/aqt/models.py:37 ../qt/aqt/reviewer.py:629
 #: ../qt/aqt/forms/fields.py:104 ../qt/aqt/forms/profiles.py:79
 msgid "Delete"
 msgstr "Smazat"
 
-#: ../qt/aqt/main.py:887
+#: ../qt/aqt/addons.py:86
+#, python-format
+msgid "Delete %s?"
+msgstr ""
+
+#: ../qt/aqt/main.py:862
 msgid "Delete Cards"
 msgstr ""
 
-#: ../qt/aqt/deckbrowser.py:224
+#: ../qt/aqt/deckbrowser.py:228
 msgid "Delete Deck"
 msgstr "Odstranit balík"
 
-#: ../qt/aqt/main.py:891
+#: ../qt/aqt/main.py:866
 msgid "Delete Empty"
 msgstr ""
 
-#: ../qt/aqt/reviewer.py:586
+#: ../qt/aqt/reviewer.py:599
 msgid "Delete Note"
 msgstr "Odstranit poznámku"
 
@@ -913,7 +939,7 @@ msgstr "Odstranit poznámky"
 msgid "Delete Tags"
 msgstr "Smazat štítky"
 
-#: ../qt/aqt/main.py:850
+#: ../qt/aqt/main.py:825
 msgid "Delete Unused"
 msgstr ""
 
@@ -925,24 +951,32 @@ msgstr ""
 msgid "Delete this model and all its cards?"
 msgstr "Odstranit model a všechny jeho karty?"
 
-#: ../qt/aqt/main.py:862
+#: ../qt/aqt/main.py:837
 msgid "Delete unused media? This operation can not be undone."
 msgstr "Smazat nepoužívaná média? Tato operace je nevratná."
 
-#: ../qt/aqt/forms/dconf.py:365
+#: ../qt/aqt/addons.py:66
+msgid "Delete..."
+msgstr ""
+
+#: ../qt/aqt/addons.py:90
+msgid "Deleted. Please restart Anki."
+msgstr ""
+
+#: ../qt/aqt/forms/dconf.py:370
 msgid "Description"
 msgstr "Popisek"
 
-#: ../qt/aqt/forms/dconf.py:364
+#: ../qt/aqt/forms/dconf.py:369
 msgid "Description to show on study screen:"
 msgstr "Popisek zobrazený ve výběru balíků:"
 
-#: ../qt/aqt/forms/dconf.py:341
+#: ../qt/aqt/forms/dconf.py:346
 msgid "Desired forgetting index"
 msgstr ""
 
 #: ../qt/aqt/forms/cram.py:78 ../qt/aqt/forms/dyndconf.py:88
-#: ../qt/aqt/forms/editcurrent.py:40
+#: ../qt/aqt/forms/editaddon.py:38 ../qt/aqt/forms/editcurrent.py:40
 msgid "Dialog"
 msgstr "Dialog"
 
@@ -954,12 +988,12 @@ msgstr "Zrušit pole"
 msgid "Display order:"
 msgstr ""
 
-#: ../qt/aqt/forms/main.py:160
+#: ../qt/aqt/forms/main.py:156
 msgid "Download a plugin to add new features or change Anki's behaviour"
 msgstr ""
 "Stáhnout zásuvný modul pro přídání nových vlastností či změnu v chování Anki."
 
-#: ../qt/aqt/addons.py:184
+#: ../qt/aqt/addons.py:174
 #, python-format
 msgid "Download failed: %s"
 msgstr ""
@@ -968,7 +1002,7 @@ msgstr ""
 msgid "Download from AnkiWeb"
 msgstr "Stáhnout z AnkiWebu"
 
-#: ../qt/aqt/addons.py:181
+#: ../qt/aqt/addons.py:171
 msgid "Download successful. Please restart Anki."
 msgstr ""
 
@@ -976,7 +1010,7 @@ msgstr ""
 msgid "Downloading from AnkiWeb..."
 msgstr "Stahuje se z AnkiWebu..."
 
-#: ../qt/aqt/browser.py:412 ../qt/aqt/deckbrowser.py:137
+#: ../qt/aqt/browser.py:412 ../qt/aqt/deckbrowser.py:140
 msgid "Due"
 msgstr "K opakování"
 
@@ -985,7 +1019,7 @@ msgstr "K opakování"
 msgid "Duplicate Groups: %d"
 msgstr "Duplicitní skupiny: %d"
 
-#: ../qt/aqt/forms/main.py:145
+#: ../qt/aqt/forms/main.py:141
 msgid "E&xit"
 msgstr "U&končit"
 
@@ -993,20 +1027,20 @@ msgstr "U&končit"
 msgid "Ease"
 msgstr "Obtížnost"
 
-#: ../qt/aqt/reviewer.py:536 ../qt/aqt/reviewer.py:538
-#: ../qt/aqt/forms/dconf.py:333
+#: ../qt/aqt/reviewer.py:549 ../qt/aqt/reviewer.py:551
+#: ../qt/aqt/forms/dconf.py:338
 msgid "Easy"
 msgstr "Jednoduché"
 
-#: ../qt/aqt/forms/dconf.py:339
+#: ../qt/aqt/forms/dconf.py:344
 msgid "Easy bonus"
 msgstr ""
 
-#: ../qt/aqt/reviewer.py:482
+#: ../qt/aqt/reviewer.py:495
 msgid "Edit"
 msgstr "Upravit"
 
-#: ../qt/aqt/addcards.py:119
+#: ../qt/aqt/addcards.py:118
 #, python-format
 msgid "Edit %s"
 msgstr "Upravit %s"
@@ -1015,9 +1049,13 @@ msgstr "Upravit %s"
 msgid "Edit Current"
 msgstr "Upravit tuto kartu"
 
-#: ../qt/aqt/editor.py:867
+#: ../qt/aqt/editor.py:810
 msgid "Edit HTML"
 msgstr "Upravit HTML"
+
+#: ../qt/aqt/addons.py:61
+msgid "Edit..."
+msgstr ""
 
 #: ../qt/aqt/browser.py:410
 msgid "Edited"
@@ -1027,7 +1065,11 @@ msgstr "Upraveno"
 msgid "Editing Font"
 msgstr "Upravování písma"
 
-#: ../qt/aqt/forms/main.py:173
+#: ../qt/aqt/addons.py:83
+msgid "Edits saved. Please restart Anki."
+msgstr ""
+
+#: ../qt/aqt/forms/main.py:169
 msgid "Empty Cards..."
 msgstr ""
 
@@ -1035,12 +1077,12 @@ msgstr ""
 msgid "End"
 msgstr ""
 
-#: ../qt/aqt/clayout.py:262
+#: ../qt/aqt/clayout.py:269
 #, python-format
 msgid "Enter deck to place new %s cards in, or leave blank:"
 msgstr "Jméno balíku do kterého vložit %s nových karet, nebo nechte prázdné:"
 
-#: ../qt/aqt/clayout.py:228
+#: ../qt/aqt/clayout.py:235
 #, python-format
 msgid "Enter new card position (1...%s):"
 msgstr "Pozice nové karty (1...%s)"
@@ -1053,9 +1095,16 @@ msgstr "Zadejte štítky k přidání:"
 msgid "Enter tags to delete:"
 msgstr "Zadejte štítky k odstranění:"
 
-#: ../qt/aqt/addons.py:225
+#: ../qt/aqt/addons.py:215
 #, python-format
 msgid "Error downloading: %s"
+msgstr ""
+
+#: ../qt/aqt/main.py:45
+#, python-format
+msgid ""
+"Error during startup:\n"
+"%s"
 msgstr ""
 
 #: ../qt/aqt/forms/dyndconf.py:94
@@ -1074,27 +1123,31 @@ msgstr "Exportovat..."
 msgid "Expression:"
 msgstr ""
 
-#: ../qt/aqt/forms/browser.py:276 ../qt/aqt/forms/main.py:163
+#: ../qt/aqt/forms/browser.py:276 ../qt/aqt/forms/main.py:159
 msgid "F1"
 msgstr "F1"
 
-#: ../qt/aqt/editor.py:380
+#: ../qt/aqt/editor.py:381
 msgid "F3"
 msgstr ""
 
-#: ../qt/aqt/editor.py:382
+#: ../qt/aqt/editor.py:383
 msgid "F5"
 msgstr ""
 
-#: ../qt/aqt/editor.py:373
+#: ../qt/aqt/editor.py:368
 msgid "F7"
+msgstr ""
+
+#: ../qt/aqt/editor.py:371
+msgid "F8"
 msgstr ""
 
 #: ../qt/aqt/browser.py:779
 msgid "Factor"
 msgstr "Koeficient"
 
-#: ../qt/aqt/importing.py:205
+#: ../qt/aqt/importing.py:208
 #, python-format
 msgid "Field <b>%d</b> of file is:"
 msgstr "Pole <b>%d</b> souboru je:"
@@ -1125,7 +1178,7 @@ msgstr "Pole"
 msgid "Fields for %s"
 msgstr ""
 
-#: ../qt/aqt/editor.py:354
+#: ../qt/aqt/editor.py:349
 msgid "Fields..."
 msgstr "Pole..."
 
@@ -1133,7 +1186,7 @@ msgstr "Pole..."
 msgid "Fil&ters"
 msgstr "&Filtery"
 
-#: ../qt/aqt/main.py:471
+#: ../qt/aqt/main.py:472
 #, python-format
 msgid ""
 "File is corrupt or not an Anki database. Click help for more info.\n"
@@ -1198,24 +1251,24 @@ msgstr "Náhled líce"
 msgid "Front Template"
 msgstr "Rozvržení líce"
 
-#: ../qt/aqt/forms/main.py:170
+#: ../qt/aqt/forms/main.py:166
 msgid "Full Sync..."
 msgstr ""
 
-#: ../qt/aqt/forms/dconf.py:363
+#: ../qt/aqt/forms/dconf.py:368
 msgid "General"
 msgstr "Základní"
 
-#: ../qt/aqt/deckbrowser.py:238
+#: ../qt/aqt/deckbrowser.py:242
 msgid "Get Shared"
 msgstr "Stáhnout sdílené"
 
-#: ../qt/aqt/reviewer.py:534 ../qt/aqt/reviewer.py:536
-#: ../qt/aqt/reviewer.py:538
+#: ../qt/aqt/reviewer.py:547 ../qt/aqt/reviewer.py:549
+#: ../qt/aqt/reviewer.py:551
 msgid "Good"
 msgstr "Dobré"
 
-#: ../qt/aqt/forms/dconf.py:332
+#: ../qt/aqt/forms/dconf.py:337
 msgid "Graduating interval"
 msgstr ""
 
@@ -1223,7 +1276,7 @@ msgstr ""
 msgid "HTML Editor"
 msgstr "HTML editor"
 
-#: ../qt/aqt/reviewer.py:538
+#: ../qt/aqt/reviewer.py:551
 msgid "Hard"
 msgstr "Těžké"
 
@@ -1231,12 +1284,12 @@ msgstr "Těžké"
 msgid "Header"
 msgstr "Záhlaví"
 
-#: ../qt/aqt/addcards.py:66 ../qt/aqt/clayout.py:125 ../qt/aqt/utils.py:112
+#: ../qt/aqt/addcards.py:65 ../qt/aqt/clayout.py:131 ../qt/aqt/utils.py:112
 #: ../qt/aqt/utils.py:113
 msgid "Help"
 msgstr "Nápověda"
 
-#: ../qt/aqt/addcards.py:73
+#: ../qt/aqt/addcards.py:72
 msgid "History"
 msgstr "Historie"
 
@@ -1244,7 +1297,7 @@ msgstr "Historie"
 msgid "Home"
 msgstr ""
 
-#: ../qt/aqt/forms/preferences.py:247
+#: ../qt/aqt/forms/preferences.py:252
 msgid "Host"
 msgstr "Server"
 
@@ -1253,13 +1306,13 @@ msgid ""
 "If you have contributed and are not on this list, please get in touch."
 msgstr "Pokud jste přispěli a nejste na seznamu, ozvěte se prosím."
 
-#: ../qt/aqt/main.py:501
+#: ../qt/aqt/main.py:502
 msgid ""
 "If you proceed, you will need to choose between a full download or full "
 "upload, overwriting any changes either here or on AnkiWeb. Proceed?"
 msgstr ""
 
-#: ../qt/aqt/forms/dconf.py:359
+#: ../qt/aqt/forms/dconf.py:364
 msgid "Ignore answer times longer than"
 msgstr "Ignorovat odpovědi trvající déle než"
 
@@ -1271,20 +1324,20 @@ msgstr "Ignorovat velikost písmen"
 msgid "Ignore this update"
 msgstr "Ignorovat aktualizaci"
 
-#: ../qt/aqt/importing.py:146 ../qt/aqt/importing.py:246
+#: ../qt/aqt/importing.py:146 ../qt/aqt/importing.py:249
 #: ../qt/aqt/forms/changemap.py:42 ../qt/aqt/forms/importing.py:91
 msgid "Import"
 msgstr "Importovat"
 
-#: ../qt/aqt/deckbrowser.py:240
+#: ../qt/aqt/deckbrowser.py:244
 msgid "Import File"
 msgstr "Importovat soubor"
 
-#: ../qt/aqt/importing.py:150 ../qt/aqt/importing.py:295
+#: ../qt/aqt/importing.py:150 ../qt/aqt/importing.py:298
 msgid "Import failed.\n"
 msgstr "Import selhal.\n"
 
-#: ../qt/aqt/importing.py:279
+#: ../qt/aqt/importing.py:282
 msgid "Import failed. Debugging info:\n"
 msgstr ""
 
@@ -1292,12 +1345,12 @@ msgstr ""
 msgid "Import options"
 msgstr "Importovat nastavení"
 
-#: ../qt/aqt/importing.py:157
+#: ../qt/aqt/importing.py:160
 #, python-format
 msgid "Importing complete. %(num)d notes imported or updated.\n"
 msgstr ""
 
-#: ../qt/aqt/main.py:829
+#: ../qt/aqt/main.py:804
 msgid "In media folder but not used by any cards:"
 msgstr "Ve složce s médii, ale nepoužívané v žádných kartách:"
 
@@ -1333,15 +1386,15 @@ msgstr "Interval"
 msgid "Interval on fail:"
 msgstr ""
 
-#: ../qt/aqt/addons.py:165 ../qt/aqt/addons.py:223
+#: ../qt/aqt/addons.py:155 ../qt/aqt/addons.py:213
 msgid "Invalid code."
 msgstr ""
 
-#: ../qt/aqt/importing.py:292
+#: ../qt/aqt/importing.py:295
 msgid "Invalid file. Please run a DB check in Anki 1.2 and try again."
 msgstr ""
 
-#: ../qt/aqt/main.py:134 ../qt/aqt/main.py:154
+#: ../qt/aqt/main.py:135 ../qt/aqt/main.py:155
 msgid "Invalid password."
 msgstr "Neplatné heslo."
 
@@ -1349,11 +1402,11 @@ msgstr "Neplatné heslo."
 msgid "Invalid regular expression."
 msgstr "Neplatný regulární výraz."
 
-#: ../qt/aqt/reviewer.py:573
+#: ../qt/aqt/reviewer.py:586
 msgid "It has been suspended."
 msgstr ""
 
-#: ../qt/aqt/editor.py:363
+#: ../qt/aqt/editor.py:358
 msgid "Italic text (Ctrl+I)"
 msgstr ""
 
@@ -1362,23 +1415,23 @@ msgstr ""
 msgid "JS error on line %(a)d: %(b)s"
 msgstr "Chyba JavaScriptu na řádku %(a)d: %(b)s"
 
-#: ../qt/aqt/forms/preferences.py:254
+#: ../qt/aqt/forms/preferences.py:259
 msgid "Keep"
 msgstr "Zachovat"
 
-#: ../qt/aqt/editor.py:858 ../qt/aqt/forms/modelopts.py:65
+#: ../qt/aqt/editor.py:801 ../qt/aqt/forms/modelopts.py:65
 msgid "LaTeX"
 msgstr "LaTeX"
 
-#: ../qt/aqt/editor.py:861
+#: ../qt/aqt/editor.py:804
 msgid "LaTeX equation"
 msgstr ""
 
-#: ../qt/aqt/editor.py:864
+#: ../qt/aqt/editor.py:807
 msgid "LaTeX math env."
 msgstr ""
 
-#: ../qt/aqt/browser.py:416 ../qt/aqt/forms/dconf.py:358
+#: ../qt/aqt/browser.py:416 ../qt/aqt/forms/dconf.py:363
 msgid "Lapses"
 msgstr "Chyb"
 
@@ -1390,7 +1443,7 @@ msgstr ""
 msgid "Learn"
 msgstr "Učit se"
 
-#: ../qt/aqt/forms/preferences.py:235
+#: ../qt/aqt/forms/preferences.py:240
 msgid "Learn ahead limit"
 msgstr "Učit se navíc"
 
@@ -1406,11 +1459,11 @@ msgstr ""
 msgid "Leech"
 msgstr "Pijavice"
 
-#: ../qt/aqt/forms/dconf.py:351
+#: ../qt/aqt/forms/dconf.py:356
 msgid "Leech Action"
 msgstr "Co dělat s pijavicemi"
 
-#: ../qt/aqt/forms/dconf.py:349
+#: ../qt/aqt/forms/dconf.py:354
 msgid "Leech Threshold"
 msgstr "Hranice pro pijavice"
 
@@ -1418,15 +1471,15 @@ msgstr "Hranice pro pijavice"
 msgid "Loading..."
 msgstr "Nahrává se..."
 
-#: ../qt/aqt/preferences.py:137
+#: ../qt/aqt/preferences.py:139
 msgid "Lock account with password, or leave blank:"
 msgstr "Zabezpečte účet heslem nebo nechte prázdné:"
 
-#: ../qt/aqt/importing.py:160
+#: ../qt/aqt/importing.py:163
 msgid "Log of import:\n"
 msgstr "Log importu:\n"
 
-#: ../qt/aqt/forms/main.py:144
+#: ../qt/aqt/forms/main.py:140
 msgid "Maintenance"
 msgstr ""
 
@@ -1448,7 +1501,7 @@ msgstr "Přiřadit ke štítkům"
 msgid "Mark"
 msgstr "Označit"
 
-#: ../qt/aqt/reviewer.py:583
+#: ../qt/aqt/reviewer.py:596
 msgid "Mark Note"
 msgstr "Označit poznámku"
 
@@ -1456,11 +1509,11 @@ msgstr "Označit poznámku"
 msgid "Marked"
 msgstr "Označené"
 
-#: ../qt/aqt/forms/dconf.py:344
+#: ../qt/aqt/forms/dconf.py:349
 msgid "Maximum reviews/day"
 msgstr "Maximum opakování na den."
 
-#: ../qt/aqt/editor.py:812
+#: ../qt/aqt/editor.py:755
 msgid "Media"
 msgstr "Média"
 
@@ -1468,11 +1521,11 @@ msgstr "Média"
 msgid "Minimal interval"
 msgstr "Minimální interval"
 
-#: ../qt/aqt/forms/dconf.py:352
+#: ../qt/aqt/forms/dconf.py:357
 msgid "Minimum Interval"
 msgstr "Minimální interval"
 
-#: ../qt/aqt/forms/dconf.py:337
+#: ../qt/aqt/forms/dconf.py:342
 msgid "Minimum sibling range"
 msgstr "Minimální roztyp karet jednoho záznamu"
 
@@ -1480,7 +1533,7 @@ msgstr "Minimální roztyp karet jednoho záznamu"
 msgid "Models"
 msgstr "Modely"
 
-#: ../qt/aqt/reviewer.py:484
+#: ../qt/aqt/reviewer.py:497
 msgid "More"
 msgstr "Více"
 
@@ -1492,32 +1545,36 @@ msgstr ""
 msgid "N&ote"
 msgstr "Poz&námky"
 
-#: ../qt/aqt/clayout.py:246 ../qt/aqt/models.py:77
+#: ../qt/aqt/main.py:145 ../qt/aqt/main.py:161
+msgid "Name exists."
+msgstr ""
+
+#: ../qt/aqt/clayout.py:253 ../qt/aqt/main.py:142 ../qt/aqt/models.py:77
 msgid "Name:"
 msgstr "Název:"
 
-#: ../qt/aqt/forms/preferences.py:252
+#: ../qt/aqt/forms/preferences.py:257
 msgid "Network"
 msgstr "Síť"
 
-#: ../qt/aqt/browser.py:672 ../qt/aqt/deckbrowser.py:137
+#: ../qt/aqt/browser.py:672 ../qt/aqt/deckbrowser.py:140
 #: ../qt/aqt/overview.py:129
 msgid "New"
 msgstr "Nový"
 
-#: ../qt/aqt/forms/dconf.py:334
+#: ../qt/aqt/forms/dconf.py:339
 msgid "New Cards"
 msgstr "Nové karty"
 
-#: ../qt/aqt/forms/dconf.py:348
+#: ../qt/aqt/forms/dconf.py:353
 msgid "New Interval"
 msgstr "Nový interval"
 
-#: ../qt/aqt/forms/dconf.py:331
+#: ../qt/aqt/forms/dconf.py:336
 msgid "New cards/day"
 msgstr "Nových karet na den"
 
-#: ../qt/aqt/deckbrowser.py:201
+#: ../qt/aqt/deckbrowser.py:205
 msgid "New deck name:"
 msgstr "Nové název balíku:"
 
@@ -1525,8 +1582,8 @@ msgstr "Nové název balíku:"
 msgid "New interval"
 msgstr "Nový interval"
 
-#: ../qt/aqt/clayout.py:214 ../qt/aqt/deckconf.py:105 ../qt/aqt/fields.py:72
-#: ../qt/aqt/models.py:49
+#: ../qt/aqt/clayout.py:221 ../qt/aqt/deckconf.py:113 ../qt/aqt/fields.py:74
+#: ../qt/aqt/main.py:153 ../qt/aqt/models.py:49
 msgid "New name:"
 msgstr "Nový název:"
 
@@ -1534,16 +1591,16 @@ msgstr "Nový název:"
 msgid "New note type:"
 msgstr ""
 
-#: ../qt/aqt/deckconf.py:84
+#: ../qt/aqt/deckconf.py:91
 msgid "New options group name:"
 msgstr "Nový název skupiny nastavení:"
 
-#: ../qt/aqt/fields.py:108
+#: ../qt/aqt/fields.py:109
 #, python-format
 msgid "New position (1...%d):"
 msgstr "Nová pozice (1...%d):"
 
-#: ../qt/aqt/forms/preferences.py:234
+#: ../qt/aqt/forms/preferences.py:239
 msgid "Next day starts at"
 msgstr "Další den začíná v"
 
@@ -1551,11 +1608,11 @@ msgstr "Další den začíná v"
 msgid "No cards matched the provided tags."
 msgstr "Žádné karty neodpovídají daným štítkům."
 
-#: ../qt/aqt/main.py:880
+#: ../qt/aqt/main.py:855
 msgid "No empty cards."
 msgstr ""
 
-#: ../qt/aqt/main.py:838
+#: ../qt/aqt/main.py:813
 msgid "No unused or missing files found."
 msgstr "Nenalezeny žádné nepoužívané nebo chybějící soubory."
 
@@ -1567,11 +1624,23 @@ msgstr "Typ poznámek:"
 msgid "Note Types"
 msgstr "Typ poznámek"
 
+#: ../qt/aqt/reviewer.py:632
+msgid "Note and its cards deleted."
+msgstr ""
+
+#: ../qt/aqt/reviewer.py:638
+msgid "Note buried."
+msgstr ""
+
+#: ../qt/aqt/reviewer.py:625
+msgid "Note suspended."
+msgstr ""
+
 #: ../qt/aqt/forms/importing.py:94
 msgid "Note type:"
 msgstr ""
 
-#: ../qt/aqt/forms/preferences.py:257
+#: ../qt/aqt/forms/preferences.py:262
 msgid ""
 "Note: Media is not backed up. Please create a periodic backup of your "
 "Documents/Anki folder to be safe."
@@ -1601,11 +1670,15 @@ msgstr "Nic"
 msgid "Only new cards can be repositioned."
 msgstr "Přemístěny mohou být jen nové karty."
 
+#: ../qt/aqt/main.py:148 ../qt/aqt/main.py:164
+msgid "Only numbers, letters and spaces can be used."
+msgstr ""
+
 #: ../qt/aqt/forms/profiles.py:76
 msgid "Open"
 msgstr "Otevřít"
 
-#: ../qt/aqt/main.py:273
+#: ../qt/aqt/main.py:270
 msgid "Optimizing..."
 msgstr "Optimalizuje se..."
 
@@ -1620,7 +1693,7 @@ msgstr "Možnosti"
 msgid "Options for %s"
 msgstr "Možnosti pro %s"
 
-#: ../qt/aqt/forms/dconf.py:325
+#: ../qt/aqt/forms/dconf.py:329
 msgid "Options group:"
 msgstr "Skupina voleb"
 
@@ -1628,7 +1701,7 @@ msgstr "Skupina voleb"
 msgid "Options..."
 msgstr "Možnosti..."
 
-#: ../qt/aqt/forms/dconf.py:326
+#: ../qt/aqt/forms/dconf.py:331
 msgid "Order"
 msgstr "Pořadí"
 
@@ -1637,7 +1710,7 @@ msgstr "Pořadí"
 msgid "Order: %s"
 msgstr ""
 
-#: ../qt/aqt/forms/preferences.py:250
+#: ../qt/aqt/forms/preferences.py:255
 msgid "Password"
 msgstr "Heslo"
 
@@ -1645,7 +1718,7 @@ msgstr "Heslo"
 msgid "Password:"
 msgstr "Heslo:"
 
-#: ../qt/aqt/preferences.py:148
+#: ../qt/aqt/preferences.py:150
 msgid "Passwords didn't match"
 msgstr "Hesla nesouhlasí"
 
@@ -1665,16 +1738,24 @@ msgstr "Nejdříve prosím přidejte další model."
 msgid "Please be patient; this can take a while."
 msgstr "Buďte prosím trpěliví, může to nějakou dobu trvat."
 
+#: ../qt/aqt/errors.py:54
+msgid "Please connect a microphone."
+msgstr ""
+
 #: ../qt/aqt/errors.py:52
 msgid "Please install PyAudio"
 msgstr ""
 
-#: ../qt/aqt/main.py:714
+#: ../qt/aqt/main.py:676
 msgid "Please name your cram deck:"
 msgstr ""
 
 #: ../qt/aqt/preferences.py:14
 msgid "Please open a profile first."
+msgstr ""
+
+#: ../qt/aqt/main.py:302
+msgid "Please select a deck."
 msgstr ""
 
 #: ../qt/aqt/browser.py:846
@@ -1685,11 +1766,11 @@ msgstr "Prosím vyberte karty jen z jednoho modelu."
 msgid "Please upgrade to the latest version of Anki."
 msgstr "Stáhněte si prosím aktuální verzi Anki."
 
-#: ../qt/aqt/forms/preferences.py:248
+#: ../qt/aqt/forms/preferences.py:253
 msgid "Port"
 msgstr "Port"
 
-#: ../qt/aqt/forms/preferences.py:230
+#: ../qt/aqt/forms/preferences.py:234
 msgid "Preferences"
 msgstr "Předvolby"
 
@@ -1697,7 +1778,7 @@ msgstr "Předvolby"
 msgid "Processing..."
 msgstr "Zpracovává se..."
 
-#: ../qt/aqt/forms/preferences.py:240
+#: ../qt/aqt/forms/preferences.py:245
 msgid "Profile Password..."
 msgstr "Heslo profilu..."
 
@@ -1739,7 +1820,7 @@ msgstr "Připraveno k aktualizaci"
 msgid "Rebuild"
 msgstr ""
 
-#: ../qt/aqt/editor.py:382
+#: ../qt/aqt/editor.py:383
 msgid "Record audio (F5)"
 msgstr "Nahrát zvuk (F5)"
 
@@ -1760,35 +1841,35 @@ msgstr "Při přidávání si pamatovat poslední vstup"
 msgid "Remove Tags"
 msgstr "Odstranit štítky"
 
-#: ../qt/aqt/clayout.py:111
+#: ../qt/aqt/clayout.py:117
 msgid "Remove all cards of this type?"
 msgstr ""
 
-#: ../qt/aqt/editor.py:372
+#: ../qt/aqt/editor.py:367
 msgid "Remove formatting (Ctrl+R)"
 msgstr ""
 
-#: ../qt/aqt/clayout.py:114
+#: ../qt/aqt/clayout.py:120
 msgid ""
 "Removing this card type would cause one or more notes to be deleted. Please "
 "create a new card type first."
 msgstr ""
 
-#: ../qt/aqt/deckbrowser.py:191 ../qt/aqt/deckconf.py:70
+#: ../qt/aqt/deckbrowser.py:195 ../qt/aqt/deckconf.py:70
 #: ../qt/aqt/models.py:35 ../qt/aqt/forms/fields.py:105
 #: ../qt/aqt/forms/profiles.py:78
 msgid "Rename"
 msgstr "Přejmenovat"
 
-#: ../qt/aqt/deckbrowser.py:198
+#: ../qt/aqt/deckbrowser.py:202
 msgid "Rename Deck"
 msgstr "Přejmenovat balík"
 
-#: ../qt/aqt/clayout.py:130
+#: ../qt/aqt/clayout.py:136
 msgid "Rename..."
 msgstr "Přejmenovat…"
 
-#: ../qt/aqt/reviewer.py:582
+#: ../qt/aqt/reviewer.py:595
 msgid "Replay Audio"
 msgstr "Přehrát zvuk"
 
@@ -1800,7 +1881,7 @@ msgstr "Změnit pořadí"
 msgid "Reposition New Cards"
 msgstr "Změnit pořadí nových karet"
 
-#: ../qt/aqt/clayout.py:134 ../qt/aqt/forms/browser.py:290
+#: ../qt/aqt/clayout.py:141 ../qt/aqt/forms/browser.py:290
 msgid "Reposition..."
 msgstr "Změnit pořadí..."
 
@@ -1812,7 +1893,7 @@ msgstr "Přeplánovat"
 msgid "Reschedule"
 msgstr "Přeplánovat"
 
-#: ../qt/aqt/forms/dconf.py:356
+#: ../qt/aqt/forms/dconf.py:361
 msgid "Reset as New"
 msgstr "Vrátit mezi nové"
 
@@ -1820,7 +1901,7 @@ msgstr "Vrátit mezi nové"
 msgid "Reset interval of cards failed during cram"
 msgstr "Vynulovat interval pro karty špatně zodpovězené při biflování"
 
-#: ../qt/aqt/main.py:350
+#: ../qt/aqt/main.py:351
 msgid "Resume Now"
 msgstr "Pokračovat"
 
@@ -1832,7 +1913,7 @@ msgstr "Text zprava doleva (RTL)"
 msgid "Review"
 msgstr "Opakování"
 
-#: ../qt/aqt/browser.py:415 ../qt/aqt/forms/dconf.py:346
+#: ../qt/aqt/browser.py:415 ../qt/aqt/forms/dconf.py:351
 msgid "Reviews"
 msgstr "Opakování"
 
@@ -1865,7 +1946,7 @@ msgstr "Vybrat &vše"
 msgid "Select &Notes"
 msgstr "Vybrat poz&námky"
 
-#: ../qt/aqt/importing.py:273
+#: ../qt/aqt/importing.py:276
 msgid "Selected file was not in UTF-8 format."
 msgstr ""
 
@@ -1873,7 +1954,7 @@ msgstr ""
 msgid "Set Deck"
 msgstr "Vybrat balík"
 
-#: ../qt/aqt/editor.py:374
+#: ../qt/aqt/editor.py:369
 msgid "Set foreground colour (F7)"
 msgstr ""
 
@@ -1889,31 +1970,31 @@ msgstr "Shift+Alt+E"
 msgid "Shift+Alt+m"
 msgstr "Shift+Alt+M"
 
-#: ../qt/aqt/deckbrowser.py:246 ../qt/aqt/main.py:373
-#: ../qt/aqt/overview.py:184 ../qt/aqt/reviewer.py:483
-#: ../qt/aqt/reviewer.py:493 ../qt/aqt/reviewer.py:551 ../qt/aqt/toolbar.py:38
+#: ../qt/aqt/deckbrowser.py:250 ../qt/aqt/main.py:374
+#: ../qt/aqt/overview.py:184 ../qt/aqt/reviewer.py:496
+#: ../qt/aqt/reviewer.py:506 ../qt/aqt/reviewer.py:564 ../qt/aqt/toolbar.py:38
 #: ../qt/aqt/toolbar.py:39 ../qt/aqt/toolbar.py:40 ../qt/aqt/toolbar.py:41
 #, python-format
 msgid "Shortcut key: %s"
 msgstr "Zkratka: %s"
 
-#: ../qt/aqt/reviewer.py:493
+#: ../qt/aqt/reviewer.py:506
 msgid "Show Answer"
 msgstr "Zobrazit odpověď"
 
-#: ../qt/aqt/editor.py:491
+#: ../qt/aqt/editor.py:492
 msgid "Show Duplicates"
 msgstr "Zobrazit duplikáty"
 
-#: ../qt/aqt/forms/dconf.py:361
+#: ../qt/aqt/forms/dconf.py:366
 msgid "Show answer timer"
 msgstr "Zobrazovat čas odpovědi"
 
-#: ../qt/aqt/forms/preferences.py:231
+#: ../qt/aqt/forms/preferences.py:235
 msgid "Show next review time above answer buttons"
 msgstr "Zobrazovat čas do příštího opakování nad tlačítky"
 
-#: ../qt/aqt/forms/preferences.py:232
+#: ../qt/aqt/forms/preferences.py:236
 msgid "Show remaining card count during review"
 msgstr "Zobrazovat počet zbývajících karet během opakování"
 
@@ -1922,7 +2003,7 @@ msgstr "Zobrazovat počet zbývajících karet během opakování"
 msgid "Show statistics. Shortcut key: %s"
 msgstr "Zobrazit statistiky. Zkratka: %s"
 
-#: ../qt/aqt/forms/preferences.py:251 ../qt/aqt/forms/preferences.py:258
+#: ../qt/aqt/forms/preferences.py:256 ../qt/aqt/forms/preferences.py:263
 msgid "Some settings will take effect after you restart Anki."
 msgstr "Některá nastavení se projeví až po restartu Anki."
 
@@ -1942,21 +2023,17 @@ msgstr "Třízení dle toho sloupce není podporováno. Vyberte prosím jiný."
 msgid "Sounds & Images"
 msgstr "Obrázky a zvuky"
 
-#: ../qt/aqt/reviewer.py:493
+#: ../qt/aqt/reviewer.py:506
 msgid "Space"
 msgstr ""
 
-#: ../qt/aqt/forms/dconf.py:335
+#: ../qt/aqt/forms/dconf.py:340
 msgid "Space siblings by up to"
 msgstr "Rozptyl mezi karty jednoho záznamu maximálně"
 
 #: ../qt/aqt/forms/reposition.py:73
 msgid "Start position:"
 msgstr "Počáteční pozice:"
-
-#: ../qt/aqt/forms/main.py:143
-msgid "Startup"
-msgstr "Po spuštění"
 
 #: ../qt/aqt/forms/stats.py:77
 msgid "Statistics"
@@ -1966,12 +2043,12 @@ msgstr "Statistiky"
 msgid "Step:"
 msgstr "Krok:"
 
-#: ../qt/aqt/forms/cram.py:79 ../qt/aqt/forms/dconf.py:330
-#: ../qt/aqt/forms/dconf.py:347
+#: ../qt/aqt/forms/cram.py:79 ../qt/aqt/forms/dconf.py:335
+#: ../qt/aqt/forms/dconf.py:352
 msgid "Steps (in minutes)"
 msgstr "Kroky (v minutách)"
 
-#: ../qt/aqt/deckconf.py:186 ../qt/aqt/dyndeckconf.py:95
+#: ../qt/aqt/deckconf.py:194 ../qt/aqt/dyndeckconf.py:95
 msgid "Steps must be numbers."
 msgstr "Kroky musí být v číslech"
 
@@ -1980,7 +2057,7 @@ msgstr "Kroky musí být v číslech"
 msgid "Steps: %s"
 msgstr ""
 
-#: ../qt/aqt/forms/preferences.py:233
+#: ../qt/aqt/forms/preferences.py:237
 msgid "Strip HTML when pasting text"
 msgstr "Odstranit HTML při vkládání textu"
 
@@ -1992,7 +2069,7 @@ msgstr "Studovat"
 msgid "Study Deck"
 msgstr ""
 
-#: ../qt/aqt/forms/main.py:171
+#: ../qt/aqt/forms/main.py:167
 msgid "Study Deck..."
 msgstr ""
 
@@ -2004,23 +2081,23 @@ msgstr "Studovat teď"
 msgid "Styling"
 msgstr "Styl"
 
-#: ../qt/aqt/editor.py:370
+#: ../qt/aqt/editor.py:365
 msgid "Subscript (Ctrl+Shift+=)"
 msgstr "Dolní index (Ctrl+Shift+=)"
 
-#: ../qt/aqt/editor.py:368
+#: ../qt/aqt/editor.py:363
 msgid "Superscript (Ctrl+=)"
 msgstr "Horní index (Ctrl+=)"
 
-#: ../qt/aqt/browser.py:1447 ../qt/aqt/main.py:601
+#: ../qt/aqt/browser.py:1447 ../qt/aqt/reviewer.py:622
 msgid "Suspend"
 msgstr "Odložit"
 
-#: ../qt/aqt/forms/dconf.py:354
+#: ../qt/aqt/forms/dconf.py:359
 msgid "Suspend Card"
 msgstr "Odložit kartu"
 
-#: ../qt/aqt/reviewer.py:585
+#: ../qt/aqt/reviewer.py:598
 msgid "Suspend Note"
 msgstr "Odložit poznámku"
 
@@ -2028,7 +2105,7 @@ msgstr "Odložit poznámku"
 msgid "Suspended"
 msgstr "Odložené"
 
-#: ../qt/aqt/forms/preferences.py:243
+#: ../qt/aqt/forms/preferences.py:248
 msgid "Synchronize audio and images too"
 msgstr "Synchronizovat i obrázky a zvuky"
 
@@ -2066,11 +2143,11 @@ msgstr ""
 msgid "Syncing..."
 msgstr "Synchronizuje se..."
 
-#: ../qt/aqt/forms/dconf.py:355
+#: ../qt/aqt/forms/dconf.py:360
 msgid "Tag Only"
 msgstr ""
 
-#: ../qt/aqt/editor.py:608
+#: ../qt/aqt/editor.py:613
 msgid "Tags"
 msgstr "Štítky"
 
@@ -2078,11 +2155,15 @@ msgstr "Štítky"
 msgid "Target field:"
 msgstr ""
 
+#: ../qt/aqt/forms/dconf.py:330
+msgid "TextLabel"
+msgstr ""
+
 #: ../qt/aqt/fields.py:67
 msgid "That field name is already used."
 msgstr "Takové pole už existuje."
 
-#: ../qt/aqt/clayout.py:220 ../qt/aqt/clayout.py:250
+#: ../qt/aqt/clayout.py:227 ../qt/aqt/clayout.py:257
 msgid "That name is already used."
 msgstr "Název je již používán."
 
@@ -2094,15 +2175,15 @@ msgstr ""
 "Spojení s AnkiWebem vypršelo. Zkontrolujte prosím své připojení a zkuste to "
 "znova."
 
-#: ../qt/aqt/deckconf.py:98
+#: ../qt/aqt/deckconf.py:105
 msgid "The default configuration can't be removed."
 msgstr "Vychozí konfiguraci nelze odstranit."
 
-#: ../qt/aqt/deckbrowser.py:223
+#: ../qt/aqt/deckbrowser.py:227
 msgid "The default deck can't be deleted."
 msgstr "Výchozí balík nelze odstranit."
 
-#: ../qt/aqt/addcards.py:132
+#: ../qt/aqt/addcards.py:131
 msgid "The first field is empty or not unique."
 msgstr "První pole je prázdné nebo není jedinečné."
 
@@ -2116,16 +2197,16 @@ msgid ""
 "for credits."
 msgstr ""
 
-#: ../qt/aqt/addcards.py:137
+#: ../qt/aqt/addcards.py:136
 msgid ""
 "The input you have provided would make an empty question on all cards."
 msgstr ""
 
-#: ../qt/aqt/main.py:718
+#: ../qt/aqt/main.py:680
 msgid "The provided name was already in use."
 msgstr ""
 
-#: ../qt/aqt/main.py:800
+#: ../qt/aqt/main.py:775
 msgid ""
 "The requested change will require a full upload of the database when you "
 "next synchronize your collection. If you have reviews or other changes "
@@ -2148,6 +2229,10 @@ msgstr ""
 "<b>\n"
 "%s<br><br>"
 
+#: ../qt/aqt/main.py:171
+msgid "There must be at least one profile."
+msgstr ""
+
 #: ../qt/aqt/utils.py:265
 msgid "This file exists. Are you sure you want to overwrite it?"
 msgstr "Soubor již existuje. Opravdu ho chcete přepsat?"
@@ -2164,7 +2249,7 @@ msgstr ""
 msgid "Time"
 msgstr "Čas"
 
-#: ../qt/aqt/forms/preferences.py:237
+#: ../qt/aqt/forms/preferences.py:242
 msgid "Timebox time limit"
 msgstr ""
 
@@ -2178,11 +2263,10 @@ msgid ""
 "found an add-on you like, please paste its code below."
 msgstr ""
 
-#: ../qt/aqt/deckbrowser.py:47
+#: ../qt/aqt/deckbrowser.py:50
 msgid ""
 "To create a new deck, simply enter its name into any place that ask for a "
-"deck name, such as when adding notes, changing a card's deck while "
-"browsing,\n"
+"deck name, such as when adding notes, changing a card's deck while browsing, "
 "or importing text files."
 msgstr ""
 
@@ -2190,7 +2274,7 @@ msgstr ""
 msgid "Treat input as regular expression"
 msgstr "Pokládat vstup za regulární výraz"
 
-#: ../qt/aqt/forms/dconf.py:329
+#: ../qt/aqt/forms/dconf.py:334
 msgid "Try not to show sibling notes next to each other"
 msgstr "Nezobrazovat karty jednoho záznamu po sobě"
 
@@ -2198,29 +2282,25 @@ msgstr "Nezobrazovat karty jednoho záznamu po sobě"
 msgid "Type"
 msgstr "Typ"
 
-#: ../qt/aqt/reviewer.py:290
-msgid "Type answer: invalid cloze pattern"
-msgstr ""
-
-#: ../qt/aqt/reviewer.py:307
+#: ../qt/aqt/reviewer.py:320
 #, python-format
 msgid "Type answer: unknown field %s"
 msgstr "Napište odpověd: neznámé pole %s"
 
-#: ../qt/aqt/editor.py:366
+#: ../qt/aqt/editor.py:361
 msgid "Underline text (Ctrl+U)"
 msgstr ""
 
-#: ../qt/aqt/main.py:637
+#: ../qt/aqt/main.py:599
 msgid "Undo"
 msgstr "Zpět"
 
-#: ../qt/aqt/main.py:632
+#: ../qt/aqt/main.py:594
 #, python-format
 msgid "Undo %s"
 msgstr "Zpět %s"
 
-#: ../qt/aqt/importing.py:277
+#: ../qt/aqt/importing.py:280
 msgid "Unknown file format."
 msgstr ""
 
@@ -2257,18 +2337,34 @@ msgstr "Nahrát na AnkiWeb..."
 msgid "Uploading to AnkiWeb..."
 msgstr "Nahrává se na AnkiWeb..."
 
-#: ../qt/aqt/main.py:835
+#: ../qt/aqt/forms/preferences.py:238
+msgid "Use the current deck as the default when adding notes"
+msgstr ""
+
+#: ../qt/aqt/main.py:810
 msgid "Used on cards but missing from media folder:"
 msgstr "Použito v kartách, ale chybí ve složce s médii:"
 
-#: ../qt/aqt/forms/preferences.py:249
+#: ../qt/aqt/profiles.py:223
+msgid "User 1"
+msgstr ""
+
+#: ../qt/aqt/forms/preferences.py:254
 msgid "Username"
 msgstr "Uživatelské jméno"
+
+#: ../qt/aqt/editor.py:658
+msgid "Using default deck instead of cram deck."
+msgstr ""
 
 #: ../qt/aqt/about.py:16
 #, python-format
 msgid "Version %s"
 msgstr "Verze %s"
+
+#: ../qt/aqt/main.py:350
+msgid "Waiting for editing to finish."
+msgstr ""
 
 #: ../qt/aqt/upgrade.py:96
 msgid "Welcome"
@@ -2351,7 +2447,7 @@ msgstr ""
 "\n"
 "Chce zachovat lokální verzi, nebo verzi z AnkiWebu?"
 
-#: ../qt/aqt/forms/preferences.py:255
+#: ../qt/aqt/forms/preferences.py:260
 msgid "backups"
 msgstr "zálohy"
 
@@ -2359,9 +2455,9 @@ msgstr "zálohy"
 msgid "collection"
 msgstr "kolekce"
 
-#: ../qt/aqt/forms/cram.py:84 ../qt/aqt/forms/dconf.py:327
-#: ../qt/aqt/forms/dconf.py:328 ../qt/aqt/forms/dconf.py:338
-#: ../qt/aqt/forms/dconf.py:353 ../qt/aqt/forms/reschedule.py:79
+#: ../qt/aqt/forms/cram.py:84 ../qt/aqt/forms/dconf.py:332
+#: ../qt/aqt/forms/dconf.py:333 ../qt/aqt/forms/dconf.py:343
+#: ../qt/aqt/forms/dconf.py:358 ../qt/aqt/forms/reschedule.py:79
 msgid "days"
 msgstr "dny/dní"
 
@@ -2373,44 +2469,36 @@ msgstr "balík"
 msgid "deck life"
 msgstr "stáří balíku"
 
-#: ../qt/aqt/main.py:775
+#: ../qt/aqt/main.py:737
 msgid "early"
 msgstr "brzy"
 
-#: ../qt/aqt/forms/preferences.py:239
+#: ../qt/aqt/forms/preferences.py:244
 msgid "hours past midnight"
 msgstr "hodin po půlnoci"
 
-#: ../qt/aqt/forms/dconf.py:350
+#: ../qt/aqt/forms/dconf.py:355
 msgid "lapses"
 msgstr "chyb"
 
-#: ../qt/aqt/main.py:773
+#: ../qt/aqt/main.py:735
 msgid "late"
 msgstr "pozdě"
 
-#: ../qt/aqt/importing.py:210
+#: ../qt/aqt/importing.py:213
 #, python-format
 msgid "mapped to <b>%s</b>"
 msgstr "přiřazeno na <b>%s</b>"
 
-#: ../qt/aqt/importing.py:208
+#: ../qt/aqt/importing.py:211
 msgid "mapped to <b>Tags</b>"
 msgstr "přiřazeno na <b>Štítky</b>"
 
-#: ../qt/aqt/forms/preferences.py:236 ../qt/aqt/forms/preferences.py:238
+#: ../qt/aqt/forms/preferences.py:241 ../qt/aqt/forms/preferences.py:243
 msgid "mins"
 msgstr "minut"
 
-#: ../qt/aqt/reviewer.py:587
-msgid "o"
-msgstr ""
-
-#: ../qt/aqt/reviewer.py:582
-msgid "r"
-msgstr ""
-
-#: ../qt/aqt/forms/dconf.py:360
+#: ../qt/aqt/forms/dconf.py:365
 msgid "seconds"
 msgstr "sekund"
 
