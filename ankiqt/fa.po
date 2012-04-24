@@ -7,15 +7,15 @@ msgid ""
 msgstr ""
 "Project-Id-Version: anki\n"
 "Report-Msgid-Bugs-To: FULL NAME <EMAIL@ADDRESS>\n"
-"POT-Creation-Date: 2012-04-23 06:44+0900\n"
-"PO-Revision-Date: 2012-04-23 01:55+0000\n"
+"POT-Creation-Date: 2012-04-24 05:55+0900\n"
+"PO-Revision-Date: 2012-04-23 06:24+0000\n"
 "Last-Translator: majidabed <majidabed@gmail.com>\n"
 "Language-Team: There isn't any translation team\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Launchpad-Export-Date: 2012-04-23 04:58+0000\n"
+"X-Launchpad-Export-Date: 2012-04-24 04:57+0000\n"
 "X-Generator: Launchpad (build 15135)\n"
 "Language: fa\n"
 
@@ -26,6 +26,11 @@ msgstr "  توقف"
 #: ../qt/aqt/clayout.py:98
 #, python-format
 msgid " (1 of %d)"
+msgstr ""
+
+#: ../qt/aqt/deckbrowser.py:236
+#, python-format
+msgid " It has %d cards."
 msgstr ""
 
 #: ../qt/aqt/forms/cram.py:85 ../qt/aqt/forms/dconf.py:341
@@ -51,7 +56,7 @@ msgstr ""
 msgid "%(cards)d cards studied in %(mins)s minutes."
 msgstr "\"\"%(cards)d کارت در %(mins)s دقیقه مطالعه شد."
 
-#: ../qt/aqt/main.py:860
+#: ../qt/aqt/main.py:868
 #, python-format
 msgid ""
 "%(cnt)d cards to delete:\n"
@@ -67,12 +72,17 @@ msgstr ""
 msgid "%(name)s [%(notes)d notes]"
 msgstr "%(name)s [%(notes)d notes]"
 
-#: ../qt/aqt/main.py:868
+#: ../qt/aqt/main.py:876
 #, python-format
 msgid "%d cards deleted."
 msgstr "%d کارت حذف شد."
 
-#: ../qt/aqt/deckconf.py:88
+#: ../qt/aqt/deckconf.py:135
+#, python-format
+msgid "%d decks updated."
+msgstr ""
+
+#: ../qt/aqt/deckconf.py:95
 #, python-format
 msgid "%d decks use this options group"
 msgstr ""
@@ -342,12 +352,17 @@ msgstr ""
 "از همه کسانی که پیشنهاد، خطاهای رخ داده و هدیه ارسال می کنند کمال تشکر را "
 "داریم."
 
+#: ../qt/aqt/main.py:145
+#, python-format
+msgid "A profile name cannot contain these characters: %s"
+msgstr ""
+
 #: ../qt/aqt/forms/about.py:47
 msgid "About Anki"
 msgstr "درباره انکی"
 
 #: ../qt/aqt/addcards.py:25 ../qt/aqt/addcards.py:55 ../qt/aqt/browser.py:1444
-#: ../qt/aqt/deckconf.py:66 ../qt/aqt/models.py:33 ../qt/aqt/toolbar.py:40
+#: ../qt/aqt/deckconf.py:69 ../qt/aqt/models.py:33 ../qt/aqt/toolbar.py:40
 #: ../qt/aqt/forms/addcards.py:63 ../qt/aqt/forms/fields.py:103
 #: ../qt/aqt/forms/profiles.py:77
 msgid "Add"
@@ -357,7 +372,7 @@ msgstr "افزودن"
 msgid "Add (shortcut: ctrl+enter)"
 msgstr "افزودن (میانبر: کنترل+اینتر)"
 
-#: ../qt/aqt/editor.py:761
+#: ../qt/aqt/editor.py:764
 msgid "Add Media"
 msgstr "افزودن رسانه"
 
@@ -382,7 +397,7 @@ msgstr "افزودن: %s"
 msgid "Added"
 msgstr "افزوده شده است"
 
-#: ../qt/aqt/reviewer.py:544
+#: ../qt/aqt/reviewer.py:550
 msgid "Again"
 msgstr "مجدد"
 
@@ -394,12 +409,12 @@ msgstr "تمام دسته(ها)"
 msgid "All Fields"
 msgstr "تمام فیلدها"
 
-#: ../qt/aqt/main.py:176
+#: ../qt/aqt/main.py:183
 msgid ""
 "All cards, notes, and media for this profile will be deleted. Are you sure?"
 msgstr ""
 
-#: ../qt/aqt/editor.py:865
+#: ../qt/aqt/editor.py:868
 #, python-format
 msgid "An error occured while opening %s"
 msgstr "در زمان باز شدن %s خطایی رخ داد"
@@ -482,16 +497,16 @@ msgid ""
 "cards, it will be lost. Are you sure you want to continue?"
 msgstr ""
 
-#: ../qt/aqt/deckbrowser.py:230
+#: ../qt/aqt/deckbrowser.py:240
 #, python-format
-msgid "Are you sure you wish to delete %s and all its cards?"
-msgstr "آیا مطمئنید که می‌خواهید %s و تمام کارتهایش را حذف کنید؟"
+msgid "Are you sure you wish to delete %s?"
+msgstr ""
 
 #: ../qt/aqt/forms/dconf.py:348
 msgid "Assumed forgetting index"
 msgstr ""
 
-#: ../qt/aqt/deckconf.py:197 ../qt/aqt/dyndeckconf.py:98
+#: ../qt/aqt/deckconf.py:215 ../qt/aqt/dyndeckconf.py:98
 msgid "At least one step is required."
 msgstr "دست کم یک شرکتکننده الزامی است."
 
@@ -499,7 +514,7 @@ msgstr "دست کم یک شرکتکننده الزامی است."
 msgid "At least one template is required."
 msgstr "دست کم یک قالب الزامی است."
 
-#: ../qt/aqt/editor.py:382
+#: ../qt/aqt/editor.py:383
 msgid "Attach pictures/audio/video (F3)"
 msgstr "ضمیمه کردن تصاویر/صوت/ویدئو (F3)"
 
@@ -536,7 +551,7 @@ msgstr "پشتیبان(ها)"
 msgid "Basic"
 msgstr "اصول"
 
-#: ../qt/aqt/editor.py:356
+#: ../qt/aqt/editor.py:357
 msgid "Bold text (Ctrl+B)"
 msgstr "پررنگ کردن متن (کنترل+B)"
 
@@ -575,11 +590,11 @@ msgstr "اختیارات مرورگر ..."
 msgid "Build"
 msgstr "ایجادکردن"
 
-#: ../qt/aqt/reviewer.py:635
+#: ../qt/aqt/reviewer.py:642
 msgid "Bury"
 msgstr "خرید"
 
-#: ../qt/aqt/reviewer.py:597
+#: ../qt/aqt/reviewer.py:603
 msgid "Bury Note"
 msgstr ""
 
@@ -610,7 +625,7 @@ msgstr "دسته کارت"
 msgid "Card List"
 msgstr "فهرست کارت"
 
-#: ../qt/aqt/reviewer.py:600
+#: ../qt/aqt/reviewer.py:606
 msgid "Card Options"
 msgstr "اختیارات کارت"
 
@@ -627,7 +642,7 @@ msgstr "نوع کارت برای %s"
 msgid "Card limit:"
 msgstr "محدودیت کارت:"
 
-#: ../qt/aqt/reviewer.py:584
+#: ../qt/aqt/reviewer.py:590
 msgid "Card was a leech."
 msgstr ""
 
@@ -639,7 +654,7 @@ msgstr "کارت (ها)"
 msgid "Cards can't be manually moved into a cram deck."
 msgstr ""
 
-#: ../qt/aqt/editor.py:353
+#: ../qt/aqt/editor.py:354
 msgid "Cards..."
 msgstr "کارت (ها) ..."
 
@@ -664,7 +679,7 @@ msgstr "تغییر نوع یادداش"
 msgid "Change Note Type..."
 msgstr "تغییر نوع یادداش ..."
 
-#: ../qt/aqt/editor.py:372
+#: ../qt/aqt/editor.py:373
 msgid "Change colour (F8)"
 msgstr ""
 
@@ -697,13 +712,21 @@ msgstr "بستن"
 msgid "Close and lose current input?"
 msgstr "بستن و از ادست دادن اطلاعات ورودی جاری؟"
 
-#: ../qt/aqt/editor.py:375
+#: ../qt/aqt/editor.py:376
 msgid "Cloze deletion (Ctrl+Shift+C)"
 msgstr ""
 
 #: ../qt/aqt/forms/getaddons.py:52
 msgid "Code:"
 msgstr "کد:"
+
+#: ../qt/aqt/importing.py:123
+msgid "Colon"
+msgstr ""
+
+#: ../qt/aqt/importing.py:117
+msgid "Comma"
+msgstr ""
 
 #: ../qt/aqt/forms/main.py:144
 msgid "Configure interface language and options"
@@ -725,7 +748,7 @@ msgstr ""
 "اتصال به AnkiWeb ممکن نیست. لطفاً اتصال به شبکه خود را بررسی کنید و دوباره "
 "تلاش کنید."
 
-#: ../qt/aqt/editor.py:791
+#: ../qt/aqt/editor.py:794
 msgid "Couldn't record audio. Have you installed lame and sox?"
 msgstr "امکان ضبط کردن صدا فراهم نمی باشد. آیا sox و lame نصب شده دارید؟"
 
@@ -734,17 +757,17 @@ msgstr "امکان ضبط کردن صدا فراهم نمی باشد. آیا sox
 msgid "Couldn't save file: %s"
 msgstr "پرونده ذخیره نمی‌شود: %s"
 
-#: ../qt/aqt/browser.py:785 ../qt/aqt/deckbrowser.py:245
+#: ../qt/aqt/browser.py:785 ../qt/aqt/deckbrowser.py:255
 #: ../qt/aqt/overview.py:180
 msgid "Cram"
 msgstr ""
 
-#: ../qt/aqt/main.py:673 ../qt/aqt/main.py:675
+#: ../qt/aqt/main.py:681 ../qt/aqt/main.py:683
 #, python-format
 msgid "Cram %d"
 msgstr ""
 
-#: ../qt/aqt/deckbrowser.py:243
+#: ../qt/aqt/deckbrowser.py:253
 msgid "Create"
 msgstr "ایجاد"
 
@@ -752,7 +775,7 @@ msgstr "ایجاد"
 msgid "Created"
 msgstr "ایجادشده"
 
-#: ../qt/aqt/editor.py:362
+#: ../qt/aqt/editor.py:363
 msgid "Ctrl+="
 msgstr "کنترل+="
 
@@ -764,11 +787,11 @@ msgstr "کنترل+A"
 msgid "Ctrl+Alt+F"
 msgstr "کنترل+آلت+F"
 
-#: ../qt/aqt/editor.py:378
+#: ../qt/aqt/editor.py:379
 msgid "Ctrl+Alt+Shift+C"
 msgstr ""
 
-#: ../qt/aqt/editor.py:356
+#: ../qt/aqt/editor.py:357
 msgid "Ctrl+B"
 msgstr "کنترل+B"
 
@@ -780,11 +803,11 @@ msgstr "کنترل+E"
 msgid "Ctrl+F"
 msgstr "کنترل+F"
 
-#: ../qt/aqt/editor.py:358 ../qt/aqt/forms/main.py:165
+#: ../qt/aqt/editor.py:359 ../qt/aqt/forms/main.py:165
 msgid "Ctrl+I"
 msgstr "کنترل+I"
 
-#: ../qt/aqt/editor.py:351
+#: ../qt/aqt/editor.py:352
 msgid "Ctrl+L"
 msgstr "کنترل+L"
 
@@ -800,11 +823,11 @@ msgstr "کنترل+P"
 msgid "Ctrl+Q"
 msgstr "کنترل+Q"
 
-#: ../qt/aqt/editor.py:366
+#: ../qt/aqt/editor.py:367
 msgid "Ctrl+R"
 msgstr "کنترل+R"
 
-#: ../qt/aqt/editor.py:364
+#: ../qt/aqt/editor.py:365
 msgid "Ctrl+Shift+="
 msgstr "کنترل+شیبف+="
 
@@ -812,7 +835,7 @@ msgstr "کنترل+شیبف+="
 msgid "Ctrl+Shift+A"
 msgstr "کنترل+شیبفت+A"
 
-#: ../qt/aqt/editor.py:374
+#: ../qt/aqt/editor.py:375
 msgid "Ctrl+Shift+C"
 msgstr "کنترل+شیفت+C"
 
@@ -836,7 +859,7 @@ msgstr "کنترل+شیفت+P"
 msgid "Ctrl+Shift+T"
 msgstr "کنترل+شیفت+T"
 
-#: ../qt/aqt/editor.py:360
+#: ../qt/aqt/editor.py:361
 msgid "Ctrl+U"
 msgstr "کنترل+U"
 
@@ -852,11 +875,11 @@ msgstr "دسته ی فعلی"
 msgid "Current note type:"
 msgstr "نوع یادداشت فعلی:"
 
-#: ../qt/aqt/editor.py:352
+#: ../qt/aqt/editor.py:353
 msgid "Customize Cards (Ctrl+L)"
 msgstr "سفارشی کردن کارتها (کنترل+L)"
 
-#: ../qt/aqt/editor.py:349
+#: ../qt/aqt/editor.py:350
 msgid "Customize Fields"
 msgstr ""
 
@@ -876,11 +899,11 @@ msgstr ""
 msgid "Debug Console"
 msgstr "کنسول رفع اشکال"
 
-#: ../qt/aqt/deckbrowser.py:140 ../qt/aqt/editor.py:604
+#: ../qt/aqt/deckbrowser.py:140 ../qt/aqt/editor.py:605
 msgid "Deck"
 msgstr "دسته"
 
-#: ../qt/aqt/main.py:470
+#: ../qt/aqt/main.py:478
 msgid "Deck is already open."
 msgstr "دسته از قبل باز است."
 
@@ -896,12 +919,12 @@ msgstr "دسته:"
 msgid "Decks"
 msgstr "دسته (ها)"
 
-#: ../qt/aqt/editor.py:636 ../qt/aqt/importing.py:140
+#: ../qt/aqt/editor.py:637 ../qt/aqt/importing.py:140
 msgid "Default"
 msgstr "پیش فرش"
 
 #: ../qt/aqt/browser.py:1451 ../qt/aqt/deckbrowser.py:197
-#: ../qt/aqt/deckconf.py:68 ../qt/aqt/models.py:37 ../qt/aqt/reviewer.py:629
+#: ../qt/aqt/deckconf.py:71 ../qt/aqt/models.py:37 ../qt/aqt/reviewer.py:636
 #: ../qt/aqt/forms/fields.py:104 ../qt/aqt/forms/profiles.py:79
 msgid "Delete"
 msgstr "حذف کردن"
@@ -911,7 +934,7 @@ msgstr "حذف کردن"
 msgid "Delete %s?"
 msgstr ""
 
-#: ../qt/aqt/main.py:862
+#: ../qt/aqt/main.py:870
 msgid "Delete Cards"
 msgstr "حذف کارتها"
 
@@ -919,11 +942,11 @@ msgstr "حذف کارتها"
 msgid "Delete Deck"
 msgstr "حذف کردن دسته"
 
-#: ../qt/aqt/main.py:866
+#: ../qt/aqt/main.py:874
 msgid "Delete Empty"
 msgstr "حذف خالی"
 
-#: ../qt/aqt/reviewer.py:599
+#: ../qt/aqt/reviewer.py:605
 msgid "Delete Note"
 msgstr "حذف یادداشت"
 
@@ -935,7 +958,7 @@ msgstr "حذف یادداشت"
 msgid "Delete Tags"
 msgstr "حذف برچسب ها"
 
-#: ../qt/aqt/main.py:825
+#: ../qt/aqt/main.py:833
 msgid "Delete Unused"
 msgstr "حذف استفاده نشده"
 
@@ -947,9 +970,9 @@ msgstr ""
 msgid "Delete this model and all its cards?"
 msgstr "این مدل و تمام کارت هایش حذف شوند؟"
 
-#: ../qt/aqt/main.py:837
+#: ../qt/aqt/main.py:845
 msgid "Delete unused media? This operation can not be undone."
-msgstr ""
+msgstr "رسانه‌های بی استفاده حذف شوند؟ این عملیات غیرقابل بازگشت می‌باشد."
 
 #: ../qt/aqt/addons.py:66
 msgid "Delete..."
@@ -1024,7 +1047,7 @@ msgstr "خ&روج"
 msgid "Ease"
 msgstr "سهولت"
 
-#: ../qt/aqt/reviewer.py:549 ../qt/aqt/reviewer.py:551
+#: ../qt/aqt/reviewer.py:555 ../qt/aqt/reviewer.py:557
 #: ../qt/aqt/forms/dconf.py:338
 msgid "Easy"
 msgstr "آسان"
@@ -1033,7 +1056,7 @@ msgstr "آسان"
 msgid "Easy bonus"
 msgstr ""
 
-#: ../qt/aqt/reviewer.py:495
+#: ../qt/aqt/reviewer.py:501
 msgid "Edit"
 msgstr "ویرایش"
 
@@ -1046,7 +1069,7 @@ msgstr "ویرایش %s"
 msgid "Edit Current"
 msgstr "وایرایش فعلی"
 
-#: ../qt/aqt/editor.py:810
+#: ../qt/aqt/editor.py:813
 msgid "Edit HTML"
 msgstr "ویرایش HTML"
 
@@ -1124,19 +1147,19 @@ msgstr ""
 msgid "F1"
 msgstr "F1"
 
-#: ../qt/aqt/editor.py:381
+#: ../qt/aqt/editor.py:382
 msgid "F3"
 msgstr "F3"
 
-#: ../qt/aqt/editor.py:383
+#: ../qt/aqt/editor.py:384
 msgid "F5"
 msgstr "F5"
 
-#: ../qt/aqt/editor.py:368
+#: ../qt/aqt/editor.py:369
 msgid "F7"
 msgstr "F7"
 
-#: ../qt/aqt/editor.py:371
+#: ../qt/aqt/editor.py:372
 msgid "F8"
 msgstr ""
 
@@ -1175,7 +1198,7 @@ msgstr "فیلدها"
 msgid "Fields for %s"
 msgstr ""
 
-#: ../qt/aqt/editor.py:349
+#: ../qt/aqt/editor.py:350
 msgid "Fields..."
 msgstr "فیلدها..."
 
@@ -1183,7 +1206,7 @@ msgstr "فیلدها..."
 msgid "Fil&ters"
 msgstr "ف&یلترها"
 
-#: ../qt/aqt/main.py:472
+#: ../qt/aqt/main.py:480
 #, python-format
 msgid ""
 "File is corrupt or not an Anki database. Click help for more info.\n"
@@ -1252,12 +1275,12 @@ msgstr "یکپارچه سازی کامل ..."
 msgid "General"
 msgstr "عمومی"
 
-#: ../qt/aqt/deckbrowser.py:242
+#: ../qt/aqt/deckbrowser.py:252
 msgid "Get Shared"
 msgstr "گرفتن به اشتراک گذاشته شده"
 
-#: ../qt/aqt/reviewer.py:547 ../qt/aqt/reviewer.py:549
-#: ../qt/aqt/reviewer.py:551
+#: ../qt/aqt/reviewer.py:553 ../qt/aqt/reviewer.py:555
+#: ../qt/aqt/reviewer.py:557
 msgid "Good"
 msgstr "خوب"
 
@@ -1269,7 +1292,7 @@ msgstr "بازه زمانی عمومی"
 msgid "HTML Editor"
 msgstr "ویرایشگر HTML"
 
-#: ../qt/aqt/reviewer.py:551
+#: ../qt/aqt/reviewer.py:557
 msgid "Hard"
 msgstr "سخت"
 
@@ -1301,7 +1324,7 @@ msgstr ""
 "اگر شما همکاری نموده اید و نام شما در لیست موجود نمی باشد، لطفا در تماس "
 "باشید."
 
-#: ../qt/aqt/main.py:502
+#: ../qt/aqt/main.py:510
 msgid ""
 "If you proceed, you will need to choose between a full download or full "
 "upload, overwriting any changes either here or on AnkiWeb. Proceed?"
@@ -1324,7 +1347,7 @@ msgstr "این به روز رسانی را نادیده بگیر"
 msgid "Import"
 msgstr "برون‌ریزی"
 
-#: ../qt/aqt/deckbrowser.py:244
+#: ../qt/aqt/deckbrowser.py:254
 msgid "Import File"
 msgstr "درون‌ریزی پرونده"
 
@@ -1346,7 +1369,7 @@ msgid "Importing complete. %(num)d notes imported or updated.\n"
 msgstr ""
 "درون‌ریزی کامل شد. یادداشت‌های %(num)d درون‌ریزی و یا بروزرسانی شدند.\n"
 
-#: ../qt/aqt/main.py:804
+#: ../qt/aqt/main.py:812
 msgid "In media folder but not used by any cards:"
 msgstr "در پوشه رسانه‌ها ولی توسط هیچ کارتی استفاده نشده است:"
 
@@ -1392,7 +1415,7 @@ msgstr ""
 "فایل نامعتبر است. لطفاً درون انکی 1.2 یکبار بررسی پایگاه داده را اجرا نموده "
 "و دوباره تلاش کنید."
 
-#: ../qt/aqt/main.py:135 ../qt/aqt/main.py:155
+#: ../qt/aqt/main.py:135 ../qt/aqt/main.py:163
 msgid "Invalid password."
 msgstr "رمز نامعتبر."
 
@@ -1400,11 +1423,11 @@ msgstr "رمز نامعتبر."
 msgid "Invalid regular expression."
 msgstr "عبارت منظم نامعتبر."
 
-#: ../qt/aqt/reviewer.py:586
+#: ../qt/aqt/reviewer.py:592
 msgid "It has been suspended."
 msgstr "این معلق شد."
 
-#: ../qt/aqt/editor.py:358
+#: ../qt/aqt/editor.py:359
 msgid "Italic text (Ctrl+I)"
 msgstr "نوشته کج (کنترل+I)"
 
@@ -1417,15 +1440,15 @@ msgstr "خطای جاوااسکریپت در خط %(a)d : %(b)s"
 msgid "Keep"
 msgstr "نگه داشتن"
 
-#: ../qt/aqt/editor.py:801 ../qt/aqt/forms/modelopts.py:65
+#: ../qt/aqt/editor.py:804 ../qt/aqt/forms/modelopts.py:65
 msgid "LaTeX"
 msgstr "LaTeX"
 
-#: ../qt/aqt/editor.py:804
+#: ../qt/aqt/editor.py:807
 msgid "LaTeX equation"
 msgstr ""
 
-#: ../qt/aqt/editor.py:807
+#: ../qt/aqt/editor.py:810
 msgid "LaTeX math env."
 msgstr ""
 
@@ -1499,7 +1522,7 @@ msgstr "نقشه به برچسب ها"
 msgid "Mark"
 msgstr "علامت گذاشتن"
 
-#: ../qt/aqt/reviewer.py:596
+#: ../qt/aqt/reviewer.py:602
 msgid "Mark Note"
 msgstr "علامت گذاشتن یادداشت"
 
@@ -1511,7 +1534,7 @@ msgstr "علامت گذاری شده"
 msgid "Maximum reviews/day"
 msgstr "حداکثر مرورها/روز"
 
-#: ../qt/aqt/editor.py:755
+#: ../qt/aqt/editor.py:758
 msgid "Media"
 msgstr "رسانه"
 
@@ -1531,7 +1554,7 @@ msgstr ""
 msgid "Models"
 msgstr "مدل‌ها"
 
-#: ../qt/aqt/reviewer.py:497
+#: ../qt/aqt/reviewer.py:503
 msgid "More"
 msgstr "بیشتر"
 
@@ -1543,11 +1566,11 @@ msgstr "انتقال کارت‌ها به دسته:"
 msgid "N&ote"
 msgstr "&یادداشت"
 
-#: ../qt/aqt/main.py:145 ../qt/aqt/main.py:161
+#: ../qt/aqt/main.py:154 ../qt/aqt/main.py:169
 msgid "Name exists."
 msgstr ""
 
-#: ../qt/aqt/clayout.py:253 ../qt/aqt/main.py:142 ../qt/aqt/models.py:77
+#: ../qt/aqt/clayout.py:253 ../qt/aqt/main.py:151 ../qt/aqt/models.py:77
 msgid "Name:"
 msgstr "نام:"
 
@@ -1580,8 +1603,8 @@ msgstr "نام دسته جدید:"
 msgid "New interval"
 msgstr "بازه زمانی جدید"
 
-#: ../qt/aqt/clayout.py:221 ../qt/aqt/deckconf.py:113 ../qt/aqt/fields.py:74
-#: ../qt/aqt/main.py:153 ../qt/aqt/models.py:49
+#: ../qt/aqt/clayout.py:221 ../qt/aqt/deckconf.py:120 ../qt/aqt/fields.py:74
+#: ../qt/aqt/main.py:161 ../qt/aqt/models.py:49
 msgid "New name:"
 msgstr "نام جدید:"
 
@@ -1589,7 +1612,7 @@ msgstr "نام جدید:"
 msgid "New note type:"
 msgstr "نوع کارت جدید:"
 
-#: ../qt/aqt/deckconf.py:91
+#: ../qt/aqt/deckconf.py:98
 msgid "New options group name:"
 msgstr "نام گروه اختیارات جدید:"
 
@@ -1606,11 +1629,11 @@ msgstr "روز دیگر شروع شود از"
 msgid "No cards matched the provided tags."
 msgstr "با برچسب‌های تهیه شده هیچ کارتی تطابق ندارد."
 
-#: ../qt/aqt/main.py:855
+#: ../qt/aqt/main.py:863
 msgid "No empty cards."
 msgstr "کارت خالی وجود ندارد."
 
-#: ../qt/aqt/main.py:813
+#: ../qt/aqt/main.py:821
 msgid "No unused or missing files found."
 msgstr "فایل ناکارآمد و یا خراب پیدا نشد."
 
@@ -1622,15 +1645,15 @@ msgstr "نوع یادداشت:"
 msgid "Note Types"
 msgstr "نوع های یادداشت"
 
-#: ../qt/aqt/reviewer.py:632
+#: ../qt/aqt/reviewer.py:639
 msgid "Note and its cards deleted."
 msgstr ""
 
-#: ../qt/aqt/reviewer.py:638
+#: ../qt/aqt/reviewer.py:645
 msgid "Note buried."
 msgstr ""
 
-#: ../qt/aqt/reviewer.py:625
+#: ../qt/aqt/reviewer.py:632
 msgid "Note suspended."
 msgstr ""
 
@@ -1666,24 +1689,20 @@ msgstr "هیچ"
 msgid "Only new cards can be repositioned."
 msgstr ""
 
-#: ../qt/aqt/main.py:148 ../qt/aqt/main.py:164
-msgid "Only numbers, letters and spaces can be used."
-msgstr ""
-
 #: ../qt/aqt/forms/profiles.py:76
 msgid "Open"
 msgstr "باز کردن"
 
-#: ../qt/aqt/main.py:270
+#: ../qt/aqt/main.py:278
 msgid "Optimizing..."
 msgstr "درحال بهینه‌سازی ..."
 
-#: ../qt/aqt/deckconf.py:18 ../qt/aqt/dyndeckconf.py:24
+#: ../qt/aqt/deckconf.py:21 ../qt/aqt/dyndeckconf.py:24
 #: ../qt/aqt/overview.py:175 ../qt/aqt/forms/fields.py:110
 msgid "Options"
 msgstr "اختیارات"
 
-#: ../qt/aqt/deckconf.py:30 ../qt/aqt/dyndeckconf.py:29
+#: ../qt/aqt/deckconf.py:33 ../qt/aqt/dyndeckconf.py:29
 #: ../qt/aqt/models.py:102
 #, python-format
 msgid "Options for %s"
@@ -1742,7 +1761,7 @@ msgstr ""
 msgid "Please install PyAudio"
 msgstr "لطفاً PyAudio را نصب کنید."
 
-#: ../qt/aqt/main.py:676
+#: ../qt/aqt/main.py:684
 msgid "Please name your cram deck:"
 msgstr ""
 
@@ -1750,7 +1769,11 @@ msgstr ""
 msgid "Please open a profile first."
 msgstr "لطفاً اول یک شناسه باز کنید."
 
-#: ../qt/aqt/main.py:302
+#: ../qt/aqt/reviewer.py:320
+msgid "Please run Tools>Maintenance>Empty Cards"
+msgstr ""
+
+#: ../qt/aqt/main.py:310
 msgid "Please select a deck."
 msgstr ""
 
@@ -1760,7 +1783,7 @@ msgstr ""
 
 #: ../qt/aqt/sync.py:118
 msgid "Please upgrade to the latest version of Anki."
-msgstr ""
+msgstr "لطفاً نرم‌افزار را به آخرین نسخه از انکی ارتقاء دهید."
 
 #: ../qt/aqt/forms/preferences.py:253
 msgid "Port"
@@ -1806,24 +1829,24 @@ msgstr "خروج"
 
 #: ../qt/aqt/forms/reposition.py:75
 msgid "Randomize order"
-msgstr ""
+msgstr "مخلوط کردن چیدمان"
 
 #: ../qt/aqt/upgrade.py:123
 msgid "Ready to Upgrade"
-msgstr ""
+msgstr "آماده برای ارتقاء"
 
 #: ../qt/aqt/dyndeckconf.py:21 ../qt/aqt/overview.py:178
 msgid "Rebuild"
 msgstr "بازسازی"
 
-#: ../qt/aqt/editor.py:383
+#: ../qt/aqt/editor.py:384
 msgid "Record audio (F5)"
 msgstr "ضبط کردن صوت (F5)"
 
 #: ../qt/aqt/sound.py:26
 #, python-format
 msgid "Recording...<br>Time: %0.1f"
-msgstr ""
+msgstr "درحال ضبط کردن ... <br> زمان: %0.1f"
 
 #: ../qt/aqt/browser.py:785
 msgid "Relearn"
@@ -1839,11 +1862,11 @@ msgstr "حذف کردن برچسب‌ها"
 
 #: ../qt/aqt/clayout.py:117
 msgid "Remove all cards of this type?"
-msgstr ""
+msgstr "همه ی کارتهای از این نوع حذف شوند؟"
 
-#: ../qt/aqt/editor.py:367
+#: ../qt/aqt/editor.py:368
 msgid "Remove formatting (Ctrl+R)"
-msgstr ""
+msgstr "حذف شکلبندی (کنترل+R)"
 
 #: ../qt/aqt/clayout.py:120
 msgid ""
@@ -1851,7 +1874,7 @@ msgid ""
 "create a new card type first."
 msgstr ""
 
-#: ../qt/aqt/deckbrowser.py:195 ../qt/aqt/deckconf.py:70
+#: ../qt/aqt/deckbrowser.py:195 ../qt/aqt/deckconf.py:73
 #: ../qt/aqt/models.py:35 ../qt/aqt/forms/fields.py:105
 #: ../qt/aqt/forms/profiles.py:78
 msgid "Rename"
@@ -1865,7 +1888,7 @@ msgstr "نام‌گذاری مجدد دسته"
 msgid "Rename..."
 msgstr "نام‌گذاری مجدد..."
 
-#: ../qt/aqt/reviewer.py:595
+#: ../qt/aqt/reviewer.py:601
 msgid "Replay Audio"
 msgstr "پخش مجدد صوت"
 
@@ -1897,7 +1920,7 @@ msgstr ""
 msgid "Reset interval of cards failed during cram"
 msgstr ""
 
-#: ../qt/aqt/main.py:351
+#: ../qt/aqt/main.py:359
 msgid "Resume Now"
 msgstr ""
 
@@ -1907,7 +1930,7 @@ msgstr ""
 
 #: ../qt/aqt/browser.py:674 ../qt/aqt/browser.py:785
 msgid "Review"
-msgstr ""
+msgstr "مرور"
 
 #: ../qt/aqt/browser.py:415 ../qt/aqt/forms/dconf.py:351
 msgid "Reviews"
@@ -1915,28 +1938,28 @@ msgstr "مرورها"
 
 #: ../qt/aqt/stats.py:31
 msgid "Save Image"
-msgstr ""
+msgstr "ذخیره تصویر"
 
 #: ../qt/aqt/forms/browser.py:257
 msgid "Search"
-msgstr ""
+msgstr "جست و جو"
 
 #: ../qt/aqt/forms/dyndconf.py:89
 msgid "Search for:"
-msgstr ""
+msgstr "جست‌و‌جو برای:"
 
 #: ../qt/aqt/forms/browseropts.py:75
 msgid "Search within formatting (slow)"
-msgstr ""
+msgstr "جستجو با شکلبندی (کند)"
 
 #: ../qt/aqt/overview.py:90
 #, python-format
 msgid "Search: %s"
-msgstr ""
+msgstr "جست‌و‌جو: %s"
 
 #: ../qt/aqt/forms/browser.py:262
 msgid "Select &All"
-msgstr ""
+msgstr "انتخاب &همه"
 
 #: ../qt/aqt/forms/browser.py:279
 msgid "Select &Notes"
@@ -1946,13 +1969,26 @@ msgstr ""
 msgid "Selected file was not in UTF-8 format."
 msgstr ""
 
-#: ../qt/aqt/browser.py:905
-msgid "Set Deck"
+#: ../qt/aqt/importing.py:121
+msgid "Semicolon"
 msgstr ""
 
-#: ../qt/aqt/editor.py:369
-msgid "Set foreground colour (F7)"
+#: ../qt/aqt/browser.py:905
+msgid "Set Deck"
+msgstr "تعیین دسته"
+
+#: ../qt/aqt/deckconf.py:128
+#, python-format
+msgid "Set all decks below %s to this option group?"
 msgstr ""
+
+#: ../qt/aqt/deckconf.py:75
+msgid "Set for all subdecks"
+msgstr ""
+
+#: ../qt/aqt/editor.py:370
+msgid "Set foreground colour (F7)"
+msgstr "تعیین رنگ پیش‌زمینه (F7)"
 
 #: ../qt/aqt/forms/reposition.py:76
 msgid "Shift position of existing cards"
@@ -1960,27 +1996,27 @@ msgstr ""
 
 #: ../qt/aqt/modelchooser.py:45
 msgid "Shift+Alt+e"
-msgstr ""
+msgstr "شیفت+آلت+E"
 
 #: ../qt/aqt/modelchooser.py:32
 msgid "Shift+Alt+m"
-msgstr ""
+msgstr "شیفت+آلت+M"
 
-#: ../qt/aqt/deckbrowser.py:250 ../qt/aqt/main.py:374
-#: ../qt/aqt/overview.py:184 ../qt/aqt/reviewer.py:496
-#: ../qt/aqt/reviewer.py:506 ../qt/aqt/reviewer.py:564 ../qt/aqt/toolbar.py:38
+#: ../qt/aqt/deckbrowser.py:260 ../qt/aqt/main.py:382
+#: ../qt/aqt/overview.py:184 ../qt/aqt/reviewer.py:502
+#: ../qt/aqt/reviewer.py:512 ../qt/aqt/reviewer.py:570 ../qt/aqt/toolbar.py:38
 #: ../qt/aqt/toolbar.py:39 ../qt/aqt/toolbar.py:40 ../qt/aqt/toolbar.py:41
 #, python-format
 msgid "Shortcut key: %s"
-msgstr ""
+msgstr "کلید میانبر: %s"
 
-#: ../qt/aqt/reviewer.py:506
+#: ../qt/aqt/reviewer.py:512
 msgid "Show Answer"
-msgstr ""
+msgstr "نمایش پاسخ"
 
-#: ../qt/aqt/editor.py:492
+#: ../qt/aqt/editor.py:494
 msgid "Show Duplicates"
-msgstr ""
+msgstr "یافتن تکراری‌ها"
 
 #: ../qt/aqt/forms/dconf.py:366
 msgid "Show answer timer"
@@ -1997,7 +2033,7 @@ msgstr ""
 #: ../qt/aqt/toolbar.py:31
 #, python-format
 msgid "Show statistics. Shortcut key: %s"
-msgstr ""
+msgstr "نمایش آمار. کلید میانبر: %s"
 
 #: ../qt/aqt/forms/preferences.py:256 ../qt/aqt/forms/preferences.py:263
 msgid "Some settings will take effect after you restart Anki."
@@ -2019,7 +2055,7 @@ msgstr ""
 msgid "Sounds & Images"
 msgstr "اصوات و تصاویر"
 
-#: ../qt/aqt/reviewer.py:506
+#: ../qt/aqt/importing.py:119 ../qt/aqt/reviewer.py:512
 msgid "Space"
 msgstr "فاصله"
 
@@ -2042,16 +2078,16 @@ msgstr "مرحله"
 #: ../qt/aqt/forms/cram.py:79 ../qt/aqt/forms/dconf.py:335
 #: ../qt/aqt/forms/dconf.py:352
 msgid "Steps (in minutes)"
-msgstr ""
+msgstr "مراحل (به دقیقه)"
 
-#: ../qt/aqt/deckconf.py:194 ../qt/aqt/dyndeckconf.py:95
+#: ../qt/aqt/deckconf.py:212 ../qt/aqt/dyndeckconf.py:95
 msgid "Steps must be numbers."
 msgstr ""
 
 #: ../qt/aqt/overview.py:92
 #, python-format
 msgid "Steps: %s"
-msgstr ""
+msgstr "مراحل: %s"
 
 #: ../qt/aqt/forms/preferences.py:237
 msgid "Strip HTML when pasting text"
@@ -2063,11 +2099,11 @@ msgstr "مطالعه"
 
 #: ../qt/aqt/forms/studydeck.py:47
 msgid "Study Deck"
-msgstr ""
+msgstr "مطالعه دسته"
 
 #: ../qt/aqt/forms/main.py:167
 msgid "Study Deck..."
-msgstr ""
+msgstr "مطالعه دسته ..."
 
 #: ../qt/aqt/overview.py:132
 msgid "Study Now"
@@ -2077,38 +2113,38 @@ msgstr "اکنون مطالعه شود"
 msgid "Styling"
 msgstr ""
 
-#: ../qt/aqt/editor.py:365
+#: ../qt/aqt/editor.py:366
 msgid "Subscript (Ctrl+Shift+=)"
 msgstr ""
 
-#: ../qt/aqt/editor.py:363
+#: ../qt/aqt/editor.py:364
 msgid "Superscript (Ctrl+=)"
 msgstr ""
 
-#: ../qt/aqt/browser.py:1447 ../qt/aqt/reviewer.py:622
+#: ../qt/aqt/browser.py:1447 ../qt/aqt/reviewer.py:629
 msgid "Suspend"
-msgstr ""
+msgstr "معلق کردن"
 
 #: ../qt/aqt/forms/dconf.py:359
 msgid "Suspend Card"
-msgstr ""
+msgstr "معلق کردن کارت"
 
-#: ../qt/aqt/reviewer.py:598
+#: ../qt/aqt/reviewer.py:604
 msgid "Suspend Note"
-msgstr ""
+msgstr "معلق کردن نوشته"
 
 #: ../qt/aqt/browser.py:676
 msgid "Suspended"
-msgstr ""
+msgstr "معلق"
 
 #: ../qt/aqt/forms/preferences.py:248
 msgid "Synchronize audio and images too"
-msgstr ""
+msgstr "تصاویر و صوت نیز یکپارچه شوند"
 
 #: ../qt/aqt/toolbar.py:33
 #, python-format
 msgid "Synchronize with AnkiWeb. Shortcut key: %s"
-msgstr ""
+msgstr "یکپارچه سازی با انکی وب. کلید میانبر: %s"
 
 #: ../qt/aqt/sync.py:83
 msgid "Syncing Media..."
@@ -2120,6 +2156,8 @@ msgid ""
 "Syncing failed:\n"
 "%s"
 msgstr ""
+"عدم موفقیت یکپارچه سازی:\n"
+"%s"
 
 #: ../qt/aqt/sync.py:71
 msgid "Syncing failed; internet offline."
@@ -2135,11 +2173,15 @@ msgstr ""
 msgid "Syncing..."
 msgstr "درحال یکپارچه‌سازی ..."
 
+#: ../qt/aqt/importing.py:115
+msgid "Tab"
+msgstr ""
+
 #: ../qt/aqt/forms/dconf.py:360
 msgid "Tag Only"
 msgstr "فقط برچسب"
 
-#: ../qt/aqt/editor.py:613
+#: ../qt/aqt/editor.py:614
 msgid "Tags"
 msgstr "برچسب‌ها"
 
@@ -2157,7 +2199,7 @@ msgstr ""
 
 #: ../qt/aqt/clayout.py:227 ../qt/aqt/clayout.py:257
 msgid "That name is already used."
-msgstr ""
+msgstr "این نام قبلاً استفاده شده."
 
 #: ../qt/aqt/sync.py:110
 msgid ""
@@ -2165,13 +2207,13 @@ msgid ""
 "and try again."
 msgstr ""
 
-#: ../qt/aqt/deckconf.py:105
+#: ../qt/aqt/deckconf.py:112
 msgid "The default configuration can't be removed."
 msgstr ""
 
 #: ../qt/aqt/deckbrowser.py:227
 msgid "The default deck can't be deleted."
-msgstr ""
+msgstr "امکان حذف دسته پیشفرض موجود نمی باشد."
 
 #: ../qt/aqt/addcards.py:131
 msgid "The first field is empty or not unique."
@@ -2192,11 +2234,11 @@ msgid ""
 "The input you have provided would make an empty question on all cards."
 msgstr ""
 
-#: ../qt/aqt/main.py:680
+#: ../qt/aqt/main.py:688
 msgid "The provided name was already in use."
 msgstr ""
 
-#: ../qt/aqt/main.py:775
+#: ../qt/aqt/main.py:783
 msgid ""
 "The requested change will require a full upload of the database when you "
 "next synchronize your collection. If you have reviews or other changes "
@@ -2214,7 +2256,7 @@ msgid ""
 "%s<br><br>"
 msgstr ""
 
-#: ../qt/aqt/main.py:171
+#: ../qt/aqt/main.py:178
 msgid "There must be at least one profile."
 msgstr ""
 
@@ -2265,20 +2307,20 @@ msgstr ""
 msgid "Type"
 msgstr "نوع"
 
-#: ../qt/aqt/reviewer.py:320
+#: ../qt/aqt/reviewer.py:323
 #, python-format
 msgid "Type answer: unknown field %s"
 msgstr ""
 
-#: ../qt/aqt/editor.py:361
+#: ../qt/aqt/editor.py:362
 msgid "Underline text (Ctrl+U)"
 msgstr ""
 
-#: ../qt/aqt/main.py:599
+#: ../qt/aqt/main.py:607
 msgid "Undo"
 msgstr "برگرداندن"
 
-#: ../qt/aqt/main.py:594
+#: ../qt/aqt/main.py:602
 #, python-format
 msgid "Undo %s"
 msgstr "برگرداندن %s"
@@ -2322,11 +2364,11 @@ msgstr "درحال بارگذاری در انکی‌وب ..."
 msgid "Use the current deck as the default when adding notes"
 msgstr ""
 
-#: ../qt/aqt/main.py:810
+#: ../qt/aqt/main.py:818
 msgid "Used on cards but missing from media folder:"
 msgstr ""
 
-#: ../qt/aqt/profiles.py:223
+#: ../qt/aqt/profiles.py:227
 msgid "User 1"
 msgstr ""
 
@@ -2334,7 +2376,7 @@ msgstr ""
 msgid "Username"
 msgstr "نام کاربر"
 
-#: ../qt/aqt/editor.py:658
+#: ../qt/aqt/editor.py:659
 msgid "Using default deck instead of cram deck."
 msgstr ""
 
@@ -2343,7 +2385,7 @@ msgstr ""
 msgid "Version %s"
 msgstr "نسخه %s"
 
-#: ../qt/aqt/main.py:350
+#: ../qt/aqt/main.py:358
 msgid "Waiting for editing to finish."
 msgstr ""
 
@@ -2431,7 +2473,7 @@ msgstr "دسته"
 msgid "deck life"
 msgstr ""
 
-#: ../qt/aqt/main.py:737
+#: ../qt/aqt/main.py:745
 msgid "early"
 msgstr ""
 
@@ -2443,7 +2485,7 @@ msgstr ""
 msgid "lapses"
 msgstr ""
 
-#: ../qt/aqt/main.py:735
+#: ../qt/aqt/main.py:743
 msgid "late"
 msgstr ""
 
@@ -2467,27 +2509,3 @@ msgstr "ثانیه(ها)"
 #: ../qt/aqt/forms/reschedule.py:78
 msgid "~"
 msgstr ""
-
-#~ msgid "%(a)dKB up, %(b)dKB down"
-#~ msgstr "\"\"%(a)dKB بالا, %(b)dKB پایین"
-
-#~ msgid "+"
-#~ msgstr "+"
-
-#~ msgid "Startup"
-#~ msgstr "راه‌اندازی"
-
-#~ msgid "&Card Info"
-#~ msgstr "&اطلاعات کارت"
-
-#~ msgid "<h1>Current</h1>"
-#~ msgstr "<h1>جاری</h1>"
-
-#~ msgid "<h1>Last</h1>"
-#~ msgstr "<h1>آخرین</h1>"
-
-#~ msgid "Card Info"
-#~ msgstr "اطلاعات کارت"
-
-#~ msgid "No current card or last card."
-#~ msgstr "کارت فعلی و یا آخرین کارتی وجود ندارد."
