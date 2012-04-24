@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: 0.9.9.8.4\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2012-04-23 06:44+0900\n"
+"POT-Creation-Date: 2012-04-24 05:55+0900\n"
 "PO-Revision-Date: 2012-03-01 19:56+0000\n"
 "Last-Translator: Roman Tatarinov <tatarinov.roma@gmail.com>\n"
 "Language-Team: JKL\n"
@@ -12,7 +12,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
 "n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
-"X-Launchpad-Export-Date: 2012-04-23 04:58+0000\n"
+"X-Launchpad-Export-Date: 2012-04-24 04:57+0000\n"
 "X-Generator: Launchpad (build 15135)\n"
 "Language: ru\n"
 
@@ -23,6 +23,11 @@ msgstr "  Стоп"
 #: ../qt/aqt/clayout.py:98
 #, python-format
 msgid " (1 of %d)"
+msgstr ""
+
+#: ../qt/aqt/deckbrowser.py:236
+#, python-format
+msgid " It has %d cards."
 msgstr ""
 
 #: ../qt/aqt/forms/cram.py:85 ../qt/aqt/forms/dconf.py:341
@@ -49,7 +54,7 @@ msgstr ""
 msgid "%(cards)d cards studied in %(mins)s minutes."
 msgstr ""
 
-#: ../qt/aqt/main.py:860
+#: ../qt/aqt/main.py:868
 #, python-format
 msgid ""
 "%(cnt)d cards to delete:\n"
@@ -62,12 +67,17 @@ msgstr ""
 msgid "%(name)s [%(notes)d notes]"
 msgstr ""
 
-#: ../qt/aqt/main.py:868
+#: ../qt/aqt/main.py:876
 #, python-format
 msgid "%d cards deleted."
 msgstr ""
 
-#: ../qt/aqt/deckconf.py:88
+#: ../qt/aqt/deckconf.py:135
+#, python-format
+msgid "%d decks updated."
+msgstr ""
+
+#: ../qt/aqt/deckconf.py:95
 #, python-format
 msgid "%d decks use this options group"
 msgstr ""
@@ -332,12 +342,17 @@ msgstr ""
 "присылая свои идеи, предложения, сообщения об ошибках, а также материальные "
 "пожертвования."
 
+#: ../qt/aqt/main.py:145
+#, python-format
+msgid "A profile name cannot contain these characters: %s"
+msgstr ""
+
 #: ../qt/aqt/forms/about.py:47
 msgid "About Anki"
 msgstr "О программе"
 
 #: ../qt/aqt/addcards.py:25 ../qt/aqt/addcards.py:55 ../qt/aqt/browser.py:1444
-#: ../qt/aqt/deckconf.py:66 ../qt/aqt/models.py:33 ../qt/aqt/toolbar.py:40
+#: ../qt/aqt/deckconf.py:69 ../qt/aqt/models.py:33 ../qt/aqt/toolbar.py:40
 #: ../qt/aqt/forms/addcards.py:63 ../qt/aqt/forms/fields.py:103
 #: ../qt/aqt/forms/profiles.py:77
 msgid "Add"
@@ -347,7 +362,7 @@ msgstr "Добавить"
 msgid "Add (shortcut: ctrl+enter)"
 msgstr "Добавить (комбинация: Ctrl + Enter)"
 
-#: ../qt/aqt/editor.py:761
+#: ../qt/aqt/editor.py:764
 msgid "Add Media"
 msgstr "Добавить медиафайл"
 
@@ -372,7 +387,7 @@ msgstr "Добавить: %s"
 msgid "Added"
 msgstr ""
 
-#: ../qt/aqt/reviewer.py:544
+#: ../qt/aqt/reviewer.py:550
 msgid "Again"
 msgstr "Не помню"
 
@@ -384,12 +399,12 @@ msgstr ""
 msgid "All Fields"
 msgstr "Во всех полях"
 
-#: ../qt/aqt/main.py:176
+#: ../qt/aqt/main.py:183
 msgid ""
 "All cards, notes, and media for this profile will be deleted. Are you sure?"
 msgstr ""
 
-#: ../qt/aqt/editor.py:865
+#: ../qt/aqt/editor.py:868
 #, python-format
 msgid "An error occured while opening %s"
 msgstr "Возникла ошибка во время открытия %s"
@@ -477,16 +492,16 @@ msgid ""
 "cards, it will be lost. Are you sure you want to continue?"
 msgstr ""
 
-#: ../qt/aqt/deckbrowser.py:230
+#: ../qt/aqt/deckbrowser.py:240
 #, python-format
-msgid "Are you sure you wish to delete %s and all its cards?"
+msgid "Are you sure you wish to delete %s?"
 msgstr ""
 
 #: ../qt/aqt/forms/dconf.py:348
 msgid "Assumed forgetting index"
 msgstr ""
 
-#: ../qt/aqt/deckconf.py:197 ../qt/aqt/dyndeckconf.py:98
+#: ../qt/aqt/deckconf.py:215 ../qt/aqt/dyndeckconf.py:98
 msgid "At least one step is required."
 msgstr ""
 
@@ -494,7 +509,7 @@ msgstr ""
 msgid "At least one template is required."
 msgstr ""
 
-#: ../qt/aqt/editor.py:382
+#: ../qt/aqt/editor.py:383
 msgid "Attach pictures/audio/video (F3)"
 msgstr ""
 
@@ -531,7 +546,7 @@ msgstr "Резервные копии"
 msgid "Basic"
 msgstr "Основная модель"
 
-#: ../qt/aqt/editor.py:356
+#: ../qt/aqt/editor.py:357
 msgid "Bold text (Ctrl+B)"
 msgstr ""
 
@@ -570,11 +585,11 @@ msgstr ""
 msgid "Build"
 msgstr ""
 
-#: ../qt/aqt/reviewer.py:635
+#: ../qt/aqt/reviewer.py:642
 msgid "Bury"
 msgstr "Вычеркнуть"
 
-#: ../qt/aqt/reviewer.py:597
+#: ../qt/aqt/reviewer.py:603
 msgid "Bury Note"
 msgstr ""
 
@@ -604,7 +619,7 @@ msgstr ""
 msgid "Card List"
 msgstr "Список карточек"
 
-#: ../qt/aqt/reviewer.py:600
+#: ../qt/aqt/reviewer.py:606
 msgid "Card Options"
 msgstr ""
 
@@ -621,7 +636,7 @@ msgstr ""
 msgid "Card limit:"
 msgstr ""
 
-#: ../qt/aqt/reviewer.py:584
+#: ../qt/aqt/reviewer.py:590
 msgid "Card was a leech."
 msgstr ""
 
@@ -633,7 +648,7 @@ msgstr ""
 msgid "Cards can't be manually moved into a cram deck."
 msgstr ""
 
-#: ../qt/aqt/editor.py:353
+#: ../qt/aqt/editor.py:354
 msgid "Cards..."
 msgstr ""
 
@@ -658,7 +673,7 @@ msgstr ""
 msgid "Change Note Type..."
 msgstr ""
 
-#: ../qt/aqt/editor.py:372
+#: ../qt/aqt/editor.py:373
 msgid "Change colour (F8)"
 msgstr ""
 
@@ -691,12 +706,20 @@ msgstr "Закрыть"
 msgid "Close and lose current input?"
 msgstr "Закрыть и потерять данный ввод?"
 
-#: ../qt/aqt/editor.py:375
+#: ../qt/aqt/editor.py:376
 msgid "Cloze deletion (Ctrl+Shift+C)"
 msgstr ""
 
 #: ../qt/aqt/forms/getaddons.py:52
 msgid "Code:"
+msgstr ""
+
+#: ../qt/aqt/importing.py:123
+msgid "Colon"
+msgstr ""
+
+#: ../qt/aqt/importing.py:117
+msgid "Comma"
 msgstr ""
 
 #: ../qt/aqt/forms/main.py:144
@@ -719,7 +742,7 @@ msgstr ""
 "Невозможно подключиться к AnkiWeb. Пожалуйста, проверьте подключение к сети "
 "и повторите попытку."
 
-#: ../qt/aqt/editor.py:791
+#: ../qt/aqt/editor.py:794
 msgid "Couldn't record audio. Have you installed lame and sox?"
 msgstr ""
 
@@ -728,17 +751,17 @@ msgstr ""
 msgid "Couldn't save file: %s"
 msgstr ""
 
-#: ../qt/aqt/browser.py:785 ../qt/aqt/deckbrowser.py:245
+#: ../qt/aqt/browser.py:785 ../qt/aqt/deckbrowser.py:255
 #: ../qt/aqt/overview.py:180
 msgid "Cram"
 msgstr "Зубрить"
 
-#: ../qt/aqt/main.py:673 ../qt/aqt/main.py:675
+#: ../qt/aqt/main.py:681 ../qt/aqt/main.py:683
 #, python-format
 msgid "Cram %d"
 msgstr ""
 
-#: ../qt/aqt/deckbrowser.py:243
+#: ../qt/aqt/deckbrowser.py:253
 msgid "Create"
 msgstr ""
 
@@ -746,7 +769,7 @@ msgstr ""
 msgid "Created"
 msgstr "Создана"
 
-#: ../qt/aqt/editor.py:362
+#: ../qt/aqt/editor.py:363
 msgid "Ctrl+="
 msgstr ""
 
@@ -758,11 +781,11 @@ msgstr ""
 msgid "Ctrl+Alt+F"
 msgstr "Ctrl+Alt+F"
 
-#: ../qt/aqt/editor.py:378
+#: ../qt/aqt/editor.py:379
 msgid "Ctrl+Alt+Shift+C"
 msgstr ""
 
-#: ../qt/aqt/editor.py:356
+#: ../qt/aqt/editor.py:357
 msgid "Ctrl+B"
 msgstr ""
 
@@ -774,11 +797,11 @@ msgstr ""
 msgid "Ctrl+F"
 msgstr "Ctrl+F"
 
-#: ../qt/aqt/editor.py:358 ../qt/aqt/forms/main.py:165
+#: ../qt/aqt/editor.py:359 ../qt/aqt/forms/main.py:165
 msgid "Ctrl+I"
 msgstr ""
 
-#: ../qt/aqt/editor.py:351
+#: ../qt/aqt/editor.py:352
 msgid "Ctrl+L"
 msgstr ""
 
@@ -794,11 +817,11 @@ msgstr "Ctrl+P"
 msgid "Ctrl+Q"
 msgstr "Ctrl+Q"
 
-#: ../qt/aqt/editor.py:366
+#: ../qt/aqt/editor.py:367
 msgid "Ctrl+R"
 msgstr ""
 
-#: ../qt/aqt/editor.py:364
+#: ../qt/aqt/editor.py:365
 msgid "Ctrl+Shift+="
 msgstr ""
 
@@ -806,7 +829,7 @@ msgstr ""
 msgid "Ctrl+Shift+A"
 msgstr "Ctrl+Shift+A"
 
-#: ../qt/aqt/editor.py:374
+#: ../qt/aqt/editor.py:375
 msgid "Ctrl+Shift+C"
 msgstr ""
 
@@ -830,7 +853,7 @@ msgstr ""
 msgid "Ctrl+Shift+T"
 msgstr "Ctrl+Shift+T"
 
-#: ../qt/aqt/editor.py:360
+#: ../qt/aqt/editor.py:361
 msgid "Ctrl+U"
 msgstr ""
 
@@ -846,11 +869,11 @@ msgstr ""
 msgid "Current note type:"
 msgstr ""
 
-#: ../qt/aqt/editor.py:352
+#: ../qt/aqt/editor.py:353
 msgid "Customize Cards (Ctrl+L)"
 msgstr ""
 
-#: ../qt/aqt/editor.py:349
+#: ../qt/aqt/editor.py:350
 msgid "Customize Fields"
 msgstr "Настроить поля"
 
@@ -870,11 +893,11 @@ msgstr "Отменить авторизацию"
 msgid "Debug Console"
 msgstr ""
 
-#: ../qt/aqt/deckbrowser.py:140 ../qt/aqt/editor.py:604
+#: ../qt/aqt/deckbrowser.py:140 ../qt/aqt/editor.py:605
 msgid "Deck"
 msgstr ""
 
-#: ../qt/aqt/main.py:470
+#: ../qt/aqt/main.py:478
 msgid "Deck is already open."
 msgstr "Колода уже открыта."
 
@@ -890,12 +913,12 @@ msgstr ""
 msgid "Decks"
 msgstr ""
 
-#: ../qt/aqt/editor.py:636 ../qt/aqt/importing.py:140
+#: ../qt/aqt/editor.py:637 ../qt/aqt/importing.py:140
 msgid "Default"
 msgstr ""
 
 #: ../qt/aqt/browser.py:1451 ../qt/aqt/deckbrowser.py:197
-#: ../qt/aqt/deckconf.py:68 ../qt/aqt/models.py:37 ../qt/aqt/reviewer.py:629
+#: ../qt/aqt/deckconf.py:71 ../qt/aqt/models.py:37 ../qt/aqt/reviewer.py:636
 #: ../qt/aqt/forms/fields.py:104 ../qt/aqt/forms/profiles.py:79
 msgid "Delete"
 msgstr "Удалить"
@@ -905,7 +928,7 @@ msgstr "Удалить"
 msgid "Delete %s?"
 msgstr ""
 
-#: ../qt/aqt/main.py:862
+#: ../qt/aqt/main.py:870
 msgid "Delete Cards"
 msgstr ""
 
@@ -913,11 +936,11 @@ msgstr ""
 msgid "Delete Deck"
 msgstr ""
 
-#: ../qt/aqt/main.py:866
+#: ../qt/aqt/main.py:874
 msgid "Delete Empty"
 msgstr ""
 
-#: ../qt/aqt/reviewer.py:599
+#: ../qt/aqt/reviewer.py:605
 msgid "Delete Note"
 msgstr "Удалить заметку"
 
@@ -929,7 +952,7 @@ msgstr "Удалить заметки"
 msgid "Delete Tags"
 msgstr "Удалить метки"
 
-#: ../qt/aqt/main.py:825
+#: ../qt/aqt/main.py:833
 msgid "Delete Unused"
 msgstr ""
 
@@ -941,7 +964,7 @@ msgstr ""
 msgid "Delete this model and all its cards?"
 msgstr ""
 
-#: ../qt/aqt/main.py:837
+#: ../qt/aqt/main.py:845
 msgid "Delete unused media? This operation can not be undone."
 msgstr ""
 
@@ -1018,7 +1041,7 @@ msgstr "&Выход"
 msgid "Ease"
 msgstr "Лёгкость"
 
-#: ../qt/aqt/reviewer.py:549 ../qt/aqt/reviewer.py:551
+#: ../qt/aqt/reviewer.py:555 ../qt/aqt/reviewer.py:557
 #: ../qt/aqt/forms/dconf.py:338
 msgid "Easy"
 msgstr "Знаю"
@@ -1027,7 +1050,7 @@ msgstr "Знаю"
 msgid "Easy bonus"
 msgstr "Лёгкий бонус"
 
-#: ../qt/aqt/reviewer.py:495
+#: ../qt/aqt/reviewer.py:501
 msgid "Edit"
 msgstr "Редактирование"
 
@@ -1040,7 +1063,7 @@ msgstr "Редактирование %s"
 msgid "Edit Current"
 msgstr "Редактирование параметров"
 
-#: ../qt/aqt/editor.py:810
+#: ../qt/aqt/editor.py:813
 msgid "Edit HTML"
 msgstr "Редактирование HTML"
 
@@ -1122,19 +1145,19 @@ msgstr ""
 msgid "F1"
 msgstr "F1"
 
-#: ../qt/aqt/editor.py:381
+#: ../qt/aqt/editor.py:382
 msgid "F3"
 msgstr ""
 
-#: ../qt/aqt/editor.py:383
+#: ../qt/aqt/editor.py:384
 msgid "F5"
 msgstr ""
 
-#: ../qt/aqt/editor.py:368
+#: ../qt/aqt/editor.py:369
 msgid "F7"
 msgstr ""
 
-#: ../qt/aqt/editor.py:371
+#: ../qt/aqt/editor.py:372
 msgid "F8"
 msgstr ""
 
@@ -1173,7 +1196,7 @@ msgstr "Поля"
 msgid "Fields for %s"
 msgstr ""
 
-#: ../qt/aqt/editor.py:349
+#: ../qt/aqt/editor.py:350
 msgid "Fields..."
 msgstr "Поля..."
 
@@ -1181,7 +1204,7 @@ msgstr "Поля..."
 msgid "Fil&ters"
 msgstr "&Фильтры"
 
-#: ../qt/aqt/main.py:472
+#: ../qt/aqt/main.py:480
 #, python-format
 msgid ""
 "File is corrupt or not an Anki database. Click help for more info.\n"
@@ -1254,12 +1277,12 @@ msgstr ""
 msgid "General"
 msgstr "Общие"
 
-#: ../qt/aqt/deckbrowser.py:242
+#: ../qt/aqt/deckbrowser.py:252
 msgid "Get Shared"
 msgstr ""
 
-#: ../qt/aqt/reviewer.py:547 ../qt/aqt/reviewer.py:549
-#: ../qt/aqt/reviewer.py:551
+#: ../qt/aqt/reviewer.py:553 ../qt/aqt/reviewer.py:555
+#: ../qt/aqt/reviewer.py:557
 msgid "Good"
 msgstr "Помню"
 
@@ -1271,7 +1294,7 @@ msgstr ""
 msgid "HTML Editor"
 msgstr "HTML Редактор"
 
-#: ../qt/aqt/reviewer.py:551
+#: ../qt/aqt/reviewer.py:557
 msgid "Hard"
 msgstr "Ещё учу"
 
@@ -1303,7 +1326,7 @@ msgstr ""
 "Если Вы внесли свой вклад в развитие программы, но не находитесь в этом "
 "списке, пожалуйста, свяжитесь с нами."
 
-#: ../qt/aqt/main.py:502
+#: ../qt/aqt/main.py:510
 msgid ""
 "If you proceed, you will need to choose between a full download or full "
 "upload, overwriting any changes either here or on AnkiWeb. Proceed?"
@@ -1326,7 +1349,7 @@ msgstr "Проигнорировать это обновление"
 msgid "Import"
 msgstr "Импорт"
 
-#: ../qt/aqt/deckbrowser.py:244
+#: ../qt/aqt/deckbrowser.py:254
 msgid "Import File"
 msgstr "Импорт Файла"
 
@@ -1347,7 +1370,7 @@ msgstr "Настройки импорта"
 msgid "Importing complete. %(num)d notes imported or updated.\n"
 msgstr ""
 
-#: ../qt/aqt/main.py:804
+#: ../qt/aqt/main.py:812
 msgid "In media folder but not used by any cards:"
 msgstr ""
 "Есть в папке для изображений и звуков, но не используются ни в одной из "
@@ -1393,7 +1416,7 @@ msgstr ""
 msgid "Invalid file. Please run a DB check in Anki 1.2 and try again."
 msgstr ""
 
-#: ../qt/aqt/main.py:135 ../qt/aqt/main.py:155
+#: ../qt/aqt/main.py:135 ../qt/aqt/main.py:163
 msgid "Invalid password."
 msgstr "Неверный пароль."
 
@@ -1401,11 +1424,11 @@ msgstr "Неверный пароль."
 msgid "Invalid regular expression."
 msgstr "Неправильное регулярное выражение."
 
-#: ../qt/aqt/reviewer.py:586
+#: ../qt/aqt/reviewer.py:592
 msgid "It has been suspended."
 msgstr ""
 
-#: ../qt/aqt/editor.py:358
+#: ../qt/aqt/editor.py:359
 msgid "Italic text (Ctrl+I)"
 msgstr ""
 
@@ -1418,15 +1441,15 @@ msgstr ""
 msgid "Keep"
 msgstr "Хранить до"
 
-#: ../qt/aqt/editor.py:801 ../qt/aqt/forms/modelopts.py:65
+#: ../qt/aqt/editor.py:804 ../qt/aqt/forms/modelopts.py:65
 msgid "LaTeX"
 msgstr "LaTeX"
 
-#: ../qt/aqt/editor.py:804
+#: ../qt/aqt/editor.py:807
 msgid "LaTeX equation"
 msgstr ""
 
-#: ../qt/aqt/editor.py:807
+#: ../qt/aqt/editor.py:810
 msgid "LaTeX math env."
 msgstr ""
 
@@ -1500,7 +1523,7 @@ msgstr "Отображение для заметок"
 msgid "Mark"
 msgstr ""
 
-#: ../qt/aqt/reviewer.py:596
+#: ../qt/aqt/reviewer.py:602
 msgid "Mark Note"
 msgstr ""
 
@@ -1512,7 +1535,7 @@ msgstr "Отмеченные"
 msgid "Maximum reviews/day"
 msgstr ""
 
-#: ../qt/aqt/editor.py:755
+#: ../qt/aqt/editor.py:758
 msgid "Media"
 msgstr "Носитель"
 
@@ -1532,7 +1555,7 @@ msgstr ""
 msgid "Models"
 msgstr "Модели"
 
-#: ../qt/aqt/reviewer.py:497
+#: ../qt/aqt/reviewer.py:503
 msgid "More"
 msgstr "Ещё"
 
@@ -1544,11 +1567,11 @@ msgstr ""
 msgid "N&ote"
 msgstr ""
 
-#: ../qt/aqt/main.py:145 ../qt/aqt/main.py:161
+#: ../qt/aqt/main.py:154 ../qt/aqt/main.py:169
 msgid "Name exists."
 msgstr ""
 
-#: ../qt/aqt/clayout.py:253 ../qt/aqt/main.py:142 ../qt/aqt/models.py:77
+#: ../qt/aqt/clayout.py:253 ../qt/aqt/main.py:151 ../qt/aqt/models.py:77
 msgid "Name:"
 msgstr "Наименование:"
 
@@ -1581,8 +1604,8 @@ msgstr ""
 msgid "New interval"
 msgstr ""
 
-#: ../qt/aqt/clayout.py:221 ../qt/aqt/deckconf.py:113 ../qt/aqt/fields.py:74
-#: ../qt/aqt/main.py:153 ../qt/aqt/models.py:49
+#: ../qt/aqt/clayout.py:221 ../qt/aqt/deckconf.py:120 ../qt/aqt/fields.py:74
+#: ../qt/aqt/main.py:161 ../qt/aqt/models.py:49
 msgid "New name:"
 msgstr "Новое имя:"
 
@@ -1590,7 +1613,7 @@ msgstr "Новое имя:"
 msgid "New note type:"
 msgstr ""
 
-#: ../qt/aqt/deckconf.py:91
+#: ../qt/aqt/deckconf.py:98
 msgid "New options group name:"
 msgstr ""
 
@@ -1607,11 +1630,11 @@ msgstr "Следующий день начнется с"
 msgid "No cards matched the provided tags."
 msgstr "Нет карточек соответствующих установленным заметкам."
 
-#: ../qt/aqt/main.py:855
+#: ../qt/aqt/main.py:863
 msgid "No empty cards."
 msgstr ""
 
-#: ../qt/aqt/main.py:813
+#: ../qt/aqt/main.py:821
 msgid "No unused or missing files found."
 msgstr "Не обнаружено отсутствующих или неиспользуемых файлов."
 
@@ -1623,15 +1646,15 @@ msgstr ""
 msgid "Note Types"
 msgstr ""
 
-#: ../qt/aqt/reviewer.py:632
+#: ../qt/aqt/reviewer.py:639
 msgid "Note and its cards deleted."
 msgstr ""
 
-#: ../qt/aqt/reviewer.py:638
+#: ../qt/aqt/reviewer.py:645
 msgid "Note buried."
 msgstr ""
 
-#: ../qt/aqt/reviewer.py:625
+#: ../qt/aqt/reviewer.py:632
 msgid "Note suspended."
 msgstr ""
 
@@ -1669,24 +1692,20 @@ msgstr "Ничего"
 msgid "Only new cards can be repositioned."
 msgstr ""
 
-#: ../qt/aqt/main.py:148 ../qt/aqt/main.py:164
-msgid "Only numbers, letters and spaces can be used."
-msgstr ""
-
 #: ../qt/aqt/forms/profiles.py:76
 msgid "Open"
 msgstr "Открыть"
 
-#: ../qt/aqt/main.py:270
+#: ../qt/aqt/main.py:278
 msgid "Optimizing..."
 msgstr "Оптимизация..."
 
-#: ../qt/aqt/deckconf.py:18 ../qt/aqt/dyndeckconf.py:24
+#: ../qt/aqt/deckconf.py:21 ../qt/aqt/dyndeckconf.py:24
 #: ../qt/aqt/overview.py:175 ../qt/aqt/forms/fields.py:110
 msgid "Options"
 msgstr "Настройки"
 
-#: ../qt/aqt/deckconf.py:30 ../qt/aqt/dyndeckconf.py:29
+#: ../qt/aqt/deckconf.py:33 ../qt/aqt/dyndeckconf.py:29
 #: ../qt/aqt/models.py:102
 #, python-format
 msgid "Options for %s"
@@ -1745,7 +1764,7 @@ msgstr ""
 msgid "Please install PyAudio"
 msgstr ""
 
-#: ../qt/aqt/main.py:676
+#: ../qt/aqt/main.py:684
 msgid "Please name your cram deck:"
 msgstr ""
 
@@ -1753,7 +1772,11 @@ msgstr ""
 msgid "Please open a profile first."
 msgstr ""
 
-#: ../qt/aqt/main.py:302
+#: ../qt/aqt/reviewer.py:320
+msgid "Please run Tools>Maintenance>Empty Cards"
+msgstr ""
+
+#: ../qt/aqt/main.py:310
 msgid "Please select a deck."
 msgstr ""
 
@@ -1819,7 +1842,7 @@ msgstr "Подготовка к обновлению"
 msgid "Rebuild"
 msgstr ""
 
-#: ../qt/aqt/editor.py:383
+#: ../qt/aqt/editor.py:384
 msgid "Record audio (F5)"
 msgstr "Записать звук (F5)"
 
@@ -1844,7 +1867,7 @@ msgstr ""
 msgid "Remove all cards of this type?"
 msgstr ""
 
-#: ../qt/aqt/editor.py:367
+#: ../qt/aqt/editor.py:368
 msgid "Remove formatting (Ctrl+R)"
 msgstr ""
 
@@ -1854,7 +1877,7 @@ msgid ""
 "create a new card type first."
 msgstr ""
 
-#: ../qt/aqt/deckbrowser.py:195 ../qt/aqt/deckconf.py:70
+#: ../qt/aqt/deckbrowser.py:195 ../qt/aqt/deckconf.py:73
 #: ../qt/aqt/models.py:35 ../qt/aqt/forms/fields.py:105
 #: ../qt/aqt/forms/profiles.py:78
 msgid "Rename"
@@ -1868,7 +1891,7 @@ msgstr ""
 msgid "Rename..."
 msgstr "Переименовать…"
 
-#: ../qt/aqt/reviewer.py:595
+#: ../qt/aqt/reviewer.py:601
 msgid "Replay Audio"
 msgstr "Повторное воспроизведение аудио"
 
@@ -1900,7 +1923,7 @@ msgstr ""
 msgid "Reset interval of cards failed during cram"
 msgstr ""
 
-#: ../qt/aqt/main.py:351
+#: ../qt/aqt/main.py:359
 msgid "Resume Now"
 msgstr ""
 
@@ -1949,11 +1972,24 @@ msgstr ""
 msgid "Selected file was not in UTF-8 format."
 msgstr ""
 
+#: ../qt/aqt/importing.py:121
+msgid "Semicolon"
+msgstr ""
+
 #: ../qt/aqt/browser.py:905
 msgid "Set Deck"
 msgstr ""
 
-#: ../qt/aqt/editor.py:369
+#: ../qt/aqt/deckconf.py:128
+#, python-format
+msgid "Set all decks below %s to this option group?"
+msgstr ""
+
+#: ../qt/aqt/deckconf.py:75
+msgid "Set for all subdecks"
+msgstr ""
+
+#: ../qt/aqt/editor.py:370
 msgid "Set foreground colour (F7)"
 msgstr ""
 
@@ -1969,19 +2005,19 @@ msgstr "Shift+Alt+e"
 msgid "Shift+Alt+m"
 msgstr "Shift+Alt+m"
 
-#: ../qt/aqt/deckbrowser.py:250 ../qt/aqt/main.py:374
-#: ../qt/aqt/overview.py:184 ../qt/aqt/reviewer.py:496
-#: ../qt/aqt/reviewer.py:506 ../qt/aqt/reviewer.py:564 ../qt/aqt/toolbar.py:38
+#: ../qt/aqt/deckbrowser.py:260 ../qt/aqt/main.py:382
+#: ../qt/aqt/overview.py:184 ../qt/aqt/reviewer.py:502
+#: ../qt/aqt/reviewer.py:512 ../qt/aqt/reviewer.py:570 ../qt/aqt/toolbar.py:38
 #: ../qt/aqt/toolbar.py:39 ../qt/aqt/toolbar.py:40 ../qt/aqt/toolbar.py:41
 #, python-format
 msgid "Shortcut key: %s"
 msgstr ""
 
-#: ../qt/aqt/reviewer.py:506
+#: ../qt/aqt/reviewer.py:512
 msgid "Show Answer"
 msgstr "Показать ответ"
 
-#: ../qt/aqt/editor.py:492
+#: ../qt/aqt/editor.py:494
 msgid "Show Duplicates"
 msgstr "Показать дубликаты"
 
@@ -2023,7 +2059,7 @@ msgstr ""
 msgid "Sounds & Images"
 msgstr "Музыка & Изображения"
 
-#: ../qt/aqt/reviewer.py:506
+#: ../qt/aqt/importing.py:119 ../qt/aqt/reviewer.py:512
 msgid "Space"
 msgstr ""
 
@@ -2048,7 +2084,7 @@ msgstr "Шаг:"
 msgid "Steps (in minutes)"
 msgstr ""
 
-#: ../qt/aqt/deckconf.py:194 ../qt/aqt/dyndeckconf.py:95
+#: ../qt/aqt/deckconf.py:212 ../qt/aqt/dyndeckconf.py:95
 msgid "Steps must be numbers."
 msgstr "Шаги должны быть пронумерованы"
 
@@ -2081,15 +2117,15 @@ msgstr ""
 msgid "Styling"
 msgstr "Моделирование"
 
-#: ../qt/aqt/editor.py:365
+#: ../qt/aqt/editor.py:366
 msgid "Subscript (Ctrl+Shift+=)"
 msgstr ""
 
-#: ../qt/aqt/editor.py:363
+#: ../qt/aqt/editor.py:364
 msgid "Superscript (Ctrl+=)"
 msgstr ""
 
-#: ../qt/aqt/browser.py:1447 ../qt/aqt/reviewer.py:622
+#: ../qt/aqt/browser.py:1447 ../qt/aqt/reviewer.py:629
 msgid "Suspend"
 msgstr "Отложить"
 
@@ -2097,7 +2133,7 @@ msgstr "Отложить"
 msgid "Suspend Card"
 msgstr ""
 
-#: ../qt/aqt/reviewer.py:598
+#: ../qt/aqt/reviewer.py:604
 msgid "Suspend Note"
 msgstr ""
 
@@ -2139,11 +2175,15 @@ msgstr ""
 msgid "Syncing..."
 msgstr "Выполняется синхронизация..."
 
+#: ../qt/aqt/importing.py:115
+msgid "Tab"
+msgstr ""
+
 #: ../qt/aqt/forms/dconf.py:360
 msgid "Tag Only"
 msgstr ""
 
-#: ../qt/aqt/editor.py:613
+#: ../qt/aqt/editor.py:614
 msgid "Tags"
 msgstr "Метки"
 
@@ -2169,7 +2209,7 @@ msgid ""
 "and try again."
 msgstr ""
 
-#: ../qt/aqt/deckconf.py:105
+#: ../qt/aqt/deckconf.py:112
 msgid "The default configuration can't be removed."
 msgstr "Стандартные настройки не могут быть удалены."
 
@@ -2196,11 +2236,11 @@ msgid ""
 "The input you have provided would make an empty question on all cards."
 msgstr ""
 
-#: ../qt/aqt/main.py:680
+#: ../qt/aqt/main.py:688
 msgid "The provided name was already in use."
 msgstr ""
 
-#: ../qt/aqt/main.py:775
+#: ../qt/aqt/main.py:783
 msgid ""
 "The requested change will require a full upload of the database when you "
 "next synchronize your collection. If you have reviews or other changes "
@@ -2218,7 +2258,7 @@ msgid ""
 "%s<br><br>"
 msgstr ""
 
-#: ../qt/aqt/main.py:171
+#: ../qt/aqt/main.py:178
 msgid "There must be at least one profile."
 msgstr ""
 
@@ -2269,20 +2309,20 @@ msgstr ""
 msgid "Type"
 msgstr "Тип"
 
-#: ../qt/aqt/reviewer.py:320
+#: ../qt/aqt/reviewer.py:323
 #, python-format
 msgid "Type answer: unknown field %s"
 msgstr ""
 
-#: ../qt/aqt/editor.py:361
+#: ../qt/aqt/editor.py:362
 msgid "Underline text (Ctrl+U)"
 msgstr ""
 
-#: ../qt/aqt/main.py:599
+#: ../qt/aqt/main.py:607
 msgid "Undo"
 msgstr "Отмена"
 
-#: ../qt/aqt/main.py:594
+#: ../qt/aqt/main.py:602
 #, python-format
 msgid "Undo %s"
 msgstr "Отменить - %s"
@@ -2327,12 +2367,12 @@ msgstr "Загрузка с AnkiWeb"
 msgid "Use the current deck as the default when adding notes"
 msgstr ""
 
-#: ../qt/aqt/main.py:810
+#: ../qt/aqt/main.py:818
 msgid "Used on cards but missing from media folder:"
 msgstr ""
 "Использовано в карточках, но отсутствует в папке для изображений и звуков:"
 
-#: ../qt/aqt/profiles.py:223
+#: ../qt/aqt/profiles.py:227
 msgid "User 1"
 msgstr ""
 
@@ -2340,7 +2380,7 @@ msgstr ""
 msgid "Username"
 msgstr "Ваш логин:"
 
-#: ../qt/aqt/editor.py:658
+#: ../qt/aqt/editor.py:659
 msgid "Using default deck instead of cram deck."
 msgstr ""
 
@@ -2349,7 +2389,7 @@ msgstr ""
 msgid "Version %s"
 msgstr "Версия %s"
 
-#: ../qt/aqt/main.py:350
+#: ../qt/aqt/main.py:358
 msgid "Waiting for editing to finish."
 msgstr ""
 
@@ -2439,7 +2479,7 @@ msgstr "пакет"
 msgid "deck life"
 msgstr ""
 
-#: ../qt/aqt/main.py:737
+#: ../qt/aqt/main.py:745
 msgid "early"
 msgstr "спешат"
 
@@ -2451,7 +2491,7 @@ msgstr "часов после полуночи"
 msgid "lapses"
 msgstr "неточности"
 
-#: ../qt/aqt/main.py:735
+#: ../qt/aqt/main.py:743
 msgid "late"
 msgstr "отстают"
 
