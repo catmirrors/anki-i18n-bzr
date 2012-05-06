@@ -4,5 +4,5 @@ all:
 	./update-mos.sh
 	bzr commit -m update
 	bzr push
-	cp -av /Developer/Applications/Qt/translations/qt_* ../qt/aqt/locale/
+	cp -av /usr/local/Trolltech/Qt-4.8.1/translations/qt_* ../qt/aqt/locale/
 	rm  ../qt/aqt/locale/qt_help*
