@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: anki\n"
 "Report-Msgid-Bugs-To: FULL NAME <EMAIL@ADDRESS>\n"
-"POT-Creation-Date: 2012-04-25 13:55+0900\n"
+"POT-Creation-Date: 2012-05-06 20:34+0900\n"
 "PO-Revision-Date: 2012-04-22 02:52+0000\n"
 "Last-Translator: Nguyễn Hào Khôi <a4e484b@yahoo.com>\n"
 "Language-Team: Vietnamese <vi@li.org>\n"
@@ -15,8 +15,8 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Launchpad-Export-Date: 2012-04-26 04:45+0000\n"
-"X-Generator: Launchpad (build 15149)\n"
+"X-Launchpad-Export-Date: 2012-05-07 04:42+0000\n"
+"X-Generator: Launchpad (build 15195)\n"
 
 #: ../qt/aqt/sound.py:18
 msgid "  Stop"
@@ -27,18 +27,18 @@ msgstr "  Dừng"
 msgid " (1 of %d)"
 msgstr ""
 
-#: ../qt/aqt/deckbrowser.py:236
+#: ../qt/aqt/deckbrowser.py:239
 #, python-format
 msgid " It has %d cards."
 msgstr ""
 
-#: ../qt/aqt/forms/dconf.py:341 ../qt/aqt/forms/dconf.py:345
-#: ../qt/aqt/forms/dconf.py:347 ../qt/aqt/forms/dconf.py:350
-#: ../qt/aqt/forms/dconf.py:362 ../qt/aqt/forms/dyndconf.py:93
+#: ../qt/aqt/forms/dconf.py:349 ../qt/aqt/forms/dconf.py:353
+#: ../qt/aqt/forms/dconf.py:355 ../qt/aqt/forms/dconf.py:358
+#: ../qt/aqt/forms/dconf.py:370 ../qt/aqt/forms/dyndconf.py:93
 msgid "%"
 msgstr "%"
 
-#: ../qt/aqt/browser.py:1133
+#: ../qt/aqt/browser.py:1142
 #, python-format
 msgid "%(a)d of %(b)d note updated"
 msgid_plural "%(a)d of %(b)d notes updated"
@@ -54,7 +54,7 @@ msgstr ""
 msgid "%(cards)d cards studied in %(mins)s minutes."
 msgstr "Đã học %(cards)d thẻ trong %(mins)s phút."
 
-#: ../qt/aqt/main.py:873
+#: ../qt/aqt/main.py:878
 #, python-format
 msgid ""
 "%(cnt)d cards to delete:\n"
@@ -70,7 +70,7 @@ msgstr ""
 msgid "%(name)s [%(notes)d notes]"
 msgstr "%(name)s [%(notes)d ghi chú]"
 
-#: ../qt/aqt/main.py:881
+#: ../qt/aqt/main.py:886
 #, python-format
 msgid "%d cards deleted."
 msgstr "Đã xóa %d thẻ."
@@ -90,7 +90,7 @@ msgstr ""
 msgid "%d exported."
 msgstr "%d đã xuất ra."
 
-#: ../qt/aqt/browser.py:474
+#: ../qt/aqt/browser.py:483
 #, python-format
 msgid "%d selected"
 msgid_plural "%d selected"
@@ -152,7 +152,7 @@ msgstr "&Hướng dẫn..."
 msgid "&Help"
 msgstr "&Trợ giúp"
 
-#: ../qt/aqt/forms/importing.py:97
+#: ../qt/aqt/forms/importing.py:98
 msgid "&Import"
 msgstr "&Nhập"
 
@@ -208,11 +208,20 @@ msgstr "H&oàn tác"
 msgid "&Unused Media..."
 msgstr "Dữ liệu Phương tiện &chưa sử dụng..."
 
+#: ../qt/aqt/browser.py:259
+msgid "(cram)"
+msgstr ""
+
 #: ../qt/aqt/browser.py:227 ../qt/aqt/browser.py:231
 msgid "(new)"
 msgstr "(mới)"
 
-#: ../qt/aqt/browser.py:265
+#: ../qt/aqt/deckconf.py:155
+#, python-format
+msgid "(parent limit: %d)"
+msgstr ""
+
+#: ../qt/aqt/browser.py:267
 msgid "(susp.)"
 msgstr "(hoãn)"
 
@@ -228,7 +237,7 @@ msgstr "(so sánh nhập liệu hiển thị ở đây)"
 msgid "/"
 msgstr "/"
 
-#: ../qt/aqt/browser.py:805
+#: ../qt/aqt/browser.py:814
 msgid "0d"
 msgstr "0 ngày"
 
@@ -244,7 +253,7 @@ msgstr "1 năm"
 msgid "<!--about diag--> and"
 msgstr "<!--về diag--> và"
 
-#: ../qt/aqt/forms/preferences.py:261
+#: ../qt/aqt/forms/preferences.py:266
 msgid "<a href=\"backups\">Open backup folder</a>"
 msgstr "<a href=\"backups\">Mở thư mục sao lưu</a>"
 
@@ -253,11 +262,11 @@ msgstr "<a href=\"backups\">Mở thư mục sao lưu</a>"
 msgid "<a href='%s'>Visit website</a>"
 msgstr "<a href='%s'>Ghé thăm trang web</a>"
 
-#: ../qt/aqt/browser.py:786
+#: ../qt/aqt/browser.py:795
 msgid "<b>%Y-%m-%d</b> @ %H:%M"
 msgstr "<b>%d-%m-%Y</b> @ %H:%M"
 
-#: ../qt/aqt/forms/preferences.py:258
+#: ../qt/aqt/forms/preferences.py:263
 msgid ""
 "<b>Backups</b><br>Anki will create a backup of your collection each time it "
 "is closed or synchronized."
@@ -293,7 +302,7 @@ msgstr "<b>Giới hạn với bộ thẻ</b>:"
 msgid "<b>Line Size</b>:"
 msgstr "<b>Kích thước đường gạch ngang</b>:"
 
-#: ../qt/aqt/forms/preferences.py:251
+#: ../qt/aqt/forms/preferences.py:256
 msgid ""
 "<b>Proxy</b><br>If your system needs a proxy to access the internet, enter "
 "your details below. Leave \"Host\" blank to disable proxy support."
@@ -306,7 +315,7 @@ msgstr ""
 msgid "<b>Replace With</b>:"
 msgstr "<b>Thay thế bằng</b>:"
 
-#: ../qt/aqt/forms/preferences.py:247
+#: ../qt/aqt/forms/preferences.py:252
 msgid "<b>Synchronisation</b>"
 msgstr "<b>Đồng bộ hóa</b>"
 
@@ -329,16 +338,16 @@ msgstr ""
 "Bạn cần có tài khoản (miễn phí) để đồng bộ bộ thẻ. Xin vui lòng <a "
 "href=\"%s\">đăng ký</a> tài khoản rồi nhập thông tin chi tiết vào phía dưới."
 
-#: ../qt/aqt/update.py:56
+#: ../qt/aqt/update.py:63
 #, python-format
 msgid "<h1>Anki Updated</h1>Anki %s has been released.<br><br>"
 msgstr "<h1>Cập nhật Anki</h1>Anki %s đã phát hành.<br><br>"
 
-#: ../qt/aqt/importing.py:216
+#: ../qt/aqt/importing.py:214
 msgid "<ignored>"
 msgstr "<bỏ qua>"
 
-#: ../qt/aqt/browser.py:447
+#: ../qt/aqt/browser.py:456
 msgid "<type here to search; hit enter to show current deck>"
 msgstr "<gõ vào đây để tìm kiếm; nhấn Enter để hiển thị bộ thẻ hiện hành>"
 
@@ -350,7 +359,7 @@ msgstr ""
 "Xin cảm ơn tất cả những bạn đã đưa đến cho chúng tôi gợi ý, báo cáo lỗi và "
 "đóng góp."
 
-#: ../qt/aqt/main.py:145
+#: ../qt/aqt/main.py:147
 #, python-format
 msgid "A profile name cannot contain these characters: %s"
 msgstr ""
@@ -359,10 +368,10 @@ msgstr ""
 msgid "About Anki"
 msgstr "Giới thiệu về Anki"
 
-#: ../qt/aqt/addcards.py:25 ../qt/aqt/addcards.py:55 ../qt/aqt/browser.py:1449
+#: ../qt/aqt/addcards.py:25 ../qt/aqt/addcards.py:55 ../qt/aqt/browser.py:1474
 #: ../qt/aqt/deckconf.py:69 ../qt/aqt/models.py:33 ../qt/aqt/toolbar.py:40
 #: ../qt/aqt/forms/addcards.py:63 ../qt/aqt/forms/fields.py:103
-#: ../qt/aqt/forms/profiles.py:77
+#: ../qt/aqt/forms/profiles.py:80
 msgid "Add"
 msgstr "Thêm"
 
@@ -370,7 +379,7 @@ msgstr "Thêm"
 msgid "Add (shortcut: ctrl+enter)"
 msgstr "Thêm (phím tắt: Ctrl+Enter)"
 
-#: ../qt/aqt/editor.py:808
+#: ../qt/aqt/editor.py:815
 msgid "Add Media"
 msgstr "Thêm dữ liệu Phương tiện"
 
@@ -378,7 +387,7 @@ msgstr "Thêm dữ liệu Phương tiện"
 msgid "Add Note Type"
 msgstr "Thêm Loại Ghi chú"
 
-#: ../qt/aqt/browser.py:934 ../qt/aqt/browser.py:1454
+#: ../qt/aqt/browser.py:943 ../qt/aqt/browser.py:1479
 msgid "Add Tags"
 msgstr "Thêm Nhãn"
 
@@ -395,7 +404,7 @@ msgstr "Thêm: %s"
 msgid "Added"
 msgstr "Đã thêm"
 
-#: ../qt/aqt/reviewer.py:560
+#: ../qt/aqt/reviewer.py:570
 msgid "Again"
 msgstr "Lại"
 
@@ -403,25 +412,25 @@ msgstr "Lại"
 msgid "All Decks"
 msgstr "Mọi bộ thẻ"
 
-#: ../qt/aqt/browser.py:1103
+#: ../qt/aqt/browser.py:1112
 msgid "All Fields"
 msgstr "Tất cả Trường"
 
-#: ../qt/aqt/main.py:183
+#: ../qt/aqt/main.py:185
 msgid ""
 "All cards, notes, and media for this profile will be deleted. Are you sure?"
 msgstr ""
 
-#: ../qt/aqt/editor.py:912
+#: ../qt/aqt/editor.py:919
 #, python-format
 msgid "An error occured while opening %s"
 msgstr "Có lỗi xảy ra khi mở %s"
 
-#: ../qt/aqt/errors.py:62
+#: ../qt/aqt/errors.py:64
 msgid "An error occurred in an add-on. Please contact the add-on author.<br>"
 msgstr ""
 
-#: ../qt/aqt/errors.py:55
+#: ../qt/aqt/errors.py:57
 msgid ""
 "An error occurred. It may have been caused by a harmless bug, <br>\n"
 "or your deck may have a problem.\n"
@@ -468,7 +477,7 @@ msgstr ""
 "Anki là hệ thống học tập cách khoảng thông minh và thân thiện. Anki là một "
 "phần mềm mở và miễn phí."
 
-#: ../qt/aqt/profiles.py:106
+#: ../qt/aqt/profiles.py:107
 msgid ""
 "Anki is already running. Please close the existing copy or restart your "
 "computer."
@@ -502,11 +511,11 @@ msgstr ""
 msgid "AnkiWeb is too busy at the moment. Please try again in a few minutes."
 msgstr "AnkiWeb hiện đang rất bận. Xin vui lòng thử lại sau ít phút."
 
-#: ../qt/aqt/browser.py:408
+#: ../qt/aqt/browser.py:417
 msgid "Answer"
 msgstr "Trả lời"
 
-#: ../qt/aqt/browser.py:1406
+#: ../qt/aqt/browser.py:1431
 msgid ""
 "Any cards mapped to nothing will be deleted. If a note has no remaining "
 "cards, it will be lost. Are you sure you want to continue?"
@@ -514,16 +523,16 @@ msgstr ""
 "Tất cả những thẻ không được ánh xạ sẽ bị xóa. Nếu một ghi chú không còn thẻ "
 "nào, nó cũng sẽ bị mất. Bạn có chắc chắn muốn tiếp tục không?"
 
-#: ../qt/aqt/deckbrowser.py:240
+#: ../qt/aqt/deckbrowser.py:243
 #, python-format
 msgid "Are you sure you wish to delete %s?"
 msgstr ""
 
-#: ../qt/aqt/forms/dconf.py:348
+#: ../qt/aqt/forms/dconf.py:356
 msgid "Assumed forgetting index"
 msgstr "Chỉ mục lãng quên giả định"
 
-#: ../qt/aqt/deckconf.py:215 ../qt/aqt/dyndeckconf.py:98
+#: ../qt/aqt/deckconf.py:231 ../qt/aqt/dyndeckconf.py:98
 msgid "At least one step is required."
 msgstr "Tối thiểu cần một bước."
 
@@ -531,11 +540,11 @@ msgstr "Tối thiểu cần một bước."
 msgid "At least one template is required."
 msgstr "Phải có ít nhất một kiểu mẫu."
 
-#: ../qt/aqt/editor.py:427
+#: ../qt/aqt/editor.py:431
 msgid "Attach pictures/audio/video (F3)"
 msgstr "Đính kèm ảnh/âm thanh/phim (F3)"
 
-#: ../qt/aqt/forms/importing.py:93
+#: ../qt/aqt/forms/importing.py:94
 msgid "Auto-detect file format"
 msgstr "Tự động phát hiện dạng tập tin"
 
@@ -544,11 +553,11 @@ msgstr "Tự động phát hiện dạng tập tin"
 msgid "Auto-detected &delimiter: %s"
 msgstr "Ký hiệu phân cách đã được tự động phát hiện: %s"
 
-#: ../qt/aqt/forms/dconf.py:367
+#: ../qt/aqt/forms/dconf.py:375
 msgid "Automatically play audio"
 msgstr "Tự động phát âm thanh"
 
-#: ../qt/aqt/forms/preferences.py:249
+#: ../qt/aqt/forms/preferences.py:254
 msgid "Automatically sync on profile open/close"
 msgstr "Tự động đồng bộ hóa khi đóng/mở hồ sơ"
 
@@ -560,15 +569,15 @@ msgstr "Xem trước Mặt sau"
 msgid "Back Template"
 msgstr "Kiểu mẫu Mặt sau"
 
-#: ../qt/aqt/forms/preferences.py:264
+#: ../qt/aqt/forms/preferences.py:269
 msgid "Backups"
 msgstr "Sao lưu"
 
-#: ../qt/aqt/forms/preferences.py:246
+#: ../qt/aqt/forms/preferences.py:251
 msgid "Basic"
 msgstr "Cơ bản"
 
-#: ../qt/aqt/editor.py:401
+#: ../qt/aqt/editor.py:405
 msgid "Bold text (Ctrl+B)"
 msgstr "Chữ đậm (Ctrl+B)"
 
@@ -584,7 +593,7 @@ msgstr "Duyệt && Cài đặt..."
 msgid "Browser"
 msgstr "Trình duyệt"
 
-#: ../qt/aqt/browser.py:470
+#: ../qt/aqt/browser.py:479
 #, python-format
 msgid "Browser (%(cur)d card shown; %(sel)s)"
 msgid_plural "Browser (%(cur)d cards shown; %(sel)s)"
@@ -602,11 +611,11 @@ msgstr "Tùy chọn Trình duyệt..."
 msgid "Build"
 msgstr "Tạo"
 
-#: ../qt/aqt/reviewer.py:659
+#: ../qt/aqt/reviewer.py:669
 msgid "Bury"
 msgstr "Tạm hoãn"
 
-#: ../qt/aqt/reviewer.py:612
+#: ../qt/aqt/reviewer.py:622
 msgid "Bury Note"
 msgstr "Giấu Ghi chú"
 
@@ -624,7 +633,7 @@ msgstr ""
 msgid "Cancel"
 msgstr "Hủy"
 
-#: ../qt/aqt/browser.py:409
+#: ../qt/aqt/browser.py:418
 msgid "Card"
 msgstr "Thẻ"
 
@@ -637,7 +646,7 @@ msgstr ""
 msgid "Card List"
 msgstr "Danh sách Thẻ"
 
-#: ../qt/aqt/reviewer.py:615
+#: ../qt/aqt/reviewer.py:625
 msgid "Card Options"
 msgstr "Tùy chọn Thẻ"
 
@@ -654,7 +663,7 @@ msgstr "Kiểu Thẻ với %s"
 msgid "Card limit:"
 msgstr "Giới hạn thẻ:"
 
-#: ../qt/aqt/reviewer.py:600
+#: ../qt/aqt/reviewer.py:610
 msgid "Card was a leech."
 msgstr "Thẻ dai dẳng."
 
@@ -662,28 +671,28 @@ msgstr "Thẻ dai dẳng."
 msgid "Cards"
 msgstr "Thẻ"
 
-#: ../qt/aqt/browser.py:905
+#: ../qt/aqt/browser.py:914
 msgid "Cards can't be manually moved into a cram deck."
 msgstr "Không thể di chuyển thủ công thẻ vào bộ ôn thi."
 
-#: ../qt/aqt/editor.py:398
+#: ../qt/aqt/editor.py:402
 msgid "Cards..."
 msgstr "Thẻ..."
 
-#: ../qt/aqt/importing.py:218
+#: ../qt/aqt/importing.py:216
 msgid "Change"
 msgstr "Thay đổi"
 
-#: ../qt/aqt/browser.py:1329
+#: ../qt/aqt/browser.py:1354
 #, python-format
 msgid "Change %s to:"
 msgstr "Thay đổi %s thành:"
 
-#: ../qt/aqt/browser.py:1453
+#: ../qt/aqt/browser.py:1478
 msgid "Change Deck"
 msgstr "Thay đổi Bộ thẻ"
 
-#: ../qt/aqt/browser.py:1412 ../qt/aqt/forms/changemodel.py:112
+#: ../qt/aqt/browser.py:1437 ../qt/aqt/forms/changemodel.py:112
 msgid "Change Note Type"
 msgstr "Đổi Kiểu Ghi chú"
 
@@ -691,11 +700,11 @@ msgstr "Đổi Kiểu Ghi chú"
 msgid "Change Note Type..."
 msgstr "Đổi Kiểu Ghi chú..."
 
-#: ../qt/aqt/editor.py:417
+#: ../qt/aqt/editor.py:421
 msgid "Change colour (F8)"
 msgstr ""
 
-#: ../qt/aqt/browser.py:414
+#: ../qt/aqt/browser.py:423
 msgid "Changed"
 msgstr "Đã thay đổi"
 
@@ -724,7 +733,7 @@ msgstr "Đóng"
 msgid "Close and lose current input?"
 msgstr "Đóng và bỏ qua các nhập liệu hiện hành"
 
-#: ../qt/aqt/editor.py:420
+#: ../qt/aqt/editor.py:424
 msgid "Cloze deletion (Ctrl+Shift+C)"
 msgstr "Xóa thành chỗ trống (Ctrl+Shift+C)"
 
@@ -744,13 +753,17 @@ msgstr ""
 msgid "Configure interface language and options"
 msgstr "Cấu hình ngôn ngữ và tùy chọn giao diện"
 
-#: ../qt/aqt/preferences.py:146
+#: ../qt/aqt/preferences.py:148
 msgid "Confirm password:"
 msgstr "Xác nhận mật khẩu:"
 
 #: ../qt/aqt/sync.py:41
 msgid "Connecting..."
 msgstr "Đang kết nối..."
+
+#: ../qt/aqt/webview.py:78
+msgid "Copy"
+msgstr ""
 
 #: ../qt/aqt/sync.py:106
 msgid ""
@@ -760,7 +773,7 @@ msgstr ""
 "Không kết nối đến AnkiWeb được. Xin vui lòng kiểm tra kết nối mạng và thử "
 "lại."
 
-#: ../qt/aqt/editor.py:838
+#: ../qt/aqt/editor.py:845
 msgid "Couldn't record audio. Have you installed lame and sox?"
 msgstr "Không thu âm được. Bạn đã cài lame và sox chưa?"
 
@@ -769,25 +782,25 @@ msgstr "Không thu âm được. Bạn đã cài lame và sox chưa?"
 msgid "Couldn't save file: %s"
 msgstr "Không lưu tập tin được : %s"
 
-#: ../qt/aqt/browser.py:788 ../qt/aqt/deckbrowser.py:255
-#: ../qt/aqt/overview.py:180
+#: ../qt/aqt/browser.py:797 ../qt/aqt/deckbrowser.py:258
+#: ../qt/aqt/overview.py:182
 msgid "Cram"
 msgstr "Luyện thi"
 
-#: ../qt/aqt/main.py:686 ../qt/aqt/main.py:688
+#: ../qt/aqt/main.py:691 ../qt/aqt/main.py:693
 #, python-format
 msgid "Cram %d"
 msgstr "Luyện thi %d"
 
-#: ../qt/aqt/deckbrowser.py:253
+#: ../qt/aqt/deckbrowser.py:256
 msgid "Create"
 msgstr "Tạo"
 
-#: ../qt/aqt/browser.py:412
+#: ../qt/aqt/browser.py:421
 msgid "Created"
 msgstr "Đã tạo"
 
-#: ../qt/aqt/editor.py:407
+#: ../qt/aqt/editor.py:411
 msgid "Ctrl+="
 msgstr "Ctrl+="
 
@@ -799,11 +812,11 @@ msgstr "Ctrl+A"
 msgid "Ctrl+Alt+F"
 msgstr "Ctrl+Alt+F"
 
-#: ../qt/aqt/editor.py:423
+#: ../qt/aqt/editor.py:427
 msgid "Ctrl+Alt+Shift+C"
 msgstr ""
 
-#: ../qt/aqt/editor.py:401
+#: ../qt/aqt/editor.py:405
 msgid "Ctrl+B"
 msgstr "Ctrl+B"
 
@@ -815,11 +828,11 @@ msgstr "Ctrl+E"
 msgid "Ctrl+F"
 msgstr "Ctrl+F"
 
-#: ../qt/aqt/editor.py:403 ../qt/aqt/forms/main.py:165
+#: ../qt/aqt/editor.py:407 ../qt/aqt/forms/main.py:165
 msgid "Ctrl+I"
 msgstr "Ctrl+I"
 
-#: ../qt/aqt/editor.py:396
+#: ../qt/aqt/editor.py:400
 msgid "Ctrl+L"
 msgstr "Ctrl+L"
 
@@ -835,11 +848,11 @@ msgstr "Ctrl+P"
 msgid "Ctrl+Q"
 msgstr "Ctrl+Q"
 
-#: ../qt/aqt/editor.py:411
+#: ../qt/aqt/editor.py:415
 msgid "Ctrl+R"
 msgstr "Ctrl+R"
 
-#: ../qt/aqt/editor.py:409
+#: ../qt/aqt/editor.py:413
 msgid "Ctrl+Shift+="
 msgstr "Ctrl+Shift+="
 
@@ -847,7 +860,7 @@ msgstr "Ctrl+Shift+="
 msgid "Ctrl+Shift+A"
 msgstr "Ctrl+Shift+A"
 
-#: ../qt/aqt/editor.py:419
+#: ../qt/aqt/editor.py:423
 msgid "Ctrl+Shift+C"
 msgstr "Ctrl+Shift+C"
 
@@ -871,7 +884,7 @@ msgstr "Ctrl+Shift+P"
 msgid "Ctrl+Shift+T"
 msgstr "Ctrl+Shift+T"
 
-#: ../qt/aqt/editor.py:405
+#: ../qt/aqt/editor.py:409
 msgid "Ctrl+U"
 msgstr "Ctrl+U"
 
@@ -879,7 +892,7 @@ msgstr "Ctrl+U"
 msgid "Ctrl+Z"
 msgstr "Ctrl+Z"
 
-#: ../qt/aqt/browser.py:674
+#: ../qt/aqt/browser.py:683
 msgid "Current Deck"
 msgstr "Bộ Thẻ Hiện hành"
 
@@ -887,11 +900,11 @@ msgstr "Bộ Thẻ Hiện hành"
 msgid "Current note type:"
 msgstr "Kiểu ghi chú hiện tại:"
 
-#: ../qt/aqt/editor.py:397
+#: ../qt/aqt/editor.py:401
 msgid "Customize Cards (Ctrl+L)"
 msgstr "Tùy biến Thẻ (Ctrl+L)"
 
-#: ../qt/aqt/editor.py:394
+#: ../qt/aqt/editor.py:398
 msgid "Customize Fields"
 msgstr "Tùy biến Trường thông tin"
 
@@ -899,24 +912,28 @@ msgstr "Tùy biến Trường thông tin"
 msgid "Customize Note Types"
 msgstr ""
 
-#: ../qt/aqt/browser.py:780
+#: ../qt/aqt/webview.py:76
+msgid "Cut"
+msgstr ""
+
+#: ../qt/aqt/browser.py:789
 msgid "Date"
 msgstr "Ngày"
 
-#: ../qt/aqt/forms/preferences.py:250
+#: ../qt/aqt/forms/preferences.py:255
 msgid "Deauthorize"
 msgstr "Bỏ ủy quyền"
 
-#: ../qt/aqt/forms/debug.py:51
+#: ../qt/aqt/forms/debug.py:52
 msgid "Debug Console"
 msgstr "Màn hình Gỡ lỗi"
 
-#: ../qt/aqt/browser.py:410 ../qt/aqt/deckbrowser.py:140
-#: ../qt/aqt/editor.py:649
+#: ../qt/aqt/browser.py:419 ../qt/aqt/deckbrowser.py:140
+#: ../qt/aqt/editor.py:652
 msgid "Deck"
 msgstr "Bộ thẻ"
 
-#: ../qt/aqt/main.py:483
+#: ../qt/aqt/main.py:485
 msgid "Deck is already open."
 msgstr "Bộ thẻ đã được mở rồi."
 
@@ -924,7 +941,7 @@ msgstr "Bộ thẻ đã được mở rồi."
 msgid "Deck..."
 msgstr "Bộ thẻ..."
 
-#: ../qt/aqt/forms/importing.py:95
+#: ../qt/aqt/forms/importing.py:96
 msgid "Deck:"
 msgstr "Bộ thẻ:"
 
@@ -932,13 +949,13 @@ msgstr "Bộ thẻ:"
 msgid "Decks"
 msgstr "Bộ thẻ"
 
-#: ../qt/aqt/editor.py:681 ../qt/aqt/importing.py:140
+#: ../qt/aqt/editor.py:684 ../qt/aqt/importing.py:140
 msgid "Default"
 msgstr "Mặc định"
 
-#: ../qt/aqt/browser.py:1456 ../qt/aqt/deckbrowser.py:197
-#: ../qt/aqt/deckconf.py:71 ../qt/aqt/models.py:37 ../qt/aqt/reviewer.py:653
-#: ../qt/aqt/forms/fields.py:104 ../qt/aqt/forms/profiles.py:79
+#: ../qt/aqt/browser.py:1481 ../qt/aqt/deckbrowser.py:200
+#: ../qt/aqt/deckconf.py:71 ../qt/aqt/models.py:37 ../qt/aqt/reviewer.py:663
+#: ../qt/aqt/forms/fields.py:104 ../qt/aqt/forms/profiles.py:82
 msgid "Delete"
 msgstr "Xóa"
 
@@ -947,31 +964,31 @@ msgstr "Xóa"
 msgid "Delete %s?"
 msgstr ""
 
-#: ../qt/aqt/main.py:875
+#: ../qt/aqt/main.py:880
 msgid "Delete Cards"
 msgstr "Xóa Thẻ"
 
-#: ../qt/aqt/deckbrowser.py:228
+#: ../qt/aqt/deckbrowser.py:231
 msgid "Delete Deck"
 msgstr "Xóa Bộ thẻ"
 
-#: ../qt/aqt/main.py:879
+#: ../qt/aqt/main.py:884
 msgid "Delete Empty"
 msgstr "Xóa Trống"
 
-#: ../qt/aqt/reviewer.py:614
+#: ../qt/aqt/reviewer.py:624
 msgid "Delete Note"
 msgstr "Xóa Ghi chú"
 
-#: ../qt/aqt/browser.py:873
+#: ../qt/aqt/browser.py:882
 msgid "Delete Notes"
 msgstr "Xóa Ghi chú"
 
-#: ../qt/aqt/browser.py:944
+#: ../qt/aqt/browser.py:953
 msgid "Delete Tags"
 msgstr "Xóa Nhãn"
 
-#: ../qt/aqt/main.py:838
+#: ../qt/aqt/main.py:843
 msgid "Delete Unused"
 msgstr "Xóa Cái không dùng"
 
@@ -983,7 +1000,7 @@ msgstr "Xóa trường ?"
 msgid "Delete this note type and all its cards?"
 msgstr ""
 
-#: ../qt/aqt/main.py:850
+#: ../qt/aqt/main.py:855
 msgid "Delete unused media? This operation can not be undone."
 msgstr ""
 "Xóa dữ liệu phương tiện không dùng? Thao tác này không thể hoàn nguyên được."
@@ -992,19 +1009,23 @@ msgstr ""
 msgid "Delete..."
 msgstr ""
 
+#: ../qt/aqt/main.py:861
+msgid "Deleted."
+msgstr ""
+
 #: ../qt/aqt/addons.py:90
 msgid "Deleted. Please restart Anki."
 msgstr ""
 
-#: ../qt/aqt/forms/dconf.py:370
+#: ../qt/aqt/forms/dconf.py:378
 msgid "Description"
 msgstr "Mô tả"
 
-#: ../qt/aqt/forms/dconf.py:369
+#: ../qt/aqt/forms/dconf.py:377
 msgid "Description to show on study screen:"
 msgstr "Mô tả xuất hiện trên màn hình học tập:"
 
-#: ../qt/aqt/forms/dconf.py:346
+#: ../qt/aqt/forms/dconf.py:354
 msgid "Desired forgetting index"
 msgstr "Chỉ mục lãng quên mong muốn"
 
@@ -1038,11 +1059,11 @@ msgstr "Tải thành công. Xin vui lòng chạy lại Anki."
 msgid "Downloading from AnkiWeb..."
 msgstr "Đang tải xuống từ AnkiWeb..."
 
-#: ../qt/aqt/browser.py:415 ../qt/aqt/deckbrowser.py:140
+#: ../qt/aqt/browser.py:424 ../qt/aqt/deckbrowser.py:140
 msgid "Due"
 msgstr "Đến hạn"
 
-#: ../qt/aqt/browser.py:1201
+#: ../qt/aqt/browser.py:1210
 #, python-format
 msgid "Duplicate Groups: %d"
 msgstr "Nhóm Nhân bản: %d"
@@ -1051,20 +1072,20 @@ msgstr "Nhóm Nhân bản: %d"
 msgid "E&xit"
 msgstr "T&hoát"
 
-#: ../qt/aqt/browser.py:417 ../qt/aqt/browser.py:782
+#: ../qt/aqt/browser.py:426 ../qt/aqt/browser.py:791
 msgid "Ease"
 msgstr "Độ dễ"
 
-#: ../qt/aqt/reviewer.py:565 ../qt/aqt/reviewer.py:567
-#: ../qt/aqt/forms/dconf.py:338
+#: ../qt/aqt/reviewer.py:575 ../qt/aqt/reviewer.py:577
+#: ../qt/aqt/forms/dconf.py:346
 msgid "Easy"
 msgstr "Dễ"
 
-#: ../qt/aqt/forms/dconf.py:344
+#: ../qt/aqt/forms/dconf.py:352
 msgid "Easy bonus"
 msgstr "Phần thưởng dễ dàng"
 
-#: ../qt/aqt/reviewer.py:511
+#: ../qt/aqt/reviewer.py:521
 msgid "Edit"
 msgstr "Chỉnh sửa"
 
@@ -1077,7 +1098,7 @@ msgstr "Sửa %s"
 msgid "Edit Current"
 msgstr "Sửa Hiện hành"
 
-#: ../qt/aqt/editor.py:857
+#: ../qt/aqt/editor.py:864
 msgid "Edit HTML"
 msgstr "Sửa HTML"
 
@@ -1089,7 +1110,7 @@ msgstr ""
 msgid "Edit..."
 msgstr ""
 
-#: ../qt/aqt/browser.py:413
+#: ../qt/aqt/browser.py:422
 msgid "Edited"
 msgstr "Đã sửa"
 
@@ -1119,11 +1140,11 @@ msgstr "Nhâp bộ thẻ cần thêm %s thẻ mới vào, hoặc để trống:"
 msgid "Enter new card position (1...%s):"
 msgstr "Nhập vị trí thẻ mới (1...%s):"
 
-#: ../qt/aqt/browser.py:924
+#: ../qt/aqt/browser.py:933
 msgid "Enter tags to add:"
 msgstr "Nhập nhãn cần thêm:"
 
-#: ../qt/aqt/browser.py:945
+#: ../qt/aqt/browser.py:954
 msgid "Enter tags to delete:"
 msgstr "Nhập nhãn cần xóa:"
 
@@ -1155,32 +1176,32 @@ msgstr "Xuất..."
 msgid "F1"
 msgstr "F1"
 
-#: ../qt/aqt/editor.py:426
+#: ../qt/aqt/editor.py:430
 msgid "F3"
 msgstr "F3"
 
-#: ../qt/aqt/editor.py:428
+#: ../qt/aqt/editor.py:432
 msgid "F5"
 msgstr "F5"
 
-#: ../qt/aqt/editor.py:413
+#: ../qt/aqt/editor.py:417
 msgid "F7"
 msgstr "F7"
 
-#: ../qt/aqt/editor.py:416
+#: ../qt/aqt/editor.py:420
 msgid "F8"
 msgstr ""
 
-#: ../qt/aqt/browser.py:782
+#: ../qt/aqt/browser.py:791
 msgid "Factor"
 msgstr "Thông tin"
 
-#: ../qt/aqt/importing.py:209
+#: ../qt/aqt/importing.py:207
 #, python-format
 msgid "Field <b>%d</b> of file is:"
 msgstr "Trường <b>%d</b> của tập tin là:"
 
-#: ../qt/aqt/forms/importing.py:96
+#: ../qt/aqt/forms/importing.py:97
 msgid "Field mapping"
 msgstr "Ánh xạ trường"
 
@@ -1198,7 +1219,7 @@ msgstr "Trường"
 msgid "Fields for %s"
 msgstr "Trường cho %s"
 
-#: ../qt/aqt/editor.py:394
+#: ../qt/aqt/editor.py:398
 msgid "Fields..."
 msgstr "Trường tin..."
 
@@ -1206,7 +1227,7 @@ msgstr "Trường tin..."
 msgid "Fil&ters"
 msgstr "Bộ &lọc"
 
-#: ../qt/aqt/main.py:485
+#: ../qt/aqt/main.py:487
 #, python-format
 msgid ""
 "File is corrupt or not an Anki database. Click help for more info.\n"
@@ -1244,11 +1265,11 @@ msgstr "Tìm các thẻ &Trùng lắp trong:"
 msgid "Find and Re&place..."
 msgstr "Tìm kiếm và &Thay thế..."
 
-#: ../qt/aqt/browser.py:1112 ../qt/aqt/forms/findreplace.py:70
+#: ../qt/aqt/browser.py:1121 ../qt/aqt/forms/findreplace.py:70
 msgid "Find and Replace"
 msgstr "Tìm kiếm và Thay thế"
 
-#: ../qt/aqt/browser.py:1198
+#: ../qt/aqt/browser.py:1207
 msgid "Finding..."
 msgstr "Đang tìm..."
 
@@ -1280,20 +1301,20 @@ msgstr "Kiểu mẫu Mặt trước"
 msgid "Full Sync..."
 msgstr "Đồng bộ Đầy đủ..."
 
-#: ../qt/aqt/forms/dconf.py:368
+#: ../qt/aqt/forms/dconf.py:376
 msgid "General"
 msgstr "Tổng quát"
 
-#: ../qt/aqt/deckbrowser.py:252
+#: ../qt/aqt/deckbrowser.py:255
 msgid "Get Shared"
 msgstr "Lấy phần Chia sẻ"
 
-#: ../qt/aqt/reviewer.py:563 ../qt/aqt/reviewer.py:565
-#: ../qt/aqt/reviewer.py:567
+#: ../qt/aqt/reviewer.py:573 ../qt/aqt/reviewer.py:575
+#: ../qt/aqt/reviewer.py:577
 msgid "Good"
 msgstr "Được"
 
-#: ../qt/aqt/forms/dconf.py:337
+#: ../qt/aqt/forms/dconf.py:345
 msgid "Graduating interval"
 msgstr "Khoảng chia độ"
 
@@ -1301,7 +1322,7 @@ msgstr "Khoảng chia độ"
 msgid "HTML Editor"
 msgstr "Trình soạn thảo HTML"
 
-#: ../qt/aqt/reviewer.py:567
+#: ../qt/aqt/reviewer.py:577
 msgid "Hard"
 msgstr "Khó"
 
@@ -1322,7 +1343,7 @@ msgstr "Lịch sử"
 msgid "Home"
 msgstr "Nhà"
 
-#: ../qt/aqt/forms/preferences.py:252
+#: ../qt/aqt/forms/preferences.py:257
 msgid "Host"
 msgstr "Máy chủ"
 
@@ -1333,7 +1354,7 @@ msgstr ""
 "Xin vui lòng liên lạc với chúng tôi nếu bạn có tham gia đóng góp mà không "
 "thấy tên mình trên danh sách."
 
-#: ../qt/aqt/main.py:515
+#: ../qt/aqt/main.py:520
 msgid ""
 "If you proceed, you will need to choose between a full download or full "
 "upload, overwriting any changes either here or on AnkiWeb. Proceed?"
@@ -1342,7 +1363,7 @@ msgstr ""
 "toàn bộ, và cách nào cũng sẽ ghi đè lên mọi thay đổi đã có ở đây hoặc ở "
 "AnkiWeb. Có tiến hành không?"
 
-#: ../qt/aqt/forms/dconf.py:364
+#: ../qt/aqt/forms/dconf.py:372
 msgid "Ignore answer times longer than"
 msgstr "Bỏ qua khi thời gian trả lời lâu hơn"
 
@@ -1350,37 +1371,36 @@ msgstr "Bỏ qua khi thời gian trả lời lâu hơn"
 msgid "Ignore case"
 msgstr "Bỏ qua phân biệt hoa thường"
 
-#: ../qt/aqt/update.py:62
+#: ../qt/aqt/update.py:69
 msgid "Ignore this update"
 msgstr "Bỏ qua bản cập nhật này"
 
-#: ../qt/aqt/importing.py:146 ../qt/aqt/importing.py:250
-#: ../qt/aqt/forms/changemap.py:42 ../qt/aqt/forms/importing.py:91
+#: ../qt/aqt/importing.py:146 ../qt/aqt/importing.py:248
+#: ../qt/aqt/forms/changemap.py:42 ../qt/aqt/forms/importing.py:92
 msgid "Import"
 msgstr "Nhập"
 
-#: ../qt/aqt/deckbrowser.py:254
+#: ../qt/aqt/deckbrowser.py:257
 msgid "Import File"
 msgstr "Nhập Tập tin"
 
-#: ../qt/aqt/importing.py:150 ../qt/aqt/importing.py:300
+#: ../qt/aqt/importing.py:150 ../qt/aqt/importing.py:298
 msgid "Import failed.\n"
 msgstr "Nhập thất bại.\n"
 
-#: ../qt/aqt/importing.py:284
+#: ../qt/aqt/importing.py:282
 msgid "Import failed. Debugging info:\n"
 msgstr "Nhập thất bại. Thông tin gỡ lỗi:\n"
 
-#: ../qt/aqt/forms/importing.py:92
+#: ../qt/aqt/forms/importing.py:93
 msgid "Import options"
 msgstr "Tùy chọn nhập"
 
-#: ../qt/aqt/importing.py:161
-#, python-format
-msgid "Importing complete. %(num)d notes imported or updated.\n"
-msgstr "Nhập thành công. Đã nhập hoặc cập nhật %(num)d ghi chú.\n"
+#: ../qt/aqt/importing.py:160
+msgid "Importing complete."
+msgstr ""
 
-#: ../qt/aqt/main.py:817
+#: ../qt/aqt/main.py:822
 msgid "In media folder but not used by any cards:"
 msgstr "Nằm trong thư mục phương tiện như chưa được thẻ nào dùng:"
 
@@ -1396,7 +1416,7 @@ msgstr "Bao gồm thông tin sắp xếp tiến độ"
 msgid "Include tags"
 msgstr "Bao gồm nhãn"
 
-#: ../qt/aqt/browser.py:1450
+#: ../qt/aqt/browser.py:1475
 msgid "Info"
 msgstr "Thông tin"
 
@@ -1408,7 +1428,7 @@ msgstr "Cài đặt Phần bổ trợ"
 msgid "Interface language:"
 msgstr "Ngôn ngữ Giao diện:"
 
-#: ../qt/aqt/browser.py:416 ../qt/aqt/browser.py:782
+#: ../qt/aqt/browser.py:425 ../qt/aqt/browser.py:791
 msgid "Interval"
 msgstr "Khoảng thời gian"
 
@@ -1420,50 +1440,50 @@ msgstr "Khoảng cách thất bại:"
 msgid "Invalid code."
 msgstr "Mã không hợp lệ."
 
-#: ../qt/aqt/importing.py:297
+#: ../qt/aqt/importing.py:295
 msgid "Invalid file. Please run a DB check in Anki 1.2 and try again."
 msgstr ""
 "Tập tin không hợp lệ. Xin vui lòng thực hiện kiểm tra CSDL trong Anki 1.2 "
 "rồi thử lại."
 
-#: ../qt/aqt/main.py:135 ../qt/aqt/main.py:163
+#: ../qt/aqt/main.py:137 ../qt/aqt/main.py:165
 msgid "Invalid password."
 msgstr "Mật khẩu không hợp lệ."
 
-#: ../qt/aqt/browser.py:1123
+#: ../qt/aqt/browser.py:1132
 msgid "Invalid regular expression."
 msgstr "Biểu thức chính quy không hợp lệ."
 
-#: ../qt/aqt/reviewer.py:602
+#: ../qt/aqt/reviewer.py:612
 msgid "It has been suspended."
 msgstr "Thẻ đã bị tạm hoãn."
 
-#: ../qt/aqt/editor.py:403
+#: ../qt/aqt/editor.py:407
 msgid "Italic text (Ctrl+I)"
 msgstr "Chữ nghiêng (Ctrl+I)"
 
-#: ../qt/aqt/webview.py:124
+#: ../qt/aqt/webview.py:133
 #, python-format
 msgid "JS error on line %(a)d: %(b)s"
 msgstr "Lỗi JS ở dòng %(a)d: %(b)s"
 
-#: ../qt/aqt/forms/preferences.py:259
+#: ../qt/aqt/forms/preferences.py:264
 msgid "Keep"
 msgstr "Giữ"
 
-#: ../qt/aqt/editor.py:848 ../qt/aqt/forms/modelopts.py:65
+#: ../qt/aqt/editor.py:855 ../qt/aqt/forms/modelopts.py:65
 msgid "LaTeX"
 msgstr "LaTeX"
 
-#: ../qt/aqt/editor.py:851
+#: ../qt/aqt/editor.py:858
 msgid "LaTeX equation"
 msgstr "Phương trÌnh  LaTeX"
 
-#: ../qt/aqt/editor.py:854
+#: ../qt/aqt/editor.py:861
 msgid "LaTeX math env."
 msgstr "Môi trường toán LaTeX"
 
-#: ../qt/aqt/browser.py:419 ../qt/aqt/forms/dconf.py:363
+#: ../qt/aqt/browser.py:428 ../qt/aqt/forms/dconf.py:371
 msgid "Lapses"
 msgstr "khoảng"
 
@@ -1471,15 +1491,15 @@ msgstr "khoảng"
 msgid "Last Card"
 msgstr "Thẻ Cuối"
 
-#: ../qt/aqt/browser.py:788
+#: ../qt/aqt/browser.py:797
 msgid "Learn"
 msgstr "Học"
 
-#: ../qt/aqt/forms/preferences.py:240
+#: ../qt/aqt/forms/preferences.py:245
 msgid "Learn ahead limit"
 msgstr "Giới hạn học trước"
 
-#: ../qt/aqt/browser.py:676 ../qt/aqt/overview.py:130
+#: ../qt/aqt/browser.py:685 ../qt/aqt/overview.py:132
 msgid "Learning"
 msgstr "Học tập"
 
@@ -1487,15 +1507,15 @@ msgstr "Học tập"
 msgid "Learning steps:"
 msgstr "Các bước học tập:"
 
-#: ../qt/aqt/browser.py:680
+#: ../qt/aqt/browser.py:689
 msgid "Leech"
 msgstr "Thẻ chóng quên"
 
-#: ../qt/aqt/forms/dconf.py:356
+#: ../qt/aqt/forms/dconf.py:364
 msgid "Leech Action"
 msgstr "Hành động Dai dẳng"
 
-#: ../qt/aqt/forms/dconf.py:354
+#: ../qt/aqt/forms/dconf.py:362
 msgid "Leech Threshold"
 msgstr "Ngưỡng Dai dẳng"
 
@@ -1503,7 +1523,7 @@ msgstr "Ngưỡng Dai dẳng"
 msgid "Loading..."
 msgstr "Đang nạp..."
 
-#: ../qt/aqt/preferences.py:139
+#: ../qt/aqt/preferences.py:141
 msgid "Lock account with password, or leave blank:"
 msgstr "Khóa tài khoản bằng mật khẩu, hoặc để trống:"
 
@@ -1525,35 +1545,35 @@ msgstr "Ánh xạ với %s"
 msgid "Map to Tags"
 msgstr "Ánh xạ với Nhãn"
 
-#: ../qt/aqt/browser.py:1451
+#: ../qt/aqt/browser.py:1476
 msgid "Mark"
 msgstr "Đánh dấu"
 
-#: ../qt/aqt/reviewer.py:611
+#: ../qt/aqt/reviewer.py:621
 msgid "Mark Note"
 msgstr "Đánh dấu Ghi chú"
 
-#: ../qt/aqt/browser.py:678
+#: ../qt/aqt/browser.py:687
 msgid "Marked"
 msgstr "Đã đánh dấu"
 
-#: ../qt/aqt/forms/dconf.py:349
+#: ../qt/aqt/forms/dconf.py:357
 msgid "Maximum reviews/day"
 msgstr "Số lần ôn tập/ngày tối đa"
 
-#: ../qt/aqt/editor.py:802
+#: ../qt/aqt/editor.py:809
 msgid "Media"
 msgstr "Phương tiện"
 
-#: ../qt/aqt/forms/dconf.py:357
+#: ../qt/aqt/forms/dconf.py:365
 msgid "Minimum Interval"
 msgstr "Khoảng Tối thiểu"
 
-#: ../qt/aqt/forms/dconf.py:342
+#: ../qt/aqt/forms/dconf.py:350
 msgid "Minimum sibling range"
 msgstr "Đoạn Thân thuộc Tối thiểu"
 
-#: ../qt/aqt/reviewer.py:513
+#: ../qt/aqt/reviewer.py:523
 msgid "More"
 msgstr "Thêm nữa"
 
@@ -1565,41 +1585,41 @@ msgstr "Di chuyển thẻ vào bộ thẻ:"
 msgid "N&ote"
 msgstr "Gh&i chú"
 
-#: ../qt/aqt/main.py:154 ../qt/aqt/main.py:169
+#: ../qt/aqt/main.py:156 ../qt/aqt/main.py:171
 msgid "Name exists."
 msgstr ""
 
-#: ../qt/aqt/main.py:151 ../qt/aqt/models.py:77
+#: ../qt/aqt/main.py:153 ../qt/aqt/models.py:77
 msgid "Name:"
 msgstr "Tên:"
 
-#: ../qt/aqt/forms/preferences.py:257
+#: ../qt/aqt/forms/preferences.py:262
 msgid "Network"
 msgstr "Mạng"
 
-#: ../qt/aqt/browser.py:675 ../qt/aqt/deckbrowser.py:140
-#: ../qt/aqt/overview.py:129
+#: ../qt/aqt/browser.py:684 ../qt/aqt/deckbrowser.py:140
+#: ../qt/aqt/overview.py:131
 msgid "New"
 msgstr "Mới"
 
-#: ../qt/aqt/forms/dconf.py:339
+#: ../qt/aqt/forms/dconf.py:347
 msgid "New Cards"
 msgstr "Thẻ Mới"
 
-#: ../qt/aqt/forms/dconf.py:353
+#: ../qt/aqt/forms/dconf.py:361
 msgid "New Interval"
 msgstr "Khoảng Mới"
 
-#: ../qt/aqt/forms/dconf.py:336
+#: ../qt/aqt/forms/dconf.py:344
 msgid "New cards/day"
 msgstr "Số thẻ mới / ngày"
 
-#: ../qt/aqt/deckbrowser.py:205
+#: ../qt/aqt/deckbrowser.py:208
 msgid "New deck name:"
 msgstr "Tên bộ thẻ mới:"
 
 #: ../qt/aqt/clayout.py:232 ../qt/aqt/deckconf.py:120 ../qt/aqt/fields.py:74
-#: ../qt/aqt/main.py:161 ../qt/aqt/models.py:49
+#: ../qt/aqt/main.py:163 ../qt/aqt/models.py:49
 msgid "New name:"
 msgstr "Tên mới:"
 
@@ -1616,7 +1636,7 @@ msgstr "Tên nhóm lựa chọn mới:"
 msgid "New position (1...%d):"
 msgstr "Vị trí mới (1...%d):"
 
-#: ../qt/aqt/forms/preferences.py:239
+#: ../qt/aqt/forms/preferences.py:244
 msgid "Next day starts at"
 msgstr "Ngày kế tiếp bắt đầu lúc"
 
@@ -1624,11 +1644,11 @@ msgstr "Ngày kế tiếp bắt đầu lúc"
 msgid "No cards matched the provided tags."
 msgstr "Không có thẻ nào ứng với những nhãn đã cho."
 
-#: ../qt/aqt/main.py:868
+#: ../qt/aqt/main.py:873
 msgid "No empty cards."
 msgstr "Không có thẻ trống."
 
-#: ../qt/aqt/main.py:826
+#: ../qt/aqt/main.py:831
 msgid "No unused or missing files found."
 msgstr "Không tìm thấy tập tin thiếu hoặc không sử dụng nào."
 
@@ -1640,23 +1660,23 @@ msgstr "Kiểu Ghi chú:"
 msgid "Note Types"
 msgstr "Kiểu Ghi chú"
 
-#: ../qt/aqt/reviewer.py:656
+#: ../qt/aqt/reviewer.py:666
 msgid "Note and its cards deleted."
 msgstr ""
 
-#: ../qt/aqt/reviewer.py:662
+#: ../qt/aqt/reviewer.py:672
 msgid "Note buried."
 msgstr ""
 
-#: ../qt/aqt/reviewer.py:649
+#: ../qt/aqt/reviewer.py:659
 msgid "Note suspended."
 msgstr ""
 
-#: ../qt/aqt/forms/importing.py:94
+#: ../qt/aqt/forms/importing.py:95
 msgid "Note type:"
 msgstr "Kiểu ghi chú:"
 
-#: ../qt/aqt/forms/preferences.py:262
+#: ../qt/aqt/forms/preferences.py:267
 msgid ""
 "Note: Media is not backed up. Please create a periodic backup of your "
 "Documents/Anki folder to be safe."
@@ -1664,7 +1684,7 @@ msgstr ""
 "Lưu ý: dữ liệu Phương tiện chưa được sao lưu. Xin vui lòng sao lưu định kỳ "
 "thư mục Tài liệu/Anki để phòng xa."
 
-#: ../qt/aqt/browser.py:817
+#: ../qt/aqt/browser.py:826
 msgid ""
 "Note: Some of the history is missing. For more information, please see the "
 "browser documentation."
@@ -1672,7 +1692,7 @@ msgstr ""
 "Lưu ý: một vài thông tin lịch sử bị thiếu. Để biết thêm chi tiết, xin vui "
 "lòng tham khảo tài liệu trình duyệt."
 
-#: ../qt/aqt/browser.py:883
+#: ../qt/aqt/browser.py:892
 msgid "Notes deleted."
 msgstr "Đã xóa ghi chú."
 
@@ -1680,24 +1700,24 @@ msgstr "Đã xóa ghi chú."
 msgid "Notes require at least two fields."
 msgstr "Ghi chú cần có ít nhất 2 trường tin."
 
-#: ../qt/aqt/browser.py:1326
+#: ../qt/aqt/browser.py:1351
 msgid "Nothing"
 msgstr "Không có gì"
 
-#: ../qt/aqt/browser.py:986
+#: ../qt/aqt/browser.py:995
 msgid "Only new cards can be repositioned."
 msgstr "Chỉ có thể tái định vị thẻ mới."
 
-#: ../qt/aqt/forms/profiles.py:76
+#: ../qt/aqt/forms/profiles.py:79
 msgid "Open"
 msgstr "Mở"
 
-#: ../qt/aqt/main.py:278
+#: ../qt/aqt/main.py:280
 msgid "Optimizing..."
 msgstr "Đang tối ưu hóa..."
 
 #: ../qt/aqt/deckconf.py:21 ../qt/aqt/dyndeckconf.py:24
-#: ../qt/aqt/overview.py:175 ../qt/aqt/forms/fields.py:110
+#: ../qt/aqt/overview.py:177 ../qt/aqt/forms/fields.py:110
 msgid "Options"
 msgstr "Tuỳ chọn"
 
@@ -1707,7 +1727,7 @@ msgstr "Tuỳ chọn"
 msgid "Options for %s"
 msgstr "Tùy chọn đối với %s"
 
-#: ../qt/aqt/forms/dconf.py:329
+#: ../qt/aqt/forms/dconf.py:337
 msgid "Options group:"
 msgstr "Nhóm tùy chọn:"
 
@@ -1715,26 +1735,34 @@ msgstr "Nhóm tùy chọn:"
 msgid "Options..."
 msgstr "Tùy chọn..."
 
-#: ../qt/aqt/forms/dconf.py:331
+#: ../qt/aqt/forms/dconf.py:339
 msgid "Order"
 msgstr "Thứ tự"
 
-#: ../qt/aqt/overview.py:91
+#: ../qt/aqt/overview.py:90
 #, python-format
 msgid "Order: %s"
 msgstr "Thứ tự: %s"
 
-#: ../qt/aqt/forms/preferences.py:255
+#: ../qt/aqt/forms/preferences.py:260
 msgid "Password"
 msgstr "Mật khẩu"
 
-#: ../qt/aqt/sync.py:146 ../qt/aqt/forms/profiles.py:75
+#: ../qt/aqt/sync.py:146 ../qt/aqt/forms/profiles.py:78
 msgid "Password:"
 msgstr "Mật khẩu:"
 
-#: ../qt/aqt/preferences.py:150
+#: ../qt/aqt/preferences.py:152
 msgid "Passwords didn't match"
 msgstr "Mật khẩu không khớp"
+
+#: ../qt/aqt/webview.py:80
+msgid "Paste"
+msgstr ""
+
+#: ../qt/aqt/forms/preferences.py:243
+msgid "Paste clipboard images as PNG"
+msgstr ""
 
 #: ../qt/aqt/forms/reschedule.py:77
 msgid "Place at end of new card queue"
@@ -1752,7 +1780,7 @@ msgstr ""
 msgid "Please be patient; this can take a while."
 msgstr "Xin vui lòng kiên nhẫn; thao tác này có thể mất một lúc."
 
-#: ../qt/aqt/errors.py:54
+#: ../qt/aqt/errors.py:56
 msgid "Please connect a microphone."
 msgstr ""
 
@@ -1760,7 +1788,11 @@ msgstr ""
 msgid "Please install PyAudio"
 msgstr "Xin vui lòng cài đặt PyAudio"
 
-#: ../qt/aqt/main.py:689
+#: ../qt/aqt/errors.py:54
+msgid "Please install mplayer"
+msgstr ""
+
+#: ../qt/aqt/main.py:694
 msgid "Please name your cram deck:"
 msgstr "Xin vui lòng đặt tên bộ thẻ luyện thi:"
 
@@ -1768,15 +1800,15 @@ msgstr "Xin vui lòng đặt tên bộ thẻ luyện thi:"
 msgid "Please open a profile first."
 msgstr "Xin vui lòng mở một hồ sơ trước."
 
-#: ../qt/aqt/reviewer.py:330
+#: ../qt/aqt/reviewer.py:339
 msgid "Please run Tools>Maintenance>Empty Cards"
 msgstr ""
 
-#: ../qt/aqt/main.py:310
+#: ../qt/aqt/main.py:312
 msgid "Please select a deck."
 msgstr ""
 
-#: ../qt/aqt/browser.py:849
+#: ../qt/aqt/browser.py:858
 msgid "Please select cards from only one note type."
 msgstr ""
 
@@ -1784,11 +1816,11 @@ msgstr ""
 msgid "Please upgrade to the latest version of Anki."
 msgstr "Xin vui lòng nâng cấp lên phiên bản Anki mới nhất."
 
-#: ../qt/aqt/forms/preferences.py:253
+#: ../qt/aqt/forms/preferences.py:258
 msgid "Port"
 msgstr "Cổng"
 
-#: ../qt/aqt/forms/preferences.py:234
+#: ../qt/aqt/forms/preferences.py:238
 msgid "Preferences"
 msgstr "Tùy chỉnh"
 
@@ -1796,33 +1828,33 @@ msgstr "Tùy chỉnh"
 msgid "Processing..."
 msgstr "Đang xử lý..."
 
-#: ../qt/aqt/forms/preferences.py:245
+#: ../qt/aqt/forms/preferences.py:250
 msgid "Profile Password..."
 msgstr "Mật khẩu Hồ sơ..."
 
-#: ../qt/aqt/forms/profiles.py:74
+#: ../qt/aqt/forms/profiles.py:77
 msgid "Profile:"
 msgstr "Hồ sơ:"
 
-#: ../qt/aqt/forms/profiles.py:73
+#: ../qt/aqt/forms/profiles.py:76
 msgid "Profiles"
 msgstr "Hồ sơ"
 
-#: ../qt/aqt/browser.py:407
+#: ../qt/aqt/browser.py:416
 msgid "Question"
 msgstr "Câu hỏi"
 
-#: ../qt/aqt/browser.py:994
+#: ../qt/aqt/browser.py:1003
 #, python-format
 msgid "Queue bottom: %d"
 msgstr "Cuối hàng đợi: %d"
 
-#: ../qt/aqt/browser.py:993
+#: ../qt/aqt/browser.py:1002
 #, python-format
 msgid "Queue top: %d"
 msgstr "Đầu hàng đợi: %d"
 
-#: ../qt/aqt/forms/profiles.py:80
+#: ../qt/aqt/forms/profiles.py:83
 msgid "Quit"
 msgstr "Thoát"
 
@@ -1834,15 +1866,15 @@ msgstr "Làm thứ tự ngẫu nhiên"
 msgid "Ready to Upgrade"
 msgstr "Sẵn sàng Nâng cấp"
 
-#: ../qt/aqt/dyndeckconf.py:21 ../qt/aqt/overview.py:178
+#: ../qt/aqt/dyndeckconf.py:21 ../qt/aqt/overview.py:180
 msgid "Rebuild"
 msgstr "Tái tạo"
 
-#: ../qt/aqt/reviewer.py:618
+#: ../qt/aqt/reviewer.py:628
 msgid "Record Own Voice"
 msgstr ""
 
-#: ../qt/aqt/editor.py:428
+#: ../qt/aqt/editor.py:432
 msgid "Record audio (F5)"
 msgstr "Thu âm thanh (F5)"
 
@@ -1851,7 +1883,7 @@ msgstr "Thu âm thanh (F5)"
 msgid "Recording...<br>Time: %0.1f"
 msgstr "Đang thu âm... <br>Thời gian:%0.1f"
 
-#: ../qt/aqt/browser.py:788
+#: ../qt/aqt/browser.py:797
 msgid "Relearn"
 msgstr "Học lại"
 
@@ -1859,7 +1891,7 @@ msgstr "Học lại"
 msgid "Remember last input when adding"
 msgstr "Ghi nhớ nhập liệu sau cùng khi thêm mới"
 
-#: ../qt/aqt/browser.py:1455
+#: ../qt/aqt/browser.py:1480
 msgid "Remove Tags"
 msgstr "Bỏ Thẻ"
 
@@ -1867,7 +1899,7 @@ msgstr "Bỏ Thẻ"
 msgid "Remove all cards of this type?"
 msgstr "Loại bỏ mọi thẻ kiểu này ?"
 
-#: ../qt/aqt/editor.py:412
+#: ../qt/aqt/editor.py:416
 msgid "Remove formatting (Ctrl+R)"
 msgstr "Bỏ định dạng (Ctrl+R)"
 
@@ -1879,13 +1911,13 @@ msgstr ""
 "Loại bỏ kiểu thẻ này sẽ khiến cho một hoặc nhiều ghi chú bị xóa. XIn vui "
 "lòng tạo một kiểu thẻ mới trước."
 
-#: ../qt/aqt/deckbrowser.py:195 ../qt/aqt/deckconf.py:73
+#: ../qt/aqt/deckbrowser.py:198 ../qt/aqt/deckconf.py:73
 #: ../qt/aqt/models.py:35 ../qt/aqt/forms/fields.py:105
-#: ../qt/aqt/forms/profiles.py:78
+#: ../qt/aqt/forms/profiles.py:81
 msgid "Rename"
 msgstr "Đổi tên"
 
-#: ../qt/aqt/deckbrowser.py:202
+#: ../qt/aqt/deckbrowser.py:205
 msgid "Rename Deck"
 msgstr "Đổi tên Bộ thẻ"
 
@@ -1893,15 +1925,15 @@ msgstr "Đổi tên Bộ thẻ"
 msgid "Rename..."
 msgstr "Đổi tên..."
 
-#: ../qt/aqt/reviewer.py:617
+#: ../qt/aqt/reviewer.py:627
 msgid "Replay Audio"
 msgstr "Phát lại Âm thanh"
 
-#: ../qt/aqt/reviewer.py:619
+#: ../qt/aqt/reviewer.py:629
 msgid "Replay Own Voice"
 msgstr ""
 
-#: ../qt/aqt/browser.py:999 ../qt/aqt/forms/fields.py:106
+#: ../qt/aqt/browser.py:1008 ../qt/aqt/forms/fields.py:106
 msgid "Reposition"
 msgstr "Tái định vị"
 
@@ -1913,19 +1945,19 @@ msgstr "Tái định vị Thẻ Mới"
 msgid "Reposition..."
 msgstr "Tái định vị..."
 
-#: ../qt/aqt/browser.py:789
+#: ../qt/aqt/browser.py:798
 msgid "Resched"
 msgstr "Đã tính lại tiến độ"
 
-#: ../qt/aqt/browser.py:1018 ../qt/aqt/forms/reschedule.py:76
+#: ../qt/aqt/browser.py:1027 ../qt/aqt/forms/reschedule.py:76
 msgid "Reschedule"
 msgstr "Tái sắp xếp tiến độ"
 
-#: ../qt/aqt/forms/dconf.py:361
+#: ../qt/aqt/forms/dconf.py:369
 msgid "Reset as New"
 msgstr "Đặt lại như Mới"
 
-#: ../qt/aqt/main.py:364
+#: ../qt/aqt/main.py:366
 msgid "Resume Now"
 msgstr "Tiếp tục Bây giờ"
 
@@ -1933,11 +1965,11 @@ msgstr "Tiếp tục Bây giờ"
 msgid "Reverse text direction (RTL)"
 msgstr "Hướng văn bản ngược (phải qua trái)"
 
-#: ../qt/aqt/browser.py:677 ../qt/aqt/browser.py:788
+#: ../qt/aqt/browser.py:686 ../qt/aqt/browser.py:797
 msgid "Review"
 msgstr "Ôn tập"
 
-#: ../qt/aqt/browser.py:418 ../qt/aqt/forms/dconf.py:351
+#: ../qt/aqt/browser.py:427 ../qt/aqt/forms/dconf.py:359
 msgid "Reviews"
 msgstr "Ôn tập"
 
@@ -1957,7 +1989,7 @@ msgstr "Tìm kiếm:"
 msgid "Search within formatting (slow)"
 msgstr "Tìm trong định dạng (chậm)"
 
-#: ../qt/aqt/overview.py:90
+#: ../qt/aqt/overview.py:89
 #, python-format
 msgid "Search: %s"
 msgstr "Tìm: %s"
@@ -1970,7 +2002,7 @@ msgstr "Chọn &tất cả"
 msgid "Select &Notes"
 msgstr "Chọn &Ghi chú"
 
-#: ../qt/aqt/importing.py:277
+#: ../qt/aqt/importing.py:275
 msgid "Selected file was not in UTF-8 format."
 msgstr "Tập tin đã chọn không phải định dạng UTF-8."
 
@@ -1978,7 +2010,7 @@ msgstr "Tập tin đã chọn không phải định dạng UTF-8."
 msgid "Semicolon"
 msgstr ""
 
-#: ../qt/aqt/browser.py:908
+#: ../qt/aqt/browser.py:917
 msgid "Set Deck"
 msgstr "Đặt Bộ thẻ"
 
@@ -1991,7 +2023,7 @@ msgstr ""
 msgid "Set for all subdecks"
 msgstr ""
 
-#: ../qt/aqt/editor.py:414
+#: ../qt/aqt/editor.py:418
 msgid "Set foreground colour (F7)"
 msgstr "Đặt màu mặt (F7)"
 
@@ -2007,31 +2039,31 @@ msgstr "Shift+Alt+e"
 msgid "Shift+Alt+m"
 msgstr "Shift+Alt+m"
 
-#: ../qt/aqt/deckbrowser.py:260 ../qt/aqt/main.py:387
-#: ../qt/aqt/overview.py:184 ../qt/aqt/reviewer.py:512
-#: ../qt/aqt/reviewer.py:522 ../qt/aqt/reviewer.py:580 ../qt/aqt/toolbar.py:38
+#: ../qt/aqt/deckbrowser.py:263 ../qt/aqt/main.py:389
+#: ../qt/aqt/overview.py:186 ../qt/aqt/reviewer.py:522
+#: ../qt/aqt/reviewer.py:532 ../qt/aqt/reviewer.py:590 ../qt/aqt/toolbar.py:38
 #: ../qt/aqt/toolbar.py:39 ../qt/aqt/toolbar.py:40 ../qt/aqt/toolbar.py:41
 #, python-format
 msgid "Shortcut key: %s"
 msgstr "Phím tắt: %s"
 
-#: ../qt/aqt/reviewer.py:522
+#: ../qt/aqt/reviewer.py:532
 msgid "Show Answer"
 msgstr "Hiện Đáp án"
 
-#: ../qt/aqt/editor.py:538
+#: ../qt/aqt/editor.py:541
 msgid "Show Duplicates"
 msgstr "Hiện Thẻ trùng"
 
-#: ../qt/aqt/forms/dconf.py:366
+#: ../qt/aqt/forms/dconf.py:374
 msgid "Show answer timer"
 msgstr "Hiện đồng hồ bấm giờ trả lời"
 
-#: ../qt/aqt/forms/preferences.py:235
+#: ../qt/aqt/forms/preferences.py:239
 msgid "Show next review time above answer buttons"
 msgstr "Hiện thời gian ôn tập kế tiếp trên các nút trả lời"
 
-#: ../qt/aqt/forms/preferences.py:236
+#: ../qt/aqt/forms/preferences.py:240
 msgid "Show remaining card count during review"
 msgstr "Hiện số thẻ còn lại trong lúc ôn tập"
 
@@ -2040,11 +2072,11 @@ msgstr "Hiện số thẻ còn lại trong lúc ôn tập"
 msgid "Show statistics. Shortcut key: %s"
 msgstr "Hiện thống kê. Phím tắt: %s"
 
-#: ../qt/aqt/forms/preferences.py:256 ../qt/aqt/forms/preferences.py:263
+#: ../qt/aqt/forms/preferences.py:261 ../qt/aqt/forms/preferences.py:268
 msgid "Some settings will take effect after you restart Anki."
 msgstr "Một số thiết lập chỉ có hiệu lực sau khi chạy lại Anki."
 
-#: ../qt/aqt/browser.py:411
+#: ../qt/aqt/browser.py:420
 msgid "Sort Field"
 msgstr "Trường Sắp xếp"
 
@@ -2052,7 +2084,7 @@ msgstr "Trường Sắp xếp"
 msgid "Sort by this field in the browser"
 msgstr "Sắp xếp theo trường này trong trình duyệt"
 
-#: ../qt/aqt/browser.py:547
+#: ../qt/aqt/browser.py:556
 msgid "Sorting on this column is not supported. Please choose another."
 msgstr "Không hỗ trợ sắp xếp trên cột này. Xin vui lòng chọn cột khác."
 
@@ -2060,11 +2092,11 @@ msgstr "Không hỗ trợ sắp xếp trên cột này. Xin vui lòng chọn c�
 msgid "Sounds & Images"
 msgstr "Âm thanh & Hình ảnh"
 
-#: ../qt/aqt/importing.py:119 ../qt/aqt/reviewer.py:522
+#: ../qt/aqt/importing.py:119 ../qt/aqt/reviewer.py:532
 msgid "Space"
 msgstr "Khoảng trắng"
 
-#: ../qt/aqt/forms/dconf.py:340
+#: ../qt/aqt/forms/dconf.py:348
 msgid "Space siblings by up to"
 msgstr "Cách quãng các thẻ lân cận đến"
 
@@ -2080,20 +2112,20 @@ msgstr "Thống kê"
 msgid "Step:"
 msgstr "Bước:"
 
-#: ../qt/aqt/forms/dconf.py:335 ../qt/aqt/forms/dconf.py:352
+#: ../qt/aqt/forms/dconf.py:343 ../qt/aqt/forms/dconf.py:360
 msgid "Steps (in minutes)"
 msgstr "Bước (theo phút)"
 
-#: ../qt/aqt/deckconf.py:212 ../qt/aqt/dyndeckconf.py:95
+#: ../qt/aqt/deckconf.py:228 ../qt/aqt/dyndeckconf.py:95
 msgid "Steps must be numbers."
 msgstr "Bước phải là số"
 
-#: ../qt/aqt/overview.py:92
+#: ../qt/aqt/overview.py:91
 #, python-format
 msgid "Steps: %s"
 msgstr "Bước: %s"
 
-#: ../qt/aqt/forms/preferences.py:237
+#: ../qt/aqt/forms/preferences.py:242
 msgid "Strip HTML when pasting text"
 msgstr "Gỡ bỏ HTML khi dán văn bản"
 
@@ -2109,7 +2141,7 @@ msgstr "Học Bộ thẻ"
 msgid "Study Deck..."
 msgstr "Học Bộ thẻ..."
 
-#: ../qt/aqt/overview.py:132
+#: ../qt/aqt/overview.py:134
 msgid "Study Now"
 msgstr "Học Bây giờ"
 
@@ -2117,31 +2149,31 @@ msgstr "Học Bây giờ"
 msgid "Styling"
 msgstr "Làm kiểu"
 
-#: ../qt/aqt/editor.py:410
+#: ../qt/aqt/editor.py:414
 msgid "Subscript (Ctrl+Shift+=)"
 msgstr "Ký hiệu nhỏ bên dưới (Ctrl+Shift+=)"
 
-#: ../qt/aqt/editor.py:408
+#: ../qt/aqt/editor.py:412
 msgid "Superscript (Ctrl+=)"
 msgstr "Chữ nhỏ phía trên (Ctrl+=)"
 
-#: ../qt/aqt/browser.py:1452 ../qt/aqt/reviewer.py:646
+#: ../qt/aqt/browser.py:1477 ../qt/aqt/reviewer.py:656
 msgid "Suspend"
 msgstr "Hoãn"
 
-#: ../qt/aqt/forms/dconf.py:359
+#: ../qt/aqt/forms/dconf.py:367
 msgid "Suspend Card"
 msgstr "Hoãn Thẻ"
 
-#: ../qt/aqt/reviewer.py:613
+#: ../qt/aqt/reviewer.py:623
 msgid "Suspend Note"
 msgstr "Hoãn Ghi chú"
 
-#: ../qt/aqt/browser.py:679
+#: ../qt/aqt/browser.py:688
 msgid "Suspended"
 msgstr "Đã hoãn"
 
-#: ../qt/aqt/forms/preferences.py:248
+#: ../qt/aqt/forms/preferences.py:253
 msgid "Synchronize audio and images too"
 msgstr "Đồng bộ cả âm thanh và hình ảnh"
 
@@ -2183,11 +2215,11 @@ msgstr "Đang đồng bộ..."
 msgid "Tab"
 msgstr ""
 
-#: ../qt/aqt/forms/dconf.py:360
+#: ../qt/aqt/forms/dconf.py:368
 msgid "Tag Only"
 msgstr "Chỉ có Thẻ"
 
-#: ../qt/aqt/editor.py:658
+#: ../qt/aqt/editor.py:661
 msgid "Tags"
 msgstr "Nhãn"
 
@@ -2195,7 +2227,7 @@ msgstr "Nhãn"
 msgid "Target field:"
 msgstr "Trường đích:"
 
-#: ../qt/aqt/forms/dconf.py:330
+#: ../qt/aqt/forms/dconf.py:338
 msgid "TextLabel"
 msgstr ""
 
@@ -2219,7 +2251,7 @@ msgstr ""
 msgid "The default configuration can't be removed."
 msgstr "Không thể loại bỏ cấu hình mặc định."
 
-#: ../qt/aqt/deckbrowser.py:227
+#: ../qt/aqt/deckbrowser.py:230
 msgid "The default deck can't be deleted."
 msgstr "Không thể xóa bộ thẻ mặc định."
 
@@ -2230,6 +2262,11 @@ msgstr "Trường tin đầu tiên trống hoặc trùng."
 #: ../qt/aqt/importing.py:136
 msgid "The first field of the note type must be mapped."
 msgstr "Trường đầu tiên của kiểu ghi chú phải được ánh xạ."
+
+#: ../qt/aqt/reviewer.py:174
+msgid ""
+"The front of this card is empty. Please run Tools>Maintenance>Empty Cards."
+msgstr ""
 
 #: ../qt/aqt/about.py:34
 msgid ""
@@ -2245,11 +2282,11 @@ msgid ""
 msgstr ""
 "Phần nhập liệu bạn cung cấp sẽ tạo ra một câu hỏi trống trên mọi thẻ."
 
-#: ../qt/aqt/main.py:693
+#: ../qt/aqt/main.py:698
 msgid "The provided name was already in use."
 msgstr "Tên nhập vào đã được sử dụng"
 
-#: ../qt/aqt/main.py:788
+#: ../qt/aqt/main.py:793
 msgid ""
 "The requested change will require a full upload of the database when you "
 "next synchronize your collection. If you have reviews or other changes "
@@ -2275,7 +2312,7 @@ msgstr ""
 "<p>\n"
 "%s<br><br>"
 
-#: ../qt/aqt/main.py:178
+#: ../qt/aqt/main.py:180
 msgid "There must be at least one profile."
 msgstr ""
 
@@ -2291,15 +2328,15 @@ msgstr ""
 "Trình thuật sĩ này sẽ giúp bạn trong quá trình nâng cấp Anki 2.0.\n"
 "Để quá trình nâng cấp diễn ra suôn sẻ, xin vui lòng đọc kỹ những trang sau.\n"
 
-#: ../qt/aqt/browser.py:782
+#: ../qt/aqt/browser.py:791
 msgid "Time"
 msgstr "Thời gian"
 
-#: ../qt/aqt/forms/preferences.py:242
+#: ../qt/aqt/forms/preferences.py:247
 msgid "Timebox time limit"
 msgstr "Thời gian giới hạn ở Hộp thời gian"
 
-#: ../qt/aqt/overview.py:131
+#: ../qt/aqt/overview.py:133
 msgid "To Review"
 msgstr "Đến phần Ôn tập"
 
@@ -2323,33 +2360,33 @@ msgstr ""
 msgid "Treat input as regular expression"
 msgstr "Xử lý dữ liệu nhập có dạng biểu thức chính quy"
 
-#: ../qt/aqt/forms/dconf.py:334
+#: ../qt/aqt/forms/dconf.py:342
 msgid "Try not to show sibling notes next to each other"
 msgstr "Cố gắng không hiện thẻ thân thuộc liên tiếp"
 
-#: ../qt/aqt/browser.py:782
+#: ../qt/aqt/browser.py:791
 msgid "Type"
 msgstr "Loại"
 
-#: ../qt/aqt/reviewer.py:333
+#: ../qt/aqt/reviewer.py:342
 #, python-format
 msgid "Type answer: unknown field %s"
 msgstr "Loại trả lời: trường tin không biết %s"
 
-#: ../qt/aqt/editor.py:406
+#: ../qt/aqt/editor.py:410
 msgid "Underline text (Ctrl+U)"
 msgstr "Chữ gạch chân (Ctrl+U)"
 
-#: ../qt/aqt/main.py:612
+#: ../qt/aqt/main.py:617
 msgid "Undo"
 msgstr "Hoàn tác"
 
-#: ../qt/aqt/main.py:607
+#: ../qt/aqt/main.py:612
 #, python-format
 msgid "Undo %s"
 msgstr "Hoàn tác %s"
 
-#: ../qt/aqt/importing.py:282
+#: ../qt/aqt/importing.py:280
 msgid "Unknown file format."
 msgstr "Định dạng tập tin không xác định."
 
@@ -2382,24 +2419,24 @@ msgstr "Tải lên AnkiWeb"
 msgid "Uploading to AnkiWeb..."
 msgstr "Đang tải lên AnkiWeb..."
 
-#: ../qt/aqt/forms/preferences.py:238
+#: ../qt/aqt/forms/preferences.py:241
 msgid "Use the current deck as the default when adding notes"
 msgstr ""
 
-#: ../qt/aqt/main.py:823
+#: ../qt/aqt/main.py:828
 msgid "Used on cards but missing from media folder:"
 msgstr ""
 "Phương tiện được thẻ sử dụng nhưng không có trong thư mục phương tiện:"
 
-#: ../qt/aqt/profiles.py:227
+#: ../qt/aqt/profiles.py:228
 msgid "User 1"
 msgstr ""
 
-#: ../qt/aqt/forms/preferences.py:254
+#: ../qt/aqt/forms/preferences.py:259
 msgid "Username"
 msgstr "Tên người dùng"
 
-#: ../qt/aqt/editor.py:703
+#: ../qt/aqt/editor.py:706
 msgid "Using default deck instead of cram deck."
 msgstr ""
 
@@ -2408,7 +2445,7 @@ msgstr ""
 msgid "Version %s"
 msgstr "Phiên bản %s"
 
-#: ../qt/aqt/main.py:363
+#: ../qt/aqt/main.py:365
 msgid "Waiting for editing to finish."
 msgstr ""
 
@@ -2454,11 +2491,11 @@ msgstr ""
 "thiết đặt gì thêm, dữ liệu phương tiện sẽ được đồng bộ cùng với thẻ đến\n"
 "AnkiWeb."
 
-#: ../qt/aqt/browser.py:673
+#: ../qt/aqt/browser.py:682
 msgid "Whole Collection"
 msgstr "Cả Bộ sưu tập"
 
-#: ../qt/aqt/update.py:61
+#: ../qt/aqt/update.py:68
 msgid "Would you like to download it now?"
 msgstr "Bạn có muốn tải xuống ngay bây giờ không?"
 
@@ -2471,11 +2508,11 @@ msgstr ""
 "Viết bởi Damien Elmes, với sự tham gia đóng góp các bản vá, dịch thuật, chạy "
 "thử và thiết kế từ:<p>%(cont)s"
 
-#: ../qt/aqt/reviewer.py:671
+#: ../qt/aqt/reviewer.py:681
 msgid "You haven't recorded your voice yet."
 msgstr ""
 
-#: ../qt/aqt/browser.py:594
+#: ../qt/aqt/browser.py:603
 msgid "You must have at least one column."
 msgstr "Bạn phải có ít nhất một cột."
 
@@ -2497,7 +2534,7 @@ msgstr ""
 "\n"
 "Bạn muốn tải lên bộ thẻ ở đây, hay tải xuống bộ thẻ từ AnkiWeb?"
 
-#: ../qt/aqt/forms/preferences.py:260
+#: ../qt/aqt/forms/preferences.py:265
 msgid "backups"
 msgstr "sao lưu"
 
@@ -2505,8 +2542,8 @@ msgstr "sao lưu"
 msgid "collection"
 msgstr "bộ sưu tập"
 
-#: ../qt/aqt/forms/dconf.py:332 ../qt/aqt/forms/dconf.py:333
-#: ../qt/aqt/forms/dconf.py:343 ../qt/aqt/forms/dconf.py:358
+#: ../qt/aqt/forms/dconf.py:340 ../qt/aqt/forms/dconf.py:341
+#: ../qt/aqt/forms/dconf.py:351 ../qt/aqt/forms/dconf.py:366
 #: ../qt/aqt/forms/reschedule.py:80
 msgid "days"
 msgstr "ngày"
@@ -2519,36 +2556,36 @@ msgstr "bộ thẻ"
 msgid "deck life"
 msgstr "dòng đời bộ thẻ"
 
-#: ../qt/aqt/main.py:750
+#: ../qt/aqt/main.py:755
 msgid "early"
 msgstr "sớm"
 
-#: ../qt/aqt/forms/preferences.py:244
+#: ../qt/aqt/forms/preferences.py:249
 msgid "hours past midnight"
 msgstr "giờ qua nửa đêm"
 
-#: ../qt/aqt/forms/dconf.py:355
+#: ../qt/aqt/forms/dconf.py:363
 msgid "lapses"
 msgstr "cách quãng"
 
-#: ../qt/aqt/main.py:748
+#: ../qt/aqt/main.py:753
 msgid "late"
 msgstr "trễ"
 
-#: ../qt/aqt/importing.py:214
+#: ../qt/aqt/importing.py:212
 #, python-format
 msgid "mapped to <b>%s</b>"
 msgstr "ánh xạ với <b>%s</b>"
 
-#: ../qt/aqt/importing.py:212
+#: ../qt/aqt/importing.py:210
 msgid "mapped to <b>Tags</b>"
 msgstr "ánh xạ với <b>Nhãn</b>"
 
-#: ../qt/aqt/forms/preferences.py:241 ../qt/aqt/forms/preferences.py:243
+#: ../qt/aqt/forms/preferences.py:246 ../qt/aqt/forms/preferences.py:248
 msgid "mins"
 msgstr "phút"
 
-#: ../qt/aqt/forms/dconf.py:365
+#: ../qt/aqt/forms/dconf.py:373
 msgid "seconds"
 msgstr "giây"
 
