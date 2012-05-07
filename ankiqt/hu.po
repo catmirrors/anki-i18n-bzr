@@ -7,15 +7,15 @@ msgid ""
 msgstr ""
 "Project-Id-Version: anki\n"
 "Report-Msgid-Bugs-To: FULL NAME <EMAIL@ADDRESS>\n"
-"POT-Creation-Date: 2012-04-25 13:55+0900\n"
-"PO-Revision-Date: 2012-05-03 10:01+0000\n"
+"POT-Creation-Date: 2012-05-06 20:34+0900\n"
+"PO-Revision-Date: 2012-05-06 21:16+0000\n"
 "Last-Translator: Adam <adam.78@freemail.hu>\n"
 "Language-Team: Hungarian <hu@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Launchpad-Export-Date: 2012-05-04 04:50+0000\n"
+"X-Launchpad-Export-Date: 2012-05-07 04:41+0000\n"
 "X-Generator: Launchpad (build 15195)\n"
 
 #: ../qt/aqt/sound.py:18
@@ -27,18 +27,18 @@ msgstr "  Állj"
 msgid " (1 of %d)"
 msgstr " (%d közül 1)"
 
-#: ../qt/aqt/deckbrowser.py:236
+#: ../qt/aqt/deckbrowser.py:239
 #, python-format
 msgid " It has %d cards."
 msgstr " %d kártyát tartalmaz."
 
-#: ../qt/aqt/forms/dconf.py:341 ../qt/aqt/forms/dconf.py:345
-#: ../qt/aqt/forms/dconf.py:347 ../qt/aqt/forms/dconf.py:350
-#: ../qt/aqt/forms/dconf.py:362 ../qt/aqt/forms/dyndconf.py:93
+#: ../qt/aqt/forms/dconf.py:349 ../qt/aqt/forms/dconf.py:353
+#: ../qt/aqt/forms/dconf.py:355 ../qt/aqt/forms/dconf.py:358
+#: ../qt/aqt/forms/dconf.py:370 ../qt/aqt/forms/dyndconf.py:93
 msgid "%"
 msgstr "%"
 
-#: ../qt/aqt/browser.py:1133
+#: ../qt/aqt/browser.py:1142
 #, python-format
 msgid "%(a)d of %(b)d note updated"
 msgid_plural "%(a)d of %(b)d notes updated"
@@ -55,7 +55,7 @@ msgstr "%(a)d kB feltöltve, %(b)d kB letöltve"
 msgid "%(cards)d cards studied in %(mins)s minutes."
 msgstr "%(cards)d kártyát tanultál meg %(mins)s perc alatt"
 
-#: ../qt/aqt/main.py:873
+#: ../qt/aqt/main.py:878
 #, python-format
 msgid ""
 "%(cnt)d cards to delete:\n"
@@ -71,7 +71,7 @@ msgstr ""
 msgid "%(name)s [%(notes)d notes]"
 msgstr "%(name)s [%(notes)d jegyzet]"
 
-#: ../qt/aqt/main.py:881
+#: ../qt/aqt/main.py:886
 #, python-format
 msgid "%d cards deleted."
 msgstr "%d kártya törölve"
@@ -91,7 +91,7 @@ msgstr "Ezt a beállításcsoportot %d csomag használja."
 msgid "%d exported."
 msgstr "%d exportálva."
 
-#: ../qt/aqt/browser.py:474
+#: ../qt/aqt/browser.py:483
 #, python-format
 msgid "%d selected"
 msgid_plural "%d selected"
@@ -154,7 +154,7 @@ msgstr "&Útmutató..."
 msgid "&Help"
 msgstr "&Súgó"
 
-#: ../qt/aqt/forms/importing.py:97
+#: ../qt/aqt/forms/importing.py:98
 msgid "&Import"
 msgstr "&Importálás"
 
@@ -210,11 +210,20 @@ msgstr "&Visszavonás"
 msgid "&Unused Media..."
 msgstr "&Nem használt média..."
 
+#: ../qt/aqt/browser.py:259
+msgid "(cram)"
+msgstr "(magolás)"
+
 #: ../qt/aqt/browser.py:227 ../qt/aqt/browser.py:231
 msgid "(new)"
 msgstr "(új)"
 
-#: ../qt/aqt/browser.py:265
+#: ../qt/aqt/deckconf.py:155
+#, python-format
+msgid "(parent limit: %d)"
+msgstr ""
+
+#: ../qt/aqt/browser.py:267
 msgid "(susp.)"
 msgstr "(felfügg.)"
 
@@ -230,7 +239,7 @@ msgstr "(itt jelenik meg a begépelt szövegek összevetése)"
 msgid "/"
 msgstr "/"
 
-#: ../qt/aqt/browser.py:805
+#: ../qt/aqt/browser.py:814
 msgid "0d"
 msgstr "0 n"
 
@@ -246,7 +255,7 @@ msgstr "1 év"
 msgid "<!--about diag--> and"
 msgstr "és"
 
-#: ../qt/aqt/forms/preferences.py:261
+#: ../qt/aqt/forms/preferences.py:266
 msgid "<a href=\"backups\">Open backup folder</a>"
 msgstr "<a href=\"backups\">Biztonsági mappa megnyitása</a>"
 
@@ -255,11 +264,11 @@ msgstr "<a href=\"backups\">Biztonsági mappa megnyitása</a>"
 msgid "<a href='%s'>Visit website</a>"
 msgstr "<a href='%s'>Honlap megtekintése</a>"
 
-#: ../qt/aqt/browser.py:786
+#: ../qt/aqt/browser.py:795
 msgid "<b>%Y-%m-%d</b> @ %H:%M"
 msgstr "<b>%Y. %m. %d.</b> @ %H.%M"
 
-#: ../qt/aqt/forms/preferences.py:258
+#: ../qt/aqt/forms/preferences.py:263
 msgid ""
 "<b>Backups</b><br>Anki will create a backup of your collection each time it "
 "is closed or synchronized."
@@ -295,7 +304,7 @@ msgstr "<b>Csak a megadott csomagban</b>:"
 msgid "<b>Line Size</b>:"
 msgstr "<b>Sorméret</b>:"
 
-#: ../qt/aqt/forms/preferences.py:251
+#: ../qt/aqt/forms/preferences.py:256
 msgid ""
 "<b>Proxy</b><br>If your system needs a proxy to access the internet, enter "
 "your details below. Leave \"Host\" blank to disable proxy support."
@@ -307,7 +316,7 @@ msgstr ""
 msgid "<b>Replace With</b>:"
 msgstr "<b>Csere erre</b>:"
 
-#: ../qt/aqt/forms/preferences.py:247
+#: ../qt/aqt/forms/preferences.py:252
 msgid "<b>Synchronisation</b>"
 msgstr "<b>Szinkronizálás</b>"
 
@@ -331,16 +340,16 @@ msgstr ""
 "Kérlek, <a href=\"%s\">regisztrálj</a> magadnak egyet, majd add meg az "
 "adatait."
 
-#: ../qt/aqt/update.py:56
+#: ../qt/aqt/update.py:63
 #, python-format
 msgid "<h1>Anki Updated</h1>Anki %s has been released.<br><br>"
 msgstr "<h1>Frissült az Anki</h1>Megjelent az Anki %s verziója.<br><br>"
 
-#: ../qt/aqt/importing.py:216
+#: ../qt/aqt/importing.py:214
 msgid "<ignored>"
 msgstr "<figyelmen kívül hagyva>"
 
-#: ../qt/aqt/browser.py:447
+#: ../qt/aqt/browser.py:456
 msgid "<type here to search; hit enter to show current deck>"
 msgstr ""
 "<ide írd, amit keresel; az aktuális csomag megnyitásához nyomj Entert>"
@@ -353,7 +362,7 @@ msgstr ""
 "Hálás köszönet mindenkinek a tanácsokért, a hibajelentésekért és az "
 "adományokért!"
 
-#: ../qt/aqt/main.py:145
+#: ../qt/aqt/main.py:147
 #, python-format
 msgid "A profile name cannot contain these characters: %s"
 msgstr "Az alábbi karakterek profilnévben nem szerepelhetnek: %s"
@@ -362,10 +371,10 @@ msgstr "Az alábbi karakterek profilnévben nem szerepelhetnek: %s"
 msgid "About Anki"
 msgstr "Az Anki névjegye"
 
-#: ../qt/aqt/addcards.py:25 ../qt/aqt/addcards.py:55 ../qt/aqt/browser.py:1449
+#: ../qt/aqt/addcards.py:25 ../qt/aqt/addcards.py:55 ../qt/aqt/browser.py:1474
 #: ../qt/aqt/deckconf.py:69 ../qt/aqt/models.py:33 ../qt/aqt/toolbar.py:40
 #: ../qt/aqt/forms/addcards.py:63 ../qt/aqt/forms/fields.py:103
-#: ../qt/aqt/forms/profiles.py:77
+#: ../qt/aqt/forms/profiles.py:80
 msgid "Add"
 msgstr "Bővítés"
 
@@ -373,7 +382,7 @@ msgstr "Bővítés"
 msgid "Add (shortcut: ctrl+enter)"
 msgstr "Hozzáadás (gyorsbillentyű: Ctrl+Enter)"
 
-#: ../qt/aqt/editor.py:808
+#: ../qt/aqt/editor.py:815
 msgid "Add Media"
 msgstr "Média hozzáadása"
 
@@ -381,7 +390,7 @@ msgstr "Média hozzáadása"
 msgid "Add Note Type"
 msgstr "Jegyzettípus hozzáadása"
 
-#: ../qt/aqt/browser.py:934 ../qt/aqt/browser.py:1454
+#: ../qt/aqt/browser.py:943 ../qt/aqt/browser.py:1479
 msgid "Add Tags"
 msgstr "Címke hozzáadása"
 
@@ -398,7 +407,7 @@ msgstr "Hozzáadás: %s"
 msgid "Added"
 msgstr "Hozzáadva"
 
-#: ../qt/aqt/reviewer.py:560
+#: ../qt/aqt/reviewer.py:570
 msgid "Again"
 msgstr "Újra"
 
@@ -406,28 +415,28 @@ msgstr "Újra"
 msgid "All Decks"
 msgstr "Minden csomag"
 
-#: ../qt/aqt/browser.py:1103
+#: ../qt/aqt/browser.py:1112
 msgid "All Fields"
 msgstr "Minden mező"
 
-#: ../qt/aqt/main.py:183
+#: ../qt/aqt/main.py:185
 msgid ""
 "All cards, notes, and media for this profile will be deleted. Are you sure?"
 msgstr ""
 "Az ehhez a profilhoz tartozó összes kártya, jegyzet és média törlődni fog. "
 "Valóban ezt akarod?"
 
-#: ../qt/aqt/editor.py:912
+#: ../qt/aqt/editor.py:919
 #, python-format
 msgid "An error occured while opening %s"
 msgstr "Hiba történt %s megnyitása közben"
 
-#: ../qt/aqt/errors.py:62
+#: ../qt/aqt/errors.py:64
 msgid "An error occurred in an add-on. Please contact the add-on author.<br>"
 msgstr ""
 "Hiba történt egy kiegészítőben. Kérlek, értesítsd a kiegészítő szerzőjét.<br>"
 
-#: ../qt/aqt/errors.py:55
+#: ../qt/aqt/errors.py:57
 msgid ""
 "An error occurred. It may have been caused by a harmless bug, <br>\n"
 "or your deck may have a problem.\n"
@@ -476,7 +485,7 @@ msgstr ""
 "Az Anki egy barátságos, intelligens, időzítésen alapuló oktatóprogram. Nyílt "
 "forráskódú és ingyenes."
 
-#: ../qt/aqt/profiles.py:106
+#: ../qt/aqt/profiles.py:107
 msgid ""
 "Anki is already running. Please close the existing copy or restart your "
 "computer."
@@ -515,11 +524,11 @@ msgid "AnkiWeb is too busy at the moment. Please try again in a few minutes."
 msgstr ""
 "Az AnkiWeb jelenleg elfoglalt. Kérlek, próbálkozz újra néhány perc múlva."
 
-#: ../qt/aqt/browser.py:408
+#: ../qt/aqt/browser.py:417
 msgid "Answer"
 msgstr "Válasz"
 
-#: ../qt/aqt/browser.py:1406
+#: ../qt/aqt/browser.py:1431
 msgid ""
 "Any cards mapped to nothing will be deleted. If a note has no remaining "
 "cards, it will be lost. Are you sure you want to continue?"
@@ -528,16 +537,16 @@ msgstr ""
 "jegyzethez nem tartozik több kártya, akkor törlődik. Biztos, hogy ezt "
 "szeretnéd?"
 
-#: ../qt/aqt/deckbrowser.py:240
+#: ../qt/aqt/deckbrowser.py:243
 #, python-format
 msgid "Are you sure you wish to delete %s?"
 msgstr "Valóban törölni akarod ezt: %s ?"
 
-#: ../qt/aqt/forms/dconf.py:348
+#: ../qt/aqt/forms/dconf.py:356
 msgid "Assumed forgetting index"
 msgstr "Feltételezett felejtési arány"
 
-#: ../qt/aqt/deckconf.py:215 ../qt/aqt/dyndeckconf.py:98
+#: ../qt/aqt/deckconf.py:231 ../qt/aqt/dyndeckconf.py:98
 msgid "At least one step is required."
 msgstr "Legalább egy lépés szükséges"
 
@@ -545,11 +554,11 @@ msgstr "Legalább egy lépés szükséges"
 msgid "At least one template is required."
 msgstr "Legalább egy sablonra szükség van."
 
-#: ../qt/aqt/editor.py:427
+#: ../qt/aqt/editor.py:431
 msgid "Attach pictures/audio/video (F3)"
 msgstr "Kép/hang/videó csatolása (F3)"
 
-#: ../qt/aqt/forms/importing.py:93
+#: ../qt/aqt/forms/importing.py:94
 msgid "Auto-detect file format"
 msgstr "Formátum automatikus felismerése"
 
@@ -558,11 +567,11 @@ msgstr "Formátum automatikus felismerése"
 msgid "Auto-detected &delimiter: %s"
 msgstr "Automatikusan felismert &határolójel: %s"
 
-#: ../qt/aqt/forms/dconf.py:367
+#: ../qt/aqt/forms/dconf.py:375
 msgid "Automatically play audio"
 msgstr "Hang automatikus lejátszása"
 
-#: ../qt/aqt/forms/preferences.py:249
+#: ../qt/aqt/forms/preferences.py:254
 msgid "Automatically sync on profile open/close"
 msgstr "Automatikus szinkronizálás a profil megnyitásakor és bezárásakor"
 
@@ -574,15 +583,15 @@ msgstr "Hátlapkép"
 msgid "Back Template"
 msgstr "Hátlapsablon"
 
-#: ../qt/aqt/forms/preferences.py:264
+#: ../qt/aqt/forms/preferences.py:269
 msgid "Backups"
 msgstr "Biztonsági mentések"
 
-#: ../qt/aqt/forms/preferences.py:246
+#: ../qt/aqt/forms/preferences.py:251
 msgid "Basic"
 msgstr "Alap"
 
-#: ../qt/aqt/editor.py:401
+#: ../qt/aqt/editor.py:405
 msgid "Bold text (Ctrl+B)"
 msgstr "Félkövér (Ctrl+B)"
 
@@ -598,7 +607,7 @@ msgstr "Böngészés és telepítés..."
 msgid "Browser"
 msgstr "Böngészõ"
 
-#: ../qt/aqt/browser.py:470
+#: ../qt/aqt/browser.py:479
 #, python-format
 msgid "Browser (%(cur)d card shown; %(sel)s)"
 msgid_plural "Browser (%(cur)d cards shown; %(sel)s)"
@@ -617,11 +626,11 @@ msgstr "Böngészőbeállítások..."
 msgid "Build"
 msgstr "Összeállítás"
 
-#: ../qt/aqt/reviewer.py:659
+#: ../qt/aqt/reviewer.py:669
 msgid "Bury"
 msgstr "Félretevés"
 
-#: ../qt/aqt/reviewer.py:612
+#: ../qt/aqt/reviewer.py:622
 msgid "Bury Note"
 msgstr "Jegyzet félretevése"
 
@@ -639,7 +648,7 @@ msgstr ""
 msgid "Cancel"
 msgstr "Mégsem"
 
-#: ../qt/aqt/browser.py:409
+#: ../qt/aqt/browser.py:418
 msgid "Card"
 msgstr "Kártya"
 
@@ -652,7 +661,7 @@ msgstr "%d. kártya"
 msgid "Card List"
 msgstr "Kártyalista"
 
-#: ../qt/aqt/reviewer.py:615
+#: ../qt/aqt/reviewer.py:625
 msgid "Card Options"
 msgstr "Kártyabeállítások"
 
@@ -669,7 +678,7 @@ msgstr "Kártyatípusok ehhez: %s"
 msgid "Card limit:"
 msgstr "Kártyák maximális száma:"
 
-#: ../qt/aqt/reviewer.py:600
+#: ../qt/aqt/reviewer.py:610
 msgid "Card was a leech."
 msgstr "Ezt a kártyát mumusként tároltam el."
 
@@ -677,28 +686,28 @@ msgstr "Ezt a kártyát mumusként tároltam el."
 msgid "Cards"
 msgstr "Kártyák"
 
-#: ../qt/aqt/browser.py:905
+#: ../qt/aqt/browser.py:914
 msgid "Cards can't be manually moved into a cram deck."
 msgstr "A kártyákat nem lehet kézzel a magolásra szánt csomagba tenni."
 
-#: ../qt/aqt/editor.py:398
+#: ../qt/aqt/editor.py:402
 msgid "Cards..."
 msgstr "Kártyák..."
 
-#: ../qt/aqt/importing.py:218
+#: ../qt/aqt/importing.py:216
 msgid "Change"
 msgstr "Módosítás"
 
-#: ../qt/aqt/browser.py:1329
+#: ../qt/aqt/browser.py:1354
 #, python-format
 msgid "Change %s to:"
 msgstr "%s módosítása erre:"
 
-#: ../qt/aqt/browser.py:1453
+#: ../qt/aqt/browser.py:1478
 msgid "Change Deck"
 msgstr "Áthelyezés másik csomagba"
 
-#: ../qt/aqt/browser.py:1412 ../qt/aqt/forms/changemodel.py:112
+#: ../qt/aqt/browser.py:1437 ../qt/aqt/forms/changemodel.py:112
 msgid "Change Note Type"
 msgstr "Másik jegyzettípus"
 
@@ -706,11 +715,11 @@ msgstr "Másik jegyzettípus"
 msgid "Change Note Type..."
 msgstr "Másik jegyzettípus..."
 
-#: ../qt/aqt/editor.py:417
+#: ../qt/aqt/editor.py:421
 msgid "Change colour (F8)"
 msgstr "Szín módosítása (F8)"
 
-#: ../qt/aqt/browser.py:414
+#: ../qt/aqt/browser.py:423
 msgid "Changed"
 msgstr "Módosítva"
 
@@ -739,7 +748,7 @@ msgstr "Bezárás"
 msgid "Close and lose current input?"
 msgstr "Bezárod az ablakot és veszni hagyod a beírt adatokat?"
 
-#: ../qt/aqt/editor.py:420
+#: ../qt/aqt/editor.py:424
 msgid "Cloze deletion (Ctrl+Shift+C)"
 msgstr "Lyukas szöveg (Ctrl+Shift+C)"
 
@@ -759,13 +768,17 @@ msgstr "Vessző"
 msgid "Configure interface language and options"
 msgstr "Felület nyelvének és beállításainak módosítása"
 
-#: ../qt/aqt/preferences.py:146
+#: ../qt/aqt/preferences.py:148
 msgid "Confirm password:"
 msgstr "Jelszó megerősítése:"
 
 #: ../qt/aqt/sync.py:41
 msgid "Connecting..."
 msgstr "Kapcsolódás..."
+
+#: ../qt/aqt/webview.py:78
+msgid "Copy"
+msgstr "Másolás"
 
 #: ../qt/aqt/sync.py:106
 msgid ""
@@ -775,7 +788,7 @@ msgstr ""
 "Nem sikerült csatlakozni az AnkiWebhez. Kérlek, ellenőrizd az internetes "
 "kapcsolatodat, és próbálkozz újra."
 
-#: ../qt/aqt/editor.py:838
+#: ../qt/aqt/editor.py:845
 msgid "Couldn't record audio. Have you installed lame and sox?"
 msgstr "Nem sikerült a hangfelvétel. Van már telepítve Lame és Sox?"
 
@@ -784,25 +797,25 @@ msgstr "Nem sikerült a hangfelvétel. Van már telepítve Lame és Sox?"
 msgid "Couldn't save file: %s"
 msgstr "A fájl mentése sikertelen: %s"
 
-#: ../qt/aqt/browser.py:788 ../qt/aqt/deckbrowser.py:255
-#: ../qt/aqt/overview.py:180
+#: ../qt/aqt/browser.py:797 ../qt/aqt/deckbrowser.py:258
+#: ../qt/aqt/overview.py:182
 msgid "Cram"
 msgstr "Magolás"
 
-#: ../qt/aqt/main.py:686 ../qt/aqt/main.py:688
+#: ../qt/aqt/main.py:691 ../qt/aqt/main.py:693
 #, python-format
 msgid "Cram %d"
 msgstr "%d. magolás"
 
-#: ../qt/aqt/deckbrowser.py:253
+#: ../qt/aqt/deckbrowser.py:256
 msgid "Create"
 msgstr "Létrehozás"
 
-#: ../qt/aqt/browser.py:412
+#: ../qt/aqt/browser.py:421
 msgid "Created"
 msgstr "Létrehozva"
 
-#: ../qt/aqt/editor.py:407
+#: ../qt/aqt/editor.py:411
 msgid "Ctrl+="
 msgstr "Ctrl+ó"
 
@@ -814,11 +827,11 @@ msgstr "Ctrl+A"
 msgid "Ctrl+Alt+F"
 msgstr "Ctrl+Alt+F"
 
-#: ../qt/aqt/editor.py:423
+#: ../qt/aqt/editor.py:427
 msgid "Ctrl+Alt+Shift+C"
 msgstr "Ctrl+Alt+Shift+C"
 
-#: ../qt/aqt/editor.py:401
+#: ../qt/aqt/editor.py:405
 msgid "Ctrl+B"
 msgstr "Ctrl+B"
 
@@ -830,11 +843,11 @@ msgstr "Ctrl+E"
 msgid "Ctrl+F"
 msgstr "Ctrl+F"
 
-#: ../qt/aqt/editor.py:403 ../qt/aqt/forms/main.py:165
+#: ../qt/aqt/editor.py:407 ../qt/aqt/forms/main.py:165
 msgid "Ctrl+I"
 msgstr "Ctrl+I"
 
-#: ../qt/aqt/editor.py:396
+#: ../qt/aqt/editor.py:400
 msgid "Ctrl+L"
 msgstr "Ctrl+L"
 
@@ -850,11 +863,11 @@ msgstr "Ctrl+P"
 msgid "Ctrl+Q"
 msgstr "Ctrl+Q"
 
-#: ../qt/aqt/editor.py:411
+#: ../qt/aqt/editor.py:415
 msgid "Ctrl+R"
 msgstr "Ctrl+R"
 
-#: ../qt/aqt/editor.py:409
+#: ../qt/aqt/editor.py:413
 msgid "Ctrl+Shift+="
 msgstr "Ctrl+ü"
 
@@ -862,7 +875,7 @@ msgstr "Ctrl+ü"
 msgid "Ctrl+Shift+A"
 msgstr "Ctrl+Shift+A"
 
-#: ../qt/aqt/editor.py:419
+#: ../qt/aqt/editor.py:423
 msgid "Ctrl+Shift+C"
 msgstr "Ctrl+Shift+C"
 
@@ -886,7 +899,7 @@ msgstr "Ctrl+Shift+P"
 msgid "Ctrl+Shift+T"
 msgstr "Ctrl+Shift+T"
 
-#: ../qt/aqt/editor.py:405
+#: ../qt/aqt/editor.py:409
 msgid "Ctrl+U"
 msgstr "Ctrl+U"
 
@@ -894,7 +907,7 @@ msgstr "Ctrl+U"
 msgid "Ctrl+Z"
 msgstr "Ctrl+Z"
 
-#: ../qt/aqt/browser.py:674
+#: ../qt/aqt/browser.py:683
 msgid "Current Deck"
 msgstr "Aktuális csomag"
 
@@ -902,11 +915,11 @@ msgstr "Aktuális csomag"
 msgid "Current note type:"
 msgstr "Aktuális jegyzettípus:"
 
-#: ../qt/aqt/editor.py:397
+#: ../qt/aqt/editor.py:401
 msgid "Customize Cards (Ctrl+L)"
 msgstr "Kártyák testreszabása (Ctrl+L)"
 
-#: ../qt/aqt/editor.py:394
+#: ../qt/aqt/editor.py:398
 msgid "Customize Fields"
 msgstr "Mezőnevek testreszabása"
 
@@ -914,24 +927,28 @@ msgstr "Mezőnevek testreszabása"
 msgid "Customize Note Types"
 msgstr "Jegyzettípusok testreszabása"
 
-#: ../qt/aqt/browser.py:780
+#: ../qt/aqt/webview.py:76
+msgid "Cut"
+msgstr "Kivágás"
+
+#: ../qt/aqt/browser.py:789
 msgid "Date"
 msgstr "Dátum"
 
-#: ../qt/aqt/forms/preferences.py:250
+#: ../qt/aqt/forms/preferences.py:255
 msgid "Deauthorize"
 msgstr "Letiltás"
 
-#: ../qt/aqt/forms/debug.py:51
+#: ../qt/aqt/forms/debug.py:52
 msgid "Debug Console"
 msgstr "Hibakereső konzol"
 
-#: ../qt/aqt/browser.py:410 ../qt/aqt/deckbrowser.py:140
-#: ../qt/aqt/editor.py:649
+#: ../qt/aqt/browser.py:419 ../qt/aqt/deckbrowser.py:140
+#: ../qt/aqt/editor.py:652
 msgid "Deck"
 msgstr "Kártyacsomag"
 
-#: ../qt/aqt/main.py:483
+#: ../qt/aqt/main.py:485
 msgid "Deck is already open."
 msgstr "A csomag már meg van nyitva."
 
@@ -939,7 +956,7 @@ msgstr "A csomag már meg van nyitva."
 msgid "Deck..."
 msgstr "Kártyacsomag..."
 
-#: ../qt/aqt/forms/importing.py:95
+#: ../qt/aqt/forms/importing.py:96
 msgid "Deck:"
 msgstr "Kártyacsomag:"
 
@@ -947,13 +964,13 @@ msgstr "Kártyacsomag:"
 msgid "Decks"
 msgstr "Kártyacsomagok"
 
-#: ../qt/aqt/editor.py:681 ../qt/aqt/importing.py:140
+#: ../qt/aqt/editor.py:684 ../qt/aqt/importing.py:140
 msgid "Default"
 msgstr "Alapértelmezés"
 
-#: ../qt/aqt/browser.py:1456 ../qt/aqt/deckbrowser.py:197
-#: ../qt/aqt/deckconf.py:71 ../qt/aqt/models.py:37 ../qt/aqt/reviewer.py:653
-#: ../qt/aqt/forms/fields.py:104 ../qt/aqt/forms/profiles.py:79
+#: ../qt/aqt/browser.py:1481 ../qt/aqt/deckbrowser.py:200
+#: ../qt/aqt/deckconf.py:71 ../qt/aqt/models.py:37 ../qt/aqt/reviewer.py:663
+#: ../qt/aqt/forms/fields.py:104 ../qt/aqt/forms/profiles.py:82
 msgid "Delete"
 msgstr "Törlés"
 
@@ -962,31 +979,31 @@ msgstr "Törlés"
 msgid "Delete %s?"
 msgstr "Törlöd ezt: %s ?"
 
-#: ../qt/aqt/main.py:875
+#: ../qt/aqt/main.py:880
 msgid "Delete Cards"
 msgstr "Kártyák törlése"
 
-#: ../qt/aqt/deckbrowser.py:228
+#: ../qt/aqt/deckbrowser.py:231
 msgid "Delete Deck"
 msgstr "Kártyacsomag törlése"
 
-#: ../qt/aqt/main.py:879
+#: ../qt/aqt/main.py:884
 msgid "Delete Empty"
 msgstr "Üresek törlése"
 
-#: ../qt/aqt/reviewer.py:614
+#: ../qt/aqt/reviewer.py:624
 msgid "Delete Note"
 msgstr "Jegyzet törlése"
 
-#: ../qt/aqt/browser.py:873
+#: ../qt/aqt/browser.py:882
 msgid "Delete Notes"
 msgstr "Jegyzetek törlése"
 
-#: ../qt/aqt/browser.py:944
+#: ../qt/aqt/browser.py:953
 msgid "Delete Tags"
 msgstr "Címke törlése"
 
-#: ../qt/aqt/main.py:838
+#: ../qt/aqt/main.py:843
 msgid "Delete Unused"
 msgstr "Nem használtak törlése"
 
@@ -998,7 +1015,7 @@ msgstr "Törlöd ezt a mezőt?"
 msgid "Delete this note type and all its cards?"
 msgstr "Törlöd ezt a jegyzettípust és az összes hozzá tartozó kártyát?"
 
-#: ../qt/aqt/main.py:850
+#: ../qt/aqt/main.py:855
 msgid "Delete unused media? This operation can not be undone."
 msgstr "Törlöd a nem használt médiát? Ezt a műveletet nem lehet visszavonni."
 
@@ -1006,19 +1023,23 @@ msgstr "Törlöd a nem használt médiát? Ezt a műveletet nem lehet visszavonn
 msgid "Delete..."
 msgstr "Törlés..."
 
+#: ../qt/aqt/main.py:861
+msgid "Deleted."
+msgstr "Törölve."
+
 #: ../qt/aqt/addons.py:90
 msgid "Deleted. Please restart Anki."
 msgstr "Törölve. Kérlek, indítsd újra az Ankit."
 
-#: ../qt/aqt/forms/dconf.py:370
+#: ../qt/aqt/forms/dconf.py:378
 msgid "Description"
 msgstr "Leírás"
 
-#: ../qt/aqt/forms/dconf.py:369
+#: ../qt/aqt/forms/dconf.py:377
 msgid "Description to show on study screen:"
 msgstr "A tanulási képernyőn megjelenő leírás:"
 
-#: ../qt/aqt/forms/dconf.py:346
+#: ../qt/aqt/forms/dconf.py:354
 msgid "Desired forgetting index"
 msgstr "Kívánt felejtési arány"
 
@@ -1052,11 +1073,11 @@ msgstr "A letöltés sikeres volt. Kérlek, indítsd újra az Ankit."
 msgid "Downloading from AnkiWeb..."
 msgstr "Letöltés az AnkiWebről..."
 
-#: ../qt/aqt/browser.py:415 ../qt/aqt/deckbrowser.py:140
+#: ../qt/aqt/browser.py:424 ../qt/aqt/deckbrowser.py:140
 msgid "Due"
 msgstr "Esedékes"
 
-#: ../qt/aqt/browser.py:1201
+#: ../qt/aqt/browser.py:1210
 #, python-format
 msgid "Duplicate Groups: %d"
 msgstr "Megegyező csoportok: %d"
@@ -1065,20 +1086,20 @@ msgstr "Megegyező csoportok: %d"
 msgid "E&xit"
 msgstr "&Kilépés"
 
-#: ../qt/aqt/browser.py:417 ../qt/aqt/browser.py:782
+#: ../qt/aqt/browser.py:426 ../qt/aqt/browser.py:791
 msgid "Ease"
 msgstr "Könnyűség"
 
-#: ../qt/aqt/reviewer.py:565 ../qt/aqt/reviewer.py:567
-#: ../qt/aqt/forms/dconf.py:338
+#: ../qt/aqt/reviewer.py:575 ../qt/aqt/reviewer.py:577
+#: ../qt/aqt/forms/dconf.py:346
 msgid "Easy"
 msgstr "Könnyű"
 
-#: ../qt/aqt/forms/dconf.py:344
+#: ../qt/aqt/forms/dconf.py:352
 msgid "Easy bonus"
 msgstr "Könnyű válasznál adott bónusz"
 
-#: ../qt/aqt/reviewer.py:511
+#: ../qt/aqt/reviewer.py:521
 msgid "Edit"
 msgstr "Szerkesztés"
 
@@ -1091,7 +1112,7 @@ msgstr "%s szerkesztése"
 msgid "Edit Current"
 msgstr "Aktuális jegyzet szerkesztése"
 
-#: ../qt/aqt/editor.py:857
+#: ../qt/aqt/editor.py:864
 msgid "Edit HTML"
 msgstr "HTML szerkesztése"
 
@@ -1103,7 +1124,7 @@ msgstr "Szerkesztéssel testreszabható"
 msgid "Edit..."
 msgstr "Szerkesztés…"
 
-#: ../qt/aqt/browser.py:413
+#: ../qt/aqt/browser.py:422
 msgid "Edited"
 msgstr "Szerkesztve"
 
@@ -1134,11 +1155,11 @@ msgstr ""
 msgid "Enter new card position (1...%s):"
 msgstr "Add meg az új kártya helyét a sorban (1–%s):"
 
-#: ../qt/aqt/browser.py:924
+#: ../qt/aqt/browser.py:933
 msgid "Enter tags to add:"
 msgstr "Hozzáadandó címkék:"
 
-#: ../qt/aqt/browser.py:945
+#: ../qt/aqt/browser.py:954
 msgid "Enter tags to delete:"
 msgstr "Törlendő címkék:"
 
@@ -1172,32 +1193,32 @@ msgstr "Exportálás…"
 msgid "F1"
 msgstr "F1"
 
-#: ../qt/aqt/editor.py:426
+#: ../qt/aqt/editor.py:430
 msgid "F3"
 msgstr "F3"
 
-#: ../qt/aqt/editor.py:428
+#: ../qt/aqt/editor.py:432
 msgid "F5"
 msgstr "F5"
 
-#: ../qt/aqt/editor.py:413
+#: ../qt/aqt/editor.py:417
 msgid "F7"
 msgstr "F7"
 
-#: ../qt/aqt/editor.py:416
+#: ../qt/aqt/editor.py:420
 msgid "F8"
 msgstr "F8"
 
-#: ../qt/aqt/browser.py:782
+#: ../qt/aqt/browser.py:791
 msgid "Factor"
 msgstr "Faktor"
 
-#: ../qt/aqt/importing.py:209
+#: ../qt/aqt/importing.py:207
 #, python-format
 msgid "Field <b>%d</b> of file is:"
 msgstr "A fájl <b>%d</b>. mezője:"
 
-#: ../qt/aqt/forms/importing.py:96
+#: ../qt/aqt/forms/importing.py:97
 msgid "Field mapping"
 msgstr "Mezőleképezés"
 
@@ -1215,7 +1236,7 @@ msgstr "Mezők"
 msgid "Fields for %s"
 msgstr "Mezők ehhez: %s"
 
-#: ../qt/aqt/editor.py:394
+#: ../qt/aqt/editor.py:398
 msgid "Fields..."
 msgstr "Mezők..."
 
@@ -1223,7 +1244,7 @@ msgstr "Mezők..."
 msgid "Fil&ters"
 msgstr "Szű&rők"
 
-#: ../qt/aqt/main.py:485
+#: ../qt/aqt/main.py:487
 #, python-format
 msgid ""
 "File is corrupt or not an Anki database. Click help for more info.\n"
@@ -1261,11 +1282,11 @@ msgstr "Azonosak keresése ebben:"
 msgid "Find and Re&place..."
 msgstr "&Keresés és csere..."
 
-#: ../qt/aqt/browser.py:1112 ../qt/aqt/forms/findreplace.py:70
+#: ../qt/aqt/browser.py:1121 ../qt/aqt/forms/findreplace.py:70
 msgid "Find and Replace"
 msgstr "Keresés és csere"
 
-#: ../qt/aqt/browser.py:1198
+#: ../qt/aqt/browser.py:1207
 msgid "Finding..."
 msgstr "Keresés..."
 
@@ -1297,20 +1318,20 @@ msgstr "Előlapsablon"
 msgid "Full Sync..."
 msgstr "Teljes szinkronizálás..."
 
-#: ../qt/aqt/forms/dconf.py:368
+#: ../qt/aqt/forms/dconf.py:376
 msgid "General"
 msgstr "Általános"
 
-#: ../qt/aqt/deckbrowser.py:252
+#: ../qt/aqt/deckbrowser.py:255
 msgid "Get Shared"
 msgstr "Megosztott tartalmak"
 
-#: ../qt/aqt/reviewer.py:563 ../qt/aqt/reviewer.py:565
-#: ../qt/aqt/reviewer.py:567
+#: ../qt/aqt/reviewer.py:573 ../qt/aqt/reviewer.py:575
+#: ../qt/aqt/reviewer.py:577
 msgid "Good"
 msgstr "Jó"
 
-#: ../qt/aqt/forms/dconf.py:337
+#: ../qt/aqt/forms/dconf.py:345
 msgid "Graduating interval"
 msgstr "Előrelépési időköz"
 
@@ -1318,7 +1339,7 @@ msgstr "Előrelépési időköz"
 msgid "HTML Editor"
 msgstr "HTML-szerkesztő"
 
-#: ../qt/aqt/reviewer.py:567
+#: ../qt/aqt/reviewer.py:577
 msgid "Hard"
 msgstr "Nehéz"
 
@@ -1339,7 +1360,7 @@ msgstr "Előzmény"
 msgid "Home"
 msgstr "Home"
 
-#: ../qt/aqt/forms/preferences.py:252
+#: ../qt/aqt/forms/preferences.py:257
 msgid "Host"
 msgstr "Kiszolgáló"
 
@@ -1350,7 +1371,7 @@ msgstr ""
 "Ha te is közreműködtél, és mégsem vagy rajta ezen a listán, kérlek, írj "
 "nekem."
 
-#: ../qt/aqt/main.py:515
+#: ../qt/aqt/main.py:520
 msgid ""
 "If you proceed, you will need to choose between a full download or full "
 "upload, overwriting any changes either here or on AnkiWeb. Proceed?"
@@ -1360,7 +1381,7 @@ msgstr ""
 "Ezzel vagy a gépeden, vagy az AnkiWeben minden egyebet felülírsz. Valóban "
 "ezt szeretnéd?"
 
-#: ../qt/aqt/forms/dconf.py:364
+#: ../qt/aqt/forms/dconf.py:372
 msgid "Ignore answer times longer than"
 msgstr "Ennél hosszabb válaszidő figyelmen kívül hagyása:"
 
@@ -1368,39 +1389,36 @@ msgstr "Ennél hosszabb válaszidő figyelmen kívül hagyása:"
 msgid "Ignore case"
 msgstr "Kis- vagy nagybetű nem számít"
 
-#: ../qt/aqt/update.py:62
+#: ../qt/aqt/update.py:69
 msgid "Ignore this update"
 msgstr "Frissítés kihagyása"
 
-#: ../qt/aqt/importing.py:146 ../qt/aqt/importing.py:250
-#: ../qt/aqt/forms/changemap.py:42 ../qt/aqt/forms/importing.py:91
+#: ../qt/aqt/importing.py:146 ../qt/aqt/importing.py:248
+#: ../qt/aqt/forms/changemap.py:42 ../qt/aqt/forms/importing.py:92
 msgid "Import"
 msgstr "Importálás"
 
-#: ../qt/aqt/deckbrowser.py:254
+#: ../qt/aqt/deckbrowser.py:257
 msgid "Import File"
 msgstr "Fájl importálása"
 
-#: ../qt/aqt/importing.py:150 ../qt/aqt/importing.py:300
+#: ../qt/aqt/importing.py:150 ../qt/aqt/importing.py:298
 msgid "Import failed.\n"
 msgstr "Az importálás sikertelen volt.\n"
 
-#: ../qt/aqt/importing.py:284
+#: ../qt/aqt/importing.py:282
 msgid "Import failed. Debugging info:\n"
 msgstr "Az importálás sikertelen volt. Információ a hiba elhárításához:\n"
 
-#: ../qt/aqt/forms/importing.py:92
+#: ../qt/aqt/forms/importing.py:93
 msgid "Import options"
 msgstr "Beállítások importálása"
 
-#: ../qt/aqt/importing.py:161
-#, python-format
-msgid "Importing complete. %(num)d notes imported or updated.\n"
-msgstr ""
-"Az importálás befejeződött. %(num)d jegyzet importálása, frissítése "
-"megtörtént.\n"
+#: ../qt/aqt/importing.py:160
+msgid "Importing complete."
+msgstr "Az importálás befejeződött."
 
-#: ../qt/aqt/main.py:817
+#: ../qt/aqt/main.py:822
 msgid "In media folder but not used by any cards:"
 msgstr "A médiamappában van, de egyetlen kártya sem használja:"
 
@@ -1416,7 +1434,7 @@ msgstr "Ütemezési adatokkal együtt"
 msgid "Include tags"
 msgstr "Címkékkel együtt"
 
-#: ../qt/aqt/browser.py:1450
+#: ../qt/aqt/browser.py:1475
 msgid "Info"
 msgstr "Jellemzők"
 
@@ -1428,7 +1446,7 @@ msgstr "Kiegészítő telepítése"
 msgid "Interface language:"
 msgstr "Felhasználói felület nyelve:"
 
-#: ../qt/aqt/browser.py:416 ../qt/aqt/browser.py:782
+#: ../qt/aqt/browser.py:425 ../qt/aqt/browser.py:791
 msgid "Interval"
 msgstr "Időköz"
 
@@ -1440,50 +1458,50 @@ msgstr "Hibát követő időköz:"
 msgid "Invalid code."
 msgstr "Érvénytelen kód."
 
-#: ../qt/aqt/importing.py:297
+#: ../qt/aqt/importing.py:295
 msgid "Invalid file. Please run a DB check in Anki 1.2 and try again."
 msgstr ""
 "Érvénytelen fájl. Kérlek, futtass egy adatbázis-ellenőrzést az Anki 1.2-ben, "
 "és próbáld meg újra."
 
-#: ../qt/aqt/main.py:135 ../qt/aqt/main.py:163
+#: ../qt/aqt/main.py:137 ../qt/aqt/main.py:165
 msgid "Invalid password."
 msgstr "Érvénytelen jelszó."
 
-#: ../qt/aqt/browser.py:1123
+#: ../qt/aqt/browser.py:1132
 msgid "Invalid regular expression."
 msgstr "Érvénytelen reguláris kifejezés."
 
-#: ../qt/aqt/reviewer.py:602
+#: ../qt/aqt/reviewer.py:612
 msgid "It has been suspended."
 msgstr "Felfüggesztve."
 
-#: ../qt/aqt/editor.py:403
+#: ../qt/aqt/editor.py:407
 msgid "Italic text (Ctrl+I)"
 msgstr "Dőlt (Ctrl+I)"
 
-#: ../qt/aqt/webview.py:124
+#: ../qt/aqt/webview.py:133
 #, python-format
 msgid "JS error on line %(a)d: %(b)s"
 msgstr "JavaScript-hiba a %(a)d. sorban: %(b)s"
 
-#: ../qt/aqt/forms/preferences.py:259
+#: ../qt/aqt/forms/preferences.py:264
 msgid "Keep"
 msgstr "Megőrzendő:"
 
-#: ../qt/aqt/editor.py:848 ../qt/aqt/forms/modelopts.py:65
+#: ../qt/aqt/editor.py:855 ../qt/aqt/forms/modelopts.py:65
 msgid "LaTeX"
 msgstr "LaTeX"
 
-#: ../qt/aqt/editor.py:851
+#: ../qt/aqt/editor.py:858
 msgid "LaTeX equation"
 msgstr "LaTeX-képlet"
 
-#: ../qt/aqt/editor.py:854
+#: ../qt/aqt/editor.py:861
 msgid "LaTeX math env."
 msgstr "LaTeX matematikai környezet"
 
-#: ../qt/aqt/browser.py:419 ../qt/aqt/forms/dconf.py:363
+#: ../qt/aqt/browser.py:428 ../qt/aqt/forms/dconf.py:371
 msgid "Lapses"
 msgstr "Fennakadások"
 
@@ -1491,15 +1509,15 @@ msgstr "Fennakadások"
 msgid "Last Card"
 msgstr "Utolsó kártya"
 
-#: ../qt/aqt/browser.py:788
+#: ../qt/aqt/browser.py:797
 msgid "Learn"
 msgstr "Tanulás"
 
-#: ../qt/aqt/forms/preferences.py:240
+#: ../qt/aqt/forms/preferences.py:245
 msgid "Learn ahead limit"
 msgstr "Előrehozott tanulás határa"
 
-#: ../qt/aqt/browser.py:676 ../qt/aqt/overview.py:130
+#: ../qt/aqt/browser.py:685 ../qt/aqt/overview.py:132
 msgid "Learning"
 msgstr "Tanulás alatt"
 
@@ -1507,15 +1525,15 @@ msgstr "Tanulás alatt"
 msgid "Learning steps:"
 msgstr "A tanulás lépései:"
 
-#: ../qt/aqt/browser.py:680
+#: ../qt/aqt/browser.py:689
 msgid "Leech"
 msgstr "Mumus"
 
-#: ../qt/aqt/forms/dconf.py:356
+#: ../qt/aqt/forms/dconf.py:364
 msgid "Leech Action"
 msgstr "Mumus-szavak kezelése"
 
-#: ../qt/aqt/forms/dconf.py:354
+#: ../qt/aqt/forms/dconf.py:362
 msgid "Leech Threshold"
 msgstr "Mumus-szavak küszöbértéke"
 
@@ -1523,7 +1541,7 @@ msgstr "Mumus-szavak küszöbértéke"
 msgid "Loading..."
 msgstr "Betöltés…"
 
-#: ../qt/aqt/preferences.py:139
+#: ../qt/aqt/preferences.py:141
 msgid "Lock account with password, or leave blank:"
 msgstr "Jelszó a felhasználói fiók lezárásához, illetve hagyd üresen:"
 
@@ -1545,35 +1563,35 @@ msgstr "Hozzárendelés ehhez: %s"
 msgid "Map to Tags"
 msgstr "Hozzárendelés címkékhez"
 
-#: ../qt/aqt/browser.py:1451
+#: ../qt/aqt/browser.py:1476
 msgid "Mark"
 msgstr "Megjelölés"
 
-#: ../qt/aqt/reviewer.py:611
+#: ../qt/aqt/reviewer.py:621
 msgid "Mark Note"
 msgstr "Jegyzet megjelölése"
 
-#: ../qt/aqt/browser.py:678
+#: ../qt/aqt/browser.py:687
 msgid "Marked"
 msgstr "Megjelölt"
 
-#: ../qt/aqt/forms/dconf.py:349
+#: ../qt/aqt/forms/dconf.py:357
 msgid "Maximum reviews/day"
 msgstr "Napi maximális ismétlések száma"
 
-#: ../qt/aqt/editor.py:802
+#: ../qt/aqt/editor.py:809
 msgid "Media"
 msgstr "Médiaállomány"
 
-#: ../qt/aqt/forms/dconf.py:357
+#: ../qt/aqt/forms/dconf.py:365
 msgid "Minimum Interval"
 msgstr "Minimális időköz"
 
-#: ../qt/aqt/forms/dconf.py:342
+#: ../qt/aqt/forms/dconf.py:350
 msgid "Minimum sibling range"
 msgstr "Rokon kártyák közti minimális időköz"
 
-#: ../qt/aqt/reviewer.py:513
+#: ../qt/aqt/reviewer.py:523
 msgid "More"
 msgstr "Egyebek"
 
@@ -1585,41 +1603,41 @@ msgstr "Kártyák áthelyezése ebbe a csomagba:"
 msgid "N&ote"
 msgstr "J&egyzet"
 
-#: ../qt/aqt/main.py:154 ../qt/aqt/main.py:169
+#: ../qt/aqt/main.py:156 ../qt/aqt/main.py:171
 msgid "Name exists."
 msgstr "Ez a név már létezik."
 
-#: ../qt/aqt/main.py:151 ../qt/aqt/models.py:77
+#: ../qt/aqt/main.py:153 ../qt/aqt/models.py:77
 msgid "Name:"
 msgstr "Név:"
 
-#: ../qt/aqt/forms/preferences.py:257
+#: ../qt/aqt/forms/preferences.py:262
 msgid "Network"
 msgstr "Hálózat"
 
-#: ../qt/aqt/browser.py:675 ../qt/aqt/deckbrowser.py:140
-#: ../qt/aqt/overview.py:129
+#: ../qt/aqt/browser.py:684 ../qt/aqt/deckbrowser.py:140
+#: ../qt/aqt/overview.py:131
 msgid "New"
 msgstr "Új"
 
-#: ../qt/aqt/forms/dconf.py:339
+#: ../qt/aqt/forms/dconf.py:347
 msgid "New Cards"
 msgstr "Új kártyák"
 
-#: ../qt/aqt/forms/dconf.py:353
+#: ../qt/aqt/forms/dconf.py:361
 msgid "New Interval"
 msgstr "Új időköz"
 
-#: ../qt/aqt/forms/dconf.py:336
+#: ../qt/aqt/forms/dconf.py:344
 msgid "New cards/day"
 msgstr "Napi új kártyák száma"
 
-#: ../qt/aqt/deckbrowser.py:205
+#: ../qt/aqt/deckbrowser.py:208
 msgid "New deck name:"
 msgstr "Új kártyacsomag neve:"
 
 #: ../qt/aqt/clayout.py:232 ../qt/aqt/deckconf.py:120 ../qt/aqt/fields.py:74
-#: ../qt/aqt/main.py:161 ../qt/aqt/models.py:49
+#: ../qt/aqt/main.py:163 ../qt/aqt/models.py:49
 msgid "New name:"
 msgstr "Új név:"
 
@@ -1636,7 +1654,7 @@ msgstr "Új beállításcsoport neve:"
 msgid "New position (1...%d):"
 msgstr "Új helye a sorban (1–%d):"
 
-#: ../qt/aqt/forms/preferences.py:239
+#: ../qt/aqt/forms/preferences.py:244
 msgid "Next day starts at"
 msgstr "Új nap kezdete:"
 
@@ -1644,11 +1662,11 @@ msgstr "Új nap kezdete:"
 msgid "No cards matched the provided tags."
 msgstr "Egyetlen kártya sincs a megadott címkével."
 
-#: ../qt/aqt/main.py:868
+#: ../qt/aqt/main.py:873
 msgid "No empty cards."
 msgstr "Nincs üres kártya."
 
-#: ../qt/aqt/main.py:826
+#: ../qt/aqt/main.py:831
 msgid "No unused or missing files found."
 msgstr "Egyetlen hiányzó vagy használaton kívüli fájl sem volt."
 
@@ -1660,23 +1678,23 @@ msgstr "Jegyzettípus:"
 msgid "Note Types"
 msgstr "Jegyzettípusok"
 
-#: ../qt/aqt/reviewer.py:656
+#: ../qt/aqt/reviewer.py:666
 msgid "Note and its cards deleted."
 msgstr "A jegyzet és a hozzá tartozó kártyák törölve."
 
-#: ../qt/aqt/reviewer.py:662
+#: ../qt/aqt/reviewer.py:672
 msgid "Note buried."
 msgstr "Jegyzet félretéve"
 
-#: ../qt/aqt/reviewer.py:649
+#: ../qt/aqt/reviewer.py:659
 msgid "Note suspended."
 msgstr "Jegyzet felfüggesztve"
 
-#: ../qt/aqt/forms/importing.py:94
+#: ../qt/aqt/forms/importing.py:95
 msgid "Note type:"
 msgstr "Jegyzettípus:"
 
-#: ../qt/aqt/forms/preferences.py:262
+#: ../qt/aqt/forms/preferences.py:267
 msgid ""
 "Note: Media is not backed up. Please create a periodic backup of your "
 "Documents/Anki folder to be safe."
@@ -1684,7 +1702,7 @@ msgstr ""
 "Megjegyzés: a médiaállományról nem készül biztonsági mentés. Kérlek, készíts "
 "mentést rendszeresen a Dokumentumok/Anki mappádról."
 
-#: ../qt/aqt/browser.py:817
+#: ../qt/aqt/browser.py:826
 msgid ""
 "Note: Some of the history is missing. For more information, please see the "
 "browser documentation."
@@ -1692,7 +1710,7 @@ msgstr ""
 "Megjegyzés: az előzmények egy része hiányzik. További tájékoztatást a "
 "böngésző leírásában találhatsz."
 
-#: ../qt/aqt/browser.py:883
+#: ../qt/aqt/browser.py:892
 msgid "Notes deleted."
 msgstr "Jegyzetek törölve."
 
@@ -1700,24 +1718,24 @@ msgstr "Jegyzetek törölve."
 msgid "Notes require at least two fields."
 msgstr "A jegyzeteken legalább két mezőnek kell lennie."
 
-#: ../qt/aqt/browser.py:1326
+#: ../qt/aqt/browser.py:1351
 msgid "Nothing"
 msgstr "Semmi"
 
-#: ../qt/aqt/browser.py:986
+#: ../qt/aqt/browser.py:995
 msgid "Only new cards can be repositioned."
 msgstr "Csak új kártyáknál módosíthatod a kikérdezés sorrendjét."
 
-#: ../qt/aqt/forms/profiles.py:76
+#: ../qt/aqt/forms/profiles.py:79
 msgid "Open"
 msgstr "Megnyitás"
 
-#: ../qt/aqt/main.py:278
+#: ../qt/aqt/main.py:280
 msgid "Optimizing..."
 msgstr "Optimalizálás..."
 
 #: ../qt/aqt/deckconf.py:21 ../qt/aqt/dyndeckconf.py:24
-#: ../qt/aqt/overview.py:175 ../qt/aqt/forms/fields.py:110
+#: ../qt/aqt/overview.py:177 ../qt/aqt/forms/fields.py:110
 msgid "Options"
 msgstr "Beállítások"
 
@@ -1727,7 +1745,7 @@ msgstr "Beállítások"
 msgid "Options for %s"
 msgstr "Beállítások ehhez: %s"
 
-#: ../qt/aqt/forms/dconf.py:329
+#: ../qt/aqt/forms/dconf.py:337
 msgid "Options group:"
 msgstr "Beállításcsoport:"
 
@@ -1735,26 +1753,34 @@ msgstr "Beállításcsoport:"
 msgid "Options..."
 msgstr "Beállítások…"
 
-#: ../qt/aqt/forms/dconf.py:331
+#: ../qt/aqt/forms/dconf.py:339
 msgid "Order"
 msgstr "Sorrend"
 
-#: ../qt/aqt/overview.py:91
+#: ../qt/aqt/overview.py:90
 #, python-format
 msgid "Order: %s"
 msgstr "Sorrend: %s"
 
-#: ../qt/aqt/forms/preferences.py:255
+#: ../qt/aqt/forms/preferences.py:260
 msgid "Password"
 msgstr "Jelszó"
 
-#: ../qt/aqt/sync.py:146 ../qt/aqt/forms/profiles.py:75
+#: ../qt/aqt/sync.py:146 ../qt/aqt/forms/profiles.py:78
 msgid "Password:"
 msgstr "Jelszó:"
 
-#: ../qt/aqt/preferences.py:150
+#: ../qt/aqt/preferences.py:152
 msgid "Passwords didn't match"
 msgstr "A két jelszó nem egyezik."
+
+#: ../qt/aqt/webview.py:80
+msgid "Paste"
+msgstr "Beillesztés"
+
+#: ../qt/aqt/forms/preferences.py:243
+msgid "Paste clipboard images as PNG"
+msgstr "Vágólapon lévő képek beillesztése PNG-ként"
 
 #: ../qt/aqt/forms/reschedule.py:77
 msgid "Place at end of new card queue"
@@ -1772,7 +1798,7 @@ msgstr "Kérlek, adj meg előbb egy új jegyzettípust."
 msgid "Please be patient; this can take a while."
 msgstr "Kérlek, légy türelemmel: ez egy kis időbe telhet."
 
-#: ../qt/aqt/errors.py:54
+#: ../qt/aqt/errors.py:56
 msgid "Please connect a microphone."
 msgstr "Kérlek, csatlakoztass mikrofont."
 
@@ -1780,7 +1806,11 @@ msgstr "Kérlek, csatlakoztass mikrofont."
 msgid "Please install PyAudio"
 msgstr "Kérlek, telepítsd a PyAudio programot."
 
-#: ../qt/aqt/main.py:689
+#: ../qt/aqt/errors.py:54
+msgid "Please install mplayer"
+msgstr "Kérlek, telepítsd az mplayert."
+
+#: ../qt/aqt/main.py:694
 msgid "Please name your cram deck:"
 msgstr "Kérlek, add meg a magolásra szánt csomag nevét:"
 
@@ -1788,15 +1818,15 @@ msgstr "Kérlek, add meg a magolásra szánt csomag nevét:"
 msgid "Please open a profile first."
 msgstr "Kérlek, előbb nyiss meg egy profilt."
 
-#: ../qt/aqt/reviewer.py:330
+#: ../qt/aqt/reviewer.py:339
 msgid "Please run Tools>Maintenance>Empty Cards"
 msgstr "Kérlek, futtasd az Eszközök > Karbantartás > Üres kártyák funkciót."
 
-#: ../qt/aqt/main.py:310
+#: ../qt/aqt/main.py:312
 msgid "Please select a deck."
 msgstr "Kérlek, válassz egy csomagot."
 
-#: ../qt/aqt/browser.py:849
+#: ../qt/aqt/browser.py:858
 msgid "Please select cards from only one note type."
 msgstr "Kérlek, egyazon jegyzettípusból válassz kártyákat."
 
@@ -1804,11 +1834,11 @@ msgstr "Kérlek, egyazon jegyzettípusból válassz kártyákat."
 msgid "Please upgrade to the latest version of Anki."
 msgstr "Kérlek, frissíts az Anki legújabb verziójára."
 
-#: ../qt/aqt/forms/preferences.py:253
+#: ../qt/aqt/forms/preferences.py:258
 msgid "Port"
 msgstr "Port"
 
-#: ../qt/aqt/forms/preferences.py:234
+#: ../qt/aqt/forms/preferences.py:238
 msgid "Preferences"
 msgstr "Testreszabás"
 
@@ -1816,33 +1846,33 @@ msgstr "Testreszabás"
 msgid "Processing..."
 msgstr "Feldolgozás…"
 
-#: ../qt/aqt/forms/preferences.py:245
+#: ../qt/aqt/forms/preferences.py:250
 msgid "Profile Password..."
 msgstr "Profil jelszava..."
 
-#: ../qt/aqt/forms/profiles.py:74
+#: ../qt/aqt/forms/profiles.py:77
 msgid "Profile:"
 msgstr "Profil:"
 
-#: ../qt/aqt/forms/profiles.py:73
+#: ../qt/aqt/forms/profiles.py:76
 msgid "Profiles"
 msgstr "Profilok"
 
-#: ../qt/aqt/browser.py:407
+#: ../qt/aqt/browser.py:416
 msgid "Question"
 msgstr "Kérdés"
 
-#: ../qt/aqt/browser.py:994
+#: ../qt/aqt/browser.py:1003
 #, python-format
 msgid "Queue bottom: %d"
 msgstr "Sor vége: %d"
 
-#: ../qt/aqt/browser.py:993
+#: ../qt/aqt/browser.py:1002
 #, python-format
 msgid "Queue top: %d"
 msgstr "Sor eleje: %d"
 
-#: ../qt/aqt/forms/profiles.py:80
+#: ../qt/aqt/forms/profiles.py:83
 msgid "Quit"
 msgstr "Kilépés"
 
@@ -1854,15 +1884,15 @@ msgstr "Véletlenszerű sorrend"
 msgid "Ready to Upgrade"
 msgstr "Frissítésre kész"
 
-#: ../qt/aqt/dyndeckconf.py:21 ../qt/aqt/overview.py:178
+#: ../qt/aqt/dyndeckconf.py:21 ../qt/aqt/overview.py:180
 msgid "Rebuild"
 msgstr "Újraépítés"
 
-#: ../qt/aqt/reviewer.py:618
+#: ../qt/aqt/reviewer.py:628
 msgid "Record Own Voice"
 msgstr "Saját hang felvétele"
 
-#: ../qt/aqt/editor.py:428
+#: ../qt/aqt/editor.py:432
 msgid "Record audio (F5)"
 msgstr "Hangrögzítés (F5)"
 
@@ -1871,7 +1901,7 @@ msgstr "Hangrögzítés (F5)"
 msgid "Recording...<br>Time: %0.1f"
 msgstr "Felvétel...<br>Idő: %0.1f"
 
-#: ../qt/aqt/browser.py:788
+#: ../qt/aqt/browser.py:797
 msgid "Relearn"
 msgstr "Újratanulás"
 
@@ -1879,7 +1909,7 @@ msgstr "Újratanulás"
 msgid "Remember last input when adding"
 msgstr "Legutóbbi szöveg megjelenítése hozzáadáskor"
 
-#: ../qt/aqt/browser.py:1455
+#: ../qt/aqt/browser.py:1480
 msgid "Remove Tags"
 msgstr "Címke eltávolítása"
 
@@ -1887,7 +1917,7 @@ msgstr "Címke eltávolítása"
 msgid "Remove all cards of this type?"
 msgstr "Törlöd az összes ilyen típusú kártyát?"
 
-#: ../qt/aqt/editor.py:412
+#: ../qt/aqt/editor.py:416
 msgid "Remove formatting (Ctrl+R)"
 msgstr "Formázás törlése (Ctrl+R)"
 
@@ -1899,13 +1929,13 @@ msgstr ""
 "Ha törlöd ezt a kártyatípust, akkor egy vagy több jegyzet is törlődni fog. "
 "Kérlek, hozz létre előbb egy új kártyatípust!"
 
-#: ../qt/aqt/deckbrowser.py:195 ../qt/aqt/deckconf.py:73
+#: ../qt/aqt/deckbrowser.py:198 ../qt/aqt/deckconf.py:73
 #: ../qt/aqt/models.py:35 ../qt/aqt/forms/fields.py:105
-#: ../qt/aqt/forms/profiles.py:78
+#: ../qt/aqt/forms/profiles.py:81
 msgid "Rename"
 msgstr "Átnevezés"
 
-#: ../qt/aqt/deckbrowser.py:202
+#: ../qt/aqt/deckbrowser.py:205
 msgid "Rename Deck"
 msgstr "Csomag átnevezése"
 
@@ -1913,15 +1943,15 @@ msgstr "Csomag átnevezése"
 msgid "Rename..."
 msgstr "Átnevezés…"
 
-#: ../qt/aqt/reviewer.py:617
+#: ../qt/aqt/reviewer.py:627
 msgid "Replay Audio"
 msgstr "Hang lejátszása újból"
 
-#: ../qt/aqt/reviewer.py:619
+#: ../qt/aqt/reviewer.py:629
 msgid "Replay Own Voice"
 msgstr "Saját hang lejátszása"
 
-#: ../qt/aqt/browser.py:999 ../qt/aqt/forms/fields.py:106
+#: ../qt/aqt/browser.py:1008 ../qt/aqt/forms/fields.py:106
 msgid "Reposition"
 msgstr "Sorrendmódosítás"
 
@@ -1933,19 +1963,19 @@ msgstr "Új kártyák sorrendjének módosítása"
 msgid "Reposition..."
 msgstr "Sorrendmódosítás..."
 
-#: ../qt/aqt/browser.py:789
+#: ../qt/aqt/browser.py:798
 msgid "Resched"
 msgstr "Átütemezés"
 
-#: ../qt/aqt/browser.py:1018 ../qt/aqt/forms/reschedule.py:76
+#: ../qt/aqt/browser.py:1027 ../qt/aqt/forms/reschedule.py:76
 msgid "Reschedule"
 msgstr "Átütemezés"
 
-#: ../qt/aqt/forms/dconf.py:361
+#: ../qt/aqt/forms/dconf.py:369
 msgid "Reset as New"
 msgstr "Beállítás újként"
 
-#: ../qt/aqt/main.py:364
+#: ../qt/aqt/main.py:366
 msgid "Resume Now"
 msgstr "Folytatás most"
 
@@ -1953,11 +1983,11 @@ msgstr "Folytatás most"
 msgid "Reverse text direction (RTL)"
 msgstr "Jobbról balra írt szöveg (RTL)"
 
-#: ../qt/aqt/browser.py:677 ../qt/aqt/browser.py:788
+#: ../qt/aqt/browser.py:686 ../qt/aqt/browser.py:797
 msgid "Review"
 msgstr "Ismétlésre várók"
 
-#: ../qt/aqt/browser.py:418 ../qt/aqt/forms/dconf.py:351
+#: ../qt/aqt/browser.py:427 ../qt/aqt/forms/dconf.py:359
 msgid "Reviews"
 msgstr "Ismétlések"
 
@@ -1977,7 +2007,7 @@ msgstr "Keresés:"
 msgid "Search within formatting (slow)"
 msgstr "Keresés a formázásban (lassú)"
 
-#: ../qt/aqt/overview.py:90
+#: ../qt/aqt/overview.py:89
 #, python-format
 msgid "Search: %s"
 msgstr "Keresés: %s"
@@ -1990,7 +2020,7 @@ msgstr "&Mindent kijelöl"
 msgid "Select &Notes"
 msgstr "&Jegyzet kiválasztása"
 
-#: ../qt/aqt/importing.py:277
+#: ../qt/aqt/importing.py:275
 msgid "Selected file was not in UTF-8 format."
 msgstr "A választott fájl nem UTF-8 formátumú."
 
@@ -1998,7 +2028,7 @@ msgstr "A választott fájl nem UTF-8 formátumú."
 msgid "Semicolon"
 msgstr "Pontosvessző"
 
-#: ../qt/aqt/browser.py:908
+#: ../qt/aqt/browser.py:917
 msgid "Set Deck"
 msgstr "Kártyacsomag beállítása"
 
@@ -2011,7 +2041,7 @@ msgstr "%s alatti összes csomagra is ez a beállításcsoport vonatkozzon?"
 msgid "Set for all subdecks"
 msgstr "Beállítva az összes alcsomagra is"
 
-#: ../qt/aqt/editor.py:414
+#: ../qt/aqt/editor.py:418
 msgid "Set foreground colour (F7)"
 msgstr "Szövegszín megadása (F7)"
 
@@ -2027,31 +2057,31 @@ msgstr "Shift+Alt+E"
 msgid "Shift+Alt+m"
 msgstr "Shift+Alt+M"
 
-#: ../qt/aqt/deckbrowser.py:260 ../qt/aqt/main.py:387
-#: ../qt/aqt/overview.py:184 ../qt/aqt/reviewer.py:512
-#: ../qt/aqt/reviewer.py:522 ../qt/aqt/reviewer.py:580 ../qt/aqt/toolbar.py:38
+#: ../qt/aqt/deckbrowser.py:263 ../qt/aqt/main.py:389
+#: ../qt/aqt/overview.py:186 ../qt/aqt/reviewer.py:522
+#: ../qt/aqt/reviewer.py:532 ../qt/aqt/reviewer.py:590 ../qt/aqt/toolbar.py:38
 #: ../qt/aqt/toolbar.py:39 ../qt/aqt/toolbar.py:40 ../qt/aqt/toolbar.py:41
 #, python-format
 msgid "Shortcut key: %s"
 msgstr "Gyorsbillentyű: %s"
 
-#: ../qt/aqt/reviewer.py:522
+#: ../qt/aqt/reviewer.py:532
 msgid "Show Answer"
 msgstr "Válasz mutatása"
 
-#: ../qt/aqt/editor.py:538
+#: ../qt/aqt/editor.py:541
 msgid "Show Duplicates"
 msgstr "Azonosak kijelzése"
 
-#: ../qt/aqt/forms/dconf.py:366
+#: ../qt/aqt/forms/dconf.py:374
 msgid "Show answer timer"
 msgstr "Időmérés kijelzése válaszadáskor"
 
-#: ../qt/aqt/forms/preferences.py:235
+#: ../qt/aqt/forms/preferences.py:239
 msgid "Show next review time above answer buttons"
 msgstr "Következő ismétlés idejének kijelzése a válaszgombok fölött"
 
-#: ../qt/aqt/forms/preferences.py:236
+#: ../qt/aqt/forms/preferences.py:240
 msgid "Show remaining card count during review"
 msgstr "Hátralévő kártyák számának kijelzése kikérdezéskor"
 
@@ -2060,11 +2090,11 @@ msgstr "Hátralévő kártyák számának kijelzése kikérdezéskor"
 msgid "Show statistics. Shortcut key: %s"
 msgstr "Statisztikák kijelzése. Gyorsbillentyű: %s"
 
-#: ../qt/aqt/forms/preferences.py:256 ../qt/aqt/forms/preferences.py:263
+#: ../qt/aqt/forms/preferences.py:261 ../qt/aqt/forms/preferences.py:268
 msgid "Some settings will take effect after you restart Anki."
 msgstr "Egyes beállítások csak az Anki újraindítása után lépnek életbe."
 
-#: ../qt/aqt/browser.py:411
+#: ../qt/aqt/browser.py:420
 msgid "Sort Field"
 msgstr "Rendezési mező"
 
@@ -2072,7 +2102,7 @@ msgstr "Rendezési mező"
 msgid "Sort by this field in the browser"
 msgstr "Rendezéskor ezt a mezőt vegye alapul a böngésző"
 
-#: ../qt/aqt/browser.py:547
+#: ../qt/aqt/browser.py:556
 msgid "Sorting on this column is not supported. Please choose another."
 msgstr ""
 "Nem lehet e szerint az oszlop szerint rendezni. Kérlek, válassz másikat."
@@ -2081,11 +2111,11 @@ msgstr ""
 msgid "Sounds & Images"
 msgstr "Képek és hangok"
 
-#: ../qt/aqt/importing.py:119 ../qt/aqt/reviewer.py:522
+#: ../qt/aqt/importing.py:119 ../qt/aqt/reviewer.py:532
 msgid "Space"
 msgstr "Szóköz"
 
-#: ../qt/aqt/forms/dconf.py:340
+#: ../qt/aqt/forms/dconf.py:348
 msgid "Space siblings by up to"
 msgstr "Rokon kártyák közti maximális időköz"
 
@@ -2101,20 +2131,20 @@ msgstr "Statisztikák"
 msgid "Step:"
 msgstr "Lépés:"
 
-#: ../qt/aqt/forms/dconf.py:335 ../qt/aqt/forms/dconf.py:352
+#: ../qt/aqt/forms/dconf.py:343 ../qt/aqt/forms/dconf.py:360
 msgid "Steps (in minutes)"
 msgstr "Lépések (percben)"
 
-#: ../qt/aqt/deckconf.py:212 ../qt/aqt/dyndeckconf.py:95
+#: ../qt/aqt/deckconf.py:228 ../qt/aqt/dyndeckconf.py:95
 msgid "Steps must be numbers."
 msgstr "A lépéseknek számoknak kell lenniük."
 
-#: ../qt/aqt/overview.py:92
+#: ../qt/aqt/overview.py:91
 #, python-format
 msgid "Steps: %s"
 msgstr "Lépések: %s"
 
-#: ../qt/aqt/forms/preferences.py:237
+#: ../qt/aqt/forms/preferences.py:242
 msgid "Strip HTML when pasting text"
 msgstr "HTML-formázás törlése beillesztéskor"
 
@@ -2130,7 +2160,7 @@ msgstr "Tanulócsomag"
 msgid "Study Deck..."
 msgstr "Tanulócsomag..."
 
-#: ../qt/aqt/overview.py:132
+#: ../qt/aqt/overview.py:134
 msgid "Study Now"
 msgstr "Kezdjük!"
 
@@ -2138,31 +2168,31 @@ msgstr "Kezdjük!"
 msgid "Styling"
 msgstr "Stílus"
 
-#: ../qt/aqt/editor.py:410
+#: ../qt/aqt/editor.py:414
 msgid "Subscript (Ctrl+Shift+=)"
 msgstr "Alsó index (Ctrl+Ü)"
 
-#: ../qt/aqt/editor.py:408
+#: ../qt/aqt/editor.py:412
 msgid "Superscript (Ctrl+=)"
 msgstr "Felső index (Ctrl+Ó)"
 
-#: ../qt/aqt/browser.py:1452 ../qt/aqt/reviewer.py:646
+#: ../qt/aqt/browser.py:1477 ../qt/aqt/reviewer.py:656
 msgid "Suspend"
 msgstr "Felfüggesztés"
 
-#: ../qt/aqt/forms/dconf.py:359
+#: ../qt/aqt/forms/dconf.py:367
 msgid "Suspend Card"
 msgstr "Kártya felfüggesztése"
 
-#: ../qt/aqt/reviewer.py:613
+#: ../qt/aqt/reviewer.py:623
 msgid "Suspend Note"
 msgstr "Jegyzet felfüggesztése"
 
-#: ../qt/aqt/browser.py:679
+#: ../qt/aqt/browser.py:688
 msgid "Suspended"
 msgstr "Felfüggesztett"
 
-#: ../qt/aqt/forms/preferences.py:248
+#: ../qt/aqt/forms/preferences.py:253
 msgid "Synchronize audio and images too"
 msgstr "Hang- és képanyag szinkronizálása is"
 
@@ -2204,11 +2234,11 @@ msgstr "Szinkronizálás..."
 msgid "Tab"
 msgstr "Tabulátor"
 
-#: ../qt/aqt/forms/dconf.py:360
+#: ../qt/aqt/forms/dconf.py:368
 msgid "Tag Only"
 msgstr "Csak címke"
 
-#: ../qt/aqt/editor.py:658
+#: ../qt/aqt/editor.py:661
 msgid "Tags"
 msgstr "Címkék"
 
@@ -2216,7 +2246,7 @@ msgstr "Címkék"
 msgid "Target field:"
 msgstr "Kívánt mező:"
 
-#: ../qt/aqt/forms/dconf.py:330
+#: ../qt/aqt/forms/dconf.py:338
 msgid "TextLabel"
 msgstr "Szövegcímke"
 
@@ -2240,7 +2270,7 @@ msgstr ""
 msgid "The default configuration can't be removed."
 msgstr "Az alapértelmezett beállítás nem törölhető."
 
-#: ../qt/aqt/deckbrowser.py:227
+#: ../qt/aqt/deckbrowser.py:230
 msgid "The default deck can't be deleted."
 msgstr "Az alapértelmezett csomag nem törölhető."
 
@@ -2252,6 +2282,13 @@ msgstr "Az első mező üres vagy nem egyedi."
 msgid "The first field of the note type must be mapped."
 msgstr ""
 "A jegyzettípus első mezőjének kapcsolódnia kell a kártyák tartalmához."
+
+#: ../qt/aqt/reviewer.py:174
+msgid ""
+"The front of this card is empty. Please run Tools>Maintenance>Empty Cards."
+msgstr ""
+"Ennek a kártyának üres az előlapja. Kérlek, futtasd az Eszközök > "
+"Karbantartás > Üres kártyák menüpontot."
 
 #: ../qt/aqt/about.py:34
 msgid ""
@@ -2266,11 +2303,11 @@ msgid ""
 "The input you have provided would make an empty question on all cards."
 msgstr "A megadott szöveg üres kérdést eredményezne az összes kártyán."
 
-#: ../qt/aqt/main.py:693
+#: ../qt/aqt/main.py:698
 msgid "The provided name was already in use."
 msgstr "A megadott név már használatban volt."
 
-#: ../qt/aqt/main.py:788
+#: ../qt/aqt/main.py:793
 msgid ""
 "The requested change will require a full upload of the database when you "
 "next synchronize your collection. If you have reviews or other changes "
@@ -2297,7 +2334,7 @@ msgstr ""
 "<p>\n"
 "%s<br><br>"
 
-#: ../qt/aqt/main.py:178
+#: ../qt/aqt/main.py:180
 msgid "There must be at least one profile."
 msgstr "Legalább egy profilnak lennie kell."
 
@@ -2313,15 +2350,15 @@ msgstr ""
 "Ez a varázsló végigvezet az Anki 2.0 frissítésének folyamatán.\n"
 "A zökkenőmentes frissítéshez, kérlek, olvasd el figyelmesen az alábbiakat.\n"
 
-#: ../qt/aqt/browser.py:782
+#: ../qt/aqt/browser.py:791
 msgid "Time"
 msgstr "Idő"
 
-#: ../qt/aqt/forms/preferences.py:242
+#: ../qt/aqt/forms/preferences.py:247
 msgid "Timebox time limit"
 msgstr "Időkeret"
 
-#: ../qt/aqt/overview.py:131
+#: ../qt/aqt/overview.py:133
 msgid "To Review"
 msgstr "Ismételendő"
 
@@ -2348,33 +2385,33 @@ msgstr ""
 msgid "Treat input as regular expression"
 msgstr "A bevitt szöveg reguláris kifejezésként értendő"
 
-#: ../qt/aqt/forms/dconf.py:334
+#: ../qt/aqt/forms/dconf.py:342
 msgid "Try not to show sibling notes next to each other"
 msgstr "A rokon kártyákat lehetőleg ne egymás után mutassa"
 
-#: ../qt/aqt/browser.py:782
+#: ../qt/aqt/browser.py:791
 msgid "Type"
 msgstr "Típus"
 
-#: ../qt/aqt/reviewer.py:333
+#: ../qt/aqt/reviewer.py:342
 #, python-format
 msgid "Type answer: unknown field %s"
 msgstr "Válasz megadása: ismeretlen %s mező"
 
-#: ../qt/aqt/editor.py:406
+#: ../qt/aqt/editor.py:410
 msgid "Underline text (Ctrl+U)"
 msgstr "Aláhúzott (Ctrl+U)"
 
-#: ../qt/aqt/main.py:612
+#: ../qt/aqt/main.py:617
 msgid "Undo"
 msgstr "Visszavonás"
 
-#: ../qt/aqt/main.py:607
+#: ../qt/aqt/main.py:612
 #, python-format
 msgid "Undo %s"
 msgstr "Visszavonás: %s"
 
-#: ../qt/aqt/importing.py:282
+#: ../qt/aqt/importing.py:280
 msgid "Unknown file format."
 msgstr "Ismeretlen fájlformátum."
 
@@ -2407,23 +2444,23 @@ msgstr "Feltöltés az AnkiWebre"
 msgid "Uploading to AnkiWeb..."
 msgstr "Feltöltés az AnkiWebre..."
 
-#: ../qt/aqt/forms/preferences.py:238
+#: ../qt/aqt/forms/preferences.py:241
 msgid "Use the current deck as the default when adding notes"
 msgstr "Jegyzet hozzáadásakor az aktuális csomag alapulvétele"
 
-#: ../qt/aqt/main.py:823
+#: ../qt/aqt/main.py:828
 msgid "Used on cards but missing from media folder:"
 msgstr "Egyes kártyák hivatkoznak rá, de a médiamappában nem található:"
 
-#: ../qt/aqt/profiles.py:227
+#: ../qt/aqt/profiles.py:228
 msgid "User 1"
 msgstr "1. felhasználó"
 
-#: ../qt/aqt/forms/preferences.py:254
+#: ../qt/aqt/forms/preferences.py:259
 msgid "Username"
 msgstr "Felhasználónév"
 
-#: ../qt/aqt/editor.py:703
+#: ../qt/aqt/editor.py:706
 msgid "Using default deck instead of cram deck."
 msgstr "Magolásra szánt csomag helyett az alapértelmezett csomag használata"
 
@@ -2432,7 +2469,7 @@ msgstr "Magolásra szánt csomag helyett az alapértelmezett csomag használata"
 msgid "Version %s"
 msgstr "%s verzió"
 
-#: ../qt/aqt/main.py:363
+#: ../qt/aqt/main.py:365
 msgid "Waiting for editing to finish."
 msgstr "Várakozás a szerkesztés befejezésére"
 
@@ -2481,11 +2518,11 @@ msgstr ""
 "médiaállományaidat is szinkronba hozza az AnkiWebbel való szinkronizálás "
 "során."
 
-#: ../qt/aqt/browser.py:673
+#: ../qt/aqt/browser.py:682
 msgid "Whole Collection"
 msgstr "Teljes gyűjtemény"
 
-#: ../qt/aqt/update.py:61
+#: ../qt/aqt/update.py:68
 msgid "Would you like to download it now?"
 msgstr "Szeretnéd most letölteni?"
 
@@ -2498,11 +2535,11 @@ msgstr ""
 "Készítette Damien Elmes. Javítások, fordítások, tesztelés és "
 "design:<p>%(cont)s"
 
-#: ../qt/aqt/reviewer.py:671
+#: ../qt/aqt/reviewer.py:681
 msgid "You haven't recorded your voice yet."
 msgstr "Még nem vetted fel a hangodat."
 
-#: ../qt/aqt/browser.py:594
+#: ../qt/aqt/browser.py:603
 msgid "You must have at least one column."
 msgstr "Legalább egy oszlopnak lennie kell."
 
@@ -2526,7 +2563,7 @@ msgstr ""
 "Az itteni csomagokat szeretnéd feltölteni, vagy az AnkiWeben lévő csomagokat "
 "szeretnéd letölteni?"
 
-#: ../qt/aqt/forms/preferences.py:260
+#: ../qt/aqt/forms/preferences.py:265
 msgid "backups"
 msgstr "megelőző változat másolata"
 
@@ -2534,8 +2571,8 @@ msgstr "megelőző változat másolata"
 msgid "collection"
 msgstr "gyűjtemény"
 
-#: ../qt/aqt/forms/dconf.py:332 ../qt/aqt/forms/dconf.py:333
-#: ../qt/aqt/forms/dconf.py:343 ../qt/aqt/forms/dconf.py:358
+#: ../qt/aqt/forms/dconf.py:340 ../qt/aqt/forms/dconf.py:341
+#: ../qt/aqt/forms/dconf.py:351 ../qt/aqt/forms/dconf.py:366
 #: ../qt/aqt/forms/reschedule.py:80
 msgid "days"
 msgstr "nap"
@@ -2548,36 +2585,36 @@ msgstr "csomag"
 msgid "deck life"
 msgstr "a csomag élettartama"
 
-#: ../qt/aqt/main.py:750
+#: ../qt/aqt/main.py:755
 msgid "early"
 msgstr "korai"
 
-#: ../qt/aqt/forms/preferences.py:244
+#: ../qt/aqt/forms/preferences.py:249
 msgid "hours past midnight"
 msgstr "órával éjfél után"
 
-#: ../qt/aqt/forms/dconf.py:355
+#: ../qt/aqt/forms/dconf.py:363
 msgid "lapses"
 msgstr "fennakadás"
 
-#: ../qt/aqt/main.py:748
+#: ../qt/aqt/main.py:753
 msgid "late"
 msgstr "kései"
 
-#: ../qt/aqt/importing.py:214
+#: ../qt/aqt/importing.py:212
 #, python-format
 msgid "mapped to <b>%s</b>"
 msgstr "hozzárendelve ehhez: <b>%s</b>"
 
-#: ../qt/aqt/importing.py:212
+#: ../qt/aqt/importing.py:210
 msgid "mapped to <b>Tags</b>"
 msgstr "hozzárendelve ehhez: <b>Címkék</b>"
 
-#: ../qt/aqt/forms/preferences.py:241 ../qt/aqt/forms/preferences.py:243
+#: ../qt/aqt/forms/preferences.py:246 ../qt/aqt/forms/preferences.py:248
 msgid "mins"
 msgstr "perc"
 
-#: ../qt/aqt/forms/dconf.py:365
+#: ../qt/aqt/forms/dconf.py:373
 msgid "seconds"
 msgstr "másodperc"
 
