@@ -7,15 +7,15 @@ msgid ""
 msgstr ""
 "Project-Id-Version: anki\n"
 "Report-Msgid-Bugs-To: FULL NAME <EMAIL@ADDRESS>\n"
-"POT-Creation-Date: 2012-05-14 11:55+0900\n"
-"PO-Revision-Date: 2012-05-18 10:22+0000\n"
-"Last-Translator: nanker <Unknown>\n"
+"POT-Creation-Date: 2012-05-19 14:33+0900\n"
+"PO-Revision-Date: 2012-05-19 23:29+0000\n"
+"Last-Translator: Aputsiaq Niels Janussen <aj@isit.gl>\n"
 "Language-Team: Danish <da@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Launchpad-Export-Date: 2012-05-19 05:26+0000\n"
+"X-Launchpad-Export-Date: 2012-05-20 04:43+0000\n"
 "X-Generator: Launchpad (build 15259)\n"
 
 #: ../qt/aqt/sound.py:18
@@ -27,7 +27,7 @@ msgstr "  Stop"
 msgid " (1 of %d)"
 msgstr " (1 af %d)"
 
-#: ../qt/aqt/deckbrowser.py:239
+#: ../qt/aqt/deckbrowser.py:240
 #, python-format
 msgid " It has %d cards."
 msgstr " Den har %d kort."
@@ -212,7 +212,7 @@ msgstr "&Ubrugt medie..."
 
 #: ../qt/aqt/browser.py:259
 msgid "(cram)"
-msgstr ""
+msgstr "(terp)"
 
 #: ../qt/aqt/browser.py:227 ../qt/aqt/browser.py:231
 msgid "(new)"
@@ -221,7 +221,7 @@ msgstr "(ny)"
 #: ../qt/aqt/deckconf.py:155
 #, python-format
 msgid "(parent limit: %d)"
-msgstr ""
+msgstr "(overordnet grænse: %d)"
 
 #: ../qt/aqt/browser.py:267
 msgid "(susp.)"
@@ -446,6 +446,12 @@ msgid ""
 "<p>If that doesn't fix the problem, please copy the following<br>\n"
 "into a bug report:"
 msgstr ""
+"En fejl opstod. Den kan være forårsaget af en harmløs fejl,<br>\n"
+"eller din stak kan indeholde et problem.\n"
+"<p>For at bekræfte at der ikke er et problem med din stak, så kør venligst\n"
+"<b>Værktøjer>Vedligehol>Tjek database</b>.\n"
+"<p>Hvis dette ikke løser problemet, så kopier venligst følgende<br>\n"
+"ind i en fejlrapport:"
 
 #: ../qt/aqt/forms/main.py:135 ../qt/aqt/forms/setgroup.py:40
 #: ../qt/aqt/forms/setlang.py:41
@@ -530,7 +536,7 @@ msgstr ""
 "Alle kort der er tomme vil blive slettet. Hvis et notat ikke har nogle kort "
 "vil det blive slettet. Er du sikker på du vil fortsætte."
 
-#: ../qt/aqt/deckbrowser.py:243
+#: ../qt/aqt/deckbrowser.py:244
 #, python-format
 msgid "Are you sure you wish to delete %s?"
 msgstr "Er du sikker på at du vil slette %s?"
@@ -681,7 +687,7 @@ msgstr "Kort"
 
 #: ../qt/aqt/browser.py:923
 msgid "Cards can't be manually moved into a cram deck."
-msgstr "Kort kan ikke flyttes manuelt i en sammenpresset stak."
+msgstr "Kort kan ikke flyttes manuelt i en terpe-stak."
 
 #: ../qt/aqt/editor.py:402
 msgid "Cards..."
@@ -769,7 +775,7 @@ msgstr "Bekræft adgangskode:"
 msgid "Connecting..."
 msgstr "Tilkobler..."
 
-#: ../qt/aqt/editor.py:1129 ../qt/aqt/webview.py:80
+#: ../qt/aqt/editor.py:1129 ../qt/aqt/webview.py:84
 msgid "Copy"
 msgstr "Kopier"
 
@@ -790,7 +796,7 @@ msgstr "Kunne ikke optage lyd. Har du installeret lame og sox?"
 msgid "Couldn't save file: %s"
 msgstr "Kunne ikke gemme filen: %s"
 
-#: ../qt/aqt/browser.py:806 ../qt/aqt/deckbrowser.py:258
+#: ../qt/aqt/browser.py:806 ../qt/aqt/deckbrowser.py:259
 #: ../qt/aqt/overview.py:182
 msgid "Cram"
 msgstr "Terp"
@@ -800,7 +806,7 @@ msgstr "Terp"
 msgid "Cram %d"
 msgstr "Terp %d"
 
-#: ../qt/aqt/deckbrowser.py:256
+#: ../qt/aqt/deckbrowser.py:257
 msgid "Create"
 msgstr "Opret"
 
@@ -936,7 +942,7 @@ msgstr "Fjern godkendelse"
 msgid "Debug Console"
 msgstr "Konsol til fejlsøgning"
 
-#: ../qt/aqt/browser.py:419 ../qt/aqt/deckbrowser.py:140
+#: ../qt/aqt/browser.py:419 ../qt/aqt/deckbrowser.py:141
 #: ../qt/aqt/editor.py:652
 msgid "Deck"
 msgstr "Kortsæt"
@@ -961,7 +967,11 @@ msgstr "kortsæt"
 msgid "Default"
 msgstr "Standard"
 
-#: ../qt/aqt/browser.py:1490 ../qt/aqt/deckbrowser.py:200
+#: ../qt/aqt/clayout.py:192
+msgid "Default Deck..."
+msgstr "Standard stak ..."
+
+#: ../qt/aqt/browser.py:1490 ../qt/aqt/deckbrowser.py:201
 #: ../qt/aqt/deckconf.py:71 ../qt/aqt/models.py:37 ../qt/aqt/reviewer.py:668
 #: ../qt/aqt/forms/fields.py:104 ../qt/aqt/forms/profiles.py:82
 msgid "Delete"
@@ -976,7 +986,7 @@ msgstr "Slet %s?"
 msgid "Delete Cards"
 msgstr "Slet kort"
 
-#: ../qt/aqt/deckbrowser.py:231
+#: ../qt/aqt/deckbrowser.py:232
 msgid "Delete Deck"
 msgstr "Slet kortsæt"
 
@@ -1066,7 +1076,7 @@ msgstr "Hetning lykkedes. Genstart venligst Anki."
 msgid "Downloading from AnkiWeb..."
 msgstr "Henter fra AnkiWeb..."
 
-#: ../qt/aqt/browser.py:424 ../qt/aqt/deckbrowser.py:140
+#: ../qt/aqt/browser.py:424 ../qt/aqt/deckbrowser.py:141
 msgid "Due"
 msgstr "Forfalden"
 
@@ -1313,7 +1323,7 @@ msgstr "Fuld synkr..."
 msgid "General"
 msgstr "Generelt"
 
-#: ../qt/aqt/deckbrowser.py:255
+#: ../qt/aqt/deckbrowser.py:256
 msgid "Get Shared"
 msgstr "Hent delte"
 
@@ -1386,11 +1396,11 @@ msgstr "Se bort fra denne opdatering"
 msgid "Import"
 msgstr "Importér"
 
-#: ../qt/aqt/deckbrowser.py:257
+#: ../qt/aqt/deckbrowser.py:258
 msgid "Import File"
 msgstr "Importer fil"
 
-#: ../qt/aqt/importing.py:155 ../qt/aqt/importing.py:303
+#: ../qt/aqt/importing.py:155 ../qt/aqt/importing.py:306
 msgid "Import failed.\n"
 msgstr "Import mislykkedes.\n"
 
@@ -1404,7 +1414,7 @@ msgstr "Import muligheder"
 
 #: ../qt/aqt/importing.py:165
 msgid "Importing complete."
-msgstr ""
+msgstr "Import er fuldført."
 
 #: ../qt/aqt/main.py:822
 msgid "In media folder but not used by any cards:"
@@ -1466,7 +1476,7 @@ msgstr "Det er blevet suspenderet."
 msgid "Italic text (Ctrl+I)"
 msgstr "Kursiv tekst (Ctrl+I)"
 
-#: ../qt/aqt/webview.py:134
+#: ../qt/aqt/webview.py:138
 #, python-format
 msgid "JS error on line %(a)d: %(b)s"
 msgstr "JS fejl på linie %(a)d: %(b)s"
@@ -1601,7 +1611,7 @@ msgstr "Navn:"
 msgid "Network"
 msgstr "Netværk"
 
-#: ../qt/aqt/browser.py:693 ../qt/aqt/deckbrowser.py:140
+#: ../qt/aqt/browser.py:693 ../qt/aqt/deckbrowser.py:141
 #: ../qt/aqt/overview.py:131
 msgid "New"
 msgstr "Nyt"
@@ -1618,7 +1628,7 @@ msgstr "Nyt interval"
 msgid "New cards/day"
 msgstr "Nye kort / dag"
 
-#: ../qt/aqt/deckbrowser.py:208
+#: ../qt/aqt/deckbrowser.py:209
 msgid "New deck name:"
 msgstr "Nyt kortsætnavn:"
 
@@ -1762,11 +1772,11 @@ msgstr "Adgangskoderne stemmer ikke overens"
 
 #: ../qt/aqt/editor.py:1131
 msgid "Paste"
-msgstr ""
+msgstr "Indsæt"
 
 #: ../qt/aqt/forms/preferences.py:243
 msgid "Paste clipboard images as PNG"
-msgstr ""
+msgstr "Indsæt billeder fra udklipsholder som PNG"
 
 #: ../qt/aqt/forms/reschedule.py:77
 msgid "Place at end of new card queue"
@@ -1794,11 +1804,11 @@ msgstr "Installér venligst PyAudio"
 
 #: ../qt/aqt/errors.py:54
 msgid "Please install mplayer"
-msgstr ""
+msgstr "Installér venligst mplayer"
 
 #: ../qt/aqt/main.py:694
 msgid "Please name your cram deck:"
-msgstr "Navngiv dit terpe kortsæt:"
+msgstr "Navngiv dit terpe-kortsæt:"
 
 #: ../qt/aqt/preferences.py:14
 msgid "Please open a profile first."
@@ -1915,13 +1925,13 @@ msgstr ""
 "Fjernelse af denne korttype ville betyde at én eller flere noter blev "
 "slettet. Opret venligst en ny korttype først."
 
-#: ../qt/aqt/deckbrowser.py:198 ../qt/aqt/deckconf.py:73
+#: ../qt/aqt/deckbrowser.py:199 ../qt/aqt/deckconf.py:73
 #: ../qt/aqt/models.py:35 ../qt/aqt/forms/fields.py:105
 #: ../qt/aqt/forms/profiles.py:81
 msgid "Rename"
 msgstr "Omdøb"
 
-#: ../qt/aqt/deckbrowser.py:205
+#: ../qt/aqt/deckbrowser.py:206
 msgid "Rename Deck"
 msgstr "Omdøg kortsæt"
 
@@ -2043,7 +2053,7 @@ msgstr "Shift+Alt+e"
 msgid "Shift+Alt+m"
 msgstr "Shift+Alt+m"
 
-#: ../qt/aqt/deckbrowser.py:263 ../qt/aqt/main.py:389
+#: ../qt/aqt/deckbrowser.py:264 ../qt/aqt/main.py:389
 #: ../qt/aqt/overview.py:186 ../qt/aqt/reviewer.py:527
 #: ../qt/aqt/reviewer.py:537 ../qt/aqt/reviewer.py:595 ../qt/aqt/toolbar.py:38
 #: ../qt/aqt/toolbar.py:39 ../qt/aqt/toolbar.py:40 ../qt/aqt/toolbar.py:41
@@ -2104,6 +2114,10 @@ msgstr "Mellemrum"
 #: ../qt/aqt/forms/dconf.py:348
 msgid "Space siblings by up to"
 msgstr "Mellemsøskende op til"
+
+#: ../qt/aqt/clayout.py:190
+msgid "Specific Deck..."
+msgstr "Angiv stak ..."
 
 #: ../qt/aqt/forms/reposition.py:73
 msgid "Start position:"
@@ -2256,7 +2270,7 @@ msgstr ""
 msgid "The default configuration can't be removed."
 msgstr "Standardkonfigurationen kan ikke fjernes."
 
-#: ../qt/aqt/deckbrowser.py:230
+#: ../qt/aqt/deckbrowser.py:231
 msgid "The default deck can't be deleted."
 msgstr "Standardkortsættet kan ikke slettes."
 
@@ -2272,6 +2286,8 @@ msgstr "Det første felt af denne notetype skal være afbildet."
 msgid ""
 "The front of this card is empty. Please run Tools>Maintenance>Empty Cards."
 msgstr ""
+"Forsiden af dette kort er tomt. Kør venligst Værktøjer>Vedligehold>Tomme "
+"kort."
 
 #: ../qt/aqt/about.py:34
 msgid ""
@@ -2327,12 +2343,16 @@ msgid ""
 "types,\n"
 "such as 'card:Card 1'."
 msgstr ""
+"Denne kolonne kan ikke sorteres, men du kan stadig søge efter \n"
+"individuelle korttpyer, så som 'card:Card 1'."
 
 #: ../qt/aqt/browser.py:561
 msgid ""
 "This column can't be sorted on, but you can search for specific decks\n"
 "by clicking on one on the left."
 msgstr ""
+"Denne kolonne kan ikke sorteres, men du kan søge efter specifikke stakke\n"
+"ved at klikke på én til venstre."
 
 #: ../qt/aqt/utils.py:266
 msgid "This file exists. Are you sure you want to overwrite it?"
@@ -2393,6 +2413,10 @@ msgstr "Type"
 #, python-format
 msgid "Type answer: unknown field %s"
 msgstr "Skriv svar: ukendt felt %s"
+
+#: ../qt/aqt/importing.py:303
+msgid "Unable to import from a read-only file."
+msgstr "Kan ikke importere fra en skrivebeskyttet fil."
 
 #: ../qt/aqt/editor.py:410
 msgid "Underline text (Ctrl+U)"
