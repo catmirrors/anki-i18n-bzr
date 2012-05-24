@@ -7,16 +7,16 @@ msgid ""
 msgstr ""
 "Project-Id-Version: anki 0.9.9.8.4\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2012-05-19 14:33+0900\n"
-"PO-Revision-Date: 2012-05-15 08:09+0000\n"
-"Last-Translator: Kaminix <Unknown>\n"
+"POT-Creation-Date: 2012-05-22 10:40+0900\n"
+"PO-Revision-Date: 2012-05-23 15:41+0000\n"
+"Last-Translator: Guybrush88 <Unknown>\n"
 "Language-Team: Swedish <tp-sv@listor.tp-sv.se>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Launchpad-Export-Date: 2012-05-20 04:45+0000\n"
-"X-Generator: Launchpad (build 15259)\n"
+"X-Launchpad-Export-Date: 2012-05-24 11:16+0000\n"
+"X-Generator: Launchpad (build 15288)\n"
 "X-Poedit-Country: SWEDEN\n"
 "X-Poedit-Language: Swedish\n"
 
@@ -56,7 +56,7 @@ msgstr "%d anteckningar importerade."
 msgid "%d reviews"
 msgstr "%d repetitioner."
 
-#: ../lib/anki/models.py:190
+#: ../lib/anki/models.py:195
 #, python-format
 msgid "%s copy"
 msgstr "%s-kopia"
@@ -244,7 +244,7 @@ msgstr "Svar"
 #: ../lib/anki/importing/noteimp.py:115
 #, python-format
 msgid "Appeared twice in file: %s"
-msgstr ""
+msgstr "Hittades två gånger i filen: %s"
 
 #: ../lib/anki/stats.py:173
 msgid "Average"
@@ -306,15 +306,15 @@ msgid "Center"
 msgstr "Centrera"
 
 #: ../lib/anki/stdmodels.py:34 ../lib/anki/stdmodels.py:41
-#: ../lib/anki/stdmodels.py:54 ../lib/anki/storage.py:145
+#: ../lib/anki/stdmodels.py:54 ../lib/anki/storage.py:149
 msgid "Cloze"
-msgstr ""
+msgstr "Stäng"
 
-#: ../lib/anki/collection.py:614
+#: ../lib/anki/collection.py:616
 msgid "Collection is corrupt. Please see the manual."
 msgstr "Samlingen korrupt. Var vänlig se manualen."
 
-#: ../lib/anki/sched.py:961
+#: ../lib/anki/sched.py:1042
 msgid "Congratulations! You have finished this deck for now."
 msgstr "Grattis! Du är klar med den här kortleken för idag."
 
@@ -344,7 +344,7 @@ msgstr "Kumulativa Svar"
 msgid "Cumulative Cards"
 msgstr "Kumulativa Kort"
 
-#: ../lib/anki/collection.py:639
+#: ../lib/anki/collection.py:641
 msgid "Database rebuilt and optimized."
 msgstr "Databasen återuppbyggd och optimerad."
 
@@ -360,7 +360,7 @@ msgstr "Kortlek"
 msgid "Decreasing intervals"
 msgstr "Minskande intervaller"
 
-#: ../lib/anki/decks.py:46 ../lib/anki/storage.py:251
+#: ../lib/anki/decks.py:49 ../lib/anki/storage.py:255
 msgid "Default"
 msgstr "Förvalt"
 
@@ -378,7 +378,7 @@ msgstr "Inlärningsgrad"
 
 #: ../lib/anki/importing/noteimp.py:149
 msgid "Empty cards found. Please run Tools>Maintenance>Empty Cards."
-msgstr ""
+msgstr "Tomma kort har hittats. Var god kör Verktyg>Underhåll>Tomma Kort."
 
 #: ../lib/anki/importing/noteimp.py:109
 #, python-format
@@ -468,7 +468,7 @@ msgstr "Senaste Repetition"
 
 #: ../lib/anki/stats.py:226 ../lib/anki/stats.py:240
 msgid "Learn"
-msgstr ""
+msgstr "Under inlärning"
 
 #: ../lib/anki/stats.py:438
 msgid "Learning"
@@ -551,7 +551,7 @@ msgstr "Slumpmässig"
 msgid "Relearn"
 msgstr "Under återinlärning"
 
-#: ../lib/anki/collection.py:572
+#: ../lib/anki/collection.py:573
 msgid "Review"
 msgstr "Repetera"
 
@@ -575,7 +575,7 @@ msgstr "Repetitioner"
 msgid "Right"
 msgstr "Höger"
 
-#: ../lib/anki/collection.py:641
+#: ../lib/anki/collection.py:643
 #, python-format
 msgid "Saved %dKB."
 msgstr "Minskad med %dKB."
@@ -612,7 +612,7 @@ msgstr "Text"
 msgid "Text separated by tabs or semicolons (*)"
 msgstr "Text separerad med tabbar eller semikolon (*)"
 
-#: ../lib/anki/decks.py:197
+#: ../lib/anki/decks.py:207
 msgid "That deck already exists."
 msgstr "Kortleken existerar redan."
 
@@ -636,20 +636,27 @@ msgstr "Antalet gånger du tryckt på varje knapp."
 msgid "The time taken to answer the questions."
 msgstr "Tiden det tagit att besvara frågorna."
 
-#: ../lib/anki/sched.py:972
+#: ../lib/anki/sched.py:1053
 msgid ""
 "There are more new cards available, but the daily limit has been\n"
 "reached. You can increase the limit in the options, but please\n"
 "bear in mind that the more new cards you introduce, the higher\n"
 "your short-term review workload will become."
 msgstr ""
+"Det finns flera nya kort tillgängliga, men gränsen för antalet nya kort\n"
+"du får studera per dag är nådd. Du kan ändra detta i inställningarna\n"
+"för den här gruppen, men ha i åtanke att antalet repetitioner per\n"
+"dag kommer öka den närmsta tiden om du gör detta."
 
-#: ../lib/anki/sched.py:967
+#: ../lib/anki/sched.py:1048
 msgid ""
 "Today's review limit has been reached, but there are still cards\n"
 "waiting to be reviewed. For optimum memory, consider increasing\n"
 "the daily limit in the options."
 msgstr ""
+"Gränsen för hur många kort du får repetera per dag är nådd,\n"
+"men det finns fortfarande kort att repetera. För optimal inlärning\n"
+"överväg att öka gränsen i inställningarna för den här gruppen."
 
 #: ../lib/anki/stats.py:172 ../lib/anki/stats.py:275
 msgid "Total"
@@ -678,9 +685,9 @@ msgstr "Unga"
 
 #: ../lib/anki/stats.py:558
 msgid "Young+Learn"
-msgstr ""
+msgstr "Unga+Nya"
 
-#: ../lib/anki/decks.py:338
+#: ../lib/anki/decks.py:348
 msgid "[no deck]"
 msgstr "[ingen kortlek]"
 
