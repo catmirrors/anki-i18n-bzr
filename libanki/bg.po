@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: anki\n"
 "Report-Msgid-Bugs-To: FULL NAME <EMAIL@ADDRESS>\n"
-"POT-Creation-Date: 2012-05-22 10:40+0900\n"
+"POT-Creation-Date: 2012-05-25 12:02+0900\n"
 "PO-Revision-Date: 2011-10-21 22:28+0000\n"
 "Last-Translator: Guybrush88 <Unknown>\n"
 "Language-Team: Bulgarian <bg@li.org>\n"
@@ -15,14 +15,14 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Launchpad-Export-Date: 2012-05-24 11:15+0000\n"
+"X-Launchpad-Export-Date: 2012-05-25 04:44+0000\n"
 "X-Generator: Launchpad (build 15288)\n"
 
-#: ../lib/anki/stats.py:520 ../lib/anki/stats.py:527
+#: ../lib/anki/stats.py:523 ../lib/anki/stats.py:530
 msgid "% Correct"
 msgstr ""
 
-#: ../lib/anki/stats.py:730
+#: ../lib/anki/stats.py:733
 #, python-format
 msgid "%(a)d %(b)s/day"
 msgstr ""
@@ -32,7 +32,7 @@ msgstr ""
 msgid "%(a)d notes added, %(b)d notes updated."
 msgstr ""
 
-#: ../lib/anki/stats.py:275
+#: ../lib/anki/stats.py:276
 #, python-format
 msgid "%(tot)s %(unit)s"
 msgstr ""
@@ -48,12 +48,12 @@ msgstr ""
 msgid "%d notes imported."
 msgstr ""
 
-#: ../lib/anki/stats.py:172
+#: ../lib/anki/stats.py:173
 #, python-format
 msgid "%d reviews"
 msgstr ""
 
-#: ../lib/anki/models.py:195
+#: ../lib/anki/models.py:199
 #, python-format
 msgid "%s copy"
 msgstr "%s копиране"
@@ -181,38 +181,42 @@ msgstr ""
 msgid "(cram)"
 msgstr ""
 
-#: ../lib/anki/stats.py:524
+#: ../lib/anki/stats.py:527
 msgid "10AM"
 msgstr ""
 
-#: ../lib/anki/stats.py:525
+#: ../lib/anki/stats.py:528
 msgid "10PM"
 msgstr ""
 
-#: ../lib/anki/stats.py:525
+#: ../lib/anki/stats.py:528
 msgid "3AM"
 msgstr ""
 
-#: ../lib/anki/stats.py:524
+#: ../lib/anki/stats.py:527
 msgid "4AM"
 msgstr ""
 
-#: ../lib/anki/stats.py:525
+#: ../lib/anki/stats.py:528
 msgid "4PM"
 msgstr ""
 
-#: ../lib/anki/stats.py:587
+#: ../lib/anki/stats.py:590
 msgid ":"
 msgstr ""
 
-#: ../lib/anki/stats.py:268
+#: ../lib/anki/stats.py:269
 #, python-format
 msgid "<b>%(pct)d%%</b> (%(x)s of %(y)s)"
 msgstr ""
 
-#: ../lib/anki/stats.py:575
+#: ../lib/anki/consts.py:88
+msgid "<select preset>"
+msgstr ""
+
+#: ../lib/anki/stats.py:578
 msgid ""
-"A card's <i>ease factor</i> is the size of the next interval when you answer "
+"A card's <i>factor</i> is the size of the next interval when you answer "
 "\"good\" on a review."
 msgstr ""
 
@@ -228,11 +232,11 @@ msgstr ""
 msgid "Anki 2.0 Deck"
 msgstr ""
 
-#: ../lib/anki/stats.py:435
+#: ../lib/anki/stats.py:436
 msgid "Answer Buttons"
 msgstr ""
 
-#: ../lib/anki/stats.py:230 ../lib/anki/stats.py:443 ../lib/anki/stats.py:521
+#: ../lib/anki/stats.py:231 ../lib/anki/stats.py:444 ../lib/anki/stats.py:524
 msgid "Answers"
 msgstr ""
 
@@ -241,23 +245,23 @@ msgstr ""
 msgid "Appeared twice in file: %s"
 msgstr ""
 
-#: ../lib/anki/stats.py:173
+#: ../lib/anki/stats.py:174
 msgid "Average"
 msgstr ""
 
-#: ../lib/anki/stats.py:51
+#: ../lib/anki/stats.py:52
 msgid "Average Time"
 msgstr ""
 
-#: ../lib/anki/stats.py:572
-msgid "Average ease factor"
+#: ../lib/anki/stats.py:575
+msgid "Average factor"
 msgstr ""
 
-#: ../lib/anki/stats.py:395
+#: ../lib/anki/stats.py:396
 msgid "Average interval"
 msgstr ""
 
-#: ../lib/anki/stats.py:280
+#: ../lib/anki/stats.py:281
 msgid "Average over studied"
 msgstr ""
 
@@ -273,15 +277,15 @@ msgstr "Основна"
 msgid "Card 1"
 msgstr ""
 
-#: ../lib/anki/stats.py:55
+#: ../lib/anki/stats.py:56
 msgid "Card Type"
 msgstr ""
 
-#: ../lib/anki/stats.py:617
+#: ../lib/anki/stats.py:620
 msgid "Cards"
 msgstr ""
 
-#: ../lib/anki/stats.py:578
+#: ../lib/anki/stats.py:581
 msgid "Cards Types"
 msgstr ""
 
@@ -293,80 +297,76 @@ msgid ""
 "\n"
 msgstr ""
 
-#: ../lib/anki/consts.py:68
+#: ../lib/anki/consts.py:69
 msgid "Center"
 msgstr "Център"
 
 #: ../lib/anki/stdmodels.py:34 ../lib/anki/stdmodels.py:41
-#: ../lib/anki/stdmodels.py:54 ../lib/anki/storage.py:149
+#: ../lib/anki/stdmodels.py:54 ../lib/anki/storage.py:181
 msgid "Cloze"
 msgstr ""
 
-#: ../lib/anki/collection.py:616
+#: ../lib/anki/collection.py:618
 msgid "Collection is corrupt. Please see the manual."
 msgstr ""
 
-#: ../lib/anki/sched.py:1042
+#: ../lib/anki/sched.py:1071
 msgid "Congratulations! You have finished this deck for now."
 msgstr ""
 
-#: ../lib/anki/stats.py:463
+#: ../lib/anki/stats.py:464
 #, python-format
 msgid "Correct: <b>%(pct)0.2f%%</b><br>(%(good)d of %(tot)d)"
 msgstr ""
 
-#: ../lib/anki/stats.py:227 ../lib/anki/stats.py:241
+#: ../lib/anki/stats.py:228 ../lib/anki/stats.py:242
 msgid "Cram"
 msgstr ""
 
-#: ../lib/anki/stats.py:155
+#: ../lib/anki/stats.py:156
 msgid "Cumulative"
 msgstr ""
 
-#: ../lib/anki/stats.py:249
+#: ../lib/anki/stats.py:250
 #, python-format
 msgid "Cumulative %s"
 msgstr ""
 
-#: ../lib/anki/stats.py:231
+#: ../lib/anki/stats.py:232
 msgid "Cumulative Answers"
 msgstr ""
 
-#: ../lib/anki/stats.py:164
+#: ../lib/anki/stats.py:165
 msgid "Cumulative Cards"
 msgstr ""
 
-#: ../lib/anki/collection.py:641
+#: ../lib/anki/collection.py:643
 msgid "Database rebuilt and optimized."
 msgstr ""
 
-#: ../lib/anki/stats.py:267
+#: ../lib/anki/stats.py:268
 msgid "Days studied"
 msgstr ""
 
-#: ../lib/anki/stats.py:57
+#: ../lib/anki/stats.py:58
 msgid "Deck"
 msgstr ""
 
-#: ../lib/anki/consts.py:78
+#: ../lib/anki/consts.py:79
 msgid "Decreasing intervals"
 msgstr ""
 
-#: ../lib/anki/decks.py:49 ../lib/anki/storage.py:255
+#: ../lib/anki/decks.py:48 ../lib/anki/storage.py:287
 msgid "Default"
 msgstr ""
 
-#: ../lib/anki/stats.py:386
+#: ../lib/anki/stats.py:387
 msgid "Delays until reviews are shown again."
 msgstr ""
 
 #: ../lib/anki/stats.py:42
 msgid "Due"
 msgstr "Насрочено"
-
-#: ../lib/anki/stats.py:44
-msgid "Ease"
-msgstr "Освобожд."
 
 #: ../lib/anki/importing/noteimp.py:149
 msgid "Empty cards found. Please run Tools>Maintenance>Empty Cards."
@@ -391,8 +391,8 @@ msgstr ""
 msgid "Extra"
 msgstr ""
 
-#: ../lib/anki/consts.py:80
-msgid "Failed today"
+#: ../lib/anki/stats.py:45
+msgid "Factor"
 msgstr ""
 
 #: ../lib/anki/importing/anki1.py:17
@@ -404,7 +404,7 @@ msgstr ""
 msgid "First Review"
 msgstr ""
 
-#: ../lib/anki/stats.py:158
+#: ../lib/anki/stats.py:159
 msgid "Forecast"
 msgstr ""
 
@@ -416,39 +416,39 @@ msgstr ""
 msgid "Have you installed latex and dvipng?"
 msgstr "Инсталирали ли сте latex и dvipng?"
 
-#: ../lib/anki/stats.py:573
-msgid "Highest ease factor"
+#: ../lib/anki/stats.py:576
+msgid "Highest factor"
 msgstr ""
 
-#: ../lib/anki/stats.py:517
+#: ../lib/anki/stats.py:520
 msgid "Hourly Breakdown"
 msgstr ""
 
-#: ../lib/anki/stats.py:246
+#: ../lib/anki/stats.py:247
 msgid "Hours"
 msgstr ""
 
-#: ../lib/anki/stats.py:528
+#: ../lib/anki/stats.py:531
 msgid "Hours with less than 30 reviews are not shown."
 msgstr ""
 
-#: ../lib/anki/stats.py:282
+#: ../lib/anki/stats.py:283
 msgid "If you studied every day"
 msgstr ""
 
-#: ../lib/anki/consts.py:77
+#: ../lib/anki/consts.py:78
 msgid "Increasing intervals"
 msgstr ""
 
-#: ../lib/anki/stats.py:43
+#: ../lib/anki/stats.py:44
 msgid "Interval"
 msgstr "Интервал"
 
-#: ../lib/anki/stats.py:385
+#: ../lib/anki/stats.py:386
 msgid "Intervals"
 msgstr ""
 
-#: ../lib/anki/stats.py:46
+#: ../lib/anki/stats.py:47
 msgid "Lapses"
 msgstr ""
 
@@ -456,36 +456,36 @@ msgstr ""
 msgid "Latest Review"
 msgstr ""
 
-#: ../lib/anki/stats.py:226 ../lib/anki/stats.py:240
+#: ../lib/anki/stats.py:227 ../lib/anki/stats.py:241
 msgid "Learn"
 msgstr ""
 
-#: ../lib/anki/stats.py:438
+#: ../lib/anki/stats.py:439
 msgid "Learning"
 msgstr ""
 
-#: ../lib/anki/consts.py:69
+#: ../lib/anki/consts.py:70
 msgid "Left"
 msgstr "Отляво"
 
-#: ../lib/anki/stats.py:396
+#: ../lib/anki/stats.py:397
 msgid "Longest interval"
 msgstr ""
 
-#: ../lib/anki/stats.py:571
-msgid "Lowest ease factor"
+#: ../lib/anki/stats.py:574
+msgid "Lowest factor"
 msgstr ""
 
-#: ../lib/anki/stats.py:150 ../lib/anki/stats.py:223 ../lib/anki/stats.py:237
-#: ../lib/anki/stats.py:440 ../lib/anki/stats.py:557
+#: ../lib/anki/stats.py:151 ../lib/anki/stats.py:224 ../lib/anki/stats.py:238
+#: ../lib/anki/stats.py:441 ../lib/anki/stats.py:560
 msgid "Mature"
 msgstr ""
 
-#: ../lib/anki/stats.py:243
+#: ../lib/anki/stats.py:244
 msgid "Minutes"
 msgstr ""
 
-#: ../lib/anki/consts.py:61
+#: ../lib/anki/consts.py:62
 msgid "Mix new cards and reviews"
 msgstr ""
 
@@ -493,11 +493,11 @@ msgstr ""
 msgid "Mnemosyne 2.0 Deck (*.db)"
 msgstr ""
 
-#: ../lib/anki/consts.py:79
+#: ../lib/anki/consts.py:80
 msgid "Most lapses"
 msgstr ""
 
-#: ../lib/anki/stats.py:56
+#: ../lib/anki/stats.py:57
 msgid "Note Type"
 msgstr ""
 
@@ -505,7 +505,7 @@ msgstr ""
 msgid "Notes in Plain Text"
 msgstr ""
 
-#: ../lib/anki/consts.py:75
+#: ../lib/anki/consts.py:76
 msgid "Oldest seen first"
 msgstr ""
 
@@ -525,72 +525,92 @@ msgstr ""
 msgid "Packaged Anki Deck (*.apkg)"
 msgstr ""
 
-#: ../lib/anki/stats.py:387
+#: ../lib/anki/stats.py:388
 msgid "Percentage"
 msgstr ""
 
-#: ../lib/anki/stats.py:54
+#: ../lib/anki/stats.py:55
 msgid "Position"
 msgstr ""
 
-#: ../lib/anki/consts.py:76
+#: ../lib/anki/consts.py:89
+msgid "Preview new cards"
+msgstr ""
+
+#: ../lib/anki/consts.py:77
 msgid "Random"
 msgstr ""
 
-#: ../lib/anki/stats.py:225 ../lib/anki/stats.py:239
+#: ../lib/anki/stats.py:226 ../lib/anki/stats.py:240
 msgid "Relearn"
 msgstr ""
 
-#: ../lib/anki/collection.py:573
+#: ../lib/anki/collection.py:575
 msgid "Review"
 msgstr ""
 
-#: ../lib/anki/stats.py:206
+#: ../lib/anki/stats.py:207
 msgid "Review Count"
 msgstr ""
 
-#: ../lib/anki/stats.py:207
+#: ../lib/anki/stats.py:208
 msgid "Review Time"
 msgstr ""
 
-#: ../lib/anki/stats.py:518
+#: ../lib/anki/consts.py:93
+msgid "Review ahead by two days"
+msgstr ""
+
+#: ../lib/anki/consts.py:97
+msgid "Review due cards with tag 'important'"
+msgstr ""
+
+#: ../lib/anki/stats.py:521
 msgid "Review success rate for each hour of the day."
 msgstr ""
 
-#: ../lib/anki/stats.py:45 ../lib/anki/stats.py:527
+#: ../lib/anki/consts.py:91
+msgid "Review today's forgotten cards"
+msgstr ""
+
+#: ../lib/anki/stats.py:46 ../lib/anki/stats.py:530
 msgid "Reviews"
 msgstr "Прегледи"
 
-#: ../lib/anki/consts.py:70
+#: ../lib/anki/consts.py:71
 msgid "Right"
 msgstr "Отдясно"
 
-#: ../lib/anki/collection.py:643
+#: ../lib/anki/collection.py:645
 #, python-format
 msgid "Saved %dKB."
 msgstr ""
 
-#: ../lib/anki/consts.py:62
+#: ../lib/anki/consts.py:63
 msgid "Show new cards after reviews"
 msgstr ""
 
-#: ../lib/anki/consts.py:63
+#: ../lib/anki/consts.py:64
 msgid "Show new cards before reviews"
 msgstr ""
 
-#: ../lib/anki/consts.py:56
+#: ../lib/anki/consts.py:57
 msgid "Show new cards in order added"
 msgstr ""
 
-#: ../lib/anki/consts.py:55
+#: ../lib/anki/consts.py:56
 msgid "Show new cards in random order"
+msgstr ""
+
+#: ../lib/anki/consts.py:95
+msgid "Study all cards in random order"
 msgstr ""
 
 #: ../lib/anki/importing/__init__.py:18
 msgid "Supermemo XML export (*.xml)"
 msgstr ""
 
-#: ../lib/anki/stats.py:560
+#: ../lib/anki/stats.py:563
 msgid "Suspended"
 msgstr ""
 
@@ -602,31 +622,31 @@ msgstr ""
 msgid "Text separated by tabs or semicolons (*)"
 msgstr ""
 
-#: ../lib/anki/decks.py:207
+#: ../lib/anki/decks.py:210
 msgid "That deck already exists."
 msgstr ""
 
-#: ../lib/anki/stats.py:579
+#: ../lib/anki/stats.py:582
 msgid "The division of cards in your deck(s)."
 msgstr ""
 
-#: ../lib/anki/stats.py:229
+#: ../lib/anki/stats.py:230
 msgid "The number of questions you have answered."
 msgstr ""
 
-#: ../lib/anki/stats.py:159
+#: ../lib/anki/stats.py:160
 msgid "The number of reviews due in the future."
 msgstr ""
 
-#: ../lib/anki/stats.py:436
+#: ../lib/anki/stats.py:437
 msgid "The number of times you have pressed each button."
 msgstr ""
 
-#: ../lib/anki/stats.py:248
+#: ../lib/anki/stats.py:249
 msgid "The time taken to answer the questions."
 msgstr ""
 
-#: ../lib/anki/sched.py:1053
+#: ../lib/anki/sched.py:1082
 msgid ""
 "There are more new cards available, but the daily limit has been\n"
 "reached. You can increase the limit in the options, but please\n"
@@ -634,67 +654,67 @@ msgid ""
 "your short-term review workload will become."
 msgstr ""
 
-#: ../lib/anki/sched.py:1048
+#: ../lib/anki/sched.py:1077
 msgid ""
 "Today's review limit has been reached, but there are still cards\n"
 "waiting to be reviewed. For optimum memory, consider increasing\n"
 "the daily limit in the options."
 msgstr ""
 
-#: ../lib/anki/stats.py:172 ../lib/anki/stats.py:275
+#: ../lib/anki/stats.py:173 ../lib/anki/stats.py:276
 msgid "Total"
 msgstr ""
 
-#: ../lib/anki/stats.py:52
+#: ../lib/anki/stats.py:53
 msgid "Total Time"
 msgstr ""
 
-#: ../lib/anki/stats.py:567
+#: ../lib/anki/stats.py:570
 msgid "Total cards"
 msgstr ""
 
-#: ../lib/anki/stats.py:568
+#: ../lib/anki/stats.py:571
 msgid "Total notes"
 msgstr ""
 
-#: ../lib/anki/stats.py:559
+#: ../lib/anki/stats.py:562
 msgid "Unseen"
 msgstr ""
 
-#: ../lib/anki/stats.py:151 ../lib/anki/stats.py:224 ../lib/anki/stats.py:238
-#: ../lib/anki/stats.py:439
+#: ../lib/anki/stats.py:152 ../lib/anki/stats.py:225 ../lib/anki/stats.py:239
+#: ../lib/anki/stats.py:440
 msgid "Young"
 msgstr ""
 
-#: ../lib/anki/stats.py:558
+#: ../lib/anki/stats.py:561
 msgid "Young+Learn"
 msgstr ""
 
-#: ../lib/anki/decks.py:348
+#: ../lib/anki/decks.py:351
 msgid "[no deck]"
 msgstr ""
 
-#: ../lib/anki/stats.py:630
+#: ../lib/anki/stats.py:633
 msgid "d"
 msgstr ""
 
-#: ../lib/anki/stats.py:272
+#: ../lib/anki/stats.py:273
 msgid "hours"
 msgstr ""
 
-#: ../lib/anki/stats.py:630
+#: ../lib/anki/stats.py:633
 msgid "m"
 msgstr ""
 
-#: ../lib/anki/stats.py:250
+#: ../lib/anki/stats.py:251
 msgid "minutes"
 msgstr ""
 
-#: ../lib/anki/stats.py:174 ../lib/anki/stats.py:233
+#: ../lib/anki/stats.py:175 ../lib/anki/stats.py:234
 msgid "reviews"
 msgstr ""
 
-#: ../lib/anki/stats.py:630
+#: ../lib/anki/stats.py:633
 msgid "w"
 msgstr ""
 
@@ -705,3 +725,6 @@ msgstr ""
 #: ../lib/anki/stdmodels.py:21
 msgid "{{Front}}"
 msgstr ""
+
+#~ msgid "Ease"
+#~ msgstr "Освобожд."
