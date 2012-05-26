@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: anki 0.9.9.8.4\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2012-05-22 10:40+0900\n"
+"POT-Creation-Date: 2012-05-25 12:02+0900\n"
 "PO-Revision-Date: 2012-05-23 15:57+0000\n"
 "Last-Translator: Guybrush88 <Unknown>\n"
 "Language-Team: Swedish <tp-sv@listor.tp-sv.se>\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Launchpad-Export-Date: 2012-05-24 11:15+0000\n"
+"X-Launchpad-Export-Date: 2012-05-26 05:11+0000\n"
 "X-Generator: Launchpad (build 15288)\n"
 "X-Poedit-Country: SWEDEN\n"
 "X-Poedit-Language: Swedish\n"
@@ -29,17 +29,25 @@ msgstr "  Stopp"
 msgid " (1 of %d)"
 msgstr ""
 
+#: ../qt/aqt/clayout.py:306
+msgid " (off)"
+msgstr ""
+
+#: ../qt/aqt/clayout.py:304
+msgid " (on)"
+msgstr ""
+
 #: ../qt/aqt/deckbrowser.py:240
 #, python-format
 msgid " It has %d cards."
 msgstr " Den har %d kort."
 
-#: ../qt/aqt/forms/dconf.py:338 ../qt/aqt/forms/dconf.py:343
-#: ../qt/aqt/forms/dconf.py:358 ../qt/aqt/forms/dyndconf.py:93
+#: ../qt/aqt/forms/dconf.py:353 ../qt/aqt/forms/dconf.py:355
+#: ../qt/aqt/forms/dconf.py:372
 msgid "%"
 msgstr "%"
 
-#: ../qt/aqt/browser.py:1150
+#: ../qt/aqt/browser.py:1161
 #, python-format
 msgid "%(a)d of %(b)d note updated"
 msgid_plural "%(a)d of %(b)d notes updated"
@@ -92,7 +100,7 @@ msgstr "%d kortlekar använder denna alternativgrupp"
 msgid "%d exported."
 msgstr "%d exporterades."
 
-#: ../qt/aqt/browser.py:477
+#: ../qt/aqt/browser.py:491
 #, python-format
 msgid "%d selected"
 msgid_plural "%d selected"
@@ -155,7 +163,7 @@ msgstr "&Guide..."
 msgid "&Help"
 msgstr "&Hjälp"
 
-#: ../qt/aqt/forms/importing.py:98
+#: ../qt/aqt/forms/importing.py:101
 msgid "&Import"
 msgstr "&Importera"
 
@@ -211,11 +219,11 @@ msgstr "&Ångra"
 msgid "&Unused Media..."
 msgstr "&Oanvända media..."
 
-#: ../qt/aqt/browser.py:258
+#: ../qt/aqt/browser.py:267
 msgid "(cram)"
 msgstr "(råplugga)"
 
-#: ../qt/aqt/browser.py:222 ../qt/aqt/browser.py:226
+#: ../qt/aqt/browser.py:225 ../qt/aqt/browser.py:229
 msgid "(new)"
 msgstr "(ny)"
 
@@ -224,15 +232,15 @@ msgstr "(ny)"
 msgid "(parent limit: %d)"
 msgstr ""
 
-#: ../qt/aqt/browser.py:266
+#: ../qt/aqt/browser.py:275
 msgid "(susp.)"
 msgstr "(lagd åt sidan)"
 
-#: ../qt/aqt/clayout.py:231
+#: ../qt/aqt/clayout.py:217
 msgid "(text is typed in here)"
 msgstr "(texten skrivs in här)"
 
-#: ../qt/aqt/clayout.py:233
+#: ../qt/aqt/clayout.py:219
 msgid "(typing comparison appears here)"
 msgstr "(jämförelse med inskrift visas här)"
 
@@ -244,9 +252,13 @@ msgstr "+"
 msgid "/"
 msgstr "/"
 
-#: ../qt/aqt/browser.py:822
+#: ../qt/aqt/browser.py:837
 msgid "0d"
 msgstr "0d"
+
+#: ../qt/aqt/forms/dyndconf.py:101
+msgid "1 10"
+msgstr ""
 
 #: ../qt/aqt/forms/stats.py:80
 msgid "1 month"
@@ -260,7 +272,7 @@ msgstr "1 år"
 msgid "<!--about diag--> and"
 msgstr ""
 
-#: ../qt/aqt/forms/preferences.py:238
+#: ../qt/aqt/forms/preferences.py:219
 msgid "<a href=\"backups\">Open backup folder</a>"
 msgstr "<a href=\"backups\">Öppna mappen för säkerhetskopior</a>"
 
@@ -269,11 +281,11 @@ msgstr "<a href=\"backups\">Öppna mappen för säkerhetskopior</a>"
 msgid "<a href='%s'>Visit website</a>"
 msgstr "<a href='%s'>Besök webbsajt</a>"
 
-#: ../qt/aqt/browser.py:803
+#: ../qt/aqt/browser.py:818
 msgid "<b>%Y-%m-%d</b> @ %H:%M"
 msgstr "<b>%Y-%m-%d</b> @ %H:%M"
 
-#: ../qt/aqt/forms/preferences.py:235
+#: ../qt/aqt/forms/preferences.py:216
 msgid ""
 "<b>Backups</b><br>Anki will create a backup of your collection each time it "
 "is closed or synchronized."
@@ -309,21 +321,15 @@ msgstr "<b>Begränsa till kortlek</b>:"
 msgid "<b>Line Size</b>:"
 msgstr "<b>Linjestorlek</b>:"
 
-#: ../qt/aqt/forms/preferences.py:231
-msgid ""
-"<b>Proxy</b><br>If your system needs a proxy to access the internet, enter "
-"your details below."
-msgstr ""
-
 #: ../qt/aqt/forms/findreplace.py:72
 msgid "<b>Replace With</b>:"
 msgstr "<b>Ersätt med</b>:"
 
-#: ../qt/aqt/forms/preferences.py:227
+#: ../qt/aqt/forms/preferences.py:211
 msgid "<b>Synchronisation</b>"
 msgstr "<b>Synkronisering</b>"
 
-#: ../qt/aqt/preferences.py:92
+#: ../qt/aqt/preferences.py:91
 msgid ""
 "<b>Synchronization</b><br>\n"
 "Not currently enabled; click the sync button in the main window to enable."
@@ -347,11 +353,11 @@ msgstr ""
 msgid "<h1>Anki Updated</h1>Anki %s has been released.<br><br>"
 msgstr "<h1>Ny version av Anki</h1>Anki %s har släppts.<br><br>"
 
-#: ../qt/aqt/importing.py:219
+#: ../qt/aqt/importing.py:215
 msgid "<ignored>"
 msgstr "<ignoreras>"
 
-#: ../qt/aqt/browser.py:450
+#: ../qt/aqt/browser.py:464
 msgid "<type here to search; hit enter to show current deck>"
 msgstr "<skriv här för att söka; tryck enter för att visa aktuell kortlek>"
 
@@ -372,26 +378,30 @@ msgstr ""
 msgid "About Anki"
 msgstr "Om Anki"
 
-#: ../qt/aqt/addcards.py:25 ../qt/aqt/addcards.py:55 ../qt/aqt/browser.py:1482
-#: ../qt/aqt/deckconf.py:69 ../qt/aqt/models.py:35 ../qt/aqt/toolbar.py:40
-#: ../qt/aqt/forms/addcards.py:63 ../qt/aqt/forms/fields.py:103
-#: ../qt/aqt/forms/profiles.py:80
+#: ../qt/aqt/addcards.py:25 ../qt/aqt/addcards.py:57 ../qt/aqt/browser.py:1497
+#: ../qt/aqt/deckconf.py:69 ../qt/aqt/models.py:35 ../qt/aqt/studydeck.py:28
+#: ../qt/aqt/toolbar.py:40 ../qt/aqt/forms/addcards.py:65
+#: ../qt/aqt/forms/fields.py:103 ../qt/aqt/forms/profiles.py:80
 msgid "Add"
 msgstr "Lägg till"
 
-#: ../qt/aqt/addcards.py:57
+#: ../qt/aqt/addcards.py:59
 msgid "Add (shortcut: ctrl+enter)"
 msgstr "Lägg till (genväg: ctrl+enter)"
 
-#: ../qt/aqt/editor.py:810
+#: ../qt/aqt/editor.py:774
 msgid "Add Media"
 msgstr "Lägg till media"
+
+#: ../qt/aqt/studydeck.py:30
+msgid "Add New Deck (Ctrl+N)"
+msgstr ""
 
 #: ../qt/aqt/forms/addmodel.py:49
 msgid "Add Note Type"
 msgstr "Lägg till anteckningstyp"
 
-#: ../qt/aqt/browser.py:951 ../qt/aqt/browser.py:1487
+#: ../qt/aqt/browser.py:958 ../qt/aqt/browser.py:1504
 msgid "Add Tags"
 msgstr "Lägg till etiketter"
 
@@ -404,7 +414,7 @@ msgstr "Lägg till nytt kort"
 msgid "Add: %s"
 msgstr "Lägg till: %s"
 
-#: ../qt/aqt/addcards.py:151
+#: ../qt/aqt/addcards.py:154
 msgid "Added"
 msgstr "Lade till"
 
@@ -412,11 +422,15 @@ msgstr "Lade till"
 msgid "Again"
 msgstr "Igen"
 
+#: ../qt/aqt/browser.py:706
+msgid "Again Today"
+msgstr ""
+
 #: ../qt/aqt/exporting.py:27
 msgid "All Decks"
 msgstr "Alla kortlekar"
 
-#: ../qt/aqt/browser.py:1120
+#: ../qt/aqt/browser.py:1131
 msgid "All Fields"
 msgstr "Alla fält"
 
@@ -427,7 +441,7 @@ msgstr ""
 "Alla kort, anteckningar och media för den här profilen kommer tas bort. Är "
 "du säker?"
 
-#: ../qt/aqt/editor.py:914
+#: ../qt/aqt/editor.py:878
 #, python-format
 msgid "An error occured while opening %s"
 msgstr "Ett fel uppstod när %s skulle öppnas"
@@ -451,7 +465,7 @@ msgstr ""
 msgid "Anki"
 msgstr "Anki"
 
-#: ../qt/aqt/upgrade.py:102
+#: ../qt/aqt/upgrade.py:110
 msgid ""
 "Anki 2 stores your decks in a new format. This wizard will automatically\n"
 "convert your decks to that format. Your decks will be backed up before\n"
@@ -466,7 +480,14 @@ msgstr ""
 "kommer\n"
 "dina kortlekar fortfarande vara användbara."
 
-#: ../qt/aqt/clayout.py:299
+#: ../qt/aqt/upgrade.py:62
+msgid ""
+"Anki 2.0 only supports automatic upgrading from Anki 1.2. To load old decks, "
+"please open them in Anki 1.2 to upgrade them, and then import them into Anki "
+"2.0."
+msgstr ""
+
+#: ../qt/aqt/clayout.py:285
 msgid ""
 "Anki couldn't find the line between the question and answer. Please adjust "
 "the template manually to switch the question and answer."
@@ -480,7 +501,7 @@ msgstr ""
 "Anki är ett vänligt, intelligent tidsfördelat inlärningssystem. Det är fritt "
 "och med öppen källkod."
 
-#: ../qt/aqt/profiles.py:112
+#: ../qt/aqt/profiles.py:109
 msgid ""
 "Anki is already running. Please close the existing copy or restart your "
 "computer."
@@ -516,11 +537,7 @@ msgid "AnkiWeb is too busy at the moment. Please try again in a few minutes."
 msgstr ""
 "AnkiWeb är för upptaget just nu. Vänligen försök igen om några minuter."
 
-#: ../qt/aqt/browser.py:417
-msgid "Answer"
-msgstr "Svar"
-
-#: ../qt/aqt/browser.py:1439
+#: ../qt/aqt/browser.py:1454
 msgid ""
 "Any cards mapped to nothing will be deleted. If a note has no remaining "
 "cards, it will be lost. Are you sure you want to continue?"
@@ -531,7 +548,7 @@ msgstr ""
 msgid "Are you sure you wish to delete %s?"
 msgstr ""
 
-#: ../qt/aqt/deckconf.py:230 ../qt/aqt/dyndeckconf.py:98
+#: ../qt/aqt/deckconf.py:231 ../qt/aqt/dyndeckconf.py:156
 msgid "At least one step is required."
 msgstr ""
 
@@ -539,26 +556,30 @@ msgstr ""
 msgid "At least one template is required."
 msgstr ""
 
-#: ../qt/aqt/editor.py:431
+#: ../qt/aqt/editor.py:432
 msgid "Attach pictures/audio/video (F3)"
 msgstr "Infoga bilder/ljud/video (F3)"
 
-#: ../qt/aqt/forms/importing.py:94
+#: ../qt/aqt/forms/importing.py:97
 msgid "Auto-detect file format"
 msgstr "Bestäm filformat automatiskt"
 
-#: ../qt/aqt/importing.py:134
+#: ../qt/aqt/importing.py:133
 #, python-format
 msgid "Auto-detected &delimiter: %s"
 msgstr "Automatiskt fastställd &fältavgränsare: %s"
 
-#: ../qt/aqt/forms/dconf.py:363
+#: ../qt/aqt/forms/dconf.py:377
 msgid "Automatically play audio"
 msgstr "Spela upp ljud automatiskt"
 
-#: ../qt/aqt/forms/preferences.py:229
+#: ../qt/aqt/forms/preferences.py:213
 msgid "Automatically sync on profile open/close"
 msgstr "Synka automatiskt när profil öppnas/stängs"
+
+#: ../qt/aqt/browser.py:429
+msgid "Back"
+msgstr ""
 
 #: ../qt/aqt/forms/preview.py:43
 msgid "Back Preview"
@@ -568,15 +589,15 @@ msgstr "Förhandsvisning för Baksida"
 msgid "Back Template"
 msgstr "Mall för Baksida"
 
-#: ../qt/aqt/forms/preferences.py:241
+#: ../qt/aqt/forms/preferences.py:222
 msgid "Backups"
 msgstr "Säkerhetskopior"
 
-#: ../qt/aqt/forms/preferences.py:226
+#: ../qt/aqt/forms/preferences.py:210
 msgid "Basic"
 msgstr "Grundläggande"
 
-#: ../qt/aqt/editor.py:405
+#: ../qt/aqt/editor.py:406
 msgid "Bold text (Ctrl+B)"
 msgstr "Fet text (Ctrl+B)"
 
@@ -592,7 +613,7 @@ msgstr "Bläddra && Installera"
 msgid "Browser"
 msgstr "Bläddrare"
 
-#: ../qt/aqt/browser.py:473
+#: ../qt/aqt/browser.py:487
 #, python-format
 msgid "Browser (%(cur)d card shown; %(sel)s)"
 msgid_plural "Browser (%(cur)d cards shown; %(sel)s)"
@@ -607,7 +628,7 @@ msgstr "Bläddraralternativ"
 msgid "Browser Options..."
 msgstr "Bläddraralternativ..."
 
-#: ../qt/aqt/dyndeckconf.py:19
+#: ../qt/aqt/dyndeckconf.py:21
 msgid "Build"
 msgstr "Bygge"
 
@@ -619,7 +640,7 @@ msgstr "Begrav"
 msgid "Bury Note"
 msgstr ""
 
-#: ../qt/aqt/importing.py:99
+#: ../qt/aqt/importing.py:98
 msgid ""
 "By default, Anki will detect the character between fields, such as\n"
 "a tab, comma, and so on. If Anki is detecting the character incorrectly,\n"
@@ -633,14 +654,18 @@ msgstr ""
 msgid "Cancel"
 msgstr "Avbryt"
 
-#: ../qt/aqt/browser.py:418
+#: ../qt/aqt/browser.py:430
 msgid "Card"
 msgstr "Kort"
 
-#: ../qt/aqt/clayout.py:275
+#: ../qt/aqt/clayout.py:261
 #, python-format
 msgid "Card %d"
 msgstr "Kort %d"
+
+#: ../qt/aqt/browser.py:1499
+msgid "Card Info (Ctrl+Shift+I)"
+msgstr ""
 
 #: ../qt/aqt/forms/browser.py:287
 msgid "Card List"
@@ -659,10 +684,6 @@ msgstr "Korttyper"
 msgid "Card Types for %s"
 msgstr "Korttyper för %s"
 
-#: ../qt/aqt/forms/dyndconf.py:91
-msgid "Card limit:"
-msgstr "Kortgräns:"
-
 #: ../qt/aqt/reviewer.py:619
 msgid "Card was a leech."
 msgstr "Kortet var en utsugare."
@@ -671,32 +692,32 @@ msgstr "Kortet var en utsugare."
 msgid "Cards"
 msgstr "Kort"
 
-#: ../qt/aqt/browser.py:922
-msgid "Cards can't be manually moved into a cram deck."
-msgstr "Kort kan inte flyttas till en hårdpluggskortlek manuellt."
+#: ../qt/aqt/browser.py:930
+msgid "Cards can't be manually moved into a filtered deck."
+msgstr ""
 
-#: ../qt/aqt/editor.py:402
+#: ../qt/aqt/editor.py:403
 msgid "Cards..."
 msgstr "Kort..."
 
-#: ../qt/aqt/importing.py:221
+#: ../qt/aqt/importing.py:217
 msgid "Change"
 msgstr "Ändra"
 
-#: ../qt/aqt/browser.py:1362
+#: ../qt/aqt/browser.py:1377
 #, python-format
 msgid "Change %s to:"
 msgstr "Ändra %s till:"
 
-#: ../qt/aqt/browser.py:1486
+#: ../qt/aqt/browser.py:924 ../qt/aqt/browser.py:933 ../qt/aqt/browser.py:1502
 msgid "Change Deck"
 msgstr "Byt kortlek"
 
-#: ../qt/aqt/browser.py:1445 ../qt/aqt/forms/changemodel.py:112
+#: ../qt/aqt/browser.py:1460 ../qt/aqt/forms/changemodel.py:112
 msgid "Change Note Type"
 msgstr "Ändra anteckningstyp"
 
-#: ../qt/aqt/modelchooser.py:32
+#: ../qt/aqt/modelchooser.py:33
 msgid "Change Note Type (Ctrl+N)"
 msgstr ""
 
@@ -704,11 +725,15 @@ msgstr ""
 msgid "Change Note Type..."
 msgstr "Ändra anteckningstyp..."
 
-#: ../qt/aqt/editor.py:421
+#: ../qt/aqt/editor.py:422
 msgid "Change colour (F8)"
 msgstr "Ändra färg (F8)"
 
-#: ../qt/aqt/browser.py:423
+#: ../qt/aqt/forms/preferences.py:202
+msgid "Change deck depending on note type"
+msgstr ""
+
+#: ../qt/aqt/browser.py:435
 msgid "Changed"
 msgstr "Ändrade"
 
@@ -720,7 +745,15 @@ msgstr "Kontrollera filerna i mediebiblioteket"
 msgid "Checking..."
 msgstr "Kontrollerar..."
 
-#: ../qt/aqt/modelchooser.py:75
+#: ../qt/aqt/deckchooser.py:71
+msgid "Choose"
+msgstr ""
+
+#: ../qt/aqt/deckchooser.py:72
+msgid "Choose Deck"
+msgstr ""
+
+#: ../qt/aqt/modelchooser.py:68
 msgid "Choose Note Type"
 msgstr ""
 
@@ -733,15 +766,15 @@ msgstr "Välj en fil att exportera till"
 msgid "Clone: %s"
 msgstr ""
 
-#: ../qt/aqt/addcards.py:60 ../qt/aqt/clayout.py:162
+#: ../qt/aqt/addcards.py:62 ../qt/aqt/clayout.py:153
 msgid "Close"
 msgstr "Stäng"
 
-#: ../qt/aqt/addcards.py:181
+#: ../qt/aqt/addcards.py:185
 msgid "Close and lose current input?"
 msgstr "Stäng och gå miste om nuvarande inmatning?"
 
-#: ../qt/aqt/editor.py:424
+#: ../qt/aqt/editor.py:425
 msgid "Cloze deletion (Ctrl+Shift+C)"
 msgstr "Clozetest (Ctrl+Shift+C)"
 
@@ -749,11 +782,15 @@ msgstr "Clozetest (Ctrl+Shift+C)"
 msgid "Code:"
 msgstr "Kod:"
 
-#: ../qt/aqt/importing.py:128
+#: ../qt/aqt/importing.py:127
 msgid "Colon"
 msgstr "Kolon"
 
-#: ../qt/aqt/importing.py:122
+#: ../qt/aqt/clayout.py:310 ../qt/aqt/forms/browserdisp.py:51
+msgid "Column Templates"
+msgstr ""
+
+#: ../qt/aqt/importing.py:121
 msgid "Comma"
 msgstr "Kommatecken"
 
@@ -761,7 +798,7 @@ msgstr "Kommatecken"
 msgid "Configure interface language and options"
 msgstr "Anpassa gränssnittets språk och andra alternativ"
 
-#: ../qt/aqt/preferences.py:142
+#: ../qt/aqt/preferences.py:140
 msgid "Confirm password:"
 msgstr "Bekräfta lösenordet:"
 
@@ -769,7 +806,7 @@ msgstr "Bekräfta lösenordet:"
 msgid "Connecting..."
 msgstr "Ansluter..."
 
-#: ../qt/aqt/editor.py:1130 ../qt/aqt/webview.py:84
+#: ../qt/aqt/editor.py:1094 ../qt/aqt/webview.py:84
 msgid "Copy"
 msgstr "Kopiera"
 
@@ -779,7 +816,7 @@ msgid ""
 "again."
 msgstr ""
 
-#: ../qt/aqt/editor.py:840
+#: ../qt/aqt/editor.py:804
 msgid "Couldn't record audio. Have you installed lame and sox?"
 msgstr ""
 
@@ -788,7 +825,7 @@ msgstr ""
 msgid "Couldn't save file: %s"
 msgstr ""
 
-#: ../qt/aqt/browser.py:805
+#: ../qt/aqt/browser.py:820
 msgid "Cram"
 msgstr "Hårdplugga"
 
@@ -796,11 +833,11 @@ msgstr "Hårdplugga"
 msgid "Create"
 msgstr "Skapa"
 
-#: ../qt/aqt/browser.py:421
+#: ../qt/aqt/browser.py:433
 msgid "Created"
 msgstr "Skapad"
 
-#: ../qt/aqt/editor.py:411
+#: ../qt/aqt/editor.py:412
 msgid "Ctrl+="
 msgstr "Ctrl+="
 
@@ -812,13 +849,17 @@ msgstr "Ctrl+A"
 msgid "Ctrl+Alt+F"
 msgstr "Ctrl+Alt+F"
 
-#: ../qt/aqt/editor.py:427
+#: ../qt/aqt/editor.py:428
 msgid "Ctrl+Alt+Shift+C"
 msgstr "Ctrl+Alt+Shift+C"
 
-#: ../qt/aqt/editor.py:405
+#: ../qt/aqt/editor.py:406
 msgid "Ctrl+B"
 msgstr "Ctrl+B"
+
+#: ../qt/aqt/deckchooser.py:32
+msgid "Ctrl+D"
+msgstr ""
 
 #: ../qt/aqt/forms/main.py:163
 msgid "Ctrl+E"
@@ -828,15 +869,15 @@ msgstr "Ctrl+E"
 msgid "Ctrl+F"
 msgstr "Ctrl+F"
 
-#: ../qt/aqt/editor.py:407 ../qt/aqt/forms/main.py:165
+#: ../qt/aqt/editor.py:408 ../qt/aqt/forms/main.py:165
 msgid "Ctrl+I"
 msgstr "Ctrl+I"
 
-#: ../qt/aqt/editor.py:400
+#: ../qt/aqt/editor.py:401
 msgid "Ctrl+L"
 msgstr "Ctrl+L"
 
-#: ../qt/aqt/modelchooser.py:33 ../qt/aqt/forms/browser.py:272
+#: ../qt/aqt/modelchooser.py:34 ../qt/aqt/forms/browser.py:272
 msgid "Ctrl+N"
 msgstr "Ctrl+N"
 
@@ -848,11 +889,11 @@ msgstr "Ctrl+P"
 msgid "Ctrl+Q"
 msgstr "Ctrl+Q"
 
-#: ../qt/aqt/editor.py:415
+#: ../qt/aqt/editor.py:416
 msgid "Ctrl+R"
 msgstr "Ctrl+R"
 
-#: ../qt/aqt/editor.py:413
+#: ../qt/aqt/editor.py:414
 msgid "Ctrl+Shift+="
 msgstr "Ctrl+Shift+="
 
@@ -860,7 +901,7 @@ msgstr "Ctrl+Shift+="
 msgid "Ctrl+Shift+A"
 msgstr "Ctrl+Shift+A"
 
-#: ../qt/aqt/editor.py:423
+#: ../qt/aqt/editor.py:424
 msgid "Ctrl+Shift+C"
 msgstr "Ctrl+Shift+C"
 
@@ -884,7 +925,7 @@ msgstr "Ctrl+Shift+P"
 msgid "Ctrl+Shift+T"
 msgstr "Ctrl+Shift+T"
 
-#: ../qt/aqt/editor.py:409
+#: ../qt/aqt/editor.py:410
 msgid "Ctrl+U"
 msgstr "Ctrl+U"
 
@@ -892,7 +933,7 @@ msgstr "Ctrl+U"
 msgid "Ctrl+Z"
 msgstr "Ctrl+Z"
 
-#: ../qt/aqt/browser.py:691
+#: ../qt/aqt/browser.py:704
 msgid "Current Deck"
 msgstr "Aktuell kortlek"
 
@@ -900,7 +941,11 @@ msgstr "Aktuell kortlek"
 msgid "Current note type:"
 msgstr "Aktuell anteckningstyp:"
 
-#: ../qt/aqt/editor.py:401
+#: ../qt/aqt/forms/dyndconf.py:100
+msgid "Custom steps (in minutes)"
+msgstr ""
+
+#: ../qt/aqt/editor.py:402
 msgid "Customize Cards (Ctrl+L)"
 msgstr "Skräddarsy kort (Ctrl+L)"
 
@@ -908,19 +953,15 @@ msgstr "Skräddarsy kort (Ctrl+L)"
 msgid "Customize Fields"
 msgstr ""
 
-#: ../qt/aqt/modelchooser.py:45
-msgid "Customize Note Types"
-msgstr ""
-
-#: ../qt/aqt/editor.py:1128
+#: ../qt/aqt/editor.py:1092
 msgid "Cut"
 msgstr "Klipp"
 
-#: ../qt/aqt/browser.py:797
+#: ../qt/aqt/browser.py:812
 msgid "Date"
 msgstr "Datum"
 
-#: ../qt/aqt/forms/preferences.py:230
+#: ../qt/aqt/forms/preferences.py:214
 msgid "Deauthorize"
 msgstr "Avauktorisera"
 
@@ -928,20 +969,20 @@ msgstr "Avauktorisera"
 msgid "Debug Console"
 msgstr "Felsökningskonsoll"
 
-#: ../qt/aqt/browser.py:419 ../qt/aqt/deckbrowser.py:141
-#: ../qt/aqt/editor.py:652
+#: ../qt/aqt/browser.py:431 ../qt/aqt/deckbrowser.py:141
+#: ../qt/aqt/deckchooser.py:27
 msgid "Deck"
 msgstr "Kortlek"
+
+#: ../qt/aqt/clayout.py:307
+msgid "Deck Override"
+msgstr ""
 
 #: ../qt/aqt/main.py:485
 msgid "Deck is already open."
 msgstr "Kortleken är redan öppen."
 
-#: ../qt/aqt/clayout.py:157
-msgid "Deck..."
-msgstr "Kortlek..."
-
-#: ../qt/aqt/forms/importing.py:96
+#: ../qt/aqt/forms/importing.py:99
 msgid "Deck:"
 msgstr "Kortlek:"
 
@@ -949,15 +990,12 @@ msgstr "Kortlek:"
 msgid "Decks"
 msgstr "Kortlekar"
 
-#: ../qt/aqt/editor.py:683 ../qt/aqt/editor.py:686 ../qt/aqt/importing.py:145
+#: ../qt/aqt/deckchooser.py:43 ../qt/aqt/deckchooser.py:46
+#: ../qt/aqt/deckchooser.py:65
 msgid "Default"
 msgstr "Förvalt"
 
-#: ../qt/aqt/clayout.py:193
-msgid "Default Deck..."
-msgstr ""
-
-#: ../qt/aqt/browser.py:1489 ../qt/aqt/deckbrowser.py:201
+#: ../qt/aqt/browser.py:1506 ../qt/aqt/deckbrowser.py:201
 #: ../qt/aqt/deckconf.py:71 ../qt/aqt/models.py:39 ../qt/aqt/reviewer.py:672
 #: ../qt/aqt/forms/fields.py:104 ../qt/aqt/forms/profiles.py:82
 msgid "Delete"
@@ -984,11 +1022,11 @@ msgstr ""
 msgid "Delete Note"
 msgstr "Ta bort anteckning"
 
-#: ../qt/aqt/browser.py:890
+#: ../qt/aqt/browser.py:905
 msgid "Delete Notes"
 msgstr ""
 
-#: ../qt/aqt/browser.py:961
+#: ../qt/aqt/browser.py:968
 msgid "Delete Tags"
 msgstr "Ta bort etiketter"
 
@@ -1024,15 +1062,15 @@ msgstr ""
 msgid "Deleted. Please restart Anki."
 msgstr ""
 
-#: ../qt/aqt/forms/dconf.py:366
+#: ../qt/aqt/forms/dconf.py:380
 msgid "Description"
 msgstr "Beskrivning"
 
-#: ../qt/aqt/forms/dconf.py:365
+#: ../qt/aqt/forms/dconf.py:379
 msgid "Description to show on study screen:"
 msgstr "Beskrivning att visa på skärmen:"
 
-#: ../qt/aqt/forms/dyndconf.py:88 ../qt/aqt/forms/editaddon.py:38
+#: ../qt/aqt/forms/dyndconf.py:92 ../qt/aqt/forms/editaddon.py:38
 #: ../qt/aqt/forms/editcurrent.py:40
 msgid "Dialog"
 msgstr "Dialogruta"
@@ -1040,10 +1078,6 @@ msgstr "Dialogruta"
 #: ../qt/aqt/importing.py:30
 msgid "Discard field"
 msgstr "Kassera fält"
-
-#: ../qt/aqt/forms/dyndconf.py:92
-msgid "Display order:"
-msgstr "Visningsordning:"
 
 #: ../qt/aqt/addons.py:174
 #, python-format
@@ -1062,11 +1096,11 @@ msgstr ""
 msgid "Downloading from AnkiWeb..."
 msgstr ""
 
-#: ../qt/aqt/browser.py:424 ../qt/aqt/deckbrowser.py:141
+#: ../qt/aqt/browser.py:436 ../qt/aqt/deckbrowser.py:141
 msgid "Due"
 msgstr "Klara för repetition"
 
-#: ../qt/aqt/browser.py:1218
+#: ../qt/aqt/browser.py:1229
 #, python-format
 msgid "Duplicate Groups: %d"
 msgstr "Dubblettgrupper: %d"
@@ -1075,16 +1109,16 @@ msgstr "Dubblettgrupper: %d"
 msgid "E&xit"
 msgstr "&Avsluta"
 
-#: ../qt/aqt/browser.py:426 ../qt/aqt/browser.py:799
+#: ../qt/aqt/browser.py:438 ../qt/aqt/browser.py:814
 msgid "Ease"
 msgstr "Inlärningsgrad"
 
 #: ../qt/aqt/reviewer.py:584 ../qt/aqt/reviewer.py:586
-#: ../qt/aqt/forms/dconf.py:336
+#: ../qt/aqt/forms/dconf.py:348
 msgid "Easy"
 msgstr "Lätt"
 
-#: ../qt/aqt/forms/dconf.py:341
+#: ../qt/aqt/forms/dconf.py:350
 msgid "Easy bonus"
 msgstr ""
 
@@ -1092,7 +1126,7 @@ msgstr ""
 msgid "Edit"
 msgstr "Redigera"
 
-#: ../qt/aqt/addcards.py:118
+#: ../qt/aqt/addcards.py:120
 #, python-format
 msgid "Edit %s"
 msgstr ""
@@ -1101,11 +1135,11 @@ msgstr ""
 msgid "Edit Current"
 msgstr "Redigera aktuell"
 
-#: ../qt/aqt/editor.py:859
+#: ../qt/aqt/editor.py:823
 msgid "Edit HTML"
 msgstr "Redigera HTML"
 
-#: ../qt/aqt/clayout.py:285
+#: ../qt/aqt/clayout.py:271
 msgid "Edit to customize"
 msgstr ""
 
@@ -1113,7 +1147,7 @@ msgstr ""
 msgid "Edit..."
 msgstr ""
 
-#: ../qt/aqt/browser.py:422
+#: ../qt/aqt/browser.py:434
 msgid "Edited"
 msgstr ""
 
@@ -1137,21 +1171,21 @@ msgstr "Tomma kort..."
 msgid "End"
 msgstr ""
 
-#: ../qt/aqt/clayout.py:315
+#: ../qt/aqt/clayout.py:338
 #, python-format
 msgid "Enter deck to place new %s cards in, or leave blank:"
 msgstr "Skriv in kortlek att lägga nya %s-kort i, eller lämna blankt:"
 
-#: ../qt/aqt/clayout.py:255
+#: ../qt/aqt/clayout.py:241
 #, python-format
 msgid "Enter new card position (1...%s):"
 msgstr "Skriv in ny kortposition (1...%s):"
 
-#: ../qt/aqt/browser.py:941
+#: ../qt/aqt/browser.py:948
 msgid "Enter tags to add:"
 msgstr "Skriv in etiketter att lägga till:"
 
-#: ../qt/aqt/browser.py:962
+#: ../qt/aqt/browser.py:969
 msgid "Enter tags to delete:"
 msgstr "Skriv in vilka etiketter som skall tas bort"
 
@@ -1166,10 +1200,6 @@ msgid ""
 "Error during startup:\n"
 "%s"
 msgstr ""
-
-#: ../qt/aqt/forms/dyndconf.py:94
-msgid "Example: deck:french tag:hard"
-msgstr "Exempel: deck:franska tag:svår"
 
 #: ../qt/aqt/forms/exporting.py:70
 msgid "Export"
@@ -1187,32 +1217,32 @@ msgstr ""
 msgid "F1"
 msgstr "F1"
 
-#: ../qt/aqt/editor.py:430
+#: ../qt/aqt/editor.py:431
 msgid "F3"
 msgstr ""
 
-#: ../qt/aqt/editor.py:432
+#: ../qt/aqt/editor.py:433
 msgid "F5"
 msgstr ""
 
-#: ../qt/aqt/editor.py:417
+#: ../qt/aqt/editor.py:418
 msgid "F7"
 msgstr ""
 
-#: ../qt/aqt/editor.py:420
+#: ../qt/aqt/editor.py:421
 msgid "F8"
 msgstr ""
 
-#: ../qt/aqt/browser.py:799
+#: ../qt/aqt/browser.py:814
 msgid "Factor"
 msgstr "Faktor"
 
-#: ../qt/aqt/importing.py:212
+#: ../qt/aqt/importing.py:208
 #, python-format
 msgid "Field <b>%d</b> of file is:"
 msgstr "Fält <b>%d</b> i fil är:"
 
-#: ../qt/aqt/forms/importing.py:97
+#: ../qt/aqt/forms/importing.py:100
 msgid "Field mapping"
 msgstr "Fälthopparning"
 
@@ -1252,21 +1282,25 @@ msgstr ""
 "Felsökningsinformation:\n"
 "%s"
 
-#: ../qt/aqt/upgrade.py:245
+#: ../qt/aqt/upgrade.py:253
 msgid "File was missing."
 msgstr "Fil saknades."
+
+#: ../qt/aqt/forms/dyndconf.py:93
+msgid "Filter"
+msgstr ""
 
 #: ../qt/aqt/deckbrowser.py:259 ../qt/aqt/overview.py:197
 msgid "Filter/Cram"
 msgstr ""
 
-#: ../qt/aqt/main.py:691 ../qt/aqt/main.py:693
-#, python-format
-msgid "Filter/Cram %d"
-msgstr ""
-
 #: ../qt/aqt/forms/studydeck.py:48
 msgid "Filter:"
+msgstr ""
+
+#: ../qt/aqt/main.py:691 ../qt/aqt/main.py:693
+#, python-format
+msgid "Filtered Deck %d"
 msgstr ""
 
 #: ../qt/aqt/forms/browser.py:289
@@ -1285,11 +1319,11 @@ msgstr "Sök efter dubbletter i:"
 msgid "Find and Re&place..."
 msgstr "Sök och &ersätt"
 
-#: ../qt/aqt/browser.py:1129 ../qt/aqt/forms/findreplace.py:70
+#: ../qt/aqt/browser.py:1140 ../qt/aqt/forms/findreplace.py:70
 msgid "Find and Replace"
 msgstr "Sök och ersätt"
 
-#: ../qt/aqt/browser.py:1215
+#: ../qt/aqt/browser.py:1226
 msgid "Finding..."
 msgstr "Söker..."
 
@@ -1309,6 +1343,10 @@ msgstr "Sidfot"
 msgid "Form"
 msgstr ""
 
+#: ../qt/aqt/browser.py:428
+msgid "Front"
+msgstr ""
+
 #: ../qt/aqt/forms/preview.py:42
 msgid "Front Preview"
 msgstr "Förhandsvisning för Framsida"
@@ -1321,7 +1359,7 @@ msgstr "Mall för Framsida"
 msgid "Full Sync..."
 msgstr "Full synkning..."
 
-#: ../qt/aqt/forms/dconf.py:364
+#: ../qt/aqt/forms/dconf.py:378
 msgid "General"
 msgstr "Allmänt"
 
@@ -1334,7 +1372,7 @@ msgstr "Hämta delad"
 msgid "Good"
 msgstr "Bra"
 
-#: ../qt/aqt/forms/dconf.py:335
+#: ../qt/aqt/forms/dconf.py:347
 msgid "Graduating interval"
 msgstr ""
 
@@ -1350,12 +1388,12 @@ msgstr "Svårt"
 msgid "Header"
 msgstr "Sidhuvud"
 
-#: ../qt/aqt/addcards.py:65 ../qt/aqt/clayout.py:138 ../qt/aqt/utils.py:112
+#: ../qt/aqt/addcards.py:67 ../qt/aqt/clayout.py:138 ../qt/aqt/utils.py:112
 #: ../qt/aqt/utils.py:113
 msgid "Help"
 msgstr "Hjälp"
 
-#: ../qt/aqt/addcards.py:72
+#: ../qt/aqt/addcards.py:74
 msgid "History"
 msgstr "Historik"
 
@@ -1377,7 +1415,7 @@ msgstr ""
 "ladda upp allt, vilket innebär att eventuella ändringar kommer skrivas över "
 "antingen här eller på AnkiWeb. Vill du fortsätta?"
 
-#: ../qt/aqt/forms/dconf.py:360
+#: ../qt/aqt/forms/dconf.py:374
 msgid "Ignore answer times longer than"
 msgstr "Ignorera svarstider längre än"
 
@@ -1389,8 +1427,8 @@ msgstr "Ignorera skiftläge"
 msgid "Ignore this update"
 msgstr "Hoppa över denna uppdatering"
 
-#: ../qt/aqt/importing.py:151 ../qt/aqt/importing.py:253
-#: ../qt/aqt/forms/changemap.py:42 ../qt/aqt/forms/importing.py:92
+#: ../qt/aqt/importing.py:147 ../qt/aqt/importing.py:249
+#: ../qt/aqt/forms/changemap.py:42 ../qt/aqt/forms/importing.py:95
 msgid "Import"
 msgstr "Importera"
 
@@ -1398,19 +1436,19 @@ msgstr "Importera"
 msgid "Import File"
 msgstr "Importera fil"
 
-#: ../qt/aqt/importing.py:155 ../qt/aqt/importing.py:306
+#: ../qt/aqt/importing.py:151 ../qt/aqt/importing.py:302
 msgid "Import failed.\n"
 msgstr "Import misslyckades.\n"
 
-#: ../qt/aqt/importing.py:287
+#: ../qt/aqt/importing.py:283
 msgid "Import failed. Debugging info:\n"
 msgstr ""
 
-#: ../qt/aqt/forms/importing.py:93
+#: ../qt/aqt/forms/importing.py:96
 msgid "Import options"
 msgstr "Importalternativ"
 
-#: ../qt/aqt/importing.py:165
+#: ../qt/aqt/importing.py:161
 msgid "Importing complete."
 msgstr ""
 
@@ -1430,7 +1468,7 @@ msgstr "Inkludera schemaläggningsinformation"
 msgid "Include tags"
 msgstr "Inkludera etiketter"
 
-#: ../qt/aqt/browser.py:1483
+#: ../qt/aqt/browser.py:1498
 msgid "Info"
 msgstr ""
 
@@ -1442,23 +1480,19 @@ msgstr ""
 msgid "Interface language:"
 msgstr ""
 
-#: ../qt/aqt/browser.py:425 ../qt/aqt/browser.py:799
+#: ../qt/aqt/browser.py:437 ../qt/aqt/browser.py:814
 msgid "Interval"
 msgstr "Intervall"
 
-#: ../qt/aqt/forms/dconf.py:345
+#: ../qt/aqt/forms/dconf.py:357
 msgid "Interval modifier"
-msgstr ""
-
-#: ../qt/aqt/forms/dyndconf.py:95
-msgid "Interval on fail:"
 msgstr ""
 
 #: ../qt/aqt/addons.py:155 ../qt/aqt/addons.py:214
 msgid "Invalid code."
 msgstr "Ogiltig kod."
 
-#: ../qt/aqt/importing.py:300
+#: ../qt/aqt/importing.py:296
 msgid "Invalid file. Please run a DB check in Anki 1.2 and try again."
 msgstr ""
 
@@ -1466,7 +1500,7 @@ msgstr ""
 msgid "Invalid password."
 msgstr ""
 
-#: ../qt/aqt/browser.py:1140
+#: ../qt/aqt/browser.py:1151
 msgid "Invalid regular expression."
 msgstr "Ogiltigt reguljärt uttryck."
 
@@ -1474,7 +1508,7 @@ msgstr "Ogiltigt reguljärt uttryck."
 msgid "It has been suspended."
 msgstr ""
 
-#: ../qt/aqt/editor.py:407
+#: ../qt/aqt/editor.py:408
 msgid "Italic text (Ctrl+I)"
 msgstr "Kursiv text (Ctrl+I)"
 
@@ -1483,23 +1517,23 @@ msgstr "Kursiv text (Ctrl+I)"
 msgid "JS error on line %(a)d: %(b)s"
 msgstr ""
 
-#: ../qt/aqt/forms/preferences.py:236
+#: ../qt/aqt/forms/preferences.py:217
 msgid "Keep"
 msgstr "Lagra"
 
-#: ../qt/aqt/editor.py:850 ../qt/aqt/forms/modelopts.py:65
+#: ../qt/aqt/editor.py:814 ../qt/aqt/forms/modelopts.py:65
 msgid "LaTeX"
 msgstr "LaTeX"
 
-#: ../qt/aqt/editor.py:853
+#: ../qt/aqt/editor.py:817
 msgid "LaTeX equation"
 msgstr "LaTeX-ekvation"
 
-#: ../qt/aqt/editor.py:856
+#: ../qt/aqt/editor.py:820
 msgid "LaTeX math env."
 msgstr "LaTeX math env."
 
-#: ../qt/aqt/browser.py:428 ../qt/aqt/forms/dconf.py:359
+#: ../qt/aqt/browser.py:440 ../qt/aqt/forms/dconf.py:373
 msgid "Lapses"
 msgstr "Försök"
 
@@ -1507,39 +1541,39 @@ msgstr "Försök"
 msgid "Last Card"
 msgstr "Sista kortet"
 
-#: ../qt/aqt/browser.py:805
+#: ../qt/aqt/browser.py:820
 msgid "Learn"
 msgstr "Under inlärning"
 
-#: ../qt/aqt/forms/preferences.py:220
+#: ../qt/aqt/forms/preferences.py:204
 msgid "Learn ahead limit"
 msgstr "Gräns för inlärning i förväg"
 
-#: ../qt/aqt/browser.py:693 ../qt/aqt/overview.py:142
+#: ../qt/aqt/browser.py:708 ../qt/aqt/overview.py:142
 msgid "Learning"
 msgstr "Under inlärning"
 
-#: ../qt/aqt/forms/dyndconf.py:90
-msgid "Learning steps:"
-msgstr "Inlärningssteg"
-
-#: ../qt/aqt/browser.py:697
+#: ../qt/aqt/browser.py:712
 msgid "Leech"
 msgstr "Utsugarkort"
 
-#: ../qt/aqt/forms/dconf.py:352
+#: ../qt/aqt/forms/dconf.py:366
 msgid "Leech Action"
 msgstr "Usugarhandling"
 
-#: ../qt/aqt/forms/dconf.py:350
+#: ../qt/aqt/forms/dconf.py:364
 msgid "Leech Threshold"
 msgstr "Utsugartröskel"
+
+#: ../qt/aqt/forms/dyndconf.py:94
+msgid "Limit to"
+msgstr ""
 
 #: ../qt/aqt/utils.py:17
 msgid "Loading..."
 msgstr ""
 
-#: ../qt/aqt/preferences.py:135
+#: ../qt/aqt/preferences.py:133
 msgid "Lock account with password, or leave blank:"
 msgstr "Lås kontot med ett lösenord eller lämna blankt:"
 
@@ -1547,7 +1581,11 @@ msgstr "Lås kontot med ett lösenord eller lämna blankt:"
 msgid "Maintenance"
 msgstr "Underhåll"
 
-#: ../qt/aqt/importing.py:132
+#: ../qt/aqt/modelchooser.py:65
+msgid "Manage"
+msgstr ""
+
+#: ../qt/aqt/importing.py:131
 #, python-format
 msgid "Manual &delimiter: %s"
 msgstr "Manuell fältavgränsare: %s"
@@ -1561,7 +1599,7 @@ msgstr "Mappa till %s"
 msgid "Map to Tags"
 msgstr "Para ihop med etiketter"
 
-#: ../qt/aqt/browser.py:1484
+#: ../qt/aqt/browser.py:1500
 msgid "Mark"
 msgstr "Märk"
 
@@ -1569,29 +1607,41 @@ msgstr "Märk"
 msgid "Mark Note"
 msgstr "Märk anteckning"
 
-#: ../qt/aqt/browser.py:695
+#: ../qt/aqt/browser.py:710
 msgid "Marked"
 msgstr "Märkt"
 
-#: ../qt/aqt/forms/dconf.py:346
+#: ../qt/aqt/forms/dconf.py:359
+msgid "Maximum interval"
+msgstr ""
+
+#: ../qt/aqt/forms/dconf.py:358
 msgid "Maximum reviews/day"
 msgstr "Maximalt antal repetitioner/dag"
 
-#: ../qt/aqt/editor.py:804
+#: ../qt/aqt/editor.py:768
 msgid "Media"
 msgstr ""
 
-#: ../qt/aqt/forms/dconf.py:353
+#: ../qt/aqt/forms/dconf.py:367
 msgid "Minimum Interval"
 msgstr ""
 
-#: ../qt/aqt/forms/dconf.py:339
+#: ../qt/aqt/forms/dconf.py:352
 msgid "Minimum sibling range"
 msgstr ""
 
-#: ../qt/aqt/reviewer.py:532
+#: ../qt/aqt/clayout.py:148 ../qt/aqt/reviewer.py:532
 msgid "More"
 msgstr "Mer"
+
+#: ../qt/aqt/browser.py:923
+msgid "Move Cards"
+msgstr ""
+
+#: ../qt/aqt/browser.py:1503
+msgid "Move To Deck (Ctrl+D)"
+msgstr ""
 
 #: ../qt/aqt/forms/setgroup.py:41
 msgid "Move cards to deck:"
@@ -1609,32 +1659,33 @@ msgstr ""
 msgid "Name:"
 msgstr ""
 
-#: ../qt/aqt/forms/preferences.py:234
+#: ../qt/aqt/forms/preferences.py:215
 msgid "Network"
 msgstr "Nätverk"
 
-#: ../qt/aqt/browser.py:692 ../qt/aqt/deckbrowser.py:141
+#: ../qt/aqt/browser.py:707 ../qt/aqt/deckbrowser.py:141
 #: ../qt/aqt/overview.py:141
 msgid "New"
 msgstr "Nya"
 
-#: ../qt/aqt/forms/dconf.py:337
+#: ../qt/aqt/forms/dconf.py:349
 msgid "New Cards"
 msgstr "Nya kort"
 
-#: ../qt/aqt/forms/dconf.py:349
+#: ../qt/aqt/forms/dconf.py:363
 msgid "New Interval"
 msgstr "Nytt intervall"
 
-#: ../qt/aqt/forms/dconf.py:334
+#: ../qt/aqt/forms/dconf.py:346
 msgid "New cards/day"
 msgstr "Nya kort/dag"
 
 #: ../qt/aqt/deckbrowser.py:209 ../qt/aqt/main.py:694
+#: ../qt/aqt/studydeck.py:112
 msgid "New deck name:"
 msgstr "Nytt namn på kortlek:"
 
-#: ../qt/aqt/clayout.py:241 ../qt/aqt/deckconf.py:120 ../qt/aqt/fields.py:74
+#: ../qt/aqt/clayout.py:227 ../qt/aqt/deckconf.py:120 ../qt/aqt/fields.py:74
 #: ../qt/aqt/main.py:163 ../qt/aqt/models.py:51
 msgid "New name:"
 msgstr "Nytt namn:"
@@ -1652,7 +1703,7 @@ msgstr "Namn på ny alternativgrupp:"
 msgid "New position (1...%d):"
 msgstr "Ny position (1...%d):"
 
-#: ../qt/aqt/forms/preferences.py:219
+#: ../qt/aqt/forms/preferences.py:203
 msgid "Next day starts at"
 msgstr "Nästa dag börjar"
 
@@ -1668,9 +1719,9 @@ msgstr "Inga tomma kort"
 msgid "No unused or missing files found."
 msgstr "Inga oanvända eller saknade filer hittades."
 
-#: ../qt/aqt/modelchooser.py:27
-msgid "Note Type:"
-msgstr "Anteckningstyp:"
+#: ../qt/aqt/browser.py:441
+msgid "Note"
+msgstr ""
 
 #: ../qt/aqt/models.py:18 ../qt/aqt/forms/models.py:56
 msgid "Note Types"
@@ -1688,11 +1739,11 @@ msgstr ""
 msgid "Note suspended."
 msgstr ""
 
-#: ../qt/aqt/forms/importing.py:95
+#: ../qt/aqt/forms/importing.py:98
 msgid "Note type:"
 msgstr "Anteckningstyp:"
 
-#: ../qt/aqt/forms/preferences.py:239
+#: ../qt/aqt/forms/preferences.py:220
 msgid ""
 "Note: Media is not backed up. Please create a periodic backup of your "
 "Documents/Anki folder to be safe."
@@ -1700,7 +1751,7 @@ msgstr ""
 "Observera: Dina media är inte säkerhetskopierade. Skapa en periodisk "
 "säkerhetskopiering av mappen Dokument/Anki för att vara säker."
 
-#: ../qt/aqt/browser.py:834
+#: ../qt/aqt/browser.py:849
 msgid ""
 "Note: Some of the history is missing. For more information, please see the "
 "browser documentation."
@@ -1708,7 +1759,7 @@ msgstr ""
 "Observera: En del av historiken saknas. För mer information, se "
 "dokumentationen för bläddraren."
 
-#: ../qt/aqt/browser.py:900
+#: ../qt/aqt/browser.py:915
 msgid "Notes deleted."
 msgstr "Anteckningar borttagna."
 
@@ -1716,11 +1767,11 @@ msgstr "Anteckningar borttagna."
 msgid "Notes require at least two fields."
 msgstr ""
 
-#: ../qt/aqt/browser.py:1359
+#: ../qt/aqt/browser.py:1374
 msgid "Nothing"
 msgstr "Ingenting"
 
-#: ../qt/aqt/browser.py:1003
+#: ../qt/aqt/browser.py:1010
 msgid "Only new cards can be repositioned."
 msgstr "Endast nya kort kan positioneras om"
 
@@ -1732,18 +1783,19 @@ msgstr "Öppna"
 msgid "Optimizing..."
 msgstr ""
 
-#: ../qt/aqt/deckconf.py:21 ../qt/aqt/dyndeckconf.py:24
-#: ../qt/aqt/overview.py:187 ../qt/aqt/forms/fields.py:110
+#: ../qt/aqt/deckconf.py:21 ../qt/aqt/dyndeckconf.py:26
+#: ../qt/aqt/overview.py:187 ../qt/aqt/forms/dyndconf.py:98
+#: ../qt/aqt/forms/fields.py:110
 msgid "Options"
 msgstr "Alternativ"
 
-#: ../qt/aqt/deckconf.py:33 ../qt/aqt/dyndeckconf.py:29
+#: ../qt/aqt/deckconf.py:33 ../qt/aqt/dyndeckconf.py:31
 #: ../qt/aqt/models.py:106
 #, python-format
 msgid "Options for %s"
 msgstr ""
 
-#: ../qt/aqt/forms/dconf.py:328
+#: ../qt/aqt/forms/dconf.py:340
 msgid "Options group:"
 msgstr "Alternativgrupp:"
 
@@ -1751,11 +1803,11 @@ msgstr "Alternativgrupp:"
 msgid "Options..."
 msgstr ""
 
-#: ../qt/aqt/forms/dconf.py:329
+#: ../qt/aqt/forms/dconf.py:341
 msgid "Order"
 msgstr "Ordning"
 
-#: ../qt/aqt/overview.py:100
+#: ../qt/aqt/overview.py:101
 #, python-format
 msgid "Order: %s"
 msgstr "Sortera: %s"
@@ -1764,15 +1816,15 @@ msgstr "Sortera: %s"
 msgid "Password:"
 msgstr "Lösenord:"
 
-#: ../qt/aqt/preferences.py:146
+#: ../qt/aqt/preferences.py:144
 msgid "Passwords didn't match"
 msgstr ""
 
-#: ../qt/aqt/editor.py:1132
+#: ../qt/aqt/editor.py:1096
 msgid "Paste"
 msgstr ""
 
-#: ../qt/aqt/forms/preferences.py:218
+#: ../qt/aqt/forms/preferences.py:200
 msgid "Paste clipboard images as PNG"
 msgstr ""
 
@@ -1788,7 +1840,7 @@ msgstr ""
 msgid "Please add another note type first."
 msgstr ""
 
-#: ../qt/aqt/upgrade.py:157
+#: ../qt/aqt/upgrade.py:165
 msgid "Please be patient; this can take a while."
 msgstr "Ha tålamod; det här kan ta ett tag."
 
@@ -1816,23 +1868,31 @@ msgstr ""
 msgid "Please select a deck."
 msgstr "Välj en kortlek."
 
-#: ../qt/aqt/browser.py:866
+#: ../qt/aqt/browser.py:881
 msgid "Please select cards from only one note type."
+msgstr ""
+
+#: ../qt/aqt/studydeck.py:101
+msgid "Please select something."
 msgstr ""
 
 #: ../qt/aqt/sync.py:118
 msgid "Please upgrade to the latest version of Anki."
 msgstr ""
 
-#: ../qt/aqt/forms/preferences.py:213
+#: ../qt/aqt/forms/preferences.py:196
 msgid "Preferences"
 msgstr "Inställningar"
+
+#: ../qt/aqt/forms/dyndconf.py:97
+msgid "Preset"
+msgstr ""
 
 #: ../qt/aqt/progress.py:91
 msgid "Processing..."
 msgstr "Behandlar..."
 
-#: ../qt/aqt/forms/preferences.py:225
+#: ../qt/aqt/forms/preferences.py:209
 msgid "Profile Password..."
 msgstr "Lösenord för profil..."
 
@@ -1844,16 +1904,12 @@ msgstr "Profil:"
 msgid "Profiles"
 msgstr "Profiler"
 
-#: ../qt/aqt/browser.py:416
-msgid "Question"
-msgstr "Fråga"
-
-#: ../qt/aqt/browser.py:1011
+#: ../qt/aqt/browser.py:1018
 #, python-format
 msgid "Queue bottom: %d"
 msgstr ""
 
-#: ../qt/aqt/browser.py:1010
+#: ../qt/aqt/browser.py:1017
 #, python-format
 msgid "Queue top: %d"
 msgstr ""
@@ -1866,11 +1922,11 @@ msgstr ""
 msgid "Randomize order"
 msgstr "Slumpa ordning"
 
-#: ../qt/aqt/upgrade.py:123
+#: ../qt/aqt/upgrade.py:131
 msgid "Ready to Upgrade"
 msgstr "Redo att uppgradera"
 
-#: ../qt/aqt/dyndeckconf.py:21 ../qt/aqt/overview.py:190
+#: ../qt/aqt/dyndeckconf.py:23 ../qt/aqt/overview.py:190
 msgid "Rebuild"
 msgstr ""
 
@@ -1878,7 +1934,7 @@ msgstr ""
 msgid "Record Own Voice"
 msgstr ""
 
-#: ../qt/aqt/editor.py:432
+#: ../qt/aqt/editor.py:433
 msgid "Record audio (F5)"
 msgstr "Spela in ljud (F5)"
 
@@ -1887,7 +1943,7 @@ msgstr "Spela in ljud (F5)"
 msgid "Recording...<br>Time: %0.1f"
 msgstr "Spelar in...<br>Tid: %0.1f"
 
-#: ../qt/aqt/browser.py:805
+#: ../qt/aqt/browser.py:820
 msgid "Relearn"
 msgstr "Under återinlärning"
 
@@ -1895,7 +1951,7 @@ msgstr "Under återinlärning"
 msgid "Remember last input when adding"
 msgstr "Kom ihåg senaste inmatning"
 
-#: ../qt/aqt/browser.py:1488
+#: ../qt/aqt/browser.py:1505
 msgid "Remove Tags"
 msgstr "Ta bort etiketter"
 
@@ -1903,7 +1959,7 @@ msgstr "Ta bort etiketter"
 msgid "Remove all cards of this type?"
 msgstr "Ta bort alla kort av den här typen?"
 
-#: ../qt/aqt/editor.py:416
+#: ../qt/aqt/editor.py:417
 msgid "Remove formatting (Ctrl+R)"
 msgstr "Ta bort formatering (Ctrl+R)"
 
@@ -1915,19 +1971,15 @@ msgstr ""
 "Om det här kortet tas bort kommer en eller flera anteckningar också tas "
 "bort. Skapa en ny korttyp först."
 
-#: ../qt/aqt/deckbrowser.py:199 ../qt/aqt/deckconf.py:73
-#: ../qt/aqt/models.py:37 ../qt/aqt/forms/fields.py:105
-#: ../qt/aqt/forms/profiles.py:81
+#: ../qt/aqt/clayout.py:295 ../qt/aqt/deckbrowser.py:199
+#: ../qt/aqt/deckconf.py:73 ../qt/aqt/models.py:37
+#: ../qt/aqt/forms/fields.py:105 ../qt/aqt/forms/profiles.py:81
 msgid "Rename"
 msgstr "Byt namn"
 
 #: ../qt/aqt/deckbrowser.py:206
 msgid "Rename Deck"
 msgstr "Byt namn på kortlek"
-
-#: ../qt/aqt/clayout.py:148
-msgid "Rename..."
-msgstr "Byt namn..."
 
 #: ../qt/aqt/reviewer.py:636
 msgid "Replay Audio"
@@ -1937,7 +1989,8 @@ msgstr ""
 msgid "Replay Own Voice"
 msgstr ""
 
-#: ../qt/aqt/browser.py:1016 ../qt/aqt/forms/fields.py:106
+#: ../qt/aqt/browser.py:1023 ../qt/aqt/clayout.py:299
+#: ../qt/aqt/forms/fields.py:106
 msgid "Reposition"
 msgstr "Positionera om"
 
@@ -1945,19 +1998,23 @@ msgstr "Positionera om"
 msgid "Reposition New Cards"
 msgstr "Positionera om nya kort"
 
-#: ../qt/aqt/clayout.py:153 ../qt/aqt/forms/browser.py:290
+#: ../qt/aqt/forms/browser.py:290
 msgid "Reposition..."
 msgstr "Positionera om..."
 
-#: ../qt/aqt/browser.py:806
+#: ../qt/aqt/browser.py:821
 msgid "Resched"
 msgstr ""
 
-#: ../qt/aqt/browser.py:1035 ../qt/aqt/forms/reschedule.py:76
+#: ../qt/aqt/browser.py:1042 ../qt/aqt/forms/reschedule.py:76
 msgid "Reschedule"
 msgstr "Schemalägg igen"
 
-#: ../qt/aqt/forms/dconf.py:357
+#: ../qt/aqt/forms/dyndconf.py:99
+msgid "Reschedule cards based on my answers in this deck"
+msgstr ""
+
+#: ../qt/aqt/forms/dconf.py:371
 msgid "Reset as New"
 msgstr "Återställ som nytt"
 
@@ -1969,11 +2026,11 @@ msgstr "Återuppta nu"
 msgid "Reverse text direction (RTL)"
 msgstr "Byt textriktning (RTL)"
 
-#: ../qt/aqt/browser.py:694 ../qt/aqt/browser.py:805
+#: ../qt/aqt/browser.py:709 ../qt/aqt/browser.py:820
 msgid "Review"
 msgstr ""
 
-#: ../qt/aqt/browser.py:427 ../qt/aqt/forms/dconf.py:347
+#: ../qt/aqt/browser.py:439 ../qt/aqt/forms/dconf.py:361
 msgid "Reviews"
 msgstr "Repetitioner"
 
@@ -1981,24 +2038,20 @@ msgstr "Repetitioner"
 msgid "Save Image"
 msgstr "Spara bild"
 
-#: ../qt/aqt/forms/browser.py:257
+#: ../qt/aqt/forms/browser.py:257 ../qt/aqt/forms/dyndconf.py:95
 msgid "Search"
 msgstr "Sök"
-
-#: ../qt/aqt/forms/dyndconf.py:89
-msgid "Search for:"
-msgstr "Sök efter:"
 
 #: ../qt/aqt/forms/browseropts.py:75
 msgid "Search within formatting (slow)"
 msgstr "Sök inom formatering (långsamt)"
 
-#: ../qt/aqt/overview.py:99
+#: ../qt/aqt/overview.py:100
 #, python-format
 msgid "Search: %s"
 msgstr "Sök: %s"
 
-#: ../qt/aqt/modelchooser.py:75
+#: ../qt/aqt/modelchooser.py:68
 msgid "Select"
 msgstr ""
 
@@ -2010,17 +2063,13 @@ msgstr "Markera &alla"
 msgid "Select &Notes"
 msgstr ""
 
-#: ../qt/aqt/importing.py:280
+#: ../qt/aqt/importing.py:276
 msgid "Selected file was not in UTF-8 format."
 msgstr ""
 
-#: ../qt/aqt/importing.py:126
+#: ../qt/aqt/importing.py:125
 msgid "Semicolon"
 msgstr ""
-
-#: ../qt/aqt/browser.py:925
-msgid "Set Deck"
-msgstr "Ställ in kortlek"
 
 #: ../qt/aqt/deckconf.py:128
 #, python-format
@@ -2031,7 +2080,7 @@ msgstr "Låt alla kortlekar under %s använda denna alternativgrupp?"
 msgid "Set for all subdecks"
 msgstr "Ställ in för alla underkortlekar"
 
-#: ../qt/aqt/editor.py:418
+#: ../qt/aqt/editor.py:419
 msgid "Set foreground colour (F7)"
 msgstr "Välj förgrundsfärg (F7)"
 
@@ -2051,19 +2100,19 @@ msgstr "Genväg: %s"
 msgid "Show Answer"
 msgstr "Visa svar"
 
-#: ../qt/aqt/editor.py:541
+#: ../qt/aqt/editor.py:542
 msgid "Show Duplicates"
 msgstr ""
 
-#: ../qt/aqt/forms/dconf.py:362
+#: ../qt/aqt/forms/dconf.py:376
 msgid "Show answer timer"
 msgstr "Visa svarstimer"
 
-#: ../qt/aqt/forms/preferences.py:214
+#: ../qt/aqt/forms/preferences.py:197
 msgid "Show next review time above answer buttons"
 msgstr "Visa ny repetitionstid ovanför svarsknapparna"
 
-#: ../qt/aqt/forms/preferences.py:215
+#: ../qt/aqt/forms/preferences.py:198
 msgid "Show remaining card count during review"
 msgstr "Visa återstående antal kort under repetition"
 
@@ -2072,11 +2121,11 @@ msgstr "Visa återstående antal kort under repetition"
 msgid "Show statistics. Shortcut key: %s"
 msgstr "Visa statistik. Genväg: %s"
 
-#: ../qt/aqt/forms/preferences.py:233 ../qt/aqt/forms/preferences.py:240
+#: ../qt/aqt/forms/preferences.py:221
 msgid "Some settings will take effect after you restart Anki."
 msgstr "Vissa inställningar blir aktiva först efter att du startat om Anki."
 
-#: ../qt/aqt/browser.py:420
+#: ../qt/aqt/browser.py:432
 msgid "Sort Field"
 msgstr "Sorteringsfält"
 
@@ -2084,24 +2133,20 @@ msgstr "Sorteringsfält"
 msgid "Sort by this field in the browser"
 msgstr "Sortera efter detta fält"
 
-#: ../qt/aqt/browser.py:561
+#: ../qt/aqt/browser.py:574
 msgid "Sorting on this column is not supported. Please choose another."
 msgstr "Den här kolumnen går inte att sortera efter. Välj en annan."
 
-#: ../qt/aqt/upgrade.py:109
+#: ../qt/aqt/upgrade.py:117
 msgid "Sounds & Images"
 msgstr "Ljud och bilder"
 
-#: ../qt/aqt/importing.py:124 ../qt/aqt/reviewer.py:541
+#: ../qt/aqt/importing.py:123 ../qt/aqt/reviewer.py:541
 msgid "Space"
 msgstr ""
 
-#: ../qt/aqt/forms/dconf.py:342
+#: ../qt/aqt/forms/dconf.py:354
 msgid "Space siblings by up to"
-msgstr ""
-
-#: ../qt/aqt/clayout.py:191
-msgid "Specific Deck..."
 msgstr ""
 
 #: ../qt/aqt/forms/reposition.py:73
@@ -2116,24 +2161,23 @@ msgstr "Statistik"
 msgid "Step:"
 msgstr ""
 
-#: ../qt/aqt/forms/dconf.py:333 ../qt/aqt/forms/dconf.py:348
+#: ../qt/aqt/forms/dconf.py:345 ../qt/aqt/forms/dconf.py:362
 msgid "Steps (in minutes)"
 msgstr "Steg (i minuter)"
 
-#: ../qt/aqt/deckconf.py:227 ../qt/aqt/dyndeckconf.py:95
+#: ../qt/aqt/deckconf.py:228 ../qt/aqt/dyndeckconf.py:153
 msgid "Steps must be numbers."
 msgstr "Steg måste vara siffror"
 
-#: ../qt/aqt/overview.py:101
-#, python-format
-msgid "Steps: %s"
-msgstr "Steg: %s"
-
-#: ../qt/aqt/forms/preferences.py:217
+#: ../qt/aqt/forms/preferences.py:199
 msgid "Strip HTML when pasting text"
 msgstr "Ta bort HTML vid inklistring av text"
 
-#: ../qt/aqt/studydeck.py:26 ../qt/aqt/toolbar.py:39
+#: ../qt/aqt/browser.py:705
+msgid "Studied Today"
+msgstr ""
+
+#: ../qt/aqt/studydeck.py:41 ../qt/aqt/toolbar.py:39
 msgid "Study"
 msgstr ""
 
@@ -2157,19 +2201,19 @@ msgstr "Studera nu"
 msgid "Styling"
 msgstr "Stil"
 
-#: ../qt/aqt/editor.py:414
+#: ../qt/aqt/editor.py:415
 msgid "Subscript (Ctrl+Shift+=)"
 msgstr "Indexläge (Ctrl+Shift+=)"
 
-#: ../qt/aqt/editor.py:412
+#: ../qt/aqt/editor.py:413
 msgid "Superscript (Ctrl+=)"
 msgstr "Exponentläge (Ctrl+=)"
 
-#: ../qt/aqt/browser.py:1485 ../qt/aqt/reviewer.py:665
+#: ../qt/aqt/browser.py:1501 ../qt/aqt/reviewer.py:665
 msgid "Suspend"
 msgstr "Åsidosätt"
 
-#: ../qt/aqt/forms/dconf.py:355
+#: ../qt/aqt/forms/dconf.py:369
 msgid "Suspend Card"
 msgstr "Åsidosätt kort"
 
@@ -2177,11 +2221,11 @@ msgstr "Åsidosätt kort"
 msgid "Suspend Note"
 msgstr ""
 
-#: ../qt/aqt/browser.py:696
+#: ../qt/aqt/browser.py:711
 msgid "Suspended"
 msgstr "Åsidosatt"
 
-#: ../qt/aqt/forms/preferences.py:228
+#: ../qt/aqt/forms/preferences.py:212
 msgid "Synchronize audio and images too"
 msgstr "Synkronisera även ljud och bilder"
 
@@ -2219,27 +2263,39 @@ msgstr ""
 msgid "Syncing..."
 msgstr "Synkar..."
 
-#: ../qt/aqt/importing.py:120
+#: ../qt/aqt/importing.py:119
 msgid "Tab"
 msgstr ""
 
-#: ../qt/aqt/forms/dconf.py:356
+#: ../qt/aqt/forms/dconf.py:370
 msgid "Tag Only"
 msgstr "Tagga bara"
 
-#: ../qt/aqt/editor.py:661
+#: ../qt/aqt/editor.py:652
 msgid "Tags"
 msgstr "Etiketter"
 
+#: ../qt/aqt/deckchooser.py:31
+msgid "Target Deck (Ctrl+D)"
+msgstr ""
+
 #: ../qt/aqt/forms/changemap.py:43
 msgid "Target field:"
+msgstr ""
+
+#: ../qt/aqt/forms/browserdisp.py:53
+msgid "Template for back column in browser"
+msgstr ""
+
+#: ../qt/aqt/forms/browserdisp.py:52
+msgid "Template for front column in browser:"
 msgstr ""
 
 #: ../qt/aqt/fields.py:67
 msgid "That field name is already used."
 msgstr ""
 
-#: ../qt/aqt/clayout.py:247
+#: ../qt/aqt/clayout.py:233
 msgid "That name is already used."
 msgstr ""
 
@@ -2257,11 +2313,11 @@ msgstr ""
 msgid "The default deck can't be deleted."
 msgstr "Standardkortleken kan inte tas bort."
 
-#: ../qt/aqt/addcards.py:131
+#: ../qt/aqt/addcards.py:134
 msgid "The first field is empty or not unique."
 msgstr ""
 
-#: ../qt/aqt/importing.py:141
+#: ../qt/aqt/importing.py:140
 msgid "The first field of the note type must be mapped."
 msgstr ""
 
@@ -2276,13 +2332,18 @@ msgid ""
 "for credits."
 msgstr ""
 
-#: ../qt/aqt/addcards.py:136
+#: ../qt/aqt/addcards.py:139
 msgid ""
 "The input you have provided would make an empty question on all cards."
 msgstr ""
 
 #: ../qt/aqt/main.py:698
 msgid "The provided name was already in use."
+msgstr ""
+
+#: ../qt/aqt/dyndeckconf.py:126
+msgid ""
+"The provided search did not match any cards. Would you like to revise it?"
 msgstr ""
 
 #: ../qt/aqt/main.py:793
@@ -2293,7 +2354,7 @@ msgid ""
 "be lost. Continue?"
 msgstr ""
 
-#: ../qt/aqt/upgrade.py:188
+#: ../qt/aqt/upgrade.py:196
 #, python-format
 msgid ""
 "The upgrade has finished, and you're ready to start using Anki 2.0.\n"
@@ -2312,14 +2373,14 @@ msgstr ""
 msgid "There must be at least one profile."
 msgstr "Det måste finnas minst en profil."
 
-#: ../qt/aqt/browser.py:553
+#: ../qt/aqt/browser.py:566
 msgid ""
 "This column can't be sorted on, but you can search for individual card "
 "types,\n"
 "such as 'card:Card 1'."
 msgstr ""
 
-#: ../qt/aqt/browser.py:557
+#: ../qt/aqt/browser.py:570
 msgid ""
 "This column can't be sorted on, but you can search for specific decks\n"
 "by clicking on one on the left."
@@ -2329,7 +2390,7 @@ msgstr ""
 msgid "This file exists. Are you sure you want to overwrite it?"
 msgstr "Denna fil finns redan. Är du säker på att du vill skriva över den?"
 
-#: ../qt/aqt/upgrade.py:96
+#: ../qt/aqt/upgrade.py:104
 msgid ""
 "This wizard will guide you through the Anki 2.0 upgrade process.\n"
 "For a smooth upgrade, please read the following pages carefully.\n"
@@ -2337,11 +2398,11 @@ msgstr ""
 "Den här guiden kommer hjälpa dig genom uppgraderingsprocessen för Anki 2.0.\n"
 "För en problemfri uppgradering, läs följande sidor noga.\n"
 
-#: ../qt/aqt/browser.py:799
+#: ../qt/aqt/browser.py:814
 msgid "Time"
 msgstr "Tid"
 
-#: ../qt/aqt/forms/preferences.py:222
+#: ../qt/aqt/forms/preferences.py:206
 msgid "Timebox time limit"
 msgstr "Tidsgräns för tidsfönster"
 
@@ -2371,7 +2432,7 @@ msgstr ""
 msgid "To review cards before they are due, please use filter/cram."
 msgstr ""
 
-#: ../qt/aqt/editor.py:745
+#: ../qt/aqt/editor.py:709
 msgid ""
 "To use this button, please select the Cloze note type. To learn more, please "
 "click the help button."
@@ -2389,11 +2450,11 @@ msgstr ""
 msgid "Treat input as regular expression"
 msgstr "Behandla inmatning som ett reguljärt uttryck"
 
-#: ../qt/aqt/forms/dconf.py:332
+#: ../qt/aqt/forms/dconf.py:344
 msgid "Try not to show sibling notes next to each other"
 msgstr "Försök att inte visa syskon direkt efter varanda"
 
-#: ../qt/aqt/browser.py:799
+#: ../qt/aqt/browser.py:814 ../qt/aqt/modelchooser.py:28
 msgid "Type"
 msgstr "Typ"
 
@@ -2402,15 +2463,11 @@ msgstr "Typ"
 msgid "Type answer: unknown field %s"
 msgstr "Skriv svar: okänt fält %s"
 
-#: ../qt/aqt/forms/preferences.py:232
-msgid "URL"
-msgstr ""
-
-#: ../qt/aqt/importing.py:303
+#: ../qt/aqt/importing.py:299
 msgid "Unable to import from a read-only file."
 msgstr ""
 
-#: ../qt/aqt/editor.py:410
+#: ../qt/aqt/editor.py:411
 msgid "Underline text (Ctrl+U)"
 msgstr "Understruken text (Ctrl+U)"
 
@@ -2423,23 +2480,23 @@ msgstr ""
 msgid "Undo %s"
 msgstr "Ångra %s"
 
-#: ../qt/aqt/importing.py:285
+#: ../qt/aqt/importing.py:281
 msgid "Unknown file format."
 msgstr ""
 
-#: ../qt/aqt/upgrade.py:187
+#: ../qt/aqt/upgrade.py:195
 msgid "Upgrade Complete"
 msgstr "Uppgradering färdig"
 
-#: ../qt/aqt/upgrade.py:78
+#: ../qt/aqt/upgrade.py:86
 msgid "Upgrade Wizard"
 msgstr ""
 
-#: ../qt/aqt/upgrade.py:148
+#: ../qt/aqt/upgrade.py:156
 msgid "Upgrading"
 msgstr "Uppgraderar"
 
-#: ../qt/aqt/upgrade.py:236
+#: ../qt/aqt/upgrade.py:244
 #, python-format
 msgid ""
 "Upgrading deck %(a)s of %(b)s...\n"
@@ -2456,21 +2513,13 @@ msgstr ""
 msgid "Uploading to AnkiWeb..."
 msgstr ""
 
-#: ../qt/aqt/forms/preferences.py:216
-msgid "Use the current deck as the default when adding notes"
-msgstr "Använd aktuell kortlek som standard när jag lägger till anteckningar"
-
 #: ../qt/aqt/main.py:828
 msgid "Used on cards but missing from media folder:"
 msgstr "Används på kort men saknas i mediamappen:"
 
-#: ../qt/aqt/profiles.py:247
+#: ../qt/aqt/profiles.py:230
 msgid "User 1"
 msgstr ""
-
-#: ../qt/aqt/editor.py:709
-msgid "Using default deck instead of cram deck."
-msgstr "Använder standardkortleken istället för hårdpluggskortlek."
 
 #: ../qt/aqt/about.py:16
 #, python-format
@@ -2481,11 +2530,15 @@ msgstr "Version %s"
 msgid "Waiting for editing to finish."
 msgstr "Väntar på att redigeringen ska avslutas."
 
-#: ../qt/aqt/upgrade.py:96
+#: ../qt/aqt/upgrade.py:104
 msgid "Welcome"
 msgstr "Välkommen"
 
-#: ../qt/aqt/upgrade.py:125
+#: ../qt/aqt/forms/preferences.py:201
+msgid "When adding, default to current deck"
+msgstr ""
+
+#: ../qt/aqt/upgrade.py:133
 msgid ""
 "When you're ready to upgrade, click the commit button to continue. The "
 "upgrade\n"
@@ -2498,7 +2551,7 @@ msgstr ""
 "då mycket\n"
 "har ändrats sedan den senaste versionen av Anki."
 
-#: ../qt/aqt/upgrade.py:109
+#: ../qt/aqt/upgrade.py:117
 msgid ""
 "When your decks are upgraded, Anki will attempt to copy any sounds and "
 "images\n"
@@ -2525,7 +2578,7 @@ msgstr ""
 "och media kommer synkroniseras tillsammans med dina kort när du synkar med "
 "AnkiWeb."
 
-#: ../qt/aqt/browser.py:690
+#: ../qt/aqt/browser.py:703
 msgid "Whole Collection"
 msgstr "Hela samlingen"
 
@@ -2546,11 +2599,11 @@ msgstr ""
 msgid "You haven't recorded your voice yet."
 msgstr ""
 
-#: ../qt/aqt/browser.py:608
+#: ../qt/aqt/browser.py:621
 msgid "You must have at least one column."
 msgstr ""
 
-#: ../qt/aqt/upgrade.py:102
+#: ../qt/aqt/upgrade.py:110
 msgid "Your Decks"
 msgstr "Dina kortlekar"
 
@@ -2570,17 +2623,21 @@ msgstr ""
 "Vill du ladda up kortlekarna härifrån eller ladda ner kortlekarna från "
 "AnkiWeb?"
 
-#: ../qt/aqt/forms/preferences.py:237
+#: ../qt/aqt/forms/preferences.py:218
 msgid "backups"
 msgstr "säkerhetskopior"
+
+#: ../qt/aqt/forms/dyndconf.py:96
+msgid "cards selected by"
+msgstr ""
 
 #: ../qt/aqt/forms/stats.py:79
 msgid "collection"
 msgstr "samling"
 
-#: ../qt/aqt/forms/dconf.py:330 ../qt/aqt/forms/dconf.py:331
-#: ../qt/aqt/forms/dconf.py:340 ../qt/aqt/forms/dconf.py:354
-#: ../qt/aqt/forms/reschedule.py:80
+#: ../qt/aqt/forms/dconf.py:342 ../qt/aqt/forms/dconf.py:343
+#: ../qt/aqt/forms/dconf.py:351 ../qt/aqt/forms/dconf.py:360
+#: ../qt/aqt/forms/dconf.py:368 ../qt/aqt/forms/reschedule.py:80
 msgid "days"
 msgstr "dagar"
 
@@ -2596,11 +2653,11 @@ msgstr "kortlekens liv"
 msgid "early"
 msgstr "tidigt"
 
-#: ../qt/aqt/forms/preferences.py:224
+#: ../qt/aqt/forms/preferences.py:208
 msgid "hours past midnight"
 msgstr "timmar efter midnatt"
 
-#: ../qt/aqt/forms/dconf.py:351
+#: ../qt/aqt/forms/dconf.py:365
 msgid "lapses"
 msgstr "försök"
 
@@ -2608,24 +2665,24 @@ msgstr "försök"
 msgid "late"
 msgstr "sent"
 
-#: ../qt/aqt/importing.py:217
+#: ../qt/aqt/importing.py:213
 #, python-format
 msgid "mapped to <b>%s</b>"
 msgstr "parades ihop med <b>%s</b>"
 
-#: ../qt/aqt/importing.py:215
+#: ../qt/aqt/importing.py:211
 msgid "mapped to <b>Tags</b>"
 msgstr "parade i hop med <b>etiketter</b>"
 
-#: ../qt/aqt/forms/preferences.py:221 ../qt/aqt/forms/preferences.py:223
+#: ../qt/aqt/forms/preferences.py:205 ../qt/aqt/forms/preferences.py:207
 msgid "mins"
 msgstr "min"
 
-#: ../qt/aqt/forms/dconf.py:361
+#: ../qt/aqt/forms/dconf.py:375
 msgid "seconds"
 msgstr "sekunder"
 
-#: ../qt/aqt/forms/dconf.py:344
+#: ../qt/aqt/forms/dconf.py:356
 msgid "x"
 msgstr ""
 
