@@ -8,14 +8,14 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2012-06-03 21:43+0900\n"
-"PO-Revision-Date: 2011-10-18 09:30+0000\n"
+"PO-Revision-Date: 2012-06-04 23:02+0000\n"
 "Last-Translator: jnnk <Unknown>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Launchpad-Export-Date: 2012-06-04 04:39+0000\n"
+"X-Launchpad-Export-Date: 2012-06-05 04:56+0000\n"
 "X-Generator: Launchpad (build 15353)\n"
 
 #: ../qt/aqt/sound.py:18
@@ -456,6 +456,10 @@ msgid ""
 "the upgrade, so if you need to revert to the previous version of Anki, your\n"
 "decks will still be usable."
 msgstr ""
+"앙키 2는 새로운 형식으로 묶음을 저장합니다. 이 마법사는 사용자의 묶음을\n"
+"그 형식에 맞게 변환할 것입니다. 사용자의 묶음은 업그레이드를 하기 전에\n"
+"백업되기 때문에, 이전 버전의 앙키로 돌아갈 필요가 있을 경우, 여전히 옛 묶음을\n"
+"사용할 수 있습니다."
 
 #: ../qt/aqt/upgrade.py:62
 msgid ""
@@ -463,6 +467,8 @@ msgid ""
 "please open them in Anki 1.2 to upgrade them, and then import them into Anki "
 "2.0."
 msgstr ""
+"앙키 2.0는 앙키 1.2로부터의 자동 업그레이드만 지원합니다. 그 보다 오래된 묶음을 열려면, 먼저 앙키 1.2에서 열어 업그레이드한 "
+"다음, 다시 앙키 2.0으로 불러오세요."
 
 #: ../qt/aqt/clayout.py:294
 msgid ""
@@ -486,7 +492,7 @@ msgstr ""
 msgid ""
 "Anki wasn't able to load your old config file. Please use File>Import to "
 "import your decks from previous Anki versions."
-msgstr ""
+msgstr "옛 설정 파일을 로드할 수 없습니다. 파일>가져오기를 선택해서 이전 버전의 앙키 묶음을 가져오세요."
 
 #: ../qt/aqt/sync.py:62
 msgid "AnkiWeb ID or password was incorrect; please try again."
@@ -773,7 +779,7 @@ msgstr ""
 
 #: ../qt/aqt/forms/main.py:145
 msgid "Configure interface language and options"
-msgstr "화면 언어 및 기타 옵션 설정"
+msgstr "인터페이스 언어 및 기타 옵션 설정"
 
 #: ../qt/aqt/preferences.py:140
 msgid "Confirm password:"
@@ -1436,7 +1442,7 @@ msgstr ""
 
 #: ../qt/aqt/forms/setlang.py:42
 msgid "Interface language:"
-msgstr ""
+msgstr "인터페이스 언어:"
 
 #: ../qt/aqt/browser.py:434 ../qt/aqt/browser.py:810
 msgid "Interval"
@@ -1788,11 +1794,11 @@ msgstr ""
 
 #: ../qt/aqt/editor.py:1099
 msgid "Paste"
-msgstr ""
+msgstr "붙여 넣기"
 
 #: ../qt/aqt/forms/preferences.py:200
 msgid "Paste clipboard images as PNG"
-msgstr ""
+msgstr "클립보드에 있는 이미지를 PNG 형식으로 붙여 넣기"
 
 #: ../qt/aqt/forms/reschedule.py:77
 msgid "Place at end of new card queue"
@@ -1844,11 +1850,11 @@ msgstr ""
 
 #: ../qt/aqt/sync.py:121
 msgid "Please upgrade to the latest version of Anki."
-msgstr ""
+msgstr "최신 버전의 앙키로 업그레이드하세요."
 
 #: ../qt/aqt/sync.py:85
 msgid "Please visit AnkiWeb, upgrade your deck, then try again."
-msgstr ""
+msgstr "앙키웹을 방문해서 묶음을 업그레이드한 뒤 다시 시도하세요."
 
 #: ../qt/aqt/forms/preferences.py:196
 msgid "Preferences"
@@ -1898,7 +1904,7 @@ msgstr ""
 
 #: ../qt/aqt/upgrade.py:131
 msgid "Ready to Upgrade"
-msgstr ""
+msgstr "업그레이드 준비를 마침"
 
 #: ../qt/aqt/dyndeckconf.py:23 ../qt/aqt/overview.py:187
 msgid "Rebuild"
@@ -2075,11 +2081,11 @@ msgstr ""
 
 #: ../qt/aqt/forms/preferences.py:197
 msgid "Show next review time above answer buttons"
-msgstr ""
+msgstr "답 버튼 위에 다음 복습 시간 표시"
 
 #: ../qt/aqt/forms/preferences.py:198
 msgid "Show remaining card count during review"
-msgstr ""
+msgstr "복습 진행 중에 남은 카드 개수 표시"
 
 #: ../qt/aqt/toolbar.py:31
 #, python-format
@@ -2104,7 +2110,7 @@ msgstr ""
 
 #: ../qt/aqt/upgrade.py:117
 msgid "Sounds & Images"
-msgstr ""
+msgstr "사운드와 이미지"
 
 #: ../qt/aqt/importing.py:123 ../qt/aqt/reviewer.py:542
 msgid "Space"
@@ -2328,6 +2334,11 @@ msgid ""
 "<p>\n"
 "%s<br><br>"
 msgstr ""
+"업그레이드가 완료되어, 이제 앙키 2.0을 사용할 수 있습니다.\n"
+"<p>\n"
+"업데이트 로그:\n"
+"<p>\n"
+"%s<br><br>"
 
 #: ../qt/aqt/main.py:186
 msgid "There must be at least one profile."
@@ -2365,6 +2376,8 @@ msgid ""
 "This wizard will guide you through the Anki 2.0 upgrade process.\n"
 "For a smooth upgrade, please read the following pages carefully.\n"
 msgstr ""
+"이 마법사는 앙키 2.0 업그레이드를 도와줄 것입니다.\n"
+"매끄러운 업그레이드를 위하여, 다음에 나오는 화면을 주의깊게 읽어주세요.\n"
 
 #: ../qt/aqt/browser.py:810
 msgid "Time"
@@ -2449,11 +2462,11 @@ msgstr ""
 
 #: ../qt/aqt/upgrade.py:195
 msgid "Upgrade Complete"
-msgstr ""
+msgstr "업그레이드 완료"
 
 #: ../qt/aqt/upgrade.py:86
 msgid "Upgrade Wizard"
-msgstr ""
+msgstr "업그레이드 마법사"
 
 #: ../qt/aqt/upgrade.py:156
 msgid "Upgrading"
@@ -2523,6 +2536,14 @@ msgid ""
 "and\n"
 "media will be synchronized along with your cards when you sync to AnkiWeb."
 msgstr ""
+"묶음을 업그레이드할 때, 앙키는 옛 묶음에 있던 모든 사운드와 이미지 파일을 복사해오려고\n"
+"시도할 것입니다. 만약 사용자가 따로 지정한 드롭박스 폴더나 미디어 폴더를 사용 중이라면,\n"
+"업그레이드 과정에서 해당 미디어 파일의 위치가 검색되지 않게 됩니다. 나중에 업그레이드\n"
+"보고서가 제출되었을 때,  미디어 파일이 제대로 복사되지 않은 것을 발견한다면, 업그레이드\n"
+"지침서에서 더 자세한 설명을 확인해주세요.\n"
+"<p>\n"
+"앙키웹은 이제 미디어 동기화를 직접 지원합니다. 특별한 설치 과정을 거치지 않아도, 묶음을\n"
+"앙키웹에 동기화할 때, 사용자의 카드와 함께 미디어 파일도 동기화됩니다."
 
 #: ../qt/aqt/browser.py:699
 msgid "Whole Collection"
@@ -2560,6 +2581,9 @@ msgid ""
 "Do you want to upload the decks from here, or download the decks from "
 "AnkiWeb?"
 msgstr ""
+"현재 컴퓨터에 있는 묶음과 앙키엡에 있는 묶음은 서로 합칠 수 없는 상태입니다. 따라서 한쪽 묶음을 다른 쪽으로 덮어써야합니다.\n"
+"\n"
+"여기의 묶음을 업로드하겠습니까, 아니면 앙키웹의 묶음을 다운로드하겠습니까?"
 
 #: ../qt/aqt/forms/preferences.py:218
 msgid "backups"
