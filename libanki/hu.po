@@ -7,22 +7,27 @@ msgid ""
 msgstr ""
 "Project-Id-Version: anki\n"
 "Report-Msgid-Bugs-To: FULL NAME <EMAIL@ADDRESS>\n"
-"POT-Creation-Date: 2012-05-27 14:32+0900\n"
-"PO-Revision-Date: 2012-05-28 09:59+0000\n"
+"POT-Creation-Date: 2012-06-03 21:43+0900\n"
+"PO-Revision-Date: 2012-06-03 15:47+0000\n"
 "Last-Translator: Adam <adam.78@freemail.hu>\n"
 "Language-Team: Hungarian <hu@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Launchpad-Export-Date: 2012-05-29 04:50+0000\n"
-"X-Generator: Launchpad (build 15316)\n"
+"X-Launchpad-Export-Date: 2012-06-04 04:41+0000\n"
+"X-Generator: Launchpad (build 15353)\n"
 
-#: ../lib/anki/stats.py:521 ../lib/anki/stats.py:528
+#: ../lib/anki/stats.py:535 ../lib/anki/stats.py:542
 msgid "% Correct"
 msgstr "% helyes"
 
-#: ../lib/anki/stats.py:731
+#: ../lib/anki/stats.py:289
+#, python-format
+msgid "%(a)0.1fs (%(b)d cards/5 minutes)"
+msgstr "%(a)0.1fs (%(b)d kártya/5 perc)"
+
+#: ../lib/anki/stats.py:745
 #, python-format
 msgid "%(a)d %(b)s/day"
 msgstr "%(a)d %(b)s/nap"
@@ -32,7 +37,7 @@ msgstr "%(a)d %(b)s/nap"
 msgid "%(a)d notes added, %(b)d notes updated."
 msgstr "%(a)d jegyzet hozzáadva, %(b)d jegyzet frissítve."
 
-#: ../lib/anki/stats.py:275
+#: ../lib/anki/stats.py:277
 #, python-format
 msgid "%(tot)s %(unit)s"
 msgstr "%(tot)s %(unit)s"
@@ -177,31 +182,31 @@ msgstr "%s év"
 msgid "'%(row)s' had %(num1)d fields, expected %(num2)d"
 msgstr "'%(row)s' mezőinek száma %(num1)d, ennyinek kéne lennie: %(num2)d"
 
-#: ../lib/anki/stats.py:525
+#: ../lib/anki/stats.py:539
 msgid "10AM"
 msgstr "de. 10"
 
-#: ../lib/anki/stats.py:526
+#: ../lib/anki/stats.py:540
 msgid "10PM"
 msgstr "este 10"
 
-#: ../lib/anki/stats.py:526
+#: ../lib/anki/stats.py:540
 msgid "3AM"
 msgstr "éjjel 3"
 
-#: ../lib/anki/stats.py:525
+#: ../lib/anki/stats.py:539
 msgid "4AM"
 msgstr "éjjel 4"
 
-#: ../lib/anki/stats.py:526
+#: ../lib/anki/stats.py:540
 msgid "4PM"
 msgstr "du. 4"
 
-#: ../lib/anki/stats.py:588
+#: ../lib/anki/stats.py:602
 msgid ":"
 msgstr ":"
 
-#: ../lib/anki/stats.py:268
+#: ../lib/anki/stats.py:270
 #, python-format
 msgid "<b>%(pct)d%%</b> (%(x)s of %(y)s)"
 msgstr "<b>%(pct)d%%</b> (%(y)s közül %(x)s)"
@@ -210,7 +215,7 @@ msgstr "<b>%(pct)d%%</b> (%(y)s közül %(x)s)"
 msgid "<select preset>"
 msgstr "<válassz egy előzetes beállítást>"
 
-#: ../lib/anki/stats.py:576
+#: ../lib/anki/stats.py:590
 msgid ""
 "A card's <i>ease</i> is the size of the next interval when you answer "
 "\"good\" on a review."
@@ -230,11 +235,11 @@ msgstr "Anki 1.2-ben készült csomag (*.anki)"
 msgid "Anki 2.0 Deck"
 msgstr "Anki 2.0-ban készült csomag"
 
-#: ../lib/anki/stats.py:434
+#: ../lib/anki/stats.py:448
 msgid "Answer Buttons"
 msgstr "Válaszgombok"
 
-#: ../lib/anki/stats.py:230 ../lib/anki/stats.py:442 ../lib/anki/stats.py:522
+#: ../lib/anki/stats.py:230 ../lib/anki/stats.py:456 ../lib/anki/stats.py:536
 msgid "Answers"
 msgstr "Válaszok"
 
@@ -251,15 +256,19 @@ msgstr "Átlagos"
 msgid "Average Time"
 msgstr "Átlagos idő"
 
-#: ../lib/anki/stats.py:573
+#: ../lib/anki/stats.py:288
+msgid "Average answer time"
+msgstr "Átlagos válaszadási idő"
+
+#: ../lib/anki/stats.py:587
 msgid "Average ease"
 msgstr "Átlagos könnyűség"
 
-#: ../lib/anki/stats.py:394
+#: ../lib/anki/stats.py:408
 msgid "Average interval"
 msgstr "Átlagos időköz"
 
-#: ../lib/anki/stats.py:280
+#: ../lib/anki/stats.py:282
 msgid "Average over studied"
 msgstr "Megtanultak átlaga"
 
@@ -279,11 +288,11 @@ msgstr "1. kártya"
 msgid "Card Type"
 msgstr "Kártyatípus"
 
-#: ../lib/anki/stats.py:618
+#: ../lib/anki/stats.py:632
 msgid "Cards"
 msgstr "Kártyák"
 
-#: ../lib/anki/stats.py:579
+#: ../lib/anki/stats.py:593
 msgid "Cards Types"
 msgstr "A kártyák fajtái"
 
@@ -292,7 +301,7 @@ msgid "Center"
 msgstr "Közép"
 
 #: ../lib/anki/stdmodels.py:34 ../lib/anki/stdmodels.py:41
-#: ../lib/anki/stdmodels.py:54 ../lib/anki/storage.py:181
+#: ../lib/anki/stdmodels.py:54 ../lib/anki/storage.py:183
 msgid "Cloze"
 msgstr "Lyukas szöveg"
 
@@ -300,11 +309,11 @@ msgstr "Lyukas szöveg"
 msgid "Collection is corrupt. Please see the manual."
 msgstr "A gyűjtemény sérült. Kérlek, tekintsd meg az útmutatót."
 
-#: ../lib/anki/sched.py:1074
+#: ../lib/anki/sched.py:1069
 msgid "Congratulations! You have finished this deck for now."
 msgstr "Gratulálok! Mára végeztél ezzel a csomaggal."
 
-#: ../lib/anki/stats.py:462
+#: ../lib/anki/stats.py:476
 #, python-format
 msgid "Correct: <b>%(pct)0.2f%%</b><br>(%(good)d of %(tot)d)"
 msgstr "Helyes: <b>%(pct)0.2f%%</b><br>(%(tot)d közül %(good)d)"
@@ -334,11 +343,11 @@ msgstr "Válaszok kumulatív száma"
 msgid "Cumulative Cards"
 msgstr "Kártyák kumulatív száma"
 
-#: ../lib/anki/collection.py:652
+#: ../lib/anki/collection.py:651
 msgid "Database rebuilt and optimized."
 msgstr "Adatbázis újraépítve és optimalizálva."
 
-#: ../lib/anki/stats.py:267
+#: ../lib/anki/stats.py:269
 msgid "Days studied"
 msgstr "Tanulással töltött napok"
 
@@ -350,11 +359,11 @@ msgstr "Kártyacsomag"
 msgid "Decreasing intervals"
 msgstr "időközök csökkenő sorrendjében"
 
-#: ../lib/anki/decks.py:48 ../lib/anki/storage.py:287
+#: ../lib/anki/decks.py:48 ../lib/anki/storage.py:289
 msgid "Default"
 msgstr "Alapértelmezés"
 
-#: ../lib/anki/stats.py:386
+#: ../lib/anki/stats.py:399
 msgid "Delays until reviews are shown again."
 msgstr "A következő kikérdezésig hátralevő idő"
 
@@ -425,11 +434,11 @@ msgstr "Előlap"
 msgid "Have you installed latex and dvipng?"
 msgstr "Telepítetted már a Latexet és a Dvipng-t?"
 
-#: ../lib/anki/stats.py:574
+#: ../lib/anki/stats.py:588
 msgid "Highest ease"
 msgstr "Legkönnyebb"
 
-#: ../lib/anki/stats.py:518
+#: ../lib/anki/stats.py:532
 msgid "Hourly Breakdown"
 msgstr "Óránkénti lebontás"
 
@@ -437,13 +446,13 @@ msgstr "Óránkénti lebontás"
 msgid "Hours"
 msgstr "Órák"
 
-#: ../lib/anki/stats.py:529
+#: ../lib/anki/stats.py:543
 msgid "Hours with less than 30 reviews are not shown."
 msgstr ""
 "Azok az órák, amikor 30-nál kevesebb kikérdezés történt, nem szerepelnek az "
 "ábrán."
 
-#: ../lib/anki/stats.py:282
+#: ../lib/anki/stats.py:284
 msgid "If you studied every day"
 msgstr "Ha mindennap tanulnál"
 
@@ -455,7 +464,7 @@ msgstr "időközök emelkedő sorrendjében"
 msgid "Interval"
 msgstr "Időköz"
 
-#: ../lib/anki/stats.py:385
+#: ../lib/anki/stats.py:398
 msgid "Intervals"
 msgstr "Időközök"
 
@@ -471,7 +480,7 @@ msgstr "Legutóbbi kikérdezés"
 msgid "Learn"
 msgstr "Tanulás"
 
-#: ../lib/anki/stats.py:437
+#: ../lib/anki/stats.py:451
 msgid "Learning"
 msgstr "Tanulás"
 
@@ -479,16 +488,16 @@ msgstr "Tanulás"
 msgid "Left"
 msgstr "Bal"
 
-#: ../lib/anki/stats.py:395
+#: ../lib/anki/stats.py:409
 msgid "Longest interval"
 msgstr "Leghosszabb időköz"
 
-#: ../lib/anki/stats.py:572
+#: ../lib/anki/stats.py:586
 msgid "Lowest ease"
 msgstr "Legkevésbé könnyű"
 
 #: ../lib/anki/stats.py:150 ../lib/anki/stats.py:223 ../lib/anki/stats.py:237
-#: ../lib/anki/stats.py:439 ../lib/anki/stats.py:558
+#: ../lib/anki/stats.py:453 ../lib/anki/stats.py:572
 msgid "Mature"
 msgstr "Veterán"
 
@@ -536,7 +545,7 @@ msgstr "Csomagolt Anki-kártyacsomag"
 msgid "Packaged Anki Deck (*.apkg)"
 msgstr "Csomagolt Anki-kártyacsomag (*.apkg)"
 
-#: ../lib/anki/stats.py:387
+#: ../lib/anki/stats.py:400
 msgid "Percentage"
 msgstr "Százalék"
 
@@ -585,7 +594,7 @@ msgstr "Kikérdezés két napra előre"
 msgid "Review due cards with tag"
 msgstr "Címkével megjelölt esedékes kártyák kikérdezése"
 
-#: ../lib/anki/stats.py:519
+#: ../lib/anki/stats.py:533
 msgid "Review success rate for each hour of the day."
 msgstr "Kikérdezés sikerességének aránya a nap egyes óráiban"
 
@@ -593,18 +602,13 @@ msgstr "Kikérdezés sikerességének aránya a nap egyes óráiban"
 msgid "Review today's forgotten cards"
 msgstr "A mai elfelejtett kártyák kikérdezése"
 
-#: ../lib/anki/stats.py:47 ../lib/anki/stats.py:528
+#: ../lib/anki/stats.py:47 ../lib/anki/stats.py:542
 msgid "Reviews"
 msgstr "Kikérdezések"
 
 #: ../lib/anki/consts.py:71
 msgid "Right"
 msgstr "Jobb"
-
-#: ../lib/anki/collection.py:654
-#, python-format
-msgid "Saved %dKB."
-msgstr "%d kB mentve."
 
 #: ../lib/anki/consts.py:63
 msgid "Show new cards after reviews"
@@ -626,7 +630,7 @@ msgstr "Az újakat véletlenszerűen mutassa"
 msgid "Supermemo XML export (*.xml)"
 msgstr "XML-be exportált Supermemo-fájl (*.xml)"
 
-#: ../lib/anki/stats.py:561
+#: ../lib/anki/stats.py:575
 msgid "Suspended"
 msgstr "Felfüggesztett"
 
@@ -642,7 +646,7 @@ msgstr "Tabulátorral vagy pontosvesszővel határolt szöveg (*)"
 msgid "That deck already exists."
 msgstr "Ez a csomag már létezik."
 
-#: ../lib/anki/stats.py:580
+#: ../lib/anki/stats.py:594
 msgid "The division of cards in your deck(s)."
 msgstr "A csomagjaidban lévő kártyák megoszlása"
 
@@ -654,7 +658,7 @@ msgstr "Megválaszolt kérdések száma"
 msgid "The number of reviews due in the future."
 msgstr "A továbbiakban esedékes kikérdezések száma"
 
-#: ../lib/anki/stats.py:435
+#: ../lib/anki/stats.py:449
 msgid "The number of times you have pressed each button."
 msgstr "Az egyes gombok lenyomásának száma"
 
@@ -662,7 +666,7 @@ msgstr "Az egyes gombok lenyomásának száma"
 msgid "The time taken to answer the questions."
 msgstr "A kérdések megválaszolásával eltöltött idő"
 
-#: ../lib/anki/sched.py:1085
+#: ../lib/anki/sched.py:1080
 msgid ""
 "There are more new cards available, but the daily limit has been\n"
 "reached. You can increase the limit in the options, but please\n"
@@ -673,7 +677,7 @@ msgstr ""
 "a beállításoknál, de kérlek, tartsd szem előtt, hogy minél több\n"
 "új kártyát vezetsz be, annál megterhelőbb lesz a rövid távú ismétlés."
 
-#: ../lib/anki/sched.py:1080
+#: ../lib/anki/sched.py:1075
 msgid ""
 "Today's review limit has been reached, but there are still cards\n"
 "waiting to be reviewed. For optimum memory, consider increasing\n"
@@ -683,7 +687,7 @@ msgstr ""
 "Az optimális memorizálás érdekében hasznos lehet a beállítások között\n"
 "megnövelned a napi limitet."
 
-#: ../lib/anki/stats.py:172 ../lib/anki/stats.py:275
+#: ../lib/anki/stats.py:172 ../lib/anki/stats.py:277
 msgid "Total"
 msgstr "Összesen"
 
@@ -691,24 +695,24 @@ msgstr "Összesen"
 msgid "Total Time"
 msgstr "Időráfordítás összesen"
 
-#: ../lib/anki/stats.py:568
+#: ../lib/anki/stats.py:582
 msgid "Total cards"
 msgstr "Kártyák összesen"
 
-#: ../lib/anki/stats.py:569
+#: ../lib/anki/stats.py:583
 msgid "Total notes"
 msgstr "Jegyzetek összesen"
 
-#: ../lib/anki/stats.py:560
+#: ../lib/anki/stats.py:574
 msgid "Unseen"
 msgstr "Megtanulatlan"
 
 #: ../lib/anki/stats.py:151 ../lib/anki/stats.py:224 ../lib/anki/stats.py:238
-#: ../lib/anki/stats.py:438
+#: ../lib/anki/stats.py:452
 msgid "Young"
 msgstr "Friss"
 
-#: ../lib/anki/stats.py:559
+#: ../lib/anki/stats.py:573
 msgid "Young+Learn"
 msgstr "Frissen tanult"
 
@@ -716,7 +720,7 @@ msgstr "Frissen tanult"
 msgid "[no deck]"
 msgstr "[nincs csomag]"
 
-#: ../lib/anki/stats.py:631
+#: ../lib/anki/stats.py:645
 msgid "d"
 msgstr "n"
 
@@ -724,15 +728,15 @@ msgstr "n"
 msgid "help"
 msgstr "súgó"
 
-#: ../lib/anki/stats.py:272
+#: ../lib/anki/stats.py:274
 msgid "hours"
 msgstr "óra"
 
-#: ../lib/anki/stats.py:631
+#: ../lib/anki/stats.py:645
 msgid "m"
 msgstr "p"
 
-#: ../lib/anki/stats.py:250
+#: ../lib/anki/stats.py:251
 msgid "minutes"
 msgstr "perc"
 
@@ -744,7 +748,7 @@ msgstr "kikérdezés"
 msgid "type_tag_here"
 msgstr "itt_add_meg_a_címkét"
 
-#: ../lib/anki/stats.py:631
+#: ../lib/anki/stats.py:645
 msgid "w"
 msgstr "hét"
 
