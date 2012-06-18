@@ -8,14 +8,14 @@ msgstr ""
 "Project-Id-Version: Anki Japanese Translation v0.2\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2012-06-17 01:05+0900\n"
-"PO-Revision-Date: 2012-05-31 19:30+0000\n"
+"PO-Revision-Date: 2012-06-17 15:59+0000\n"
 "Last-Translator: Luca Ban <Unknown>\n"
 "Language-Team: Jarvik7 <jarvik7@gmail.com>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Launchpad-Export-Date: 2012-06-17 04:41+0000\n"
+"X-Launchpad-Export-Date: 2012-06-18 05:29+0000\n"
 "X-Generator: Launchpad (build 15419)\n"
 "X-Poedit-Country: JAPAN\n"
 "X-Poedit-Language: Japanese\n"
@@ -32,12 +32,12 @@ msgstr ""
 #: ../lib/anki/stats.py:745
 #, python-format
 msgid "%(a)d %(b)s/day"
-msgstr ""
+msgstr "日ごと%(a)d %(b)s"
 
 #: ../lib/anki/importing/noteimp.py:153
 #, python-format
 msgid "%(a)d notes added, %(b)d notes updated."
-msgstr "%(a)d 個のノートが追加され、%(b)d 個のノートがアップデートされました。"
+msgstr "%(a)d 枚のノートが追加され、%(b)d 枚のノートがアップデートされました。"
 
 #: ../lib/anki/stats.py:277
 #, python-format
@@ -48,17 +48,17 @@ msgstr ""
 #: ../lib/anki/importing/supermemo_xml.py:217
 #, python-format
 msgid "%d cards imported."
-msgstr "%d 枚のカードをインポート済み"
+msgstr "%d 枚のカードをインポートしました。"
 
 #: ../lib/anki/importing/mnemo.py:86
 #, python-format
 msgid "%d notes imported."
-msgstr ""
+msgstr "%d 枚のノートをインポートしました。"
 
 #: ../lib/anki/stats.py:172
 #, python-format
 msgid "%d reviews"
-msgstr "%d 個のレビュー"
+msgstr "%d 枚の復習"
 
 #: ../lib/anki/models.py:199
 #, python-format
@@ -170,7 +170,7 @@ msgstr "%sy"
 #: ../lib/anki/importing/csvfile.py:37
 #, python-format
 msgid "'%(row)s' had %(num1)d fields, expected %(num2)d"
-msgstr "'%(row)s'はフェイルド%(num2)d個を予想したが、%(num1)d個ありました。"
+msgstr "'%(row)s'は入力欄%(num2)d個を予想したが、%(num1)d個ありました。"
 
 #: ../lib/anki/stats.py:539
 msgid "10AM"
@@ -182,15 +182,15 @@ msgstr "午後10時"
 
 #: ../lib/anki/stats.py:540
 msgid "3AM"
-msgstr ""
+msgstr "03:00"
 
 #: ../lib/anki/stats.py:539
 msgid "4AM"
-msgstr ""
+msgstr "04:00"
 
 #: ../lib/anki/stats.py:540
 msgid "4PM"
-msgstr ""
+msgstr "16:00"
 
 #: ../lib/anki/stats.py:602
 msgid ":"
@@ -203,13 +203,13 @@ msgstr ""
 
 #: ../lib/anki/consts.py:88
 msgid "<select preset>"
-msgstr ""
+msgstr "<プリセットを選択>"
 
 #: ../lib/anki/stats.py:590
 msgid ""
 "A card's <i>ease</i> is the size of the next interval when you answer "
 "\"good\" on a review."
-msgstr ""
+msgstr "カードの<b>易しさ</b>は「普通」を選ぶ時の次の復習期日の間隔。"
 
 #: ../lib/anki/stats.py:25
 msgid "Added"
@@ -217,28 +217,28 @@ msgstr "追加済み"
 
 #: ../lib/anki/importing/__init__.py:16
 msgid "Anki 1.2 Deck (*.anki)"
-msgstr ""
+msgstr "Anki 1.2 単語帳 (*.anki)"
 
 #: ../lib/anki/exporting.py:114
 msgid "Anki 2.0 Deck"
-msgstr ""
+msgstr "Anki 2.0 単語帳"
 
 #: ../lib/anki/stats.py:448
 msgid "Answer Buttons"
-msgstr ""
+msgstr "答えのボタン"
 
 #: ../lib/anki/stats.py:230 ../lib/anki/stats.py:456 ../lib/anki/stats.py:536
 msgid "Answers"
-msgstr ""
+msgstr "答え"
 
 #: ../lib/anki/importing/noteimp.py:115
 #, python-format
 msgid "Appeared twice in file: %s"
-msgstr ""
+msgstr "%s は二回ファイルに出てきました"
 
 #: ../lib/anki/stats.py:173
 msgid "Average"
-msgstr ""
+msgstr "平均"
 
 #: ../lib/anki/stats.py:53
 msgid "Average Time"
@@ -246,19 +246,19 @@ msgstr "平均時間"
 
 #: ../lib/anki/stats.py:288
 msgid "Average answer time"
-msgstr ""
+msgstr "答える時間の平均"
 
 #: ../lib/anki/stats.py:587
 msgid "Average ease"
-msgstr ""
+msgstr "易しさの平均"
 
 #: ../lib/anki/stats.py:408
 msgid "Average interval"
-msgstr ""
+msgstr "間隔の平均"
 
 #: ../lib/anki/stats.py:282
 msgid "Average over studied"
-msgstr ""
+msgstr "学習した日の平均"
 
 #: ../lib/anki/stdmodels.py:18
 msgid "Back"
@@ -270,19 +270,19 @@ msgstr "基本"
 
 #: ../lib/anki/stdmodels.py:20
 msgid "Card 1"
-msgstr ""
+msgstr "カード１"
 
 #: ../lib/anki/stats.py:57
 msgid "Card Type"
-msgstr ""
+msgstr "カードタイプ"
 
 #: ../lib/anki/stats.py:632
 msgid "Cards"
-msgstr ""
+msgstr "カード"
 
 #: ../lib/anki/stats.py:593
 msgid "Cards Types"
-msgstr ""
+msgstr "カードタイプ"
 
 #: ../lib/anki/consts.py:69
 msgid "Center"
@@ -291,7 +291,7 @@ msgstr "中央揃え"
 #: ../lib/anki/stdmodels.py:34 ../lib/anki/stdmodels.py:41
 #: ../lib/anki/stdmodels.py:54 ../lib/anki/storage.py:183
 msgid "Cloze"
-msgstr ""
+msgstr "穴埋め"
 
 #: ../lib/anki/collection.py:627
 msgid "Collection is corrupt. Please see the manual."
@@ -299,37 +299,37 @@ msgstr ""
 
 #: ../lib/anki/sched.py:1069
 msgid "Congratulations! You have finished this deck for now."
-msgstr ""
+msgstr "おめでとう！今日のこの単語帳の学習は終わりました。"
 
 #: ../lib/anki/stats.py:476
 #, python-format
 msgid "Correct: <b>%(pct)0.2f%%</b><br>(%(good)d of %(tot)d)"
-msgstr ""
+msgstr "正解：<b>%(pct)0.2f%%</b><br>(%(good)d of %(tot)d)"
 
 #: ../lib/anki/stats.py:227 ../lib/anki/stats.py:241
 msgid "Cram"
-msgstr ""
+msgstr "詰め込み勉強"
 
 #: ../lib/anki/consts.py:105
 msgid "Cram all cards"
-msgstr ""
+msgstr "全てのカードを詰め込み勉強する"
 
 #: ../lib/anki/stats.py:155
 msgid "Cumulative"
-msgstr ""
+msgstr "合計"
 
 #: ../lib/anki/stats.py:249
 #, python-format
 msgid "Cumulative %s"
-msgstr ""
+msgstr "合計 %s"
 
 #: ../lib/anki/stats.py:231
 msgid "Cumulative Answers"
-msgstr ""
+msgstr "答えの合計"
 
 #: ../lib/anki/stats.py:164
 msgid "Cumulative Cards"
-msgstr ""
+msgstr "カードの合計"
 
 #: ../lib/anki/collection.py:651
 msgid "Database rebuilt and optimized."
@@ -337,23 +337,23 @@ msgstr ""
 
 #: ../lib/anki/stats.py:269
 msgid "Days studied"
-msgstr ""
+msgstr "学習しました日間"
 
 #: ../lib/anki/stats.py:59
 msgid "Deck"
-msgstr ""
+msgstr "単語帳"
 
 #: ../lib/anki/consts.py:79
 msgid "Decreasing intervals"
-msgstr ""
+msgstr "減少する間隔"
 
 #: ../lib/anki/decks.py:48 ../lib/anki/storage.py:289
 msgid "Default"
-msgstr ""
+msgstr "標準"
 
 #: ../lib/anki/stats.py:399
 msgid "Delays until reviews are shown again."
-msgstr ""
+msgstr "次に復習する予定の延期"
 
 #: ../lib/anki/stats.py:43
 msgid "Due"
@@ -361,7 +361,7 @@ msgstr "期限切れ"
 
 #: ../lib/anki/stats.py:46
 msgid "Ease"
-msgstr ""
+msgstr "易しさ"
 
 #: ../lib/anki/collection.py:424
 #, python-format
@@ -370,25 +370,28 @@ msgid ""
 "Fields: %(f)s\n"
 "\n"
 msgstr ""
+"白紙であるカード番号：%(c)s\n"
+"入力欄：%(f)s\n"
+"\n"
 
 #: ../lib/anki/importing/noteimp.py:149
 msgid "Empty cards found. Please run Tools>Maintenance>Empty Cards."
-msgstr ""
+msgstr "白紙を発見しました。「ツール → メンテナンス → 白紙」を押してください。"
 
 #: ../lib/anki/importing/noteimp.py:109
 #, python-format
 msgid "Empty first field: %s"
-msgstr ""
+msgstr "最初の入力欄が空白：%s"
 
 #: ../lib/anki/latex.py:110
 #, python-format
 msgid "Error executing %s."
-msgstr ""
+msgstr "%s 実行中にエラーが発生しました。"
 
 #: ../lib/anki/sound.py:233
 #, python-format
 msgid "Error running %s"
-msgstr ""
+msgstr "%s を実行する際にエラー"
 
 #: ../lib/anki/stdmodels.py:39 ../lib/anki/stdmodels.py:49
 msgid "Extra"
@@ -398,18 +401,19 @@ msgstr ""
 msgid ""
 "File is old or damaged; please run Tools>Advanced>Check DB in Anki 1.2 first."
 msgstr ""
+"このファイルは古すぎ、または壊れてます。まず、Anki 1.2では「Tools→高度な機能→Check Database...」を押してください。"
 
 #: ../lib/anki/stats.py:31
 msgid "First Review"
-msgstr "初めての勉強"
+msgstr "初めての復習"
 
 #: ../lib/anki/stats.py:158
 msgid "Forecast"
-msgstr ""
+msgstr "予測"
 
 #: ../lib/anki/stdmodels.py:16
 msgid "Front"
-msgstr ""
+msgstr "表面"
 
 #: ../lib/anki/latex.py:117
 msgid "Have you installed latex and dvipng?"
@@ -417,35 +421,35 @@ msgstr "latex と dvipng をインストールしてありますか?"
 
 #: ../lib/anki/stats.py:588
 msgid "Highest ease"
-msgstr ""
+msgstr "易しさの一番長い間隔"
 
 #: ../lib/anki/stats.py:532
 msgid "Hourly Breakdown"
-msgstr ""
+msgstr "時間ごと分析"
 
 #: ../lib/anki/stats.py:246
 msgid "Hours"
-msgstr ""
+msgstr "時間"
 
 #: ../lib/anki/stats.py:543
 msgid "Hours with less than 30 reviews are not shown."
-msgstr ""
+msgstr "復習カードは30枚以下の場合、ここには表示されません。"
 
 #: ../lib/anki/stats.py:284
 msgid "If you studied every day"
-msgstr ""
+msgstr "もしも毎日学習したら"
 
 #: ../lib/anki/consts.py:78
 msgid "Increasing intervals"
-msgstr ""
+msgstr "増大する間隔"
 
 #: ../lib/anki/stats.py:45
 msgid "Interval"
-msgstr "期間"
+msgstr "間隔"
 
 #: ../lib/anki/stats.py:398
 msgid "Intervals"
-msgstr ""
+msgstr "間隔"
 
 #: ../lib/anki/stats.py:48
 msgid "Lapses"
@@ -457,11 +461,11 @@ msgstr ""
 
 #: ../lib/anki/stats.py:226 ../lib/anki/stats.py:240
 msgid "Learn"
-msgstr ""
+msgstr "学習"
 
 #: ../lib/anki/stats.py:451
 msgid "Learning"
-msgstr ""
+msgstr "学習"
 
 #: ../lib/anki/consts.py:70
 msgid "Left"
@@ -469,28 +473,28 @@ msgstr "左寄せ"
 
 #: ../lib/anki/stats.py:409
 msgid "Longest interval"
-msgstr ""
+msgstr "最大間隔"
 
 #: ../lib/anki/stats.py:586
 msgid "Lowest ease"
-msgstr ""
+msgstr "易しさの一番短い間隔"
 
 #: ../lib/anki/stats.py:150 ../lib/anki/stats.py:223 ../lib/anki/stats.py:237
 #: ../lib/anki/stats.py:453 ../lib/anki/stats.py:572
 msgid "Mature"
-msgstr ""
+msgstr "熟知"
 
 #: ../lib/anki/stats.py:243
 msgid "Minutes"
-msgstr ""
+msgstr "分間"
 
 #: ../lib/anki/consts.py:62
 msgid "Mix new cards and reviews"
-msgstr ""
+msgstr "新しいカードと学習カードを混ぜる"
 
 #: ../lib/anki/importing/__init__.py:17
 msgid "Mnemosyne 2.0 Deck (*.db)"
-msgstr ""
+msgstr "Mnemosyne 2.0 単語帳 (*.db)"
 
 #: ../lib/anki/consts.py:80
 msgid "Most lapses"
@@ -498,7 +502,7 @@ msgstr ""
 
 #: ../lib/anki/stats.py:58
 msgid "Note Type"
-msgstr ""
+msgstr "ノートのタイプ"
 
 #: ../lib/anki/exporting.py:78
 msgid "Notes in Plain Text"
@@ -510,19 +514,19 @@ msgstr ""
 
 #: ../lib/anki/consts.py:81
 msgid "Order added"
-msgstr ""
+msgstr "追加した順番"
 
 #: ../lib/anki/consts.py:82
 msgid "Order due"
-msgstr ""
+msgstr "期限切れの順番"
 
 #: ../lib/anki/exporting.py:208
 msgid "Packaged Anki Deck"
-msgstr ""
+msgstr "まとめた Anki 単語帳"
 
 #: ../lib/anki/importing/__init__.py:15
 msgid "Packaged Anki Deck (*.apkg)"
-msgstr ""
+msgstr "まとめた Anki 単語帳 (*.apkg)"
 
 #: ../lib/anki/stats.py:400
 msgid "Percentage"
@@ -531,7 +535,7 @@ msgstr ""
 #: ../lib/anki/collection.py:504
 #, python-format
 msgid "Please edit this note and add some cloze deletions. (%s)"
-msgstr ""
+msgstr "このノートを編集して、穴埋めを追加してください。(%s)"
 
 #: ../lib/anki/stats.py:56
 msgid "Position"
@@ -539,31 +543,31 @@ msgstr ""
 
 #: ../lib/anki/consts.py:90
 msgid "Preview all new cards"
-msgstr ""
+msgstr "新しいカードを全てプレビューする"
 
 #: ../lib/anki/consts.py:92
 msgid "Preview cards added today"
-msgstr ""
+msgstr "今日追加したカードをプレビューする"
 
 #: ../lib/anki/consts.py:77
 msgid "Random"
-msgstr ""
+msgstr "無作為"
 
 #: ../lib/anki/stats.py:225 ../lib/anki/stats.py:239
 msgid "Relearn"
-msgstr ""
+msgstr "学びなおす"
 
 #: ../lib/anki/collection.py:584
 msgid "Review"
-msgstr ""
+msgstr "復習"
 
 #: ../lib/anki/stats.py:206
 msgid "Review Count"
-msgstr ""
+msgstr "復習カードの数"
 
 #: ../lib/anki/stats.py:207
 msgid "Review Time"
-msgstr ""
+msgstr "復習時間"
 
 #: ../lib/anki/consts.py:97
 msgid "Review ahead by two days"
@@ -571,11 +575,11 @@ msgstr ""
 
 #: ../lib/anki/consts.py:102
 msgid "Review due cards with decreasing intervals"
-msgstr ""
+msgstr "期限切れカードを減少する間隔で学習する"
 
 #: ../lib/anki/consts.py:100
 msgid "Review due cards with tag"
-msgstr ""
+msgstr "タグ付き期限切れカードを復習する"
 
 #: ../lib/anki/stats.py:533
 msgid "Review success rate for each hour of the day."
@@ -583,11 +587,11 @@ msgstr ""
 
 #: ../lib/anki/consts.py:95
 msgid "Review today's forgotten cards"
-msgstr ""
+msgstr "今日の忘れたカードを復習する"
 
 #: ../lib/anki/stats.py:47 ../lib/anki/stats.py:542
 msgid "Reviews"
-msgstr "復習の結果"
+msgstr "復習"
 
 #: ../lib/anki/consts.py:71
 msgid "Right"
@@ -595,11 +599,11 @@ msgstr "右寄せ"
 
 #: ../lib/anki/consts.py:63
 msgid "Show new cards after reviews"
-msgstr ""
+msgstr "新しいカードを復習カードの後で学習する"
 
 #: ../lib/anki/consts.py:64
 msgid "Show new cards before reviews"
-msgstr "新しいカードを復習の前に表示する"
+msgstr "新しいカードを復習カードの前に学習する"
 
 #: ../lib/anki/consts.py:57
 msgid "Show new cards in order added"
@@ -615,11 +619,11 @@ msgstr "スーパーメモ用のXML形式(*.xml)"
 
 #: ../lib/anki/stats.py:575
 msgid "Suspended"
-msgstr ""
+msgstr "保留しました"
 
 #: ../lib/anki/stdmodels.py:36
 msgid "Text"
-msgstr ""
+msgstr "テキスト"
 
 #: ../lib/anki/importing/__init__.py:14
 msgid "Text separated by tabs or semicolons (*)"
@@ -627,7 +631,7 @@ msgstr ""
 
 #: ../lib/anki/decks.py:210
 msgid "That deck already exists."
-msgstr ""
+msgstr "その単語帳は既にあります。"
 
 #: ../lib/anki/stats.py:594
 msgid "The division of cards in your deck(s)."
@@ -635,19 +639,19 @@ msgstr ""
 
 #: ../lib/anki/stats.py:229
 msgid "The number of questions you have answered."
-msgstr ""
+msgstr "答えたカードの数"
 
 #: ../lib/anki/stats.py:159
 msgid "The number of reviews due in the future."
-msgstr ""
+msgstr "以降の期限切れカードの数"
 
 #: ../lib/anki/stats.py:449
 msgid "The number of times you have pressed each button."
-msgstr ""
+msgstr "各ボタンを押した数"
 
 #: ../lib/anki/stats.py:248
 msgid "The time taken to answer the questions."
-msgstr ""
+msgstr "カードを答えた時、どれだけ時間かかった"
 
 #: ../lib/anki/sched.py:1080
 msgid ""
@@ -656,6 +660,10 @@ msgid ""
 "bear in mind that the more new cards you introduce, the higher\n"
 "your short-term review workload will become."
 msgstr ""
+"これ以上新しいカードはまだ残っているけど、今日の学習限定が来ました。\n"
+"オプションで学習の限定を上げる事ができますが、日ごと学習する新しい\n"
+"カードが多くなるほど、日ごとの復習カードも多くなりますので、\n"
+"ご注意ください。"
 
 #: ../lib/anki/sched.py:1075
 msgid ""
@@ -663,10 +671,13 @@ msgid ""
 "waiting to be reviewed. For optimum memory, consider increasing\n"
 "the daily limit in the options."
 msgstr ""
+"今日の復習限定が来ましたけど、まだ復習を待っているカードが\n"
+"残っています。最適記憶力のために、学習限定をこれ以上上げる\n"
+"ことを考察してください。"
 
 #: ../lib/anki/stats.py:172 ../lib/anki/stats.py:277
 msgid "Total"
-msgstr ""
+msgstr "合計"
 
 #: ../lib/anki/stats.py:54
 msgid "Total Time"
@@ -674,44 +685,44 @@ msgstr "合計時間"
 
 #: ../lib/anki/stats.py:582
 msgid "Total cards"
-msgstr ""
+msgstr "カードの合計"
 
 #: ../lib/anki/stats.py:583
 msgid "Total notes"
-msgstr ""
+msgstr "ノートの合計"
 
 #: ../lib/anki/stats.py:574
 msgid "Unseen"
-msgstr ""
+msgstr "学習したことない"
 
 #: ../lib/anki/stats.py:151 ../lib/anki/stats.py:224 ../lib/anki/stats.py:238
 #: ../lib/anki/stats.py:452
 msgid "Young"
-msgstr ""
+msgstr "未熟"
 
 #: ../lib/anki/stats.py:573
 msgid "Young+Learn"
-msgstr ""
+msgstr "未熟＋新規"
 
 #: ../lib/anki/decks.py:351
 msgid "[no deck]"
-msgstr ""
+msgstr "[単語帳未決定]"
 
 #: ../lib/anki/stats.py:645
 msgid "d"
-msgstr ""
+msgstr "日間"
 
 #: ../lib/anki/collection.py:505
 msgid "help"
-msgstr ""
+msgstr "ヘルプ"
 
 #: ../lib/anki/stats.py:274
 msgid "hours"
-msgstr ""
+msgstr "時間"
 
 #: ../lib/anki/stats.py:251
 msgid "minutes"
-msgstr ""
+msgstr "分間"
 
 #: ../lib/anki/stats.py:645
 msgid "mo"
@@ -719,11 +730,11 @@ msgstr ""
 
 #: ../lib/anki/stats.py:174 ../lib/anki/stats.py:233
 msgid "reviews"
-msgstr ""
+msgstr "枚のカードを復習しました"
 
 #: ../lib/anki/consts.py:101
 msgid "type_tag_here"
-msgstr ""
+msgstr "ここにタグを入力してください"
 
 #: ../lib/anki/stats.py:645
 msgid "w"
