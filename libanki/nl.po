@@ -7,20 +7,20 @@ msgid ""
 msgstr ""
 "Project-Id-Version: anki\n"
 "Report-Msgid-Bugs-To: FULL NAME <EMAIL@ADDRESS>\n"
-"POT-Creation-Date: 2012-06-20 10:40+0900\n"
-"PO-Revision-Date: 2012-06-01 16:13+0000\n"
-"Last-Translator: Jeroen <Unknown>\n"
+"POT-Creation-Date: 2012-06-24 10:21+0900\n"
+"PO-Revision-Date: 2012-06-30 13:47+0000\n"
+"Last-Translator: Stefaan De Pooter <Unknown>\n"
 "Language-Team: Dutch <nl@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Launchpad-Export-Date: 2012-06-21 05:29+0000\n"
-"X-Generator: Launchpad (build 15435)\n"
+"X-Launchpad-Export-Date: 2012-07-01 04:41+0000\n"
+"X-Generator: Launchpad (build 15520)\n"
 
 #: ../lib/anki/stats.py:535 ../lib/anki/stats.py:542
 msgid "% Correct"
-msgstr ""
+msgstr "% Juist"
 
 #: ../lib/anki/stats.py:289
 #, python-format
@@ -40,18 +40,18 @@ msgstr ""
 #: ../lib/anki/stats.py:277
 #, python-format
 msgid "%(tot)s %(unit)s"
-msgstr ""
+msgstr "%(tot)s %(unit)s"
 
 #: ../lib/anki/importing/anki2.py:251
 #: ../lib/anki/importing/supermemo_xml.py:217
 #, python-format
 msgid "%d cards imported."
-msgstr ""
+msgstr "%d kaarten geïmporteerd."
 
 #: ../lib/anki/importing/mnemo.py:86
 #, python-format
 msgid "%d notes imported."
-msgstr ""
+msgstr "%d nota's geïmporteerd."
 
 #: ../lib/anki/stats.py:172
 #, python-format
@@ -204,7 +204,7 @@ msgstr "4PM"
 
 #: ../lib/anki/stats.py:602
 msgid ":"
-msgstr ""
+msgstr ":"
 
 #: ../lib/anki/stats.py:270
 #, python-format
@@ -220,6 +220,8 @@ msgid ""
 "A card's <i>ease</i> is the size of the next interval when you answer "
 "\"good\" on a review."
 msgstr ""
+"De <i>gemakkelijkheid</i> van een kaart is de lengte van het volgende "
+"interval wanneer u een herhaling als '\"goed\" evalueert."
 
 #: ../lib/anki/stats.py:25
 msgid "Added"
@@ -256,19 +258,19 @@ msgstr "Gemiddelde Duur"
 
 #: ../lib/anki/stats.py:288
 msgid "Average answer time"
-msgstr ""
+msgstr "Gemiddelde antwoordtijd"
 
 #: ../lib/anki/stats.py:587
 msgid "Average ease"
-msgstr ""
+msgstr "Gemiddelde gemakkelijkheid"
+
+#: ../lib/anki/stats.py:282
+msgid "Average for days studied"
+msgstr "Gemiddelde voor dagen waaruit u studeerde"
 
 #: ../lib/anki/stats.py:408
 msgid "Average interval"
 msgstr "Gemiddeld interval"
-
-#: ../lib/anki/stats.py:282
-msgid "Average over studied"
-msgstr ""
 
 #: ../lib/anki/stdmodels.py:18
 msgid "Back"
@@ -280,7 +282,7 @@ msgstr "Eenvoudig"
 
 #: ../lib/anki/stdmodels.py:20
 msgid "Card 1"
-msgstr ""
+msgstr "Kaart 1"
 
 #: ../lib/anki/stats.py:57
 msgid "Card Type"
@@ -301,11 +303,11 @@ msgstr "Centreren"
 #: ../lib/anki/stdmodels.py:34 ../lib/anki/stdmodels.py:41
 #: ../lib/anki/stdmodels.py:54 ../lib/anki/storage.py:183
 msgid "Cloze"
-msgstr ""
+msgstr "Cloze"
 
 #: ../lib/anki/collection.py:627
 msgid "Collection is corrupt. Please see the manual."
-msgstr ""
+msgstr "Verzameling is beschadigd. Gelieve de handleiding te raadplegen."
 
 #: ../lib/anki/sched.py:1079
 msgid "Congratulations! You have finished this deck for now."
@@ -318,11 +320,11 @@ msgstr ""
 
 #: ../lib/anki/stats.py:227 ../lib/anki/stats.py:241
 msgid "Cram"
-msgstr ""
+msgstr "Stampen"
 
 #: ../lib/anki/consts.py:105
 msgid "Cram all cards"
-msgstr ""
+msgstr "Alle kaarten stampen"
 
 #: ../lib/anki/stats.py:155
 msgid "Cumulative"
@@ -331,15 +333,15 @@ msgstr "Cumulatief"
 #: ../lib/anki/stats.py:249
 #, python-format
 msgid "Cumulative %s"
-msgstr ""
+msgstr "Cumulatieve %s"
 
 #: ../lib/anki/stats.py:231
 msgid "Cumulative Answers"
-msgstr ""
+msgstr "Cumulatieve Antwoorden"
 
 #: ../lib/anki/stats.py:164
 msgid "Cumulative Cards"
-msgstr ""
+msgstr "Cumulatieve Kaarten"
 
 #: ../lib/anki/collection.py:651
 msgid "Database rebuilt and optimized."
@@ -355,7 +357,7 @@ msgstr "Deck"
 
 #: ../lib/anki/consts.py:79
 msgid "Decreasing intervals"
-msgstr ""
+msgstr "Afnemende intervallen"
 
 #: ../lib/anki/decks.py:48 ../lib/anki/storage.py:289
 msgid "Default"
@@ -371,7 +373,7 @@ msgstr "Te Leren"
 
 #: ../lib/anki/stats.py:46
 msgid "Ease"
-msgstr ""
+msgstr "Gemakkelijkheidsgraad"
 
 #: ../lib/anki/collection.py:424
 #, python-format
@@ -380,15 +382,20 @@ msgid ""
 "Fields: %(f)s\n"
 "\n"
 msgstr ""
+"Aantal lege kaarten: %(c)s\n"
+"Velden: %(f)s\n"
+"\n"
 
 #: ../lib/anki/importing/noteimp.py:149
 msgid "Empty cards found. Please run Tools>Maintenance>Empty Cards."
 msgstr ""
+"Lege kaarten aangetroffen. Gelieve Hulpmiddelen>Onderhoud>Lege Kaarten uit "
+"te voeren."
 
 #: ../lib/anki/importing/noteimp.py:109
 #, python-format
 msgid "Empty first field: %s"
-msgstr ""
+msgstr "Leeg eerste veld: %s"
 
 #: ../lib/anki/latex.py:110
 #, python-format
@@ -402,12 +409,14 @@ msgstr "Fout bij uitvoeren van %s"
 
 #: ../lib/anki/stdmodels.py:39 ../lib/anki/stdmodels.py:49
 msgid "Extra"
-msgstr ""
+msgstr "Extra"
 
 #: ../lib/anki/importing/anki1.py:17
 msgid ""
 "File is old or damaged; please run Tools>Advanced>Check DB in Anki 1.2 first."
 msgstr ""
+"Bestand is oud of beschadigd; gelieve eerst "
+"Hulpmiddelen>Geavanceerd>Controleer Database uit te voeren in Anki 1.2."
 
 #: ../lib/anki/stats.py:31
 msgid "First Review"
@@ -427,7 +436,7 @@ msgstr "Heeft u latex en dvipng geïnstalleerd?"
 
 #: ../lib/anki/stats.py:588
 msgid "Highest ease"
-msgstr ""
+msgstr "Hoogste gemakkelijkheid"
 
 #: ../lib/anki/stats.py:532
 msgid "Hourly Breakdown"
@@ -459,7 +468,7 @@ msgstr "Intervallen"
 
 #: ../lib/anki/stats.py:48
 msgid "Lapses"
-msgstr ""
+msgstr "Vergissingen"
 
 #: ../lib/anki/stats.py:32
 msgid "Latest Review"
@@ -483,12 +492,12 @@ msgstr "Langste Interval"
 
 #: ../lib/anki/stats.py:586
 msgid "Lowest ease"
-msgstr ""
+msgstr "Laagste gemakkelijkheid"
 
 #: ../lib/anki/stats.py:150 ../lib/anki/stats.py:223 ../lib/anki/stats.py:237
 #: ../lib/anki/stats.py:453 ../lib/anki/stats.py:572
 msgid "Mature"
-msgstr ""
+msgstr "Matuur"
 
 #: ../lib/anki/stats.py:243
 msgid "Minutes"
@@ -504,7 +513,7 @@ msgstr "Mnemosyne 2.0 Deck (*.db)"
 
 #: ../lib/anki/consts.py:80
 msgid "Most lapses"
-msgstr ""
+msgstr "Meeste vergissingen"
 
 #: ../lib/anki/stats.py:58
 msgid "Note Type"
@@ -536,7 +545,7 @@ msgstr ""
 
 #: ../lib/anki/stats.py:400
 msgid "Percentage"
-msgstr ""
+msgstr "Percentage"
 
 #: ../lib/anki/collection.py:504
 #, python-format
@@ -573,11 +582,11 @@ msgstr "Aantal Herhalingen"
 
 #: ../lib/anki/stats.py:207
 msgid "Review Time"
-msgstr ""
+msgstr "Herhalingstijd"
 
 #: ../lib/anki/consts.py:97
 msgid "Review ahead by two days"
-msgstr ""
+msgstr "Herhaal twee dagen vooruit"
 
 #: ../lib/anki/consts.py:102
 msgid "Review due cards with decreasing intervals"
@@ -593,7 +602,7 @@ msgstr ""
 
 #: ../lib/anki/consts.py:95
 msgid "Review today's forgotten cards"
-msgstr ""
+msgstr "Herhaal vandaag vergeten kaarten"
 
 #: ../lib/anki/stats.py:47 ../lib/anki/stats.py:542
 msgid "Reviews"
@@ -629,11 +638,11 @@ msgstr "Opgeschort"
 
 #: ../lib/anki/stdmodels.py:36
 msgid "Text"
-msgstr ""
+msgstr "Tekst"
 
 #: ../lib/anki/importing/__init__.py:14
 msgid "Text separated by tabs or semicolons (*)"
-msgstr ""
+msgstr "Met tabs of puntkomma's gescheiden tekst"
 
 #: ../lib/anki/decks.py:210
 msgid "That deck already exists."
@@ -645,7 +654,7 @@ msgstr ""
 
 #: ../lib/anki/stats.py:229
 msgid "The number of questions you have answered."
-msgstr ""
+msgstr "Het aantal vragen dat u beantwoord hebt."
 
 #: ../lib/anki/stats.py:159
 msgid "The number of reviews due in the future."
@@ -657,7 +666,7 @@ msgstr ""
 
 #: ../lib/anki/stats.py:248
 msgid "The time taken to answer the questions."
-msgstr ""
+msgstr "De tijd die u nam om vragen te beantwoorden."
 
 #: ../lib/anki/sched.py:1090
 msgid ""
@@ -684,11 +693,11 @@ msgstr "Totale tijd"
 
 #: ../lib/anki/stats.py:582
 msgid "Total cards"
-msgstr ""
+msgstr "Totaal aantal kaarten"
 
 #: ../lib/anki/stats.py:583
 msgid "Total notes"
-msgstr ""
+msgstr "Totaal aantal nota's"
 
 #: ../lib/anki/stats.py:574
 msgid "Unseen"
@@ -705,7 +714,7 @@ msgstr "Jong+Leren"
 
 #: ../lib/anki/decks.py:351
 msgid "[no deck]"
-msgstr ""
+msgstr "[geen deck]"
 
 #: ../lib/anki/stats.py:645
 msgid "d"
@@ -713,7 +722,7 @@ msgstr "d"
 
 #: ../lib/anki/collection.py:505
 msgid "help"
-msgstr ""
+msgstr "help"
 
 #: ../lib/anki/stats.py:274
 msgid "hours"
@@ -725,19 +734,19 @@ msgstr "minuten"
 
 #: ../lib/anki/stats.py:645
 msgid "mo"
-msgstr ""
+msgstr "mo"
 
 #: ../lib/anki/stats.py:174 ../lib/anki/stats.py:233
 msgid "reviews"
-msgstr ""
+msgstr "herhalingen"
 
 #: ../lib/anki/consts.py:101
 msgid "type_tag_here"
-msgstr ""
+msgstr "typ_tag_hier"
 
 #: ../lib/anki/stats.py:645
 msgid "w"
-msgstr ""
+msgstr "w"
 
 #: ../lib/anki/stdmodels.py:22
 msgid "{{Back}}"
