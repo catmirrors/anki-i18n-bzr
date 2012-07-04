@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: anki\n"
 "Report-Msgid-Bugs-To: FULL NAME <EMAIL@ADDRESS>\n"
-"POT-Creation-Date: 2012-06-24 10:21+0900\n"
+"POT-Creation-Date: 2012-07-03 00:05+0900\n"
 "PO-Revision-Date: 2011-03-29 15:05+0000\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: Norwegian <no@li.org>\n"
@@ -15,8 +15,8 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Launchpad-Export-Date: 2012-06-25 05:17+0000\n"
-"X-Generator: Launchpad (build 15482)\n"
+"X-Launchpad-Export-Date: 2012-07-03 05:38+0000\n"
+"X-Generator: Launchpad (build 15531)\n"
 
 #: ../qt/aqt/sound.py:18
 msgid "  Stop"
@@ -62,7 +62,7 @@ msgstr ""
 msgid "%(cards)d cards studied in %(mins)s minutes."
 msgstr ""
 
-#: ../qt/aqt/main.py:906
+#: ../qt/aqt/main.py:907
 #, python-format
 msgid ""
 "%(cnt)d cards to delete:\n"
@@ -75,7 +75,7 @@ msgstr ""
 msgid "%(name)s [%(notes)d notes]"
 msgstr ""
 
-#: ../qt/aqt/main.py:914
+#: ../qt/aqt/main.py:915
 #, python-format
 msgid "%d cards deleted."
 msgstr ""
@@ -216,7 +216,7 @@ msgid "&Unused Media..."
 msgstr ""
 
 #: ../qt/aqt/browser.py:261
-msgid "(cram)"
+msgid "(filtered)"
 msgstr ""
 
 #: ../qt/aqt/browser.py:219 ../qt/aqt/browser.py:223
@@ -352,7 +352,7 @@ msgid ""
 "and donations."
 msgstr ""
 
-#: ../qt/aqt/main.py:152
+#: ../qt/aqt/main.py:153
 #, python-format
 msgid "A profile name cannot contain these characters: %s"
 msgstr ""
@@ -421,7 +421,7 @@ msgstr ""
 msgid "All Fields"
 msgstr ""
 
-#: ../qt/aqt/main.py:191
+#: ../qt/aqt/main.py:192
 msgid ""
 "All cards, notes, and media for this profile will be deleted. Are you sure?"
 msgstr ""
@@ -518,7 +518,7 @@ msgstr ""
 msgid "Are you sure you wish to delete %s?"
 msgstr ""
 
-#: ../qt/aqt/main.py:676
+#: ../qt/aqt/main.py:677
 msgid ""
 "As cards are removed from a filtered deck as they are answered, viewing the "
 "statistics of a filtered deck will only show you reviews for cards with "
@@ -791,10 +791,6 @@ msgstr ""
 msgid "Couldn't save file: %s"
 msgstr ""
 
-#: ../qt/aqt/browser.py:816
-msgid "Cram"
-msgstr ""
-
 #: ../qt/aqt/browser.py:430
 msgid "Created"
 msgstr ""
@@ -940,7 +936,7 @@ msgstr ""
 msgid "Deck Override"
 msgstr ""
 
-#: ../qt/aqt/main.py:501
+#: ../qt/aqt/main.py:502
 msgid "Deck is already open."
 msgstr ""
 
@@ -965,7 +961,7 @@ msgstr ""
 msgid "Delete %s?"
 msgstr ""
 
-#: ../qt/aqt/main.py:908
+#: ../qt/aqt/main.py:909
 msgid "Delete Cards"
 msgstr ""
 
@@ -973,7 +969,7 @@ msgstr ""
 msgid "Delete Deck"
 msgstr ""
 
-#: ../qt/aqt/main.py:912
+#: ../qt/aqt/main.py:913
 msgid "Delete Empty"
 msgstr ""
 
@@ -989,7 +985,7 @@ msgstr ""
 msgid "Delete Tags"
 msgstr ""
 
-#: ../qt/aqt/main.py:868
+#: ../qt/aqt/main.py:869
 msgid "Delete Unused"
 msgstr ""
 
@@ -1005,7 +1001,7 @@ msgstr ""
 msgid "Delete this unused note type?"
 msgstr ""
 
-#: ../qt/aqt/main.py:880
+#: ../qt/aqt/main.py:881
 msgid "Delete unused media? This operation can not be undone."
 msgstr ""
 
@@ -1013,7 +1009,7 @@ msgstr ""
 msgid "Delete..."
 msgstr ""
 
-#: ../qt/aqt/main.py:886
+#: ../qt/aqt/main.py:887
 msgid "Deleted."
 msgstr ""
 
@@ -1223,7 +1219,7 @@ msgstr ""
 msgid "Fil&ters"
 msgstr ""
 
-#: ../qt/aqt/main.py:503
+#: ../qt/aqt/main.py:504
 #, python-format
 msgid ""
 "File is corrupt or not an Anki database. Click help for more info.\n"
@@ -1248,7 +1244,11 @@ msgstr ""
 msgid "Filter:"
 msgstr ""
 
-#: ../qt/aqt/main.py:716 ../qt/aqt/main.py:718
+#: ../qt/aqt/browser.py:816
+msgid "Filtered"
+msgstr ""
+
+#: ../qt/aqt/main.py:717 ../qt/aqt/main.py:719
 #, python-format
 msgid "Filtered Deck %d"
 msgstr ""
@@ -1353,7 +1353,7 @@ msgid ""
 "If you have contributed and are not on this list, please get in touch."
 msgstr ""
 
-#: ../qt/aqt/main.py:536
+#: ../qt/aqt/main.py:537
 msgid ""
 "If you proceed, you will need to choose between a full download or full "
 "upload, overwriting any changes either here or on AnkiWeb. Proceed?"
@@ -1372,7 +1372,7 @@ msgid "Ignore this update"
 msgstr ""
 
 #: ../qt/aqt/importing.py:145 ../qt/aqt/importing.py:247
-#: ../qt/aqt/forms/changemap.py:42 ../qt/aqt/forms/importing.py:99
+#: ../qt/aqt/forms/changemap.py:43 ../qt/aqt/forms/importing.py:99
 msgid "Import"
 msgstr ""
 
@@ -1396,7 +1396,7 @@ msgstr ""
 msgid "Importing complete."
 msgstr ""
 
-#: ../qt/aqt/main.py:847
+#: ../qt/aqt/main.py:848
 msgid "In media folder but not used by any cards:"
 msgstr ""
 
@@ -1440,7 +1440,7 @@ msgstr ""
 msgid "Invalid file. Please run a DB check in Anki 1.2 and try again."
 msgstr ""
 
-#: ../qt/aqt/main.py:142 ../qt/aqt/main.py:171
+#: ../qt/aqt/main.py:143 ../qt/aqt/main.py:172
 msgid "Invalid password."
 msgstr ""
 
@@ -1598,11 +1598,11 @@ msgstr ""
 msgid "N&ote"
 msgstr ""
 
-#: ../qt/aqt/main.py:161 ../qt/aqt/main.py:177
+#: ../qt/aqt/main.py:162 ../qt/aqt/main.py:178
 msgid "Name exists."
 msgstr ""
 
-#: ../qt/aqt/main.py:158 ../qt/aqt/models.py:79
+#: ../qt/aqt/main.py:159 ../qt/aqt/models.py:79
 msgid "Name:"
 msgstr ""
 
@@ -1627,13 +1627,13 @@ msgstr ""
 msgid "New cards/day"
 msgstr ""
 
-#: ../qt/aqt/deckbrowser.py:207 ../qt/aqt/main.py:719
+#: ../qt/aqt/deckbrowser.py:207 ../qt/aqt/main.py:720
 #: ../qt/aqt/studydeck.py:133
 msgid "New deck name:"
 msgstr ""
 
 #: ../qt/aqt/clayout.py:236 ../qt/aqt/deckconf.py:120 ../qt/aqt/fields.py:74
-#: ../qt/aqt/main.py:169 ../qt/aqt/models.py:51
+#: ../qt/aqt/main.py:170 ../qt/aqt/models.py:51
 msgid "New name:"
 msgstr ""
 
@@ -1658,11 +1658,11 @@ msgstr ""
 msgid "No cards matched the provided tags."
 msgstr ""
 
-#: ../qt/aqt/main.py:901
+#: ../qt/aqt/main.py:902
 msgid "No empty cards."
 msgstr ""
 
-#: ../qt/aqt/main.py:856
+#: ../qt/aqt/main.py:857
 msgid "No unused or missing files found."
 msgstr ""
 
@@ -1718,7 +1718,7 @@ msgstr ""
 msgid "Open"
 msgstr ""
 
-#: ../qt/aqt/main.py:286
+#: ../qt/aqt/main.py:287
 msgid "Optimizing..."
 msgstr ""
 
@@ -1807,7 +1807,7 @@ msgstr ""
 msgid "Please run Tools>Maintenance>Empty Cards"
 msgstr ""
 
-#: ../qt/aqt/main.py:318
+#: ../qt/aqt/main.py:319
 msgid "Please select a deck."
 msgstr ""
 
@@ -1963,7 +1963,7 @@ msgstr ""
 msgid "Reschedule cards based on my answers in this deck"
 msgstr ""
 
-#: ../qt/aqt/main.py:377
+#: ../qt/aqt/main.py:378
 msgid "Resume Now"
 msgstr ""
 
@@ -2030,7 +2030,7 @@ msgstr ""
 msgid "Shift position of existing cards"
 msgstr ""
 
-#: ../qt/aqt/deckbrowser.py:262 ../qt/aqt/main.py:400
+#: ../qt/aqt/deckbrowser.py:262 ../qt/aqt/main.py:401
 #: ../qt/aqt/overview.py:199 ../qt/aqt/reviewer.py:532
 #: ../qt/aqt/reviewer.py:542 ../qt/aqt/reviewer.py:600 ../qt/aqt/toolbar.py:38
 #: ../qt/aqt/toolbar.py:39 ../qt/aqt/toolbar.py:40 ../qt/aqt/toolbar.py:41
@@ -2221,7 +2221,7 @@ msgstr ""
 msgid "Target Deck (Ctrl+D)"
 msgstr ""
 
-#: ../qt/aqt/forms/changemap.py:43
+#: ../qt/aqt/forms/changemap.py:44
 msgid "Target field:"
 msgstr ""
 
@@ -2279,7 +2279,7 @@ msgid ""
 "The input you have provided would make an empty question on all cards."
 msgstr ""
 
-#: ../qt/aqt/main.py:723
+#: ../qt/aqt/main.py:724
 msgid "The provided name was already in use."
 msgstr ""
 
@@ -2288,7 +2288,7 @@ msgid ""
 "The provided search did not match any cards. Would you like to revise it?"
 msgstr ""
 
-#: ../qt/aqt/main.py:818
+#: ../qt/aqt/main.py:819
 msgid ""
 "The requested change will require a full upload of the database when you "
 "next synchronize your collection. If you have reviews or other changes "
@@ -2306,7 +2306,7 @@ msgid ""
 "%s<br><br>"
 msgstr ""
 
-#: ../qt/aqt/main.py:186
+#: ../qt/aqt/main.py:187
 msgid "There must be at least one profile."
 msgstr ""
 
@@ -2412,11 +2412,11 @@ msgstr ""
 msgid "Underline text (Ctrl+U)"
 msgstr ""
 
-#: ../qt/aqt/main.py:633
+#: ../qt/aqt/main.py:634
 msgid "Undo"
 msgstr ""
 
-#: ../qt/aqt/main.py:628
+#: ../qt/aqt/main.py:629
 #, python-format
 msgid "Undo %s"
 msgstr ""
@@ -2456,7 +2456,7 @@ msgstr ""
 msgid "Uploading to AnkiWeb..."
 msgstr ""
 
-#: ../qt/aqt/main.py:853
+#: ../qt/aqt/main.py:854
 msgid "Used on cards but missing from media folder:"
 msgstr ""
 
@@ -2469,7 +2469,7 @@ msgstr ""
 msgid "Version %s"
 msgstr ""
 
-#: ../qt/aqt/main.py:376
+#: ../qt/aqt/main.py:377
 msgid "Waiting for editing to finish."
 msgstr ""
 
@@ -2569,7 +2569,7 @@ msgstr ""
 msgid "deck life"
 msgstr ""
 
-#: ../qt/aqt/main.py:780
+#: ../qt/aqt/main.py:781
 msgid "early"
 msgstr ""
 
@@ -2581,7 +2581,7 @@ msgstr ""
 msgid "lapses"
 msgstr ""
 
-#: ../qt/aqt/main.py:778
+#: ../qt/aqt/main.py:779
 msgid "late"
 msgstr ""
 
