@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: anki\n"
 "Report-Msgid-Bugs-To: FULL NAME <EMAIL@ADDRESS>\n"
-"POT-Creation-Date: 2012-09-09 06:32+0900\n"
+"POT-Creation-Date: 2012-09-10 09:39+0900\n"
 "PO-Revision-Date: 2012-09-09 01:23+0000\n"
 "Last-Translator: Adam <adam.78@freemail.hu>\n"
 "Language-Team: Esperanto <eo@li.org>\n"
@@ -15,8 +15,8 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Launchpad-Export-Date: 2012-09-09 04:56+0000\n"
-"X-Generator: Launchpad (build 15914)\n"
+"X-Launchpad-Export-Date: 2012-09-10 04:43+0000\n"
+"X-Generator: Launchpad (build 15924)\n"
 
 #: ../qt/aqt/sound.py:18
 msgid "  Stop"
@@ -35,10 +35,12 @@ msgstr " (malŝaltita)"
 msgid " (on)"
 msgstr " (ŝaltita)"
 
-#: ../qt/aqt/deckbrowser.py:291
+#: ../qt/aqt/deckbrowser.py:292
 #, python-format
-msgid " It has %d cards."
-msgstr " Ĝi enhavas %d kartojn."
+msgid " It has %d card."
+msgid_plural " It has %d cards."
+msgstr[0] ""
+msgstr[1] ""
 
 #: ../qt/aqt/forms/dconf.py:368 ../qt/aqt/forms/dconf.py:373
 #: ../qt/aqt/forms/dconf.py:375 ../qt/aqt/forms/dconf.py:376
@@ -46,7 +48,7 @@ msgstr " Ĝi enhavas %d kartojn."
 msgid "%"
 msgstr "%"
 
-#: ../qt/aqt/browser.py:1142
+#: ../qt/aqt/browser.py:1143
 #, python-format
 msgid "%(a)d of %(b)d note updated"
 msgid_plural "%(a)d of %(b)d notes updated"
@@ -58,58 +60,94 @@ msgstr[1] "%(a)d el %(b)d notoj ĝisdatigitaj"
 msgid "%(a)dkB up, %(b)dkB down"
 msgstr "%(a)d kB alŝutita, %(b)d kB elŝutita"
 
-#: ../qt/aqt/reviewer.py:85
-#, python-format
-msgid "%(cards)d cards studied in %(mins)s minutes."
-msgstr "%(cards)d kartoj lernitaj en %(mins)s minutoj."
-
 #: ../qt/aqt/main.py:897
 #, python-format
-msgid ""
-"%(cnt)d cards to delete:\n"
-"\n"
-"%(rep)s"
-msgstr ""
-"%(cnt)d kartoj forigotaj:\n"
-"\n"
-"%(rep)s"
+msgid "%d card"
+msgid_plural "%d cards"
+msgstr[0] ""
+msgstr[1] ""
 
-#: ../qt/aqt/models.py:65
+#: ../qt/aqt/main.py:906
 #, python-format
-msgid "%(name)s [%(notes)d notes]"
-msgstr "%(name)s [%(notes)d notoj]"
+msgid "%d card deleted."
+msgid_plural "%d cards deleted."
+msgstr[0] ""
+msgstr[1] ""
 
-#: ../qt/aqt/main.py:905
+#: ../qt/aqt/exporting.py:67
 #, python-format
-msgid "%d cards deleted."
-msgstr "%d kartoj estas forigitaj."
+msgid "%d card exported."
+msgid_plural "%d cards exported."
+msgstr[0] ""
+msgstr[1] ""
 
-#: ../qt/aqt/deckconf.py:135
+#: ../qt/aqt/reviewer.py:86
 #, python-format
-msgid "%d decks updated."
-msgstr "%d kartaroj estas ĝisdatigitaj"
+msgid "%d card studied in"
+msgid_plural "%d cards studied in"
+msgstr[0] ""
+msgstr[1] ""
 
-#: ../qt/aqt/deckconf.py:95
+#: ../qt/aqt/deckconf.py:138
 #, python-format
-msgid "%d decks use this options group"
-msgstr "%d kartaroj uzas ĉi tiun opciogrupon"
+msgid "%d deck updated."
+msgid_plural "%d decks updated."
+msgstr[0] ""
+msgstr[1] ""
 
-#: ../qt/aqt/exporting.py:66
+#: ../qt/aqt/deckconf.py:96
 #, python-format
-msgid "%d exported."
-msgstr "%d eksportitaj."
+msgid "%d deck uses this options group"
+msgid_plural "%d decks use this options group"
+msgstr[0] ""
+msgstr[1] ""
 
-#: ../qt/aqt/browser.py:1188
+#: ../qt/aqt/browser.py:1185
 #, python-format
-msgid "%d notes"
-msgstr "%d notoj"
+msgid "%d group"
+msgid_plural "%d groups"
+msgstr[0] ""
+msgstr[1] ""
 
-#: ../qt/aqt/browser.py:496
+#: ../qt/aqt/browser.py:1192
+#, python-format
+msgid "%d note"
+msgid_plural "%d notes"
+msgstr[0] ""
+msgstr[1] ""
+
+#: ../qt/aqt/browser.py:1186
+#, python-format
+msgid "%d note."
+msgid_plural "%d notes."
+msgstr[0] ""
+msgstr[1] ""
+
+#: ../qt/aqt/browser.py:497
 #, python-format
 msgid "%d selected"
 msgid_plural "%d selected"
 msgstr[0] "%d elektita"
 msgstr[1] "%d elektitaj"
+
+#: ../qt/aqt/models.py:66
+#, python-format
+msgid "%s [%d note]"
+msgid_plural "%s [%d notes]"
+msgstr[0] ""
+msgstr[1] ""
+
+#: ../qt/aqt/reviewer.py:87
+#, python-format
+msgid "%s minute."
+msgid_plural "%s minutes."
+msgstr[0] ""
+msgstr[1] ""
+
+#: ../qt/aqt/main.py:898
+#, python-format
+msgid "%s to delete:"
+msgstr ""
 
 #: ../qt/aqt/forms/main.py:147
 msgid "&About..."
@@ -219,24 +257,24 @@ msgstr "&Malfari"
 msgid "&Unused Media..."
 msgstr "&Neuzitaj aŭdvidaĵoj..."
 
-#: ../qt/aqt/browser.py:263
+#: ../qt/aqt/browser.py:264
 msgid "(filtered)"
 msgstr "(filtrita)"
 
-#: ../qt/aqt/browser.py:221
+#: ../qt/aqt/browser.py:222
 msgid "(learning)"
 msgstr "(lernado)"
 
-#: ../qt/aqt/browser.py:219 ../qt/aqt/browser.py:225
+#: ../qt/aqt/browser.py:220 ../qt/aqt/browser.py:226
 msgid "(new)"
 msgstr "(nova)"
 
-#: ../qt/aqt/deckconf.py:155
+#: ../qt/aqt/deckconf.py:159
 #, python-format
 msgid "(parent limit: %d)"
 msgstr "(limigo de patraj kartaroj: %d)"
 
-#: ../qt/aqt/browser.py:271
+#: ../qt/aqt/browser.py:272
 msgid "(susp.)"
 msgstr "(paŭzigita)"
 
@@ -252,7 +290,7 @@ msgstr "+"
 msgid "/"
 msgstr "/"
 
-#: ../qt/aqt/browser.py:839
+#: ../qt/aqt/browser.py:840
 msgid "0d"
 msgstr "0 t"
 
@@ -281,7 +319,7 @@ msgstr "<a href=\"backups\">Malfermi la sekurkopian dosierujon</a>"
 msgid "<a href='%s'>Visit website</a>"
 msgstr "<a href='%s'>Viziti la retpaĝaron</a>"
 
-#: ../qt/aqt/browser.py:820
+#: ../qt/aqt/browser.py:821
 msgid "<b>%Y-%m-%d</b> @ %H:%M"
 msgstr "%H:%M, <b>%d-%m-%Y</b>"
 
@@ -358,7 +396,7 @@ msgstr "<h1>Anki ĝisdatigita</h1>Anki %s estas eldonita.<br><br>"
 msgid "<ignored>"
 msgstr "<ignorata>"
 
-#: ../qt/aqt/browser.py:467
+#: ../qt/aqt/browser.py:468
 msgid "<type here to search; hit enter to show current deck>"
 msgstr ""
 "<entajpu ĉi tie por serĉi; premu Enter'on por montri aktualan kartaron>"
@@ -374,7 +412,7 @@ msgid "A previous sync failed; please try again in a few minutes."
 msgstr ""
 "La antaŭa sinkronigo malsukcesis; bonvolu provi denove post kelkaj minutoj."
 
-#: ../qt/aqt/main.py:157
+#: ../qt/aqt/main.py:158
 #, python-format
 msgid "A profile name cannot contain these characters: %s"
 msgstr "Profilnomo ne povas enhavi tiujn signojn: %s"
@@ -383,8 +421,8 @@ msgstr "Profilnomo ne povas enhavi tiujn signojn: %s"
 msgid "About Anki"
 msgstr "Pri Anki"
 
-#: ../qt/aqt/addcards.py:25 ../qt/aqt/addcards.py:57 ../qt/aqt/browser.py:1461
-#: ../qt/aqt/deckconf.py:69 ../qt/aqt/models.py:35 ../qt/aqt/studydeck.py:30
+#: ../qt/aqt/addcards.py:25 ../qt/aqt/addcards.py:57 ../qt/aqt/browser.py:1465
+#: ../qt/aqt/deckconf.py:70 ../qt/aqt/models.py:36 ../qt/aqt/studydeck.py:30
 #: ../qt/aqt/toolbar.py:39 ../qt/aqt/forms/addcards.py:65
 #: ../qt/aqt/forms/fields.py:103 ../qt/aqt/forms/profiles.py:80
 msgid "Add"
@@ -406,7 +444,7 @@ msgstr "Aldoni novan kartaron (Ctrl+N)"
 msgid "Add Note Type"
 msgstr "Aldoni nototipon"
 
-#: ../qt/aqt/browser.py:963 ../qt/aqt/browser.py:1469
+#: ../qt/aqt/browser.py:964 ../qt/aqt/browser.py:1473
 msgid "Add Tags"
 msgstr "Aldoni etikedojn"
 
@@ -414,7 +452,7 @@ msgstr "Aldoni etikedojn"
 msgid "Add new card"
 msgstr "Aldoni novan karton"
 
-#: ../qt/aqt/models.py:143
+#: ../qt/aqt/models.py:145
 #, python-format
 msgid "Add: %s"
 msgstr "Aldoni: %s"
@@ -423,27 +461,27 @@ msgstr "Aldoni: %s"
 msgid "Added"
 msgstr "Aldonita"
 
-#: ../qt/aqt/browser.py:707
+#: ../qt/aqt/browser.py:708
 msgid "Added Today"
 msgstr "Aldonita hodiaŭ"
 
-#: ../qt/aqt/reviewer.py:596
+#: ../qt/aqt/reviewer.py:597
 msgid "Again"
 msgstr "Denove"
 
-#: ../qt/aqt/browser.py:709
+#: ../qt/aqt/browser.py:710
 msgid "Again Today"
 msgstr "Hodiaŭaj Denove markitaj"
 
-#: ../qt/aqt/exporting.py:27
+#: ../qt/aqt/exporting.py:28
 msgid "All Decks"
 msgstr "Ĉiuj kartaroj"
 
-#: ../qt/aqt/browser.py:1112
+#: ../qt/aqt/browser.py:1113
 msgid "All Fields"
 msgstr "Ĉiuj kampoj"
 
-#: ../qt/aqt/main.py:197
+#: ../qt/aqt/main.py:198
 msgid ""
 "All cards, notes, and media for this profile will be deleted. Are you sure?"
 msgstr ""
@@ -549,7 +587,7 @@ msgid "AnkiWeb is too busy at the moment. Please try again in a few minutes."
 msgstr ""
 "AnkiWeb estas nuntempe tro okupata. Bonvolu provi denove post kelkaj minutoj."
 
-#: ../qt/aqt/browser.py:1418
+#: ../qt/aqt/browser.py:1422
 msgid ""
 "Any cards mapped to nothing will be deleted. If a note has no remaining "
 "cards, it will be lost. Are you sure you want to continue?"
@@ -557,12 +595,12 @@ msgstr ""
 "Ĉiuj kartoj mapitaj al nenio estos forigitaj. Se noto ne havas restantajn "
 "kartojn, ĝi perdiĝos. Ĉu vi vere volas daŭrigi?"
 
-#: ../qt/aqt/deckbrowser.py:295
+#: ../qt/aqt/deckbrowser.py:296
 #, python-format
 msgid "Are you sure you wish to delete %s?"
 msgstr "Ĉu vi certas ke vi volas forigi %s-n?"
 
-#: ../qt/aqt/main.py:667
+#: ../qt/aqt/main.py:668
 msgid ""
 "As cards are removed from a filtered deck as they are answered, viewing the "
 "statistics of a filtered deck will only show you reviews for cards with "
@@ -578,7 +616,7 @@ msgstr ""
 msgid "At least one card is required."
 msgstr "Almenaŭ unu karto necesas."
 
-#: ../qt/aqt/deckconf.py:234 ../qt/aqt/dyndeckconf.py:163
+#: ../qt/aqt/deckconf.py:238 ../qt/aqt/dyndeckconf.py:163
 msgid "At least one step is required."
 msgstr "Almenaŭ unu paŝo necesas."
 
@@ -594,7 +632,7 @@ msgstr "Aŭtomate ludi sonon"
 msgid "Automatically sync on profile open/close"
 msgstr "Aŭtomate sinkronigi je fermo aŭ malfermo de profilo"
 
-#: ../qt/aqt/browser.py:432
+#: ../qt/aqt/browser.py:433
 msgid "Back"
 msgstr "Dorso"
 
@@ -630,7 +668,7 @@ msgstr "Foliumi &kaj instali..."
 msgid "Browser"
 msgstr "Foliumilo"
 
-#: ../qt/aqt/browser.py:492
+#: ../qt/aqt/browser.py:493
 #, python-format
 msgid "Browser (%(cur)d card shown; %(sel)s)"
 msgid_plural "Browser (%(cur)d cards shown; %(sel)s)"
@@ -645,19 +683,19 @@ msgstr "Foliumilo-opcioj"
 msgid "Build"
 msgstr "Kunmeti"
 
-#: ../qt/aqt/browser.py:1470
+#: ../qt/aqt/browser.py:1474
 msgid "Bulk Add Tags (Ctrl+Shift+T)"
 msgstr "Amase aldoni etikedojn (Ctrl+Shift+T)"
 
-#: ../qt/aqt/browser.py:1473
+#: ../qt/aqt/browser.py:1477
 msgid "Bulk Remove Tags (Ctrl+Alt+T)"
 msgstr "Amase forigi etikedojn (Ctrl+Alt+T)"
 
-#: ../qt/aqt/reviewer.py:699
+#: ../qt/aqt/reviewer.py:700
 msgid "Bury"
 msgstr "Entombigu"
 
-#: ../qt/aqt/reviewer.py:648
+#: ../qt/aqt/reviewer.py:649
 msgid "Bury Note"
 msgstr "Entombigi noton"
 
@@ -675,7 +713,7 @@ msgstr ""
 msgid "Cancel"
 msgstr "Rezignu"
 
-#: ../qt/aqt/browser.py:433
+#: ../qt/aqt/browser.py:434
 msgid "Card"
 msgstr "Karto"
 
@@ -684,7 +722,7 @@ msgstr "Karto"
 msgid "Card %d"
 msgstr "%d-a karto"
 
-#: ../qt/aqt/browser.py:1463
+#: ../qt/aqt/browser.py:1467
 msgid "Card Info (Ctrl+Shift+I)"
 msgstr "Kartoinformo (Ctrl+Shift+I)"
 
@@ -692,7 +730,7 @@ msgstr "Kartoinformo (Ctrl+Shift+I)"
 msgid "Card List"
 msgstr "&Kartlisto"
 
-#: ../qt/aqt/reviewer.py:651
+#: ../qt/aqt/reviewer.py:652
 msgid "Card Options"
 msgstr "Kartoopcioj"
 
@@ -705,7 +743,7 @@ msgstr "Kartotipoj"
 msgid "Card Types for %s"
 msgstr "Kartotipoj al %s"
 
-#: ../qt/aqt/reviewer.py:636
+#: ../qt/aqt/reviewer.py:637
 msgid "Card was a leech."
 msgstr "La karto estis sangosuĉanto."
 
@@ -713,7 +751,7 @@ msgstr "La karto estis sangosuĉanto."
 msgid "Cards"
 msgstr "Kartoj"
 
-#: ../qt/aqt/browser.py:935
+#: ../qt/aqt/browser.py:936
 msgid "Cards can't be manually moved into a filtered deck."
 msgstr "Oni ne povas permane alilokigi kartojn en filtritan kartaron."
 
@@ -725,16 +763,16 @@ msgstr "Kartoj..."
 msgid "Change"
 msgstr "Ŝanĝi"
 
-#: ../qt/aqt/browser.py:1341
+#: ../qt/aqt/browser.py:1345
 #, python-format
 msgid "Change %s to:"
 msgstr "Ŝanĝi %s-n al:"
 
-#: ../qt/aqt/browser.py:929 ../qt/aqt/browser.py:938 ../qt/aqt/browser.py:1467
+#: ../qt/aqt/browser.py:930 ../qt/aqt/browser.py:939 ../qt/aqt/browser.py:1471
 msgid "Change Deck"
 msgstr "Ŝanĝi kartaron"
 
-#: ../qt/aqt/browser.py:1424 ../qt/aqt/forms/changemodel.py:112
+#: ../qt/aqt/browser.py:1428 ../qt/aqt/forms/changemodel.py:112
 msgid "Change Note Type"
 msgstr "Ŝanĝi nototipon"
 
@@ -754,7 +792,7 @@ msgstr "Ŝanĝi koloron (F8)"
 msgid "Change deck depending on note type"
 msgstr "Ŝanĝi kartaron laŭ nototipo"
 
-#: ../qt/aqt/browser.py:438
+#: ../qt/aqt/browser.py:439
 msgid "Changed"
 msgstr "Ŝanĝita"
 
@@ -778,7 +816,7 @@ msgstr "Elekti kartaron"
 msgid "Choose Note Type"
 msgstr "Elekti nototipon"
 
-#: ../qt/aqt/models.py:148
+#: ../qt/aqt/models.py:150
 #, python-format
 msgid "Clone: %s"
 msgstr "Klonado: %s"
@@ -827,7 +865,7 @@ msgstr "Konektas..."
 msgid "Copy"
 msgstr "Kopii"
 
-#: ../qt/aqt/reviewer.py:387
+#: ../qt/aqt/reviewer.py:388
 msgid "Correct answer was:"
 msgstr "La ĝusta respondo estintus:"
 
@@ -843,12 +881,12 @@ msgstr ""
 msgid "Couldn't record audio. Have you installed lame and sox?"
 msgstr "Ne povis registri sonon. Ĉu vi instalis lame'on kaj sox'on?"
 
-#: ../qt/aqt/exporting.py:62
+#: ../qt/aqt/exporting.py:63
 #, python-format
 msgid "Couldn't save file: %s"
 msgstr "Ne povis konservi dosieron: %s"
 
-#: ../qt/aqt/browser.py:436
+#: ../qt/aqt/browser.py:437
 msgid "Created"
 msgstr "Kreita"
 
@@ -948,7 +986,7 @@ msgstr "Ctrl+U"
 msgid "Ctrl+Z"
 msgstr "Ctrl+Z"
 
-#: ../qt/aqt/browser.py:706
+#: ../qt/aqt/browser.py:707
 msgid "Current Deck"
 msgstr "Aktuala kartaro"
 
@@ -972,7 +1010,7 @@ msgstr "Adapti kampojn"
 msgid "Cut"
 msgstr "Eltondi"
 
-#: ../qt/aqt/browser.py:814
+#: ../qt/aqt/browser.py:815
 msgid "Date"
 msgstr "Dato"
 
@@ -984,7 +1022,7 @@ msgstr "Malrajtigi"
 msgid "Debug Console"
 msgstr "Sencimiga konzolo"
 
-#: ../qt/aqt/browser.py:434 ../qt/aqt/deckbrowser.py:169
+#: ../qt/aqt/browser.py:435 ../qt/aqt/deckbrowser.py:170
 #: ../qt/aqt/deckchooser.py:27 ../qt/aqt/forms/importing.py:102
 msgid "Deck"
 msgstr "Kartaro"
@@ -993,7 +1031,7 @@ msgstr "Kartaro"
 msgid "Deck Override"
 msgstr "Anstataŭigi kartaron"
 
-#: ../qt/aqt/main.py:1030
+#: ../qt/aqt/main.py:1031
 msgid "Deck will be imported when a profile is opened."
 msgstr "La kartaro importiĝos kiam profilo malfermiĝos."
 
@@ -1006,9 +1044,9 @@ msgstr "Kartaroj"
 msgid "Default"
 msgstr "Aprioro"
 
-#: ../qt/aqt/browser.py:1474 ../qt/aqt/clayout.py:323
-#: ../qt/aqt/deckbrowser.py:247 ../qt/aqt/deckconf.py:71
-#: ../qt/aqt/models.py:39 ../qt/aqt/reviewer.py:689
+#: ../qt/aqt/browser.py:1478 ../qt/aqt/clayout.py:323
+#: ../qt/aqt/deckbrowser.py:248 ../qt/aqt/deckconf.py:72
+#: ../qt/aqt/models.py:40 ../qt/aqt/reviewer.py:690
 #: ../qt/aqt/forms/fields.py:104 ../qt/aqt/forms/profiles.py:82
 msgid "Delete"
 msgstr "Forigi"
@@ -1018,31 +1056,31 @@ msgstr "Forigi"
 msgid "Delete %s?"
 msgstr "Ĉu forigi %s-n?"
 
-#: ../qt/aqt/main.py:899
+#: ../qt/aqt/main.py:900
 msgid "Delete Cards"
 msgstr "Forigi kartojn"
 
-#: ../qt/aqt/deckbrowser.py:283
+#: ../qt/aqt/deckbrowser.py:284
 msgid "Delete Deck"
 msgstr "Forigi kartaron"
 
-#: ../qt/aqt/main.py:903
+#: ../qt/aqt/main.py:904
 msgid "Delete Empty"
 msgstr "Forigi malplenajn"
 
-#: ../qt/aqt/reviewer.py:650
+#: ../qt/aqt/reviewer.py:651
 msgid "Delete Note"
 msgstr "Forigi noton"
 
-#: ../qt/aqt/browser.py:910
+#: ../qt/aqt/browser.py:911
 msgid "Delete Notes"
 msgstr "Forigi notojn"
 
-#: ../qt/aqt/browser.py:973
+#: ../qt/aqt/browser.py:974
 msgid "Delete Tags"
 msgstr "Forigi etikedojn"
 
-#: ../qt/aqt/main.py:859
+#: ../qt/aqt/main.py:860
 msgid "Delete Unused"
 msgstr "Forigi neuzitajn"
 
@@ -1050,15 +1088,15 @@ msgstr "Forigi neuzitajn"
 msgid "Delete field?"
 msgstr "Ĉu forigi kampon?"
 
-#: ../qt/aqt/models.py:91
+#: ../qt/aqt/models.py:93
 msgid "Delete this note type and all its cards?"
 msgstr "Ĉu forigi ĉi tiun nototipon kaj ĉiujn ĝiajn kartojn?"
 
-#: ../qt/aqt/models.py:93
+#: ../qt/aqt/models.py:95
 msgid "Delete this unused note type?"
 msgstr "Ĉu forigi ĉi tiun neuzitan nototipon?"
 
-#: ../qt/aqt/main.py:871
+#: ../qt/aqt/main.py:872
 msgid "Delete unused media? This operation can not be undone."
 msgstr ""
 "Forigi neuzitajn aŭdvidaĵojn? Ĉi tiu operacio ne povas esti malfarita."
@@ -1067,7 +1105,7 @@ msgstr ""
 msgid "Delete..."
 msgstr "Forigi..."
 
-#: ../qt/aqt/main.py:877
+#: ../qt/aqt/main.py:878
 msgid "Deleted."
 msgstr "Forigita."
 
@@ -1109,7 +1147,7 @@ msgstr "Elŝuto sukcesis. Bonvolu restartigi Anki'on."
 msgid "Downloading from AnkiWeb..."
 msgstr "Elŝutante el AnkiWeb..."
 
-#: ../qt/aqt/browser.py:439 ../qt/aqt/deckbrowser.py:169
+#: ../qt/aqt/browser.py:440 ../qt/aqt/deckbrowser.py:170
 msgid "Due"
 msgstr "Enda"
 
@@ -1117,11 +1155,11 @@ msgstr "Enda"
 msgid "E&xit"
 msgstr "&Forlasi"
 
-#: ../qt/aqt/browser.py:441 ../qt/aqt/browser.py:816
+#: ../qt/aqt/browser.py:442 ../qt/aqt/browser.py:817
 msgid "Ease"
 msgstr "Facileco"
 
-#: ../qt/aqt/reviewer.py:601 ../qt/aqt/reviewer.py:603
+#: ../qt/aqt/reviewer.py:602 ../qt/aqt/reviewer.py:604
 msgid "Easy"
 msgstr "Facila"
 
@@ -1133,7 +1171,7 @@ msgstr "Facileca premio"
 msgid "Easy interval"
 msgstr "Intertempo de facila respondo"
 
-#: ../qt/aqt/reviewer.py:547
+#: ../qt/aqt/reviewer.py:548
 msgid "Edit"
 msgstr "Redakti"
 
@@ -1158,7 +1196,7 @@ msgstr "Redakti por adapti"
 msgid "Edit..."
 msgstr "Redakti..."
 
-#: ../qt/aqt/browser.py:437
+#: ../qt/aqt/browser.py:438
 msgid "Edited"
 msgstr "Redaktita"
 
@@ -1192,11 +1230,11 @@ msgstr "Entajpu kartaron por enmeti %s novajn kartojn, aŭ lasu blanka:"
 msgid "Enter new card position (1...%s):"
 msgstr "Entajpu novan kartopozicion (1...%s):"
 
-#: ../qt/aqt/browser.py:953
+#: ../qt/aqt/browser.py:954
 msgid "Enter tags to add:"
 msgstr "Entajpu aldonotajn etikedojn:"
 
-#: ../qt/aqt/browser.py:974
+#: ../qt/aqt/browser.py:975
 msgid "Enter tags to delete:"
 msgstr "Entajpu forigotajn etikedojn:"
 
@@ -1205,7 +1243,7 @@ msgstr "Entajpu forigotajn etikedojn:"
 msgid "Error downloading: %s"
 msgstr "Eraro elŝutante: %s"
 
-#: ../qt/aqt/main.py:45
+#: ../qt/aqt/main.py:46
 #, python-format
 msgid ""
 "Error during startup:\n"
@@ -1214,11 +1252,11 @@ msgstr ""
 "Eraro dum lanĉo:\n"
 "%s"
 
-#: ../qt/aqt/exporting.py:42 ../qt/aqt/forms/exporting.py:70
+#: ../qt/aqt/exporting.py:43 ../qt/aqt/forms/exporting.py:70
 msgid "Export"
 msgstr "Eksporti"
 
-#: ../qt/aqt/exporting.py:30
+#: ../qt/aqt/exporting.py:31
 msgid "Export..."
 msgstr "Eksporti..."
 
@@ -1290,7 +1328,7 @@ msgstr "Dosiero mankis."
 msgid "Filter"
 msgstr "Filtrilo"
 
-#: ../qt/aqt/deckbrowser.py:310 ../qt/aqt/overview.py:197
+#: ../qt/aqt/deckbrowser.py:311 ../qt/aqt/overview.py:197
 msgid "Filter/Cram"
 msgstr "Filtrigo/studego"
 
@@ -1298,11 +1336,11 @@ msgstr "Filtrigo/studego"
 msgid "Filter:"
 msgstr "Filtrilo:"
 
-#: ../qt/aqt/browser.py:822
+#: ../qt/aqt/browser.py:823
 msgid "Filtered"
 msgstr "Filtrita"
 
-#: ../qt/aqt/main.py:707 ../qt/aqt/main.py:709
+#: ../qt/aqt/main.py:708 ../qt/aqt/main.py:710
 #, python-format
 msgid "Filtered Deck %d"
 msgstr "%d-a filtrita kartaro"
@@ -1319,7 +1357,7 @@ msgstr "Trovi duoblaĵojn"
 msgid "Find and Re&place..."
 msgstr "Serĉi kaj &anstataŭigi..."
 
-#: ../qt/aqt/browser.py:1121 ../qt/aqt/forms/findreplace.py:70
+#: ../qt/aqt/browser.py:1122 ../qt/aqt/forms/findreplace.py:70
 msgid "Find and Replace"
 msgstr "Serĉi kaj anstataŭigi"
 
@@ -1343,12 +1381,12 @@ msgstr "Paĝopiedo"
 msgid "Form"
 msgstr "Formularo"
 
-#: ../qt/aqt/browser.py:1182
+#: ../qt/aqt/browser.py:1187
 #, python-format
-msgid "Found %(a)d duplicates in %(b)d notes."
-msgstr "%(a)d duoblaĵoj estis trovitaj en %(b)d notoj."
+msgid "Found %(a)s across %(b)s"
+msgstr ""
 
-#: ../qt/aqt/browser.py:431
+#: ../qt/aqt/browser.py:432
 msgid "Front"
 msgstr "Fronto"
 
@@ -1368,12 +1406,12 @@ msgstr "Plena sinkronigo..."
 msgid "General"
 msgstr "Ĝenerala"
 
-#: ../qt/aqt/deckbrowser.py:307
+#: ../qt/aqt/deckbrowser.py:308
 msgid "Get Shared"
 msgstr "Partumo"
 
-#: ../qt/aqt/reviewer.py:599 ../qt/aqt/reviewer.py:601
-#: ../qt/aqt/reviewer.py:603
+#: ../qt/aqt/reviewer.py:600 ../qt/aqt/reviewer.py:602
+#: ../qt/aqt/reviewer.py:604
 msgid "Good"
 msgstr "Bona"
 
@@ -1385,7 +1423,7 @@ msgstr "Gradiga intertempo"
 msgid "HTML Editor"
 msgstr "HTML-redaktilo"
 
-#: ../qt/aqt/reviewer.py:603
+#: ../qt/aqt/reviewer.py:604
 msgid "Hard"
 msgstr "Malfacila"
 
@@ -1413,7 +1451,7 @@ msgstr ""
 "Bonvolu kontakti nin, se vi kontribuis, sed via nomo ne troviĝas en ĉi tiu "
 "listo."
 
-#: ../qt/aqt/main.py:527
+#: ../qt/aqt/main.py:528
 msgid ""
 "If you proceed, you will need to choose between a full download or full "
 "upload, overwriting any changes either here or on AnkiWeb. Proceed?"
@@ -1438,7 +1476,7 @@ msgstr "Ignori ĉi tiun ĝisdatigon"
 msgid "Import"
 msgstr "Importi"
 
-#: ../qt/aqt/deckbrowser.py:309
+#: ../qt/aqt/deckbrowser.py:310
 msgid "Import File"
 msgstr "Importi dosieron"
 
@@ -1458,7 +1496,7 @@ msgstr "Importopcioj"
 msgid "Importing complete."
 msgstr "Importo finiĝis."
 
-#: ../qt/aqt/main.py:838
+#: ../qt/aqt/main.py:839
 msgid "In media folder but not used by any cards:"
 msgstr "En aŭdvidaĵo-dosierujo, sed ne uzita de iu karto:"
 
@@ -1474,7 +1512,7 @@ msgstr "Inkluzivi lerntempajn informojn"
 msgid "Include tags"
 msgstr "Inkluzivi etikedojn"
 
-#: ../qt/aqt/browser.py:1462
+#: ../qt/aqt/browser.py:1466
 msgid "Info"
 msgstr "Informoj"
 
@@ -1486,7 +1524,7 @@ msgstr "Instali aldonaĵon"
 msgid "Interface language:"
 msgstr "Interfaca lingvo:"
 
-#: ../qt/aqt/browser.py:440 ../qt/aqt/browser.py:816
+#: ../qt/aqt/browser.py:441 ../qt/aqt/browser.py:817
 msgid "Interval"
 msgstr "Intertempo"
 
@@ -1504,15 +1542,15 @@ msgstr ""
 "Nevalida dosiero. Bonvolu ruligi datumbazo-kontrolon en Anki 1.2 kaj provu "
 "denove."
 
-#: ../qt/aqt/main.py:147 ../qt/aqt/main.py:177
+#: ../qt/aqt/main.py:148 ../qt/aqt/main.py:178
 msgid "Invalid password."
 msgstr "Nevalida pasvorto."
 
-#: ../qt/aqt/browser.py:1132
+#: ../qt/aqt/browser.py:1133
 msgid "Invalid regular expression."
 msgstr "Nevalida regulesprimo."
 
-#: ../qt/aqt/reviewer.py:638
+#: ../qt/aqt/reviewer.py:639
 msgid "It has been suspended."
 msgstr "Ĝi estas paŭzigita."
 
@@ -1541,7 +1579,7 @@ msgstr "LaTeX-formulo"
 msgid "LaTeX math env."
 msgstr "LaTeX matematika ĉirkaŭaĵo"
 
-#: ../qt/aqt/browser.py:443 ../qt/aqt/forms/dconf.py:392
+#: ../qt/aqt/browser.py:444 ../qt/aqt/forms/dconf.py:392
 msgid "Lapses"
 msgstr "Stumbloj"
 
@@ -1549,7 +1587,7 @@ msgstr "Stumbloj"
 msgid "Last Card"
 msgstr "&Lasta karto"
 
-#: ../qt/aqt/browser.py:822
+#: ../qt/aqt/browser.py:823
 msgid "Learn"
 msgstr "Por lerni"
 
@@ -1557,11 +1595,11 @@ msgstr "Por lerni"
 msgid "Learn ahead limit"
 msgstr "Antaŭlerna limigo"
 
-#: ../qt/aqt/browser.py:711 ../qt/aqt/overview.py:145
+#: ../qt/aqt/browser.py:712 ../qt/aqt/overview.py:145
 msgid "Learning"
 msgstr "Lernado"
 
-#: ../qt/aqt/browser.py:715
+#: ../qt/aqt/browser.py:716
 msgid "Leech"
 msgstr "Sangosuĉanto"
 
@@ -1606,19 +1644,19 @@ msgstr "Mapi al %s"
 msgid "Map to Tags"
 msgstr "Mapi al etikedoj"
 
-#: ../qt/aqt/browser.py:1464
+#: ../qt/aqt/browser.py:1468
 msgid "Mark"
 msgstr "Marki"
 
-#: ../qt/aqt/reviewer.py:647
+#: ../qt/aqt/reviewer.py:648
 msgid "Mark Note"
 msgstr "Marki noton"
 
-#: ../qt/aqt/browser.py:1465
+#: ../qt/aqt/browser.py:1469
 msgid "Mark Note (Ctrl+K)"
 msgstr "Marki noton (Ctrl+K)"
 
-#: ../qt/aqt/browser.py:713
+#: ../qt/aqt/browser.py:714
 msgid "Marked"
 msgstr "Markita"
 
@@ -1642,15 +1680,15 @@ msgstr "Minimuma intertempo"
 msgid "Minimum sibling range"
 msgstr "Minimuma fratodistanco"
 
-#: ../qt/aqt/clayout.py:158 ../qt/aqt/reviewer.py:549
+#: ../qt/aqt/clayout.py:158 ../qt/aqt/reviewer.py:550
 msgid "More"
 msgstr "Pli"
 
-#: ../qt/aqt/browser.py:928
+#: ../qt/aqt/browser.py:929
 msgid "Move Cards"
 msgstr "Alilokigi kartojn"
 
-#: ../qt/aqt/browser.py:1468
+#: ../qt/aqt/browser.py:1472
 msgid "Move To Deck (Ctrl+D)"
 msgstr "Alilokigi en kartaron (Ctrl+D)"
 
@@ -1662,11 +1700,11 @@ msgstr "Alilokigi kartojn en kartaron:"
 msgid "N&ote"
 msgstr "&Noto"
 
-#: ../qt/aqt/main.py:167 ../qt/aqt/main.py:183
+#: ../qt/aqt/main.py:168 ../qt/aqt/main.py:184
 msgid "Name exists."
 msgstr "La nomo jam ekzistas."
 
-#: ../qt/aqt/main.py:163 ../qt/aqt/models.py:79
+#: ../qt/aqt/main.py:164 ../qt/aqt/models.py:81
 msgid "Name:"
 msgstr "Nomo:"
 
@@ -1674,7 +1712,7 @@ msgstr "Nomo:"
 msgid "Network"
 msgstr "Reto"
 
-#: ../qt/aqt/browser.py:710 ../qt/aqt/deckbrowser.py:169
+#: ../qt/aqt/browser.py:711 ../qt/aqt/deckbrowser.py:170
 #: ../qt/aqt/overview.py:144
 msgid "New"
 msgstr "Nova"
@@ -1687,7 +1725,7 @@ msgstr "Novaj kartoj"
 msgid "New cards/day"
 msgstr "Novaj kartoj/tago"
 
-#: ../qt/aqt/deckbrowser.py:255 ../qt/aqt/main.py:710
+#: ../qt/aqt/deckbrowser.py:256 ../qt/aqt/main.py:711
 #: ../qt/aqt/studydeck.py:132
 msgid "New deck name:"
 msgstr "Nomo de la nova kartaro:"
@@ -1696,8 +1734,8 @@ msgstr "Nomo de la nova kartaro:"
 msgid "New interval"
 msgstr "Nova intertempo"
 
-#: ../qt/aqt/clayout.py:236 ../qt/aqt/deckconf.py:120 ../qt/aqt/fields.py:74
-#: ../qt/aqt/main.py:175 ../qt/aqt/models.py:51
+#: ../qt/aqt/clayout.py:236 ../qt/aqt/deckconf.py:122 ../qt/aqt/fields.py:74
+#: ../qt/aqt/main.py:176 ../qt/aqt/models.py:52
 msgid "New name:"
 msgstr "Nova nomo:"
 
@@ -1705,7 +1743,7 @@ msgstr "Nova nomo:"
 msgid "New note type:"
 msgstr "Nova nototipo:"
 
-#: ../qt/aqt/deckconf.py:98
+#: ../qt/aqt/deckconf.py:100
 msgid "New options group name:"
 msgstr "Nomo de nova opciogrupo:"
 
@@ -1722,34 +1760,34 @@ msgstr "Sekva tago komencas je"
 msgid "No cards matched the provided tags."
 msgstr "Neniu karto laŭis la donitajn etikedojn"
 
-#: ../qt/aqt/main.py:892
+#: ../qt/aqt/main.py:893
 msgid "No empty cards."
 msgstr "Neniu malplena karto."
 
-#: ../qt/aqt/main.py:847
+#: ../qt/aqt/main.py:848
 msgid "No unused or missing files found."
 msgstr "Neniu neuzata aŭ mankanta dosiero estis trovita."
 
-#: ../qt/aqt/browser.py:444
+#: ../qt/aqt/browser.py:445
 msgid "Note"
 msgstr "Noto"
 
-#: ../qt/aqt/models.py:18 ../qt/aqt/forms/models.py:56
+#: ../qt/aqt/models.py:19 ../qt/aqt/forms/models.py:56
 msgid "Note Types"
 msgstr "Nototipoj"
 
-#: ../qt/aqt/reviewer.py:694
+#: ../qt/aqt/reviewer.py:695
 #, python-format
 msgid "Note and its %d card deleted."
 msgid_plural "Note and its %d cards deleted."
 msgstr[0] "Noto kaj ĝia %d karto estas forigita."
 msgstr[1] "Noto kaj ĝia %d kartoj estas forigitaj."
 
-#: ../qt/aqt/reviewer.py:702
+#: ../qt/aqt/reviewer.py:703
 msgid "Note buried."
 msgstr "Noto estas entombigita."
 
-#: ../qt/aqt/reviewer.py:685
+#: ../qt/aqt/reviewer.py:686
 msgid "Note suspended."
 msgstr "La noto estas paŭzigita."
 
@@ -1761,7 +1799,7 @@ msgstr ""
 "Noto: aŭdvidaĵoj ne estas sekurkopiitaj. Bonvolu krei regulan sekurkopion de "
 "via Ankio-dosierujo por esti sekura."
 
-#: ../qt/aqt/browser.py:851
+#: ../qt/aqt/browser.py:852
 msgid ""
 "Note: Some of the history is missing. For more information, please see the "
 "browser documentation."
@@ -1769,7 +1807,7 @@ msgstr ""
 "Noto: iom da historio mankas. Por pli da informoj, bonvolu vidi la foliumilo-"
 "dokumenton."
 
-#: ../qt/aqt/browser.py:920
+#: ../qt/aqt/browser.py:921
 msgid "Notes deleted."
 msgstr "La notoj estas forigitaj."
 
@@ -1777,11 +1815,11 @@ msgstr "La notoj estas forigitaj."
 msgid "Notes require at least two fields."
 msgstr "Notoj necesas almenaŭ du kampojn."
 
-#: ../qt/aqt/browser.py:1338
+#: ../qt/aqt/browser.py:1342
 msgid "Nothing"
 msgstr "Nenio"
 
-#: ../qt/aqt/browser.py:1015
+#: ../qt/aqt/browser.py:1016
 msgid "Only new cards can be repositioned."
 msgstr "Nur novaj kartoj povas esti repoziciitaj."
 
@@ -1789,7 +1827,7 @@ msgstr "Nur novaj kartoj povas esti repoziciitaj."
 msgid "Open"
 msgstr "Malfermi"
 
-#: ../qt/aqt/main.py:301
+#: ../qt/aqt/main.py:302
 msgid "Optimizing..."
 msgstr "Optimumigado..."
 
@@ -1797,14 +1835,14 @@ msgstr "Optimumigado..."
 msgid "Optional limit:"
 msgstr "Malnepra limigo:"
 
-#: ../qt/aqt/deckbrowser.py:245 ../qt/aqt/deckconf.py:21
+#: ../qt/aqt/deckbrowser.py:246 ../qt/aqt/deckconf.py:22
 #: ../qt/aqt/dyndeckconf.py:26 ../qt/aqt/overview.py:187
 #: ../qt/aqt/forms/dyndconf.py:98 ../qt/aqt/forms/fields.py:110
 msgid "Options"
 msgstr "Opcioj"
 
-#: ../qt/aqt/deckconf.py:33 ../qt/aqt/dyndeckconf.py:31
-#: ../qt/aqt/models.py:106
+#: ../qt/aqt/deckconf.py:34 ../qt/aqt/dyndeckconf.py:31
+#: ../qt/aqt/models.py:108
 #, python-format
 msgid "Options for %s"
 msgstr "Opcioj al %s"
@@ -1813,7 +1851,7 @@ msgstr "Opcioj al %s"
 msgid "Options group:"
 msgstr "Opciogrupo:"
 
-#: ../qt/aqt/models.py:41
+#: ../qt/aqt/models.py:42
 msgid "Options..."
 msgstr "Opcioj..."
 
@@ -1850,7 +1888,7 @@ msgstr "Meti ĝin al la fino de vico de novaj kartoj"
 msgid "Place in review queue with interval between:"
 msgstr "Meti ĝin en ripetovicon kun intertempo inter:"
 
-#: ../qt/aqt/models.py:87
+#: ../qt/aqt/models.py:89
 msgid "Please add another note type first."
 msgstr "Bonvolu aldoni alian nototipon antaŭe."
 
@@ -1862,7 +1900,7 @@ msgstr "Bonvolu esti pacienca; ĝi povas daŭri iom da tempo."
 msgid "Please connect a microphone."
 msgstr "Bonvolu konekti mikrofonon."
 
-#: ../qt/aqt/main.py:1034
+#: ../qt/aqt/main.py:1035
 msgid "Please ensure a profile is open and Anki is not busy, then try again."
 msgstr ""
 "Bonvolu kontroli ke profilo malfermas kaj Anki ne estas okupata, tiam provu "
@@ -1880,15 +1918,15 @@ msgstr "Bonvolu instali mplayer'on"
 msgid "Please open a profile first."
 msgstr "Bonvolu malfermi profilon antaŭe."
 
-#: ../qt/aqt/reviewer.py:357
+#: ../qt/aqt/reviewer.py:358
 msgid "Please run Tools>Maintenance>Empty Cards"
 msgstr "Bonvolu ruligi Iloj > Bontenado > Malplenaj kartoj-n."
 
-#: ../qt/aqt/main.py:333
+#: ../qt/aqt/main.py:334
 msgid "Please select a deck."
 msgstr "Bonvolu elekti kartaron."
 
-#: ../qt/aqt/browser.py:883
+#: ../qt/aqt/browser.py:884
 msgid "Please select cards from only one note type."
 msgstr "Bonvolu elekti kartojn el nur unu nototipo."
 
@@ -1929,16 +1967,16 @@ msgstr "Profilo:"
 msgid "Profiles"
 msgstr "Profiloj"
 
-#: ../qt/aqt/main.py:1052
+#: ../qt/aqt/main.py:1053
 msgid "Provided file does not exist."
 msgstr "La donita dosieronomo ne ekzistas."
 
-#: ../qt/aqt/browser.py:1023
+#: ../qt/aqt/browser.py:1024
 #, python-format
 msgid "Queue bottom: %d"
 msgstr "Fino de la vico: %d"
 
-#: ../qt/aqt/browser.py:1022
+#: ../qt/aqt/browser.py:1023
 #, python-format
 msgid "Queue top: %d"
 msgstr "Komenco de la vico: %d"
@@ -1951,7 +1989,7 @@ msgstr "Forlasi"
 msgid "Randomize order"
 msgstr "Hazardigi ordon"
 
-#: ../qt/aqt/browser.py:816
+#: ../qt/aqt/browser.py:817
 msgid "Rating"
 msgstr "Pritakso"
 
@@ -1963,7 +2001,7 @@ msgstr "Preta por ĝisdatigo"
 msgid "Rebuild"
 msgstr "Rekunmeti"
 
-#: ../qt/aqt/reviewer.py:654
+#: ../qt/aqt/reviewer.py:655
 msgid "Record Own Voice"
 msgstr "Registri sian sonon"
 
@@ -1976,7 +2014,7 @@ msgstr "Registri sonon (F5)"
 msgid "Recording...<br>Time: %0.1f"
 msgstr "Registrado...<br>Tempo: %0.1f"
 
-#: ../qt/aqt/browser.py:822
+#: ../qt/aqt/browser.py:823
 msgid "Relearn"
 msgstr "Por relerni"
 
@@ -1984,7 +2022,7 @@ msgstr "Por relerni"
 msgid "Remember last input when adding"
 msgstr "Memori lastan enigon kiam aldonante"
 
-#: ../qt/aqt/browser.py:1472
+#: ../qt/aqt/browser.py:1476
 msgid "Remove Tags"
 msgstr "Forigi etikedojn"
 
@@ -2004,25 +2042,25 @@ msgstr ""
 "Forigo de ĉi tiu kartotipo forigus unu aŭ pli notojn. Bonvolu krei antaŭe "
 "novan kartotipon."
 
-#: ../qt/aqt/clayout.py:304 ../qt/aqt/deckbrowser.py:243
-#: ../qt/aqt/deckconf.py:73 ../qt/aqt/models.py:37
+#: ../qt/aqt/clayout.py:304 ../qt/aqt/deckbrowser.py:244
+#: ../qt/aqt/deckconf.py:74 ../qt/aqt/models.py:38
 #: ../qt/aqt/forms/fields.py:105 ../qt/aqt/forms/profiles.py:81
 msgid "Rename"
 msgstr "Alinomigi"
 
-#: ../qt/aqt/deckbrowser.py:252
+#: ../qt/aqt/deckbrowser.py:253
 msgid "Rename Deck"
 msgstr "Alinomigi kartaron"
 
-#: ../qt/aqt/reviewer.py:653
+#: ../qt/aqt/reviewer.py:654
 msgid "Replay Audio"
 msgstr "Reludi sonon"
 
-#: ../qt/aqt/reviewer.py:655
+#: ../qt/aqt/reviewer.py:656
 msgid "Replay Own Voice"
 msgstr "Reludi sian voĉon"
 
-#: ../qt/aqt/browser.py:1028 ../qt/aqt/clayout.py:308
+#: ../qt/aqt/browser.py:1029 ../qt/aqt/clayout.py:308
 #: ../qt/aqt/forms/fields.py:106
 msgid "Reposition"
 msgstr "Repozicii"
@@ -2035,11 +2073,11 @@ msgstr "Repozicii novajn kartojn"
 msgid "Reposition..."
 msgstr "Re&pozicii"
 
-#: ../qt/aqt/browser.py:823
+#: ../qt/aqt/browser.py:824
 msgid "Resched"
 msgstr "Replani"
 
-#: ../qt/aqt/browser.py:1047 ../qt/aqt/forms/reschedule.py:76
+#: ../qt/aqt/browser.py:1048 ../qt/aqt/forms/reschedule.py:76
 msgid "Reschedule"
 msgstr "Replani"
 
@@ -2047,7 +2085,7 @@ msgstr "Replani"
 msgid "Reschedule cards based on my answers in this deck"
 msgstr "Replani kartojn laŭ miaj respondoj donitaj en ĉi tiu kartaro"
 
-#: ../qt/aqt/main.py:396
+#: ../qt/aqt/main.py:397
 msgid "Resume Now"
 msgstr "Daŭrigi nun"
 
@@ -2055,11 +2093,11 @@ msgstr "Daŭrigi nun"
 msgid "Reverse text direction (RTL)"
 msgstr "Dekstre-maldekstren tekstodirekto (RTL)"
 
-#: ../qt/aqt/browser.py:712 ../qt/aqt/browser.py:822
+#: ../qt/aqt/browser.py:713 ../qt/aqt/browser.py:823
 msgid "Review"
 msgstr "Ripeto"
 
-#: ../qt/aqt/browser.py:442 ../qt/aqt/forms/dconf.py:381
+#: ../qt/aqt/browser.py:443 ../qt/aqt/forms/dconf.py:381
 msgid "Reviews"
 msgstr "Ripetoj"
 
@@ -2067,7 +2105,7 @@ msgstr "Ripetoj"
 msgid "Save Image"
 msgstr "Konservi bildon"
 
-#: ../qt/aqt/browser.py:1174 ../qt/aqt/forms/browser.py:253
+#: ../qt/aqt/browser.py:1175 ../qt/aqt/forms/browser.py:253
 #: ../qt/aqt/forms/dyndconf.py:95
 msgid "Search"
 msgstr "Serĉi"
@@ -2097,12 +2135,12 @@ msgstr "La elektita dosiero ne estis en formato UTF-8."
 msgid "Semicolon"
 msgstr "Punktokomo"
 
-#: ../qt/aqt/deckconf.py:128
+#: ../qt/aqt/deckconf.py:130
 #, python-format
 msgid "Set all decks below %s to this option group?"
 msgstr "Ĉu agordi ĉiujn kartarojn sub %s al ĉi tiu opciogrupo?"
 
-#: ../qt/aqt/deckconf.py:75
+#: ../qt/aqt/deckconf.py:76
 msgid "Set for all subdecks"
 msgstr "Agordi al ĉiuj subkartaroj"
 
@@ -2114,15 +2152,15 @@ msgstr "Agordi malfonan koloron (F7)"
 msgid "Shift position of existing cards"
 msgstr "Ŝovi pozicion de ekzistantaj kartoj"
 
-#: ../qt/aqt/deckbrowser.py:315 ../qt/aqt/main.py:421
-#: ../qt/aqt/overview.py:201 ../qt/aqt/reviewer.py:548
-#: ../qt/aqt/reviewer.py:558 ../qt/aqt/reviewer.py:616 ../qt/aqt/toolbar.py:38
+#: ../qt/aqt/deckbrowser.py:316 ../qt/aqt/main.py:422
+#: ../qt/aqt/overview.py:201 ../qt/aqt/reviewer.py:549
+#: ../qt/aqt/reviewer.py:559 ../qt/aqt/reviewer.py:617 ../qt/aqt/toolbar.py:38
 #: ../qt/aqt/toolbar.py:39 ../qt/aqt/toolbar.py:40
 #, python-format
 msgid "Shortcut key: %s"
 msgstr "Fulmoklavo: %s"
 
-#: ../qt/aqt/reviewer.py:558
+#: ../qt/aqt/reviewer.py:559
 msgid "Show Answer"
 msgstr "Montru la respondon"
 
@@ -2151,7 +2189,7 @@ msgstr "Montri statistikojn. Fulmoklavo: %s"
 msgid "Some settings will take effect after you restart Anki."
 msgstr "Kelkaj agordoj efektivos nur post relanĉo de Anki."
 
-#: ../qt/aqt/browser.py:435
+#: ../qt/aqt/browser.py:436
 msgid "Sort Field"
 msgstr "Ordiga kampo"
 
@@ -2159,7 +2197,7 @@ msgstr "Ordiga kampo"
 msgid "Sort by this field in the browser"
 msgstr "Ordigi per ĉi tiu kampo en la foliumilo"
 
-#: ../qt/aqt/browser.py:579
+#: ../qt/aqt/browser.py:580
 msgid "Sorting on this column is not supported. Please choose another."
 msgstr "Ordigado je ĉi tiu kolono ne eblas. Bonvolu elekti alian."
 
@@ -2167,7 +2205,7 @@ msgstr "Ordigado je ĉi tiu kolono ne eblas. Bonvolu elekti alian."
 msgid "Sounds & Images"
 msgstr "Sonoj kaj bildoj"
 
-#: ../qt/aqt/importing.py:123 ../qt/aqt/reviewer.py:558
+#: ../qt/aqt/importing.py:123 ../qt/aqt/reviewer.py:559
 msgid "Space"
 msgstr "Spaceto"
 
@@ -2195,7 +2233,7 @@ msgstr "Paŝo:"
 msgid "Steps (in minutes)"
 msgstr "Paŝoj (en minutoj)"
 
-#: ../qt/aqt/deckconf.py:231 ../qt/aqt/dyndeckconf.py:160
+#: ../qt/aqt/deckconf.py:235 ../qt/aqt/dyndeckconf.py:160
 msgid "Steps must be numbers."
 msgstr "Paŝoj devas esti nombroj."
 
@@ -2203,12 +2241,14 @@ msgstr "Paŝoj devas esti nombroj."
 msgid "Strip HTML when pasting text"
 msgstr "Forigi HTML'on kiam algluante tekston"
 
-#: ../qt/aqt/deckbrowser.py:158
+#: ../qt/aqt/deckbrowser.py:159
 #, python-format
-msgid "Studied %(a)d cards in %(b)s today."
-msgstr "Hodiaŭ vi lernis %(a)d kartojn en %(b)s."
+msgid "Studied %d card"
+msgid_plural "Studied %d cards"
+msgstr[0] ""
+msgstr[1] ""
 
-#: ../qt/aqt/browser.py:708
+#: ../qt/aqt/browser.py:709
 msgid "Studied Today"
 msgstr "Hodiaŭ lernitaj"
 
@@ -2248,7 +2288,7 @@ msgstr "Malalta skribo (Ctrl+Shift+=)"
 msgid "Superscript (Ctrl+=)"
 msgstr "Alta skribo (Ctrl+=)"
 
-#: ../qt/aqt/browser.py:1466 ../qt/aqt/reviewer.py:682
+#: ../qt/aqt/browser.py:1470 ../qt/aqt/reviewer.py:683
 msgid "Suspend"
 msgstr "Paŭzigi"
 
@@ -2256,11 +2296,11 @@ msgstr "Paŭzigi"
 msgid "Suspend Card"
 msgstr "Paŭzigi karton"
 
-#: ../qt/aqt/reviewer.py:649
+#: ../qt/aqt/reviewer.py:650
 msgid "Suspend Note"
 msgstr "Paŭzigi noton"
 
-#: ../qt/aqt/browser.py:714
+#: ../qt/aqt/browser.py:715
 msgid "Suspended"
 msgstr "Paŭzigita"
 
@@ -2346,11 +2386,11 @@ msgstr ""
 "La konekto al AnkiWeb transtemplimiĝis. Bonvolu kontroli vian retkonekton "
 "kaj provi denove."
 
-#: ../qt/aqt/deckconf.py:112
+#: ../qt/aqt/deckconf.py:114
 msgid "The default configuration can't be removed."
 msgstr "La apriora agordo ne povas esti forigita."
 
-#: ../qt/aqt/deckbrowser.py:282
+#: ../qt/aqt/deckbrowser.py:283
 msgid "The default deck can't be deleted."
 msgstr "La apriora kartaro ne povas esti forigita."
 
@@ -2362,7 +2402,7 @@ msgstr "La unua kampo estas malplena."
 msgid "The first field of the note type must be mapped."
 msgstr "La unua kampo de la nototipo devas esti mapita."
 
-#: ../qt/aqt/reviewer.py:180
+#: ../qt/aqt/reviewer.py:181
 msgid ""
 "The front of this card is empty. Please run Tools>Maintenance>Empty Cards."
 msgstr ""
@@ -2382,7 +2422,7 @@ msgid ""
 "The input you have provided would make an empty question on all cards."
 msgstr "La enigo vi aldonis farus malplenan demandon sur ĉiuj kartoj."
 
-#: ../qt/aqt/main.py:714
+#: ../qt/aqt/main.py:715
 msgid "The provided name was already in use."
 msgstr "La aldonita nomo jam estas uzata."
 
@@ -2391,7 +2431,7 @@ msgid ""
 "The provided search did not match any cards. Would you like to revise it?"
 msgstr "La aldonita serĉo ne laŭis iun karton. Ĉu vi ŝatus revizii ĝin?"
 
-#: ../qt/aqt/main.py:809
+#: ../qt/aqt/main.py:810
 msgid ""
 "The requested change will require a full upload of the database when you "
 "next synchronize your collection. If you have reviews or other changes "
@@ -2418,11 +2458,11 @@ msgstr ""
 "<p>\n"
 "%s<br><br>"
 
-#: ../qt/aqt/main.py:192
+#: ../qt/aqt/main.py:193
 msgid "There must be at least one profile."
 msgstr "Devas esti almenaŭ unu profilo."
 
-#: ../qt/aqt/browser.py:571
+#: ../qt/aqt/browser.py:572
 msgid ""
 "This column can't be sorted on, but you can search for individual card "
 "types,\n"
@@ -2432,7 +2472,7 @@ msgstr ""
 "kartotipoj,\n"
 "kiel ekzemple 'card:1-a karto'."
 
-#: ../qt/aqt/browser.py:575
+#: ../qt/aqt/browser.py:576
 msgid ""
 "This column can't be sorted on, but you can search for specific decks\n"
 "by clicking on one on the left."
@@ -2466,7 +2506,7 @@ msgstr ""
 "Ĉi tiu asistanto gvidos vin tra la procezo de la ĝisdatigo de Anki 2.0.\n"
 "Por la glata ĝisdatigo, bonvolu legi la sekvajn paĝojn atente.\n"
 
-#: ../qt/aqt/browser.py:816
+#: ../qt/aqt/browser.py:817
 msgid "Time"
 msgstr "Tempo"
 
@@ -2487,7 +2527,7 @@ msgstr ""
 "sube.<br><br>Se vi trovas aldonaĵon kiun vi ŝatas, bonvolu alglui ĝian kodon "
 "ĉi-sube."
 
-#: ../qt/aqt/deckbrowser.py:50
+#: ../qt/aqt/deckbrowser.py:51
 msgid ""
 "To create a new deck, simply enter its name into any place that ask for a "
 "deck name, such as when adding notes, changing a card's deck while browsing, "
@@ -2497,7 +2537,7 @@ msgstr ""
 "kartarnomon, kiel ekzemple kiam aldonante notojn, ŝanĝante la kartaron de iu "
 "karto dum foliumado, aŭ importante tekstodosierojn."
 
-#: ../qt/aqt/main.py:222
+#: ../qt/aqt/main.py:223
 msgid ""
 "To import into a password protected profile, please open the profile before "
 "attempting to import."
@@ -2534,12 +2574,12 @@ msgstr "Trakti enigon kiel regulan esprimon"
 msgid "Try not to show sibling cards next to each other"
 msgstr "Laŭeble ne montri fratajn kartojn unu post la alia"
 
-#: ../qt/aqt/browser.py:816 ../qt/aqt/modelchooser.py:27
+#: ../qt/aqt/browser.py:817 ../qt/aqt/modelchooser.py:27
 #: ../qt/aqt/forms/importing.py:101
 msgid "Type"
 msgstr "Tipo"
 
-#: ../qt/aqt/reviewer.py:360
+#: ../qt/aqt/reviewer.py:361
 #, python-format
 msgid "Type answer: unknown field %s"
 msgstr "Entajpu respondon: nekonata kampo %s"
@@ -2552,11 +2592,11 @@ msgstr "Ne povas importi el nurlega dosiero."
 msgid "Underline text (Ctrl+U)"
 msgstr "Substreki tekston (Ctrl+U)"
 
-#: ../qt/aqt/main.py:624
+#: ../qt/aqt/main.py:625
 msgid "Undo"
 msgstr "Malfari"
 
-#: ../qt/aqt/main.py:619
+#: ../qt/aqt/main.py:620
 #, python-format
 msgid "Undo %s"
 msgstr "&Malfari %s"
@@ -2598,7 +2638,7 @@ msgstr "Alŝuti al AnkiWeb"
 msgid "Uploading to AnkiWeb..."
 msgstr "Alŝutante al AnkiWeb..."
 
-#: ../qt/aqt/main.py:844
+#: ../qt/aqt/main.py:845
 msgid "Used on cards but missing from media folder:"
 msgstr "Uzita sur kartoj sed mankanta el aŭdvidaĵo-dosierujo:"
 
@@ -2611,7 +2651,7 @@ msgstr "1-a uzanto"
 msgid "Version %s"
 msgstr "Versio %s"
 
-#: ../qt/aqt/main.py:395
+#: ../qt/aqt/main.py:396
 msgid "Waiting for editing to finish."
 msgstr "Atendante por fino de redakto."
 
@@ -2667,7 +2707,7 @@ msgstr ""
 "agordo necesas, kaj aŭdvidaĵoj sinkroniĝos kune kun viaj kartoj kiam vi\n"
 "sinkronigos ilin al AnkiWeb."
 
-#: ../qt/aqt/browser.py:705
+#: ../qt/aqt/browser.py:706
 msgid "Whole Collection"
 msgstr "Tuta kolekto"
 
@@ -2684,11 +2724,11 @@ msgstr ""
 "Verkita far de Damien Elmes, kun flikaĵoj, tradukaĵo, testado, kaj fasonado "
 "far de:<p>%(cont)s"
 
-#: ../qt/aqt/reviewer.py:710
+#: ../qt/aqt/reviewer.py:711
 msgid "You haven't recorded your voice yet."
 msgstr "Vi ankoraŭ ne registris vian sonon."
 
-#: ../qt/aqt/browser.py:626
+#: ../qt/aqt/browser.py:627
 msgid "You must have at least one column."
 msgstr "Oni devas havi almenaŭ unu kolonon."
 
@@ -2738,7 +2778,7 @@ msgstr "kartaro"
 msgid "deck life"
 msgstr "kartaro-vivo"
 
-#: ../qt/aqt/main.py:771
+#: ../qt/aqt/main.py:772
 msgid "early"
 msgstr "frua"
 
@@ -2750,7 +2790,7 @@ msgstr "horoj post noktomezo"
 msgid "lapses"
 msgstr "stumbloj"
 
-#: ../qt/aqt/main.py:769
+#: ../qt/aqt/main.py:770
 msgid "late"
 msgstr "malfrua"
 
@@ -2774,3 +2814,53 @@ msgstr "sekundoj"
 #: ../qt/aqt/forms/reschedule.py:79
 msgid "~"
 msgstr "~"
+
+#, python-format
+#~ msgid "%d exported."
+#~ msgstr "%d eksportitaj."
+
+#, python-format
+#~ msgid " It has %d cards."
+#~ msgstr " Ĝi enhavas %d kartojn."
+
+#, python-format
+#~ msgid "%(cards)d cards studied in %(mins)s minutes."
+#~ msgstr "%(cards)d kartoj lernitaj en %(mins)s minutoj."
+
+#, python-format
+#~ msgid "%(name)s [%(notes)d notes]"
+#~ msgstr "%(name)s [%(notes)d notoj]"
+
+#, python-format
+#~ msgid "%d notes"
+#~ msgstr "%d notoj"
+
+#, python-format
+#~ msgid "%d decks updated."
+#~ msgstr "%d kartaroj estas ĝisdatigitaj"
+
+#, python-format
+#~ msgid "%d decks use this options group"
+#~ msgstr "%d kartaroj uzas ĉi tiun opciogrupon"
+
+#, python-format
+#~ msgid "Found %(a)d duplicates in %(b)d notes."
+#~ msgstr "%(a)d duoblaĵoj estis trovitaj en %(b)d notoj."
+
+#, python-format
+#~ msgid "%d cards deleted."
+#~ msgstr "%d kartoj estas forigitaj."
+
+#, python-format
+#~ msgid ""
+#~ "%(cnt)d cards to delete:\n"
+#~ "\n"
+#~ "%(rep)s"
+#~ msgstr ""
+#~ "%(cnt)d kartoj forigotaj:\n"
+#~ "\n"
+#~ "%(rep)s"
+
+#, python-format
+#~ msgid "Studied %(a)d cards in %(b)s today."
+#~ msgstr "Hodiaŭ vi lernis %(a)d kartojn en %(b)s."
