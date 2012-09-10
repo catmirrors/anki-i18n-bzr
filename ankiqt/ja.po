@@ -7,15 +7,15 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Anki Japanese Translation v0.2\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2012-09-06 04:44+0900\n"
-"PO-Revision-Date: 2012-09-07 21:43+0000\n"
+"POT-Creation-Date: 2012-09-09 06:32+0900\n"
+"PO-Revision-Date: 2012-09-09 04:18+0000\n"
 "Last-Translator: luminousspice <info@luminousspice.com>\n"
 "Language-Team: Jarvik7 <jarvik7@gmail.com>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Launchpad-Export-Date: 2012-09-08 04:59+0000\n"
+"X-Launchpad-Export-Date: 2012-09-09 04:56+0000\n"
 "X-Generator: Launchpad (build 15914)\n"
 "X-Poedit-Country: JAPAN\n"
 "X-Poedit-Language: Japanese\n"
@@ -64,7 +64,7 @@ msgstr "%(a)dkB アップ, %(b)dkB ダウン"
 msgid "%(cards)d cards studied in %(mins)s minutes."
 msgstr "%(cards)d 枚のカードを %(mins)s 分で学習しました。"
 
-#: ../qt/aqt/main.py:896
+#: ../qt/aqt/main.py:897
 #, python-format
 msgid ""
 "%(cnt)d cards to delete:\n"
@@ -80,7 +80,7 @@ msgstr ""
 msgid "%(name)s [%(notes)d notes]"
 msgstr "%(name)s [ノート %(notes)d枚]"
 
-#: ../qt/aqt/main.py:904
+#: ../qt/aqt/main.py:905
 #, python-format
 msgid "%d cards deleted."
 msgstr "%d 枚のカードを削除しました。"
@@ -221,11 +221,11 @@ msgstr "未使用のメディア (&U)"
 
 #: ../qt/aqt/browser.py:263
 msgid "(filtered)"
-msgstr ""
+msgstr "(フィルター)"
 
 #: ../qt/aqt/browser.py:221
 msgid "(learning)"
-msgstr ""
+msgstr "(学習中)"
 
 #: ../qt/aqt/browser.py:219 ../qt/aqt/browser.py:225
 msgid "(new)"
@@ -242,7 +242,7 @@ msgstr "(保留)"
 
 #: ../qt/aqt/clayout.py:228
 msgid "(typing comparison appears here)"
-msgstr ""
+msgstr "(ここに入力中の比較が表示される)"
 
 #: ../qt/aqt/forms/limits.py:69 ../qt/aqt/forms/limits.py:71
 msgid "+"
@@ -335,7 +335,7 @@ msgstr ""
 "<b>同期</b><br>\n"
 "現在有効になっていません。有効にするにはメインウィンドウの同期ボタンを押してください。"
 
-#: ../qt/aqt/sync.py:134
+#: ../qt/aqt/sync.py:136
 #, python-format
 msgid ""
 "<h1>Account Required</h1>\n"
@@ -364,6 +364,10 @@ msgid ""
 "and donations."
 msgstr "提案、バグ報告、寄付を下さった方々に感謝致します。"
 
+#: ../qt/aqt/sync.py:129
+msgid "A previous sync failed; please try again in a few minutes."
+msgstr "前に行った同期が失敗しています。しばらくしてから再実行してください。"
+
 #: ../qt/aqt/main.py:157
 #, python-format
 msgid "A profile name cannot contain these characters: %s"
@@ -375,7 +379,7 @@ msgstr "Ankiについて"
 
 #: ../qt/aqt/addcards.py:25 ../qt/aqt/addcards.py:57 ../qt/aqt/browser.py:1461
 #: ../qt/aqt/deckconf.py:69 ../qt/aqt/models.py:35 ../qt/aqt/studydeck.py:30
-#: ../qt/aqt/toolbar.py:40 ../qt/aqt/forms/addcards.py:65
+#: ../qt/aqt/toolbar.py:39 ../qt/aqt/forms/addcards.py:65
 #: ../qt/aqt/forms/fields.py:103 ../qt/aqt/forms/profiles.py:80
 msgid "Add"
 msgstr "追加"
@@ -433,7 +437,7 @@ msgstr "全ての単語帳"
 msgid "All Fields"
 msgstr "全ての入力欄"
 
-#: ../qt/aqt/main.py:196
+#: ../qt/aqt/main.py:197
 msgid ""
 "All cards, notes, and media for this profile will be deleted. Are you sure?"
 msgstr "このプロフィールのカードやノート、画像や音声など、全ては削除されます。よろしいですか？"
@@ -485,6 +489,8 @@ msgid ""
 "please open them in Anki 1.2 to upgrade them, and then import them into Anki "
 "2.0."
 msgstr ""
+"Anki 2.0 は、Anki 1.2 からの自動アップグレードのみをサポートしています。古い単語帳を読み込むには、一旦 Anki 1.2 "
+"で開いてアップグレードしてから、Anki 2.0 に読み込んでください。"
 
 #: ../qt/aqt/clayout.py:294
 msgid ""
@@ -509,7 +515,7 @@ msgstr ""
 msgid "AnkiWeb ID or password was incorrect; please try again."
 msgstr "AnkiWeb の ID 又は パスワード が間違っています。再入力してください。"
 
-#: ../qt/aqt/sync.py:145
+#: ../qt/aqt/sync.py:147
 msgid "AnkiWeb ID:"
 msgstr "AnkiWeb ID:"
 
@@ -527,20 +533,22 @@ msgstr "AnkiWebは現在ビジーです。数分後に再実行してくださ�
 msgid ""
 "Any cards mapped to nothing will be deleted. If a note has no remaining "
 "cards, it will be lost. Are you sure you want to continue?"
-msgstr ""
+msgstr "Nothing に設定したカードは削除されます。ノートにカードが残っていない場合は、そのノートが失われます。それでも処理を続行しますか。"
 
 #: ../qt/aqt/deckbrowser.py:295
 #, python-format
 msgid "Are you sure you wish to delete %s?"
 msgstr "本当に%sを削除してもよろしいですか？"
 
-#: ../qt/aqt/main.py:666
+#: ../qt/aqt/main.py:667
 msgid ""
 "As cards are removed from a filtered deck as they are answered, viewing the "
 "statistics of a filtered deck will only show you reviews for cards with "
 "multiple steps. To get an accurate report, please empty the filtered deck "
 "and check the statistics for a home deck instead."
 msgstr ""
+"フィルター単語帳のカードは回答すると削除されます。このため、フィルター単語帳の統計情報を見るには、フィルター単語帳を空にしてから、フィルター元の単語帳の統"
+"計を確認してください。"
 
 #: ../qt/aqt/clayout.py:133
 msgid "At least one card is required."
@@ -586,7 +594,7 @@ msgstr "基本"
 msgid "Bold text (Ctrl+B)"
 msgstr "ボールド (Ctrl+B)"
 
-#: ../qt/aqt/addons.py:145 ../qt/aqt/toolbar.py:41
+#: ../qt/aqt/addons.py:145 ../qt/aqt/toolbar.py:40
 msgid "Browse"
 msgstr "ブラウザー"
 
@@ -638,7 +646,7 @@ msgstr ""
 "もしAnkiが文字をうまく識別できないときは、ここで入力してください。\n"
 "タブを表すときは\\tを使います。"
 
-#: ../qt/aqt/sync.py:179
+#: ../qt/aqt/sync.py:181
 msgid "Cancel"
 msgstr "キャンセル"
 
@@ -960,7 +968,7 @@ msgstr "単語帳"
 msgid "Deck Override"
 msgstr "単語帳を指定"
 
-#: ../qt/aqt/main.py:1029
+#: ../qt/aqt/main.py:1030
 msgid "Deck will be imported when a profile is opened."
 msgstr "プロフィールを開いた時に単語帳を読み込みます。"
 
@@ -985,7 +993,7 @@ msgstr "削除"
 msgid "Delete %s?"
 msgstr "%s を削除しますか?"
 
-#: ../qt/aqt/main.py:898
+#: ../qt/aqt/main.py:899
 msgid "Delete Cards"
 msgstr "カードを削除する"
 
@@ -993,7 +1001,7 @@ msgstr "カードを削除する"
 msgid "Delete Deck"
 msgstr "単語帳を削除"
 
-#: ../qt/aqt/main.py:902
+#: ../qt/aqt/main.py:903
 msgid "Delete Empty"
 msgstr "白紙を削除する"
 
@@ -1009,7 +1017,7 @@ msgstr "ノートを削除する"
 msgid "Delete Tags"
 msgstr "タグを削除"
 
-#: ../qt/aqt/main.py:858
+#: ../qt/aqt/main.py:859
 msgid "Delete Unused"
 msgstr "未使用のファイルを削除する"
 
@@ -1025,7 +1033,7 @@ msgstr "このノートタイプとその全てのカードを削除してもよ
 msgid "Delete this unused note type?"
 msgstr "この未使用ノートタイプを削除してもよろしいですか？"
 
-#: ../qt/aqt/main.py:870
+#: ../qt/aqt/main.py:871
 msgid "Delete unused media? This operation can not be undone."
 msgstr "未使用のメディアを削除してもよろしいですか？取り返すことはできません。"
 
@@ -1033,7 +1041,7 @@ msgstr "未使用のメディアを削除してもよろしいですか？取り
 msgid "Delete..."
 msgstr "削除..."
 
-#: ../qt/aqt/main.py:876
+#: ../qt/aqt/main.py:877
 msgid "Deleted."
 msgstr "削除しました。"
 
@@ -1063,7 +1071,7 @@ msgstr "入力欄を取り消す"
 msgid "Download failed: %s"
 msgstr "ダウンロードは失敗しました：%s"
 
-#: ../qt/aqt/sync.py:178 ../qt/aqt/sync.py:184
+#: ../qt/aqt/sync.py:180 ../qt/aqt/sync.py:186
 msgid "Download from AnkiWeb"
 msgstr "AnkiWeb からダウンロードする"
 
@@ -1266,9 +1274,9 @@ msgstr "フィルター："
 
 #: ../qt/aqt/browser.py:822
 msgid "Filtered"
-msgstr ""
+msgstr "フィルター"
 
-#: ../qt/aqt/main.py:706 ../qt/aqt/main.py:708
+#: ../qt/aqt/main.py:707 ../qt/aqt/main.py:709
 #, python-format
 msgid "Filtered Deck %d"
 msgstr "フィルター単語帳の%d"
@@ -1370,14 +1378,14 @@ msgstr "履歴"
 
 #: ../qt/aqt/forms/browser.py:287
 msgid "Home"
-msgstr ""
+msgstr "Home"
 
 #: ../qt/aqt/about.py:37
 msgid ""
 "If you have contributed and are not on this list, please get in touch."
 msgstr "貢献して頂いたのに名前が未だ記載されていない場合、上記のサイトからご連絡下さい。"
 
-#: ../qt/aqt/main.py:526
+#: ../qt/aqt/main.py:527
 msgid ""
 "If you proceed, you will need to choose between a full download or full "
 "upload, overwriting any changes either here or on AnkiWeb. Proceed?"
@@ -1422,7 +1430,7 @@ msgstr "読み込みオプション"
 msgid "Importing complete."
 msgstr "読み込みが完了しました。"
 
-#: ../qt/aqt/main.py:837
+#: ../qt/aqt/main.py:838
 msgid "In media folder but not used by any cards:"
 msgstr "メディアホルダーの中にあるが、どのカードでも使われていない:"
 
@@ -1466,7 +1474,7 @@ msgstr "コードが不正です。"
 msgid "Invalid file. Please run a DB check in Anki 1.2 and try again."
 msgstr "ファイルが破損しています。Anki 1.2 でデータベースのチェックを行ってから、再実行してください。"
 
-#: ../qt/aqt/main.py:147 ../qt/aqt/main.py:176
+#: ../qt/aqt/main.py:147 ../qt/aqt/main.py:177
 msgid "Invalid password."
 msgstr "パスワードが間違っています。"
 
@@ -1624,7 +1632,7 @@ msgstr "カードを単語帳に移動："
 msgid "N&ote"
 msgstr "ノート (&O)"
 
-#: ../qt/aqt/main.py:166 ../qt/aqt/main.py:182
+#: ../qt/aqt/main.py:167 ../qt/aqt/main.py:183
 msgid "Name exists."
 msgstr "使用済みの名前です。"
 
@@ -1649,7 +1657,7 @@ msgstr "新規カード"
 msgid "New cards/day"
 msgstr "一日の新規カードの最大出題数"
 
-#: ../qt/aqt/deckbrowser.py:255 ../qt/aqt/main.py:709
+#: ../qt/aqt/deckbrowser.py:255 ../qt/aqt/main.py:710
 #: ../qt/aqt/studydeck.py:132
 msgid "New deck name:"
 msgstr "新しい単語帳の名前"
@@ -1659,7 +1667,7 @@ msgid "New interval"
 msgstr "新しい間隔の値"
 
 #: ../qt/aqt/clayout.py:236 ../qt/aqt/deckconf.py:120 ../qt/aqt/fields.py:74
-#: ../qt/aqt/main.py:174 ../qt/aqt/models.py:51
+#: ../qt/aqt/main.py:175 ../qt/aqt/models.py:51
 msgid "New name:"
 msgstr "新規名前："
 
@@ -1684,11 +1692,11 @@ msgstr "翌日の始まりは"
 msgid "No cards matched the provided tags."
 msgstr "タグと一致するカードはありません。"
 
-#: ../qt/aqt/main.py:891
+#: ../qt/aqt/main.py:892
 msgid "No empty cards."
 msgstr "白紙はありません。"
 
-#: ../qt/aqt/main.py:846
+#: ../qt/aqt/main.py:847
 msgid "No unused or missing files found."
 msgstr "未使用のファイル、行方不明のファイルはありませんでした。"
 
@@ -1737,7 +1745,7 @@ msgstr "ノートには最低二つの入力欄が必要です。"
 
 #: ../qt/aqt/browser.py:1338
 msgid "Nothing"
-msgstr ""
+msgstr "Nothing"
 
 #: ../qt/aqt/browser.py:1015
 msgid "Only new cards can be repositioned."
@@ -1749,7 +1757,7 @@ msgstr ""
 msgid "Open"
 msgstr "開く"
 
-#: ../qt/aqt/main.py:300
+#: ../qt/aqt/main.py:301
 msgid "Optimizing..."
 msgstr "最適化しています..."
 
@@ -1786,7 +1794,7 @@ msgstr "順番"
 msgid "Order: %s"
 msgstr "順番：%s"
 
-#: ../qt/aqt/sync.py:149 ../qt/aqt/forms/profiles.py:78
+#: ../qt/aqt/sync.py:151 ../qt/aqt/forms/profiles.py:78
 msgid "Password:"
 msgstr "パスワード："
 
@@ -1822,7 +1830,7 @@ msgstr "しばらくお待ちください。"
 msgid "Please connect a microphone."
 msgstr "マイクを繋いでください。"
 
-#: ../qt/aqt/main.py:1033
+#: ../qt/aqt/main.py:1034
 msgid "Please ensure a profile is open and Anki is not busy, then try again."
 msgstr "プロフィールが開いていて、Ankiは処理中でないことを確認してから、再実行してください。"
 
@@ -1842,7 +1850,7 @@ msgstr "まずプロフィールを開いてください。"
 msgid "Please run Tools>Maintenance>Empty Cards"
 msgstr "「ツール → メンテナンス → 白紙」を押してください。"
 
-#: ../qt/aqt/main.py:332
+#: ../qt/aqt/main.py:333
 msgid "Please select a deck."
 msgstr "単語帳を選択してください。"
 
@@ -1868,7 +1876,7 @@ msgstr "設定"
 
 #: ../qt/aqt/forms/dyndconf.py:97
 msgid "Preset"
-msgstr ""
+msgstr "プリセット"
 
 #: ../qt/aqt/progress.py:91
 msgid "Processing..."
@@ -1886,7 +1894,7 @@ msgstr "プロフィール："
 msgid "Profiles"
 msgstr "プロフィール"
 
-#: ../qt/aqt/main.py:1051
+#: ../qt/aqt/main.py:1052
 msgid "Provided file does not exist."
 msgstr "指定したファイルは存在しませんでした。"
 
@@ -1992,7 +2000,7 @@ msgstr "新規カードを並び替える..."
 
 #: ../qt/aqt/browser.py:823
 msgid "Resched"
-msgstr ""
+msgstr "スケジュール変更"
 
 #: ../qt/aqt/browser.py:1047 ../qt/aqt/forms/reschedule.py:76
 msgid "Reschedule"
@@ -2002,7 +2010,7 @@ msgstr "次の解答時刻を再計算"
 msgid "Reschedule cards based on my answers in this deck"
 msgstr "この単語帳の回答に基づいてカードをスケジュールし直す"
 
-#: ../qt/aqt/main.py:395
+#: ../qt/aqt/main.py:396
 msgid "Resume Now"
 msgstr "学習し続ける"
 
@@ -2029,7 +2037,7 @@ msgstr "検索"
 
 #: ../qt/aqt/forms/browseropts.py:75
 msgid "Search within formatting (slow)"
-msgstr ""
+msgstr "書式済みの内容の中まで検索 (速度が低下します)"
 
 #: ../qt/aqt/overview.py:103
 #, python-format
@@ -2055,7 +2063,7 @@ msgstr "セミコロン"
 #: ../qt/aqt/deckconf.py:128
 #, python-format
 msgid "Set all decks below %s to this option group?"
-msgstr ""
+msgstr "下の単語帳 %s を全部このオプショングループに設定しますか。"
 
 #: ../qt/aqt/deckconf.py:75
 msgid "Set for all subdecks"
@@ -2069,10 +2077,10 @@ msgstr "色を塗る (F7)"
 msgid "Shift position of existing cards"
 msgstr "既存のカードの順序を移動する"
 
-#: ../qt/aqt/deckbrowser.py:315 ../qt/aqt/main.py:420
+#: ../qt/aqt/deckbrowser.py:315 ../qt/aqt/main.py:421
 #: ../qt/aqt/overview.py:201 ../qt/aqt/reviewer.py:548
 #: ../qt/aqt/reviewer.py:558 ../qt/aqt/reviewer.py:616 ../qt/aqt/toolbar.py:38
-#: ../qt/aqt/toolbar.py:39 ../qt/aqt/toolbar.py:40 ../qt/aqt/toolbar.py:41
+#: ../qt/aqt/toolbar.py:39 ../qt/aqt/toolbar.py:40
 #, python-format
 msgid "Shortcut key: %s"
 msgstr "ショートカットキーは「%s」"
@@ -2167,7 +2175,7 @@ msgstr "今日は %(a)d 枚のカードを %(b)s 学習しました。"
 msgid "Studied Today"
 msgstr "今日学習したカード"
 
-#: ../qt/aqt/studydeck.py:46 ../qt/aqt/toolbar.py:39
+#: ../qt/aqt/studydeck.py:46
 msgid "Study"
 msgstr "学習"
 
@@ -2245,7 +2253,7 @@ msgstr ""
 msgid "Syncing failed; internet offline."
 msgstr "同期できませんでした。インターネットに接続していません。"
 
-#: ../qt/aqt/sync.py:190
+#: ../qt/aqt/sync.py:192
 msgid ""
 "Syncing requires the clock on your computer to be set correctly. Please fix "
 "the clock and try again."
@@ -2329,7 +2337,7 @@ msgid ""
 "The input you have provided would make an empty question on all cards."
 msgstr "追加されるカードは白紙です。"
 
-#: ../qt/aqt/main.py:713
+#: ../qt/aqt/main.py:714
 msgid "The provided name was already in use."
 msgstr "指定した名前は既に使用しています。"
 
@@ -2338,7 +2346,7 @@ msgid ""
 "The provided search did not match any cards. Would you like to revise it?"
 msgstr "指定した検索項目は、どのカードにも一致しませんでした。検索項目を変えてみてください。"
 
-#: ../qt/aqt/main.py:808
+#: ../qt/aqt/main.py:809
 msgid ""
 "The requested change will require a full upload of the database when you "
 "next synchronize your collection. If you have reviews or other changes "
@@ -2363,7 +2371,7 @@ msgstr ""
 "<p>\n"
 "%s<br><br>"
 
-#: ../qt/aqt/main.py:191
+#: ../qt/aqt/main.py:192
 msgid "There must be at least one profile."
 msgstr "最低でも一つのプロフィールは必要です。"
 
@@ -2397,6 +2405,10 @@ msgid ""
 "\n"
 "%s\n"
 msgstr ""
+"このフォルダーは、全ての Anki "
+"データを保存する唯一の場所です。これによってバックアップが簡単になります。別の場所を設定するには次の情報をご覧ください:\n"
+"\n"
+"%s\n"
 
 #: ../qt/aqt/upgrade.py:104
 msgid ""
@@ -2432,8 +2444,10 @@ msgid ""
 "deck name, such as when adding notes, changing a card's deck while browsing, "
 "or importing text files."
 msgstr ""
+"新しい単語帳を作るには、単語帳の名前の入力を求められた時に、その名前を入力するだけです。例えば、ノートを追加する時やブラウザーを開いてカードの単語帳を変更"
+"する時、テキストファイルを読み込んだ時などです。"
 
-#: ../qt/aqt/main.py:221
+#: ../qt/aqt/main.py:222
 msgid ""
 "To import into a password protected profile, please open the profile before "
 "attempting to import."
@@ -2483,11 +2497,11 @@ msgstr "読み込み専用ファイルは読み込めません。"
 msgid "Underline text (Ctrl+U)"
 msgstr "アンダーライン (Ctrl+U)"
 
-#: ../qt/aqt/main.py:623
+#: ../qt/aqt/main.py:624
 msgid "Undo"
 msgstr "元に戻す"
 
-#: ../qt/aqt/main.py:618
+#: ../qt/aqt/main.py:619
 #, python-format
 msgid "Undo %s"
 msgstr "取り消す - %s"
@@ -2521,7 +2535,7 @@ msgstr ""
 "%(b)s 個の中から %(a)s 個目をアップグレード中...\n"
 "%(c)s"
 
-#: ../qt/aqt/sync.py:177 ../qt/aqt/sync.py:182
+#: ../qt/aqt/sync.py:179 ../qt/aqt/sync.py:184
 msgid "Upload to AnkiWeb"
 msgstr "AnkiWebにアップロード"
 
@@ -2529,7 +2543,7 @@ msgstr "AnkiWebにアップロード"
 msgid "Uploading to AnkiWeb..."
 msgstr "AnkiWebにアップロード中..."
 
-#: ../qt/aqt/main.py:843
+#: ../qt/aqt/main.py:844
 msgid "Used on cards but missing from media folder:"
 msgstr "カードには使われているが、メディアフォルダーにはありません："
 
@@ -2542,7 +2556,7 @@ msgstr "ユーザー 1"
 msgid "Version %s"
 msgstr "バージョン %s"
 
-#: ../qt/aqt/main.py:394
+#: ../qt/aqt/main.py:395
 msgid "Waiting for editing to finish."
 msgstr "編集が終わるまで待っています"
 
@@ -2565,6 +2579,9 @@ msgid ""
 "guide will open in your browser while the upgrade proceeds. Please read it\n"
 "carefully, as a lot has changed since the previous Anki version."
 msgstr ""
+"アップグレードをする場合には、 commit ボタンを押して続行してください。\n"
+"アップグレード処理の間に、ブラウザーにアップグレード ガイドが表示されます。\n"
+"Anki は前のバージョンから多く変更点がありますので、注意してお読みください。"
 
 #: ../qt/aqt/upgrade.py:117
 msgid ""
@@ -2582,6 +2599,12 @@ msgid ""
 "and\n"
 "media will be synchronized along with your cards when you sync to AnkiWeb."
 msgstr ""
+"単語帳をアップグレードする際に、Anki は古い単語帳から音声データや画像データをコピーします。カスタムの DropBox フォルダーやメディア "
+"フォルダーをお使いの場合には、アップグレード処理でメディアファイルを見つけられない場合があります。後ほどアップグレードの報告が表示されます。必要なメディア"
+" ファイルがコピーされていないことに気づいた時には、アップグレード ガイドをご覧ください。詳しい手続をご紹介しています。\n"
+"<p>\n"
+"AnkiWeb ではメディア ファイルの直接同期に現在対応しています。特別な設定をしなくても、カードと一緒にメディア ファイルを AnkiWeb "
+"へ同期します。"
 
 #: ../qt/aqt/browser.py:705
 msgid "Whole Collection"
@@ -2610,7 +2633,7 @@ msgstr "最低でも一つの列は必要です。"
 msgid "Your Decks"
 msgstr "自分の単語帳"
 
-#: ../qt/aqt/sync.py:170
+#: ../qt/aqt/sync.py:172
 msgid ""
 "Your decks here and on AnkiWeb differ in such a way that they can't be "
 "merged together, so it's necessary to overwrite the decks on one side with "
@@ -2649,7 +2672,7 @@ msgstr "単語帳"
 msgid "deck life"
 msgstr "単語帳の寿命"
 
-#: ../qt/aqt/main.py:770
+#: ../qt/aqt/main.py:771
 msgid "early"
 msgstr "早い"
 
@@ -2661,7 +2684,7 @@ msgstr "時間真夜中すぎ（4 なら 04:00に）"
 msgid "lapses"
 msgstr "回"
 
-#: ../qt/aqt/main.py:768
+#: ../qt/aqt/main.py:769
 msgid "late"
 msgstr "遅刻"
 
