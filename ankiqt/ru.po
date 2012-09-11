@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: 0.9.9.8.4\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2012-09-10 09:39+0900\n"
+"POT-Creation-Date: 2012-09-11 08:39+0900\n"
 "PO-Revision-Date: 2012-09-08 16:01+0000\n"
 "Last-Translator: Ivanov Serge <isivse@gmail.com>\n"
 "Language-Team: JKL\n"
@@ -12,7 +12,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
 "n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
-"X-Launchpad-Export-Date: 2012-09-10 04:44+0000\n"
+"X-Launchpad-Export-Date: 2012-09-11 04:59+0000\n"
 "X-Generator: Launchpad (build 15924)\n"
 "Language: ru\n"
 
@@ -58,7 +58,7 @@ msgstr[1] ""
 msgid "%(a)dkB up, %(b)dkB down"
 msgstr "%(a)d КБ отправлено, %(b)d КБ принято"
 
-#: ../qt/aqt/main.py:897
+#: ../qt/aqt/deckbrowser.py:159 ../qt/aqt/main.py:897
 #, python-format
 msgid "%d card"
 msgid_plural "%d cards"
@@ -107,7 +107,7 @@ msgid_plural "%d groups"
 msgstr[0] ""
 msgstr[1] ""
 
-#: ../qt/aqt/browser.py:1192
+#: ../qt/aqt/browser.py:1192 ../qt/aqt/models.py:67
 #, python-format
 msgid "%d note"
 msgid_plural "%d notes"
@@ -128,13 +128,6 @@ msgid_plural "%d selected"
 msgstr[0] "%d выбрана"
 msgstr[1] "%d выбраны"
 msgstr[2] "%d выбрано"
-
-#: ../qt/aqt/models.py:66
-#, python-format
-msgid "%s [%d note]"
-msgid_plural "%s [%d notes]"
-msgstr[0] ""
-msgstr[1] ""
 
 #: ../qt/aqt/reviewer.py:87
 #, python-format
@@ -2228,12 +2221,10 @@ msgstr "Шаги указываются в виде чисел."
 msgid "Strip HTML when pasting text"
 msgstr "Удалять HTML-разметку при вставке текста"
 
-#: ../qt/aqt/deckbrowser.py:159
+#: ../qt/aqt/deckbrowser.py:160
 #, python-format
-msgid "Studied %d card"
-msgid_plural "Studied %d cards"
-msgstr[0] ""
-msgstr[1] ""
+msgid "Studied %(a)s in %(b)s today."
+msgstr ""
 
 #: ../qt/aqt/browser.py:709
 msgid "Studied Today"
@@ -2758,45 +2749,3 @@ msgstr "секунд"
 #: ../qt/aqt/forms/reschedule.py:79
 msgid "~"
 msgstr "~"
-
-#, python-format
-#~ msgid "%d exported."
-#~ msgstr "%d экспортирован."
-
-#, python-format
-#~ msgid "%d decks use this options group"
-#~ msgstr "эта группа настроек используется для %d колод"
-
-#, python-format
-#~ msgid "%d cards deleted."
-#~ msgstr "Удалено %d карточек."
-
-#, python-format
-#~ msgid "%d decks updated."
-#~ msgstr "Обновлено %d колод."
-
-#, python-format
-#~ msgid "Found %(a)d duplicates in %(b)d notes."
-#~ msgstr "Найдено %(a)d дубликатов в %(b)d записях."
-
-#, python-format
-#~ msgid ""
-#~ "%(cnt)d cards to delete:\n"
-#~ "\n"
-#~ "%(rep)s"
-#~ msgstr ""
-#~ "Будет удалено %(cnt)d карточек:\n"
-#~ "\n"
-#~ "%(rep)s"
-
-#, python-format
-#~ msgid " It has %d cards."
-#~ msgstr " В ней %d карточек."
-
-#, python-format
-#~ msgid "%(cards)d cards studied in %(mins)s minutes."
-#~ msgstr "Просмотрено %(cards)d карточек за %(mins)s минут."
-
-#, python-format
-#~ msgid "Studied %(a)d cards in %(b)s today."
-#~ msgstr "Сегодня просмотрено %(a)d карточек за %(b)s."

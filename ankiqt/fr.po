@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Anki 0.3\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2012-09-10 09:39+0900\n"
+"POT-Creation-Date: 2012-09-11 08:39+0900\n"
 "PO-Revision-Date: 2012-09-07 15:55+0000\n"
 "Last-Translator: Guillaume Siraux <guillaume.siraux@hotmail.com>\n"
 "Language-Team: LMS <anki_tradu@laurentsteffan.com>\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
-"X-Launchpad-Export-Date: 2012-09-10 04:43+0000\n"
+"X-Launchpad-Export-Date: 2012-09-11 04:58+0000\n"
 "X-Generator: Launchpad (build 15924)\n"
 "X-Poedit-Country: FRANCE\n"
 "X-Poedit-Language: French\n"
@@ -64,7 +64,7 @@ msgstr[1] "%(a)d sur %(b)d notes mises à jour."
 msgid "%(a)dkB up, %(b)dkB down"
 msgstr "%(a)dkB montant, %(b)dkB descendant"
 
-#: ../qt/aqt/main.py:897
+#: ../qt/aqt/deckbrowser.py:159 ../qt/aqt/main.py:897
 #, python-format
 msgid "%d card"
 msgid_plural "%d cards"
@@ -113,7 +113,7 @@ msgid_plural "%d groups"
 msgstr[0] ""
 msgstr[1] ""
 
-#: ../qt/aqt/browser.py:1192
+#: ../qt/aqt/browser.py:1192 ../qt/aqt/models.py:67
 #, python-format
 msgid "%d note"
 msgid_plural "%d notes"
@@ -133,13 +133,6 @@ msgid "%d selected"
 msgid_plural "%d selected"
 msgstr[0] "%d sélectionnées"
 msgstr[1] "%d sélectionnées"
-
-#: ../qt/aqt/models.py:66
-#, python-format
-msgid "%s [%d note]"
-msgid_plural "%s [%d notes]"
-msgstr[0] ""
-msgstr[1] ""
 
 #: ../qt/aqt/reviewer.py:87
 #, python-format
@@ -2257,12 +2250,10 @@ msgstr "Les pas doivent être des nombres."
 msgid "Strip HTML when pasting text"
 msgstr "Retirer le code HTML lors d'un copier-coller de texte"
 
-#: ../qt/aqt/deckbrowser.py:159
+#: ../qt/aqt/deckbrowser.py:160
 #, python-format
-msgid "Studied %d card"
-msgid_plural "Studied %d cards"
-msgstr[0] ""
-msgstr[1] ""
+msgid "Studied %(a)s in %(b)s today."
+msgstr ""
 
 #: ../qt/aqt/browser.py:709
 msgid "Studied Today"
@@ -2843,53 +2834,3 @@ msgstr "secondes"
 #: ../qt/aqt/forms/reschedule.py:79
 msgid "~"
 msgstr "~"
-
-#, python-format
-#~ msgid "%d exported."
-#~ msgstr "%d exporté(s)."
-
-#, python-format
-#~ msgid "%(cards)d cards studied in %(mins)s minutes."
-#~ msgstr "%(cards)d cartes étudiées en %(mins)s minutes."
-
-#, python-format
-#~ msgid "%(name)s [%(notes)d notes]"
-#~ msgstr "%(name)s [%(notes)d notes]"
-
-#, python-format
-#~ msgid "%d cards deleted."
-#~ msgstr "%d cartes supprimées."
-
-#, python-format
-#~ msgid " It has %d cards."
-#~ msgstr " Il y a %d cartes."
-
-#, python-format
-#~ msgid "%d decks updated."
-#~ msgstr "%d paquets mis à jour."
-
-#, python-format
-#~ msgid "%d decks use this options group"
-#~ msgstr "%d paquets utilise ce groupe d'options."
-
-#, python-format
-#~ msgid "%d notes"
-#~ msgstr "%d notes"
-
-#, python-format
-#~ msgid "Found %(a)d duplicates in %(b)d notes."
-#~ msgstr "%(a)d doublons trouvés dans %(b)d notes."
-
-#, python-format
-#~ msgid ""
-#~ "%(cnt)d cards to delete:\n"
-#~ "\n"
-#~ "%(rep)s"
-#~ msgstr ""
-#~ "%(cnt)d cartes à supprimer :\n"
-#~ "\n"
-#~ "%(rep)s"
-
-#, python-format
-#~ msgid "Studied %(a)d cards in %(b)s today."
-#~ msgstr "Aujourd'hui, vous avez étudié %(a)d cartes en %(b)s."
