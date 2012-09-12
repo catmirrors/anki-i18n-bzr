@@ -7,16 +7,16 @@ msgid ""
 msgstr ""
 "Project-Id-Version: anki\n"
 "Report-Msgid-Bugs-To: FULL NAME <EMAIL@ADDRESS>\n"
-"POT-Creation-Date: 2012-09-10 09:39+0900\n"
-"PO-Revision-Date: 2012-09-09 14:00+0000\n"
+"POT-Creation-Date: 2012-09-11 08:39+0900\n"
+"PO-Revision-Date: 2012-09-10 07:43+0000\n"
 "Last-Translator: Adam <adam.78@freemail.hu>\n"
 "Language-Team: Hungarian <hu@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Launchpad-Export-Date: 2012-09-10 04:43+0000\n"
-"X-Generator: Launchpad (build 15924)\n"
+"X-Launchpad-Export-Date: 2012-09-12 04:41+0000\n"
+"X-Generator: Launchpad (build 15930)\n"
 
 #: ../qt/aqt/sound.py:18
 msgid "  Stop"
@@ -39,8 +39,8 @@ msgstr " (be)"
 #, python-format
 msgid " It has %d card."
 msgid_plural " It has %d cards."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] " %d kártyát tartalmaz."
+msgstr[1] " %d kártyát tartalmaz."
 
 #: ../qt/aqt/forms/dconf.py:368 ../qt/aqt/forms/dconf.py:373
 #: ../qt/aqt/forms/dconf.py:375 ../qt/aqt/forms/dconf.py:376
@@ -60,68 +60,68 @@ msgstr[1] "%(b)d jegyzet közül %(a)d frissítve"
 msgid "%(a)dkB up, %(b)dkB down"
 msgstr "%(a)d kB feltöltve, %(b)d kB letöltve"
 
-#: ../qt/aqt/main.py:897
+#: ../qt/aqt/deckbrowser.py:159 ../qt/aqt/main.py:897
 #, python-format
 msgid "%d card"
 msgid_plural "%d cards"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d kártya"
+msgstr[1] "%d kártya"
 
 #: ../qt/aqt/main.py:906
 #, python-format
 msgid "%d card deleted."
 msgid_plural "%d cards deleted."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d kártya törölve."
+msgstr[1] "%d kártya törölve."
 
 #: ../qt/aqt/exporting.py:67
 #, python-format
 msgid "%d card exported."
 msgid_plural "%d cards exported."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d kártya exportálva."
+msgstr[1] "%d kártya exportálva."
 
 #: ../qt/aqt/reviewer.py:86
 #, python-format
 msgid "%d card studied in"
 msgid_plural "%d cards studied in"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d kártyát tanultál meg"
+msgstr[1] "%d kártyát tanultál meg"
 
 #: ../qt/aqt/deckconf.py:138
 #, python-format
 msgid "%d deck updated."
 msgid_plural "%d decks updated."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d kártyacsomag frissítve."
+msgstr[1] "%d kártyacsomag frissítve."
 
 #: ../qt/aqt/deckconf.py:96
 #, python-format
 msgid "%d deck uses this options group"
 msgid_plural "%d decks use this options group"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Ezt az opciócsoportot %d csomag használja."
+msgstr[1] "Ezt az opciócsoportot %d csomag használja."
 
 #: ../qt/aqt/browser.py:1185
 #, python-format
 msgid "%d group"
 msgid_plural "%d groups"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d csoport"
+msgstr[1] "%d csoport"
 
-#: ../qt/aqt/browser.py:1192
+#: ../qt/aqt/browser.py:1192 ../qt/aqt/models.py:67
 #, python-format
 msgid "%d note"
 msgid_plural "%d notes"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d jegyzet"
+msgstr[1] "%d jegyzet"
 
 #: ../qt/aqt/browser.py:1186
 #, python-format
 msgid "%d note."
 msgid_plural "%d notes."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d jegyzet."
+msgstr[1] "%d jegyzet."
 
 #: ../qt/aqt/browser.py:497
 #, python-format
@@ -130,19 +130,12 @@ msgid_plural "%d selected"
 msgstr[0] "%d kiválasztva"
 msgstr[1] "%d kiválasztva"
 
-#: ../qt/aqt/models.py:66
-#, python-format
-msgid "%s [%d note]"
-msgid_plural "%s [%d notes]"
-msgstr[0] ""
-msgstr[1] ""
-
 #: ../qt/aqt/reviewer.py:87
 #, python-format
 msgid "%s minute."
 msgid_plural "%s minutes."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%s perc alatt."
+msgstr[1] "%s perc alatt."
 
 #: ../qt/aqt/main.py:898
 #, python-format
@@ -1391,7 +1384,7 @@ msgstr "Űrlap"
 #: ../qt/aqt/browser.py:1187
 #, python-format
 msgid "Found %(a)s across %(b)s"
-msgstr ""
+msgstr "%(b)s közül %(a)s találat"
 
 #: ../qt/aqt/browser.py:432
 msgid "Front"
@@ -2252,12 +2245,10 @@ msgstr "A lépéseknek számoknak kell lenniük."
 msgid "Strip HTML when pasting text"
 msgstr "HTML-formázás törlése beillesztéskor"
 
-#: ../qt/aqt/deckbrowser.py:159
+#: ../qt/aqt/deckbrowser.py:160
 #, python-format
-msgid "Studied %d card"
-msgid_plural "Studied %d cards"
-msgstr[0] ""
-msgstr[1] ""
+msgid "Studied %(a)s in %(b)s today."
+msgstr ""
 
 #: ../qt/aqt/browser.py:709
 msgid "Studied Today"
@@ -2826,53 +2817,3 @@ msgstr "másodperc"
 #: ../qt/aqt/forms/reschedule.py:79
 msgid "~"
 msgstr "~"
-
-#, python-format
-#~ msgid "%d exported."
-#~ msgstr "%d exportálva."
-
-#, python-format
-#~ msgid "%(cards)d cards studied in %(mins)s minutes."
-#~ msgstr "%(cards)d kártyát tanultál meg %(mins)s perc alatt"
-
-#, python-format
-#~ msgid "%(name)s [%(notes)d notes]"
-#~ msgstr "%(name)s [%(notes)d jegyzet]"
-
-#, python-format
-#~ msgid "%d cards deleted."
-#~ msgstr "%d kártya törölve"
-
-#, python-format
-#~ msgid ""
-#~ "%(cnt)d cards to delete:\n"
-#~ "\n"
-#~ "%(rep)s"
-#~ msgstr ""
-#~ "%(cnt)d törlendő kártya:\n"
-#~ "\n"
-#~ "%(rep)s"
-
-#, python-format
-#~ msgid " It has %d cards."
-#~ msgstr " %d kártyát tartalmaz."
-
-#, python-format
-#~ msgid "%d decks updated."
-#~ msgstr "%d csomag frissítve."
-
-#, python-format
-#~ msgid "%d decks use this options group"
-#~ msgstr "Ezt a beállításcsoportot %d csomag használja."
-
-#, python-format
-#~ msgid "%d notes"
-#~ msgstr "%d jegyzet"
-
-#, python-format
-#~ msgid "Found %(a)d duplicates in %(b)d notes."
-#~ msgstr "%(b)d jegyzetben %(a)d egyezés található."
-
-#, python-format
-#~ msgid "Studied %(a)d cards in %(b)s today."
-#~ msgstr "A mai napon %(b)s alatt %(a)d kártyát tanultál meg."

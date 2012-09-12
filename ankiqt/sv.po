@@ -7,16 +7,16 @@ msgid ""
 msgstr ""
 "Project-Id-Version: anki 0.9.9.8.4\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2012-09-10 09:39+0900\n"
-"PO-Revision-Date: 2012-06-20 11:25+0000\n"
-"Last-Translator: Kalle Lindström <lindstrom.kalle@gmail.com>\n"
+"POT-Creation-Date: 2012-09-11 08:39+0900\n"
+"PO-Revision-Date: 2012-09-11 20:11+0000\n"
+"Last-Translator: Johanna Lindh <a.johanna.lindh@gmail.com>\n"
 "Language-Team: Swedish <tp-sv@listor.tp-sv.se>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Launchpad-Export-Date: 2012-09-10 04:44+0000\n"
-"X-Generator: Launchpad (build 15924)\n"
+"X-Launchpad-Export-Date: 2012-09-12 04:42+0000\n"
+"X-Generator: Launchpad (build 15930)\n"
 "X-Poedit-Country: SWEDEN\n"
 "X-Poedit-Language: Swedish\n"
 
@@ -62,7 +62,7 @@ msgstr[1] "%(a)d av %(b)d anteckningar uppdaterade"
 msgid "%(a)dkB up, %(b)dkB down"
 msgstr "%(a)dkB upp, %(b)dkB ner"
 
-#: ../qt/aqt/main.py:897
+#: ../qt/aqt/deckbrowser.py:159 ../qt/aqt/main.py:897
 #, python-format
 msgid "%d card"
 msgid_plural "%d cards"
@@ -87,8 +87,8 @@ msgstr[1] ""
 #, python-format
 msgid "%d card studied in"
 msgid_plural "%d cards studied in"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d kort pluggat under"
+msgstr[1] "%d kort pluggade under"
 
 #: ../qt/aqt/deckconf.py:138
 #, python-format
@@ -111,7 +111,7 @@ msgid_plural "%d groups"
 msgstr[0] ""
 msgstr[1] ""
 
-#: ../qt/aqt/browser.py:1192
+#: ../qt/aqt/browser.py:1192 ../qt/aqt/models.py:67
 #, python-format
 msgid "%d note"
 msgid_plural "%d notes"
@@ -131,13 +131,6 @@ msgid "%d selected"
 msgid_plural "%d selected"
 msgstr[0] "%d vald"
 msgstr[1] "%d valda"
-
-#: ../qt/aqt/models.py:66
-#, python-format
-msgid "%s [%d note]"
-msgid_plural "%s [%d notes]"
-msgstr[0] ""
-msgstr[1] ""
 
 #: ../qt/aqt/reviewer.py:87
 #, python-format
@@ -261,7 +254,7 @@ msgstr "&Oanvända media..."
 
 #: ../qt/aqt/browser.py:264
 msgid "(filtered)"
-msgstr ""
+msgstr "(filtrerad)"
 
 #: ../qt/aqt/browser.py:222
 msgid "(learning)"
@@ -464,7 +457,7 @@ msgstr "Lade till"
 
 #: ../qt/aqt/browser.py:708
 msgid "Added Today"
-msgstr ""
+msgstr "Tillagt idag"
 
 #: ../qt/aqt/reviewer.py:597
 msgid "Again"
@@ -472,7 +465,7 @@ msgstr "Igen"
 
 #: ../qt/aqt/browser.py:710
 msgid "Again Today"
-msgstr ""
+msgstr "Igen idag"
 
 #: ../qt/aqt/exporting.py:28
 msgid "All Decks"
@@ -670,7 +663,7 @@ msgstr "Bläddraralternativ"
 
 #: ../qt/aqt/dyndeckconf.py:21
 msgid "Build"
-msgstr "Bygge"
+msgstr "Bygg"
 
 #: ../qt/aqt/browser.py:1474
 msgid "Bulk Add Tags (Ctrl+Shift+T)"
@@ -1324,12 +1317,12 @@ msgstr ""
 
 #: ../qt/aqt/browser.py:823
 msgid "Filtered"
-msgstr ""
+msgstr "Filtrerad"
 
 #: ../qt/aqt/main.py:708 ../qt/aqt/main.py:710
 #, python-format
 msgid "Filtered Deck %d"
-msgstr ""
+msgstr "Filtrerad kortlek %d"
 
 #: ../qt/aqt/forms/browser.py:284
 msgid "Find &Duplicates..."
@@ -1596,7 +1589,7 @@ msgstr ""
 
 #: ../qt/aqt/forms/dyndconf.py:94
 msgid "Limit to"
-msgstr ""
+msgstr "Begränsa till"
 
 #: ../qt/aqt/utils.py:17
 msgid "Loading..."
@@ -1927,7 +1920,7 @@ msgstr "Inställningar"
 
 #: ../qt/aqt/forms/dyndconf.py:97
 msgid "Preset"
-msgstr ""
+msgstr "Förinställning"
 
 #: ../qt/aqt/progress.py:91
 msgid "Processing..."
@@ -2219,16 +2212,14 @@ msgstr "Steg måste vara siffror"
 msgid "Strip HTML when pasting text"
 msgstr "Ta bort HTML vid inklistring av text"
 
-#: ../qt/aqt/deckbrowser.py:159
+#: ../qt/aqt/deckbrowser.py:160
 #, python-format
-msgid "Studied %d card"
-msgid_plural "Studied %d cards"
-msgstr[0] ""
-msgstr[1] ""
+msgid "Studied %(a)s in %(b)s today."
+msgstr "Pluggat %(a)s under %(b)s idag."
 
 #: ../qt/aqt/browser.py:709
 msgid "Studied Today"
-msgstr ""
+msgstr "Pluggat idag"
 
 #: ../qt/aqt/studydeck.py:46
 msgid "Study"
@@ -2627,7 +2618,7 @@ msgid ""
 "guide will open in your browser while the upgrade proceeds. Please read it\n"
 "carefully, as a lot has changed since the previous Anki version."
 msgstr ""
-"När du är redo att uppgradera, klicka på knappen Utför för att fortsätta. "
+"När du är redo att uppgradera, klicka på knappen Commit för att fortsätta. "
 "Uppgraderingsguiden\n"
 "kommer öppnas i din webbläsare medan uppgraderingen pågår. Läs den noggrant "
 "då mycket\n"
@@ -2649,11 +2640,11 @@ msgid ""
 "and\n"
 "media will be synchronized along with your cards when you sync to AnkiWeb."
 msgstr ""
-"När dina kortlekar är uppgradera kommer Anki försöka kopiera eventuella ljud "
-"och bilder från de gamla lekarna. Om du använder en egen DropBox-mapp eller "
-"annan egen mapp kommer kanske inte uppgraderingsprocessen hitta dina media. "
-"Senare kommer en rapport från uppgraderingen visas. Om du märker att media "
-"som borde kopierats inte kopierades, läs uppgradersguiden för vidare "
+"När dina kortlekar är uppgraderade kommer Anki försöka kopiera eventuella "
+"ljud och bilder från de gamla lekarna. Om du använder en egen DropBox-mapp "
+"eller annan egen mapp kommer kanske inte uppgraderingsprocessen hitta dina "
+"media. Senare kommer en rapport från uppgraderingen visas. Om du märker att "
+"media som borde kopierats inte kopierades, läs uppgradersguiden för vidare "
 "instruktioner.\n"
 "<p>\n"
 "AnkiWeb stödjer nu  direkt mediasynkning. Inga speciella inställningar krävs "
@@ -2711,7 +2702,7 @@ msgstr "säkerhetskopior"
 
 #: ../qt/aqt/forms/dyndconf.py:96
 msgid "cards selected by"
-msgstr ""
+msgstr "och använd urval"
 
 #: ../qt/aqt/forms/stats.py:79
 msgid "collection"
@@ -2767,45 +2758,3 @@ msgstr "sekunder"
 #: ../qt/aqt/forms/reschedule.py:79
 msgid "~"
 msgstr "~"
-
-#, python-format
-#~ msgid "%d exported."
-#~ msgstr "%d exporterades."
-
-#, python-format
-#~ msgid "%(cards)d cards studied in %(mins)s minutes."
-#~ msgstr "%(cards)d kort studerade på %(mins)s minuter."
-
-#, python-format
-#~ msgid "%(name)s [%(notes)d notes]"
-#~ msgstr "%(name)s [%(notes)d anteckningar]"
-
-#, python-format
-#~ msgid "%d decks use this options group"
-#~ msgstr "%d kortlekar använder denna alternativgrupp"
-
-#, python-format
-#~ msgid "%d decks updated."
-#~ msgstr "%d kortlekar uppdaterade."
-
-#, python-format
-#~ msgid "%d cards deleted."
-#~ msgstr "%d kort borttagna."
-
-#, python-format
-#~ msgid ""
-#~ "%(cnt)d cards to delete:\n"
-#~ "\n"
-#~ "%(rep)s"
-#~ msgstr ""
-#~ "%(cnt)d kort att ta bort:\n"
-#~ "\n"
-#~ "%(rep)s"
-
-#, python-format
-#~ msgid " It has %d cards."
-#~ msgstr " Den har %d kort."
-
-#, python-format
-#~ msgid "%d notes"
-#~ msgstr "%d anteckningar"
