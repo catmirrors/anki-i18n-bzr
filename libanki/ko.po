@@ -7,15 +7,15 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2012-09-13 08:07+0900\n"
-"PO-Revision-Date: 2012-09-10 14:17+0000\n"
+"POT-Creation-Date: 2012-09-15 09:47+0900\n"
+"PO-Revision-Date: 2012-09-15 16:12+0000\n"
 "Last-Translator: jnnk <Unknown>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Launchpad-Export-Date: 2012-09-14 04:41+0000\n"
+"X-Launchpad-Export-Date: 2012-09-16 04:43+0000\n"
 "X-Generator: Launchpad (build 15944)\n"
 
 #: ../lib/anki/stats.py:553 ../lib/anki/stats.py:560
@@ -32,7 +32,7 @@ msgstr "%(a)d %(b)s/일"
 msgid "%(tot)s %(unit)s"
 msgstr "%(tot)s %(unit)s"
 
-#: ../lib/anki/importing/anki2.py:258
+#: ../lib/anki/importing/anki2.py:263
 #: ../lib/anki/importing/supermemo_xml.py:218
 #, python-format
 msgid "%d card imported."
@@ -43,10 +43,15 @@ msgstr[0] "%d카드를 가져왔습니다."
 #, python-format
 msgid "%d card/minute"
 msgid_plural "%d cards/minute"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d카드/분"
 
-#: ../lib/anki/importing/noteimp.py:155
+#: ../lib/anki/importing/anki2.py:106
+#, python-format
+msgid "%d note"
+msgid_plural "%d notes"
+msgstr[0] "%d노트"
+
+#: ../lib/anki/importing/noteimp.py:154
 #, python-format
 msgid "%d note added"
 msgid_plural "%d notes added"
@@ -58,7 +63,7 @@ msgid "%d note imported."
 msgid_plural "%d notes imported."
 msgstr[0] "%d노트를 가져왔습니다."
 
-#: ../lib/anki/importing/noteimp.py:156
+#: ../lib/anki/importing/noteimp.py:155
 #, python-format
 msgid "%d note updated"
 msgid_plural "%d notes updated"
@@ -225,6 +230,11 @@ msgstr "카드의 <i>만만함</i>은 \"알맞음\" 답 버튼에 지정된 다�
 #: ../lib/anki/stats.py:25
 msgid "Added"
 msgstr "등록"
+
+#: ../lib/anki/importing/anki2.py:105
+#, python-format
+msgid "Already in collection: %s."
+msgstr "모음집에 이미 있습니다: %s."
 
 #: ../lib/anki/importing/__init__.py:16
 msgid "Anki 1.2 Deck (*.anki)"
@@ -483,7 +493,7 @@ msgstr "최근 복습"
 
 #: ../lib/anki/consts.py:84
 msgid "Latest added first"
-msgstr ""
+msgstr "나중에 추가한 것부터"
 
 #: ../lib/anki/stats.py:226 ../lib/anki/stats.py:240
 msgid "Learn"

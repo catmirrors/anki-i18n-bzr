@@ -7,16 +7,16 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Anki 0.9.7.7\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2012-09-13 08:07+0900\n"
-"PO-Revision-Date: 2012-06-25 01:25+0000\n"
-"Last-Translator: Savio <saviocruz@gmail.com>\n"
+"POT-Creation-Date: 2012-09-15 09:47+0900\n"
+"PO-Revision-Date: 2012-09-17 19:02+0000\n"
+"Last-Translator: Adriano Steffler <Unknown>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
-"X-Launchpad-Export-Date: 2012-09-14 04:41+0000\n"
-"X-Generator: Launchpad (build 15944)\n"
+"X-Launchpad-Export-Date: 2012-09-18 04:55+0000\n"
+"X-Generator: Launchpad (build 15966)\n"
 "X-Poedit-Country: BRAZIL\n"
 "X-Poedit-Language: Portugues\n"
 
@@ -34,48 +34,55 @@ msgstr "%(a)d %(b)s/dia"
 msgid "%(tot)s %(unit)s"
 msgstr "%(tot)s %(unit)s"
 
-#: ../lib/anki/importing/anki2.py:258
+#: ../lib/anki/importing/anki2.py:263
 #: ../lib/anki/importing/supermemo_xml.py:218
 #, python-format
 msgid "%d card imported."
 msgid_plural "%d cards imported."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d cartão importado."
+msgstr[1] "%d cartões importados."
 
 #: ../lib/anki/stats.py:291
 #, python-format
 msgid "%d card/minute"
 msgid_plural "%d cards/minute"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d cartão por minuto"
+msgstr[1] "%d cartões por minuto"
 
-#: ../lib/anki/importing/noteimp.py:155
+#: ../lib/anki/importing/anki2.py:106
+#, python-format
+msgid "%d note"
+msgid_plural "%d notes"
+msgstr[0] "%d nota"
+msgstr[1] "%d notas"
+
+#: ../lib/anki/importing/noteimp.py:154
 #, python-format
 msgid "%d note added"
 msgid_plural "%d notes added"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d nota adicionada"
+msgstr[1] "%d notas adicionadas"
 
 #: ../lib/anki/importing/mnemo.py:87
 #, python-format
 msgid "%d note imported."
 msgid_plural "%d notes imported."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d nota importada."
+msgstr[1] "%d notas importadas."
 
-#: ../lib/anki/importing/noteimp.py:156
+#: ../lib/anki/importing/noteimp.py:155
 #, python-format
 msgid "%d note updated"
 msgid_plural "%d notes updated"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d nota atualizada"
+msgstr[1] "%d notas atualizadas"
 
 #: ../lib/anki/stats.py:172
 #, python-format
 msgid "%d review"
 msgid_plural "%d reviews"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d revisão"
+msgstr[1] "%d revisões"
 
 #: ../lib/anki/models.py:202
 #, python-format
@@ -246,6 +253,11 @@ msgstr ""
 msgid "Added"
 msgstr "Adicionado"
 
+#: ../lib/anki/importing/anki2.py:105
+#, python-format
+msgid "Already in collection: %s."
+msgstr "Já está na coleção: %s."
+
 #: ../lib/anki/importing/__init__.py:16
 msgid "Anki 1.2 Deck (*.anki)"
 msgstr "Deque Anki 1.2 (*.anki)"
@@ -390,15 +402,15 @@ msgstr "Intervalos entre as revisões."
 #, python-format
 msgid "Deleted %d note with missing note type."
 msgid_plural "Deleted %d notes with missing note type."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Foi excluída %d nota com tipo de nota faltando."
+msgstr[1] "Foram excluídas %d notas com tipo de nota faltando."
 
 #: ../lib/anki/collection.py:645
 #, python-format
 msgid "Deleted %d note with no cards."
 msgid_plural "Deleted %d notes with no cards."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Foi excluída %d nota sem cartões."
+msgstr[1] "Foram excluídas %d notas sem cartões."
 
 #: ../lib/anki/stats.py:43
 msgid "Due"
@@ -509,7 +521,7 @@ msgstr "Revisão mais recente"
 
 #: ../lib/anki/consts.py:84
 msgid "Latest added first"
-msgstr ""
+msgstr "Adicionados por último por primeiro"
 
 #: ../lib/anki/stats.py:226 ../lib/anki/stats.py:240
 msgid "Learn"
