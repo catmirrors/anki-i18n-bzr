@@ -7,16 +7,16 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ankiqt_pl_PL\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2012-10-02 19:21+0900\n"
-"PO-Revision-Date: 2012-10-01 15:11+0000\n"
-"Last-Translator: Matee <Unknown>\n"
+"POT-Creation-Date: 2012-10-06 11:15+0900\n"
+"PO-Revision-Date: 2012-10-06 17:18+0000\n"
+"Last-Translator: Piotr Kubowicz <derbeth@interia.pl>\n"
 "Language-Team: polski <pl@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=n==1 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 "
 "|| n%100>=20) ? 1 : 2;\n"
-"X-Launchpad-Export-Date: 2012-10-03 05:18+0000\n"
+"X-Launchpad-Export-Date: 2012-10-07 04:41+0000\n"
 "X-Generator: Launchpad (build 16061)\n"
 
 #: ../qt/aqt/sound.py:18
@@ -46,8 +46,9 @@ msgstr ""
 #, python-format
 msgid " It has %d card."
 msgid_plural " It has %d cards."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] " Ma %d kartę."
+msgstr[1] " Ma %d karty."
+msgstr[2] " Ma %d kart."
 
 #: ../qt/aqt/forms/dconf.py:368 ../qt/aqt/forms/dconf.py:373
 #: ../qt/aqt/forms/dconf.py:375 ../qt/aqt/forms/dconf.py:376
@@ -80,15 +81,17 @@ msgstr[2] "%d karty"
 #, python-format
 msgid "%d card deleted."
 msgid_plural "%d cards deleted."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "usunięto %d kartę."
+msgstr[1] "usunięto %d karty."
+msgstr[2] "usunięto %d kart."
 
 #: ../qt/aqt/exporting.py:66
 #, python-format
 msgid "%d card exported."
 msgid_plural "%d cards exported."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "wyeksportowano %d kartę."
+msgstr[1] "wyeksportowano %d karty."
+msgstr[2] "wyeksportowano %d kart."
 
 #: ../qt/aqt/reviewer.py:85
 #, python-format
@@ -101,8 +104,9 @@ msgstr[1] ""
 #, python-format
 msgid "%d deck updated."
 msgid_plural "%d decks updated."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "zaktualizowano %d kartę."
+msgstr[1] "zaktualizowano %d karty."
+msgstr[2] "zaktualizowano %d kart."
 
 #: ../qt/aqt/deckconf.py:95
 #, python-format
@@ -115,22 +119,25 @@ msgstr[1] ""
 #, python-format
 msgid "%d group"
 msgid_plural "%d groups"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d grupa"
+msgstr[1] "%d grupy"
+msgstr[2] "%d grup"
 
 #: ../qt/aqt/browser.py:1192 ../qt/aqt/models.py:66
 #, python-format
 msgid "%d note"
 msgid_plural "%d notes"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d notatka"
+msgstr[1] "%d notatki"
+msgstr[2] "%d notatek"
 
 #: ../qt/aqt/browser.py:1186
 #, python-format
 msgid "%d note."
 msgid_plural "%d notes."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d notatka."
+msgstr[1] "%d notatki."
+msgstr[2] "%d notatek."
 
 #: ../qt/aqt/browser.py:496
 #, python-format
@@ -144,8 +151,9 @@ msgstr[2] "%d wybranych"
 #, python-format
 msgid "%s minute."
 msgid_plural "%s minutes."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%s minuta."
+msgstr[1] "%s minuty."
+msgstr[2] "%s minut."
 
 #: ../qt/aqt/main.py:903
 #, python-format
@@ -385,7 +393,7 @@ msgstr ""
 "Aktualnie wyłączona; kliknij przycisk synchronizacji w oknie głównym, aby ją "
 "włączyć."
 
-#: ../qt/aqt/sync.py:138
+#: ../qt/aqt/sync.py:141
 #, python-format
 msgid ""
 "<h1>Account Required</h1>\n"
@@ -582,7 +590,7 @@ msgid "AnkiWeb ID or password was incorrect; please try again."
 msgstr ""
 "Identyfikator AnkiWeb ID lub hasło jest niepoprawne; spróbuj ponownie."
 
-#: ../qt/aqt/sync.py:149
+#: ../qt/aqt/sync.py:152
 msgid "AnkiWeb ID:"
 msgstr "Identyfikator AnkiWeb ID:"
 
@@ -598,6 +606,14 @@ msgstr ""
 msgid "AnkiWeb is too busy at the moment. Please try again in a few minutes."
 msgstr ""
 "AnkiWeb jest zbyt zajęty w tym momencie. Spróbuj ponownie za kilka minut."
+
+#: ../qt/aqt/sync.py:134
+msgid ""
+"Antivirus or firewall software is preventing Anki from connecting to the "
+"internet."
+msgstr ""
+"Program antywirusowy lub zapora sieciowa uniemożliwia Anki połączenie z "
+"Internetem."
 
 #: ../qt/aqt/browser.py:1422
 msgid ""
@@ -722,7 +738,7 @@ msgstr ""
 "dwukropek itp. Jeśli Anki nieprawidłowo wykrywa taki znak, możesz\n"
 "wpisać go tutaj. Użyj \\t jako oznaczenie tabulacji."
 
-#: ../qt/aqt/importing.py:330 ../qt/aqt/importing.py:336 ../qt/aqt/sync.py:183
+#: ../qt/aqt/importing.py:330 ../qt/aqt/importing.py:336 ../qt/aqt/sync.py:186
 msgid "Cancel"
 msgstr "Anuluj"
 
@@ -1147,7 +1163,7 @@ msgstr "Odrzuć pole"
 msgid "Download failed: %s"
 msgstr "Nieudane pobieranie: %s"
 
-#: ../qt/aqt/sync.py:182 ../qt/aqt/sync.py:188
+#: ../qt/aqt/sync.py:185 ../qt/aqt/sync.py:191
 msgid "Download from AnkiWeb"
 msgstr "Pobierz z AnkiWeb"
 
@@ -1617,11 +1633,11 @@ msgstr "Pijawka"
 
 #: ../qt/aqt/forms/dconf.py:386
 msgid "Leech action"
-msgstr ""
+msgstr "Działanie dla pijawek"
 
 #: ../qt/aqt/forms/dconf.py:384
 msgid "Leech threshold"
-msgstr ""
+msgstr "Próg pijawek"
 
 #: ../qt/aqt/forms/dyndconf.py:94
 msgid "Limit to"
@@ -1876,7 +1892,7 @@ msgstr "Kolejność"
 msgid "Order: %s"
 msgstr "Kolejność: %s"
 
-#: ../qt/aqt/sync.py:153 ../qt/aqt/forms/profiles.py:78
+#: ../qt/aqt/sync.py:156 ../qt/aqt/forms/profiles.py:78
 msgid "Password:"
 msgstr "Hasło:"
 
@@ -1950,7 +1966,7 @@ msgstr "Należy wybrać co najmniej jeden element."
 msgid "Please upgrade to the latest version of Anki."
 msgstr "Proszę zaktualizować Anki do najnowszej wersji."
 
-#: ../qt/aqt/main.py:1061
+#: ../qt/aqt/main.py:1063
 msgid "Please use File>Import to import this file."
 msgstr ""
 
@@ -2262,7 +2278,7 @@ msgstr "Usuń HTML przy wklejaniu tekstu"
 #: ../qt/aqt/deckbrowser.py:159
 #, python-format
 msgid "Studied %(a)s in %(b)s today."
-msgstr ""
+msgstr "Przejrzano dziś %(a)s w %(b)s."
 
 #: ../qt/aqt/browser.py:708
 msgid "Studied Today"
@@ -2346,7 +2362,7 @@ msgstr ""
 msgid "Syncing failed; internet offline."
 msgstr "Synchronizacja nie powiodła się; brak połączenia z internetem."
 
-#: ../qt/aqt/sync.py:194
+#: ../qt/aqt/sync.py:197
 msgid ""
 "Syncing requires the clock on your computer to be set correctly. Please fix "
 "the clock and try again."
@@ -2412,7 +2428,7 @@ msgstr "Domyślna talia nie może zostać usunięta."
 
 #: ../qt/aqt/addcards.py:135
 msgid "The first field is empty."
-msgstr ""
+msgstr "Pierwsze pole jest puste."
 
 #: ../qt/aqt/importing.py:138
 msgid "The first field of the note type must be mapped."
@@ -2657,7 +2673,7 @@ msgstr ""
 "Aktualizacja talii %(a)s z %(b)s...\n"
 "%(c)s"
 
-#: ../qt/aqt/sync.py:181 ../qt/aqt/sync.py:186
+#: ../qt/aqt/sync.py:184 ../qt/aqt/sync.py:189
 msgid "Upload to AnkiWeb"
 msgstr "Wyślij do AnkiWeb"
 
@@ -2771,7 +2787,7 @@ msgstr "Musi istnieć przynajmniej jedna kolumna."
 msgid "Your Decks"
 msgstr "Twoje talie"
 
-#: ../qt/aqt/sync.py:174
+#: ../qt/aqt/sync.py:177
 msgid ""
 "Your decks here and on AnkiWeb differ in such a way that they can't be "
 "merged together, so it's necessary to overwrite the decks on one side with "
