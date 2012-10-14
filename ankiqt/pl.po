@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ankiqt_pl_PL\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2012-10-06 11:15+0900\n"
-"PO-Revision-Date: 2012-10-06 17:18+0000\n"
+"POT-Creation-Date: 2012-10-09 19:35+0900\n"
+"PO-Revision-Date: 2012-10-11 09:56+0000\n"
 "Last-Translator: Piotr Kubowicz <derbeth@interia.pl>\n"
 "Language-Team: polski <pl@li.org>\n"
 "MIME-Version: 1.0\n"
@@ -16,8 +16,8 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=n==1 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 "
 "|| n%100>=20) ? 1 : 2;\n"
-"X-Launchpad-Export-Date: 2012-10-07 04:41+0000\n"
-"X-Generator: Launchpad (build 16061)\n"
+"X-Launchpad-Export-Date: 2012-10-12 05:16+0000\n"
+"X-Generator: Launchpad (build 16130)\n"
 
 #: ../qt/aqt/sound.py:18
 msgid "  Stop"
@@ -30,13 +30,13 @@ msgstr " (1 z %d)"
 
 #: ../qt/aqt/clayout.py:315
 msgid " (off)"
-msgstr " (off)"
+msgstr " (wył)"
 
 #: ../qt/aqt/clayout.py:313
 msgid " (on)"
-msgstr " (on)"
+msgstr " (wł)"
 
-#: ../qt/aqt/importing.py:309
+#: ../qt/aqt/importing.py:301
 msgid ""
 " Even if the DB check reports 'no problems found', a subsequent import "
 "should work."
@@ -60,60 +60,62 @@ msgstr "%"
 #, python-format
 msgid "%(a)d of %(b)d note updated"
 msgid_plural "%(a)d of %(b)d notes updated"
-msgstr[0] "%(a)d z %(b)d notatki zaktualizowano"
-msgstr[1] "%(a)d z %(b)d notatek zaktualizowano"
-msgstr[2] "%(a)d z %(b)d notatek zaktualizowano"
+msgstr[0] "Zaktualizowano %(a)d z %(b)d notatek"
+msgstr[1] "Zaktualizowano %(a)d z %(b)d notatek"
+msgstr[2] "Zaktualizowano %(a)d z %(b)d notatek"
 
 #: ../qt/aqt/sync.py:54
 #, python-format
 msgid "%(a)dkB up, %(b)dkB down"
-msgstr "%(a)dkB w górę, %(b)dkB w dół"
+msgstr "wysłano %(a)dkB, ściągnięto %(b)dkB"
 
 #: ../qt/aqt/deckbrowser.py:158 ../qt/aqt/main.py:902
 #, python-format
 msgid "%d card"
 msgid_plural "%d cards"
-msgstr[0] "%d kart"
-msgstr[1] "%d karta"
-msgstr[2] "%d karty"
+msgstr[0] "%d karta"
+msgstr[1] "%d karty"
+msgstr[2] "%d kart"
 
 #: ../qt/aqt/main.py:911
 #, python-format
 msgid "%d card deleted."
 msgid_plural "%d cards deleted."
-msgstr[0] "usunięto %d kartę."
-msgstr[1] "usunięto %d karty."
-msgstr[2] "usunięto %d kart."
+msgstr[0] "Usunięto %d kartę."
+msgstr[1] "Usunięto %d karty."
+msgstr[2] "Usunięto %d kart."
 
 #: ../qt/aqt/exporting.py:66
 #, python-format
 msgid "%d card exported."
 msgid_plural "%d cards exported."
-msgstr[0] "wyeksportowano %d kartę."
-msgstr[1] "wyeksportowano %d karty."
-msgstr[2] "wyeksportowano %d kart."
+msgstr[0] "Wyeksportowano %d kartę."
+msgstr[1] "Wyeksportowano %d karty."
+msgstr[2] "Wyeksportowano %d kart."
 
 #: ../qt/aqt/reviewer.py:85
 #, python-format
 msgid "%d card studied in"
 msgid_plural "%d cards studied in"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Przeglądnięto %d kartę w"
+msgstr[1] "Przeglądnięto %d karty w"
+msgstr[2] "Przeglądnięto %d kart w"
 
 #: ../qt/aqt/deckconf.py:136
 #, python-format
 msgid "%d deck updated."
 msgid_plural "%d decks updated."
-msgstr[0] "zaktualizowano %d kartę."
-msgstr[1] "zaktualizowano %d karty."
-msgstr[2] "zaktualizowano %d kart."
+msgstr[0] "Zaktualizowano %d kartę."
+msgstr[1] "Zaktualizowano %d karty."
+msgstr[2] "Zaktualizowano %d kart."
 
 #: ../qt/aqt/deckconf.py:95
 #, python-format
 msgid "%d deck uses this options group"
 msgid_plural "%d decks use this options group"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d talia używa tej grupy opcji"
+msgstr[1] "%d talie używają tej grupy opcji"
+msgstr[2] "%d talii używa tej grupy opcji"
 
 #: ../qt/aqt/browser.py:1185
 #, python-format
@@ -123,7 +125,7 @@ msgstr[0] "%d grupa"
 msgstr[1] "%d grupy"
 msgstr[2] "%d grup"
 
-#: ../qt/aqt/browser.py:1192 ../qt/aqt/models.py:66
+#: ../qt/aqt/browser.py:1186 ../qt/aqt/browser.py:1192 ../qt/aqt/models.py:66
 #, python-format
 msgid "%d note"
 msgid_plural "%d notes"
@@ -131,19 +133,11 @@ msgstr[0] "%d notatka"
 msgstr[1] "%d notatki"
 msgstr[2] "%d notatek"
 
-#: ../qt/aqt/browser.py:1186
-#, python-format
-msgid "%d note."
-msgid_plural "%d notes."
-msgstr[0] "%d notatka."
-msgstr[1] "%d notatki."
-msgstr[2] "%d notatek."
-
 #: ../qt/aqt/browser.py:496
 #, python-format
 msgid "%d selected"
 msgid_plural "%d selected"
-msgstr[0] "%d wybrano"
+msgstr[0] "%d wybrana"
 msgstr[1] "%d wybrane"
 msgstr[2] "%d wybranych"
 
@@ -158,7 +152,7 @@ msgstr[2] "%s minut."
 #: ../qt/aqt/main.py:903
 #, python-format
 msgid "%s to delete:"
-msgstr ""
+msgstr "%s do usunięcia:"
 
 #: ../qt/aqt/forms/main.py:147
 msgid "&About..."
@@ -274,11 +268,11 @@ msgstr "(przefiltrowane)"
 
 #: ../qt/aqt/browser.py:221
 msgid "(learning)"
-msgstr "(nauka)"
+msgstr "(nienauczona)"
 
 #: ../qt/aqt/browser.py:219 ../qt/aqt/browser.py:225
 msgid "(new)"
-msgstr "(nowy)"
+msgstr "(nowa)"
 
 #: ../qt/aqt/deckconf.py:157
 #, python-format
@@ -297,7 +291,7 @@ msgstr "(tu pojawia się porównanie wpisania)"
 msgid "+"
 msgstr "+"
 
-#: ../qt/aqt/importing.py:284
+#: ../qt/aqt/importing.py:276
 msgid ""
 ".anki2 files are not designed for importing. If you're trying to restore "
 "from a backup, please see the 'Backups' section of the user manual."
@@ -411,7 +405,7 @@ msgid "<h1>Anki Updated</h1>Anki %s has been released.<br><br>"
 msgstr ""
 "<h1>Aktualizacja Anki</h1>Została wydana nowa wersja: Anki %s.<br><br>"
 
-#: ../qt/aqt/importing.py:214
+#: ../qt/aqt/importing.py:206
 msgid "<ignored>"
 msgstr "<zignorowane>"
 
@@ -441,8 +435,8 @@ msgid "About Anki"
 msgstr "O Anki"
 
 #: ../qt/aqt/addcards.py:25 ../qt/aqt/addcards.py:57 ../qt/aqt/browser.py:1465
-#: ../qt/aqt/deckconf.py:69 ../qt/aqt/importing.py:328
-#: ../qt/aqt/importing.py:334 ../qt/aqt/models.py:35 ../qt/aqt/studydeck.py:30
+#: ../qt/aqt/deckconf.py:69 ../qt/aqt/importing.py:320
+#: ../qt/aqt/importing.py:326 ../qt/aqt/models.py:35 ../qt/aqt/studydeck.py:30
 #: ../qt/aqt/toolbar.py:39 ../qt/aqt/forms/addcards.py:65
 #: ../qt/aqt/forms/fields.py:103 ../qt/aqt/forms/profiles.py:80
 msgid "Add"
@@ -491,7 +485,7 @@ msgstr "Ponownie"
 
 #: ../qt/aqt/browser.py:709
 msgid "Again Today"
-msgstr "Ponów dzisiaj"
+msgstr "Znowu przejrzane dziś"
 
 #: ../qt/aqt/exporting.py:27
 msgid "All Decks"
@@ -690,7 +684,7 @@ msgstr "Przeglądaj"
 
 #: ../qt/aqt/forms/main.py:156
 msgid "Browse && Install..."
-msgstr "Przeglądaj && Zainstaluj..."
+msgstr "Przeglądaj i zainstaluj..."
 
 #: ../qt/aqt/forms/browser.py:252
 msgid "Browser"
@@ -700,9 +694,9 @@ msgstr "Przeglądarka"
 #, python-format
 msgid "Browser (%(cur)d card shown; %(sel)s)"
 msgid_plural "Browser (%(cur)d cards shown; %(sel)s)"
-msgstr[0] "Browser (%(cur)d card shown; %(sel)s)"
-msgstr[1] "Browser (%(cur)d cards shown; %(sel)s)"
-msgstr[2] "Browser (%(cur)d cards shown; %(sel)s)"
+msgstr[0] "Przeglądarka (%(cur)d karta; %(sel)s)"
+msgstr[1] "Przeglądarka (%(cur)d karty; %(sel)s)"
+msgstr[2] "Przeglądarka (%(cur)d kart; %(sel)s)"
 
 #: ../qt/aqt/forms/browseropts.py:71
 msgid "Browser Options"
@@ -714,11 +708,11 @@ msgstr "Buduj"
 
 #: ../qt/aqt/browser.py:1474
 msgid "Bulk Add Tags (Ctrl+Shift+T)"
-msgstr "Zbiorcze dodawanie tagów (Ctrl+Shift+T)"
+msgstr "Zbiorcze dodawanie etykiet (Ctrl+Shift+T)"
 
 #: ../qt/aqt/browser.py:1477
 msgid "Bulk Remove Tags (Ctrl+Alt+T)"
-msgstr "Zbiorcze usuwanie tagów (Ctrl+Alt+T)"
+msgstr "Zbiorcze usuwanie etykiet (Ctrl+Alt+T)"
 
 #: ../qt/aqt/reviewer.py:703
 msgid "Bury"
@@ -738,7 +732,7 @@ msgstr ""
 "dwukropek itp. Jeśli Anki nieprawidłowo wykrywa taki znak, możesz\n"
 "wpisać go tutaj. Użyj \\t jako oznaczenie tabulacji."
 
-#: ../qt/aqt/importing.py:330 ../qt/aqt/importing.py:336 ../qt/aqt/sync.py:186
+#: ../qt/aqt/importing.py:322 ../qt/aqt/importing.py:328 ../qt/aqt/sync.py:186
 msgid "Cancel"
 msgstr "Anuluj"
 
@@ -788,7 +782,7 @@ msgstr "Karty nie mogą być ręcznie przeniesione do talii z filtrem."
 msgid "Cards..."
 msgstr "Karty..."
 
-#: ../qt/aqt/importing.py:216
+#: ../qt/aqt/importing.py:208
 msgid "Change"
 msgstr "Zmień"
 
@@ -860,13 +854,13 @@ msgstr "Zamknąć i porzucić aktualne dane?"
 
 #: ../qt/aqt/editor.py:423
 msgid "Cloze deletion (Ctrl+Shift+C)"
-msgstr "Usuń rubryki (Ctrl+Shift+C)"
+msgstr "Luki (Ctrl+Shift+C)"
 
 #: ../qt/aqt/forms/getaddons.py:52
 msgid "Code:"
 msgstr "Kod:"
 
-#: ../qt/aqt/importing.py:128
+#: ../qt/aqt/importing.py:129
 msgid "Colon"
 msgstr "Dwukropek"
 
@@ -874,7 +868,7 @@ msgstr "Dwukropek"
 msgid "Column Templates"
 msgstr "Szablony kolumn"
 
-#: ../qt/aqt/importing.py:122
+#: ../qt/aqt/importing.py:123
 msgid "Comma"
 msgstr "Przecinek"
 
@@ -1058,7 +1052,7 @@ msgstr "Talia"
 
 #: ../qt/aqt/clayout.py:316
 msgid "Deck Override"
-msgstr "Zastąp talię"
+msgstr "Wymuś talię"
 
 #: ../qt/aqt/main.py:1039
 msgid "Deck will be imported when a profile is opened."
@@ -1178,7 +1172,7 @@ msgstr "Pobieranie z AnkiWeb..."
 #: ../qt/aqt/browser.py:439 ../qt/aqt/browser.py:713
 #: ../qt/aqt/deckbrowser.py:170
 msgid "Due"
-msgstr "Do przejrzenia"
+msgstr "Oczekujące"
 
 #: ../qt/aqt/forms/main.py:142
 msgid "E&xit"
@@ -1194,7 +1188,7 @@ msgstr "Łatwa"
 
 #: ../qt/aqt/forms/dconf.py:370
 msgid "Easy bonus"
-msgstr "Łatwy bonus"
+msgstr "Premia odpowiedzi \"Łatwa\""
 
 #: ../qt/aqt/forms/dconf.py:359
 msgid "Easy interval"
@@ -1231,7 +1225,7 @@ msgstr "Zmodyfikowano"
 
 #: ../qt/aqt/forms/fields.py:107
 msgid "Editing Font"
-msgstr "Font edycji"
+msgstr "Czcionka edycji"
 
 #: ../qt/aqt/addons.py:84
 msgid "Edits saved. Please restart Anki."
@@ -1313,7 +1307,7 @@ msgstr "F7"
 msgid "F8"
 msgstr "F8"
 
-#: ../qt/aqt/importing.py:207
+#: ../qt/aqt/importing.py:199
 #, python-format
 msgid "Field <b>%d</b> of file is:"
 msgstr "Pole <b>%d</b> z pliku jest:"
@@ -1336,7 +1330,7 @@ msgstr "Pola"
 msgid "Fields for %s"
 msgstr "Pola dla %s"
 
-#: ../qt/aqt/importing.py:131
+#: ../qt/aqt/importing.py:132
 #, python-format
 msgid "Fields separated by: %s"
 msgstr "Pola oddzielone o: %s"
@@ -1396,7 +1390,7 @@ msgstr "Pierwsza karta"
 
 #: ../qt/aqt/clayout.py:154
 msgid "Flip Front/Back"
-msgstr "Obróć przód/tył"
+msgstr "Zamień przód z tyłem"
 
 #: ../qt/aqt/profiles.py:141
 msgid "Folder already exists."
@@ -1412,7 +1406,7 @@ msgstr "Formularz"
 
 #: ../qt/aqt/browser.py:1187
 #, python-format
-msgid "Found %(a)s across %(b)s"
+msgid "Found %(a)s across %(b)s."
 msgstr ""
 
 #: ../qt/aqt/browser.py:431
@@ -1499,7 +1493,7 @@ msgstr "Ignoruj wielkość liter"
 msgid "Ignore this update"
 msgstr "Ignoruj tę aktualizację"
 
-#: ../qt/aqt/importing.py:146 ../qt/aqt/importing.py:248
+#: ../qt/aqt/importing.py:147 ../qt/aqt/importing.py:240
 #: ../qt/aqt/forms/changemap.py:43 ../qt/aqt/forms/importing.py:99
 msgid "Import"
 msgstr "Importuj"
@@ -1508,11 +1502,11 @@ msgstr "Importuj"
 msgid "Import File"
 msgstr "Importuj plik"
 
-#: ../qt/aqt/importing.py:150 ../qt/aqt/importing.py:316
+#: ../qt/aqt/importing.py:151 ../qt/aqt/importing.py:308
 msgid "Import failed.\n"
 msgstr "Importowanie nie powiodło się.\n"
 
-#: ../qt/aqt/importing.py:290
+#: ../qt/aqt/importing.py:282
 msgid "Import failed. Debugging info:\n"
 msgstr "Importowanie nie powiodło się. Informacje debugowania:\n"
 
@@ -1520,7 +1514,7 @@ msgstr "Importowanie nie powiodło się. Informacje debugowania:\n"
 msgid "Import options"
 msgstr "Opcje importowania"
 
-#: ../qt/aqt/importing.py:160
+#: ../qt/aqt/importing.py:161
 msgid "Importing complete."
 msgstr "Import zakończony powodzeniem."
 
@@ -1558,13 +1552,13 @@ msgstr "Przerwa"
 
 #: ../qt/aqt/forms/dconf.py:377
 msgid "Interval modifier"
-msgstr "Zmiana ustawień przerw"
+msgstr "Mofyfikator przerw"
 
 #: ../qt/aqt/downloader.py:18 ../qt/aqt/downloader.py:76
 msgid "Invalid code."
 msgstr "Nieprawidłowy kod."
 
-#: ../qt/aqt/importing.py:307
+#: ../qt/aqt/importing.py:299
 msgid "Invalid file. Please run a DB check in Anki 1.2 and try again."
 msgstr ""
 "Nieprawidłowy plik. Proszę uruchomić sprawdzenie bazy danych w Anki 1.2 i "
@@ -1617,7 +1611,7 @@ msgstr "Ostatnia karta"
 
 #: ../qt/aqt/browser.py:823
 msgid "Learn"
-msgstr "Nauka"
+msgstr "Nienauczone"
 
 #: ../qt/aqt/forms/preferences.py:204
 msgid "Learn ahead limit"
@@ -1625,7 +1619,7 @@ msgstr "Nauka ponad limit"
 
 #: ../qt/aqt/browser.py:711 ../qt/aqt/overview.py:145
 msgid "Learning"
-msgstr "Nauka"
+msgstr "Nienauczone"
 
 #: ../qt/aqt/browser.py:716
 msgid "Leech"
@@ -1674,15 +1668,15 @@ msgstr "Odwzorowanie na etykiety"
 
 #: ../qt/aqt/browser.py:1468
 msgid "Mark"
-msgstr "Zaznacz"
+msgstr "Wyróżnij"
 
 #: ../qt/aqt/reviewer.py:651
 msgid "Mark Note"
-msgstr "Zaznacz notatkę"
+msgstr "Wyróznij notatkę"
 
 #: ../qt/aqt/browser.py:1469
 msgid "Mark Note (Ctrl+K)"
-msgstr "Zaznacz notatkę (Ctrl+K)"
+msgstr "Wyróżnij notatkę (Ctrl+K)"
 
 #: ../qt/aqt/browser.py:714
 msgid "Marked"
@@ -1743,7 +1737,7 @@ msgstr "Sieć"
 #: ../qt/aqt/browser.py:710 ../qt/aqt/deckbrowser.py:170
 #: ../qt/aqt/overview.py:144
 msgid "New"
-msgstr "Nowy"
+msgstr "Nowe"
 
 #: ../qt/aqt/forms/dconf.py:369
 msgid "New Cards"
@@ -1760,7 +1754,7 @@ msgstr "Nowa nazwa talii:"
 
 #: ../qt/aqt/forms/dconf.py:383
 msgid "New interval"
-msgstr "Nowa przerwa"
+msgstr "Przerwa nowej karty"
 
 #: ../qt/aqt/clayout.py:236 ../qt/aqt/deckconf.py:121 ../qt/aqt/fields.py:74
 #: ../qt/aqt/main.py:175 ../qt/aqt/models.py:51
@@ -1782,7 +1776,7 @@ msgstr "Nowa pozycja (1...%d):"
 
 #: ../qt/aqt/forms/preferences.py:203
 msgid "Next day starts at"
-msgstr "Nowy dzień zaczyna się o"
+msgstr "Nowy dzień zaczyna się"
 
 #: ../qt/aqt/share.py:23
 msgid "No cards matched the provided tags."
@@ -1808,8 +1802,9 @@ msgstr "Rodzaje notatek"
 #, python-format
 msgid "Note and its %d card deleted."
 msgid_plural "Note and its %d cards deleted."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Usunięto notatkę i jej %d kartę."
+msgstr[1] "Usunięto notatkę i jej %d karty."
+msgstr[2] "Usunięto notatkę i jej %d kart."
 
 #: ../qt/aqt/reviewer.py:706
 msgid "Note buried."
@@ -1968,7 +1963,7 @@ msgstr "Proszę zaktualizować Anki do najnowszej wersji."
 
 #: ../qt/aqt/main.py:1063
 msgid "Please use File>Import to import this file."
-msgstr ""
+msgstr "Użyj Plik>Import, by zaimportować ten plik."
 
 #: ../qt/aqt/sync.py:87
 msgid "Please visit AnkiWeb, upgrade your deck, then try again."
@@ -2048,7 +2043,7 @@ msgstr "Ucz się ponownie"
 
 #: ../qt/aqt/forms/fields.py:109
 msgid "Remember last input when adding"
-msgstr "Zapamiętuj ostatnie wejście przy dodawaniu"
+msgstr "Zapamiętuj ostatnią wartość przy dodawaniu"
 
 #: ../qt/aqt/browser.py:1476
 msgid "Remove Tags"
@@ -2080,7 +2075,7 @@ msgstr "Zmień nazwę"
 msgid "Rename Deck"
 msgstr "Zmień nazwę talii"
 
-#: ../qt/aqt/importing.py:329
+#: ../qt/aqt/importing.py:321
 msgid "Replace"
 msgstr "Zastąp"
 
@@ -2127,7 +2122,7 @@ msgstr "Odwrotny kierunek tekstu (RTL)"
 
 #: ../qt/aqt/browser.py:712 ../qt/aqt/browser.py:823
 msgid "Review"
-msgstr "Powtórka"
+msgstr "Do przejrzenia"
 
 #: ../qt/aqt/browser.py:442 ../qt/aqt/forms/dconf.py:381
 msgid "Reviews"
@@ -2157,13 +2152,13 @@ msgstr "Zaznacz &wszystko"
 
 #: ../qt/aqt/forms/browser.py:275
 msgid "Select &Notes"
-msgstr "Wybierz &Notatki"
+msgstr "Wybierz &notatki"
 
-#: ../qt/aqt/importing.py:278
+#: ../qt/aqt/importing.py:270
 msgid "Selected file was not in UTF-8 format."
 msgstr "Wybrany plik nie był w formacie UTF-8."
 
-#: ../qt/aqt/importing.py:126
+#: ../qt/aqt/importing.py:127
 msgid "Semicolon"
 msgstr "Średnik"
 
@@ -2224,7 +2219,7 @@ msgstr ""
 
 #: ../qt/aqt/browser.py:435
 msgid "Sort Field"
-msgstr "Sortuj pole"
+msgstr "Pole sortowania"
 
 #: ../qt/aqt/forms/fields.py:111
 msgid "Sort by this field in the browser"
@@ -2239,7 +2234,7 @@ msgstr ""
 msgid "Sounds & Images"
 msgstr "Dźwięki i obrazy"
 
-#: ../qt/aqt/importing.py:124 ../qt/aqt/reviewer.py:562
+#: ../qt/aqt/importing.py:125 ../qt/aqt/reviewer.py:562
 msgid "Space"
 msgstr "Odstęp"
 
@@ -2253,7 +2248,7 @@ msgstr "Położenie początkowe:"
 
 #: ../qt/aqt/forms/dconf.py:367
 msgid "Starting ease"
-msgstr ""
+msgstr "Początkowa trudność"
 
 #: ../qt/aqt/forms/stats.py:77
 msgid "Statistics"
@@ -2282,7 +2277,7 @@ msgstr "Przejrzano dziś %(a)s w %(b)s."
 
 #: ../qt/aqt/browser.py:708
 msgid "Studied Today"
-msgstr "Dzisiaj przejrzane"
+msgstr "Przejrzane dzisiaj"
 
 #: ../qt/aqt/studydeck.py:46
 msgid "Study"
@@ -2374,7 +2369,7 @@ msgstr ""
 msgid "Syncing..."
 msgstr "Synchronizacja..."
 
-#: ../qt/aqt/importing.py:120
+#: ../qt/aqt/importing.py:121
 msgid "Tab"
 msgstr "Zakładka"
 
@@ -2430,7 +2425,7 @@ msgstr "Domyślna talia nie może zostać usunięta."
 msgid "The first field is empty."
 msgstr "Pierwsze pole jest puste."
 
-#: ../qt/aqt/importing.py:138
+#: ../qt/aqt/importing.py:139
 msgid "The first field of the note type must be mapped."
 msgstr "Pierwsze pole typu notatki musi być przypisane."
 
@@ -2536,7 +2531,7 @@ msgstr ""
 "\n"
 "%s\n"
 
-#: ../qt/aqt/importing.py:338
+#: ../qt/aqt/importing.py:330
 msgid ""
 "This will delete your existing collection and replace it with the data in "
 "the file you're importing. Are you sure?"
@@ -2598,7 +2593,7 @@ msgid ""
 "To use this button, please select the Cloze note type. To learn more, please "
 "click the help button."
 msgstr ""
-"Aby użyć tego przycisku, należy wybrać typ notatki luka. Aby dowiedzieć się "
+"Aby użyć tego przycisku, należy wybrać typ notatki Luka. Aby dowiedzieć się "
 "więcej, kliknij przycisk pomocy."
 
 #: ../qt/aqt/forms/limits.py:72
@@ -2611,7 +2606,7 @@ msgstr "Limit przeglądania kart na dziś"
 
 #: ../qt/aqt/forms/findreplace.py:74
 msgid "Treat input as regular expression"
-msgstr "Traktuj wejście jako wyrażenie regularne"
+msgstr "Traktuj wartość pola jako wyrażenie regularne"
 
 #: ../qt/aqt/forms/dconf.py:363
 msgid "Try not to show sibling cards next to each other"
@@ -2627,7 +2622,7 @@ msgstr "Typ"
 msgid "Type answer: unknown field %s"
 msgstr "Wpisz odpowiedź: nieznane pole %s"
 
-#: ../qt/aqt/importing.py:313
+#: ../qt/aqt/importing.py:305
 msgid "Unable to import from a read-only file."
 msgstr "Nie można zaimportować z pliku tylko do odczytu."
 
@@ -2644,7 +2639,7 @@ msgstr "Cofnij"
 msgid "Undo %s"
 msgstr "Cofnij %s"
 
-#: ../qt/aqt/importing.py:288
+#: ../qt/aqt/importing.py:280
 msgid "Unknown file format."
 msgstr "Nieznany format pliku."
 
@@ -2758,7 +2753,7 @@ msgstr ""
 msgid "Whole Collection"
 msgstr "Cała kolekcja"
 
-#: ../qt/aqt/importing.py:326
+#: ../qt/aqt/importing.py:318
 msgid "Would you like to add to your collection, or replace it?"
 msgstr ""
 
@@ -2830,18 +2825,18 @@ msgstr "czas życia talii"
 
 #: ../qt/aqt/forms/preferences.py:208
 msgid "hours past midnight"
-msgstr "godzin po północy"
+msgstr "godziny po północy"
 
 #: ../qt/aqt/forms/dconf.py:385
 msgid "lapses"
 msgstr "pomyłek"
 
-#: ../qt/aqt/importing.py:212
+#: ../qt/aqt/importing.py:204
 #, python-format
 msgid "mapped to <b>%s</b>"
 msgstr "odwzorowane na <b>%s</b>"
 
-#: ../qt/aqt/importing.py:210
+#: ../qt/aqt/importing.py:202
 msgid "mapped to <b>Tags</b>"
 msgstr "odwzorowane na <b>etykiety</b>"
 
