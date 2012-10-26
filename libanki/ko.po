@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2012-10-25 01:20+0900\n"
+"POT-Creation-Date: 2012-10-26 02:14+0900\n"
 "PO-Revision-Date: 2012-10-19 00:11+0000\n"
 "Last-Translator: jnnk <Unknown>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -15,37 +15,44 @@ msgstr ""
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Launchpad-Export-Date: 2012-10-25 05:41+0000\n"
-"X-Generator: Launchpad (build 16179)\n"
+"X-Launchpad-Export-Date: 2012-10-26 05:01+0000\n"
+"X-Generator: Launchpad (build 16194)\n"
 
-#: ../lib/anki/stats.py:556 ../lib/anki/stats.py:563
+#: ../lib/anki/stats.py:601 ../lib/anki/stats.py:608
 msgid "% Correct"
 msgstr "% 정답률"
 
-#: ../lib/anki/stats.py:786
+#: ../lib/anki/stats.py:831
 #, python-format
 msgid "%(a)d %(b)s/day"
 msgstr "%(a)d %(b)s/일"
 
-#: ../lib/anki/stats.py:283
+#: ../lib/anki/stats.py:328
 #, python-format
 msgid "%(tot)s %(unit)s"
 msgstr "%(tot)s %(unit)s"
 
-#: ../lib/anki/importing/anki2.py:299
+#: ../lib/anki/stats.py:158 ../lib/anki/stats.py:221
+#, python-format
+msgid "%d card"
+msgid_plural "%d cards"
+msgstr[0] ""
+msgstr[1] ""
+
+#: ../lib/anki/importing/anki2.py:301
 #: ../lib/anki/importing/supermemo_xml.py:218
 #, python-format
 msgid "%d card imported."
 msgid_plural "%d cards imported."
 msgstr[0] "%d카드를 가져왔습니다."
 
-#: ../lib/anki/stats.py:294
+#: ../lib/anki/stats.py:339
 #, python-format
 msgid "%d card/minute"
 msgid_plural "%d cards/minute"
 msgstr[0] "%d카드/분"
 
-#: ../lib/anki/importing/anki2.py:127
+#: ../lib/anki/importing/anki2.py:129
 #, python-format
 msgid "%d note"
 msgid_plural "%d notes"
@@ -69,7 +76,7 @@ msgid "%d note updated"
 msgid_plural "%d notes updated"
 msgstr[0] "%d노트를 업데이트했습니다."
 
-#: ../lib/anki/stats.py:175
+#: ../lib/anki/stats.py:215
 #, python-format
 msgid "%d review"
 msgid_plural "%d reviews"
@@ -187,58 +194,68 @@ msgstr "%s년"
 msgid "'%(row)s' had %(num1)d fields, expected %(num2)d"
 msgstr "'%(row)s'째 줄의 필드는 %(num1)d개. 예상한 필드는 %(num2)d개."
 
-#: ../lib/anki/stats.py:663
+#: ../lib/anki/stats.py:164
+#, python-format
+msgid "(%s correct)"
+msgstr ""
+
+#: ../lib/anki/stats.py:708
 msgid "1 month"
 msgstr ""
 
-#: ../lib/anki/stats.py:664
+#: ../lib/anki/stats.py:709
 msgid "1 year"
 msgstr ""
 
-#: ../lib/anki/stats.py:560
+#: ../lib/anki/stats.py:605
 msgid "10AM"
 msgstr "10AM"
 
-#: ../lib/anki/stats.py:561
+#: ../lib/anki/stats.py:606
 msgid "10PM"
 msgstr "10PM"
 
-#: ../lib/anki/stats.py:561
+#: ../lib/anki/stats.py:606
 msgid "3AM"
 msgstr "3AM"
 
-#: ../lib/anki/stats.py:560
+#: ../lib/anki/stats.py:605
 msgid "4AM"
 msgstr "4AM"
 
-#: ../lib/anki/stats.py:561
+#: ../lib/anki/stats.py:606
 msgid "4PM"
 msgstr "4PM"
 
-#: ../lib/anki/stats.py:623
+#: ../lib/anki/stats.py:668
 msgid ":"
 msgstr ":"
 
-#: ../lib/anki/stats.py:276
+#: ../lib/anki/stats.py:321
 #, python-format
 msgid "<b>%(pct)d%%</b> (%(x)s of %(y)s)"
 msgstr "<b>%(pct)d%%</b> (%(x)s/%(y)s)"
 
-#: ../lib/anki/consts.py:90
-msgid "<select preset>"
-msgstr "<준비된 설정 선택>"
-
-#: ../lib/anki/stats.py:611
+#: ../lib/anki/stats.py:656
 msgid ""
 "A card's <i>ease</i> is the size of the next interval when you answer "
 "\"good\" on a review."
 msgstr "카드의 <i>만만함</i>은 \"알맞음\" 답 버튼에 지정된 다음 복습 간격의 크기로 나타납니다."
 
+#: ../lib/anki/stdmodels.py:51
+msgid "Add Reverse"
+msgstr ""
+
 #: ../lib/anki/stats.py:25
 msgid "Added"
 msgstr "등록"
 
-#: ../lib/anki/importing/anki2.py:126
+#: ../lib/anki/stats.py:162
+#, python-format
+msgid "Again count: %s"
+msgstr ""
+
+#: ../lib/anki/importing/anki2.py:128
 #, python-format
 msgid "Already in collection: %s."
 msgstr "모음집에 이미 있습니다: %s."
@@ -255,11 +272,11 @@ msgstr "앙키 2.0 뭉치"
 msgid "Anki Deck Package"
 msgstr "앙키 뭉치 꾸러미"
 
-#: ../lib/anki/stats.py:455
+#: ../lib/anki/stats.py:500
 msgid "Answer Buttons"
 msgstr "답 버튼"
 
-#: ../lib/anki/stats.py:233 ../lib/anki/stats.py:463 ../lib/anki/stats.py:557
+#: ../lib/anki/stats.py:278 ../lib/anki/stats.py:508 ../lib/anki/stats.py:602
 msgid "Answers"
 msgstr "답"
 
@@ -268,7 +285,7 @@ msgstr "답"
 msgid "Appeared twice in file: %s"
 msgstr "파일에서 두 번 등장합니다: %s"
 
-#: ../lib/anki/stats.py:176
+#: ../lib/anki/stats.py:216
 msgid "Average"
 msgstr "평균"
 
@@ -276,23 +293,24 @@ msgstr "평균"
 msgid "Average Time"
 msgstr "평균 시간"
 
-#: ../lib/anki/stats.py:296
+#: ../lib/anki/stats.py:341
 msgid "Average answer time"
 msgstr "평균 답변 시간"
 
-#: ../lib/anki/stats.py:608
+#: ../lib/anki/stats.py:653
 msgid "Average ease"
 msgstr "평균 만만함"
 
-#: ../lib/anki/stats.py:288
+#: ../lib/anki/stats.py:333
 msgid "Average for days studied"
 msgstr "공부한 기간 동안 평균"
 
-#: ../lib/anki/stats.py:415
+#: ../lib/anki/stats.py:460
 msgid "Average interval"
 msgstr "평균 복습 간격"
 
 #: ../lib/anki/stdmodels.py:18 ../lib/anki/stdmodels.py:22
+#: ../lib/anki/stdmodels.py:37 ../lib/anki/stdmodels.py:54
 msgid "Back"
 msgstr "뒷면"
 
@@ -300,19 +318,31 @@ msgstr "뒷면"
 msgid "Basic"
 msgstr "기본"
 
+#: ../lib/anki/stdmodels.py:35
+msgid "Basic (and reversed card)"
+msgstr ""
+
+#: ../lib/anki/stdmodels.py:50
+msgid "Basic (optional reversed card)"
+msgstr ""
+
 #: ../lib/anki/stdmodels.py:20
 msgid "Card 1"
 msgstr "카드 1"
+
+#: ../lib/anki/stdmodels.py:36 ../lib/anki/stdmodels.py:53
+msgid "Card 2"
+msgstr ""
 
 #: ../lib/anki/stats.py:57
 msgid "Card Type"
 msgstr "카드 유형"
 
-#: ../lib/anki/stats.py:673
+#: ../lib/anki/stats.py:718
 msgid "Cards"
 msgstr "카드"
 
-#: ../lib/anki/stats.py:614
+#: ../lib/anki/stats.py:659
 msgid "Cards Types"
 msgstr "카드 유형"
 
@@ -320,8 +350,8 @@ msgstr "카드 유형"
 msgid "Center"
 msgstr "가운데"
 
-#: ../lib/anki/stdmodels.py:34 ../lib/anki/stdmodels.py:41
-#: ../lib/anki/stdmodels.py:54 ../lib/anki/storage.py:183
+#: ../lib/anki/stdmodels.py:66 ../lib/anki/stdmodels.py:73
+#: ../lib/anki/stdmodels.py:86 ../lib/anki/storage.py:186
 msgid "Cloze"
 msgstr "빈칸 채우기"
 
@@ -329,37 +359,33 @@ msgstr "빈칸 채우기"
 msgid "Collection is corrupt. Please see the manual."
 msgstr "모음집이 깨졌습니다. 사용 설명서를 참고하세요."
 
-#: ../lib/anki/sched.py:1099
+#: ../lib/anki/sched.py:1115
 msgid "Congratulations! You have finished this deck for now."
 msgstr "축하합니다! 현재까지 이 뭉치에서 만기된 모든 카드를 공부했습니다."
 
-#: ../lib/anki/stats.py:483
+#: ../lib/anki/stats.py:528
 #, python-format
 msgid "Correct: <b>%(pct)0.2f%%</b><br>(%(good)d of %(tot)d)"
 msgstr "정답률: <b>%(pct)0.2f%%</b><br>(%(good)d/%(tot)d)"
 
-#: ../lib/anki/stats.py:230 ../lib/anki/stats.py:244
+#: ../lib/anki/stats.py:275 ../lib/anki/stats.py:289
 msgid "Cram"
 msgstr "몰아보기"
 
-#: ../lib/anki/consts.py:107
-msgid "Cram all cards"
-msgstr "모든 카드 몰아보기"
-
-#: ../lib/anki/stats.py:158
+#: ../lib/anki/stats.py:198
 msgid "Cumulative"
 msgstr "누적"
 
-#: ../lib/anki/stats.py:252
+#: ../lib/anki/stats.py:297
 #, python-format
 msgid "Cumulative %s"
 msgstr "누적 %s"
 
-#: ../lib/anki/stats.py:234
+#: ../lib/anki/stats.py:279
 msgid "Cumulative Answers"
 msgstr "누적 답변"
 
-#: ../lib/anki/stats.py:167
+#: ../lib/anki/stats.py:207
 msgid "Cumulative Cards"
 msgstr "누적 카드"
 
@@ -367,7 +393,7 @@ msgstr "누적 카드"
 msgid "Database rebuilt and optimized."
 msgstr "데이터베이스를 재구성하고 최적화했습니다."
 
-#: ../lib/anki/stats.py:275
+#: ../lib/anki/stats.py:320
 msgid "Days studied"
 msgstr "공부한 기간"
 
@@ -379,11 +405,11 @@ msgstr "뭉치"
 msgid "Decreasing intervals"
 msgstr "복습 간격이 긴 것부터"
 
-#: ../lib/anki/decks.py:48 ../lib/anki/decks.py:142 ../lib/anki/storage.py:289
+#: ../lib/anki/decks.py:48 ../lib/anki/decks.py:142 ../lib/anki/storage.py:292
 msgid "Default"
 msgstr "기본"
 
-#: ../lib/anki/stats.py:406
+#: ../lib/anki/stats.py:451
 msgid "Delays until reviews are shown again."
 msgstr "다음 번 복습 때까지 기다리는 시간."
 
@@ -410,6 +436,10 @@ msgstr[0] "카드가 없는 노트 %d개를 삭제했습니다."
 msgid "Due"
 msgstr "예정"
 
+#: ../lib/anki/stats.py:222
+msgid "Due tomorrow"
+msgstr ""
+
 #: ../lib/anki/stats.py:46
 msgid "Ease"
 msgstr "만만함"
@@ -434,7 +464,7 @@ msgstr "빈 카드가 발견되었습니다. 도구>관리>빈 카드를 실행�
 msgid "Empty first field: %s"
 msgstr "비어 있는 첫 필드: %s"
 
-#: ../lib/anki/latex.py:108
+#: ../lib/anki/latex.py:112
 #, python-format
 msgid "Error executing %s."
 msgstr "%s 실행 중 오류 발생."
@@ -444,7 +474,7 @@ msgstr "%s 실행 중 오류 발생."
 msgid "Error running %s"
 msgstr "%s 실행 중 오류 발생."
 
-#: ../lib/anki/stdmodels.py:39 ../lib/anki/stdmodels.py:49
+#: ../lib/anki/stdmodels.py:71 ../lib/anki/stdmodels.py:81
 msgid "Extra"
 msgstr "기타"
 
@@ -457,45 +487,62 @@ msgstr "파일이 오래되거나 손상되었습니다. 먼저 앙키 1.2에서
 msgid "First Review"
 msgstr "최초 복습"
 
-#: ../lib/anki/stats.py:161
+#: ../lib/anki/latex.py:83
+#, python-format
+msgid ""
+"For security reasons, '%s' is not allowed on cards. You can still use it by "
+"placing the command in a different package, and importing that package in "
+"the LaTeX header instead."
+msgstr ""
+
+#: ../lib/anki/stats.py:201
 msgid "Forecast"
 msgstr "예상"
 
+#: ../lib/anki/stdmodels.py:59
+msgid "Forward & Optional Reverse"
+msgstr ""
+
+#: ../lib/anki/stdmodels.py:42
+msgid "Forward & Reverse"
+msgstr ""
+
 #: ../lib/anki/stdmodels.py:16 ../lib/anki/stdmodels.py:21
+#: ../lib/anki/stdmodels.py:38 ../lib/anki/stdmodels.py:55
 msgid "Front"
 msgstr "앞면"
 
-#: ../lib/anki/latex.py:109
+#: ../lib/anki/latex.py:113
 #, python-format
 msgid "Generated file: %s"
 msgstr ""
 
-#: ../lib/anki/stats.py:654
+#: ../lib/anki/stats.py:699
 #, python-format
 msgid "Generated on %s"
 msgstr ""
 
-#: ../lib/anki/latex.py:116
+#: ../lib/anki/latex.py:120
 msgid "Have you installed latex and dvipng?"
 msgstr "latex과 dvipng를 설치하셨습니까?"
 
-#: ../lib/anki/stats.py:609
+#: ../lib/anki/stats.py:654
 msgid "Highest ease"
 msgstr "최고 만만함"
 
-#: ../lib/anki/stats.py:553
+#: ../lib/anki/stats.py:598
 msgid "Hourly Breakdown"
 msgstr "시간대별 분석"
 
-#: ../lib/anki/stats.py:249
+#: ../lib/anki/stats.py:294
 msgid "Hours"
 msgstr "시간"
 
-#: ../lib/anki/stats.py:564
+#: ../lib/anki/stats.py:609
 msgid "Hours with less than 30 reviews are not shown."
 msgstr "복습량이 30개 미만인 시간대는 표시되지 않습니다."
 
-#: ../lib/anki/stats.py:290
+#: ../lib/anki/stats.py:335
 msgid "If you studied every day"
 msgstr "매일 공부한다면"
 
@@ -507,7 +554,7 @@ msgstr "복습 간격이 짧은 것부터"
 msgid "Interval"
 msgstr "복습 간격"
 
-#: ../lib/anki/stats.py:405
+#: ../lib/anki/stats.py:450
 msgid "Intervals"
 msgstr "복습 간격"
 
@@ -523,11 +570,16 @@ msgstr "최근 복습"
 msgid "Latest added first"
 msgstr "나중에 추가한 것부터"
 
-#: ../lib/anki/stats.py:229 ../lib/anki/stats.py:243
+#: ../lib/anki/stats.py:274 ../lib/anki/stats.py:288
 msgid "Learn"
 msgstr "익힘 카드"
 
-#: ../lib/anki/stats.py:458
+#: ../lib/anki/stats.py:168
+#, python-format
+msgid "Learn: %(a)s, Review: %(b)s, Relearn: %(c)s, Filtered: %(d)s"
+msgstr ""
+
+#: ../lib/anki/stats.py:503
 msgid "Learning"
 msgstr "익힘 카드"
 
@@ -535,20 +587,20 @@ msgstr "익힘 카드"
 msgid "Left"
 msgstr "왼쪽"
 
-#: ../lib/anki/stats.py:416
+#: ../lib/anki/stats.py:461
 msgid "Longest interval"
 msgstr "최대 복습 간격"
 
-#: ../lib/anki/stats.py:607
+#: ../lib/anki/stats.py:652
 msgid "Lowest ease"
 msgstr "최저 만만함"
 
-#: ../lib/anki/stats.py:153 ../lib/anki/stats.py:226 ../lib/anki/stats.py:240
-#: ../lib/anki/stats.py:460 ../lib/anki/stats.py:593
+#: ../lib/anki/stats.py:193 ../lib/anki/stats.py:271 ../lib/anki/stats.py:285
+#: ../lib/anki/stats.py:505 ../lib/anki/stats.py:638
 msgid "Mature"
 msgstr "성숙한 카드"
 
-#: ../lib/anki/stats.py:246
+#: ../lib/anki/stats.py:291
 msgid "Minutes"
 msgstr "분"
 
@@ -595,11 +647,11 @@ msgstr "만기 순서대로"
 msgid "Packaged Anki Deck (*.apkg)"
 msgstr "앙키 뭉치 꾸러미 (*.apkg)"
 
-#: ../lib/anki/stats.py:407
+#: ../lib/anki/stats.py:452
 msgid "Percentage"
 msgstr "백분율"
 
-#: ../lib/anki/stats.py:662
+#: ../lib/anki/stats.py:707
 #, python-format
 msgid "Period: %s"
 msgstr ""
@@ -613,19 +665,11 @@ msgstr "노트를 편집해서 빈칸 채우기를 넣으세요. (%s)"
 msgid "Position"
 msgstr "위치"
 
-#: ../lib/anki/consts.py:92
-msgid "Preview all new cards"
-msgstr "모든 새 카드 미리보기"
-
-#: ../lib/anki/consts.py:94
-msgid "Preview cards added today"
-msgstr "오늘 추가한 카드 미리보기"
-
 #: ../lib/anki/consts.py:78
 msgid "Random"
 msgstr "무작위로"
 
-#: ../lib/anki/stats.py:228 ../lib/anki/stats.py:242
+#: ../lib/anki/stats.py:273 ../lib/anki/stats.py:287
 msgid "Relearn"
 msgstr "다시 익히기"
 
@@ -633,35 +677,19 @@ msgstr "다시 익히기"
 msgid "Review"
 msgstr "복습"
 
-#: ../lib/anki/stats.py:209
+#: ../lib/anki/stats.py:254
 msgid "Review Count"
 msgstr "복습 횟수"
 
-#: ../lib/anki/stats.py:210
+#: ../lib/anki/stats.py:255
 msgid "Review Time"
 msgstr "복습 시간"
 
-#: ../lib/anki/consts.py:99
-msgid "Review ahead by two days"
-msgstr "2일 치 앞당겨 복습"
-
-#: ../lib/anki/consts.py:104
-msgid "Review due cards with decreasing intervals"
-msgstr "복습 간격이 긴 것부터 복습"
-
-#: ../lib/anki/consts.py:102
-msgid "Review due cards with tag"
-msgstr "태그가 달린 만기 카드 복습"
-
-#: ../lib/anki/stats.py:554
+#: ../lib/anki/stats.py:599
 msgid "Review success rate for each hour of the day."
 msgstr "하루 중 시간대 별 정답률."
 
-#: ../lib/anki/consts.py:97
-msgid "Review today's forgotten cards"
-msgstr "오늘 틀린 카드 복습"
-
-#: ../lib/anki/stats.py:47 ../lib/anki/stats.py:563
+#: ../lib/anki/stats.py:47 ../lib/anki/stats.py:608
 msgid "Reviews"
 msgstr "복습 횟수"
 
@@ -669,7 +697,7 @@ msgstr "복습 횟수"
 msgid "Right"
 msgstr "오른쪽"
 
-#: ../lib/anki/stats.py:660
+#: ../lib/anki/stats.py:705
 #, python-format
 msgid "Scope: %s"
 msgstr ""
@@ -690,15 +718,20 @@ msgstr "새 카드는 추가한 순서대로 등장"
 msgid "Show new cards in random order"
 msgstr "새 카드는 무작위로 등장"
 
+#: ../lib/anki/stats.py:159
+#, python-format
+msgid "Studied %(a)s in %(b)s today."
+msgstr ""
+
 #: ../lib/anki/importing/__init__.py:18
 msgid "Supermemo XML export (*.xml)"
 msgstr "Supermemo XML (*.xml)"
 
-#: ../lib/anki/stats.py:596
+#: ../lib/anki/stats.py:641
 msgid "Suspended"
 msgstr "보류된 카드"
 
-#: ../lib/anki/stdmodels.py:36
+#: ../lib/anki/stdmodels.py:68
 msgid "Text"
 msgstr "내용"
 
@@ -710,27 +743,27 @@ msgstr "쌍반점으로 구분한 텍스트 파일 (*)"
 msgid "That deck already exists."
 msgstr "그 뭉치는 이미 존재합니다."
 
-#: ../lib/anki/stats.py:615
+#: ../lib/anki/stats.py:660
 msgid "The division of cards in your deck(s)."
 msgstr "뭉치에 들어있는 카드 분류."
 
-#: ../lib/anki/stats.py:232
+#: ../lib/anki/stats.py:277
 msgid "The number of questions you have answered."
 msgstr "그동안 답변한 질문 개수"
 
-#: ../lib/anki/stats.py:162
+#: ../lib/anki/stats.py:202
 msgid "The number of reviews due in the future."
 msgstr "앞으로 공부할 복습량"
 
-#: ../lib/anki/stats.py:456
+#: ../lib/anki/stats.py:501
 msgid "The number of times you have pressed each button."
 msgstr "각 버튼을 누른 횟수"
 
-#: ../lib/anki/stats.py:251
+#: ../lib/anki/stats.py:296
 msgid "The time taken to answer the questions."
 msgstr "질문에 답을 하기까지 걸린 시간"
 
-#: ../lib/anki/sched.py:1110
+#: ../lib/anki/sched.py:1126
 msgid ""
 "There are more new cards available, but the daily limit has been\n"
 "reached. You can increase the limit in the options, but please\n"
@@ -742,7 +775,16 @@ msgstr ""
 "새 카드를 더 많이 시작할수록 그에 따라 단기 복습량도\n"
 "늘어난다는 것을 주의하세요."
 
-#: ../lib/anki/sched.py:1105
+#: ../lib/anki/sched.py:1132
+msgid ""
+"To study outside of the normal schedule, click the Custom Study button below."
+msgstr ""
+
+#: ../lib/anki/stats.py:135
+msgid "Today"
+msgstr ""
+
+#: ../lib/anki/sched.py:1121
 msgid ""
 "Today's review limit has been reached, but there are still cards\n"
 "waiting to be reviewed. For optimum memory, consider increasing\n"
@@ -752,7 +794,7 @@ msgstr ""
 "도달했습니다. 최적의 암기 효과를 위해, 옵션에서\n"
 "제한량을 높이길 권합니다."
 
-#: ../lib/anki/stats.py:175 ../lib/anki/stats.py:283
+#: ../lib/anki/stats.py:215 ../lib/anki/stats.py:328
 msgid "Total"
 msgstr "전체"
 
@@ -760,24 +802,24 @@ msgstr "전체"
 msgid "Total Time"
 msgstr "전체 시간"
 
-#: ../lib/anki/stats.py:603
+#: ../lib/anki/stats.py:648
 msgid "Total cards"
 msgstr "전체 카드"
 
-#: ../lib/anki/stats.py:604
+#: ../lib/anki/stats.py:649
 msgid "Total notes"
 msgstr "전체 노트"
 
-#: ../lib/anki/stats.py:595
+#: ../lib/anki/stats.py:640
 msgid "Unseen"
 msgstr "보지 않은 카드"
 
-#: ../lib/anki/stats.py:154 ../lib/anki/stats.py:227 ../lib/anki/stats.py:241
-#: ../lib/anki/stats.py:459
+#: ../lib/anki/stats.py:194 ../lib/anki/stats.py:272 ../lib/anki/stats.py:286
+#: ../lib/anki/stats.py:504
 msgid "Young"
 msgstr "어린 카드"
 
-#: ../lib/anki/stats.py:594
+#: ../lib/anki/stats.py:639
 msgid "Young+Learn"
 msgstr "어린 카드+익히는 카드"
 
@@ -785,11 +827,11 @@ msgstr "어린 카드+익히는 카드"
 msgid "[no deck]"
 msgstr "[뭉치 없음]"
 
-#: ../lib/anki/stats.py:686
+#: ../lib/anki/stats.py:731
 msgid "d"
 msgstr "일"
 
-#: ../lib/anki/stats.py:665
+#: ../lib/anki/stats.py:710
 msgid "deck life"
 msgstr ""
 
@@ -797,30 +839,26 @@ msgstr ""
 msgid "help"
 msgstr "도움말"
 
-#: ../lib/anki/stats.py:280
+#: ../lib/anki/stats.py:325
 msgid "hours"
 msgstr "시간"
 
-#: ../lib/anki/stats.py:254
+#: ../lib/anki/stats.py:299
 msgid "minutes"
 msgstr "분"
 
-#: ../lib/anki/stats.py:686
+#: ../lib/anki/stats.py:731
 msgid "mo"
 msgstr "달"
 
-#: ../lib/anki/stats.py:177 ../lib/anki/stats.py:236
+#: ../lib/anki/stats.py:217 ../lib/anki/stats.py:281
 msgid "reviews"
 msgstr "복습"
 
-#: ../lib/anki/consts.py:103
-msgid "type_tag_here"
-msgstr "여기에_태그_입력"
-
-#: ../lib/anki/stats.py:686
+#: ../lib/anki/stats.py:731
 msgid "w"
 msgstr "주"
 
-#: ../lib/anki/stats.py:657
+#: ../lib/anki/stats.py:702
 msgid "whole collection"
 msgstr ""

@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: anki\n"
 "Report-Msgid-Bugs-To: FULL NAME <EMAIL@ADDRESS>\n"
-"POT-Creation-Date: 2012-10-25 01:20+0900\n"
+"POT-Creation-Date: 2012-10-26 02:14+0900\n"
 "PO-Revision-Date: 2012-10-06 03:23+0000\n"
 "Last-Translator: Nguyễn Hào Khôi <a4e484b@yahoo.com>\n"
 "Language-Team: Vietnamese <vi@li.org>\n"
@@ -15,37 +15,44 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Launchpad-Export-Date: 2012-10-25 05:42+0000\n"
-"X-Generator: Launchpad (build 16179)\n"
+"X-Launchpad-Export-Date: 2012-10-26 05:02+0000\n"
+"X-Generator: Launchpad (build 16194)\n"
 
-#: ../lib/anki/stats.py:556 ../lib/anki/stats.py:563
+#: ../lib/anki/stats.py:601 ../lib/anki/stats.py:608
 msgid "% Correct"
 msgstr "% Chính xác"
 
-#: ../lib/anki/stats.py:786
+#: ../lib/anki/stats.py:831
 #, python-format
 msgid "%(a)d %(b)s/day"
 msgstr "%(a)d %(b)s/ngày"
 
-#: ../lib/anki/stats.py:283
+#: ../lib/anki/stats.py:328
 #, python-format
 msgid "%(tot)s %(unit)s"
 msgstr "%(tot)s %(unit)s"
 
-#: ../lib/anki/importing/anki2.py:299
+#: ../lib/anki/stats.py:158 ../lib/anki/stats.py:221
+#, python-format
+msgid "%d card"
+msgid_plural "%d cards"
+msgstr[0] ""
+msgstr[1] ""
+
+#: ../lib/anki/importing/anki2.py:301
 #: ../lib/anki/importing/supermemo_xml.py:218
 #, python-format
 msgid "%d card imported."
 msgid_plural "%d cards imported."
 msgstr[0] "Đã nhập %d thẻ."
 
-#: ../lib/anki/stats.py:294
+#: ../lib/anki/stats.py:339
 #, python-format
 msgid "%d card/minute"
 msgid_plural "%d cards/minute"
 msgstr[0] "%d thẻ/phút"
 
-#: ../lib/anki/importing/anki2.py:127
+#: ../lib/anki/importing/anki2.py:129
 #, python-format
 msgid "%d note"
 msgid_plural "%d notes"
@@ -69,7 +76,7 @@ msgid "%d note updated"
 msgid_plural "%d notes updated"
 msgstr[0] "Đã cập nhật %d ghi chú"
 
-#: ../lib/anki/stats.py:175
+#: ../lib/anki/stats.py:215
 #, python-format
 msgid "%d review"
 msgid_plural "%d reviews"
@@ -187,48 +194,49 @@ msgstr "%sy"
 msgid "'%(row)s' had %(num1)d fields, expected %(num2)d"
 msgstr "'%(row)s' chỉ có %(num1)d trường, yêu cầu %(num2)d"
 
-#: ../lib/anki/stats.py:663
+#: ../lib/anki/stats.py:164
+#, python-format
+msgid "(%s correct)"
+msgstr ""
+
+#: ../lib/anki/stats.py:708
 msgid "1 month"
 msgstr ""
 
-#: ../lib/anki/stats.py:664
+#: ../lib/anki/stats.py:709
 msgid "1 year"
 msgstr ""
 
-#: ../lib/anki/stats.py:560
+#: ../lib/anki/stats.py:605
 msgid "10AM"
 msgstr "10SA"
 
-#: ../lib/anki/stats.py:561
+#: ../lib/anki/stats.py:606
 msgid "10PM"
 msgstr "10CH"
 
-#: ../lib/anki/stats.py:561
+#: ../lib/anki/stats.py:606
 msgid "3AM"
 msgstr "3SA"
 
-#: ../lib/anki/stats.py:560
+#: ../lib/anki/stats.py:605
 msgid "4AM"
 msgstr "4SA"
 
-#: ../lib/anki/stats.py:561
+#: ../lib/anki/stats.py:606
 msgid "4PM"
 msgstr "4PM"
 
-#: ../lib/anki/stats.py:623
+#: ../lib/anki/stats.py:668
 msgid ":"
 msgstr ":"
 
-#: ../lib/anki/stats.py:276
+#: ../lib/anki/stats.py:321
 #, python-format
 msgid "<b>%(pct)d%%</b> (%(x)s of %(y)s)"
 msgstr "<b>%(pct)d%%</b> (%(x)s trong số %(y)s)"
 
-#: ../lib/anki/consts.py:90
-msgid "<select preset>"
-msgstr "<chọn bộ mẫu>"
-
-#: ../lib/anki/stats.py:611
+#: ../lib/anki/stats.py:656
 msgid ""
 "A card's <i>ease</i> is the size of the next interval when you answer "
 "\"good\" on a review."
@@ -236,11 +244,20 @@ msgstr ""
 "<i>Độ dễ</i> của một thẻ là kích thước của thời khoảng kế tiếp khi bạn trả "
 "lời \"Tốt\" trong lần ôn tập,"
 
+#: ../lib/anki/stdmodels.py:51
+msgid "Add Reverse"
+msgstr ""
+
 #: ../lib/anki/stats.py:25
 msgid "Added"
 msgstr "Đã thêm"
 
-#: ../lib/anki/importing/anki2.py:126
+#: ../lib/anki/stats.py:162
+#, python-format
+msgid "Again count: %s"
+msgstr ""
+
+#: ../lib/anki/importing/anki2.py:128
 #, python-format
 msgid "Already in collection: %s."
 msgstr "Đã có trong bộ sưu tập: %s."
@@ -257,11 +274,11 @@ msgstr "Bộ thẻ Anki 2.0"
 msgid "Anki Deck Package"
 msgstr "Gói Bộ thẻ Anki"
 
-#: ../lib/anki/stats.py:455
+#: ../lib/anki/stats.py:500
 msgid "Answer Buttons"
 msgstr "Nút Trả lời"
 
-#: ../lib/anki/stats.py:233 ../lib/anki/stats.py:463 ../lib/anki/stats.py:557
+#: ../lib/anki/stats.py:278 ../lib/anki/stats.py:508 ../lib/anki/stats.py:602
 msgid "Answers"
 msgstr "Trả lời"
 
@@ -270,7 +287,7 @@ msgstr "Trả lời"
 msgid "Appeared twice in file: %s"
 msgstr "Xuất hiện 2 lần trong tập tin: %s"
 
-#: ../lib/anki/stats.py:176
+#: ../lib/anki/stats.py:216
 msgid "Average"
 msgstr "Trung bình"
 
@@ -278,23 +295,24 @@ msgstr "Trung bình"
 msgid "Average Time"
 msgstr "Lượng thời gian trung bình"
 
-#: ../lib/anki/stats.py:296
+#: ../lib/anki/stats.py:341
 msgid "Average answer time"
 msgstr "Thời gian trả lời trung bình"
 
-#: ../lib/anki/stats.py:608
+#: ../lib/anki/stats.py:653
 msgid "Average ease"
 msgstr "Độ dễ trung bình"
 
-#: ../lib/anki/stats.py:288
+#: ../lib/anki/stats.py:333
 msgid "Average for days studied"
 msgstr "Số ngày trung bình đã học"
 
-#: ../lib/anki/stats.py:415
+#: ../lib/anki/stats.py:460
 msgid "Average interval"
 msgstr "Khoảng trung bình"
 
 #: ../lib/anki/stdmodels.py:18 ../lib/anki/stdmodels.py:22
+#: ../lib/anki/stdmodels.py:37 ../lib/anki/stdmodels.py:54
 msgid "Back"
 msgstr "Quay lại"
 
@@ -302,19 +320,31 @@ msgstr "Quay lại"
 msgid "Basic"
 msgstr "Cơ bản"
 
+#: ../lib/anki/stdmodels.py:35
+msgid "Basic (and reversed card)"
+msgstr ""
+
+#: ../lib/anki/stdmodels.py:50
+msgid "Basic (optional reversed card)"
+msgstr ""
+
 #: ../lib/anki/stdmodels.py:20
 msgid "Card 1"
 msgstr "Thẻ 1"
+
+#: ../lib/anki/stdmodels.py:36 ../lib/anki/stdmodels.py:53
+msgid "Card 2"
+msgstr ""
 
 #: ../lib/anki/stats.py:57
 msgid "Card Type"
 msgstr "Loại Thẻ"
 
-#: ../lib/anki/stats.py:673
+#: ../lib/anki/stats.py:718
 msgid "Cards"
 msgstr "Thẻ"
 
-#: ../lib/anki/stats.py:614
+#: ../lib/anki/stats.py:659
 msgid "Cards Types"
 msgstr "Loại Thẻ"
 
@@ -322,8 +352,8 @@ msgstr "Loại Thẻ"
 msgid "Center"
 msgstr "Giữa"
 
-#: ../lib/anki/stdmodels.py:34 ../lib/anki/stdmodels.py:41
-#: ../lib/anki/stdmodels.py:54 ../lib/anki/storage.py:183
+#: ../lib/anki/stdmodels.py:66 ../lib/anki/stdmodels.py:73
+#: ../lib/anki/stdmodels.py:86 ../lib/anki/storage.py:186
 msgid "Cloze"
 msgstr "Điền vào chỗ trống"
 
@@ -331,37 +361,33 @@ msgstr "Điền vào chỗ trống"
 msgid "Collection is corrupt. Please see the manual."
 msgstr "Tập hợp bị hỏng. Xin vui lòng tham khảo tài liệu hướng dẫn."
 
-#: ../lib/anki/sched.py:1099
+#: ../lib/anki/sched.py:1115
 msgid "Congratulations! You have finished this deck for now."
 msgstr "Xin chúc mừng! Hiện giờ bạn đã học xong bộ thẻ này."
 
-#: ../lib/anki/stats.py:483
+#: ../lib/anki/stats.py:528
 #, python-format
 msgid "Correct: <b>%(pct)0.2f%%</b><br>(%(good)d of %(tot)d)"
 msgstr "Chính xác: <b>%(pct)0.2f%%</b><br>(%(good)d trong số %(tot)d)"
 
-#: ../lib/anki/stats.py:230 ../lib/anki/stats.py:244
+#: ../lib/anki/stats.py:275 ../lib/anki/stats.py:289
 msgid "Cram"
 msgstr "Luyện thi"
 
-#: ../lib/anki/consts.py:107
-msgid "Cram all cards"
-msgstr "Luyện thi mọi thẻ"
-
-#: ../lib/anki/stats.py:158
+#: ../lib/anki/stats.py:198
 msgid "Cumulative"
 msgstr "Tích lũy"
 
-#: ../lib/anki/stats.py:252
+#: ../lib/anki/stats.py:297
 #, python-format
 msgid "Cumulative %s"
 msgstr "Tích lũy %s"
 
-#: ../lib/anki/stats.py:234
+#: ../lib/anki/stats.py:279
 msgid "Cumulative Answers"
 msgstr "Câu trả lời Tích lũy"
 
-#: ../lib/anki/stats.py:167
+#: ../lib/anki/stats.py:207
 msgid "Cumulative Cards"
 msgstr "Thẻ Tích lũy"
 
@@ -369,7 +395,7 @@ msgstr "Thẻ Tích lũy"
 msgid "Database rebuilt and optimized."
 msgstr "Đã tái dựng và tối ưu hóa cơ sở dữ liệu."
 
-#: ../lib/anki/stats.py:275
+#: ../lib/anki/stats.py:320
 msgid "Days studied"
 msgstr "Số ngày đã học"
 
@@ -381,11 +407,11 @@ msgstr "Bộ thẻ"
 msgid "Decreasing intervals"
 msgstr "Khoảng cách giảm dần"
 
-#: ../lib/anki/decks.py:48 ../lib/anki/decks.py:142 ../lib/anki/storage.py:289
+#: ../lib/anki/decks.py:48 ../lib/anki/decks.py:142 ../lib/anki/storage.py:292
 msgid "Default"
 msgstr "Mặc định"
 
-#: ../lib/anki/stats.py:406
+#: ../lib/anki/stats.py:451
 msgid "Delays until reviews are shown again."
 msgstr "Trì hoãn cho đến khi hiện lại các thẻ ôn tập."
 
@@ -412,6 +438,10 @@ msgstr[0] "Đã xóa %d ghi chú không có thẻ."
 msgid "Due"
 msgstr "Đến hạn"
 
+#: ../lib/anki/stats.py:222
+msgid "Due tomorrow"
+msgstr ""
+
 #: ../lib/anki/stats.py:46
 msgid "Ease"
 msgstr "Độ dễ"
@@ -436,7 +466,7 @@ msgstr "Tìm thấy thẻ trống. Xin vui lòng chạy Công cụ>Bảo trì>Th
 msgid "Empty first field: %s"
 msgstr "Trường đầu tiên trống: %s"
 
-#: ../lib/anki/latex.py:108
+#: ../lib/anki/latex.py:112
 #, python-format
 msgid "Error executing %s."
 msgstr "Gặp lỗi khi thực thi %s."
@@ -446,7 +476,7 @@ msgstr "Gặp lỗi khi thực thi %s."
 msgid "Error running %s"
 msgstr "Gặp lỗi khi chạy %s"
 
-#: ../lib/anki/stdmodels.py:39 ../lib/anki/stdmodels.py:49
+#: ../lib/anki/stdmodels.py:71 ../lib/anki/stdmodels.py:81
 msgid "Extra"
 msgstr "Thêm"
 
@@ -461,45 +491,62 @@ msgstr ""
 msgid "First Review"
 msgstr "Ôn tập lần đầu"
 
-#: ../lib/anki/stats.py:161
+#: ../lib/anki/latex.py:83
+#, python-format
+msgid ""
+"For security reasons, '%s' is not allowed on cards. You can still use it by "
+"placing the command in a different package, and importing that package in "
+"the LaTeX header instead."
+msgstr ""
+
+#: ../lib/anki/stats.py:201
 msgid "Forecast"
 msgstr "Dự báo"
 
+#: ../lib/anki/stdmodels.py:59
+msgid "Forward & Optional Reverse"
+msgstr ""
+
+#: ../lib/anki/stdmodels.py:42
+msgid "Forward & Reverse"
+msgstr ""
+
 #: ../lib/anki/stdmodels.py:16 ../lib/anki/stdmodels.py:21
+#: ../lib/anki/stdmodels.py:38 ../lib/anki/stdmodels.py:55
 msgid "Front"
 msgstr "Trước"
 
-#: ../lib/anki/latex.py:109
+#: ../lib/anki/latex.py:113
 #, python-format
 msgid "Generated file: %s"
 msgstr ""
 
-#: ../lib/anki/stats.py:654
+#: ../lib/anki/stats.py:699
 #, python-format
 msgid "Generated on %s"
 msgstr ""
 
-#: ../lib/anki/latex.py:116
+#: ../lib/anki/latex.py:120
 msgid "Have you installed latex and dvipng?"
 msgstr "Bạn đã cài latex và dvipng chưa?"
 
-#: ../lib/anki/stats.py:609
+#: ../lib/anki/stats.py:654
 msgid "Highest ease"
 msgstr "Độ dễ cao nhất"
 
-#: ../lib/anki/stats.py:553
+#: ../lib/anki/stats.py:598
 msgid "Hourly Breakdown"
 msgstr "Hư hỏng Hàng giờ"
 
-#: ../lib/anki/stats.py:249
+#: ../lib/anki/stats.py:294
 msgid "Hours"
 msgstr "Giờ"
 
-#: ../lib/anki/stats.py:564
+#: ../lib/anki/stats.py:609
 msgid "Hours with less than 30 reviews are not shown."
 msgstr "Những giờ ít hơn 30 thẻ ôn tập sẽ không được hiển thị."
 
-#: ../lib/anki/stats.py:290
+#: ../lib/anki/stats.py:335
 msgid "If you studied every day"
 msgstr "Nếu bạn học hàng ngày"
 
@@ -511,7 +558,7 @@ msgstr "Khoảng cách tăng dần"
 msgid "Interval"
 msgstr "Khoảng thời gian"
 
-#: ../lib/anki/stats.py:405
+#: ../lib/anki/stats.py:450
 msgid "Intervals"
 msgstr "Khoảng"
 
@@ -527,11 +574,16 @@ msgstr "Ôn tập mới nhất"
 msgid "Latest added first"
 msgstr "Đã thêm mới nhất lên đầu"
 
-#: ../lib/anki/stats.py:229 ../lib/anki/stats.py:243
+#: ../lib/anki/stats.py:274 ../lib/anki/stats.py:288
 msgid "Learn"
 msgstr "Học"
 
-#: ../lib/anki/stats.py:458
+#: ../lib/anki/stats.py:168
+#, python-format
+msgid "Learn: %(a)s, Review: %(b)s, Relearn: %(c)s, Filtered: %(d)s"
+msgstr ""
+
+#: ../lib/anki/stats.py:503
 msgid "Learning"
 msgstr "Học tập"
 
@@ -539,20 +591,20 @@ msgstr "Học tập"
 msgid "Left"
 msgstr "Trái"
 
-#: ../lib/anki/stats.py:416
+#: ../lib/anki/stats.py:461
 msgid "Longest interval"
 msgstr "Khoảng lâu nhất"
 
-#: ../lib/anki/stats.py:607
+#: ../lib/anki/stats.py:652
 msgid "Lowest ease"
 msgstr "Độ dễ thấp nhất"
 
-#: ../lib/anki/stats.py:153 ../lib/anki/stats.py:226 ../lib/anki/stats.py:240
-#: ../lib/anki/stats.py:460 ../lib/anki/stats.py:593
+#: ../lib/anki/stats.py:193 ../lib/anki/stats.py:271 ../lib/anki/stats.py:285
+#: ../lib/anki/stats.py:505 ../lib/anki/stats.py:638
 msgid "Mature"
 msgstr "Trưởng thành"
 
-#: ../lib/anki/stats.py:246
+#: ../lib/anki/stats.py:291
 msgid "Minutes"
 msgstr "Phút"
 
@@ -599,11 +651,11 @@ msgstr "Thứ tự nợ"
 msgid "Packaged Anki Deck (*.apkg)"
 msgstr "Bộ thẻ Anki Đóng gói (*.apkg)"
 
-#: ../lib/anki/stats.py:407
+#: ../lib/anki/stats.py:452
 msgid "Percentage"
 msgstr "Phần trăm"
 
-#: ../lib/anki/stats.py:662
+#: ../lib/anki/stats.py:707
 #, python-format
 msgid "Period: %s"
 msgstr ""
@@ -617,19 +669,11 @@ msgstr "Xin vui lòng sửa ghi chú này và thêm vài chỗ xóa trống đ�
 msgid "Position"
 msgstr "Vị trí"
 
-#: ../lib/anki/consts.py:92
-msgid "Preview all new cards"
-msgstr "Xem trước mọi thẻ mới"
-
-#: ../lib/anki/consts.py:94
-msgid "Preview cards added today"
-msgstr "Xem trước thẻ thêm vào hôm nay"
-
 #: ../lib/anki/consts.py:78
 msgid "Random"
 msgstr "Ngẫu nhiên"
 
-#: ../lib/anki/stats.py:228 ../lib/anki/stats.py:242
+#: ../lib/anki/stats.py:273 ../lib/anki/stats.py:287
 msgid "Relearn"
 msgstr "Học lại"
 
@@ -637,35 +681,19 @@ msgstr "Học lại"
 msgid "Review"
 msgstr "Ôn tập"
 
-#: ../lib/anki/stats.py:209
+#: ../lib/anki/stats.py:254
 msgid "Review Count"
 msgstr "Số Ôn tập"
 
-#: ../lib/anki/stats.py:210
+#: ../lib/anki/stats.py:255
 msgid "Review Time"
 msgstr "Thời gian Ôn tập"
 
-#: ../lib/anki/consts.py:99
-msgid "Review ahead by two days"
-msgstr "Ôn tập trước hai ngày"
-
-#: ../lib/anki/consts.py:104
-msgid "Review due cards with decreasing intervals"
-msgstr "Ôn tập các thẻ nợ với khoảng thời gian giảm dần"
-
-#: ../lib/anki/consts.py:102
-msgid "Review due cards with tag"
-msgstr "Ôn tập thẻ nợ với nhãn"
-
-#: ../lib/anki/stats.py:554
+#: ../lib/anki/stats.py:599
 msgid "Review success rate for each hour of the day."
 msgstr "Tỷ lệ ôn tập thành công mỗi giờ trong ngày"
 
-#: ../lib/anki/consts.py:97
-msgid "Review today's forgotten cards"
-msgstr "Ôn tập thẻ quên trong hôm nay"
-
-#: ../lib/anki/stats.py:47 ../lib/anki/stats.py:563
+#: ../lib/anki/stats.py:47 ../lib/anki/stats.py:608
 msgid "Reviews"
 msgstr "Ôn tập"
 
@@ -673,7 +701,7 @@ msgstr "Ôn tập"
 msgid "Right"
 msgstr "Phải"
 
-#: ../lib/anki/stats.py:660
+#: ../lib/anki/stats.py:705
 #, python-format
 msgid "Scope: %s"
 msgstr ""
@@ -694,15 +722,20 @@ msgstr "Hiện các thẻ mới theo thứ tự thêm vào"
 msgid "Show new cards in random order"
 msgstr "Hiện các thẻ mới theo thứ tự ngẫu nhiên"
 
+#: ../lib/anki/stats.py:159
+#, python-format
+msgid "Studied %(a)s in %(b)s today."
+msgstr ""
+
 #: ../lib/anki/importing/__init__.py:18
 msgid "Supermemo XML export (*.xml)"
 msgstr "Tập tin xuất XML của Sumermemo (*.xml)"
 
-#: ../lib/anki/stats.py:596
+#: ../lib/anki/stats.py:641
 msgid "Suspended"
 msgstr "Đã hoãn"
 
-#: ../lib/anki/stdmodels.py:36
+#: ../lib/anki/stdmodels.py:68
 msgid "Text"
 msgstr "Văn bản"
 
@@ -714,27 +747,27 @@ msgstr "Văn bản ngăn cách bơỉ ký tự Tab hay Dấu chấm phẩy (*)"
 msgid "That deck already exists."
 msgstr "Bộ thẻ đã tồn tại."
 
-#: ../lib/anki/stats.py:615
+#: ../lib/anki/stats.py:660
 msgid "The division of cards in your deck(s)."
 msgstr "Sự phân chia thẻ trong bộ."
 
-#: ../lib/anki/stats.py:232
+#: ../lib/anki/stats.py:277
 msgid "The number of questions you have answered."
 msgstr "Số câu hỏi đã trả lời."
 
-#: ../lib/anki/stats.py:162
+#: ../lib/anki/stats.py:202
 msgid "The number of reviews due in the future."
 msgstr "Số thẻ ôn tập đến hạn trong tương lai."
 
-#: ../lib/anki/stats.py:456
+#: ../lib/anki/stats.py:501
 msgid "The number of times you have pressed each button."
 msgstr "Số lần nhấn mỗi nút."
 
-#: ../lib/anki/stats.py:251
+#: ../lib/anki/stats.py:296
 msgid "The time taken to answer the questions."
 msgstr "Thời gian trả lời câu hỏi."
 
-#: ../lib/anki/sched.py:1110
+#: ../lib/anki/sched.py:1126
 msgid ""
 "There are more new cards available, but the daily limit has been\n"
 "reached. You can increase the limit in the options, but please\n"
@@ -746,7 +779,16 @@ msgstr ""
 "cần nhớ rằng bạn càng đưa ra nhiều thẻ mới thì gánh nặng ôn\n"
 "tập trong thời gian ngắn đối với bạn ngày càng cao hơn."
 
-#: ../lib/anki/sched.py:1105
+#: ../lib/anki/sched.py:1132
+msgid ""
+"To study outside of the normal schedule, click the Custom Study button below."
+msgstr ""
+
+#: ../lib/anki/stats.py:135
+msgid "Today"
+msgstr ""
+
+#: ../lib/anki/sched.py:1121
 msgid ""
 "Today's review limit has been reached, but there are still cards\n"
 "waiting to be reviewed. For optimum memory, consider increasing\n"
@@ -756,7 +798,7 @@ msgstr ""
 "đang chờ ôn tập. Để giúp trí nhớ hoạt động hiệu quả hơn, bạn\n"
 "có thể xem xét tăng giới hạn hàng ngày trong phần tùy chọn."
 
-#: ../lib/anki/stats.py:175 ../lib/anki/stats.py:283
+#: ../lib/anki/stats.py:215 ../lib/anki/stats.py:328
 msgid "Total"
 msgstr "Tổng"
 
@@ -764,24 +806,24 @@ msgstr "Tổng"
 msgid "Total Time"
 msgstr "Tổng thời gian"
 
-#: ../lib/anki/stats.py:603
+#: ../lib/anki/stats.py:648
 msgid "Total cards"
 msgstr "Tổng số thẻ"
 
-#: ../lib/anki/stats.py:604
+#: ../lib/anki/stats.py:649
 msgid "Total notes"
 msgstr "Tổng số ghi chú"
 
-#: ../lib/anki/stats.py:595
+#: ../lib/anki/stats.py:640
 msgid "Unseen"
 msgstr "Chưa xem"
 
-#: ../lib/anki/stats.py:154 ../lib/anki/stats.py:227 ../lib/anki/stats.py:241
-#: ../lib/anki/stats.py:459
+#: ../lib/anki/stats.py:194 ../lib/anki/stats.py:272 ../lib/anki/stats.py:286
+#: ../lib/anki/stats.py:504
 msgid "Young"
 msgstr "Trẻ"
 
-#: ../lib/anki/stats.py:594
+#: ../lib/anki/stats.py:639
 msgid "Young+Learn"
 msgstr "Trẻ+Học"
 
@@ -789,11 +831,11 @@ msgstr "Trẻ+Học"
 msgid "[no deck]"
 msgstr "[không có bộ thẻ]"
 
-#: ../lib/anki/stats.py:686
+#: ../lib/anki/stats.py:731
 msgid "d"
 msgstr "d"
 
-#: ../lib/anki/stats.py:665
+#: ../lib/anki/stats.py:710
 msgid "deck life"
 msgstr ""
 
@@ -801,30 +843,26 @@ msgstr ""
 msgid "help"
 msgstr "trợ giúp"
 
-#: ../lib/anki/stats.py:280
+#: ../lib/anki/stats.py:325
 msgid "hours"
 msgstr "giờ"
 
-#: ../lib/anki/stats.py:254
+#: ../lib/anki/stats.py:299
 msgid "minutes"
 msgstr "phút"
 
-#: ../lib/anki/stats.py:686
+#: ../lib/anki/stats.py:731
 msgid "mo"
 msgstr "không"
 
-#: ../lib/anki/stats.py:177 ../lib/anki/stats.py:236
+#: ../lib/anki/stats.py:217 ../lib/anki/stats.py:281
 msgid "reviews"
 msgstr "ôn tập"
 
-#: ../lib/anki/consts.py:103
-msgid "type_tag_here"
-msgstr "nhập_nhãn_vào_đây"
-
-#: ../lib/anki/stats.py:686
+#: ../lib/anki/stats.py:731
 msgid "w"
 msgstr "w"
 
-#: ../lib/anki/stats.py:657
+#: ../lib/anki/stats.py:702
 msgid "whole collection"
 msgstr ""
