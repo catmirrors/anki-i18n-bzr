@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: libanki_pl_PL\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2012-10-26 20:12+0900\n"
-"PO-Revision-Date: 2012-10-11 09:58+0000\n"
+"POT-Creation-Date: 2012-10-28 02:20+0900\n"
+"PO-Revision-Date: 2012-10-27 16:22+0000\n"
 "Last-Translator: Piotr Kubowicz <derbeth@interia.pl>\n"
 "Language-Team: polski <pl@li.org>\n"
 "MIME-Version: 1.0\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=n==1 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 "
 "|| n%100>=20) ? 1 : 2;\n"
-"X-Launchpad-Export-Date: 2012-10-27 05:07+0000\n"
+"X-Launchpad-Export-Date: 2012-10-28 04:47+0000\n"
 "X-Generator: Launchpad (build 16194)\n"
 
 #: ../lib/anki/stats.py:601 ../lib/anki/stats.py:608
@@ -25,8 +25,8 @@ msgstr "% Poprawnych"
 
 #: ../lib/anki/stats.py:831
 #, python-format
-msgid "%(a)d %(b)s/day"
-msgstr "%(a)d %(b)s/dzień"
+msgid "%(a)0.1f %(b)s/day"
+msgstr ""
 
 #: ../lib/anki/stats.py:328
 #, python-format
@@ -37,10 +37,11 @@ msgstr "%(tot)s %(unit)s"
 #, python-format
 msgid "%d card"
 msgid_plural "%d cards"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d karta"
+msgstr[1] "%d karty"
+msgstr[2] "%d kart"
 
-#: ../lib/anki/importing/anki2.py:301
+#: ../lib/anki/importing/anki2.py:305
 #: ../lib/anki/importing/supermemo_xml.py:218
 #, python-format
 msgid "%d card imported."
@@ -57,7 +58,7 @@ msgstr[0] "%d karta/minutę"
 msgstr[1] "%d karty/minutę"
 msgstr[2] "%d kart/minutę"
 
-#: ../lib/anki/importing/anki2.py:129
+#: ../lib/anki/importing/anki2.py:131
 #, python-format
 msgid "%d note"
 msgid_plural "%d notes"
@@ -236,15 +237,15 @@ msgstr "'%(row)s' ma %(num1)d pól, oczekiwano %(num2)d"
 #: ../lib/anki/stats.py:164
 #, python-format
 msgid "(%s correct)"
-msgstr ""
+msgstr "(%s poprawnych)"
 
 #: ../lib/anki/stats.py:708
 msgid "1 month"
-msgstr ""
+msgstr "1 miesiąc"
 
 #: ../lib/anki/stats.py:709
 msgid "1 year"
-msgstr ""
+msgstr "1 rok"
 
 #: ../lib/anki/stats.py:605
 msgid "10AM"
@@ -296,7 +297,7 @@ msgstr "Dodana"
 msgid "Again count: %s"
 msgstr ""
 
-#: ../lib/anki/importing/anki2.py:128
+#: ../lib/anki/importing/anki2.py:130
 #, python-format
 msgid "Already in collection: %s."
 msgstr "Już istnieje w kolekcji: %s."
@@ -458,8 +459,9 @@ msgstr "Opóźnienia czasu ponownego wyświetlenia powtórek."
 #, python-format
 msgid "Deleted %d card with missing template."
 msgid_plural "Deleted %d cards with missing template."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Usunięto %d kartę z brakującym szablonem."
+msgstr[1] "Usunięto %d karty z brakującym szablonem."
+msgstr[2] "Usunięto %d kart z brakującym szablonem."
 
 #: ../lib/anki/collection.py:639
 #, python-format
@@ -703,7 +705,7 @@ msgstr "Procentowo"
 #: ../lib/anki/stats.py:707
 #, python-format
 msgid "Period: %s"
-msgstr ""
+msgstr "Okres: %s"
 
 #: ../lib/anki/collection.py:510
 #, python-format
@@ -749,7 +751,7 @@ msgstr "Po prawej"
 #: ../lib/anki/stats.py:705
 #, python-format
 msgid "Scope: %s"
-msgstr ""
+msgstr "Zakres: %s"
 
 #: ../lib/anki/consts.py:64
 msgid "Show new cards after reviews"
@@ -770,7 +772,7 @@ msgstr "Pokaż nowe karty w losowej kolejności"
 #: ../lib/anki/stats.py:159
 #, python-format
 msgid "Studied %(a)s in %(b)s today."
-msgstr ""
+msgstr "Przejrzano dziś %(a)s w %(b)s."
 
 #: ../lib/anki/importing/__init__.py:18
 msgid "Supermemo XML export (*.xml)"
@@ -831,7 +833,7 @@ msgstr ""
 
 #: ../lib/anki/stats.py:135
 msgid "Today"
-msgstr ""
+msgstr "Dzisiaj"
 
 #: ../lib/anki/sched.py:1121
 msgid ""
@@ -882,7 +884,7 @@ msgstr "d"
 
 #: ../lib/anki/stats.py:710
 msgid "deck life"
-msgstr ""
+msgstr "czas życia talii"
 
 #: ../lib/anki/collection.py:511
 msgid "help"
@@ -910,4 +912,4 @@ msgstr "w"
 
 #: ../lib/anki/stats.py:702
 msgid "whole collection"
-msgstr ""
+msgstr "cała kolekcja"
