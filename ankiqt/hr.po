@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: anki\n"
 "Report-Msgid-Bugs-To: FULL NAME <EMAIL@ADDRESS>\n"
-"POT-Creation-Date: 2012-10-26 20:12+0900\n"
+"POT-Creation-Date: 2012-10-28 02:20+0900\n"
 "PO-Revision-Date: 2012-10-25 15:44+0000\n"
 "Last-Translator: Tim Tadić <Unknown>\n"
 "Language-Team: Croatian <hr@li.org>\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
 "n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
-"X-Launchpad-Export-Date: 2012-10-27 05:06+0000\n"
+"X-Launchpad-Export-Date: 2012-10-28 04:46+0000\n"
 "X-Generator: Launchpad (build 16194)\n"
 
 #: ../qt/aqt/sound.py:18
@@ -36,7 +36,7 @@ msgstr " (isklj)"
 msgid " (on)"
 msgstr " (uklj)"
 
-#: ../qt/aqt/importing.py:309
+#: ../qt/aqt/importing.py:302
 msgid ""
 " Even if the DB check reports 'no problems found', a subsequent import "
 "should work."
@@ -58,7 +58,7 @@ msgstr[2] " Ima %d karata."
 msgid "%"
 msgstr "%"
 
-#: ../qt/aqt/browser.py:1158
+#: ../qt/aqt/browser.py:1163
 #, python-format
 msgid "%(a)d of %(b)d note updated"
 msgid_plural "%(a)d of %(b)d notes updated"
@@ -119,7 +119,7 @@ msgstr[0] "%d špil koristi ovu grupu opcija"
 msgstr[1] "%d špila koriste ovu grupu opcija"
 msgstr[2] "%d špilova koristi ovu grupu opcija"
 
-#: ../qt/aqt/browser.py:1200
+#: ../qt/aqt/browser.py:1205
 #, python-format
 msgid "%d group"
 msgid_plural "%d groups"
@@ -127,7 +127,8 @@ msgstr[0] "%d grupa"
 msgstr[1] "%d grupe"
 msgstr[2] "%d grupa"
 
-#: ../qt/aqt/browser.py:1201 ../qt/aqt/browser.py:1207 ../qt/aqt/models.py:66
+#: ../qt/aqt/browser.py:1206 ../qt/aqt/browser.py:1212 ../qt/aqt/fields.py:98
+#: ../qt/aqt/models.py:66
 #, python-format
 msgid "%d note"
 msgid_plural "%d notes"
@@ -135,7 +136,7 @@ msgstr[0] "%d bilješka"
 msgstr[1] "%d bilješke"
 msgstr[2] "%d bilješki"
 
-#: ../qt/aqt/browser.py:506
+#: ../qt/aqt/browser.py:511
 #, python-format
 msgid "%d selected"
 msgid_plural "%d selected"
@@ -294,6 +295,10 @@ msgstr "(susp.)"
 msgid "(typing comparison appears here)"
 msgstr "(usporedba će se prikazati ovdje)"
 
+#: ../qt/aqt/forms/limits.py:69 ../qt/aqt/forms/limits.py:71
+msgid "+"
+msgstr ""
+
 #: ../qt/aqt/forms/customstudy.py:100 ../qt/aqt/forms/customstudy.py:101
 #: ../qt/aqt/forms/customstudy.py:102
 msgid "..."
@@ -311,7 +316,7 @@ msgstr ""
 msgid "/"
 msgstr "/"
 
-#: ../qt/aqt/browser.py:850
+#: ../qt/aqt/browser.py:855
 msgid "0d"
 msgstr "0d"
 
@@ -340,7 +345,7 @@ msgstr "<a href=\"backups\">Otvaranje mape sa sigurnosnim kopijama</a>"
 msgid "<a href='%s'>Visit website</a>"
 msgstr "<a href='%s'>Idi na web stranicu</a>"
 
-#: ../qt/aqt/browser.py:831
+#: ../qt/aqt/browser.py:836
 msgid "<b>%Y-%m-%d</b> @ %H:%M"
 msgstr "<b>%Y-%m-%d</b> @ %H:%M"
 
@@ -448,7 +453,7 @@ msgstr "Naziv profila ne može sadržavati ove znakove: %s"
 msgid "About Anki"
 msgstr "O programu Anki"
 
-#: ../qt/aqt/addcards.py:25 ../qt/aqt/addcards.py:57 ../qt/aqt/browser.py:1480
+#: ../qt/aqt/addcards.py:25 ../qt/aqt/addcards.py:57 ../qt/aqt/browser.py:1485
 #: ../qt/aqt/deckconf.py:69 ../qt/aqt/models.py:35 ../qt/aqt/studydeck.py:30
 #: ../qt/aqt/toolbar.py:39 ../qt/aqt/forms/addcards.py:65
 #: ../qt/aqt/forms/fields.py:103 ../qt/aqt/forms/profiles.py:80
@@ -459,7 +464,7 @@ msgstr "Dodaj"
 msgid "Add (shortcut: ctrl+enter)"
 msgstr "Dodaj (prečac: ctrl+enter)"
 
-#: ../qt/aqt/clayout.py:153 ../qt/aqt/forms/addfield.py:63
+#: ../qt/aqt/clayout.py:153 ../qt/aqt/forms/addfield.py:75
 msgid "Add Field"
 msgstr ""
 
@@ -475,13 +480,17 @@ msgstr "Dodaj novi špil (Ctrl+N)"
 msgid "Add Note Type"
 msgstr "Dodaj vrstu bilješke"
 
-#: ../qt/aqt/browser.py:980 ../qt/aqt/browser.py:1488
+#: ../qt/aqt/browser.py:985 ../qt/aqt/browser.py:1493
 msgid "Add Tags"
 msgstr "Dodaj oznake"
 
 #: ../qt/aqt/clayout.py:65
 msgid "Add new card"
 msgstr "Dodaj novu karticu"
+
+#: ../qt/aqt/forms/addfield.py:81
+msgid "Add to:"
+msgstr ""
 
 #: ../qt/aqt/models.py:144
 #, python-format
@@ -492,7 +501,7 @@ msgstr "Dodaj: %s"
 msgid "Added"
 msgstr "Dodano"
 
-#: ../qt/aqt/browser.py:717
+#: ../qt/aqt/browser.py:722
 msgid "Added Today"
 msgstr "Dodano danas"
 
@@ -500,7 +509,7 @@ msgstr "Dodano danas"
 msgid "Again"
 msgstr "Ponovno"
 
-#: ../qt/aqt/browser.py:719
+#: ../qt/aqt/browser.py:724
 msgid "Again Today"
 msgstr "Ponovno danas"
 
@@ -508,7 +517,7 @@ msgstr "Ponovno danas"
 msgid "All Decks"
 msgstr "Svi špilovi"
 
-#: ../qt/aqt/browser.py:1129
+#: ../qt/aqt/browser.py:1134
 msgid "All Fields"
 msgstr "Sva polja"
 
@@ -633,7 +642,7 @@ msgstr ""
 "Vaš antivirusni program ili vatrozid sprječavaju Anki da se spoji na "
 "internet."
 
-#: ../qt/aqt/browser.py:1437
+#: ../qt/aqt/browser.py:1442
 msgid ""
 "Any cards mapped to nothing will be deleted. If a note has no remaining "
 "cards, it will be lost. Are you sure you want to continue?"
@@ -679,7 +688,7 @@ msgstr "Automatska reprodukcija zvučnog zapisa"
 msgid "Automatically sync on profile open/close"
 msgstr "Automatska sinkronizacija prilikom otvaranja/zatvaranja profila"
 
-#: ../qt/aqt/browser.py:437
+#: ../qt/aqt/browser.py:437 ../qt/aqt/forms/addfield.py:80
 msgid "Back"
 msgstr "Poleđina"
 
@@ -715,7 +724,7 @@ msgstr "Pregled i& instalacija..."
 msgid "Browser"
 msgstr "Preglednik"
 
-#: ../qt/aqt/browser.py:502
+#: ../qt/aqt/browser.py:507
 #, python-format
 msgid "Browser (%(cur)d card shown; %(sel)s)"
 msgid_plural "Browser (%(cur)d cards shown; %(sel)s)"
@@ -731,11 +740,11 @@ msgstr "Opcije preglednika"
 msgid "Build"
 msgstr "Izradi"
 
-#: ../qt/aqt/browser.py:1489
+#: ../qt/aqt/browser.py:1494
 msgid "Bulk Add Tags (Ctrl+Shift+T)"
 msgstr "Skupno dodavanje oznaka (Ctrl+Shift+T)"
 
-#: ../qt/aqt/browser.py:1492
+#: ../qt/aqt/browser.py:1497
 msgid "Bulk Remove Tags (Ctrl+Alt+T)"
 msgstr "Skupno uklanjanje oznaka (Ctrl+Alt+T)"
 
@@ -770,7 +779,7 @@ msgstr "Kartica"
 msgid "Card %d"
 msgstr "Kartica %d"
 
-#: ../qt/aqt/browser.py:1482
+#: ../qt/aqt/browser.py:1487
 msgid "Card Info (Ctrl+Shift+I)"
 msgstr "Informacija o kartici  (Ctrl+Shift+I)"
 
@@ -799,7 +808,7 @@ msgstr "Karta je bila pijavica."
 msgid "Cards"
 msgstr "Kartice"
 
-#: ../qt/aqt/browser.py:946
+#: ../qt/aqt/browser.py:951
 msgid "Cards can't be manually moved into a filtered deck."
 msgstr "Karte se ne mogu ručno premjestiti u filtrirani špil."
 
@@ -817,16 +826,16 @@ msgstr "Kartice..."
 msgid "Change"
 msgstr "Promijeni"
 
-#: ../qt/aqt/browser.py:1360
+#: ../qt/aqt/browser.py:1365
 #, python-format
 msgid "Change %s to:"
 msgstr "Promijeni %s u:"
 
-#: ../qt/aqt/browser.py:940 ../qt/aqt/browser.py:949 ../qt/aqt/browser.py:1486
+#: ../qt/aqt/browser.py:945 ../qt/aqt/browser.py:954 ../qt/aqt/browser.py:1491
 msgid "Change Deck"
 msgstr "Promijeni špil"
 
-#: ../qt/aqt/browser.py:1443 ../qt/aqt/forms/changemodel.py:112
+#: ../qt/aqt/browser.py:1448 ../qt/aqt/forms/changemodel.py:112
 msgid "Change Note Type"
 msgstr "Promijeni vrstu bilješke"
 
@@ -1048,7 +1057,7 @@ msgstr "Ctrl+U"
 msgid "Ctrl+Z"
 msgstr "Ctrl+Z"
 
-#: ../qt/aqt/browser.py:716
+#: ../qt/aqt/browser.py:721
 msgid "Current Deck"
 msgstr "Aktualni špil"
 
@@ -1080,7 +1089,7 @@ msgstr "Prilagođavanje polja"
 msgid "Cut"
 msgstr "Izreži"
 
-#: ../qt/aqt/browser.py:825
+#: ../qt/aqt/browser.py:830
 msgid "Date"
 msgstr "Datum"
 
@@ -1101,10 +1110,6 @@ msgstr "Špil"
 msgid "Deck Override"
 msgstr ""
 
-#: ../qt/aqt/importing.py:297
-msgid "Deck to import into (if blank, will import into current deck):"
-msgstr "Špil za uvoz (ako je prazno, uvozim u trenutni špil):"
-
 #: ../qt/aqt/main.py:1034
 msgid "Deck will be imported when a profile is opened."
 msgstr "Špil neće biti uvezen dok je otvoren profil."
@@ -1118,7 +1123,7 @@ msgstr "Špilovi"
 msgid "Default"
 msgstr "Početna vrijednost"
 
-#: ../qt/aqt/browser.py:1493 ../qt/aqt/clayout.py:327
+#: ../qt/aqt/browser.py:1498 ../qt/aqt/clayout.py:327
 #: ../qt/aqt/deckbrowser.py:252 ../qt/aqt/deckconf.py:71
 #: ../qt/aqt/models.py:39 ../qt/aqt/reviewer.py:696
 #: ../qt/aqt/forms/fields.py:104 ../qt/aqt/forms/profiles.py:82
@@ -1146,11 +1151,11 @@ msgstr "Obriši prazne"
 msgid "Delete Note"
 msgstr "Obriši bilješku"
 
-#: ../qt/aqt/browser.py:921
+#: ../qt/aqt/browser.py:926
 msgid "Delete Notes"
 msgstr "Obriši bilješke"
 
-#: ../qt/aqt/browser.py:990
+#: ../qt/aqt/browser.py:995
 msgid "Delete Tags"
 msgstr "Obriši oznake"
 
@@ -1158,9 +1163,10 @@ msgstr "Obriši oznake"
 msgid "Delete Unused"
 msgstr "Obriši nekorištene"
 
-#: ../qt/aqt/fields.py:97
-msgid "Delete field?"
-msgstr "Obrisati polje?"
+#: ../qt/aqt/fields.py:99
+#, python-format
+msgid "Delete field from %s?"
+msgstr ""
 
 #: ../qt/aqt/models.py:92
 msgid "Delete this note type and all its cards?"
@@ -1228,7 +1234,7 @@ msgstr "Preuzimanje uspješno. Molimo, ponovno pokrenite Anki."
 msgid "Downloading from AnkiWeb..."
 msgstr "Preuzimanje s AnkiWeb-a..."
 
-#: ../qt/aqt/browser.py:444 ../qt/aqt/browser.py:723
+#: ../qt/aqt/browser.py:444 ../qt/aqt/browser.py:728
 #: ../qt/aqt/deckbrowser.py:168
 msgid "Due"
 msgstr "Dug"
@@ -1237,7 +1243,7 @@ msgstr "Dug"
 msgid "E&xit"
 msgstr "I&zlaz"
 
-#: ../qt/aqt/browser.py:446 ../qt/aqt/browser.py:827
+#: ../qt/aqt/browser.py:446 ../qt/aqt/browser.py:832
 msgid "Ease"
 msgstr "Težina"
 
@@ -1312,11 +1318,11 @@ msgstr "Unesite špil za spremanje novih %s karata, ili ostavite prazno:"
 msgid "Enter new card position (1...%s):"
 msgstr "Unesi novu poziciju karte (1...%s):"
 
-#: ../qt/aqt/browser.py:970
+#: ../qt/aqt/browser.py:975
 msgid "Enter tags to add:"
 msgstr "Unesite oznake za dodavanje:"
 
-#: ../qt/aqt/browser.py:991
+#: ../qt/aqt/browser.py:996
 msgid "Enter tags to delete:"
 msgstr "Unesite oznake za brisanje:"
 
@@ -1341,6 +1347,10 @@ msgstr "Izvezi"
 #: ../qt/aqt/exporting.py:30
 msgid "Export..."
 msgstr "Izvoz..."
+
+#: ../qt/aqt/forms/limits.py:68
+msgid "Extend Limits"
+msgstr ""
 
 #: ../qt/aqt/forms/main.py:174
 msgid "F"
@@ -1379,7 +1389,7 @@ msgstr "Preslikavanje polja"
 msgid "Field name:"
 msgstr "Ime polja:"
 
-#: ../qt/aqt/forms/addfield.py:64
+#: ../qt/aqt/forms/addfield.py:77
 msgid "Field:"
 msgstr ""
 
@@ -1418,7 +1428,7 @@ msgstr "Filter"
 msgid "Filter:"
 msgstr "Filter:"
 
-#: ../qt/aqt/browser.py:833
+#: ../qt/aqt/browser.py:838
 msgid "Filtered"
 msgstr "Filtrirano"
 
@@ -1439,7 +1449,7 @@ msgstr "Pronađi duplikate"
 msgid "Find and Re&place..."
 msgstr "&Pronađi i zamijeni..."
 
-#: ../qt/aqt/browser.py:1138 ../qt/aqt/forms/findreplace.py:70
+#: ../qt/aqt/browser.py:1143 ../qt/aqt/forms/findreplace.py:70
 msgid "Find and Replace"
 msgstr "Pronađi i zamijeni"
 
@@ -1455,7 +1465,7 @@ msgstr ""
 msgid "Folder already exists."
 msgstr "Mapa već postoji."
 
-#: ../qt/aqt/forms/addfield.py:65
+#: ../qt/aqt/forms/addfield.py:78
 msgid "Font:"
 msgstr ""
 
@@ -1467,12 +1477,12 @@ msgstr "Podnožje"
 msgid "Form"
 msgstr "Obrazac"
 
-#: ../qt/aqt/browser.py:1202
+#: ../qt/aqt/browser.py:1207
 #, python-format
 msgid "Found %(a)s across %(b)s."
 msgstr "Pronađeno %(a)s u %(b)s."
 
-#: ../qt/aqt/browser.py:436
+#: ../qt/aqt/browser.py:436 ../qt/aqt/forms/addfield.py:76
 msgid "Front"
 msgstr "Prednja strana"
 
@@ -1572,7 +1582,7 @@ msgstr "Uvezi datoteku"
 msgid "Import even if existing note has same first field"
 msgstr "Uvezi iako postojeća bilješka ima isto prvo polje"
 
-#: ../qt/aqt/importing.py:152 ../qt/aqt/importing.py:316
+#: ../qt/aqt/importing.py:152 ../qt/aqt/importing.py:309
 msgid "Import failed.\n"
 msgstr "Uvoz neuspješan.\n"
 
@@ -1620,7 +1630,7 @@ msgstr ""
 msgid "Increase today's review limit by"
 msgstr ""
 
-#: ../qt/aqt/browser.py:1481
+#: ../qt/aqt/browser.py:1486
 msgid "Info"
 msgstr "Informacije"
 
@@ -1632,7 +1642,7 @@ msgstr "Instaliraj dodatak"
 msgid "Interface language:"
 msgstr "Jezik sučelja:"
 
-#: ../qt/aqt/browser.py:445 ../qt/aqt/browser.py:827
+#: ../qt/aqt/browser.py:445 ../qt/aqt/browser.py:832
 msgid "Interval"
 msgstr "Interval"
 
@@ -1644,7 +1654,7 @@ msgstr "Modifikator intervala"
 msgid "Invalid code."
 msgstr "Neispravan kod."
 
-#: ../qt/aqt/importing.py:307
+#: ../qt/aqt/importing.py:300
 msgid "Invalid file. Please run a DB check in Anki 1.2 and try again."
 msgstr ""
 "Neispravna datoteka. Molimo, pokrenite provjeru baze podataka u Ankiju 1.2 i "
@@ -1654,7 +1664,7 @@ msgstr ""
 msgid "Invalid password."
 msgstr "Neispravna lozinka."
 
-#: ../qt/aqt/browser.py:1149
+#: ../qt/aqt/browser.py:1154
 msgid "Invalid regular expression."
 msgstr "Neispravan regularni izraz."
 
@@ -1695,7 +1705,7 @@ msgstr "Promašaji"
 msgid "Last Card"
 msgstr "Zadnja karta"
 
-#: ../qt/aqt/browser.py:833
+#: ../qt/aqt/browser.py:838
 msgid "Learn"
 msgstr "Nauči"
 
@@ -1703,11 +1713,11 @@ msgstr "Nauči"
 msgid "Learn ahead limit"
 msgstr ""
 
-#: ../qt/aqt/browser.py:721 ../qt/aqt/overview.py:146
+#: ../qt/aqt/browser.py:726 ../qt/aqt/overview.py:146
 msgid "Learning"
 msgstr "Učenje"
 
-#: ../qt/aqt/browser.py:726
+#: ../qt/aqt/browser.py:731
 msgid "Leech"
 msgstr "Pijavica"
 
@@ -1756,7 +1766,7 @@ msgstr "Preslikaj u %s"
 msgid "Map to Tags"
 msgstr "Preslikaj u oznake"
 
-#: ../qt/aqt/browser.py:1483
+#: ../qt/aqt/browser.py:1488
 msgid "Mark"
 msgstr "Označi"
 
@@ -1764,11 +1774,11 @@ msgstr "Označi"
 msgid "Mark Note"
 msgstr "Označi bilješku"
 
-#: ../qt/aqt/browser.py:1484
+#: ../qt/aqt/browser.py:1489
 msgid "Mark Note (Ctrl+K)"
 msgstr "Označi bilješku (Ctrl+K)"
 
-#: ../qt/aqt/browser.py:724
+#: ../qt/aqt/browser.py:729
 msgid "Marked"
 msgstr "Označeno"
 
@@ -1796,11 +1806,11 @@ msgstr "Minimalan razmak između susjednih kartica"
 msgid "More"
 msgstr "Više"
 
-#: ../qt/aqt/browser.py:939
+#: ../qt/aqt/browser.py:944
 msgid "Move Cards"
 msgstr "Premjesti karte"
 
-#: ../qt/aqt/browser.py:1487
+#: ../qt/aqt/browser.py:1492
 msgid "Move To Deck (Ctrl+D)"
 msgstr "Premjesti u špil (Ctrl+D)"
 
@@ -1824,7 +1834,7 @@ msgstr "Naziv:"
 msgid "Network"
 msgstr "Mreža"
 
-#: ../qt/aqt/browser.py:720 ../qt/aqt/deckbrowser.py:168
+#: ../qt/aqt/browser.py:725 ../qt/aqt/deckbrowser.py:168
 #: ../qt/aqt/overview.py:145
 msgid "New"
 msgstr "Novo"
@@ -1864,7 +1874,7 @@ msgstr "Novi tip bilješke:"
 msgid "New options group name:"
 msgstr "Novi naziv grupe postavki:"
 
-#: ../qt/aqt/fields.py:109
+#: ../qt/aqt/fields.py:111
 #, python-format
 msgid "New position (1...%d):"
 msgstr "Novi položaj (1...%d):"
@@ -1921,7 +1931,7 @@ msgstr ""
 "Bilješka: ne postoji sigurnosna kopija medijskih datoteka. Napravite "
 "periodično sigurnosno kopiranje svoje Anki mape kako biste bili sigurni."
 
-#: ../qt/aqt/browser.py:862
+#: ../qt/aqt/browser.py:867
 msgid ""
 "Note: Some of the history is missing. For more information, please see the "
 "browser documentation."
@@ -1929,7 +1939,7 @@ msgstr ""
 "Bilješka: Nedostaje jedan dio povijesti. Za više informacija pogledajte "
 "dokumentaciju u pregledniku."
 
-#: ../qt/aqt/browser.py:931
+#: ../qt/aqt/browser.py:936
 msgid "Notes deleted."
 msgstr "Bilješke obrisane."
 
@@ -1937,11 +1947,11 @@ msgstr "Bilješke obrisane."
 msgid "Notes require at least one field."
 msgstr "Bilješka zahtijeva barem jedno polje."
 
-#: ../qt/aqt/browser.py:1357
+#: ../qt/aqt/browser.py:1362
 msgid "Nothing"
 msgstr "Ništa"
 
-#: ../qt/aqt/browser.py:1032
+#: ../qt/aqt/browser.py:1037
 msgid "Only new cards can be repositioned."
 msgstr "Samo novim karticama se može promijeniti položaj."
 
@@ -2013,10 +2023,6 @@ msgstr "Najprije dodajte novu vrstu bilješke."
 msgid "Please be patient; this can take a while."
 msgstr "Molimo budite strpljivi; ovo može potrajati."
 
-#: ../qt/aqt/clayout.py:379
-msgid "Please click in the front or back template first."
-msgstr ""
-
 #: ../qt/aqt/errors.py:56
 msgid "Please connect a microphone."
 msgstr "Molimo, spojite mikrofon."
@@ -2047,7 +2053,7 @@ msgstr "Pokrenite Alati>Održavanje>Prazne kartice"
 msgid "Please select a deck."
 msgstr "Molimo, odaberite špil."
 
-#: ../qt/aqt/browser.py:894
+#: ../qt/aqt/browser.py:899
 msgid "Please select cards from only one note type."
 msgstr "Odaberite kartice iz samo jedne vrste bilježaka."
 
@@ -2104,12 +2110,12 @@ msgstr "Profili"
 msgid "Proxy authentication required."
 msgstr ""
 
-#: ../qt/aqt/browser.py:1040
+#: ../qt/aqt/browser.py:1045
 #, python-format
 msgid "Queue bottom: %d"
 msgstr "Kraj reda: %d"
 
-#: ../qt/aqt/browser.py:1039
+#: ../qt/aqt/browser.py:1044
 #, python-format
 msgid "Queue top: %d"
 msgstr "Početak reda: %d"
@@ -2122,7 +2128,7 @@ msgstr "Izlaz"
 msgid "Randomize order"
 msgstr "Nasumičan redoslijed"
 
-#: ../qt/aqt/browser.py:827
+#: ../qt/aqt/browser.py:832
 msgid "Rating"
 msgstr "Ocjena"
 
@@ -2147,7 +2153,7 @@ msgstr "Snimi zvuk (F5)"
 msgid "Recording...<br>Time: %0.1f"
 msgstr "Snimam...<br>Vrijeme: %0.1f"
 
-#: ../qt/aqt/browser.py:833
+#: ../qt/aqt/browser.py:838
 msgid "Relearn"
 msgstr "Ponovno nauči"
 
@@ -2155,7 +2161,7 @@ msgstr "Ponovno nauči"
 msgid "Remember last input when adding"
 msgstr "Zapamti zadnji unos prilikom dodavanja"
 
-#: ../qt/aqt/browser.py:1491
+#: ../qt/aqt/browser.py:1496
 msgid "Remove Tags"
 msgstr "Ukloni oznake"
 
@@ -2193,7 +2199,7 @@ msgstr "Ponovno reproduciraj zvuk"
 msgid "Replay Own Voice"
 msgstr "Reproducirajte vlastiti glas"
 
-#: ../qt/aqt/browser.py:1045 ../qt/aqt/clayout.py:312
+#: ../qt/aqt/browser.py:1050 ../qt/aqt/clayout.py:312
 #: ../qt/aqt/forms/fields.py:106
 msgid "Reposition"
 msgstr "Premjesti"
@@ -2210,11 +2216,11 @@ msgstr ""
 msgid "Require one or more of these tags:"
 msgstr ""
 
-#: ../qt/aqt/browser.py:834
+#: ../qt/aqt/browser.py:839
 msgid "Resched"
 msgstr "Prerasporedi"
 
-#: ../qt/aqt/browser.py:1064 ../qt/aqt/forms/reschedule.py:76
+#: ../qt/aqt/browser.py:1069 ../qt/aqt/forms/reschedule.py:76
 msgid "Reschedule"
 msgstr "Prerasporedi"
 
@@ -2230,7 +2236,7 @@ msgstr "Nastavi sad"
 msgid "Reverse text direction (RTL)"
 msgstr "Obrnuti smjer teksta (s desna)"
 
-#: ../qt/aqt/browser.py:722 ../qt/aqt/browser.py:833
+#: ../qt/aqt/browser.py:727 ../qt/aqt/browser.py:838
 msgid "Review"
 msgstr "Ponavljanje"
 
@@ -2263,7 +2269,7 @@ msgstr ""
 msgid "Save Image"
 msgstr "Spremi sliku"
 
-#: ../qt/aqt/browser.py:1190 ../qt/aqt/forms/browser.py:253
+#: ../qt/aqt/browser.py:1195 ../qt/aqt/forms/browser.py:253
 #: ../qt/aqt/forms/dyndconf.py:89
 msgid "Search"
 msgstr "Pretraživanje"
@@ -2350,7 +2356,7 @@ msgstr "Prikaži broj preostalih kartica tijekom ponavljanja"
 msgid "Show statistics. Shortcut key: %s"
 msgstr "Pokaži statistike. Kratica: %s"
 
-#: ../qt/aqt/forms/addfield.py:66
+#: ../qt/aqt/forms/addfield.py:79
 msgid "Size:"
 msgstr ""
 
@@ -2366,7 +2372,7 @@ msgstr "Sortiranje polja"
 msgid "Sort by this field in the browser"
 msgstr "Sortiraj prema ovom polju u pregledniku"
 
-#: ../qt/aqt/browser.py:589
+#: ../qt/aqt/browser.py:594
 msgid "Sorting on this column is not supported. Please choose another."
 msgstr "Sortiranje prema ovom stupcu nije podržano. Odaberite drugo."
 
@@ -2415,7 +2421,7 @@ msgstr "Ukloni HTML prilikom umetanja teksta"
 msgid "Studied %(a)s in %(b)s today."
 msgstr "Danas si učio si %(a)s u %(b)s."
 
-#: ../qt/aqt/browser.py:718
+#: ../qt/aqt/browser.py:723
 msgid "Studied Today"
 msgstr "Danas si učio"
 
@@ -2455,7 +2461,7 @@ msgstr "Potpisano (Ctrl+Shift+=)"
 msgid "Superscript (Ctrl+=)"
 msgstr "Natpisano (Ctrl+=)"
 
-#: ../qt/aqt/browser.py:1485 ../qt/aqt/reviewer.py:689
+#: ../qt/aqt/browser.py:1490 ../qt/aqt/reviewer.py:689
 msgid "Suspend"
 msgstr "Suspendiraj"
 
@@ -2467,7 +2473,7 @@ msgstr "Suspendiraj karticu"
 msgid "Suspend Note"
 msgstr "Suspendiraj bilješku"
 
-#: ../qt/aqt/browser.py:725
+#: ../qt/aqt/browser.py:730
 msgid "Suspended"
 msgstr "Suspendirano"
 
@@ -2625,7 +2631,7 @@ msgstr ""
 msgid "There must be at least one profile."
 msgstr "Mora postojati barem jedan profil."
 
-#: ../qt/aqt/browser.py:581
+#: ../qt/aqt/browser.py:586
 msgid ""
 "This column can't be sorted on, but you can search for individual card "
 "types,\n"
@@ -2635,7 +2641,7 @@ msgstr ""
 "kartica,\n"
 "kao što je 'card:Card 1'."
 
-#: ../qt/aqt/browser.py:585
+#: ../qt/aqt/browser.py:590
 msgid ""
 "This column can't be sorted on, but you can search for specific decks\n"
 "by clicking on one on the left."
@@ -2666,7 +2672,7 @@ msgstr ""
 msgid "This is a special deck for studying outside of the normal schedule."
 msgstr ""
 
-#: ../qt/aqt/importing.py:336
+#: ../qt/aqt/importing.py:328
 msgid ""
 "This will delete your existing collection and replace it with the data in "
 "the file you're importing. Are you sure?"
@@ -2682,7 +2688,7 @@ msgstr ""
 "Ovaj čarobnjak će vas provesti kroz aktualizaciju na Anki 2.0.\n"
 "Za jednostavnu aktualizaciju pažljivo pročitajte sljedeće stranice.\n"
 
-#: ../qt/aqt/browser.py:827
+#: ../qt/aqt/browser.py:832
 msgid "Time"
 msgstr "Vrijeme"
 
@@ -2715,6 +2721,10 @@ msgid ""
 "cloze type first, via Edit>Change Note Type."
 msgstr ""
 
+#: ../qt/aqt/forms/limits.py:73
+msgid "To review cards before they are due, please use filter/cram."
+msgstr ""
+
 #: ../qt/aqt/editor.py:714
 msgid ""
 "To use this button, please select the Cloze note type. To learn more, please "
@@ -2722,6 +2732,14 @@ msgid ""
 msgstr ""
 "Za korištenje ove tipke odaberite vrstu bilješke Cloze. Ako želite naučiti "
 "više, kliknite na tipku za pomoć."
+
+#: ../qt/aqt/forms/limits.py:72
+msgid "Today's new card limit"
+msgstr ""
+
+#: ../qt/aqt/forms/limits.py:70
+msgid "Today's review limit"
+msgstr ""
 
 #: ../qt/aqt/forms/findreplace.py:74
 msgid "Treat input as regular expression"
@@ -2731,7 +2749,7 @@ msgstr ""
 msgid "Try not to show sibling cards next to each other"
 msgstr ""
 
-#: ../qt/aqt/browser.py:827 ../qt/aqt/modelchooser.py:27
+#: ../qt/aqt/browser.py:832 ../qt/aqt/modelchooser.py:27
 #: ../qt/aqt/forms/importing.py:106
 msgid "Type"
 msgstr "Vrsta"
@@ -2741,7 +2759,7 @@ msgstr "Vrsta"
 msgid "Type answer: unknown field %s"
 msgstr ""
 
-#: ../qt/aqt/importing.py:313
+#: ../qt/aqt/importing.py:306
 msgid "Unable to import from a read-only file."
 msgstr ""
 
@@ -2849,7 +2867,7 @@ msgid ""
 "media will be synchronized along with your cards when you sync to AnkiWeb."
 msgstr ""
 
-#: ../qt/aqt/browser.py:715
+#: ../qt/aqt/browser.py:720
 msgid "Whole Collection"
 msgstr "Cijeli komplet"
 
@@ -2869,7 +2887,7 @@ msgstr ""
 msgid "You haven't recorded your voice yet."
 msgstr "Još niste snimili svoj glas."
 
-#: ../qt/aqt/browser.py:636
+#: ../qt/aqt/browser.py:641
 msgid "You must have at least one column."
 msgstr "Morate imati barem jedan stupac."
 
