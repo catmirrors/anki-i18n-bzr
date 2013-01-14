@@ -17,14 +17,14 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2013-01-09 22:35+0900\n"
-"PO-Revision-Date: 2013-01-12 18:16+0000\n"
+"PO-Revision-Date: 2013-01-13 11:05+0000\n"
 "Last-Translator: dawn <xiaolove0019+launchpad@gmail.com>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Launchpad-Export-Date: 2013-01-13 04:40+0000\n"
+"X-Launchpad-Export-Date: 2013-01-14 04:39+0000\n"
 "X-Generator: Launchpad (build 16420)\n"
 "Language: \n"
 
@@ -527,7 +527,7 @@ msgstr ""
 msgid ""
 "<b>Backups</b><br>Anki will create a backup of your collection each time it "
 "is closed or synchronized."
-msgstr "<b>备份</b><br>每次关闭和同步之后anki都会进行备份"
+msgstr "<b>备份</b><br>每次关闭和同步之后anki都会对你的数据进行备份"
 
 #: ../dtop/aqt/forms/exporting.py:74
 msgid "<b>Export format</b>:"
@@ -706,16 +706,16 @@ msgstr "所有字段"
 #: ../dtop/aqt/main.py:196
 msgid ""
 "All cards, notes, and media for this profile will be deleted. Are you sure?"
-msgstr ""
+msgstr "本帐户下所有的卡片、笔记、多媒体文件都会被删除，你确定么？"
 
 #: ../dtop/aqt/forms/importing.py:111
 msgid "Allow HTML in fields"
-msgstr ""
+msgstr "允许在字段中使用HTML"
 
 #: ../dtop/anki/importing/anki2.py:97
 #, python-format
 msgid "Already in collection: %s."
-msgstr ""
+msgstr "%s已经收集了。"
 
 #: ../dtop/aqt/editor.py:891
 #, python-format
@@ -724,7 +724,7 @@ msgstr "在打开%s的时候出现了一个错误"
 
 #: ../dtop/aqt/errors.py:65
 msgid "An error occurred in an add-on. Please contact the add-on author.<br>"
-msgstr ""
+msgstr "某个插件出錯了，请联系该插件的作者。"
 
 #: ../dtop/aqt/errors.py:58
 msgid ""
@@ -735,10 +735,16 @@ msgid ""
 "<p>If that doesn't fix the problem, please copy the following<br>\n"
 "into a bug report:"
 msgstr ""
+"出现了一个错误，可能是由某个无害的bug导致的 <br>\n"
+"或者是你的记忆库出现了一个问题\n"
+"<p>为了确定不是你的记忆库出现了问题，请运行\n"
+"<b>工具 > 维护 > 检查数据库</b>.\n"
+"<p>如果没有解决问题，请复制下列内容到<br>\n"
+"到bug报告中："
 
 #: ../dtop/aqt/stats.py:65
 msgid "An image was saved to your desktop."
-msgstr ""
+msgstr "一张图片保存到了你的桌面上"
 
 #: ../dtop/aqt/forms/main.py:141 ../dtop/aqt/forms/setgroup.py:40
 #: ../dtop/aqt/forms/setlang.py:41
@@ -747,7 +753,7 @@ msgstr "Anki"
 
 #: ../dtop/anki/importing/__init__.py:16
 msgid "Anki 1.2 Deck (*.anki)"
-msgstr ""
+msgstr "Anki 1.2版记忆库(*.anki)"
 
 #: ../dtop/aqt/upgrade.py:109
 msgid ""
@@ -756,6 +762,9 @@ msgid ""
 "the upgrade, so if you need to revert to the previous version of Anki, your\n"
 "decks will still be usable."
 msgstr ""
+"anki 2 使用新的格式存储您的记忆库。 这个向导能自动\n"
+"转换您的记忆库格式，并会自动备您的记忆库，确保当\n"
+"您需要恢复到旧版本的Anki时，记记库依然可用。"
 
 #: ../dtop/anki/exporting.py:104
 msgid "Anki 2.0 Deck"
