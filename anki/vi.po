@@ -7,15 +7,15 @@ msgid ""
 msgstr ""
 "Project-Id-Version: anki\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2013-01-16 13:11+0900\n"
-"PO-Revision-Date: 2012-12-30 17:04+0000\n"
+"POT-Creation-Date: 2013-01-18 09:43+0900\n"
+"PO-Revision-Date: 2013-01-21 04:02+0000\n"
 "Last-Translator: Nguyễn Hào Khôi <a4e484b@yahoo.com>\n"
 "Language-Team: Vietnamese <vi@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Launchpad-Export-Date: 2013-01-17 04:42+0000\n"
+"X-Launchpad-Export-Date: 2013-01-22 04:50+0000\n"
 "X-Generator: Launchpad (build 16430)\n"
 "Language: vi\n"
 
@@ -498,8 +498,7 @@ msgstr "<!--về diag--> và"
 #, python-format
 msgid "<!--studied-->%d card"
 msgid_plural "<!--studied-->%d cards"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "<!--studied-->%d thẻ"
 
 #: ../dtop/aqt/forms/preferences.py:219
 msgid "<a href=\"backups\">Open backup folder</a>"
@@ -571,7 +570,7 @@ msgstr ""
 "<b>Đồng bộ hóa</b><br>\n"
 "Hiện đang tắt; nhấp nút đồng bộ trong cửa sổ chính để bật đồng bộ."
 
-#: ../dtop/aqt/sync.py:144
+#: ../dtop/aqt/sync.py:148
 #, python-format
 msgid ""
 "<h1>Account Required</h1>\n"
@@ -685,6 +684,16 @@ msgstr "Đã thêm"
 #: ../dtop/aqt/browser.py:739
 msgid "Added Today"
 msgstr "Đã thêm Hôm nay"
+
+#: ../dtop/aqt/sync.py:138
+msgid ""
+"After syncing, the collection was in an inconsistent state. To fix this "
+"problem, Anki will force a full sync. Please sync again, and choose which "
+"side you would like to keep."
+msgstr ""
+"Sau đồng bộ, bộ sưu tập đã trở nên thiếu nhất quán. Để khắc phục vấn đề này, "
+"Anki buộc phải thực hiện một lần đồng bộ trọn vẹn. Xin vui lòng đồng bộ lại, "
+"rồi chọn bên nào bạn muốn giữ."
 
 #: ../dtop/aqt/reviewer.py:605
 msgid "Again"
@@ -818,7 +827,7 @@ msgstr ""
 msgid "AnkiWeb ID or password was incorrect; please try again."
 msgstr "ID hoặc mật khẩu Anki Web không chính xác; xin vui lòng thử lại."
 
-#: ../dtop/aqt/sync.py:155
+#: ../dtop/aqt/sync.py:159
 msgid "AnkiWeb ID:"
 msgstr "ID AnkiWeb:"
 
@@ -1015,7 +1024,7 @@ msgstr ""
 "như tab, phẩy...v.v Nếu Anki phát hiện không chính xác,\n"
 "bạn có thể nhập vào đây. Dùng \\t để biểu diễn ký tự tab."
 
-#: ../dtop/aqt/sync.py:189
+#: ../dtop/aqt/sync.py:193
 msgid "Cancel"
 msgstr "Hủy"
 
@@ -1344,7 +1353,7 @@ msgstr "Ctrl+U"
 
 #: ../dtop/aqt/forms/browser.py:296
 msgid "Ctrl+W"
-msgstr ""
+msgstr "Ctrl+W"
 
 #: ../dtop/aqt/forms/browser.py:266 ../dtop/aqt/forms/main.py:155
 msgid "Ctrl+Z"
@@ -1558,7 +1567,7 @@ msgstr "Mô tả"
 
 #: ../dtop/aqt/forms/dconf.py:399
 msgid "Description to show on study screen (current deck only):"
-msgstr ""
+msgstr "Mô tả hiển thị trên màn hình học tập (chỉ với bộ thẻ hiện tại):"
 
 #: ../dtop/aqt/forms/dyndconf.py:86 ../dtop/aqt/forms/editaddon.py:42
 #: ../dtop/aqt/forms/editcurrent.py:40
@@ -1574,7 +1583,7 @@ msgstr "Bỏ trường tin"
 msgid "Download failed: %s"
 msgstr "Tải thất bại: %s"
 
-#: ../dtop/aqt/sync.py:188 ../dtop/aqt/sync.py:194
+#: ../dtop/aqt/sync.py:192 ../dtop/aqt/sync.py:198
 msgid "Download from AnkiWeb"
 msgstr "Tải xuống từ AnkiWeb"
 
@@ -1805,7 +1814,7 @@ msgstr "Bộ &lọc"
 
 #: ../dtop/anki/importing/anki1.py:18
 msgid "File is invalid. Please restore from backup."
-msgstr ""
+msgstr "Tập tin không hợp lệ. Xin vui lòng phục hồi từ bản sao lưu."
 
 #: ../dtop/aqt/upgrade.py:252
 msgid "File was missing."
@@ -2121,7 +2130,7 @@ msgstr "Mã không hợp lệ."
 
 #: ../dtop/aqt/importing.py:309
 msgid "Invalid file. Please restore from backup."
-msgstr ""
+msgstr "Tập tin không hợp lệ. Xin vui lòng phục hồi từ bản sao lưu."
 
 #: ../dtop/aqt/main.py:146 ../dtop/aqt/main.py:176
 msgid "Invalid password."
@@ -2250,7 +2259,7 @@ msgstr "Quản lý"
 
 #: ../dtop/aqt/forms/main.py:178
 msgid "Manage Note Types..."
-msgstr ""
+msgstr "Quản lý Kiểu Ghi chú..."
 
 #: ../dtop/aqt/importing.py:22
 #, python-format
@@ -2545,7 +2554,7 @@ msgstr "Thay thế kiểu mẫu mặt trước:"
 msgid "Packaged Anki Deck (*.apkg)"
 msgstr "Bộ thẻ Anki Đóng gói (*.apkg)"
 
-#: ../dtop/aqt/sync.py:159 ../dtop/aqt/forms/profiles.py:78
+#: ../dtop/aqt/sync.py:163 ../dtop/aqt/forms/profiles.py:78
 msgid "Password:"
 msgstr "Mật khẩu:"
 
@@ -2591,6 +2600,8 @@ msgid ""
 "Please connect a microphone, and ensure other programs are not using the "
 "audio device."
 msgstr ""
+"Xin vui lòng gắn micro vào, và chắc chắn rằng những chương trình khác đang "
+"không dùng thiết bị tiếng."
 
 #: ../dtop/anki/collection.py:517
 #, python-format
@@ -2903,6 +2914,8 @@ msgid ""
 "Selected file was not in UTF-8 format. Please see the  importing section of "
 "the manual."
 msgstr ""
+"Tập tin được chọn không có định dạng UTF-8. Xin vui lòng tham khảo mục nhập "
+"vào trong tài liệu hướng dẫn."
 
 #: ../dtop/aqt/forms/taglimit.py:62
 msgid "Selective Study"
@@ -3135,7 +3148,7 @@ msgstr ""
 msgid "Syncing failed; internet offline."
 msgstr "Đồng bộ thất bại; kết nối ngoại tuyến."
 
-#: ../dtop/aqt/sync.py:200
+#: ../dtop/aqt/sync.py:204
 msgid ""
 "Syncing requires the clock on your computer to be set correctly. Please fix "
 "the clock and try again."
@@ -3510,7 +3523,7 @@ msgstr ""
 "Đang nâng cấp bộ thẻ %(a)s trong %(b)s...\n"
 "%(c)s"
 
-#: ../dtop/aqt/sync.py:187 ../dtop/aqt/sync.py:192
+#: ../dtop/aqt/sync.py:191 ../dtop/aqt/sync.py:196
 msgid "Upload to AnkiWeb"
 msgstr "Tải lên AnkiWeb"
 
@@ -3624,7 +3637,7 @@ msgstr "Trẻ+Học"
 msgid "Your Decks"
 msgstr "Bộ thẻ của Bạn"
 
-#: ../dtop/aqt/sync.py:180
+#: ../dtop/aqt/sync.py:184
 msgid ""
 "Your decks here and on AnkiWeb differ in such a way that they can't be "
 "merged together, so it's necessary to overwrite the decks on one side with "

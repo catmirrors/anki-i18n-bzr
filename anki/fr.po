@@ -8,15 +8,15 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Anki 0.3\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2013-01-16 13:11+0900\n"
-"PO-Revision-Date: 2013-01-05 16:58+0000\n"
-"Last-Translator: Guillaume Siraux <guillaume.siraux@hotmail.com>\n"
+"POT-Creation-Date: 2013-01-18 09:43+0900\n"
+"PO-Revision-Date: 2013-01-20 23:30+0000\n"
+"Last-Translator: Etienne Ruedin <Unknown>\n"
 "Language-Team: LMS <anki_tradu@laurentsteffan.com>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
-"X-Launchpad-Export-Date: 2013-01-17 04:41+0000\n"
+"X-Launchpad-Export-Date: 2013-01-22 04:50+0000\n"
 "X-Generator: Launchpad (build 16430)\n"
 "X-Poedit-Country: FRANCE\n"
 "Language: \n"
@@ -84,8 +84,8 @@ msgstr "%(tot)s %(unit)s"
 #, python-format
 msgid "%d card"
 msgid_plural "%d cards"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d carte"
+msgstr[1] "%d cartes"
 
 #: ../dtop/aqt/main.py:920
 #, python-format
@@ -533,8 +533,8 @@ msgstr "<!--about diag--> et"
 #, python-format
 msgid "<!--studied-->%d card"
 msgid_plural "<!--studied-->%d cards"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d carte  <!--studied-->"
+msgstr[1] "%d cartes  <!--studied-->"
 
 #: ../dtop/aqt/forms/preferences.py:219
 msgid "<a href=\"backups\">Open backup folder</a>"
@@ -607,7 +607,7 @@ msgstr ""
 "Désactivée pour le moment ; pour l’activer cliquez sur le bouton de "
 "synchronisation dans la fenêtre principale."
 
-#: ../dtop/aqt/sync.py:144
+#: ../dtop/aqt/sync.py:148
 #, python-format
 msgid ""
 "<h1>Account Required</h1>\n"
@@ -724,6 +724,13 @@ msgstr "Ajouté"
 #: ../dtop/aqt/browser.py:739
 msgid "Added Today"
 msgstr "Ajouté aujourd’hui"
+
+#: ../dtop/aqt/sync.py:138
+msgid ""
+"After syncing, the collection was in an inconsistent state. To fix this "
+"problem, Anki will force a full sync. Please sync again, and choose which "
+"side you would like to keep."
+msgstr ""
 
 #: ../dtop/aqt/reviewer.py:605
 msgid "Again"
@@ -864,7 +871,7 @@ msgstr ""
 "Votre identifiant Ankiweb ou votre mot de passe sont incorrects. Merci de "
 "réessayer."
 
-#: ../dtop/aqt/sync.py:155
+#: ../dtop/aqt/sync.py:159
 msgid "AnkiWeb ID:"
 msgstr "Identifiant Anki :"
 
@@ -1028,7 +1035,7 @@ msgstr[1] "Explorateur (%(cur)d cartes affichées ; %(sel)s)"
 
 #: ../dtop/aqt/clayout.py:323 ../dtop/aqt/forms/browserdisp.py:72
 msgid "Browser Appearance"
-msgstr ""
+msgstr "Apparence du navigateur"
 
 #: ../dtop/aqt/forms/browseropts.py:71
 msgid "Browser Options"
@@ -1065,7 +1072,7 @@ msgstr ""
 "se trompe, le caractère peut être entré manuellement ici.\n"
 "Pour écrire une tabulation, entrez \\t."
 
-#: ../dtop/aqt/sync.py:189
+#: ../dtop/aqt/sync.py:193
 msgid "Cancel"
 msgstr "Annuler"
 
@@ -1126,7 +1133,7 @@ msgstr ""
 
 #: ../dtop/anki/exporting.py:42
 msgid "Cards in Plain Text"
-msgstr ""
+msgstr "Cartes avec texte en clair"
 
 #: ../dtop/aqt/overview.py:97
 msgid ""
@@ -1497,7 +1504,7 @@ msgstr "Intervalles décroissants"
 #: ../dtop/anki/storage.py:292 ../dtop/aqt/deckchooser.py:41
 #: ../dtop/aqt/deckchooser.py:44 ../dtop/aqt/deckchooser.py:63
 msgid "Default"
-msgstr ""
+msgstr "Par défaut"
 
 #: ../dtop/anki/stats.py:449
 msgid "Delays until reviews are shown again."
@@ -1631,7 +1638,7 @@ msgstr "Supprimer le champ"
 msgid "Download failed: %s"
 msgstr "Le téléchargement a échoué : %s"
 
-#: ../dtop/aqt/sync.py:188 ../dtop/aqt/sync.py:194
+#: ../dtop/aqt/sync.py:192 ../dtop/aqt/sync.py:198
 msgid "Download from AnkiWeb"
 msgstr "Télécharger depuis Ankiweb"
 
@@ -1865,7 +1872,7 @@ msgstr "&Sélection"
 
 #: ../dtop/anki/importing/anki1.py:18
 msgid "File is invalid. Please restore from backup."
-msgstr ""
+msgstr "Fichier est invalid. Veuillez restaurer de la sauvegarde."
 
 #: ../dtop/aqt/upgrade.py:252
 msgid "File was missing."
@@ -1964,7 +1971,7 @@ msgstr "%(a)s doublons parmi %(b)s."
 #: ../dtop/anki/stdmodels.py:38 ../dtop/anki/stdmodels.py:55
 #: ../dtop/aqt/browser.py:451 ../dtop/aqt/forms/addfield.py:76
 msgid "Front"
-msgstr ""
+msgstr "Recto"
 
 #: ../dtop/aqt/forms/preview.py:42
 msgid "Front Preview"
@@ -2182,7 +2189,7 @@ msgstr "Code invalide."
 
 #: ../dtop/aqt/importing.py:309
 msgid "Invalid file. Please restore from backup."
-msgstr ""
+msgstr "Fichier invalid. Veuillez restaurer de la sauvegarde."
 
 #: ../dtop/aqt/main.py:146 ../dtop/aqt/main.py:176
 msgid "Invalid password."
@@ -2241,7 +2248,7 @@ msgstr "Les derniers ajouts d’abord"
 #: ../dtop/anki/stats.py:272 ../dtop/anki/stats.py:286
 #: ../dtop/aqt/browser.py:857
 msgid "Learn"
-msgstr ""
+msgstr "Apprendre"
 
 #: ../dtop/aqt/forms/preferences.py:204
 msgid "Learn ahead limit"
@@ -2608,7 +2615,7 @@ msgstr ""
 msgid "Packaged Anki Deck (*.apkg)"
 msgstr "Paquet ANKI empaqueté (*.apkg)"
 
-#: ../dtop/aqt/sync.py:159 ../dtop/aqt/forms/profiles.py:78
+#: ../dtop/aqt/sync.py:163 ../dtop/aqt/forms/profiles.py:78
 msgid "Password:"
 msgstr "Mot de passe :"
 
@@ -2654,6 +2661,8 @@ msgid ""
 "Please connect a microphone, and ensure other programs are not using the "
 "audio device."
 msgstr ""
+"Veuillez connecter le microphone et rassurez-vous que le dispositif audio "
+"n'est pas utilisé par un autre logiciel."
 
 #: ../dtop/anki/collection.py:517
 #, python-format
@@ -2969,6 +2978,8 @@ msgid ""
 "Selected file was not in UTF-8 format. Please see the  importing section of "
 "the manual."
 msgstr ""
+"Le fichier séléctionné n'est pas en format UTF-8. Veuillez lire le chapitre "
+"sur l'importation dans le manuel."
 
 #: ../dtop/aqt/forms/taglimit.py:62
 msgid "Selective Study"
@@ -3007,7 +3018,7 @@ msgstr "Raccourci : %s"
 #: ../dtop/anki/template/hint.py:17
 #, python-format
 msgid "Show %s"
-msgstr ""
+msgstr "Afficher %s"
 
 #: ../dtop/aqt/reviewer.py:567
 msgid "Show Answer"
@@ -3201,7 +3212,7 @@ msgstr ""
 msgid "Syncing failed; internet offline."
 msgstr "La synchronisation a échoué car vous êtes hors-ligne."
 
-#: ../dtop/aqt/sync.py:200
+#: ../dtop/aqt/sync.py:204
 msgid ""
 "Syncing requires the clock on your computer to be set correctly. Please fix "
 "the clock and try again."
@@ -3586,7 +3597,7 @@ msgstr ""
 "Mise à niveau du paquet %(a)s sur %(b)s…\n"
 "%(c)s"
 
-#: ../dtop/aqt/sync.py:187 ../dtop/aqt/sync.py:192
+#: ../dtop/aqt/sync.py:191 ../dtop/aqt/sync.py:196
 msgid "Upload to AnkiWeb"
 msgstr "Envoyer vers Ankiweb"
 
@@ -3705,7 +3716,7 @@ msgstr "Récentes"
 msgid "Your Decks"
 msgstr "Vos paquets"
 
-#: ../dtop/aqt/sync.py:180
+#: ../dtop/aqt/sync.py:184
 msgid ""
 "Your decks here and on AnkiWeb differ in such a way that they can't be "
 "merged together, so it's necessary to overwrite the decks on one side with "

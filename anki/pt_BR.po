@@ -14,15 +14,15 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Anki 0.9.7.7\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2013-01-16 13:11+0900\n"
-"PO-Revision-Date: 2013-01-13 19:02+0000\n"
+"POT-Creation-Date: 2013-01-18 09:43+0900\n"
+"PO-Revision-Date: 2013-01-21 04:00+0000\n"
 "Last-Translator: Savio <saviocruz@gmail.com>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
-"X-Launchpad-Export-Date: 2013-01-17 04:42+0000\n"
+"X-Launchpad-Export-Date: 2013-01-22 04:50+0000\n"
 "X-Generator: Launchpad (build 16430)\n"
 "X-Poedit-Country: BRAZIL\n"
 "Language: \n"
@@ -538,8 +538,8 @@ msgstr "<!--sobre diag--> e"
 #, python-format
 msgid "<!--studied-->%d card"
 msgid_plural "<!--studied-->%d cards"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "<!--studied-->%d cartão"
+msgstr[1] "<!--studied-->%d cartões"
 
 #: ../dtop/aqt/forms/preferences.py:219
 msgid "<a href=\"backups\">Open backup folder</a>"
@@ -612,7 +612,7 @@ msgstr ""
 "Não ativada agora; clique no botão de sincronização na janela principal para "
 "ativá-la."
 
-#: ../dtop/aqt/sync.py:144
+#: ../dtop/aqt/sync.py:148
 #, python-format
 msgid ""
 "<h1>Account Required</h1>\n"
@@ -728,6 +728,16 @@ msgstr "Adicionado"
 #: ../dtop/aqt/browser.py:739
 msgid "Added Today"
 msgstr "Adicionado hoje"
+
+#: ../dtop/aqt/sync.py:138
+msgid ""
+"After syncing, the collection was in an inconsistent state. To fix this "
+"problem, Anki will force a full sync. Please sync again, and choose which "
+"side you would like to keep."
+msgstr ""
+"Após a sincronização, a coleção ficou inconsistente. Para corrigir este "
+"problema, o Anki forçará uma sincronização completa. Por favor, sincronize "
+"de novo e escolha qual lado você prefere manter."
 
 #: ../dtop/aqt/reviewer.py:605
 msgid "Again"
@@ -867,7 +877,7 @@ msgid "AnkiWeb ID or password was incorrect; please try again."
 msgstr ""
 "O Usuário AnkiWeb ou senha está incorreto; por favor, tente outra vez."
 
-#: ../dtop/aqt/sync.py:155
+#: ../dtop/aqt/sync.py:159
 msgid "AnkiWeb ID:"
 msgstr "Usuário AnkiWeb:"
 
@@ -1068,7 +1078,7 @@ msgstr ""
 "um tab, vírgula, etc. Se Anki estiver detectando incorretamente,\n"
 "você pode digitá-lo aqui. Use \\t para representar tab."
 
-#: ../dtop/aqt/sync.py:189
+#: ../dtop/aqt/sync.py:193
 msgid "Cancel"
 msgstr "Cancelar"
 
@@ -1402,7 +1412,7 @@ msgstr "Ctrl+U"
 
 #: ../dtop/aqt/forms/browser.py:296
 msgid "Ctrl+W"
-msgstr ""
+msgstr "Ctrl+W"
 
 #: ../dtop/aqt/forms/browser.py:266 ../dtop/aqt/forms/main.py:155
 msgid "Ctrl+Z"
@@ -1636,7 +1646,7 @@ msgstr "Descartar campo"
 msgid "Download failed: %s"
 msgstr "Falha no download: %s"
 
-#: ../dtop/aqt/sync.py:188 ../dtop/aqt/sync.py:194
+#: ../dtop/aqt/sync.py:192 ../dtop/aqt/sync.py:198
 msgid "Download from AnkiWeb"
 msgstr "Baixar do AnkiWeb"
 
@@ -2613,7 +2623,7 @@ msgstr "Substituir modelo da frente:"
 msgid "Packaged Anki Deck (*.apkg)"
 msgstr "Baralho Anki Empacotado (*.apkg)"
 
-#: ../dtop/aqt/sync.py:159 ../dtop/aqt/forms/profiles.py:78
+#: ../dtop/aqt/sync.py:163 ../dtop/aqt/forms/profiles.py:78
 msgid "Password:"
 msgstr "Senha:"
 
@@ -2977,6 +2987,8 @@ msgid ""
 "Selected file was not in UTF-8 format. Please see the  importing section of "
 "the manual."
 msgstr ""
+"O arquivo selecionado não estava no formato UTF-8. Por favor verifique a "
+"seção sobre importação do manual."
 
 #: ../dtop/aqt/forms/taglimit.py:62
 msgid "Selective Study"
@@ -3210,7 +3222,7 @@ msgstr ""
 msgid "Syncing failed; internet offline."
 msgstr "Falha na sincronização; internet offline."
 
-#: ../dtop/aqt/sync.py:200
+#: ../dtop/aqt/sync.py:204
 msgid ""
 "Syncing requires the clock on your computer to be set correctly. Please fix "
 "the clock and try again."
@@ -3588,7 +3600,7 @@ msgstr ""
 "Atualizando baralho %(a)s de %(b)s...\n"
 "%(c)s"
 
-#: ../dtop/aqt/sync.py:187 ../dtop/aqt/sync.py:192
+#: ../dtop/aqt/sync.py:191 ../dtop/aqt/sync.py:196
 msgid "Upload to AnkiWeb"
 msgstr "Enviar para o AnkiWeb"
 
@@ -3706,7 +3718,7 @@ msgstr "Jovem+Novo"
 msgid "Your Decks"
 msgstr "Seus Baralhos"
 
-#: ../dtop/aqt/sync.py:180
+#: ../dtop/aqt/sync.py:184
 msgid ""
 "Your decks here and on AnkiWeb differ in such a way that they can't be "
 "merged together, so it's necessary to overwrite the decks on one side with "
@@ -3762,7 +3774,7 @@ msgstr "baralho"
 
 #: ../dtop/anki/stats.py:708 ../dtop/aqt/forms/stats.py:82
 msgid "deck life"
-msgstr "vida do baralho"
+msgstr "sempre"
 
 #: ../dtop/anki/collection.py:518
 msgid "help"

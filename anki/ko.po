@@ -7,16 +7,16 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2013-01-16 13:11+0900\n"
-"PO-Revision-Date: 2013-01-16 14:29+0000\n"
+"POT-Creation-Date: 2013-01-18 09:43+0900\n"
+"PO-Revision-Date: 2013-01-22 00:21+0000\n"
 "Last-Translator: jnnk <Unknown>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Launchpad-Export-Date: 2013-01-17 04:41+0000\n"
-"X-Generator: Launchpad (build 16430)\n"
+"X-Launchpad-Export-Date: 2013-01-23 04:59+0000\n"
+"X-Generator: Launchpad (build 16441)\n"
 "Language: \n"
 
 #: ../dtop/aqt/sound.py:18
@@ -567,7 +567,7 @@ msgstr ""
 "<b>동기화</b><br>\n"
 "현재 사용하지 않고 있습니다. 프로그램 기본 창에서 동기화 버튼을 눌러서 활성화하세요."
 
-#: ../dtop/aqt/sync.py:144
+#: ../dtop/aqt/sync.py:148
 #, python-format
 msgid ""
 "<h1>Account Required</h1>\n"
@@ -676,6 +676,13 @@ msgstr "추가됨"
 #: ../dtop/aqt/browser.py:739
 msgid "Added Today"
 msgstr "오늘 추가"
+
+#: ../dtop/aqt/sync.py:138
+msgid ""
+"After syncing, the collection was in an inconsistent state. To fix this "
+"problem, Anki will force a full sync. Please sync again, and choose which "
+"side you would like to keep."
+msgstr ""
 
 #: ../dtop/aqt/reviewer.py:605
 msgid "Again"
@@ -801,7 +808,7 @@ msgstr "옛 설정 파일을 열 수 없습니다. 파일>가져오기를 선택
 msgid "AnkiWeb ID or password was incorrect; please try again."
 msgstr "앙키웹 아이디나 비밀번호가 틀렸습니다. 다시 시도하세요."
 
-#: ../dtop/aqt/sync.py:155
+#: ../dtop/aqt/sync.py:159
 msgid "AnkiWeb ID:"
 msgstr "앙키웹 아이디:"
 
@@ -991,7 +998,7 @@ msgstr ""
 "만약 앙키가 구분 문자를 제대로 감지하지 못한다면,\n"
 "이곳에 구분 문자를 직접 입력하세요. 탭은 \\t로 표현하세요."
 
-#: ../dtop/aqt/sync.py:189
+#: ../dtop/aqt/sync.py:193
 msgid "Cancel"
 msgstr "취소"
 
@@ -1142,11 +1149,11 @@ msgstr "입력한 내용을 포기하고 창을 닫을까요?"
 #: ../dtop/anki/stdmodels.py:66 ../dtop/anki/stdmodels.py:73
 #: ../dtop/anki/stdmodels.py:86 ../dtop/anki/storage.py:186
 msgid "Cloze"
-msgstr "빈칸 채우기"
+msgstr "빈칸"
 
 #: ../dtop/aqt/editor.py:425
 msgid "Cloze deletion (Ctrl+Shift+C)"
-msgstr "빈칸 채우기 (Ctrl+Shift+C)"
+msgstr "빈칸 뚫기 (Ctrl+Shift+C)"
 
 #: ../dtop/aqt/forms/getaddons.py:52
 msgid "Code:"
@@ -1419,7 +1426,7 @@ msgstr "복습 간격이 긴 것부터"
 #: ../dtop/anki/storage.py:292 ../dtop/aqt/deckchooser.py:41
 #: ../dtop/aqt/deckchooser.py:44 ../dtop/aqt/deckchooser.py:63
 msgid "Default"
-msgstr ""
+msgstr "기본"
 
 #: ../dtop/anki/stats.py:449
 msgid "Delays until reviews are shown again."
@@ -1546,7 +1553,7 @@ msgstr "필드 제거"
 msgid "Download failed: %s"
 msgstr "다운로드 실패: %s"
 
-#: ../dtop/aqt/sync.py:188 ../dtop/aqt/sync.py:194
+#: ../dtop/aqt/sync.py:192 ../dtop/aqt/sync.py:198
 msgid "Download from AnkiWeb"
 msgstr "앙키웹에서 다운로드"
 
@@ -1660,7 +1667,7 @@ msgstr "End"
 #: ../dtop/aqt/clayout.py:359
 #, python-format
 msgid "Enter deck to place new %s cards in, or leave blank:"
-msgstr "새 %s 카드를 넣을 뭉치를 입력하거나, 빈 칸으로 남겨 두세요:"
+msgstr "%s의 새로운 카드를 넣을 뭉치를 입력하거나, 빈 칸으로 남겨 두세요:"
 
 #: ../dtop/aqt/clayout.py:254
 #, python-format
@@ -1773,7 +1780,7 @@ msgstr "필드..."
 
 #: ../dtop/aqt/forms/browser.py:285
 msgid "Fil&ters"
-msgstr "필터(&T)"
+msgstr "분류(&T)"
 
 #: ../dtop/anki/importing/anki1.py:18
 msgid "File is invalid. Please restore from backup."
@@ -1802,11 +1809,11 @@ msgstr "여과된 묶음 %d"
 
 #: ../dtop/aqt/forms/browser.py:289
 msgid "Find &Duplicates..."
-msgstr "중복된 내용 찾기(&D)..."
+msgstr "중복된 항목 찾기(&D)..."
 
 #: ../dtop/aqt/forms/finddupes.py:64
 msgid "Find Duplicates"
-msgstr "중복된 내용 찾기"
+msgstr "중복된 항목 찾기"
 
 #: ../dtop/aqt/forms/browser.py:282
 msgid "Find and Re&place..."
@@ -1903,7 +1910,7 @@ msgstr "생성된 일시: %s"
 
 #: ../dtop/aqt/deckbrowser.py:314
 msgid "Get Shared"
-msgstr "공개 뭉치"
+msgstr "공유 뭉치 받기"
 
 #: ../dtop/aqt/reviewer.py:608 ../dtop/aqt/reviewer.py:610
 #: ../dtop/aqt/reviewer.py:612
@@ -2507,7 +2514,7 @@ msgstr "앞면 서식 교체:"
 msgid "Packaged Anki Deck (*.apkg)"
 msgstr "앙키 뭉치 꾸러미 (*.apkg)"
 
-#: ../dtop/aqt/sync.py:159 ../dtop/aqt/forms/profiles.py:78
+#: ../dtop/aqt/sync.py:163 ../dtop/aqt/forms/profiles.py:78
 msgid "Password:"
 msgstr "비밀번호:"
 
@@ -2557,7 +2564,7 @@ msgstr "마이크를 연결하고, 다른 프로그램이 오디오 장치를 �
 #: ../dtop/anki/collection.py:517
 #, python-format
 msgid "Please edit this note and add some cloze deletions. (%s)"
-msgstr "노트를 편집해서 빈칸 채우기를 넣으세요. (%s)"
+msgstr "노트를 편집해서 빈칸을 뚫으세요. (%s)"
 
 #: ../dtop/aqt/main.py:1052
 msgid "Please ensure a profile is open and Anki is not busy, then try again."
@@ -2679,7 +2686,7 @@ msgstr "다시 만들기"
 
 #: ../dtop/aqt/reviewer.py:663
 msgid "Record Own Voice"
-msgstr "직접 음성 녹음"
+msgstr "음성 녹음"
 
 #: ../dtop/aqt/editor.py:433
 msgid "Record audio (F5)"
@@ -2697,7 +2704,7 @@ msgstr "다시 익힘"
 
 #: ../dtop/aqt/forms/fields.py:109
 msgid "Remember last input when adding"
-msgstr "카드를 추가할 때 이전 입력 내용 유지"
+msgstr "이전에 입력한 내용 유지"
 
 #: ../dtop/aqt/browser.py:1514
 msgid "Remove Tags"
@@ -2729,11 +2736,11 @@ msgstr "뭉치 이름 변경"
 
 #: ../dtop/aqt/reviewer.py:662
 msgid "Replay Audio"
-msgstr "오디오 다시 듣기"
+msgstr "오디오 재생"
 
 #: ../dtop/aqt/reviewer.py:664
 msgid "Replay Own Voice"
-msgstr "녹음한 음성 다시 듣기"
+msgstr "음성 재생"
 
 #: ../dtop/aqt/browser.py:1068 ../dtop/aqt/clayout.py:312
 #: ../dtop/aqt/forms/fields.py:106
@@ -2775,7 +2782,7 @@ msgstr "글씨 좌우 뒤집기 (RTL)"
 #: ../dtop/aqt/main.py:628
 #, python-format
 msgid "Reverted to state prior to '%s'."
-msgstr ""
+msgstr "'%s' 이전 상태도 되돌리기"
 
 #: ../dtop/anki/collection.py:597 ../dtop/aqt/browser.py:744
 #: ../dtop/aqt/browser.py:857
@@ -3095,7 +3102,7 @@ msgstr ""
 msgid "Syncing failed; internet offline."
 msgstr "동기화 실패: 인터넷이 연결되지 않음."
 
-#: ../dtop/aqt/sync.py:200
+#: ../dtop/aqt/sync.py:204
 msgid ""
 "Syncing requires the clock on your computer to be set correctly. Please fix "
 "the clock and try again."
@@ -3289,7 +3296,7 @@ msgstr "이것은 정상 복습 일정에서 벗어난 공부를 할 때 사용�
 
 #: ../dtop/aqt/models.py:130
 msgid "This is a {{c1::sample}} cloze deletion."
-msgstr "이것은 빈칸 채우기 {{c1::예시}}입니다."
+msgstr "이것은 빈칸 뚫기 {{c1::견본}}입니다."
 
 #: ../dtop/aqt/importing.py:336
 msgid ""
@@ -3334,7 +3341,7 @@ msgstr "암호로 보호된 프로필로 뭉치를 가져오려면, 먼저 해�
 msgid ""
 "To make a cloze deletion on an existing note, you need to change it to a "
 "cloze type first, via Edit>Change Note Type."
-msgstr "이미 존재하는 노트에 빈칸 채우기를 만들려면, 편집>노트 유형 바꾸기를 통해서 빈칸 채우기 유형으로 먼저 바꾸어야 합니다."
+msgstr "이미 존재하는 노트에 빈칸 뚫기를 만들려면, 편집>노트 유형 바꾸기를 통해서 빈칸 뚫기 유형으로 먼저 바꾸어야 합니다."
 
 #: ../dtop/anki/sched.py:1167
 msgid ""
@@ -3345,7 +3352,7 @@ msgstr "정상 복습 일정을 벗어나 공부를 하고 싶다면, 아래에 
 msgid ""
 "To use this button, please select the Cloze note type. To learn more, please "
 "click the help button."
-msgstr "이 버튼을 사용하려면, 빈칸 채우기 노트 유형을 선택하세요. 자세한 설명을 보려면 도움말 버튼을 클릭하세요."
+msgstr "이 버튼을 사용하려면, 빈칸 뚫기 노트 유형을 선택하세요. 자세한 설명을 보려면 도움말 버튼을 클릭하세요."
 
 #: ../dtop/anki/stats.py:133
 msgid "Today"
@@ -3445,7 +3452,7 @@ msgstr ""
 "뭉치 업그레이드 중 %(a)s/%(b)s...\n"
 "%(c)s"
 
-#: ../dtop/aqt/sync.py:187 ../dtop/aqt/sync.py:192
+#: ../dtop/aqt/sync.py:191 ../dtop/aqt/sync.py:196
 msgid "Upload to AnkiWeb"
 msgstr "앙키웹으로 업로드"
 
@@ -3554,7 +3561,7 @@ msgstr "어린 카드 + 익힘 카드"
 msgid "Your Decks"
 msgstr "기존 뭉치"
 
-#: ../dtop/aqt/sync.py:180
+#: ../dtop/aqt/sync.py:184
 msgid ""
 "Your decks here and on AnkiWeb differ in such a way that they can't be "
 "merged together, so it's necessary to overwrite the decks on one side with "
