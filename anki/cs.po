@@ -15,14 +15,14 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2013-02-09 08:42+0900\n"
-"PO-Revision-Date: 2013-02-14 14:22+0000\n"
+"PO-Revision-Date: 2013-02-15 12:22+0000\n"
 "Last-Translator: Petr Kvasil <kvasil@seznam.cz>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
-"X-Launchpad-Export-Date: 2013-02-15 04:40+0000\n"
+"X-Launchpad-Export-Date: 2013-02-16 05:00+0000\n"
 "X-Generator: Launchpad (build 16491)\n"
 "Language: \n"
 
@@ -618,7 +618,7 @@ msgstr "<b>V</b>:"
 
 #: ../dtop/aqt/forms/exporting.py:75
 msgid "<b>Include</b>:"
-msgstr ""
+msgstr "<b>Zahrnout</b>:"
 
 #: ../dtop/aqt/forms/browseropts.py:74
 msgid "<b>Line Size</b>:"
@@ -936,7 +936,7 @@ msgstr ""
 #: ../dtop/anki/importing/noteimp.py:130
 #, python-format
 msgid "Appeared twice in file: %s"
-msgstr ""
+msgstr "Duplicitní kartičky: %s"
 
 #: ../dtop/aqt/deckbrowser.py:302
 #, python-format
@@ -1020,11 +1020,11 @@ msgstr "Základní"
 
 #: ../dtop/anki/stdmodels.py:35
 msgid "Basic (and reversed card)"
-msgstr ""
+msgstr "Základní (plus obrácená karta)"
 
 #: ../dtop/anki/stdmodels.py:50
 msgid "Basic (optional reversed card)"
-msgstr ""
+msgstr "Základní (plus volitelná obrácená karta)"
 
 #: ../dtop/aqt/editor.py:406
 msgid "Bold text (Ctrl+B)"
@@ -1036,7 +1036,7 @@ msgstr "Prohlížet"
 
 #: ../dtop/aqt/forms/main.py:162
 msgid "Browse && Install..."
-msgstr ""
+msgstr "Procházet && Instalovat..."
 
 #: ../dtop/aqt/forms/browser.py:257
 msgid "Browser"
@@ -1064,11 +1064,11 @@ msgstr "Sestavit"
 
 #: ../dtop/aqt/browser.py:1518
 msgid "Bulk Add Tags (Ctrl+Shift+T)"
-msgstr ""
+msgstr "Hromadné přidání štítků (Ctrl+Shift+T)"
 
 #: ../dtop/aqt/browser.py:1521
 msgid "Bulk Remove Tags (Ctrl+Alt+T)"
-msgstr ""
+msgstr "Hromadné odebrání štítků (Ctrl+Alt+T)"
 
 #: ../dtop/aqt/reviewer.py:721
 msgid "Bury"
@@ -1090,7 +1090,7 @@ msgstr ""
 
 #: ../dtop/aqt/sync.py:193
 msgid "Cancel"
-msgstr "Zrušit"
+msgstr "Storno"
 
 #: ../dtop/aqt/browser.py:457
 msgid "Card"
@@ -1119,7 +1119,7 @@ msgstr "Seznam karet"
 
 #: ../dtop/anki/stats.py:55
 msgid "Card Type"
-msgstr "Typ karet"
+msgstr "Typ karty"
 
 #: ../dtop/aqt/clayout.py:28
 msgid "Card Types"
@@ -1459,7 +1459,7 @@ msgstr "Vlastní studium"
 
 #: ../dtop/aqt/customstudy.py:111 ../dtop/aqt/customstudy.py:123
 msgid "Custom Study Session"
-msgstr ""
+msgstr "Vlastní studijní sezení"
 
 #: ../dtop/aqt/forms/dyndconf.py:93
 msgid "Custom steps (in minutes)"
@@ -1602,8 +1602,9 @@ msgstr[2] "Vymazáno %d karet s chybějící poznámkou."
 #, python-format
 msgid "Deleted %d card with missing template."
 msgid_plural "Deleted %d cards with missing template."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Vymazána %d karta s chybějící šablonou."
+msgstr[1] "Vymazány %d karty s chybějící šablonou."
+msgstr[2] "Vymazáno %d karet s chybějící šablonou."
 
 #: ../dtop/anki/collection.py:646
 #, python-format
@@ -1753,6 +1754,9 @@ msgid ""
 "Fields: %(f)s\n"
 "\n"
 msgstr ""
+"Počet prázdných karet: %(c)s\n"
+"Pole: %(f)s\n"
+"\n"
 
 #: ../dtop/anki/importing/noteimp.py:167
 msgid "Empty cards found. Please run Tools>Maintenance>Empty Cards."
@@ -1761,7 +1765,7 @@ msgstr "Nalezeny prázdné karty. Prosím spusťte Nástroje>Údržba>Prázdné 
 #: ../dtop/anki/importing/noteimp.py:124
 #, python-format
 msgid "Empty first field: %s"
-msgstr ""
+msgstr "Prázdné první pole: %s"
 
 #: ../dtop/aqt/forms/browser.py:294
 msgid "End"
@@ -1968,11 +1972,11 @@ msgstr "Formulář"
 
 #: ../dtop/anki/stdmodels.py:59
 msgid "Forward & Optional Reverse"
-msgstr ""
+msgstr "Líc & volitelný Rub"
 
 #: ../dtop/anki/stdmodels.py:42
 msgid "Forward & Reverse"
-msgstr ""
+msgstr "Líc & Rub"
 
 #: ../dtop/aqt/browser.py:1229
 #, python-format
@@ -2079,6 +2083,8 @@ msgid ""
 "If you proceed, you will need to choose between a full download or full "
 "upload, overwriting any changes either here or on AnkiWeb. Proceed?"
 msgstr ""
+"Pokud budete pokračovat, budete muset vybrat mezi úplným stažením nebo "
+"nahráním, přepíšou se všechny změny buď zde nebo na AnkiWeb. Pokračovat?"
 
 #: ../dtop/anki/stats.py:333
 msgid "If you studied every day"
@@ -2094,7 +2100,7 @@ msgstr "Ignorovat velikost písmen"
 
 #: ../dtop/aqt/forms/importing.py:109
 msgid "Ignore lines where first field matches existing note"
-msgstr ""
+msgstr "Ignorovat řádky, kde první pole odpovídá existující poznámce."
 
 #: ../dtop/aqt/update.py:77
 msgid "Ignore this update"
@@ -2111,7 +2117,7 @@ msgstr "Importovat soubor"
 
 #: ../dtop/aqt/forms/importing.py:110
 msgid "Import even if existing note has same first field"
-msgstr ""
+msgstr "Importovat, i když existující poznámka má stejné první pole."
 
 #: ../dtop/aqt/importing.py:161 ../dtop/aqt/importing.py:316
 msgid "Import failed.\n"
@@ -2135,7 +2141,7 @@ msgstr "Ve složce s médii, ale nepoužívané v žádných kartách:"
 
 #: ../dtop/aqt/forms/exporting.py:77
 msgid "Include media"
-msgstr ""
+msgstr "Zahrnout média"
 
 #: ../dtop/aqt/forms/exporting.py:76
 msgid "Include scheduling information"
@@ -2171,7 +2177,7 @@ msgstr "Informace"
 
 #: ../dtop/aqt/forms/getaddons.py:50
 msgid "Install Add-on"
-msgstr ""
+msgstr "Instalace rozšíření"
 
 #: ../dtop/aqt/forms/setlang.py:42
 msgid "Interface language:"
@@ -2184,7 +2190,7 @@ msgstr "Interval"
 
 #: ../dtop/aqt/forms/dconf.py:377
 msgid "Interval modifier"
-msgstr ""
+msgstr "Modifikátor intervalu"
 
 #: ../dtop/anki/stats.py:448
 msgid "Intervals"
@@ -2192,7 +2198,7 @@ msgstr "Intervaly"
 
 #: ../dtop/aqt/downloader.py:18 ../dtop/aqt/downloader.py:76
 msgid "Invalid code."
-msgstr ""
+msgstr "Neplatný kód."
 
 #: ../dtop/aqt/importing.py:309
 msgid "Invalid file. Please restore from backup."
@@ -2238,7 +2244,7 @@ msgstr ""
 #: ../dtop/anki/stats.py:46 ../dtop/aqt/browser.py:467
 #: ../dtop/aqt/forms/dconf.py:392
 msgid "Lapses"
-msgstr "Chyby"
+msgstr "Chyb"
 
 #: ../dtop/aqt/forms/browser.py:293
 msgid "Last Card"
@@ -2246,7 +2252,7 @@ msgstr "Poslední karta"
 
 #: ../dtop/anki/stats.py:30
 msgid "Latest Review"
-msgstr "Poslední opakování"
+msgstr ""
 
 #: ../dtop/anki/consts.py:84
 msgid "Latest added first"
@@ -2255,7 +2261,7 @@ msgstr "Poslední přidané nejdříve"
 #: ../dtop/anki/stats.py:272 ../dtop/anki/stats.py:286
 #: ../dtop/aqt/browser.py:861
 msgid "Learn"
-msgstr "Učit se"
+msgstr "Učení"
 
 #: ../dtop/aqt/forms/preferences.py:204
 msgid "Learn ahead limit"
@@ -2310,7 +2316,7 @@ msgstr "Nejdelší interval"
 
 #: ../dtop/aqt/forms/finddupes.py:66
 msgid "Look in field:"
-msgstr ""
+msgstr "Hledat v poli:"
 
 #: ../dtop/anki/stats.py:650
 msgid "Lowest ease"
@@ -2494,7 +2500,7 @@ msgstr "Poznámka"
 
 #: ../dtop/anki/stats.py:56
 msgid "Note Type"
-msgstr "Typ poznámek"
+msgstr "Typ poznámky"
 
 #: ../dtop/aqt/models.py:19 ../dtop/aqt/forms/models.py:56
 msgid "Note Types"
@@ -2510,7 +2516,7 @@ msgstr[2] "Poznámka a její karty %d smazány."
 
 #: ../dtop/aqt/reviewer.py:724
 msgid "Note buried."
-msgstr ""
+msgstr "Poznámka přeskočena."
 
 #: ../dtop/aqt/reviewer.py:697
 msgid "Note suspended."
@@ -2536,7 +2542,7 @@ msgstr "Poznámka jako prostý text"
 
 #: ../dtop/aqt/fields.py:95
 msgid "Notes require at least one field."
-msgstr ""
+msgstr "Poznámky vyžadují alespoň jedno pole."
 
 #: ../dtop/aqt/browser.py:1386
 msgid "Nothing"
@@ -2544,7 +2550,7 @@ msgstr "Nic"
 
 #: ../dtop/anki/consts.py:77
 msgid "Oldest seen first"
-msgstr ""
+msgstr "Nejstarší zobrazit nejdříve"
 
 #: ../dtop/anki/importing/noteimp.py:175
 msgid ""
@@ -2616,7 +2622,7 @@ msgstr "Přepsat šablonu líce"
 
 #: ../dtop/anki/importing/__init__.py:15
 msgid "Packaged Anki Deck (*.apkg)"
-msgstr ""
+msgstr "Komprimovaný Anki balík (*.apkg)"
 
 #: ../dtop/aqt/sync.py:163 ../dtop/aqt/forms/profiles.py:78
 msgid "Password:"
@@ -2664,6 +2670,8 @@ msgid ""
 "Please connect a microphone, and ensure other programs are not using the "
 "audio device."
 msgstr ""
+"Prosím, připojte mikrofon a ujistěte se, že jiný program nepoužívá audio "
+"zařízení."
 
 #: ../dtop/anki/collection.py:517
 #, python-format
@@ -2828,6 +2836,8 @@ msgid ""
 "Removing this card type would cause one or more notes to be deleted. Please "
 "create a new card type first."
 msgstr ""
+"Odstranění tohoto typu poznámek způsobí, že jedna nebo více poznámek budou "
+"smazány. Nejdříve vytvořte nový typ karet."
 
 #: ../dtop/aqt/clayout.py:305 ../dtop/aqt/deckbrowser.py:247
 #: ../dtop/aqt/deckconf.py:72 ../dtop/aqt/models.py:38
@@ -2892,7 +2902,7 @@ msgstr ""
 #: ../dtop/anki/collection.py:597 ../dtop/aqt/browser.py:748
 #: ../dtop/aqt/browser.py:861
 msgid "Review"
-msgstr ""
+msgstr "Opakování"
 
 #: ../dtop/anki/stats.py:252
 msgid "Review Count"
@@ -2925,7 +2935,7 @@ msgstr "Procento úspěšnosti podle hodiny."
 #: ../dtop/anki/stats.py:45 ../dtop/anki/stats.py:606
 #: ../dtop/aqt/browser.py:466 ../dtop/aqt/forms/dconf.py:381
 msgid "Reviews"
-msgstr "Opakování"
+msgstr "Příští opakování"
 
 #: ../dtop/aqt/customstudy.py:59
 #, python-format
@@ -3536,7 +3546,7 @@ msgstr "Nenastudované"
 
 #: ../dtop/aqt/forms/importing.py:108
 msgid "Update existing notes when first field matches"
-msgstr ""
+msgstr "Aktualizovat existující poznámku, když je první pole stejné"
 
 #: ../dtop/aqt/upgrade.py:194
 msgid "Upgrade Complete"
@@ -3653,7 +3663,7 @@ msgstr "Napsal Damien Elmes, s patchi, překlady a návrhy od:<p>%(cont)s"
 
 #: ../dtop/aqt/reviewer.py:732
 msgid "You haven't recorded your voice yet."
-msgstr ""
+msgstr "Zatím jste nezaznamenali svůj hlas."
 
 #: ../dtop/aqt/browser.py:662
 msgid "You must have at least one column."
