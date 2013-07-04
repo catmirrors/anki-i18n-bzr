@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: 1.0.1\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2013-06-14 13:32+0900\n"
-"PO-Revision-Date: 2013-06-28 21:31+0000\n"
+"PO-Revision-Date: 2013-07-03 12:40+0000\n"
 "Last-Translator: SteppenwolfUA <Unknown>\n"
 "Language-Team: Ukrainian <uk@li.org>\n"
 "MIME-Version: 1.0\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
 "n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
-"X-Launchpad-Export-Date: 2013-06-30 05:58+0000\n"
+"X-Launchpad-Export-Date: 2013-07-04 05:24+0000\n"
 "X-Generator: Launchpad (build 16692)\n"
 "Language: ua\n"
 
@@ -76,7 +76,7 @@ msgstr "%(a)dkB відправлено, %(b)dkB отримано"
 #: ../dtop/anki/stats.py:337
 #, python-format
 msgid "%(tot)s %(unit)s"
-msgstr ""
+msgstr "%(tot)s %(unit)s"
 
 #: ../dtop/anki/stats.py:230 ../dtop/aqt/clayout.py:137
 #: ../dtop/aqt/main.py:947
@@ -551,7 +551,7 @@ msgstr ":"
 
 #: ../dtop/aqt/about.py:43
 msgid "<!--about diag--> and"
-msgstr ""
+msgstr "<!--about diag--> and"
 
 #: ../dtop/anki/stats.py:157 ../dtop/aqt/deckbrowser.py:163
 #, python-format
@@ -667,7 +667,7 @@ msgid ""
 "A big thanks to all the people who have provided suggestions, bug reports "
 "and donations."
 msgstr ""
-"Дуже дякуємо всім за ваші пропозиції, повідомлення про помилки, а також "
+"Дуже дякуємо всім за ваші пропозиції, повідомлення про вади, а також "
 "матеріальну підтримку."
 
 #: ../dtop/anki/stats.py:665
@@ -675,6 +675,8 @@ msgid ""
 "A card's <i>ease</i> is the size of the next interval when you answer "
 "\"good\" on a review."
 msgstr ""
+"<i>Легкість</i> картки - це інтервал, через який цю картку знову буде "
+"показано, якщо ви дали відповідь \"добре\" під час повторення."
 
 #: ../dtop/aqt/exporting.py:97
 msgid "A file called collection.apkg was saved on your desktop."
@@ -684,17 +686,21 @@ msgstr ""
 #: ../dtop/aqt/sync.py:159
 msgid "A previous sync failed; please try again in a few minutes."
 msgstr ""
+"Попередня синхронізація не вдалася; будь ласка, повторіть спробу через "
+"декілька хвилин."
 
 #: ../dtop/aqt/sync.py:118
 msgid ""
 "A problem occurred while syncing media. Please sync again and Anki will "
 "correct the issue."
 msgstr ""
+"Під час синхронізації медіа-файлів відбувся збій. Будь ласка, повторіть "
+"синхронізацію і Anki виправить цю проблему."
 
 #: ../dtop/anki/importing/csvfile.py:53
 #, python-format
 msgid "Aborted: %s"
-msgstr ""
+msgstr "Відхилено: %s"
 
 #: ../dtop/aqt/forms/about.py:45
 msgid "About Anki"
@@ -714,11 +720,11 @@ msgstr "Додати (скорочення клавіш: ctrl+enter)"
 
 #: ../dtop/aqt/clayout.py:159 ../dtop/aqt/forms/addfield.py:75
 msgid "Add Field"
-msgstr ""
+msgstr "Додати поле"
 
 #: ../dtop/aqt/editor.py:819
 msgid "Add Media"
-msgstr ""
+msgstr "Додати медіа-файл"
 
 #: ../dtop/aqt/studydeck.py:30
 msgid "Add New Deck (Ctrl+N)"
@@ -726,11 +732,11 @@ msgstr "Додати нову колоду (Ctrl+N)"
 
 #: ../dtop/aqt/forms/addmodel.py:46
 msgid "Add Note Type"
-msgstr ""
+msgstr "Додати тип нотаток"
 
 #: ../dtop/anki/stdmodels.py:51
 msgid "Add Reverse"
-msgstr ""
+msgstr "Додати зворотню сторону"
 
 #: ../dtop/aqt/browser.py:1124 ../dtop/aqt/browser.py:1637
 msgid "Add Tags"
@@ -742,7 +748,7 @@ msgstr "Додати нову картку"
 
 #: ../dtop/aqt/forms/addfield.py:81
 msgid "Add to:"
-msgstr ""
+msgstr "Додати до:"
 
 #: ../dtop/aqt/models.py:169
 #, python-format
@@ -814,6 +820,8 @@ msgid ""
 "An error occurred in an add-on.<br>\n"
 "Please post on the add-on forum:<br>%s<br>"
 msgstr ""
+"У додатку до програми виникла помилка.<br>\n"
+"Будь ласка, повідомте про це на форумі додатків до програми:<br>%s<br>"
 
 #: ../dtop/aqt/errors.py:59
 msgid ""
@@ -824,6 +832,12 @@ msgid ""
 "<p>If that doesn't fix the problem, please copy the following<br>\n"
 "into a bug report:"
 msgstr ""
+"Виникла помилка. Можливо це незначна вада, <br>\n"
+"або можливо проблема з вашою колодою. \n"
+"<p>Щоб переконатися, що проблема не з вашою колодою, виконайте команду\n"
+"<b>Інструменти &gt; Перевірити бузу даних</b>.\n"
+"<p>Якщо це не усунуло проблему, скопіюйте наступне <br>\n"
+" у повідомленя про ваду:"
 
 #: ../dtop/aqt/stats.py:66
 msgid "An image was saved to your desktop."
@@ -845,6 +859,10 @@ msgid ""
 "the upgrade, so if you need to revert to the previous version of Anki, your\n"
 "decks will still be usable."
 msgstr ""
+"Anki 2 зберігає ваші колоди у новому форматі. Цей майстер автоматично "
+"переконвертує ваші колоди у цей формат. Перед оновленням програми буде "
+"зроблено резервні копії ваших колод, тому, якщо вам треба буде повернутися "
+"до попередньої версії Anki, ви можете користуватися вашими колодами."
 
 #: ../dtop/anki/exporting.py:104
 msgid "Anki 2.0 Deck"
@@ -856,16 +874,21 @@ msgid ""
 "please open them in Anki 1.2 to upgrade them, and then import them into Anki "
 "2.0."
 msgstr ""
+"Anki 2.0 підтримує лише автоматичне оновленя з версії Anki 1.2. Для "
+"завантаження старих колод, їх треба відкрити в Anki 1.2 для оновлення, а "
+"потім імпортувати їх до Anki 2.0."
 
 #: ../dtop/anki/exporting.py:214
 msgid "Anki Deck Package"
-msgstr ""
+msgstr "Сторінка колод Anki"
 
 #: ../dtop/aqt/clayout.py:318
 msgid ""
 "Anki couldn't find the line between the question and answer. Please adjust "
 "the template manually to switch the question and answer."
 msgstr ""
+"Анкі не вдалося знайти межу між питанням і відповіддю. Налаштуйте шаблон "
+"вручну, щоб розділити питання та відповідь."
 
 #: ../dtop/aqt/about.py:21
 msgid ""
@@ -888,32 +911,39 @@ msgid ""
 "Anki wasn't able to load your old config file. Please use File>Import to "
 "import your decks from previous Anki versions."
 msgstr ""
+"Anki не вдалося завантажити ваш старий конфігураційний файл. Скористайтеся "
+"\"Файл>Імпортувати\", щоб імпортувати ваші колоди з попередніх версій Anki."
 
 #: ../dtop/aqt/sync.py:75
 msgid "AnkiWeb ID or password was incorrect; please try again."
-msgstr ""
+msgstr "Невірні логін AnkiWeb або пароль; повторіть спробу."
 
 #: ../dtop/aqt/sync.py:187
 msgid "AnkiWeb ID:"
-msgstr ""
+msgstr "Обліковий запис на AnkiWeb:"
 
 #: ../dtop/aqt/sync.py:143
 msgid ""
 "AnkiWeb encountered an error. Please try again in a few minutes, and if the "
 "problem persists, please file a bug report."
 msgstr ""
+"AnkiWeb зустріла помилку. Повторіть через декілька хвилин, і, якщо проблема "
+"не зникне, відправте повідомлення про ваду."
 
 #: ../dtop/aqt/sync.py:154
 msgid "AnkiWeb is too busy at the moment. Please try again in a few minutes."
 msgstr ""
+"AnkiWeb надто перевантажена в даний момент. Спробуйте ще рез через декілька "
+"хвилин."
 
 #: ../dtop/aqt/sync.py:152
 msgid "AnkiWeb is under maintenance. Please try again in a few minutes."
 msgstr ""
+"AnkiWeb на технічному обслуговуванні. Спробуйте ще рез через декілька хвилин."
 
 #: ../dtop/aqt/browser.py:478
 msgid "Answer"
-msgstr ""
+msgstr "Відповідь"
 
 #: ../dtop/anki/stats.py:509
 msgid "Answer Buttons"
@@ -929,22 +959,25 @@ msgid ""
 "Antivirus or firewall software is preventing Anki from connecting to the "
 "internet."
 msgstr ""
+"Антивірусна програма або файервол не дозволяє Anki підключитися до інтернету."
 
 #: ../dtop/aqt/browser.py:1586
 msgid ""
 "Any cards mapped to nothing will be deleted. If a note has no remaining "
 "cards, it will be lost. Are you sure you want to continue?"
 msgstr ""
+"Картки, у яких нема відповідників, будуть видалені. Якщо нотатка більше не "
+"містить карток, вона буде втрачена. Ви впевнені, що хочете продовжити?"
 
 #: ../dtop/anki/importing/noteimp.py:134
 #, python-format
 msgid "Appeared twice in file: %s"
-msgstr ""
+msgstr "Повторилося двічі у файлі: %s"
 
 #: ../dtop/aqt/deckbrowser.py:320
 #, python-format
 msgid "Are you sure you wish to delete %s?"
-msgstr ""
+msgstr "Ви впевнені, що хочете видалити %s?"
 
 #: ../dtop/aqt/main.py:697
 msgid ""
@@ -953,18 +986,23 @@ msgid ""
 "multiple steps. To get an accurate report, please empty the filtered deck "
 "and check the statistics for a home deck instead."
 msgstr ""
+"Оскільки картки видаляються з фільтрованої колоди після відповіді, огляд "
+"статистики для фільтрованої колоди покаже лише повтори для карток, "
+"переглянутих кілька разів. Щоб отримати точний звіт, будь ласка, спорожніть "
+"фільтровану колоду і замість неї перевірте статистику для оригінальної "
+"колоди."
 
 #: ../dtop/aqt/clayout.py:135
 msgid "At least one card type is required."
-msgstr ""
+msgstr "Необхідно принаймні один тип карток."
 
 #: ../dtop/aqt/deckconf.py:248 ../dtop/aqt/dyndeckconf.py:111
 msgid "At least one step is required."
-msgstr ""
+msgstr "Необхідно принаймні один крок."
 
 #: ../dtop/aqt/editor.py:456
 msgid "Attach pictures/audio/video (F3)"
-msgstr ""
+msgstr "Додати зображення/аудіо/відео (F3)"
 
 #: ../dtop/aqt/forms/dconf.py:398
 msgid "Automatically play audio"
@@ -992,7 +1030,7 @@ msgstr "Середня легкість"
 
 #: ../dtop/anki/stats.py:342
 msgid "Average for days studied"
-msgstr ""
+msgstr "Середній показник за дні роботи з програмою"
 
 #: ../dtop/anki/stats.py:469
 msgid "Average interval"
@@ -1006,71 +1044,72 @@ msgstr "Назад"
 
 #: ../dtop/aqt/forms/preview.py:43
 msgid "Back Preview"
-msgstr ""
+msgstr "Зворотній бік - попередній вигляд"
 
 #: ../dtop/aqt/forms/template.py:111
 msgid "Back Template"
-msgstr ""
+msgstr "Зворотній бік - шаблон"
 
 #: ../dtop/aqt/forms/preferences.py:226
 msgid "Backups"
-msgstr ""
+msgstr "Резервні копії"
 
 #: ../dtop/anki/stdmodels.py:15 ../dtop/anki/stdmodels.py:27
 #: ../dtop/aqt/forms/preferences.py:213
 msgid "Basic"
-msgstr ""
+msgstr "Основна"
 
 #: ../dtop/anki/stdmodels.py:35
 msgid "Basic (and reversed card)"
-msgstr ""
+msgstr "Основна (та зворотня картка)"
 
 #: ../dtop/anki/stdmodels.py:50
 msgid "Basic (optional reversed card)"
-msgstr ""
+msgstr "Основна (зворотня картка не обов'язкова)"
 
 #: ../dtop/aqt/editor.py:430
 msgid "Bold text (Ctrl+B)"
-msgstr ""
+msgstr "Жирний шрифт (Ctrl+B)"
 
 #: ../dtop/aqt/addons.py:142 ../dtop/aqt/toolbar.py:47
 msgid "Browse"
-msgstr ""
+msgstr "Переглянути"
 
 #: ../dtop/aqt/forms/main.py:146
 msgid "Browse && Install..."
-msgstr ""
+msgstr "Знайти && Встановити..."
 
 #: ../dtop/aqt/forms/browser.py:261
 msgid "Browser"
-msgstr ""
+msgstr "Навігатор"
 
 #: ../dtop/aqt/browser.py:550
 #, python-format
 msgid "Browser (%(cur)d card shown; %(sel)s)"
 msgid_plural "Browser (%(cur)d cards shown; %(sel)s)"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Навігатор (%(cur)d картку відображено; %(sel)s)"
+msgstr[1] "Навігатор (%(cur)d карток відображено; %(sel)s)"
+msgstr[2] "Навігатор (%(cur)d карток відображено; %(sel)s)"
 
 #: ../dtop/aqt/clayout.py:343 ../dtop/aqt/forms/browserdisp.py:71
 msgid "Browser Appearance"
-msgstr ""
+msgstr "Зовнішній вигляд Навігатора"
 
 #: ../dtop/aqt/forms/browseropts.py:71
 msgid "Browser Options"
-msgstr ""
+msgstr "Налаштування Навігатора"
 
 #: ../dtop/aqt/dyndeckconf.py:18
 msgid "Build"
-msgstr ""
+msgstr "Побудувати"
 
 #: ../dtop/aqt/browser.py:1638
 msgid "Bulk Add Tags (Ctrl+Shift+T)"
-msgstr ""
+msgstr "Додати групу теґів (Ctrl+Shift+T)"
 
 #: ../dtop/aqt/browser.py:1641
 msgid "Bulk Remove Tags (Ctrl+Alt+T)"
-msgstr ""
+msgstr "Видалити групу теґів  (Ctrl+Alt+T)"
 
 #: ../dtop/aqt/reviewer.py:739
 msgid "Bury"
@@ -1078,7 +1117,7 @@ msgstr "Викреслити"
 
 #: ../dtop/aqt/reviewer.py:677
 msgid "Bury Note"
-msgstr ""
+msgstr "Поховати нотатку"
 
 #: ../dtop/aqt/importing.py:98
 msgid ""
@@ -1096,12 +1135,12 @@ msgstr "Відмінити"
 
 #: ../dtop/aqt/browser.py:479
 msgid "Card"
-msgstr ""
+msgstr "Картка"
 
 #: ../dtop/aqt/clayout.py:294
 #, python-format
 msgid "Card %d"
-msgstr ""
+msgstr "Картка %d"
 
 #: ../dtop/anki/stdmodels.py:20
 msgid "Card 1"
@@ -1109,11 +1148,11 @@ msgstr "Картка 1"
 
 #: ../dtop/anki/stdmodels.py:36 ../dtop/anki/stdmodels.py:53
 msgid "Card 2"
-msgstr ""
+msgstr "Картка 2"
 
 #: ../dtop/aqt/browser.py:1631
 msgid "Card Info (Ctrl+Shift+I)"
-msgstr ""
+msgstr "Інформація по картці (Ctrl+Shift+I)"
 
 #: ../dtop/aqt/forms/browser.py:293
 msgid "Card List"
@@ -1125,20 +1164,20 @@ msgstr "Тип картки"
 
 #: ../dtop/aqt/clayout.py:28
 msgid "Card Types"
-msgstr ""
+msgstr "Типи карток"
 
 #: ../dtop/aqt/clayout.py:41
 #, python-format
 msgid "Card Types for %s"
-msgstr ""
+msgstr "Типи карток для %s"
 
 #: ../dtop/aqt/reviewer.py:721
 msgid "Card suspended."
-msgstr ""
+msgstr "Картку відкладено."
 
 #: ../dtop/aqt/reviewer.py:665
 msgid "Card was a leech."
-msgstr ""
+msgstr "Картка була приставуча."
 
 #: ../dtop/anki/stats.py:727 ../dtop/aqt/forms/changemodel.py:115
 msgid "Cards"
@@ -1150,21 +1189,23 @@ msgstr "Тип карток"
 
 #: ../dtop/aqt/browser.py:1092
 msgid "Cards can't be manually moved into a filtered deck."
-msgstr ""
+msgstr "Картки не можна вручну переміщати до відфільтрованої колоди."
 
 #: ../dtop/anki/exporting.py:42
 msgid "Cards in Plain Text"
-msgstr ""
+msgstr "Картки з неформатованим текстом"
 
 #: ../dtop/aqt/overview.py:99
 msgid ""
 "Cards will be automatically returned to their original decks after you "
 "review them."
 msgstr ""
+"Після повторення картки автоматично повертаються до своєї оригінальної "
+"колоди."
 
 #: ../dtop/aqt/editor.py:427 ../dtop/aqt/models.py:45
 msgid "Cards..."
-msgstr ""
+msgstr "Картки..."
 
 #: ../dtop/anki/consts.py:71
 msgid "Center"
@@ -1182,31 +1223,31 @@ msgstr "Змінити %s на:"
 #: ../dtop/aqt/browser.py:1086 ../dtop/aqt/browser.py:1095
 #: ../dtop/aqt/browser.py:1635
 msgid "Change Deck"
-msgstr ""
+msgstr "Змінити колоду"
 
 #: ../dtop/aqt/browser.py:1592 ../dtop/aqt/forms/changemodel.py:112
 msgid "Change Note Type"
-msgstr ""
+msgstr "Змінити тип нотатки"
 
 #: ../dtop/aqt/modelchooser.py:31
 msgid "Change Note Type (Ctrl+N)"
-msgstr ""
+msgstr "Змінити тип нотатки (Ctrl+N)"
 
 #: ../dtop/aqt/forms/browser.py:284
 msgid "Change Note Type..."
-msgstr ""
+msgstr "Змінити тип нотатки..."
 
 #: ../dtop/aqt/editor.py:446
 msgid "Change colour (F8)"
-msgstr ""
+msgstr "Змінити колір (F8)"
 
 #: ../dtop/aqt/forms/preferences.py:205
 msgid "Change deck depending on note type"
-msgstr ""
+msgstr "Змінити колоду в залежності від типу нотатки"
 
 #: ../dtop/aqt/browser.py:484
 msgid "Changed"
-msgstr ""
+msgstr "Змінено"
 
 #: ../dtop/aqt/forms/main.py:143
 msgid "Check the files in the media directory"
@@ -1214,11 +1255,11 @@ msgstr "Перевірити директорію з аудіо-візуальн
 
 #: ../dtop/aqt/sync.py:100
 msgid "Checking..."
-msgstr ""
+msgstr "Перевірка…"
 
 #: ../dtop/aqt/deckchooser.py:77 ../dtop/aqt/modelchooser.py:70
 msgid "Choose"
-msgstr ""
+msgstr "Вибрати"
 
 #: ../dtop/aqt/deckchooser.py:78
 msgid "Choose Deck"
@@ -1235,7 +1276,7 @@ msgstr "Оберіть Мітки"
 #: ../dtop/aqt/models.py:174
 #, python-format
 msgid "Clone: %s"
-msgstr ""
+msgstr "Клон: %s"
 
 #: ../dtop/aqt/addcards.py:60 ../dtop/aqt/clayout.py:173
 #: ../dtop/aqt/forms/browser.py:301
@@ -1253,11 +1294,11 @@ msgstr ""
 
 #: ../dtop/aqt/editor.py:449
 msgid "Cloze deletion (Ctrl+Shift+C)"
-msgstr ""
+msgstr "Картка з пробілами (Ctrl+Shift+C)"
 
 #: ../dtop/aqt/forms/getaddons.py:52
 msgid "Code:"
-msgstr ""
+msgstr "Код:"
 
 #: ../dtop/anki/collection.py:666
 msgid "Collection is corrupt. Please see the manual."
@@ -1265,11 +1306,11 @@ msgstr "Колекція пошкоджена. Зверніться до док�
 
 #: ../dtop/aqt/importing.py:128
 msgid "Colon"
-msgstr ""
+msgstr "Двокрапка"
 
 #: ../dtop/aqt/importing.py:122
 msgid "Comma"
-msgstr ""
+msgstr "Кома"
 
 #: ../dtop/aqt/forms/main.py:137
 msgid "Configure interface language and options"
@@ -1277,11 +1318,11 @@ msgstr "Вибіо мови інтерфейсу та інших налашту�
 
 #: ../dtop/aqt/preferences.py:145
 msgid "Confirm password:"
-msgstr ""
+msgstr "Підтвердіть пароль:"
 
 #: ../dtop/anki/sched.py:1151
 msgid "Congratulations! You have finished this deck for now."
-msgstr ""
+msgstr "Вітаємо! В даний момент ви закінчили роботу з цією колодою."
 
 #: ../dtop/aqt/sync.py:44
 msgid "Connecting..."
@@ -1289,16 +1330,16 @@ msgstr "Підключення..."
 
 #: ../dtop/aqt/reviewer.py:74
 msgid "Continue"
-msgstr ""
+msgstr "Продовжити"
 
 #: ../dtop/aqt/editor.py:1162 ../dtop/aqt/webview.py:85
 msgid "Copy"
-msgstr ""
+msgstr "Скопіювати"
 
 #: ../dtop/anki/stats.py:175
 #, python-format
 msgid "Correct answers on mature cards: %(a)d/%(b)d (%(c).1f%%)"
-msgstr ""
+msgstr "Правильні відповіді по зрілим карткам: %(a)d/%(b)d (%(c).1f%%)"
 
 #: ../dtop/anki/stats.py:537
 #, python-format
@@ -1310,6 +1351,8 @@ msgid ""
 "Couldn't connect to AnkiWeb. Please check your network connection and try "
 "again."
 msgstr ""
+"Не вдалося зв'язатися з AnkiWeb. Перевірте підключення до інтернету та "
+"повторіть спробу."
 
 #: ../dtop/aqt/editor.py:851
 msgid "Couldn't record audio. Have you installed lame and sox?"
@@ -1326,11 +1369,11 @@ msgstr "Зубріння"
 
 #: ../dtop/aqt/deckbrowser.py:333
 msgid "Create Deck"
-msgstr ""
+msgstr "Створити колоду"
 
 #: ../dtop/aqt/forms/main.py:159
 msgid "Create Filtered Deck..."
-msgstr ""
+msgstr "Створити відфільтровану колоду..."
 
 #: ../dtop/aqt/browser.py:482
 msgid "Created"
@@ -1338,31 +1381,31 @@ msgstr "Створено"
 
 #: ../dtop/aqt/editor.py:438
 msgid "Ctrl+="
-msgstr ""
+msgstr "Ctrl+="
 
 #: ../dtop/aqt/forms/browser.py:270
 msgid "Ctrl+A"
-msgstr ""
+msgstr "Ctrl+A"
 
 #: ../dtop/aqt/forms/browser.py:289
 msgid "Ctrl+Alt+F"
-msgstr ""
+msgstr "Ctrl+Alt+F"
 
 #: ../dtop/aqt/editor.py:452
 msgid "Ctrl+Alt+Shift+C"
-msgstr ""
+msgstr "Ctrl+Alt+Shift+C"
 
 #: ../dtop/aqt/editor.py:430
 msgid "Ctrl+B"
-msgstr ""
+msgstr "Ctrl+B"
 
 #: ../dtop/aqt/deckchooser.py:30
 msgid "Ctrl+D"
-msgstr ""
+msgstr "Ctrl+D"
 
 #: ../dtop/aqt/forms/main.py:153
 msgid "Ctrl+E"
-msgstr ""
+msgstr "Ctrl+E"
 
 #: ../dtop/aqt/forms/browser.py:275
 msgid "Ctrl+F"
@@ -1370,11 +1413,11 @@ msgstr "Ctrl+F"
 
 #: ../dtop/aqt/editor.py:432 ../dtop/aqt/forms/main.py:155
 msgid "Ctrl+I"
-msgstr ""
+msgstr "Ctrl+I"
 
 #: ../dtop/aqt/editor.py:425
 msgid "Ctrl+L"
-msgstr ""
+msgstr "Ctrl+L"
 
 #: ../dtop/aqt/modelchooser.py:32 ../dtop/aqt/forms/browser.py:279
 msgid "Ctrl+N"
@@ -1390,19 +1433,19 @@ msgstr "Ctrl+Q"
 
 #: ../dtop/aqt/editor.py:440
 msgid "Ctrl+R"
-msgstr ""
+msgstr "Ctrl+R"
 
 #: ../dtop/aqt/editor.py:436
 msgid "Ctrl+Shift+="
-msgstr ""
+msgstr "Ctrl+Shift+="
 
 #: ../dtop/aqt/forms/browser.py:287
 msgid "Ctrl+Shift+A"
-msgstr ""
+msgstr "Ctrl+Shift+A"
 
 #: ../dtop/aqt/editor.py:448
 msgid "Ctrl+Shift+C"
-msgstr ""
+msgstr "Ctrl+Shift+C"
 
 #: ../dtop/aqt/forms/browser.py:277
 msgid "Ctrl+Shift+F"
@@ -1414,24 +1457,24 @@ msgstr "Ctrl+Shift+L"
 
 #: ../dtop/aqt/forms/browser.py:285
 msgid "Ctrl+Shift+M"
-msgstr ""
+msgstr "Ctrl+Shift+M"
 
 #: ../dtop/aqt/browser.py:389 ../dtop/aqt/forms/browser.py:264
 #: ../dtop/aqt/forms/main.py:151
 msgid "Ctrl+Shift+P"
-msgstr ""
+msgstr "Ctrl+Shift+P"
 
 #: ../dtop/aqt/forms/browser.py:292
 msgid "Ctrl+Shift+R"
-msgstr ""
+msgstr "Ctrl+Shift+R"
 
 #: ../dtop/aqt/editor.py:434
 msgid "Ctrl+U"
-msgstr ""
+msgstr "Ctrl+U"
 
 #: ../dtop/aqt/forms/browser.py:302
 msgid "Ctrl+W"
-msgstr ""
+msgstr "Ctrl+W"
 
 #: ../dtop/aqt/forms/browser.py:272 ../dtop/aqt/forms/main.py:141
 msgid "Ctrl+Z"
@@ -1444,47 +1487,47 @@ msgstr "Сукупно"
 #: ../dtop/anki/stats.py:306
 #, python-format
 msgid "Cumulative %s"
-msgstr ""
+msgstr "Сумарно %s"
 
 #: ../dtop/anki/stats.py:288
 msgid "Cumulative Answers"
-msgstr ""
+msgstr "Сумарно по відповідях"
 
 #: ../dtop/anki/stats.py:216
 msgid "Cumulative Cards"
-msgstr ""
+msgstr "Сумарно по картках"
 
 #: ../dtop/aqt/browser.py:776
 msgid "Current Deck"
-msgstr ""
+msgstr "Поточна колода"
 
 #: ../dtop/aqt/forms/changemodel.py:113
 msgid "Current note type:"
-msgstr ""
+msgstr "Поточний тип нотатки:"
 
 #: ../dtop/aqt/overview.py:186 ../dtop/aqt/forms/customstudy.py:97
 msgid "Custom Study"
-msgstr ""
+msgstr "Додаткове навчання"
 
 #: ../dtop/aqt/customstudy.py:113 ../dtop/aqt/customstudy.py:125
 msgid "Custom Study Session"
-msgstr ""
+msgstr "Сесія додаткового навчання"
 
 #: ../dtop/aqt/forms/dyndconf.py:93
 msgid "Custom steps (in minutes)"
-msgstr ""
+msgstr "Настроювані кроки (в хвилинах)"
 
 #: ../dtop/aqt/editor.py:426
 msgid "Customize Cards (Ctrl+L)"
-msgstr ""
+msgstr "Налаштувати картки (Ctrl+L)"
 
 #: ../dtop/aqt/editor.py:422
 msgid "Customize Fields"
-msgstr ""
+msgstr "Налаштувати поля"
 
 #: ../dtop/aqt/editor.py:1160
 msgid "Cut"
-msgstr ""
+msgstr "Вирізати"
 
 #: ../dtop/anki/collection.py:744
 msgid "Database rebuilt and optimized."
@@ -1492,7 +1535,7 @@ msgstr "База даних перебудована та оптимізован
 
 #: ../dtop/aqt/browser.py:865
 msgid "Date"
-msgstr ""
+msgstr "Дата"
 
 #: ../dtop/anki/stats.py:329
 msgid "Days studied"
@@ -1500,11 +1543,11 @@ msgstr ""
 
 #: ../dtop/aqt/forms/preferences.py:218
 msgid "Deauthorize"
-msgstr ""
+msgstr "Деавторизувати"
 
 #: ../dtop/aqt/forms/debug.py:51
 msgid "Debug Console"
-msgstr ""
+msgstr "Консоль зневаджування"
 
 #: ../dtop/anki/stats.py:58 ../dtop/aqt/browser.py:480
 #: ../dtop/aqt/deckbrowser.py:185 ../dtop/aqt/deckchooser.py:25
@@ -1514,7 +1557,7 @@ msgstr "Колода"
 
 #: ../dtop/aqt/clayout.py:340
 msgid "Deck Override"
-msgstr ""
+msgstr "Ігнорування налаштувань колоди"
 
 #: ../dtop/aqt/main.py:1086
 msgid "Deck will be imported when a profile is opened."
@@ -1522,11 +1565,11 @@ msgstr "Колоду буде імпортовано під час відкри�
 
 #: ../dtop/aqt/toolbar.py:45
 msgid "Decks"
-msgstr ""
+msgstr "Колоди"
 
 #: ../dtop/anki/consts.py:81
 msgid "Decreasing intervals"
-msgstr ""
+msgstr "Нисхідні інтервали"
 
 #: ../dtop/anki/decks.py:48 ../dtop/anki/decks.py:142
 #: ../dtop/anki/storage.py:292 ../dtop/aqt/deckchooser.py:49
@@ -1536,7 +1579,7 @@ msgstr "Типовий"
 
 #: ../dtop/anki/stats.py:460
 msgid "Delays until reviews are shown again."
-msgstr ""
+msgstr "Час, через який будуть знову показуватися картки для повторювання."
 
 #: ../dtop/aqt/browser.py:1642 ../dtop/aqt/deckbrowser.py:269
 #: ../dtop/aqt/deckconf.py:77 ../dtop/aqt/models.py:40
@@ -1548,27 +1591,27 @@ msgstr "Видалити"
 #: ../dtop/aqt/addons.py:84
 #, python-format
 msgid "Delete %s?"
-msgstr ""
+msgstr "Видалити %s?"
 
 #: ../dtop/aqt/main.py:950
 msgid "Delete Cards"
-msgstr ""
+msgstr "Видалити картки"
 
 #: ../dtop/aqt/deckbrowser.py:308
 msgid "Delete Deck"
-msgstr ""
+msgstr "Видалити колоду"
 
 #: ../dtop/aqt/main.py:954
 msgid "Delete Empty"
-msgstr ""
+msgstr "Видалити пусті"
 
 #: ../dtop/aqt/reviewer.py:680
 msgid "Delete Note"
-msgstr ""
+msgstr "Видалити нотатку"
 
 #: ../dtop/aqt/browser.py:1061
 msgid "Delete Notes"
-msgstr ""
+msgstr "Видалити нотатки"
 
 #: ../dtop/aqt/browser.py:1134
 msgid "Delete Tags"
@@ -1576,12 +1619,12 @@ msgstr "Видалити теґи"
 
 #: ../dtop/aqt/main.py:909
 msgid "Delete Unused"
-msgstr ""
+msgstr "Видалити невикористовувані"
 
 #: ../dtop/aqt/fields.py:98
 #, python-format
 msgid "Delete field from %s?"
-msgstr ""
+msgstr "Видалити поле з %s?"
 
 #: ../dtop/aqt/clayout.py:138
 #, python-format
@@ -1590,76 +1633,84 @@ msgstr ""
 
 #: ../dtop/aqt/models.py:98
 msgid "Delete this note type and all its cards?"
-msgstr ""
+msgstr "Видалити цей тип нотатки та всі картки цього типу?"
 
 #: ../dtop/aqt/models.py:100
 msgid "Delete this unused note type?"
-msgstr ""
+msgstr "Видалити цей невикористаний тип нотаток?"
 
 #: ../dtop/aqt/main.py:921
 msgid "Delete unused media?"
-msgstr ""
+msgstr "Видалити невикористані медіа-файли?"
 
 #: ../dtop/aqt/addons.py:64
 msgid "Delete..."
-msgstr ""
+msgstr "Видалити..."
 
 #: ../dtop/anki/collection.py:718
 #, python-format
 msgid "Deleted %d card with missing note."
 msgid_plural "Deleted %d cards with missing note."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Вилучено %d картка з відсутньою нотаткою."
+msgstr[1] "Вилучено %d карток з відсутньою нотаткою."
+msgstr[2] "Вилучено %d карток з відсутньою нотаткою."
 
 #: ../dtop/anki/collection.py:687
 #, python-format
 msgid "Deleted %d card with missing template."
 msgid_plural "Deleted %d cards with missing template."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Вилучено %d картку з відсутнім шаблоном."
+msgstr[1] "Вилучено %d карток з відсутнім шаблоном."
+msgstr[2] "Вилучено %d карток з відсутнім шаблоном."
 
 #: ../dtop/anki/collection.py:672
 #, python-format
 msgid "Deleted %d note with missing note type."
 msgid_plural "Deleted %d notes with missing note type."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Вилучено %d картку з відсутнім типом нотатки."
+msgstr[1] "Вилучено %d карток з відсутнім типом нотатки."
+msgstr[2] "Вилучено %d карток з відсутнім типом нотатки."
 
 #: ../dtop/anki/collection.py:709
 #, python-format
 msgid "Deleted %d note with no cards."
 msgid_plural "Deleted %d notes with no cards."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Вилучено %d нотатку без карток."
+msgstr[1] "Вилучено %d нотаток без карток."
+msgstr[2] "Вилучено %d нотаток без карток."
 
 #: ../dtop/anki/collection.py:699
 #, python-format
 msgid "Deleted %d note with wrong field count."
 msgid_plural "Deleted %d notes with wrong field count."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Вилучено %d нотатку з невірною кількістю полів."
+msgstr[1] "Вилучено %d нотаток з невірною кількістю полів."
+msgstr[2] "Вилучено %d нотаток з невірною кількістю полів."
 
 #: ../dtop/aqt/main.py:927
 msgid "Deleted."
-msgstr ""
+msgstr "Вилучено."
 
 #: ../dtop/aqt/addons.py:88
 msgid "Deleted. Please restart Anki."
-msgstr ""
+msgstr "Вилучено. Перезапустіть Anki."
 
 #: ../dtop/aqt/overview.py:102
 msgid ""
 "Deleting this deck from the deck list will return all remaining cards to "
 "their original deck."
 msgstr ""
+"Після видалення цієї колоди з переліку колод усі залишкові картки буде "
+"повернуто до їхньої оригінальної колоди."
 
 #: ../dtop/aqt/forms/dconf.py:402
 msgid "Description"
-msgstr ""
+msgstr "Опис"
 
 #: ../dtop/aqt/forms/dconf.py:401
 msgid "Description to show on study screen (current deck only):"
 msgstr ""
+"Опис, для відображення на екрані навчання (лише для поточної колоди):"
 
 #: ../dtop/aqt/forms/dyndconf.py:86 ../dtop/aqt/forms/editaddon.py:42
 #: ../dtop/aqt/forms/editcurrent.py:40
@@ -1673,32 +1724,32 @@ msgstr "Скинути поле"
 #: ../dtop/aqt/downloader.py:42
 #, python-format
 msgid "Download failed: %s"
-msgstr ""
+msgstr "Завантаження не вдалося: %s"
 
 #: ../dtop/aqt/sync.py:228 ../dtop/aqt/sync.py:234
 msgid "Download from AnkiWeb"
-msgstr ""
+msgstr "Завантажити з AnkiWeb"
 
 #: ../dtop/aqt/addons.py:158
 msgid "Download successful. Please restart Anki."
-msgstr ""
+msgstr "Завантаження пройшло успішно. Перезапустіть Anki."
 
 #: ../dtop/aqt/sync.py:98
 msgid "Downloading from AnkiWeb..."
-msgstr ""
+msgstr "Завантаження з  AnkiWeb..."
 
 #: ../dtop/anki/stats.py:42 ../dtop/aqt/browser.py:485
 #: ../dtop/aqt/browser.py:783 ../dtop/aqt/deckbrowser.py:185
 msgid "Due"
-msgstr ""
+msgstr "Очікується"
 
 #: ../dtop/aqt/forms/customstudy.py:112
 msgid "Due cards only"
-msgstr ""
+msgstr "Лише очікувані картки"
 
 #: ../dtop/anki/stats.py:231
 msgid "Due tomorrow"
-msgstr ""
+msgstr "Очікуються завтра"
 
 #: ../dtop/aqt/forms/main.py:134
 msgid "E&xit"
@@ -1707,7 +1758,7 @@ msgstr "&Вихід"
 #: ../dtop/anki/stats.py:45 ../dtop/aqt/browser.py:487
 #: ../dtop/aqt/browser.py:867
 msgid "Ease"
-msgstr ""
+msgstr "Легкість"
 
 #: ../dtop/aqt/reviewer.py:630 ../dtop/aqt/reviewer.py:632
 msgid "Easy"
@@ -1715,11 +1766,11 @@ msgstr "Легко"
 
 #: ../dtop/aqt/forms/dconf.py:372
 msgid "Easy bonus"
-msgstr ""
+msgstr "Бонус легкості"
 
 #: ../dtop/aqt/forms/dconf.py:361
 msgid "Easy interval"
-msgstr ""
+msgstr "Інтервал легкості"
 
 #: ../dtop/aqt/reviewer.py:576
 msgid "Edit"
@@ -1728,31 +1779,31 @@ msgstr "Редагування"
 #: ../dtop/aqt/addcards.py:123
 #, python-format
 msgid "Edit %s"
-msgstr ""
+msgstr "Редагувати %s"
 
 #: ../dtop/aqt/editcurrent.py:23
 msgid "Edit Current"
-msgstr ""
+msgstr "Редагувати поточну"
 
 #: ../dtop/aqt/editor.py:870
 msgid "Edit HTML"
-msgstr ""
+msgstr "Редагувати HTML"
 
 #: ../dtop/aqt/clayout.py:304
 msgid "Edit to customize"
-msgstr ""
+msgstr "Редагувати для налаштування"
 
 #: ../dtop/aqt/addons.py:59
 msgid "Edit..."
-msgstr ""
+msgstr "Редагувати..."
 
 #: ../dtop/aqt/browser.py:483
 msgid "Edited"
-msgstr ""
+msgstr "Відредаговано"
 
 #: ../dtop/aqt/forms/fields.py:107
 msgid "Editing Font"
-msgstr ""
+msgstr "Шрифт режиму редагування"
 
 #: ../dtop/aqt/addons.py:81
 msgid "Edits saved. Please restart Anki."
@@ -1764,7 +1815,7 @@ msgstr ""
 
 #: ../dtop/aqt/forms/main.py:158
 msgid "Empty Cards..."
-msgstr ""
+msgstr "Порожні картки..."
 
 #: ../dtop/anki/collection.py:432
 #, python-format
@@ -1780,6 +1831,7 @@ msgstr ""
 #: ../dtop/anki/importing/noteimp.py:174
 msgid "Empty cards found. Please run Tools>Empty Cards."
 msgstr ""
+"Знайдено порожні картки. Виконайте команду \"Інструменти>Порожні картки\"."
 
 #: ../dtop/anki/importing/noteimp.py:128
 #, python-format
@@ -1788,17 +1840,18 @@ msgstr "Порожнє перше поле: %s"
 
 #: ../dtop/aqt/forms/browser.py:300
 msgid "End"
-msgstr ""
+msgstr "Кінець"
 
 #: ../dtop/aqt/clayout.py:375
 #, python-format
 msgid "Enter deck to place new %s cards in, or leave blank:"
 msgstr ""
+"Вкажіть колоду, до якої помістити нові %s картки або залиште порожнім:"
 
 #: ../dtop/aqt/clayout.py:274
 #, python-format
 msgid "Enter new card position (1...%s):"
-msgstr ""
+msgstr "Введіть нову позицію картки (1...%s):"
 
 #: ../dtop/aqt/browser.py:1114
 msgid "Enter tags to add:"
@@ -1811,7 +1864,7 @@ msgstr "Введіть теги для видалення з виділених 
 #: ../dtop/aqt/downloader.py:85
 #, python-format
 msgid "Error downloading: %s"
-msgstr ""
+msgstr "Помилка завантаження: %s"
 
 #: ../dtop/aqt/main.py:49
 #, python-format
@@ -1819,6 +1872,8 @@ msgid ""
 "Error during startup:\n"
 "%s"
 msgstr ""
+"Помилка під час запуску:\n"
+"%s"
 
 #: ../dtop/anki/latex.py:110
 #, python-format
@@ -1844,7 +1899,7 @@ msgstr "Додатково"
 
 #: ../dtop/aqt/forms/main.py:160
 msgid "F"
-msgstr ""
+msgstr "F"
 
 #: ../dtop/aqt/forms/browser.py:283 ../dtop/aqt/forms/main.py:149
 msgid "F1"
@@ -1852,19 +1907,19 @@ msgstr "F1"
 
 #: ../dtop/aqt/editor.py:455
 msgid "F3"
-msgstr ""
+msgstr "F3"
 
 #: ../dtop/aqt/editor.py:457
 msgid "F5"
-msgstr ""
+msgstr "F5"
 
 #: ../dtop/aqt/editor.py:442
 msgid "F7"
-msgstr ""
+msgstr "F7"
 
 #: ../dtop/aqt/editor.py:445
 msgid "F8"
-msgstr ""
+msgstr "F8"
 
 #: ../dtop/aqt/importing.py:204
 #, python-format
@@ -1881,7 +1936,7 @@ msgstr "Назва поля:"
 
 #: ../dtop/aqt/forms/addfield.py:77
 msgid "Field:"
-msgstr ""
+msgstr "Поле:"
 
 #: ../dtop/aqt/fields.py:19 ../dtop/aqt/forms/changemodel.py:116
 #: ../dtop/aqt/forms/fields.py:102
@@ -1891,16 +1946,16 @@ msgstr "Поля"
 #: ../dtop/aqt/fields.py:22
 #, python-format
 msgid "Fields for %s"
-msgstr ""
+msgstr "Поля для %s"
 
 #: ../dtop/aqt/importing.py:131
 #, python-format
 msgid "Fields separated by: %s"
-msgstr ""
+msgstr "Поля, розділені: %s"
 
 #: ../dtop/aqt/editor.py:422 ../dtop/aqt/models.py:43
 msgid "Fields..."
-msgstr ""
+msgstr "Поля..."
 
 #: ../dtop/aqt/forms/browser.py:291
 msgid "Fil&ters"
@@ -1908,19 +1963,19 @@ msgstr "&Фільтри"
 
 #: ../dtop/anki/importing/anki1.py:20
 msgid "File is invalid. Please restore from backup."
-msgstr ""
+msgstr "Недійсний файл. Відновіть його з резервної копії."
 
 #: ../dtop/aqt/upgrade.py:256
 msgid "File was missing."
-msgstr ""
+msgstr "Файл був відсутній."
 
 #: ../dtop/aqt/forms/dyndconf.py:87
 msgid "Filter"
-msgstr ""
+msgstr "Фільтр"
 
 #: ../dtop/aqt/forms/studydeck.py:48
 msgid "Filter:"
-msgstr ""
+msgstr "Фільтр:"
 
 #: ../dtop/aqt/browser.py:873
 msgid "Filtered"
@@ -1929,7 +1984,7 @@ msgstr ""
 #: ../dtop/aqt/main.py:745 ../dtop/aqt/main.py:747
 #, python-format
 msgid "Filtered Deck %d"
-msgstr ""
+msgstr "Відфільтрована колода %d"
 
 #: ../dtop/aqt/forms/browser.py:295
 msgid "Find &Duplicates..."
@@ -1949,11 +2004,11 @@ msgstr "Знайти і замінити"
 
 #: ../dtop/aqt/reviewer.py:72
 msgid "Finish"
-msgstr ""
+msgstr "Завершено"
 
 #: ../dtop/aqt/forms/browser.py:297
 msgid "First Card"
-msgstr ""
+msgstr "Перша картка"
 
 #: ../dtop/anki/stats.py:30
 msgid "First Review"
@@ -1961,15 +2016,15 @@ msgstr "Вперше побачена"
 
 #: ../dtop/aqt/clayout.py:164
 msgid "Flip"
-msgstr ""
+msgstr "Перевернути"
 
 #: ../dtop/aqt/profiles.py:137
 msgid "Folder already exists."
-msgstr ""
+msgstr "Тека вже існує."
 
 #: ../dtop/aqt/forms/addfield.py:78
 msgid "Font:"
-msgstr ""
+msgstr "Шрифт:"
 
 #: ../dtop/aqt/forms/modelopts.py:64
 msgid "Footer"
@@ -1982,6 +2037,9 @@ msgid ""
 "placing the command in a different package, and importing that package in "
 "the LaTeX header instead."
 msgstr ""
+"З метою безпеки, '%s' не дозволяється зазначати на картках. Ви все ще можете "
+"використовувати це шляхом розміщення даної команди в іншому пакеті та "
+"імпортування цього пакету у заголовокLaTeX."
 
 #: ../dtop/anki/stats.py:210
 msgid "Forecast"
@@ -1989,34 +2047,34 @@ msgstr "Прогноз"
 
 #: ../dtop/aqt/forms/preview.py:41 ../dtop/aqt/forms/template.py:108
 msgid "Form"
-msgstr ""
+msgstr "Форма"
 
 #: ../dtop/anki/stdmodels.py:59
 msgid "Forward & Optional Reverse"
-msgstr ""
+msgstr "Лицьова сторона & необов'язкова Зворотня"
 
 #: ../dtop/anki/stdmodels.py:42
 msgid "Forward & Reverse"
-msgstr ""
+msgstr "Лицьова & Зворотня сторони"
 
 #: ../dtop/aqt/browser.py:1349
 #, python-format
 msgid "Found %(a)s across %(b)s."
-msgstr ""
+msgstr "Знайдено %(a)s в %(b)s."
 
 #: ../dtop/anki/stdmodels.py:16 ../dtop/anki/stdmodels.py:21
 #: ../dtop/anki/stdmodels.py:38 ../dtop/anki/stdmodels.py:55
 #: ../dtop/aqt/forms/addfield.py:76
 msgid "Front"
-msgstr ""
+msgstr "Лицьова сторона"
 
 #: ../dtop/aqt/forms/preview.py:42
 msgid "Front Preview"
-msgstr ""
+msgstr "Попередній перегляд Лицьової сторони"
 
 #: ../dtop/aqt/forms/template.py:109
 msgid "Front Template"
-msgstr ""
+msgstr "Шаблон Лицьової сторони"
 
 #: ../dtop/aqt/forms/dconf.py:400
 msgid "General"
@@ -2025,16 +2083,16 @@ msgstr "Загальне"
 #: ../dtop/anki/latex.py:111
 #, python-format
 msgid "Generated file: %s"
-msgstr ""
+msgstr "Згенерований файл: %s"
 
 #: ../dtop/anki/stats.py:708
 #, python-format
 msgid "Generated on %s"
-msgstr ""
+msgstr "Згенеровано на %s"
 
 #: ../dtop/aqt/deckbrowser.py:332
 msgid "Get Shared"
-msgstr ""
+msgstr "Колоди загального користування"
 
 #: ../dtop/aqt/reviewer.py:628 ../dtop/aqt/reviewer.py:630
 #: ../dtop/aqt/reviewer.py:632
@@ -2068,19 +2126,19 @@ msgstr "Допомога"
 
 #: ../dtop/anki/stats.py:663
 msgid "Highest ease"
-msgstr ""
+msgstr "Найвища легкість"
 
 #: ../dtop/aqt/addcards.py:72
 msgid "History"
-msgstr ""
+msgstr "Історія"
 
 #: ../dtop/aqt/forms/browser.py:298
 msgid "Home"
-msgstr ""
+msgstr "Домівка"
 
 #: ../dtop/anki/stats.py:607
 msgid "Hourly Breakdown"
-msgstr ""
+msgstr "Погодинна розбивка"
 
 #: ../dtop/anki/stats.py:303
 msgid "Hours"
@@ -2103,15 +2161,16 @@ msgstr "Якщо б ви вчились щодня"
 
 #: ../dtop/aqt/forms/dconf.py:395
 msgid "Ignore answer times longer than"
-msgstr ""
+msgstr "Не враховувати час відповіді довше ніж"
 
 #: ../dtop/aqt/forms/findreplace.py:75
 msgid "Ignore case"
-msgstr ""
+msgstr "Без урахування регістру"
 
 #: ../dtop/aqt/forms/importing.py:109
 msgid "Ignore lines where first field matches existing note"
 msgstr ""
+"Ігнорувати рядки, в яких перше поле має відповідник в існуючій нотатці"
 
 #: ../dtop/aqt/update.py:77
 msgid "Ignore this update"
@@ -2124,7 +2183,7 @@ msgstr "Імпорт"
 
 #: ../dtop/aqt/deckbrowser.py:334
 msgid "Import File"
-msgstr ""
+msgstr "Імпортувати файл"
 
 #: ../dtop/aqt/forms/importing.py:110
 msgid "Import even if existing note has same first field"
@@ -2136,7 +2195,7 @@ msgstr "Імпорт не вдався.\n"
 
 #: ../dtop/aqt/importing.py:294
 msgid "Import failed. Debugging info:\n"
-msgstr ""
+msgstr "Імпортування не вдалося. Інформація для зневаджування:\n"
 
 #: ../dtop/aqt/forms/importing.py:105
 msgid "Import options"
@@ -2144,7 +2203,7 @@ msgstr "Опції імпорту"
 
 #: ../dtop/aqt/importing.py:166
 msgid "Importing complete."
-msgstr ""
+msgstr "Імпорт завершено."
 
 #: ../dtop/aqt/main.py:888
 msgid "In media folder but not used by any cards:"
@@ -2152,7 +2211,7 @@ msgstr "В медіа теці не використовується жоден 
 
 #: ../dtop/aqt/forms/exporting.py:77
 msgid "Include media"
-msgstr ""
+msgstr "Включити медіа-файли"
 
 #: ../dtop/aqt/forms/exporting.py:76
 msgid "Include scheduling information"
@@ -2180,11 +2239,11 @@ msgstr "Збільшити ліміт повторень на сьогодні �
 
 #: ../dtop/anki/consts.py:80
 msgid "Increasing intervals"
-msgstr ""
+msgstr "Зростаючі інтервали"
 
 #: ../dtop/aqt/browser.py:1630
 msgid "Info"
-msgstr ""
+msgstr "Інфо"
 
 #: ../dtop/aqt/forms/getaddons.py:50
 msgid "Install Add-on"
@@ -2197,27 +2256,27 @@ msgstr "Мова інтерфейсу:"
 #: ../dtop/anki/stats.py:44 ../dtop/aqt/browser.py:486
 #: ../dtop/aqt/browser.py:867
 msgid "Interval"
-msgstr ""
+msgstr "Інтервал"
 
 #: ../dtop/aqt/forms/dconf.py:379
 msgid "Interval modifier"
-msgstr ""
+msgstr "Модифікатор інтервалу"
 
 #: ../dtop/anki/stats.py:459
 msgid "Intervals"
-msgstr ""
+msgstr "Інтервали"
 
 #: ../dtop/aqt/downloader.py:18 ../dtop/aqt/downloader.py:83
 msgid "Invalid code."
-msgstr ""
+msgstr "Недійсний код."
 
 #: ../dtop/aqt/importing.py:318
 msgid "Invalid file. Please restore from backup."
-msgstr ""
+msgstr "Недійсний файл. Відновіть з резервної копії."
 
 #: ../dtop/aqt/main.py:155 ../dtop/aqt/main.py:180
 msgid "Invalid password."
-msgstr ""
+msgstr "Недійсний пароль."
 
 #: ../dtop/aqt/browser.py:1296
 msgid "Invalid regular expression."
@@ -2225,20 +2284,20 @@ msgstr "Невірний регулярний вираз"
 
 #: ../dtop/aqt/reviewer.py:667
 msgid "It has been suspended."
-msgstr ""
+msgstr "Відкладено."
 
 #: ../dtop/aqt/editor.py:432
 msgid "Italic text (Ctrl+I)"
-msgstr ""
+msgstr "Курсив (Ctrl+I)"
 
 #: ../dtop/aqt/webview.py:140
 #, python-format
 msgid "JS error on line %(a)d: %(b)s"
-msgstr ""
+msgstr "Помилка JS в рядку %(a)d: %(b)s"
 
 #: ../dtop/aqt/editor.py:695
 msgid "Jump to tags with Ctrl+Shift+T"
-msgstr ""
+msgstr "Перехід до теґів з  Ctrl+Shift+T"
 
 #: ../dtop/aqt/forms/preferences.py:221
 msgid "Keep"
@@ -2250,11 +2309,11 @@ msgstr "LaTeX"
 
 #: ../dtop/aqt/editor.py:864
 msgid "LaTeX equation"
-msgstr ""
+msgstr "Рівняння LaTeX"
 
 #: ../dtop/aqt/editor.py:867
 msgid "LaTeX math env."
-msgstr ""
+msgstr "Математичне оточення LaTeX"
 
 #: ../dtop/anki/stats.py:47 ../dtop/aqt/browser.py:489
 #: ../dtop/aqt/forms/dconf.py:394
@@ -2263,15 +2322,15 @@ msgstr "Недоліки"
 
 #: ../dtop/aqt/forms/browser.py:299
 msgid "Last Card"
-msgstr ""
+msgstr "Остання картка"
 
 #: ../dtop/anki/stats.py:31
 msgid "Latest Review"
-msgstr ""
+msgstr "Останній перегляд"
 
 #: ../dtop/anki/consts.py:85
 msgid "Latest added first"
-msgstr ""
+msgstr "Спочатку додані останніми"
 
 #: ../dtop/anki/stats.py:283 ../dtop/anki/stats.py:297
 #: ../dtop/aqt/browser.py:873
@@ -2280,12 +2339,13 @@ msgstr "Вчити"
 
 #: ../dtop/aqt/forms/preferences.py:207
 msgid "Learn ahead limit"
-msgstr ""
+msgstr "Ліміт карток для вивчення наперед"
 
 #: ../dtop/anki/stats.py:167
 #, python-format
 msgid "Learn: %(a)s, Review: %(b)s, Relearn: %(c)s, Filtered: %(d)s"
 msgstr ""
+"Вивчити: %(a)s, Повторити: %(b)s, Перевчити: %(c)s, Відфільтровано: %(d)s"
 
 #: ../dtop/anki/stats.py:512 ../dtop/aqt/browser.py:781
 #: ../dtop/aqt/overview.py:138
@@ -2298,11 +2358,11 @@ msgstr "Приставучі"
 
 #: ../dtop/aqt/forms/dconf.py:388
 msgid "Leech action"
-msgstr ""
+msgstr "Дія щодо приставучих карток"
 
 #: ../dtop/aqt/forms/dconf.py:386
 msgid "Leech threshold"
-msgstr ""
+msgstr "Поріг для приставучих карток"
 
 #: ../dtop/anki/consts.py:72
 msgid "Left"
@@ -2310,35 +2370,35 @@ msgstr "Зліва"
 
 #: ../dtop/aqt/forms/dyndconf.py:88
 msgid "Limit to"
-msgstr ""
+msgstr "Обмежити"
 
 #: ../dtop/aqt/utils.py:17
 msgid "Loading..."
-msgstr ""
+msgstr "Завантаження..."
 
 #: ../dtop/aqt/preferences.py:138
 msgid "Lock account with password, or leave blank:"
-msgstr ""
+msgstr "Захистіть обліковий запис паролем або не заповнюйте:"
 
 #: ../dtop/anki/stats.py:470
 msgid "Longest interval"
-msgstr ""
+msgstr "Найдовший інтервал"
 
 #: ../dtop/aqt/forms/finddupes.py:66
 msgid "Look in field:"
-msgstr ""
+msgstr "Шукати в полі:"
 
 #: ../dtop/anki/stats.py:661
 msgid "Lowest ease"
-msgstr ""
+msgstr "Найменша легкість"
 
 #: ../dtop/aqt/modelchooser.py:64
 msgid "Manage"
-msgstr ""
+msgstr "Управління"
 
 #: ../dtop/aqt/forms/main.py:161
 msgid "Manage Note Types..."
-msgstr ""
+msgstr "Управління типами нотаток..."
 
 #: ../dtop/aqt/importing.py:22
 #, python-format
@@ -2351,15 +2411,15 @@ msgstr "Відобразити теґи"
 
 #: ../dtop/aqt/browser.py:1632
 msgid "Mark"
-msgstr ""
+msgstr "Позначити"
 
 #: ../dtop/aqt/reviewer.py:676
 msgid "Mark Note"
-msgstr ""
+msgstr "Позначити нотатку"
 
 #: ../dtop/aqt/browser.py:1633
 msgid "Mark Note (Ctrl+K)"
-msgstr ""
+msgstr "Позначити нотатку (Ctrl+K)"
 
 #: ../dtop/aqt/browser.py:784
 msgid "Marked"
@@ -2373,7 +2433,7 @@ msgstr ""
 
 #: ../dtop/aqt/forms/dconf.py:381
 msgid "Maximum interval"
-msgstr ""
+msgstr "Максимальний інтервал"
 
 #: ../dtop/aqt/forms/dconf.py:380
 msgid "Maximum reviews/day"
@@ -2381,27 +2441,27 @@ msgstr "Максимальна кількість повторених карт�
 
 #: ../dtop/aqt/editor.py:813
 msgid "Media"
-msgstr ""
+msgstr "Медіа-файли"
 
 #: ../dtop/aqt/forms/dconf.py:389
 msgid "Minimum interval"
-msgstr ""
+msgstr "Мінімальний інтервал"
 
 #: ../dtop/aqt/forms/dconf.py:374
 msgid "Minimum sibling range"
-msgstr ""
+msgstr "Мінімальний діапазон пов'язаних карток"
 
 #: ../dtop/anki/stats.py:300
 msgid "Minutes"
-msgstr ""
+msgstr "Хвилини"
 
 #: ../dtop/anki/consts.py:64
 msgid "Mix new cards and reviews"
-msgstr ""
+msgstr "Змішати нові картки з переглянутими"
 
 #: ../dtop/anki/importing/__init__.py:18
 msgid "Mnemosyne 2.0 Deck (*.db)"
-msgstr ""
+msgstr "Mnemosyne 2.0 Deck (*.db)"
 
 #: ../dtop/aqt/clayout.py:168 ../dtop/aqt/reviewer.py:578
 msgid "More"
@@ -2409,23 +2469,23 @@ msgstr "Більше"
 
 #: ../dtop/anki/consts.py:82
 msgid "Most lapses"
-msgstr ""
+msgstr "Найбільше невдач"
 
 #: ../dtop/aqt/browser.py:1085
 msgid "Move Cards"
-msgstr ""
+msgstr "Перемістити картки"
 
 #: ../dtop/aqt/browser.py:1636
 msgid "Move To Deck (Ctrl+D)"
-msgstr ""
+msgstr "Перемістити в колоду k (Ctrl+D)"
 
 #: ../dtop/aqt/forms/setgroup.py:41
 msgid "Move cards to deck:"
-msgstr ""
+msgstr "Перемістити картки в колоду:"
 
 #: ../dtop/aqt/forms/browser.py:276
 msgid "N&ote"
-msgstr ""
+msgstr "Н&отатка"
 
 #: ../dtop/aqt/main.py:170 ../dtop/aqt/main.py:186
 msgid "Name exists."
@@ -2446,7 +2506,7 @@ msgstr "Синхронізація"
 #: ../dtop/aqt/browser.py:780 ../dtop/aqt/deckbrowser.py:185
 #: ../dtop/aqt/overview.py:137
 msgid "New"
-msgstr ""
+msgstr "Нова"
 
 #: ../dtop/aqt/forms/dconf.py:371
 msgid "New Cards"
@@ -2455,15 +2515,15 @@ msgstr "Нових карток"
 #: ../dtop/aqt/customstudy.py:57
 #, python-format
 msgid "New cards in deck: %s"
-msgstr ""
+msgstr "Нових карток в колоді: %s"
 
 #: ../dtop/aqt/forms/customstudy.py:110
 msgid "New cards only"
-msgstr ""
+msgstr "Лише нові картки"
 
 #: ../dtop/aqt/forms/dconf.py:363
 msgid "New cards/day"
-msgstr ""
+msgstr "Нових карток/день"
 
 #: ../dtop/aqt/deckbrowser.py:277 ../dtop/aqt/studydeck.py:129
 msgid "New deck name:"
@@ -2471,7 +2531,7 @@ msgstr "Нова назва колоди:"
 
 #: ../dtop/aqt/forms/dconf.py:385
 msgid "New interval"
-msgstr ""
+msgstr "Новий інтервал"
 
 #: ../dtop/aqt/clayout.py:260 ../dtop/aqt/deckconf.py:131
 #: ../dtop/aqt/fields.py:73 ../dtop/aqt/main.py:178 ../dtop/aqt/models.py:57
@@ -2489,27 +2549,27 @@ msgstr "Нова назва групи налаштувань:"
 #: ../dtop/aqt/fields.py:110
 #, python-format
 msgid "New position (1...%d):"
-msgstr ""
+msgstr "Нова позиція (1...%d):"
 
 #: ../dtop/aqt/forms/preferences.py:206
 msgid "Next day starts at"
-msgstr ""
+msgstr "Наступний день починається о"
 
 #: ../dtop/aqt/overview.py:39
 msgid "No cards are due yet."
-msgstr ""
+msgstr "Поки нема очікуваних карток."
 
 #: ../dtop/aqt/customstudy.py:160
 msgid "No cards matched the criteria you provided."
-msgstr ""
+msgstr "Жодна картка не відповідає вказаним критеріям."
 
 #: ../dtop/aqt/main.py:943
 msgid "No empty cards."
-msgstr ""
+msgstr "Нема порожніх карток."
 
 #: ../dtop/anki/stats.py:178
 msgid "No mature cards were studied today."
-msgstr ""
+msgstr "Сьогодні не було пройдено жодної зрілої картки."
 
 #: ../dtop/aqt/main.py:897
 msgid "No unused or missing files found."
@@ -2517,50 +2577,55 @@ msgstr "Жодного невикористовуваного файлу не з
 
 #: ../dtop/aqt/browser.py:490
 msgid "Note"
-msgstr ""
+msgstr "Нотатка"
 
 #: ../dtop/anki/stats.py:57
 msgid "Note Type"
-msgstr ""
+msgstr "Тип нотаток"
 
 #: ../dtop/aqt/models.py:19 ../dtop/aqt/forms/models.py:56
 msgid "Note Types"
-msgstr ""
+msgstr "Типи нотаток"
 
 #: ../dtop/aqt/reviewer.py:734
 #, python-format
 msgid "Note and its %d card deleted."
 msgid_plural "Note and its %d cards deleted."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Нотатку та її  %d картку видалено."
+msgstr[1] "Нотатку та її  %d карток видалено."
+msgstr[2] "Нотатку та її  %d карток видалено."
 
 #: ../dtop/aqt/reviewer.py:742
 msgid "Note buried."
-msgstr ""
+msgstr "Нотатку відкладено до наступного разу."
 
 #: ../dtop/aqt/reviewer.py:715
 msgid "Note suspended."
-msgstr ""
+msgstr "Нотатку відкладено."
 
 #: ../dtop/aqt/forms/preferences.py:224
 msgid ""
 "Note: Media is not backed up. Please create a periodic backup of your Anki "
 "folder to be safe."
 msgstr ""
+"Увага: Медіа-файли не включено до резервної копії. Для певності періодично "
+"робіть вручну резервну  копію вашої теки з файлами Anki."
 
 #: ../dtop/aqt/browser.py:902
 msgid ""
 "Note: Some of the history is missing. For more information, please see the "
 "browser documentation."
 msgstr ""
+"Увага: Не вистачає деякої історії. Для подальшої інформації звертайтеся до "
+"документації до Навігатора."
 
 #: ../dtop/anki/exporting.py:68
 msgid "Notes in Plain Text"
-msgstr ""
+msgstr "Нотатки у неформатованому тексті"
 
 #: ../dtop/aqt/fields.py:95
 msgid "Notes require at least one field."
-msgstr ""
+msgstr "У нотатках необхідно мінімум одне поле."
 
 #: ../dtop/aqt/browser.py:1506
 msgid "Nothing"
@@ -2568,7 +2633,7 @@ msgstr "Нічого"
 
 #: ../dtop/aqt/customstudy.py:49
 msgid "OK"
-msgstr ""
+msgstr "OK"
 
 #: ../dtop/anki/consts.py:78
 msgid "Oldest seen first"
@@ -3181,7 +3246,7 @@ msgstr "Голий HTML при вставленні тексту"
 #: ../dtop/anki/stats.py:158 ../dtop/aqt/deckbrowser.py:164
 #, python-format
 msgid "Studied %(a)s in %(b)s today."
-msgstr "Пройдено %(a)s за %(b)s сьогодні."
+msgstr "Сьогодні пройдено %(a)s за %(b)s."
 
 #: ../dtop/aqt/browser.py:778
 msgid "Studied Today"
@@ -3508,6 +3573,8 @@ msgstr ""
 msgid ""
 "To study outside of the normal schedule, click the Custom Study button below."
 msgstr ""
+"Для навчання за межами звичайного графіка, натисніть на кнопку \"Додаткове "
+"навчання\" внизу."
 
 #: ../dtop/anki/stats.py:134
 msgid "Today"
@@ -3677,6 +3744,16 @@ msgid ""
 "and\n"
 "media will be synchronized along with your cards when you sync to AnkiWeb."
 msgstr ""
+"Під час оновлення ваших колод, Anki спробує скопіювати медіа-файли\n"
+"зі старих колод. Якщо ви користувалися користувацькою текою DropBox або "
+"користувацькою текою медіа-файлів, вони можуть бути не знайдені під час "
+"процес оновлення. Пізніше, вам буде надано звіт про результати оновлення.  "
+"Якщо ви помітите, що медіа-файли не було вчасно скопійовано, зверніться до  "
+"довідника по оновленню по детільні інструкції.\n"
+"<p>\n"
+"AnkiWeb тепер підтримує синхронізацію медіа-файлів напряму. Більше не "
+"вимагається спеціальних налаштувань, і медіа-файли буде синхронізовано разом "
+"з вашими картками під час синхронізації з AnkiWeb."
 
 #: ../dtop/aqt/browser.py:775
 msgid "Whole Collection"
