@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Anki 0.3\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2013-07-09 07:37+0900\n"
+"POT-Creation-Date: 2013-07-11 21:23+0900\n"
 "PO-Revision-Date: 2013-06-20 17:31+0000\n"
 "Last-Translator: A Bz <beuzon.a@gmail.com>\n"
 "Language-Team: LMS <anki_tradu@laurentsteffan.com>\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
-"X-Launchpad-Export-Date: 2013-07-09 05:18+0000\n"
+"X-Launchpad-Export-Date: 2013-07-12 06:01+0000\n"
 "X-Generator: Launchpad (build 16696)\n"
 "X-Poedit-Country: FRANCE\n"
 "Language: \n"
@@ -102,7 +102,7 @@ msgid_plural "%d cards exported."
 msgstr[0] "%d carte exportée."
 msgstr[1] "%d cartes exportées."
 
-#: ../dtop/anki/importing/anki2.py:291
+#: ../dtop/anki/importing/anki2.py:293
 #: ../dtop/anki/importing/supermemo_xml.py:218
 #, python-format
 msgid "%d card imported."
@@ -694,7 +694,7 @@ msgstr "Ajouter (raccourci :Ctrl+Entrée)"
 msgid "Add Field"
 msgstr "Ajouter un champ"
 
-#: ../dtop/aqt/editor.py:831
+#: ../dtop/aqt/editor.py:748
 msgid "Add Media"
 msgstr "Ajouter des médias"
 
@@ -781,11 +781,6 @@ msgstr "Tolérer du HTML dans les champs"
 msgid "Already in collection: %s."
 msgstr "Déjà dans la collection « %s »."
 
-#: ../dtop/aqt/editor.py:937
-#, python-format
-msgid "An error occured while opening %s"
-msgstr "Une erreur est apparue lors de l’ouverture de %s"
-
 #: ../dtop/aqt/errors.py:66
 #, python-format
 msgid ""
@@ -794,6 +789,11 @@ msgid ""
 msgstr ""
 "Une erreur s'est produite dans un add-on.<br>\n"
 "Merci d'en informer le forum des add-on:<br>%s<br>"
+
+#: ../dtop/aqt/editor.py:819
+#, python-format
+msgid "An error occurred while opening %s"
+msgstr ""
 
 #: ../dtop/aqt/errors.py:59
 msgid ""
@@ -979,7 +979,7 @@ msgstr "Au moins un type de carte est requis."
 msgid "At least one step is required."
 msgstr "Au moins une étape est requise."
 
-#: ../dtop/aqt/editor.py:468
+#: ../dtop/aqt/editor.py:385
 msgid "Attach pictures/audio/video (F3)"
 msgstr "Attacher des images, sons ou vidéos (F3)"
 
@@ -1046,7 +1046,7 @@ msgstr "Généralités (deux sens)"
 msgid "Basic (optional reversed card)"
 msgstr "Généralités (converse facultative)"
 
-#: ../dtop/aqt/editor.py:442
+#: ../dtop/aqt/editor.py:359
 msgid "Bold text (Ctrl+B)"
 msgstr "Gras (Ctrl+B)"
 
@@ -1181,7 +1181,7 @@ msgid ""
 "review them."
 msgstr "Les cartes reviendront à leurs paquets d’origine après révision."
 
-#: ../dtop/aqt/editor.py:439 ../dtop/aqt/models.py:45
+#: ../dtop/aqt/editor.py:356 ../dtop/aqt/models.py:45
 msgid "Cards..."
 msgstr "Cartes…"
 
@@ -1215,7 +1215,7 @@ msgstr "Modifier le type de note (Ctrl+N)"
 msgid "Change Note Type..."
 msgstr "Modifier le type de la note…"
 
-#: ../dtop/aqt/editor.py:458
+#: ../dtop/aqt/editor.py:375
 msgid "Change colour (F8)"
 msgstr "Changer la couleur (F8)"
 
@@ -1270,7 +1270,7 @@ msgstr "Fermer en perdant la saisie en cours ?"
 msgid "Cloze"
 msgstr "Texte à trous"
 
-#: ../dtop/aqt/editor.py:461
+#: ../dtop/aqt/editor.py:378
 msgid "Cloze deletion (Ctrl+Shift+C)"
 msgstr "Texte à trous (Ctrl+Maj+C)"
 
@@ -1311,7 +1311,7 @@ msgstr "Connexion en cours…"
 msgid "Continue"
 msgstr "Continuer"
 
-#: ../dtop/aqt/editor.py:1162 ../dtop/aqt/webview.py:85
+#: ../dtop/aqt/editor.py:1173 ../dtop/aqt/webview.py:85
 msgid "Copy"
 msgstr "Copier"
 
@@ -1333,7 +1333,7 @@ msgstr ""
 "Impossible de se connecter à Ankiweb. Merci de vérifier votre connexion "
 "réseau et réessayez."
 
-#: ../dtop/aqt/editor.py:863
+#: ../dtop/aqt/editor.py:774
 msgid "Couldn't record audio. Have you installed lame and sox?"
 msgstr "Impossible d’enregistrer du son. Avez-vous installé lame et sox ?"
 
@@ -1358,7 +1358,7 @@ msgstr "Créer un paquet filtré"
 msgid "Created"
 msgstr "Créée"
 
-#: ../dtop/aqt/editor.py:450
+#: ../dtop/aqt/editor.py:367
 msgid "Ctrl+="
 msgstr "Ctrl+="
 
@@ -1370,11 +1370,11 @@ msgstr "Ctrl+A"
 msgid "Ctrl+Alt+F"
 msgstr "Ctrl+Alt+F"
 
-#: ../dtop/aqt/editor.py:464
+#: ../dtop/aqt/editor.py:381
 msgid "Ctrl+Alt+Shift+C"
 msgstr "Ctrl+Alt+Maj+C"
 
-#: ../dtop/aqt/editor.py:442
+#: ../dtop/aqt/editor.py:359
 msgid "Ctrl+B"
 msgstr "Ctrl+B"
 
@@ -1390,11 +1390,11 @@ msgstr "Ctrl+E"
 msgid "Ctrl+F"
 msgstr "Ctrl+F"
 
-#: ../dtop/aqt/editor.py:444 ../dtop/aqt/forms/main.py:155
+#: ../dtop/aqt/editor.py:361 ../dtop/aqt/forms/main.py:155
 msgid "Ctrl+I"
 msgstr "Ctrl+I"
 
-#: ../dtop/aqt/editor.py:437
+#: ../dtop/aqt/editor.py:354
 msgid "Ctrl+L"
 msgstr "Ctrl+L"
 
@@ -1410,11 +1410,11 @@ msgstr "Ctrl+P"
 msgid "Ctrl+Q"
 msgstr "Ctrl+Q"
 
-#: ../dtop/aqt/editor.py:452
+#: ../dtop/aqt/editor.py:369
 msgid "Ctrl+R"
 msgstr "Ctrl+R"
 
-#: ../dtop/aqt/editor.py:448
+#: ../dtop/aqt/editor.py:365
 msgid "Ctrl+Shift+="
 msgstr "Ctrl+Maj+="
 
@@ -1422,7 +1422,7 @@ msgstr "Ctrl+Maj+="
 msgid "Ctrl+Shift+A"
 msgstr "Ctrl+Maj+A"
 
-#: ../dtop/aqt/editor.py:460
+#: ../dtop/aqt/editor.py:377
 msgid "Ctrl+Shift+C"
 msgstr "Ctrl+Maj+C"
 
@@ -1447,7 +1447,7 @@ msgstr "Ctrl+Maj+P"
 msgid "Ctrl+Shift+R"
 msgstr "Ctrl+Maj+R"
 
-#: ../dtop/aqt/editor.py:446
+#: ../dtop/aqt/editor.py:363
 msgid "Ctrl+U"
 msgstr "Ctrl+U"
 
@@ -1496,15 +1496,15 @@ msgstr "Séance de révisions particulières"
 msgid "Custom steps (in minutes)"
 msgstr "Pas en minutes d’une carte à revoir"
 
-#: ../dtop/aqt/editor.py:438
+#: ../dtop/aqt/editor.py:355
 msgid "Customize Cards (Ctrl+L)"
 msgstr "Personnaliser les cartes (Ctrl+L)"
 
-#: ../dtop/aqt/editor.py:434
+#: ../dtop/aqt/editor.py:351
 msgid "Customize Fields"
 msgstr "Modifier les champs"
 
-#: ../dtop/aqt/editor.py:1160
+#: ../dtop/aqt/editor.py:1171
 msgid "Cut"
 msgstr "Couper"
 
@@ -1758,7 +1758,7 @@ msgstr "Modifier %s"
 msgid "Edit Current"
 msgstr "Modifier la carte en cours"
 
-#: ../dtop/aqt/editor.py:882
+#: ../dtop/aqt/editor.py:914
 msgid "Edit HTML"
 msgstr "Modifier le HTML"
 
@@ -1847,7 +1847,7 @@ msgstr ""
 "Erreur au démarrage : \n"
 "%s"
 
-#: ../dtop/anki/latex.py:110
+#: ../dtop/anki/latex.py:107
 #, python-format
 msgid "Error executing %s."
 msgstr "Problème à l’exécution de %s."
@@ -1877,19 +1877,19 @@ msgstr "F"
 msgid "F1"
 msgstr "F1"
 
-#: ../dtop/aqt/editor.py:467
+#: ../dtop/aqt/editor.py:384
 msgid "F3"
 msgstr "F"
 
-#: ../dtop/aqt/editor.py:469
+#: ../dtop/aqt/editor.py:386
 msgid "F5"
 msgstr "F"
 
-#: ../dtop/aqt/editor.py:454
+#: ../dtop/aqt/editor.py:371
 msgid "F7"
 msgstr "F7"
 
-#: ../dtop/aqt/editor.py:457
+#: ../dtop/aqt/editor.py:374
 msgid "F8"
 msgstr "F8"
 
@@ -1925,7 +1925,7 @@ msgstr "Champs pour %s"
 msgid "Fields separated by: %s"
 msgstr "Champs séparés par : %s"
 
-#: ../dtop/aqt/editor.py:434 ../dtop/aqt/models.py:43
+#: ../dtop/aqt/editor.py:351 ../dtop/aqt/models.py:43
 msgid "Fields..."
 msgstr "Champs…"
 
@@ -2002,7 +2002,7 @@ msgstr "Police :"
 msgid "Footer"
 msgstr "Pied de page"
 
-#: ../dtop/anki/latex.py:81
+#: ../dtop/anki/latex.py:78
 #, python-format
 msgid ""
 "For security reasons, '%s' is not allowed on cards. You can still use it by "
@@ -2052,7 +2052,7 @@ msgstr "Modèle du recto"
 msgid "General"
 msgstr "Général"
 
-#: ../dtop/anki/latex.py:111
+#: ../dtop/anki/latex.py:108
 #, python-format
 msgid "Generated file: %s"
 msgstr "Fichier généré : %s"
@@ -2083,7 +2083,7 @@ msgstr "Vue en langage hypertexte"
 msgid "Hard"
 msgstr "Difficile"
 
-#: ../dtop/anki/latex.py:118
+#: ../dtop/anki/latex.py:115
 msgid "Have you installed latex and dvipng?"
 msgstr "Avez-vous LaTeX et DVIPNG d’installés ?"
 
@@ -2257,7 +2257,7 @@ msgstr "Expression régulière invalide."
 msgid "It has been suspended."
 msgstr "La carte a été suspendue."
 
-#: ../dtop/aqt/editor.py:444
+#: ../dtop/aqt/editor.py:361
 msgid "Italic text (Ctrl+I)"
 msgstr "Italique (Ctrl+I="
 
@@ -2266,7 +2266,7 @@ msgstr "Italique (Ctrl+I="
 msgid "JS error on line %(a)d: %(b)s"
 msgstr "Erreur javascript à la ligne %(a)d : %(b)s"
 
-#: ../dtop/aqt/editor.py:707
+#: ../dtop/aqt/editor.py:624
 msgid "Jump to tags with Ctrl+Shift+T"
 msgstr "Aller aux mots-clés avec Ctrl+Shift+T"
 
@@ -2274,15 +2274,15 @@ msgstr "Aller aux mots-clés avec Ctrl+Shift+T"
 msgid "Keep"
 msgstr "Conserver"
 
-#: ../dtop/aqt/editor.py:873 ../dtop/aqt/forms/modelopts.py:65
+#: ../dtop/aqt/editor.py:905 ../dtop/aqt/forms/modelopts.py:65
 msgid "LaTeX"
 msgstr "LaTeX"
 
-#: ../dtop/aqt/editor.py:876
+#: ../dtop/aqt/editor.py:908
 msgid "LaTeX equation"
 msgstr "Équation LaTeX"
 
-#: ../dtop/aqt/editor.py:879
+#: ../dtop/aqt/editor.py:911
 msgid "LaTeX math env."
 msgstr "Env. math. LaTeX"
 
@@ -2410,7 +2410,7 @@ msgstr "Intervalle maximum"
 msgid "Maximum reviews/day"
 msgstr "Quota de révisions quotidiennes"
 
-#: ../dtop/aqt/editor.py:825
+#: ../dtop/aqt/editor.py:742
 msgid "Media"
 msgstr "Médias"
 
@@ -2697,7 +2697,7 @@ msgstr "Mot de passe :"
 msgid "Passwords didn't match"
 msgstr "Les mots de passe ne correspondent pas"
 
-#: ../dtop/aqt/editor.py:1164
+#: ../dtop/aqt/editor.py:1175
 msgid "Paste"
 msgstr "Coller"
 
@@ -2881,7 +2881,7 @@ msgstr "Reconstruire"
 msgid "Record Own Voice"
 msgstr "S’enregistrer"
 
-#: ../dtop/aqt/editor.py:469
+#: ../dtop/aqt/editor.py:386
 msgid "Record audio (F5)"
 msgstr "Enregistrer un son (F5)"
 
@@ -2903,7 +2903,7 @@ msgstr "Conserver le contenu lors de l’ajout"
 msgid "Remove Tags"
 msgstr "Supprimer les marqueurs"
 
-#: ../dtop/aqt/editor.py:453
+#: ../dtop/aqt/editor.py:370
 msgid "Remove formatting (Ctrl+R)"
 msgstr "Supprimer le formatage (Ctrl+R)"
 
@@ -3089,7 +3089,7 @@ msgstr "Appliquer le groupe d’options à tous les paquets au dessous de %s ?"
 msgid "Set for all subdecks"
 msgstr "Valider pour tous les sous-paquets"
 
-#: ../dtop/aqt/editor.py:455
+#: ../dtop/aqt/editor.py:372
 msgid "Set foreground colour (F7)"
 msgstr "Choisir une couleur (F7)"
 
@@ -3125,7 +3125,7 @@ msgstr "Afficher %s"
 msgid "Show Answer"
 msgstr "Montrer la réponse"
 
-#: ../dtop/aqt/editor.py:587
+#: ../dtop/aqt/editor.py:504
 msgid "Show Duplicates"
 msgstr "Montrer les doublons"
 
@@ -3259,7 +3259,7 @@ msgstr "Style"
 msgid "Styling (shared between cards)"
 msgstr "Styles (partagés parmi les cartes)"
 
-#: ../dtop/aqt/editor.py:451
+#: ../dtop/aqt/editor.py:368
 msgid "Subscript (Ctrl+=)"
 msgstr "Indice (Ctrl+=)"
 
@@ -3267,7 +3267,7 @@ msgstr "Indice (Ctrl+=)"
 msgid "Supermemo XML export (*.xml)"
 msgstr "XML issu de SUPERMEMO (*.xml)"
 
-#: ../dtop/aqt/editor.py:449
+#: ../dtop/aqt/editor.py:366
 msgid "Superscript (Ctrl+Shift+=)"
 msgstr "Exposant (Ctrl+Shift+=)"
 
@@ -3334,7 +3334,7 @@ msgstr "Tabulation"
 msgid "Tag Only"
 msgstr "Marquer (*)"
 
-#: ../dtop/aqt/editor.py:702
+#: ../dtop/aqt/editor.py:619
 msgid "Tags"
 msgstr "Marqueurs"
 
@@ -3588,7 +3588,7 @@ msgstr ""
 "Pour importer dans un compte demandant un mot de passe, ouvrez d’abord le "
 "compte."
 
-#: ../dtop/aqt/editor.py:766
+#: ../dtop/aqt/editor.py:683
 msgid ""
 "To make a cloze deletion on an existing note, you need to change it to a "
 "cloze type first, via Edit>Change Note Type."
@@ -3656,7 +3656,7 @@ msgstr "Champ inconnu %s"
 msgid "Unable to import from a read-only file."
 msgstr "Incapable d’importer à partir d’un fichier en lecture seule."
 
-#: ../dtop/aqt/editor.py:447
+#: ../dtop/aqt/editor.py:364
 msgid "Underline text (Ctrl+U)"
 msgstr "Souligné (Ctrl+U)"
 
@@ -3733,7 +3733,7 @@ msgstr "Version %s"
 msgid "Waiting for editing to finish."
 msgstr "Finissez de modifier la carte pour continuer."
 
-#: ../dtop/aqt/editor.py:763
+#: ../dtop/aqt/editor.py:680
 msgid ""
 "Warning, cloze deletions will not work until you switch the type at the top "
 "to Cloze."
