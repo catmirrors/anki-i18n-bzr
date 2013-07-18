@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2013-07-09 07:37+0900\n"
+"POT-Creation-Date: 2013-07-11 21:23+0900\n"
 "PO-Revision-Date: 2013-03-20 05:41+0000\n"
 "Last-Translator: jnnk <Unknown>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Launchpad-Export-Date: 2013-07-09 05:19+0000\n"
+"X-Launchpad-Export-Date: 2013-07-12 06:02+0000\n"
 "X-Generator: Launchpad (build 16696)\n"
 "Language: \n"
 
@@ -92,7 +92,7 @@ msgid "%d card exported."
 msgid_plural "%d cards exported."
 msgstr[0] "%d카드를 내보냈습니다."
 
-#: ../dtop/anki/importing/anki2.py:291
+#: ../dtop/anki/importing/anki2.py:293
 #: ../dtop/anki/importing/supermemo_xml.py:218
 #, python-format
 msgid "%d card imported."
@@ -643,7 +643,7 @@ msgstr "추가 (단축키: ctrl+enter)"
 msgid "Add Field"
 msgstr "필드 추가"
 
-#: ../dtop/aqt/editor.py:831
+#: ../dtop/aqt/editor.py:748
 msgid "Add Media"
 msgstr "미디어 넣기"
 
@@ -728,11 +728,6 @@ msgstr "필드 안에 HTML 허용"
 msgid "Already in collection: %s."
 msgstr "모음집에 이미 있습니다: %s."
 
-#: ../dtop/aqt/editor.py:937
-#, python-format
-msgid "An error occured while opening %s"
-msgstr "%s 파일을 여는 도중 오류 발생."
-
 #: ../dtop/aqt/errors.py:66
 #, python-format
 msgid ""
@@ -741,6 +736,11 @@ msgid ""
 msgstr ""
 "추가 기능에서 오류가 발생했습니다.<br>\n"
 "추가 기능 포럼에 보고하세요:<br>%s<br>"
+
+#: ../dtop/aqt/editor.py:819
+#, python-format
+msgid "An error occurred while opening %s"
+msgstr ""
 
 #: ../dtop/aqt/errors.py:59
 msgid ""
@@ -893,7 +893,7 @@ msgstr ""
 msgid "At least one step is required."
 msgstr "적어도 하나의 단계는 반드시 필요합니다."
 
-#: ../dtop/aqt/editor.py:468
+#: ../dtop/aqt/editor.py:385
 msgid "Attach pictures/audio/video (F3)"
 msgstr "이미지/오디오/비디오 넣기 (F3)"
 
@@ -960,7 +960,7 @@ msgstr "기본 (역방향 카드 포함)"
 msgid "Basic (optional reversed card)"
 msgstr "기본 (선택적 역방향 카드)"
 
-#: ../dtop/aqt/editor.py:442
+#: ../dtop/aqt/editor.py:359
 msgid "Bold text (Ctrl+B)"
 msgstr "굵은 글씨 (Ctrl+B)"
 
@@ -1092,7 +1092,7 @@ msgid ""
 "review them."
 msgstr "공부한 카드는 자동으로 원래 있던 뭉치로 돌아갑니다."
 
-#: ../dtop/aqt/editor.py:439 ../dtop/aqt/models.py:45
+#: ../dtop/aqt/editor.py:356 ../dtop/aqt/models.py:45
 msgid "Cards..."
 msgstr "카드..."
 
@@ -1126,7 +1126,7 @@ msgstr "노트 유형 바꾸기 (Ctrl+N)"
 msgid "Change Note Type..."
 msgstr "노트 유형 바꾸기..."
 
-#: ../dtop/aqt/editor.py:458
+#: ../dtop/aqt/editor.py:375
 msgid "Change colour (F8)"
 msgstr "색깔 바꾸기 (F8)"
 
@@ -1181,7 +1181,7 @@ msgstr "입력한 내용을 포기하고 창을 닫을까요?"
 msgid "Cloze"
 msgstr "빈칸"
 
-#: ../dtop/aqt/editor.py:461
+#: ../dtop/aqt/editor.py:378
 msgid "Cloze deletion (Ctrl+Shift+C)"
 msgstr "빈칸 뚫기 (Ctrl+Shift+C)"
 
@@ -1221,7 +1221,7 @@ msgstr "연결 중..."
 msgid "Continue"
 msgstr ""
 
-#: ../dtop/aqt/editor.py:1162 ../dtop/aqt/webview.py:85
+#: ../dtop/aqt/editor.py:1173 ../dtop/aqt/webview.py:85
 msgid "Copy"
 msgstr "복사하기"
 
@@ -1241,7 +1241,7 @@ msgid ""
 "again."
 msgstr "앙키웹에 연결할 수 없습니다. 네트워크 연결 상태를 확인하고 다시 시도하세요."
 
-#: ../dtop/aqt/editor.py:863
+#: ../dtop/aqt/editor.py:774
 msgid "Couldn't record audio. Have you installed lame and sox?"
 msgstr "녹음을 할 수 없습니다. lame과 sox를 설치했습니까?"
 
@@ -1266,7 +1266,7 @@ msgstr "여과된 뭉치 만들기..."
 msgid "Created"
 msgstr "생성"
 
-#: ../dtop/aqt/editor.py:450
+#: ../dtop/aqt/editor.py:367
 msgid "Ctrl+="
 msgstr "Ctrl+="
 
@@ -1278,11 +1278,11 @@ msgstr "Ctrl+A"
 msgid "Ctrl+Alt+F"
 msgstr "Ctrl+Alt+F"
 
-#: ../dtop/aqt/editor.py:464
+#: ../dtop/aqt/editor.py:381
 msgid "Ctrl+Alt+Shift+C"
 msgstr "Ctrl+Alt+Shift+C"
 
-#: ../dtop/aqt/editor.py:442
+#: ../dtop/aqt/editor.py:359
 msgid "Ctrl+B"
 msgstr "Ctrl+B"
 
@@ -1298,11 +1298,11 @@ msgstr "Ctrl+E"
 msgid "Ctrl+F"
 msgstr "Ctrl+F"
 
-#: ../dtop/aqt/editor.py:444 ../dtop/aqt/forms/main.py:155
+#: ../dtop/aqt/editor.py:361 ../dtop/aqt/forms/main.py:155
 msgid "Ctrl+I"
 msgstr "Ctrl+I"
 
-#: ../dtop/aqt/editor.py:437
+#: ../dtop/aqt/editor.py:354
 msgid "Ctrl+L"
 msgstr "Ctrl+L"
 
@@ -1318,11 +1318,11 @@ msgstr "Ctrl+P"
 msgid "Ctrl+Q"
 msgstr "Ctrl+Q"
 
-#: ../dtop/aqt/editor.py:452
+#: ../dtop/aqt/editor.py:369
 msgid "Ctrl+R"
 msgstr "Ctrl+R"
 
-#: ../dtop/aqt/editor.py:448
+#: ../dtop/aqt/editor.py:365
 msgid "Ctrl+Shift+="
 msgstr "Ctrl+Shift+="
 
@@ -1330,7 +1330,7 @@ msgstr "Ctrl+Shift+="
 msgid "Ctrl+Shift+A"
 msgstr "Ctrl+Shift+A"
 
-#: ../dtop/aqt/editor.py:460
+#: ../dtop/aqt/editor.py:377
 msgid "Ctrl+Shift+C"
 msgstr "Ctrl+Shift+C"
 
@@ -1355,7 +1355,7 @@ msgstr "Ctrl+Shift+P"
 msgid "Ctrl+Shift+R"
 msgstr "Ctrl+Shift+R"
 
-#: ../dtop/aqt/editor.py:446
+#: ../dtop/aqt/editor.py:363
 msgid "Ctrl+U"
 msgstr "Ctrl+U"
 
@@ -1404,15 +1404,15 @@ msgstr "맞춤 공부 세션"
 msgid "Custom steps (in minutes)"
 msgstr "맞춤 익힘 단계 (분 단위)"
 
-#: ../dtop/aqt/editor.py:438
+#: ../dtop/aqt/editor.py:355
 msgid "Customize Cards (Ctrl+L)"
 msgstr "카드 설정 바꾸기(Ctrl+L)"
 
-#: ../dtop/aqt/editor.py:434
+#: ../dtop/aqt/editor.py:351
 msgid "Customize Fields"
 msgstr "필드 설정 바꾸기"
 
-#: ../dtop/aqt/editor.py:1160
+#: ../dtop/aqt/editor.py:1171
 msgid "Cut"
 msgstr "잘라내기"
 
@@ -1660,7 +1660,7 @@ msgstr "편집: %s"
 msgid "Edit Current"
 msgstr "현재 카드 편집"
 
-#: ../dtop/aqt/editor.py:882
+#: ../dtop/aqt/editor.py:914
 msgid "Edit HTML"
 msgstr "HTML 편집"
 
@@ -1748,7 +1748,7 @@ msgstr ""
 "프로그램 시작 오류:\n"
 "%s"
 
-#: ../dtop/anki/latex.py:110
+#: ../dtop/anki/latex.py:107
 #, python-format
 msgid "Error executing %s."
 msgstr "%s 실행 중 오류 발생."
@@ -1778,19 +1778,19 @@ msgstr "F"
 msgid "F1"
 msgstr "F1"
 
-#: ../dtop/aqt/editor.py:467
+#: ../dtop/aqt/editor.py:384
 msgid "F3"
 msgstr "F3"
 
-#: ../dtop/aqt/editor.py:469
+#: ../dtop/aqt/editor.py:386
 msgid "F5"
 msgstr "F5"
 
-#: ../dtop/aqt/editor.py:454
+#: ../dtop/aqt/editor.py:371
 msgid "F7"
 msgstr "F7"
 
-#: ../dtop/aqt/editor.py:457
+#: ../dtop/aqt/editor.py:374
 msgid "F8"
 msgstr "F8"
 
@@ -1826,7 +1826,7 @@ msgstr "%s의 필드"
 msgid "Fields separated by: %s"
 msgstr "필드 구분자: %s"
 
-#: ../dtop/aqt/editor.py:434 ../dtop/aqt/models.py:43
+#: ../dtop/aqt/editor.py:351 ../dtop/aqt/models.py:43
 msgid "Fields..."
 msgstr "필드..."
 
@@ -1903,7 +1903,7 @@ msgstr "글꼴:"
 msgid "Footer"
 msgstr "바닥글"
 
-#: ../dtop/anki/latex.py:81
+#: ../dtop/anki/latex.py:78
 #, python-format
 msgid ""
 "For security reasons, '%s' is not allowed on cards. You can still use it by "
@@ -1950,7 +1950,7 @@ msgstr "앞면 서식"
 msgid "General"
 msgstr "일반"
 
-#: ../dtop/anki/latex.py:111
+#: ../dtop/anki/latex.py:108
 #, python-format
 msgid "Generated file: %s"
 msgstr "생성된 파일: %s"
@@ -1981,7 +1981,7 @@ msgstr "HTML 편집기"
 msgid "Hard"
 msgstr "어려움"
 
-#: ../dtop/anki/latex.py:118
+#: ../dtop/anki/latex.py:115
 msgid "Have you installed latex and dvipng?"
 msgstr "latex과 dvipng를 설치하셨습니까?"
 
@@ -2153,7 +2153,7 @@ msgstr "잘못된 정규 표현식입니다."
 msgid "It has been suspended."
 msgstr "보류되었습니다."
 
-#: ../dtop/aqt/editor.py:444
+#: ../dtop/aqt/editor.py:361
 msgid "Italic text (Ctrl+I)"
 msgstr "기울인 글씨 (Ctrl+I)"
 
@@ -2162,7 +2162,7 @@ msgstr "기울인 글씨 (Ctrl+I)"
 msgid "JS error on line %(a)d: %(b)s"
 msgstr "%(a)d줄에서 JS 오류: %(b)s"
 
-#: ../dtop/aqt/editor.py:707
+#: ../dtop/aqt/editor.py:624
 msgid "Jump to tags with Ctrl+Shift+T"
 msgstr ""
 
@@ -2170,15 +2170,15 @@ msgstr ""
 msgid "Keep"
 msgstr "보관할 백업"
 
-#: ../dtop/aqt/editor.py:873 ../dtop/aqt/forms/modelopts.py:65
+#: ../dtop/aqt/editor.py:905 ../dtop/aqt/forms/modelopts.py:65
 msgid "LaTeX"
 msgstr "LaTeX"
 
-#: ../dtop/aqt/editor.py:876
+#: ../dtop/aqt/editor.py:908
 msgid "LaTeX equation"
 msgstr "LaTeX equation"
 
-#: ../dtop/aqt/editor.py:879
+#: ../dtop/aqt/editor.py:911
 msgid "LaTeX math env."
 msgstr "LaTeX math env."
 
@@ -2305,7 +2305,7 @@ msgstr "최대 복습 간격"
 msgid "Maximum reviews/day"
 msgstr "최대 복습량/일"
 
-#: ../dtop/aqt/editor.py:825
+#: ../dtop/aqt/editor.py:742
 msgid "Media"
 msgstr "미디어"
 
@@ -2585,7 +2585,7 @@ msgstr "비밀번호:"
 msgid "Passwords didn't match"
 msgstr "비밀번호가 일치하지 않습니다."
 
-#: ../dtop/aqt/editor.py:1164
+#: ../dtop/aqt/editor.py:1175
 msgid "Paste"
 msgstr "붙여넣기"
 
@@ -2764,7 +2764,7 @@ msgstr "다시 모으기"
 msgid "Record Own Voice"
 msgstr "음성 녹음"
 
-#: ../dtop/aqt/editor.py:469
+#: ../dtop/aqt/editor.py:386
 msgid "Record audio (F5)"
 msgstr "녹음 (F5)"
 
@@ -2786,7 +2786,7 @@ msgstr "이전에 입력한 내용 유지"
 msgid "Remove Tags"
 msgstr "태그 삭제"
 
-#: ../dtop/aqt/editor.py:453
+#: ../dtop/aqt/editor.py:370
 msgid "Remove formatting (Ctrl+R)"
 msgstr "글씨 꾸밈 걷어내기 (Ctrl+R)"
 
@@ -2968,7 +2968,7 @@ msgstr "%s의 모든 하위 뭉치에도 이 옵션 그룹을 지정할까요?"
 msgid "Set for all subdecks"
 msgstr "모든 하위 뭉치에도 적용"
 
-#: ../dtop/aqt/editor.py:455
+#: ../dtop/aqt/editor.py:372
 msgid "Set foreground colour (F7)"
 msgstr "글씨 색깔 지정 (F7)"
 
@@ -3004,7 +3004,7 @@ msgstr "%s 보기"
 msgid "Show Answer"
 msgstr "답 보기"
 
-#: ../dtop/aqt/editor.py:587
+#: ../dtop/aqt/editor.py:504
 msgid "Show Duplicates"
 msgstr "중복된 항목 보기"
 
@@ -3138,7 +3138,7 @@ msgstr "스타일"
 msgid "Styling (shared between cards)"
 msgstr "스타일 (카드끼리 공유됨)"
 
-#: ../dtop/aqt/editor.py:451
+#: ../dtop/aqt/editor.py:368
 msgid "Subscript (Ctrl+=)"
 msgstr ""
 
@@ -3146,7 +3146,7 @@ msgstr ""
 msgid "Supermemo XML export (*.xml)"
 msgstr "Supermemo XML (*.xml)"
 
-#: ../dtop/aqt/editor.py:449
+#: ../dtop/aqt/editor.py:366
 msgid "Superscript (Ctrl+Shift+=)"
 msgstr ""
 
@@ -3211,7 +3211,7 @@ msgstr "탭"
 msgid "Tag Only"
 msgstr "태그만 달기"
 
-#: ../dtop/aqt/editor.py:702
+#: ../dtop/aqt/editor.py:619
 msgid "Tags"
 msgstr "태그"
 
@@ -3438,7 +3438,7 @@ msgid ""
 "attempting to import."
 msgstr "암호로 보호된 프로필로 뭉치를 가져오려면, 먼저 해당 프로필을 연 상태에서 시도하세요."
 
-#: ../dtop/aqt/editor.py:766
+#: ../dtop/aqt/editor.py:683
 msgid ""
 "To make a cloze deletion on an existing note, you need to change it to a "
 "cloze type first, via Edit>Change Note Type."
@@ -3501,7 +3501,7 @@ msgstr "답 입력: 알 수 없는 필드 %s"
 msgid "Unable to import from a read-only file."
 msgstr "읽기 전용 파일은 가져올 수 없습니다."
 
-#: ../dtop/aqt/editor.py:447
+#: ../dtop/aqt/editor.py:364
 msgid "Underline text (Ctrl+U)"
 msgstr "밑줄 글씨 (Ctrl+U)"
 
@@ -3577,7 +3577,7 @@ msgstr "버전 %s"
 msgid "Waiting for editing to finish."
 msgstr "편집이 끝나길 기다리고 있습니다."
 
-#: ../dtop/aqt/editor.py:763
+#: ../dtop/aqt/editor.py:680
 msgid ""
 "Warning, cloze deletions will not work until you switch the type at the top "
 "to Cloze."
