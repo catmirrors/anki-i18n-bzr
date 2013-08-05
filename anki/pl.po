@@ -2,30 +2,29 @@
 # translation of libanki_pl_PL.po to polski
 # Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
 # This file is distributed under the BSD license
-#
 # Piotr Kubowicz <derbeth-fora@wp.pl>, 2009.
 # #-#-#-#-#  pl.po (ankiqt_pl_PL)  #-#-#-#-#
 # translation of ankiqt_pl_PL.po to polski
 # Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
 # This file is distributed under the BSD license
-#
 # Piotr Kubowicz <derbeth-fora@wp.pl>, 2009.
+# s120801-translate <s120801-translate@yahoo.com>, 2013.
 msgid ""
 msgstr ""
 "Project-Id-Version: ankiqt_pl_PL\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2013-07-24 01:06+0900\n"
-"PO-Revision-Date: 2013-07-30 12:35+0000\n"
-"Last-Translator: Piotr Kubowicz <derbeth@interia.pl>\n"
-"Language-Team: polski <pl@li.org>\n"
+"PO-Revision-Date: 2013-08-04 16:31+0000\n"
+"Last-Translator: Paweł Szerszon <Unknown>\n"
+"Language-Team: s120801-translate\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=n==1 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 "
 "|| n%100>=20) ? 1 : 2;\n"
-"X-Launchpad-Export-Date: 2013-07-31 05:27+0000\n"
+"X-Launchpad-Export-Date: 2013-08-05 05:34+0000\n"
 "X-Generator: Launchpad (build 16718)\n"
-"Language: \n"
+"Language: pl\n"
 
 #: ../dtop/aqt/sound.py:18
 msgid "  Stop"
@@ -139,9 +138,9 @@ msgstr[2] "%d kart/minutę"
 #, python-format
 msgid "%d deck updated."
 msgid_plural "%d decks updated."
-msgstr[0] "Zaktualizowano %d kartę."
-msgstr[1] "Zaktualizowano %d karty."
-msgstr[2] "Zaktualizowano %d kart."
+msgstr[0] "Zaktualizowano %d talię."
+msgstr[1] "Zaktualizowano %d talie."
+msgstr[2] "Zaktualizowano %d talii."
 
 #: ../dtop/aqt/browser.py:1347
 #, python-format
@@ -662,7 +661,7 @@ msgstr "<zignorowane>"
 
 #: ../dtop/aqt/main.py:1026
 msgid "<non-unicode text>"
-msgstr ""
+msgstr "<tekst nie w unicode>"
 
 #: ../dtop/aqt/browser.py:512
 msgid "<type here to search; hit enter to show current deck>"
@@ -704,7 +703,7 @@ msgstr ""
 #: ../dtop/anki/importing/csvfile.py:53
 #, python-format
 msgid "Aborted: %s"
-msgstr ""
+msgstr "Przerwane: %s"
 
 #: ../dtop/aqt/forms/about.py:45
 msgid "About Anki"
@@ -2027,6 +2026,9 @@ msgid ""
 "placing the command in a different package, and importing that package in "
 "the LaTeX header instead."
 msgstr ""
+"Ze względów bezpieczeństwa, '%s' jest niedozwolony dla kart. Można go nadal "
+"używać przez umieszczenie polecenia w innym zestawie i zaimportowanie go "
+"wraz z nagłówkiem LaTeX."
 
 #: ../dtop/anki/stats.py:210
 msgid "Forecast"
@@ -2155,7 +2157,7 @@ msgstr "Ignoruj wielkość liter"
 
 #: ../dtop/aqt/forms/importing.py:109
 msgid "Ignore lines where first field matches existing note"
-msgstr ""
+msgstr "Ignoruj ​​linie, których pierwsze pole pasuje do istniejącej notatki"
 
 #: ../dtop/aqt/update.py:77
 msgid "Ignore this update"
@@ -2635,6 +2637,9 @@ msgid ""
 "This can happen when you have empty fields or when you have not mapped the "
 "content in the text file to the correct fields."
 msgstr ""
+"Jedna lub więcej notatek nie zostały zaimportowane ponieważ nie tworzą "
+"żadnej karty. Tak się może zdarzyć kiedy są puste pola lub są nieprawidłowo "
+"przypisane wartości z pliku do właściwych pól."
 
 #: ../dtop/aqt/browser.py:1176
 msgid "Only new cards can be repositioned."
@@ -3078,7 +3083,7 @@ msgstr ""
 
 #: ../dtop/aqt/forms/taglimit.py:62
 msgid "Selective Study"
-msgstr ""
+msgstr "Selektywna nauka"
 
 #: ../dtop/aqt/importing.py:126
 msgid "Semicolon"
@@ -3523,6 +3528,9 @@ msgid ""
 "failed. Please try again, and if the problem persists, please try again with "
 "a different browser."
 msgstr ""
+"Ten plik nie jest prawidłowym plikiem .apkg. Jeżeli ten błąd dotyczy plików "
+"pobranych z AnkiWeb, to być może nie został poprawnie pobrany. Jeżeli "
+"problem będzie się powtarzał spróbuj użyć innej przeglądarki."
 
 #: ../dtop/aqt/utils.py:274
 msgid "This file exists. Are you sure you want to overwrite it?"
@@ -3686,7 +3694,7 @@ msgstr "Niewidziane"
 #: ../dtop/anki/importing/noteimp.py:114
 #, python-format
 msgid "Update as first field matched: %s"
-msgstr ""
+msgstr "Zaktualizuj pierwsze pole zawierające: %s"
 
 #: ../dtop/aqt/forms/importing.py:108
 msgid "Update existing notes when first field matches"
@@ -3888,6 +3896,11 @@ msgid ""
 "the collection you have just uploaded from this computer. After doing so, "
 "future reviews and added cards will be merged automatically."
 msgstr ""
+"Twoja kolekcja została pomyślnie przesłana do AnkiWeb.\n"
+"\n"
+"Jeśli wykorzystywane są innych urządzenia, to należy zsynchronizować je i "
+"pobrać kolekcję właśnie przesłaną z tego komputera. Dzięki temu przyszłe "
+"aktualizacje i dodatkowe karty zostaną ze sobą połączone automatycznie."
 
 #: ../dtop/aqt/sync.py:212
 msgid ""
@@ -3906,6 +3919,20 @@ msgid ""
 "After all devices are in sync, future reviews and added cards can be merged "
 "automatically."
 msgstr ""
+"Twoje talie tu i na AnkiWeb różnią się w taki sposób, że nie mogą być "
+"złączone razem. Konieczne jest nadpisanie talii po jednej stronie taliami z "
+"drugiej strony.\n"
+"\n"
+"Jeśli wybierzesz ściągnięcie, Anki ściągnie kolekcję z AnkiWeb i wszystkie "
+"zmiany wykonane na Twoim komputerze od ostatniej synchronizacji będą "
+"stracone.\n"
+"\n"
+"Jeśli wybierzesz wysłanie, Anki wyśle Twoją kolekcję do AnkiWeb i wszystkie "
+"zmiany wykonane w AnkiWeb albo na innych urządzeniach od ostatniej "
+"synchronizacji będą stracone.\n"
+"\n"
+"Po zsynchronizowaniu wszystkich urządzeń kolejne powtórki i dodane karty "
+"zostaną złączone automatycznie."
 
 #: ../dtop/anki/decks.py:368
 msgid "[no deck]"
