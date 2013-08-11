@@ -14,7 +14,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2013-07-24 01:06+0900\n"
+"POT-Creation-Date: 2013-08-10 16:01+0900\n"
 "PO-Revision-Date: 2013-06-04 08:48+0000\n"
 "Last-Translator: Petr Kvasil <kvasil@seznam.cz>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -22,8 +22,8 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
-"X-Launchpad-Export-Date: 2013-07-24 05:34+0000\n"
-"X-Generator: Launchpad (build 16700)\n"
+"X-Launchpad-Export-Date: 2013-08-11 04:43+0000\n"
+"X-Generator: Launchpad (build 16723)\n"
 "Language: \n"
 
 #: ../dtop/aqt/sound.py:18
@@ -51,9 +51,8 @@ msgstr[0] " Má %d kartu."
 msgstr[1] " Má %d karty."
 msgstr[2] " Má %d karet."
 
-#: ../dtop/aqt/forms/dconf.py:370 ../dtop/aqt/forms/dconf.py:375
-#: ../dtop/aqt/forms/dconf.py:377 ../dtop/aqt/forms/dconf.py:378
-#: ../dtop/aqt/forms/dconf.py:393
+#: ../dtop/aqt/forms/dconf.py:334 ../dtop/aqt/forms/dconf.py:346
+#: ../dtop/aqt/forms/dconf.py:347 ../dtop/aqt/forms/dconf.py:362
 msgid "%"
 msgstr "%"
 
@@ -109,7 +108,7 @@ msgstr[0] "exportována %d karta."
 msgstr[1] "exportováno %d karet."
 msgstr[2] "exportováno %d karet."
 
-#: ../dtop/anki/importing/anki2.py:293
+#: ../dtop/anki/importing/anki2.py:308
 #: ../dtop/anki/importing/supermemo_xml.py:218
 #, python-format
 msgid "%d card imported."
@@ -150,9 +149,9 @@ msgstr[0] "%d skupina"
 msgstr[1] "%d skupiny"
 msgstr[2] "%d skupiny"
 
-#: ../dtop/anki/importing/anki2.py:99 ../dtop/aqt/browser.py:1071
-#: ../dtop/aqt/browser.py:1348 ../dtop/aqt/browser.py:1354
-#: ../dtop/aqt/fields.py:97 ../dtop/aqt/models.py:72
+#: ../dtop/aqt/browser.py:1071 ../dtop/aqt/browser.py:1348
+#: ../dtop/aqt/browser.py:1354 ../dtop/aqt/fields.py:97
+#: ../dtop/aqt/models.py:72
 #, python-format
 msgid "%d note"
 msgid_plural "%d notes"
@@ -464,7 +463,7 @@ msgstr "'%(row)s' mělo %(num1)d polí, namísto očekávaných %(num2)d"
 msgid "(%s correct)"
 msgstr "(%s správně)"
 
-#: ../dtop/anki/sched.py:1192
+#: ../dtop/anki/sched.py:1177
 msgid "(end)"
 msgstr "(konec)"
 
@@ -765,7 +764,7 @@ msgstr "Dnes přidáno"
 msgid "Added duplicate with first field: %s"
 msgstr ""
 
-#: ../dtop/aqt/reviewer.py:625
+#: ../dtop/aqt/reviewer.py:629
 msgid "Again"
 msgstr "Znovu"
 
@@ -799,11 +798,6 @@ msgstr ""
 #: ../dtop/aqt/forms/importing.py:111
 msgid "Allow HTML in fields"
 msgstr "Povolit  HTML v polích"
-
-#: ../dtop/anki/importing/anki2.py:98
-#, python-format
-msgid "Already in collection: %s."
-msgstr "Již v kolekci: %s."
 
 #: ../dtop/aqt/errors.py:66
 #, python-format
@@ -967,7 +961,7 @@ msgstr "Jste si jist, že chcete vymazat %s?"
 msgid "At least one card type is required."
 msgstr ""
 
-#: ../dtop/aqt/deckconf.py:248 ../dtop/aqt/dyndeckconf.py:111
+#: ../dtop/aqt/deckconf.py:246 ../dtop/aqt/dyndeckconf.py:111
 msgid "At least one step is required."
 msgstr "Je vyžadován alespoň jeden krok."
 
@@ -975,7 +969,7 @@ msgstr "Je vyžadován alespoň jeden krok."
 msgid "Attach pictures/audio/video (F3)"
 msgstr "Připojit obrázek/zvuk/video (F3)"
 
-#: ../dtop/aqt/forms/dconf.py:398
+#: ../dtop/aqt/forms/dconf.py:367
 msgid "Automatically play audio"
 msgstr "Automaticky přehrát zvuk"
 
@@ -1082,13 +1076,17 @@ msgstr "Hromadné přidání štítků (Ctrl+Shift+T)"
 msgid "Bulk Remove Tags (Ctrl+Alt+T)"
 msgstr "Hromadné odebrání štítků (Ctrl+Alt+T)"
 
-#: ../dtop/aqt/reviewer.py:740
+#: ../dtop/aqt/reviewer.py:744
 msgid "Bury"
 msgstr "Přeskočit"
 
-#: ../dtop/aqt/reviewer.py:677
+#: ../dtop/aqt/reviewer.py:681
 msgid "Bury Note"
 msgstr "Přeskočit poznámku"
+
+#: ../dtop/aqt/forms/dconf.py:341
+msgid "Bury related new cards until the next day"
+msgstr ""
 
 #: ../dtop/aqt/importing.py:98
 msgid ""
@@ -1142,11 +1140,11 @@ msgstr "Typy karet"
 msgid "Card Types for %s"
 msgstr "Typy karet pro %s"
 
-#: ../dtop/aqt/reviewer.py:722
+#: ../dtop/aqt/reviewer.py:726
 msgid "Card suspended."
 msgstr "Karta odložena"
 
-#: ../dtop/aqt/reviewer.py:665
+#: ../dtop/aqt/reviewer.py:669
 msgid "Card was a leech."
 msgstr "Karta zařazena mezi pijavice."
 
@@ -1166,7 +1164,7 @@ msgstr "Karty nemůžou být ručně převedeny do filtrovaného balíku."
 msgid "Cards in Plain Text"
 msgstr "Karty jako prostý text"
 
-#: ../dtop/aqt/overview.py:99
+#: ../dtop/aqt/overview.py:105
 msgid ""
 "Cards will be automatically returned to their original decks after you "
 "review them."
@@ -1270,7 +1268,7 @@ msgstr "Doplňovačka (Ctrl+Shift+C)"
 msgid "Code:"
 msgstr "Kód:"
 
-#: ../dtop/anki/collection.py:666
+#: ../dtop/anki/collection.py:657
 msgid "Collection is corrupt. Please see the manual."
 msgstr "Kolekce je poškozena. Nahlédněte prosím do manuálu."
 
@@ -1290,7 +1288,7 @@ msgstr "Nastavit jazyk a volby prostředí"
 msgid "Confirm password:"
 msgstr "Potvrdit heslo:"
 
-#: ../dtop/anki/sched.py:1151
+#: ../dtop/anki/sched.py:1125
 msgid "Congratulations! You have finished this deck for now."
 msgstr "Gratuluji! Tento balík máte pro dnešek hotov."
 
@@ -1475,7 +1473,7 @@ msgstr "Současný balík"
 msgid "Current note type:"
 msgstr "Současný typ poznámky"
 
-#: ../dtop/aqt/overview.py:186 ../dtop/aqt/forms/customstudy.py:97
+#: ../dtop/aqt/overview.py:192 ../dtop/aqt/forms/customstudy.py:97
 msgid "Custom Study"
 msgstr "Vlastní studium"
 
@@ -1499,7 +1497,7 @@ msgstr "Upravit pole"
 msgid "Cut"
 msgstr "Vyjmout"
 
-#: ../dtop/anki/collection.py:744
+#: ../dtop/anki/collection.py:735
 msgid "Database rebuilt and optimized."
 msgstr "Databáze byla zrekonstruována a optimalozována."
 
@@ -1541,7 +1539,7 @@ msgstr "Balíky"
 msgid "Decreasing intervals"
 msgstr "Snižujícího se intervalu"
 
-#: ../dtop/anki/decks.py:48 ../dtop/anki/decks.py:142
+#: ../dtop/anki/decks.py:48 ../dtop/anki/decks.py:144
 #: ../dtop/anki/storage.py:292 ../dtop/aqt/deckchooser.py:49
 #: ../dtop/aqt/deckchooser.py:52 ../dtop/aqt/deckchooser.py:71
 msgid "Default"
@@ -1553,7 +1551,7 @@ msgstr "Prodleva, než budou opakování znova ukázány."
 
 #: ../dtop/aqt/browser.py:1642 ../dtop/aqt/deckbrowser.py:269
 #: ../dtop/aqt/deckconf.py:77 ../dtop/aqt/models.py:40
-#: ../dtop/aqt/reviewer.py:730 ../dtop/aqt/forms/fields.py:104
+#: ../dtop/aqt/reviewer.py:734 ../dtop/aqt/forms/fields.py:104
 #: ../dtop/aqt/forms/profiles.py:82
 msgid "Delete"
 msgstr "Smazat"
@@ -1575,7 +1573,7 @@ msgstr "Odstranit balík"
 msgid "Delete Empty"
 msgstr "Vymazat prázdné"
 
-#: ../dtop/aqt/reviewer.py:680
+#: ../dtop/aqt/reviewer.py:684
 msgid "Delete Note"
 msgstr "Odstranit poznámku"
 
@@ -1617,7 +1615,7 @@ msgstr ""
 msgid "Delete..."
 msgstr "Smazat..."
 
-#: ../dtop/anki/collection.py:718
+#: ../dtop/anki/collection.py:709
 #, python-format
 msgid "Deleted %d card with missing note."
 msgid_plural "Deleted %d cards with missing note."
@@ -1625,7 +1623,7 @@ msgstr[0] "Vymazána %d karta s chybějící poznámkou."
 msgstr[1] "Vymazány %d karty s chybějící poznámkou."
 msgstr[2] "Vymazáno %d karet s chybějící poznámkou."
 
-#: ../dtop/anki/collection.py:687
+#: ../dtop/anki/collection.py:678
 #, python-format
 msgid "Deleted %d card with missing template."
 msgid_plural "Deleted %d cards with missing template."
@@ -1633,7 +1631,7 @@ msgstr[0] "Vymazána %d karta s chybějící šablonou."
 msgstr[1] "Vymazány %d karty s chybějící šablonou."
 msgstr[2] "Vymazáno %d karet s chybějící šablonou."
 
-#: ../dtop/anki/collection.py:672
+#: ../dtop/anki/collection.py:663
 #, python-format
 msgid "Deleted %d note with missing note type."
 msgid_plural "Deleted %d notes with missing note type."
@@ -1641,7 +1639,7 @@ msgstr[0] "Smazána %d poznámka s chybějícím typem poznámky."
 msgstr[1] "Smazány %d poznámky s chybějícím typem poznámky."
 msgstr[2] "Smazáno %d poznámek s chybějícím typem poznámky."
 
-#: ../dtop/anki/collection.py:709
+#: ../dtop/anki/collection.py:700
 #, python-format
 msgid "Deleted %d note with no cards."
 msgid_plural "Deleted %d notes with no cards."
@@ -1649,7 +1647,7 @@ msgstr[0] "Vymazána %d poznámka s chybějícími kartičkami."
 msgstr[1] "Vymazány %d poznámky s chybějícími kartičkami."
 msgstr[2] "Vymazáno %d poznámek s chybějícími kartičkami."
 
-#: ../dtop/anki/collection.py:699
+#: ../dtop/anki/collection.py:690
 #, python-format
 msgid "Deleted %d note with wrong field count."
 msgid_plural "Deleted %d notes with wrong field count."
@@ -1664,7 +1662,7 @@ msgstr "Smazáno."
 msgid "Deleted. Please restart Anki."
 msgstr "Smazáno. Prosím restartujte Anki."
 
-#: ../dtop/aqt/overview.py:102
+#: ../dtop/aqt/overview.py:108
 msgid ""
 "Deleting this deck from the deck list will return all remaining cards to "
 "their original deck."
@@ -1672,11 +1670,11 @@ msgstr ""
 "Vymazáním tohoto balíku se všechny zbývající karty vrátí do jejich "
 "originálního balíku."
 
-#: ../dtop/aqt/forms/dconf.py:402
+#: ../dtop/aqt/forms/dconf.py:371
 msgid "Description"
 msgstr "Popisek"
 
-#: ../dtop/aqt/forms/dconf.py:401
+#: ../dtop/aqt/forms/dconf.py:370
 msgid "Description to show on study screen (current deck only):"
 msgstr ""
 "Popis pro zobrazení na studijní obrazovce (pouze pro aktuální balík):"
@@ -1729,19 +1727,19 @@ msgstr "U&končit"
 msgid "Ease"
 msgstr "Obtížnost"
 
-#: ../dtop/aqt/reviewer.py:630 ../dtop/aqt/reviewer.py:632
+#: ../dtop/aqt/reviewer.py:634 ../dtop/aqt/reviewer.py:636
 msgid "Easy"
 msgstr "Jednoduché"
 
-#: ../dtop/aqt/forms/dconf.py:372
+#: ../dtop/aqt/forms/dconf.py:345
 msgid "Easy bonus"
 msgstr "Bonus za jednoduchost"
 
-#: ../dtop/aqt/forms/dconf.py:361
+#: ../dtop/aqt/forms/dconf.py:337
 msgid "Easy interval"
 msgstr "Interval jednoduchosti"
 
-#: ../dtop/aqt/reviewer.py:576
+#: ../dtop/aqt/reviewer.py:580
 msgid "Edit"
 msgstr "Upravit"
 
@@ -1778,7 +1776,7 @@ msgstr "Písmo"
 msgid "Edits saved. Please restart Anki."
 msgstr "Úprava uložena. Restartujte Anki."
 
-#: ../dtop/aqt/overview.py:184
+#: ../dtop/aqt/overview.py:190
 msgid "Empty"
 msgstr "Vyprázdnit"
 
@@ -1786,7 +1784,7 @@ msgstr "Vyprázdnit"
 msgid "Empty Cards..."
 msgstr "Prázdné karty..."
 
-#: ../dtop/anki/collection.py:432
+#: ../dtop/anki/collection.py:419
 #, python-format
 msgid ""
 "Empty card numbers: %(c)s\n"
@@ -2043,7 +2041,7 @@ msgstr "Náhled líce"
 msgid "Front Template"
 msgstr "Šablona líce"
 
-#: ../dtop/aqt/forms/dconf.py:400
+#: ../dtop/aqt/forms/dconf.py:369
 msgid "General"
 msgstr "Základní"
 
@@ -2061,12 +2059,12 @@ msgstr "Vygenerováno v %s"
 msgid "Get Shared"
 msgstr "Stáhnout sdílené"
 
-#: ../dtop/aqt/reviewer.py:628 ../dtop/aqt/reviewer.py:630
-#: ../dtop/aqt/reviewer.py:632
+#: ../dtop/aqt/reviewer.py:632 ../dtop/aqt/reviewer.py:634
+#: ../dtop/aqt/reviewer.py:636
 msgid "Good"
 msgstr "Dobré"
 
-#: ../dtop/aqt/forms/dconf.py:362
+#: ../dtop/aqt/forms/dconf.py:338
 msgid "Graduating interval"
 msgstr "Interval postupování"
 
@@ -2074,7 +2072,7 @@ msgstr "Interval postupování"
 msgid "HTML Editor"
 msgstr "HTML editor"
 
-#: ../dtop/aqt/reviewer.py:632
+#: ../dtop/aqt/reviewer.py:636
 msgid "Hard"
 msgstr "Těžké"
 
@@ -2124,7 +2122,7 @@ msgstr "Pokud jste přispěli a nejste na seznamu, ozvěte se prosím."
 msgid "If you studied every day"
 msgstr "Při každodenním studiu"
 
-#: ../dtop/aqt/forms/dconf.py:395
+#: ../dtop/aqt/forms/dconf.py:364
 msgid "Ignore answer times longer than"
 msgstr "Ignorovat odpovědi trvající déle než"
 
@@ -2222,7 +2220,7 @@ msgstr "Jazyk rozhraní:"
 msgid "Interval"
 msgstr "Interval"
 
-#: ../dtop/aqt/forms/dconf.py:379
+#: ../dtop/aqt/forms/dconf.py:348
 msgid "Interval modifier"
 msgstr "Modifikátor intervalu"
 
@@ -2246,7 +2244,7 @@ msgstr "Neplatné heslo."
 msgid "Invalid regular expression."
 msgstr "Neplatný regulární výraz."
 
-#: ../dtop/aqt/reviewer.py:667
+#: ../dtop/aqt/reviewer.py:671
 msgid "It has been suspended."
 msgstr "Odložení provedeno."
 
@@ -2280,7 +2278,7 @@ msgid "LaTeX math env."
 msgstr "Matem. proměnná LaTeXu"
 
 #: ../dtop/anki/stats.py:47 ../dtop/aqt/browser.py:489
-#: ../dtop/aqt/forms/dconf.py:394
+#: ../dtop/aqt/forms/dconf.py:363
 msgid "Lapses"
 msgstr "Chyb"
 
@@ -2312,7 +2310,7 @@ msgstr ""
 "Učit se: %(a)s, Opakovat: %(b)s, Přezkoušet: %(c)s, Filtrováno: %(d)s"
 
 #: ../dtop/anki/stats.py:512 ../dtop/aqt/browser.py:781
-#: ../dtop/aqt/overview.py:138
+#: ../dtop/aqt/overview.py:144
 msgid "Learning"
 msgstr "Učení"
 
@@ -2320,11 +2318,11 @@ msgstr "Učení"
 msgid "Leech"
 msgstr "Pijavice"
 
-#: ../dtop/aqt/forms/dconf.py:388
+#: ../dtop/aqt/forms/dconf.py:357
 msgid "Leech action"
 msgstr "Akce pro pijavice"
 
-#: ../dtop/aqt/forms/dconf.py:386
+#: ../dtop/aqt/forms/dconf.py:355
 msgid "Leech threshold"
 msgstr "Práh pro pijavice"
 
@@ -2377,7 +2375,7 @@ msgstr "Přiřadit ke štítkům"
 msgid "Mark"
 msgstr "Označit"
 
-#: ../dtop/aqt/reviewer.py:676
+#: ../dtop/aqt/reviewer.py:680
 msgid "Mark Note"
 msgstr "Označit poznámku"
 
@@ -2395,11 +2393,11 @@ msgstr "Označené"
 msgid "Mature"
 msgstr "Zralé"
 
-#: ../dtop/aqt/forms/dconf.py:381
+#: ../dtop/aqt/forms/dconf.py:350
 msgid "Maximum interval"
 msgstr "Maximální interval"
 
-#: ../dtop/aqt/forms/dconf.py:380
+#: ../dtop/aqt/forms/dconf.py:349
 msgid "Maximum reviews/day"
 msgstr "Maximum opakování na den."
 
@@ -2407,13 +2405,9 @@ msgstr "Maximum opakování na den."
 msgid "Media"
 msgstr "Média"
 
-#: ../dtop/aqt/forms/dconf.py:389
+#: ../dtop/aqt/forms/dconf.py:358
 msgid "Minimum interval"
 msgstr "Minimální interval"
-
-#: ../dtop/aqt/forms/dconf.py:374
-msgid "Minimum sibling range"
-msgstr "Minimální roztyp karet jednoho záznamu"
 
 #: ../dtop/anki/stats.py:300
 msgid "Minutes"
@@ -2427,7 +2421,7 @@ msgstr "Smíchat nové karty a opakování"
 msgid "Mnemosyne 2.0 Deck (*.db)"
 msgstr "Mnemosyne 2.0 balík (*.db)"
 
-#: ../dtop/aqt/clayout.py:168 ../dtop/aqt/reviewer.py:578
+#: ../dtop/aqt/clayout.py:168 ../dtop/aqt/reviewer.py:582
 msgid "More"
 msgstr "Více"
 
@@ -2468,11 +2462,11 @@ msgid "Network"
 msgstr "Síť"
 
 #: ../dtop/aqt/browser.py:780 ../dtop/aqt/deckbrowser.py:185
-#: ../dtop/aqt/overview.py:137
+#: ../dtop/aqt/overview.py:143
 msgid "New"
 msgstr "Nové"
 
-#: ../dtop/aqt/forms/dconf.py:371
+#: ../dtop/aqt/forms/dconf.py:344
 msgid "New Cards"
 msgstr "Nové karty"
 
@@ -2485,7 +2479,7 @@ msgstr "Nových karet v balíku: %s"
 msgid "New cards only"
 msgstr ""
 
-#: ../dtop/aqt/forms/dconf.py:363
+#: ../dtop/aqt/forms/dconf.py:339
 msgid "New cards/day"
 msgstr "Nových karet na den"
 
@@ -2493,7 +2487,7 @@ msgstr "Nových karet na den"
 msgid "New deck name:"
 msgstr "Název nového balíku"
 
-#: ../dtop/aqt/forms/dconf.py:385
+#: ../dtop/aqt/forms/dconf.py:354
 msgid "New interval"
 msgstr "Nový interval"
 
@@ -2551,7 +2545,7 @@ msgstr "Typ poznámky"
 msgid "Note Types"
 msgstr "Typ poznámek"
 
-#: ../dtop/aqt/reviewer.py:735
+#: ../dtop/aqt/reviewer.py:739
 #, python-format
 msgid "Note and its %d card deleted."
 msgid_plural "Note and its %d cards deleted."
@@ -2559,11 +2553,11 @@ msgstr[0] "Poznámka a její karta %d smazána."
 msgstr[1] "Poznámka a její karty %d smazány."
 msgstr[2] "Poznámka a její karty %d smazány."
 
-#: ../dtop/aqt/reviewer.py:743
+#: ../dtop/aqt/reviewer.py:747
 msgid "Note buried."
 msgstr "Poznámka přeskočena."
 
-#: ../dtop/aqt/reviewer.py:716
+#: ../dtop/aqt/reviewer.py:720
 msgid "Note suspended."
 msgstr "Poznámka odložena."
 
@@ -2632,8 +2626,8 @@ msgid "Optional limit:"
 msgstr "Případný limit:"
 
 #: ../dtop/aqt/deckbrowser.py:267 ../dtop/aqt/deckconf.py:22
-#: ../dtop/aqt/dyndeckconf.py:23 ../dtop/aqt/overview.py:180
-#: ../dtop/aqt/reviewer.py:681 ../dtop/aqt/forms/dyndconf.py:91
+#: ../dtop/aqt/dyndeckconf.py:23 ../dtop/aqt/overview.py:186
+#: ../dtop/aqt/reviewer.py:685 ../dtop/aqt/forms/dyndconf.py:91
 #: ../dtop/aqt/forms/fields.py:110
 msgid "Options"
 msgstr "Možnosti"
@@ -2644,7 +2638,7 @@ msgstr "Možnosti"
 msgid "Options for %s"
 msgstr "Možnosti pro %s"
 
-#: ../dtop/aqt/forms/dconf.py:360
+#: ../dtop/aqt/forms/dconf.py:333
 msgid "Options group:"
 msgstr "Skupina voleb"
 
@@ -2652,7 +2646,7 @@ msgstr "Skupina voleb"
 msgid "Options..."
 msgstr "Možnosti..."
 
-#: ../dtop/aqt/forms/dconf.py:368
+#: ../dtop/aqt/forms/dconf.py:336
 msgid "Order"
 msgstr "Pořadí"
 
@@ -2733,7 +2727,7 @@ msgstr ""
 "Prosím, připojte mikrofon a ujistěte se, že jiný program nepoužívá audio "
 "zařízení."
 
-#: ../dtop/anki/collection.py:519
+#: ../dtop/anki/collection.py:506
 #, python-format
 msgid "Please edit this note and add some cloze deletions. (%s)"
 msgstr "Upravte prosím tuto poznámku a přidejte nějaké doplňovačky. (%s)"
@@ -2864,11 +2858,11 @@ msgstr "Hodnocení"
 msgid "Ready to Upgrade"
 msgstr "Připraveno k aktualizaci"
 
-#: ../dtop/aqt/dyndeckconf.py:20 ../dtop/aqt/overview.py:183
+#: ../dtop/aqt/dyndeckconf.py:20 ../dtop/aqt/overview.py:189
 msgid "Rebuild"
 msgstr "Znovu sestavit"
 
-#: ../dtop/aqt/reviewer.py:684
+#: ../dtop/aqt/reviewer.py:688
 msgid "Record Own Voice"
 msgstr "Nahrát vlastní zvuk"
 
@@ -2916,11 +2910,11 @@ msgstr "Přejmenovat"
 msgid "Rename Deck"
 msgstr "Přejmenovat balík"
 
-#: ../dtop/aqt/reviewer.py:683
+#: ../dtop/aqt/reviewer.py:687
 msgid "Replay Audio"
 msgstr "Přehrát zvuk"
 
-#: ../dtop/aqt/reviewer.py:685
+#: ../dtop/aqt/reviewer.py:689
 msgid "Replay Own Voice"
 msgstr "Přehrát vlastní zvuk"
 
@@ -2966,7 +2960,7 @@ msgstr "Text zprava doleva (RTL)"
 msgid "Reverted to state prior to '%s'."
 msgstr "Navráceno ke stavu před '%s'."
 
-#: ../dtop/anki/collection.py:599 ../dtop/aqt/browser.py:782
+#: ../dtop/anki/collection.py:586 ../dtop/aqt/browser.py:782
 #: ../dtop/aqt/browser.py:873
 msgid "Review"
 msgstr "Opakování"
@@ -3000,7 +2994,7 @@ msgid "Review success rate for each hour of the day."
 msgstr "Procento úspěšnosti podle hodiny."
 
 #: ../dtop/anki/stats.py:46 ../dtop/anki/stats.py:617
-#: ../dtop/aqt/browser.py:488 ../dtop/aqt/forms/dconf.py:383
+#: ../dtop/aqt/browser.py:488 ../dtop/aqt/forms/dconf.py:352
 msgid "Reviews"
 msgstr "Počet opakování"
 
@@ -3091,8 +3085,8 @@ msgid "Shift position of existing cards"
 msgstr "Změnit pozici existujících karet"
 
 #: ../dtop/aqt/deckbrowser.py:339 ../dtop/aqt/main.py:457
-#: ../dtop/aqt/overview.py:191 ../dtop/aqt/reviewer.py:577
-#: ../dtop/aqt/reviewer.py:587 ../dtop/aqt/reviewer.py:645
+#: ../dtop/aqt/overview.py:199 ../dtop/aqt/reviewer.py:581
+#: ../dtop/aqt/reviewer.py:591 ../dtop/aqt/reviewer.py:649
 #: ../dtop/aqt/toolbar.py:45 ../dtop/aqt/toolbar.py:46
 #: ../dtop/aqt/toolbar.py:47
 #, python-format
@@ -3109,7 +3103,7 @@ msgstr ""
 msgid "Show %s"
 msgstr "Zobrazit %s"
 
-#: ../dtop/aqt/reviewer.py:587
+#: ../dtop/aqt/reviewer.py:591
 msgid "Show Answer"
 msgstr "Zobrazit odpověď"
 
@@ -3117,7 +3111,7 @@ msgstr "Zobrazit odpověď"
 msgid "Show Duplicates"
 msgstr "Zobrazit duplikáty"
 
-#: ../dtop/aqt/forms/dconf.py:397
+#: ../dtop/aqt/forms/dconf.py:366
 msgid "Show answer timer"
 msgstr "Zobrazovat čas odpovědi"
 
@@ -3154,6 +3148,10 @@ msgstr "Zobrazit statistiky. Zkratka: %s"
 msgid "Size:"
 msgstr "Velikost:"
 
+#: ../dtop/anki/sched.py:1144
+msgid "Some related or buried cards were delayed until tomorrow."
+msgstr ""
+
 #: ../dtop/aqt/forms/preferences.py:225
 msgid "Some settings will take effect after you restart Anki."
 msgstr "Některá nastavení se projeví až po restartu Anki."
@@ -3174,19 +3172,15 @@ msgstr "Třízení dle toho sloupce není podporováno. Vyberte prosím jiný."
 msgid "Sounds & Images"
 msgstr "Obrázky a zvuky"
 
-#: ../dtop/aqt/importing.py:124 ../dtop/aqt/reviewer.py:587
+#: ../dtop/aqt/importing.py:124 ../dtop/aqt/reviewer.py:591
 msgid "Space"
 msgstr "Mezera"
-
-#: ../dtop/aqt/forms/dconf.py:376
-msgid "Space siblings by up to"
-msgstr "Rozptyl mezi karty jednoho záznamu maximálně"
 
 #: ../dtop/aqt/forms/reposition.py:73
 msgid "Start position:"
 msgstr "Počáteční pozice:"
 
-#: ../dtop/aqt/forms/dconf.py:369
+#: ../dtop/aqt/forms/dconf.py:335
 msgid "Starting ease"
 msgstr "Úvodní jednoduchost"
 
@@ -3198,11 +3192,11 @@ msgstr "Statistiky"
 msgid "Step:"
 msgstr "Krok:"
 
-#: ../dtop/aqt/forms/dconf.py:364 ../dtop/aqt/forms/dconf.py:384
+#: ../dtop/aqt/forms/dconf.py:340 ../dtop/aqt/forms/dconf.py:353
 msgid "Steps (in minutes)"
 msgstr "Kroky (v minutách)"
 
-#: ../dtop/aqt/deckconf.py:245 ../dtop/aqt/dyndeckconf.py:108
+#: ../dtop/aqt/deckconf.py:243 ../dtop/aqt/dyndeckconf.py:108
 msgid "Steps must be numbers."
 msgstr "Kroky musí být v číslech"
 
@@ -3231,7 +3225,7 @@ msgstr "Studijní balíky"
 msgid "Study Deck..."
 msgstr "Studovat balík..."
 
-#: ../dtop/aqt/overview.py:140
+#: ../dtop/aqt/overview.py:146
 msgid "Study Now"
 msgstr "Studovat teď"
 
@@ -3259,16 +3253,16 @@ msgstr "Supermemo XML export (*.xml)"
 msgid "Superscript (Ctrl+Shift+=)"
 msgstr ""
 
-#: ../dtop/aqt/browser.py:1634 ../dtop/aqt/reviewer.py:713
-#: ../dtop/aqt/reviewer.py:720
+#: ../dtop/aqt/browser.py:1634 ../dtop/aqt/reviewer.py:717
+#: ../dtop/aqt/reviewer.py:724
 msgid "Suspend"
 msgstr "Odložit"
 
-#: ../dtop/aqt/reviewer.py:678 ../dtop/aqt/forms/dconf.py:391
+#: ../dtop/aqt/reviewer.py:682 ../dtop/aqt/forms/dconf.py:360
 msgid "Suspend Card"
 msgstr "Odložit kartu"
 
-#: ../dtop/aqt/reviewer.py:679
+#: ../dtop/aqt/reviewer.py:683
 msgid "Suspend Note"
 msgstr "Odložit poznámku"
 
@@ -3318,7 +3312,7 @@ msgstr "Synchronizuje se..."
 msgid "Tab"
 msgstr "Tabulátor"
 
-#: ../dtop/aqt/forms/dconf.py:392
+#: ../dtop/aqt/forms/dconf.py:361
 msgid "Tag Only"
 msgstr "Jen štítek"
 
@@ -3342,7 +3336,7 @@ msgstr "Text"
 msgid "Text separated by tabs or semicolons (*)"
 msgstr "Text oddělený tabulátory nebo středníky (*)"
 
-#: ../dtop/anki/decks.py:223
+#: ../dtop/anki/decks.py:225
 msgid "That deck already exists."
 msgstr "Tento balík už existuje."
 
@@ -3453,7 +3447,7 @@ msgstr ""
 "<b>\n"
 "%s<br><br>"
 
-#: ../dtop/anki/sched.py:1162
+#: ../dtop/anki/sched.py:1138
 msgid ""
 "There are more new cards available, but the daily limit has been\n"
 "reached. You can increase the limit in the options, but please\n"
@@ -3507,7 +3501,7 @@ msgstr ""
 "\n"
 "%s\n"
 
-#: ../dtop/aqt/overview.py:97
+#: ../dtop/aqt/overview.py:103
 msgid "This is a special deck for studying outside of the normal schedule."
 msgstr "Toto je speciální balík pro studium mimo normální plán."
 
@@ -3539,7 +3533,7 @@ msgstr "Čas"
 msgid "Timebox time limit"
 msgstr "Limit pro časový box"
 
-#: ../dtop/aqt/overview.py:139
+#: ../dtop/aqt/overview.py:145
 msgid "To Review"
 msgstr "K opakování"
 
@@ -3568,7 +3562,7 @@ msgstr ""
 "Chcete-li přidat doplňovačku do existující poznámky, musíte její typ nejdřív "
 "změnit na Doplňovačku pomocí: Editovat->Změnit typ poznámky."
 
-#: ../dtop/anki/sched.py:1168
+#: ../dtop/anki/sched.py:1147
 msgid ""
 "To study outside of the normal schedule, click the Custom Study button below."
 msgstr ""
@@ -3578,7 +3572,7 @@ msgstr ""
 msgid "Today"
 msgstr "Dnes"
 
-#: ../dtop/anki/sched.py:1157
+#: ../dtop/anki/sched.py:1133
 msgid ""
 "Today's review limit has been reached, but there are still cards\n"
 "waiting to be reviewed. For optimum memory, consider increasing\n"
@@ -3607,10 +3601,6 @@ msgstr "Celkem poznámek"
 msgid "Treat input as regular expression"
 msgstr "Pokládat vstup za regulární výraz"
 
-#: ../dtop/aqt/forms/dconf.py:365
-msgid "Try not to show sibling cards next to each other"
-msgstr "Pokusit se nezobrazovat sourozenecké karty vedle sebe"
-
 #: ../dtop/aqt/browser.py:867 ../dtop/aqt/modelchooser.py:26
 #: ../dtop/aqt/forms/importing.py:106
 msgid "Type"
@@ -3624,6 +3614,10 @@ msgstr "Napište odpověd: neznámé pole %s"
 #: ../dtop/aqt/importing.py:322
 msgid "Unable to import from a read-only file."
 msgstr "Nelze importovat ze souboru s právy jen pro čtení."
+
+#: ../dtop/aqt/overview.py:195
+msgid "Unbury"
+msgstr ""
 
 #: ../dtop/aqt/editor.py:364
 msgid "Underline text (Ctrl+U)"
@@ -3654,6 +3648,11 @@ msgstr ""
 #: ../dtop/aqt/forms/importing.py:108
 msgid "Update existing notes when first field matches"
 msgstr "Aktualizovat existující poznámku, když je první pole stejné"
+
+#: ../dtop/anki/importing/anki2.py:106
+#, python-format
+msgid "Updated %(a)d of %(b)d existing notes."
+msgstr ""
 
 #: ../dtop/aqt/upgrade.py:198
 msgid "Upgrade Complete"
@@ -3715,7 +3714,7 @@ msgstr "Vítejte"
 msgid "When adding, default to current deck"
 msgstr "Při přidávání standardně nastaven aktuální balík"
 
-#: ../dtop/aqt/forms/dconf.py:399
+#: ../dtop/aqt/forms/dconf.py:368
 msgid "When answer shown, replay both question and answer audio"
 msgstr "Při zobrazení odpovědi přehrát audio otázky i odpovědi"
 
@@ -3785,7 +3784,7 @@ msgstr ""
 msgid "You have a lot of decks. Please see %(a)s. %(b)s"
 msgstr ""
 
-#: ../dtop/aqt/reviewer.py:751
+#: ../dtop/aqt/reviewer.py:755
 msgid "You haven't recorded your voice yet."
 msgstr "Zatím jste nezaznamenali svůj hlas."
 
@@ -3853,7 +3852,7 @@ msgid ""
 "automatically."
 msgstr ""
 
-#: ../dtop/anki/decks.py:368
+#: ../dtop/anki/decks.py:370
 msgid "[no deck]"
 msgstr "[žádný balík]"
 
@@ -3882,10 +3881,9 @@ msgid "d"
 msgstr "dní"
 
 #: ../dtop/aqt/customstudy.py:68 ../dtop/aqt/customstudy.py:72
-#: ../dtop/aqt/customstudy.py:75 ../dtop/aqt/forms/dconf.py:366
-#: ../dtop/aqt/forms/dconf.py:367 ../dtop/aqt/forms/dconf.py:373
-#: ../dtop/aqt/forms/dconf.py:382 ../dtop/aqt/forms/dconf.py:390
-#: ../dtop/aqt/forms/reschedule.py:80
+#: ../dtop/aqt/customstudy.py:75 ../dtop/aqt/forms/dconf.py:342
+#: ../dtop/aqt/forms/dconf.py:343 ../dtop/aqt/forms/dconf.py:351
+#: ../dtop/aqt/forms/dconf.py:359 ../dtop/aqt/forms/reschedule.py:80
 msgid "days"
 msgstr "dny/dní"
 
@@ -3897,7 +3895,7 @@ msgstr "balík"
 msgid "deck life"
 msgstr "stáří balíku"
 
-#: ../dtop/anki/collection.py:520
+#: ../dtop/anki/collection.py:507
 msgid "help"
 msgstr "nápověda"
 
@@ -3913,7 +3911,7 @@ msgstr "hodin"
 msgid "hours past midnight"
 msgstr "hodin po půlnoci"
 
-#: ../dtop/aqt/forms/dconf.py:387
+#: ../dtop/aqt/forms/dconf.py:356
 msgid "lapses"
 msgstr "chyb"
 
@@ -3942,7 +3940,7 @@ msgstr "měs"
 msgid "reviews"
 msgstr "opakování"
 
-#: ../dtop/aqt/forms/dconf.py:396
+#: ../dtop/aqt/forms/dconf.py:365
 msgid "seconds"
 msgstr "sekund"
 

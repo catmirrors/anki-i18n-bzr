@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2013-07-24 01:06+0900\n"
+"POT-Creation-Date: 2013-08-10 16:01+0900\n"
 "PO-Revision-Date: 2013-03-20 05:41+0000\n"
 "Last-Translator: jnnk <Unknown>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -15,8 +15,8 @@ msgstr ""
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Launchpad-Export-Date: 2013-07-24 05:35+0000\n"
-"X-Generator: Launchpad (build 16700)\n"
+"X-Launchpad-Export-Date: 2013-08-11 04:44+0000\n"
+"X-Generator: Launchpad (build 16723)\n"
 "Language: \n"
 
 #: ../dtop/aqt/sound.py:18
@@ -42,9 +42,8 @@ msgid " It has %d card."
 msgid_plural " It has %d cards."
 msgstr[0] " %d카드가 들어 있습니다."
 
-#: ../dtop/aqt/forms/dconf.py:370 ../dtop/aqt/forms/dconf.py:375
-#: ../dtop/aqt/forms/dconf.py:377 ../dtop/aqt/forms/dconf.py:378
-#: ../dtop/aqt/forms/dconf.py:393
+#: ../dtop/aqt/forms/dconf.py:334 ../dtop/aqt/forms/dconf.py:346
+#: ../dtop/aqt/forms/dconf.py:347 ../dtop/aqt/forms/dconf.py:362
 msgid "%"
 msgstr "%"
 
@@ -92,7 +91,7 @@ msgid "%d card exported."
 msgid_plural "%d cards exported."
 msgstr[0] "%d카드를 내보냈습니다."
 
-#: ../dtop/anki/importing/anki2.py:293
+#: ../dtop/anki/importing/anki2.py:308
 #: ../dtop/anki/importing/supermemo_xml.py:218
 #, python-format
 msgid "%d card imported."
@@ -123,9 +122,9 @@ msgid "%d group"
 msgid_plural "%d groups"
 msgstr[0] "%d그룹"
 
-#: ../dtop/anki/importing/anki2.py:99 ../dtop/aqt/browser.py:1071
-#: ../dtop/aqt/browser.py:1348 ../dtop/aqt/browser.py:1354
-#: ../dtop/aqt/fields.py:97 ../dtop/aqt/models.py:72
+#: ../dtop/aqt/browser.py:1071 ../dtop/aqt/browser.py:1348
+#: ../dtop/aqt/browser.py:1354 ../dtop/aqt/fields.py:97
+#: ../dtop/aqt/models.py:72
 #, python-format
 msgid "%d note"
 msgid_plural "%d notes"
@@ -399,7 +398,7 @@ msgstr "'%(row)s'째 줄의 필드는 %(num1)d개. 예상한 필드는 %(num2)d�
 msgid "(%s correct)"
 msgstr "(%s 정답)"
 
-#: ../dtop/anki/sched.py:1192
+#: ../dtop/anki/sched.py:1177
 msgid "(end)"
 msgstr ""
 
@@ -689,7 +688,7 @@ msgstr "오늘 추가"
 msgid "Added duplicate with first field: %s"
 msgstr ""
 
-#: ../dtop/aqt/reviewer.py:625
+#: ../dtop/aqt/reviewer.py:629
 msgid "Again"
 msgstr "다시"
 
@@ -722,11 +721,6 @@ msgstr "현재 프로필의 모든 카드, 노트, 미디어 파일이 삭제됩
 #: ../dtop/aqt/forms/importing.py:111
 msgid "Allow HTML in fields"
 msgstr "필드 안에 HTML 허용"
-
-#: ../dtop/anki/importing/anki2.py:98
-#, python-format
-msgid "Already in collection: %s."
-msgstr "모음집에 이미 있습니다: %s."
 
 #: ../dtop/aqt/errors.py:66
 #, python-format
@@ -879,7 +873,7 @@ msgstr "%s 뭉치를 삭제하시겠습니까?"
 msgid "At least one card type is required."
 msgstr ""
 
-#: ../dtop/aqt/deckconf.py:248 ../dtop/aqt/dyndeckconf.py:111
+#: ../dtop/aqt/deckconf.py:246 ../dtop/aqt/dyndeckconf.py:111
 msgid "At least one step is required."
 msgstr "적어도 하나의 단계는 반드시 필요합니다."
 
@@ -887,7 +881,7 @@ msgstr "적어도 하나의 단계는 반드시 필요합니다."
 msgid "Attach pictures/audio/video (F3)"
 msgstr "이미지/오디오/비디오 넣기 (F3)"
 
-#: ../dtop/aqt/forms/dconf.py:398
+#: ../dtop/aqt/forms/dconf.py:367
 msgid "Automatically play audio"
 msgstr "자동으로 오디오 재생"
 
@@ -992,13 +986,17 @@ msgstr "여러 태그 추가 (Ctrl+Shift+T)"
 msgid "Bulk Remove Tags (Ctrl+Alt+T)"
 msgstr "여러 태그 삭제 (Ctrl+Alt+T)"
 
-#: ../dtop/aqt/reviewer.py:740
+#: ../dtop/aqt/reviewer.py:744
 msgid "Bury"
 msgstr "덮기"
 
-#: ../dtop/aqt/reviewer.py:677
+#: ../dtop/aqt/reviewer.py:681
 msgid "Bury Note"
 msgstr "노트 덮기"
+
+#: ../dtop/aqt/forms/dconf.py:341
+msgid "Bury related new cards until the next day"
+msgstr ""
 
 #: ../dtop/aqt/importing.py:98
 msgid ""
@@ -1052,11 +1050,11 @@ msgstr "카드 유형"
 msgid "Card Types for %s"
 msgstr "%s의 카드 유형"
 
-#: ../dtop/aqt/reviewer.py:722
+#: ../dtop/aqt/reviewer.py:726
 msgid "Card suspended."
 msgstr "카드가 보류되었습니다."
 
-#: ../dtop/aqt/reviewer.py:665
+#: ../dtop/aqt/reviewer.py:669
 msgid "Card was a leech."
 msgstr "카드가 거머리였습니다."
 
@@ -1076,7 +1074,7 @@ msgstr "여과된 뭉치에 카드를 수동으로 옮겨 넣을 수 없습니�
 msgid "Cards in Plain Text"
 msgstr "텍스트 파일로 정리한 카드"
 
-#: ../dtop/aqt/overview.py:99
+#: ../dtop/aqt/overview.py:105
 msgid ""
 "Cards will be automatically returned to their original decks after you "
 "review them."
@@ -1179,7 +1177,7 @@ msgstr "빈칸 뚫기 (Ctrl+Shift+C)"
 msgid "Code:"
 msgstr "코드:"
 
-#: ../dtop/anki/collection.py:666
+#: ../dtop/anki/collection.py:657
 msgid "Collection is corrupt. Please see the manual."
 msgstr "모음집이 깨졌습니다. 사용 설명서를 참고하세요."
 
@@ -1199,7 +1197,7 @@ msgstr "인터페이스 언어 및 기타 옵션 설정"
 msgid "Confirm password:"
 msgstr "비밀번호 확인:"
 
-#: ../dtop/anki/sched.py:1151
+#: ../dtop/anki/sched.py:1125
 msgid "Congratulations! You have finished this deck for now."
 msgstr "축하합니다! 현재까지 이 뭉치에서 만기된 모든 카드를 공부했습니다."
 
@@ -1382,7 +1380,7 @@ msgstr "현재 뭉치"
 msgid "Current note type:"
 msgstr "현재 노트 유형:"
 
-#: ../dtop/aqt/overview.py:186 ../dtop/aqt/forms/customstudy.py:97
+#: ../dtop/aqt/overview.py:192 ../dtop/aqt/forms/customstudy.py:97
 msgid "Custom Study"
 msgstr "맞춤 공부"
 
@@ -1406,7 +1404,7 @@ msgstr "필드 설정 바꾸기"
 msgid "Cut"
 msgstr "잘라내기"
 
-#: ../dtop/anki/collection.py:744
+#: ../dtop/anki/collection.py:735
 msgid "Database rebuilt and optimized."
 msgstr "데이터베이스를 재구성하고 최적화했습니다."
 
@@ -1448,7 +1446,7 @@ msgstr "뭉치"
 msgid "Decreasing intervals"
 msgstr "복습 간격이 긴 것부터"
 
-#: ../dtop/anki/decks.py:48 ../dtop/anki/decks.py:142
+#: ../dtop/anki/decks.py:48 ../dtop/anki/decks.py:144
 #: ../dtop/anki/storage.py:292 ../dtop/aqt/deckchooser.py:49
 #: ../dtop/aqt/deckchooser.py:52 ../dtop/aqt/deckchooser.py:71
 msgid "Default"
@@ -1460,7 +1458,7 @@ msgstr "다음 번 복습 때까지 기다리는 시간."
 
 #: ../dtop/aqt/browser.py:1642 ../dtop/aqt/deckbrowser.py:269
 #: ../dtop/aqt/deckconf.py:77 ../dtop/aqt/models.py:40
-#: ../dtop/aqt/reviewer.py:730 ../dtop/aqt/forms/fields.py:104
+#: ../dtop/aqt/reviewer.py:734 ../dtop/aqt/forms/fields.py:104
 #: ../dtop/aqt/forms/profiles.py:82
 msgid "Delete"
 msgstr "삭제"
@@ -1482,7 +1480,7 @@ msgstr "뭉치 삭제"
 msgid "Delete Empty"
 msgstr "빈 카드 삭제"
 
-#: ../dtop/aqt/reviewer.py:680
+#: ../dtop/aqt/reviewer.py:684
 msgid "Delete Note"
 msgstr "노트 삭제"
 
@@ -1524,31 +1522,31 @@ msgstr ""
 msgid "Delete..."
 msgstr "삭제..."
 
-#: ../dtop/anki/collection.py:718
+#: ../dtop/anki/collection.py:709
 #, python-format
 msgid "Deleted %d card with missing note."
 msgid_plural "Deleted %d cards with missing note."
 msgstr[0] "노트가 사라진 %d카드를 삭제했습니다."
 
-#: ../dtop/anki/collection.py:687
+#: ../dtop/anki/collection.py:678
 #, python-format
 msgid "Deleted %d card with missing template."
 msgid_plural "Deleted %d cards with missing template."
 msgstr[0] "서식이 사라진 %d카드를 삭제했습니다."
 
-#: ../dtop/anki/collection.py:672
+#: ../dtop/anki/collection.py:663
 #, python-format
 msgid "Deleted %d note with missing note type."
 msgid_plural "Deleted %d notes with missing note type."
 msgstr[0] "사라진 노트 형식으로 작성된 노트 %d개를 삭제했습니다."
 
-#: ../dtop/anki/collection.py:709
+#: ../dtop/anki/collection.py:700
 #, python-format
 msgid "Deleted %d note with no cards."
 msgid_plural "Deleted %d notes with no cards."
 msgstr[0] "카드가 없는 노트 %d개를 삭제했습니다."
 
-#: ../dtop/anki/collection.py:699
+#: ../dtop/anki/collection.py:690
 #, python-format
 msgid "Deleted %d note with wrong field count."
 msgid_plural "Deleted %d notes with wrong field count."
@@ -1563,17 +1561,17 @@ msgstr "삭제했습니다."
 msgid "Deleted. Please restart Anki."
 msgstr "삭제했습니다. 앙키를 다시 시작하세요."
 
-#: ../dtop/aqt/overview.py:102
+#: ../dtop/aqt/overview.py:108
 msgid ""
 "Deleting this deck from the deck list will return all remaining cards to "
 "their original deck."
 msgstr "뭉치 목록에서 이 뭉치를 지우면, 남아 있는 모든 카드는 각자의 원래 뭉치로 돌아갑니다."
 
-#: ../dtop/aqt/forms/dconf.py:402
+#: ../dtop/aqt/forms/dconf.py:371
 msgid "Description"
 msgstr "설명"
 
-#: ../dtop/aqt/forms/dconf.py:401
+#: ../dtop/aqt/forms/dconf.py:370
 msgid "Description to show on study screen (current deck only):"
 msgstr "공부 화면에 표시할 설명 (현재 뭉치에만 해당):"
 
@@ -1625,19 +1623,19 @@ msgstr "종료(&X)"
 msgid "Ease"
 msgstr "수월함"
 
-#: ../dtop/aqt/reviewer.py:630 ../dtop/aqt/reviewer.py:632
+#: ../dtop/aqt/reviewer.py:634 ../dtop/aqt/reviewer.py:636
 msgid "Easy"
 msgstr "쉬움"
 
-#: ../dtop/aqt/forms/dconf.py:372
+#: ../dtop/aqt/forms/dconf.py:345
 msgid "Easy bonus"
 msgstr "쉬움 버튼 보너스"
 
-#: ../dtop/aqt/forms/dconf.py:361
+#: ../dtop/aqt/forms/dconf.py:337
 msgid "Easy interval"
 msgstr "쉬움 간격"
 
-#: ../dtop/aqt/reviewer.py:576
+#: ../dtop/aqt/reviewer.py:580
 msgid "Edit"
 msgstr "편집"
 
@@ -1674,7 +1672,7 @@ msgstr "글꼴"
 msgid "Edits saved. Please restart Anki."
 msgstr "편집 결과가 저장되었습니다. 앙키를 다시 시작하세요."
 
-#: ../dtop/aqt/overview.py:184
+#: ../dtop/aqt/overview.py:190
 msgid "Empty"
 msgstr "비우기"
 
@@ -1682,7 +1680,7 @@ msgstr "비우기"
 msgid "Empty Cards..."
 msgstr "빈 카드..."
 
-#: ../dtop/anki/collection.py:432
+#: ../dtop/anki/collection.py:419
 #, python-format
 msgid ""
 "Empty card numbers: %(c)s\n"
@@ -1936,7 +1934,7 @@ msgstr "앞면 미리보기"
 msgid "Front Template"
 msgstr "앞면 서식"
 
-#: ../dtop/aqt/forms/dconf.py:400
+#: ../dtop/aqt/forms/dconf.py:369
 msgid "General"
 msgstr "일반"
 
@@ -1954,12 +1952,12 @@ msgstr "생성 일시: %s"
 msgid "Get Shared"
 msgstr "공유 뭉치 받기"
 
-#: ../dtop/aqt/reviewer.py:628 ../dtop/aqt/reviewer.py:630
-#: ../dtop/aqt/reviewer.py:632
+#: ../dtop/aqt/reviewer.py:632 ../dtop/aqt/reviewer.py:634
+#: ../dtop/aqt/reviewer.py:636
 msgid "Good"
 msgstr "알맞음"
 
-#: ../dtop/aqt/forms/dconf.py:362
+#: ../dtop/aqt/forms/dconf.py:338
 msgid "Graduating interval"
 msgstr "졸업 간격"
 
@@ -1967,7 +1965,7 @@ msgstr "졸업 간격"
 msgid "HTML Editor"
 msgstr "HTML 편집기"
 
-#: ../dtop/aqt/reviewer.py:632
+#: ../dtop/aqt/reviewer.py:636
 msgid "Hard"
 msgstr "어려움"
 
@@ -2017,7 +2015,7 @@ msgstr "프로그램 제작에 기여했지만, 위 목록에 포함되지 않�
 msgid "If you studied every day"
 msgstr "매일 공부한다면"
 
-#: ../dtop/aqt/forms/dconf.py:395
+#: ../dtop/aqt/forms/dconf.py:364
 msgid "Ignore answer times longer than"
 msgstr "답변 시간이 너무 길 경우 무시할 기준:"
 
@@ -2115,7 +2113,7 @@ msgstr "인터페이스 언어:"
 msgid "Interval"
 msgstr "간격"
 
-#: ../dtop/aqt/forms/dconf.py:379
+#: ../dtop/aqt/forms/dconf.py:348
 msgid "Interval modifier"
 msgstr "복습 간격 조정값"
 
@@ -2139,7 +2137,7 @@ msgstr "잘못된 비밀번호."
 msgid "Invalid regular expression."
 msgstr "잘못된 정규 표현식입니다."
 
-#: ../dtop/aqt/reviewer.py:667
+#: ../dtop/aqt/reviewer.py:671
 msgid "It has been suspended."
 msgstr "보류되었습니다."
 
@@ -2173,7 +2171,7 @@ msgid "LaTeX math env."
 msgstr "LaTeX math env."
 
 #: ../dtop/anki/stats.py:47 ../dtop/aqt/browser.py:489
-#: ../dtop/aqt/forms/dconf.py:394
+#: ../dtop/aqt/forms/dconf.py:363
 msgid "Lapses"
 msgstr "실패"
 
@@ -2204,7 +2202,7 @@ msgid "Learn: %(a)s, Review: %(b)s, Relearn: %(c)s, Filtered: %(d)s"
 msgstr "익힘: %(a)s, 복습: %(b)s, 재익힘: %(c)s, 여과됨:%(d)s"
 
 #: ../dtop/anki/stats.py:512 ../dtop/aqt/browser.py:781
-#: ../dtop/aqt/overview.py:138
+#: ../dtop/aqt/overview.py:144
 msgid "Learning"
 msgstr "익힘 카드"
 
@@ -2212,11 +2210,11 @@ msgstr "익힘 카드"
 msgid "Leech"
 msgstr "거머리"
 
-#: ../dtop/aqt/forms/dconf.py:388
+#: ../dtop/aqt/forms/dconf.py:357
 msgid "Leech action"
 msgstr "거미리 처리"
 
-#: ../dtop/aqt/forms/dconf.py:386
+#: ../dtop/aqt/forms/dconf.py:355
 msgid "Leech threshold"
 msgstr "거미리 문턱"
 
@@ -2269,7 +2267,7 @@ msgstr "태그로 배정"
 msgid "Mark"
 msgstr "별표"
 
-#: ../dtop/aqt/reviewer.py:676
+#: ../dtop/aqt/reviewer.py:680
 msgid "Mark Note"
 msgstr "노트 별표"
 
@@ -2287,11 +2285,11 @@ msgstr "별표"
 msgid "Mature"
 msgstr "성숙한 카드"
 
-#: ../dtop/aqt/forms/dconf.py:381
+#: ../dtop/aqt/forms/dconf.py:350
 msgid "Maximum interval"
 msgstr "최대 복습 간격"
 
-#: ../dtop/aqt/forms/dconf.py:380
+#: ../dtop/aqt/forms/dconf.py:349
 msgid "Maximum reviews/day"
 msgstr "최대 복습량/일"
 
@@ -2299,13 +2297,9 @@ msgstr "최대 복습량/일"
 msgid "Media"
 msgstr "미디어"
 
-#: ../dtop/aqt/forms/dconf.py:389
+#: ../dtop/aqt/forms/dconf.py:358
 msgid "Minimum interval"
 msgstr "최소 복습 간격"
-
-#: ../dtop/aqt/forms/dconf.py:374
-msgid "Minimum sibling range"
-msgstr "형제 카드 최소 간격"
 
 #: ../dtop/anki/stats.py:300
 msgid "Minutes"
@@ -2319,7 +2313,7 @@ msgstr "새 카드와 복습 카드 섞기"
 msgid "Mnemosyne 2.0 Deck (*.db)"
 msgstr "Mnemosyne 2.0 뭉치 (*.db)"
 
-#: ../dtop/aqt/clayout.py:168 ../dtop/aqt/reviewer.py:578
+#: ../dtop/aqt/clayout.py:168 ../dtop/aqt/reviewer.py:582
 msgid "More"
 msgstr "그밖에"
 
@@ -2360,11 +2354,11 @@ msgid "Network"
 msgstr "네트워크"
 
 #: ../dtop/aqt/browser.py:780 ../dtop/aqt/deckbrowser.py:185
-#: ../dtop/aqt/overview.py:137
+#: ../dtop/aqt/overview.py:143
 msgid "New"
 msgstr "새 카드"
 
-#: ../dtop/aqt/forms/dconf.py:371
+#: ../dtop/aqt/forms/dconf.py:344
 msgid "New Cards"
 msgstr "새 카드"
 
@@ -2377,7 +2371,7 @@ msgstr "뭉치에 있는 새 카드: %s"
 msgid "New cards only"
 msgstr ""
 
-#: ../dtop/aqt/forms/dconf.py:363
+#: ../dtop/aqt/forms/dconf.py:339
 msgid "New cards/day"
 msgstr "새 카드/일"
 
@@ -2385,7 +2379,7 @@ msgstr "새 카드/일"
 msgid "New deck name:"
 msgstr "새 뭉치 이름:"
 
-#: ../dtop/aqt/forms/dconf.py:385
+#: ../dtop/aqt/forms/dconf.py:354
 msgid "New interval"
 msgstr "새 복습 간격"
 
@@ -2443,17 +2437,17 @@ msgstr "노트 유형"
 msgid "Note Types"
 msgstr "노트 유형"
 
-#: ../dtop/aqt/reviewer.py:735
+#: ../dtop/aqt/reviewer.py:739
 #, python-format
 msgid "Note and its %d card deleted."
 msgid_plural "Note and its %d cards deleted."
 msgstr[0] "노트와 그에 속한 카드 %d개가 삭제되었습니다."
 
-#: ../dtop/aqt/reviewer.py:743
+#: ../dtop/aqt/reviewer.py:747
 msgid "Note buried."
 msgstr "노트를 덮었습니다."
 
-#: ../dtop/aqt/reviewer.py:716
+#: ../dtop/aqt/reviewer.py:720
 msgid "Note suspended."
 msgstr "노트가 보류되었습니다."
 
@@ -2519,8 +2513,8 @@ msgid "Optional limit:"
 msgstr "그밖의 조건:"
 
 #: ../dtop/aqt/deckbrowser.py:267 ../dtop/aqt/deckconf.py:22
-#: ../dtop/aqt/dyndeckconf.py:23 ../dtop/aqt/overview.py:180
-#: ../dtop/aqt/reviewer.py:681 ../dtop/aqt/forms/dyndconf.py:91
+#: ../dtop/aqt/dyndeckconf.py:23 ../dtop/aqt/overview.py:186
+#: ../dtop/aqt/reviewer.py:685 ../dtop/aqt/forms/dyndconf.py:91
 #: ../dtop/aqt/forms/fields.py:110
 msgid "Options"
 msgstr "옵션"
@@ -2531,7 +2525,7 @@ msgstr "옵션"
 msgid "Options for %s"
 msgstr "%s의 옵션"
 
-#: ../dtop/aqt/forms/dconf.py:360
+#: ../dtop/aqt/forms/dconf.py:333
 msgid "Options group:"
 msgstr "옵션 그룹:"
 
@@ -2539,7 +2533,7 @@ msgstr "옵션 그룹:"
 msgid "Options..."
 msgstr "옵션..."
 
-#: ../dtop/aqt/forms/dconf.py:368
+#: ../dtop/aqt/forms/dconf.py:336
 msgid "Order"
 msgstr "순서"
 
@@ -2618,7 +2612,7 @@ msgid ""
 "audio device."
 msgstr "마이크를 연결하고, 다른 프로그램이 오디오 장치를 사용하고 있지 않은지 확인하세요."
 
-#: ../dtop/anki/collection.py:519
+#: ../dtop/anki/collection.py:506
 #, python-format
 msgid "Please edit this note and add some cloze deletions. (%s)"
 msgstr "노트를 편집해서 빈칸을 뚫으세요. (%s)"
@@ -2746,11 +2740,11 @@ msgstr "평점"
 msgid "Ready to Upgrade"
 msgstr "업그레이드 준비를 마침"
 
-#: ../dtop/aqt/dyndeckconf.py:20 ../dtop/aqt/overview.py:183
+#: ../dtop/aqt/dyndeckconf.py:20 ../dtop/aqt/overview.py:189
 msgid "Rebuild"
 msgstr "다시 모으기"
 
-#: ../dtop/aqt/reviewer.py:684
+#: ../dtop/aqt/reviewer.py:688
 msgid "Record Own Voice"
 msgstr "음성 녹음"
 
@@ -2796,11 +2790,11 @@ msgstr "이름 변경"
 msgid "Rename Deck"
 msgstr "뭉치 이름 변경"
 
-#: ../dtop/aqt/reviewer.py:683
+#: ../dtop/aqt/reviewer.py:687
 msgid "Replay Audio"
 msgstr "오디오 재생"
 
-#: ../dtop/aqt/reviewer.py:685
+#: ../dtop/aqt/reviewer.py:689
 msgid "Replay Own Voice"
 msgstr "음성 재생"
 
@@ -2846,7 +2840,7 @@ msgstr "글씨 좌우 뒤집기 (RTL)"
 msgid "Reverted to state prior to '%s'."
 msgstr "'%s' 이전 상태도 되돌리기"
 
-#: ../dtop/anki/collection.py:599 ../dtop/aqt/browser.py:782
+#: ../dtop/anki/collection.py:586 ../dtop/aqt/browser.py:782
 #: ../dtop/aqt/browser.py:873
 msgid "Review"
 msgstr "복습"
@@ -2880,7 +2874,7 @@ msgid "Review success rate for each hour of the day."
 msgstr "하루 중 시간대 별 정답률."
 
 #: ../dtop/anki/stats.py:46 ../dtop/anki/stats.py:617
-#: ../dtop/aqt/browser.py:488 ../dtop/aqt/forms/dconf.py:383
+#: ../dtop/aqt/browser.py:488 ../dtop/aqt/forms/dconf.py:352
 msgid "Reviews"
 msgstr "복습"
 
@@ -2972,8 +2966,8 @@ msgid "Shift position of existing cards"
 msgstr "기존 카드의 위치 이동"
 
 #: ../dtop/aqt/deckbrowser.py:339 ../dtop/aqt/main.py:457
-#: ../dtop/aqt/overview.py:191 ../dtop/aqt/reviewer.py:577
-#: ../dtop/aqt/reviewer.py:587 ../dtop/aqt/reviewer.py:645
+#: ../dtop/aqt/overview.py:199 ../dtop/aqt/reviewer.py:581
+#: ../dtop/aqt/reviewer.py:591 ../dtop/aqt/reviewer.py:649
 #: ../dtop/aqt/toolbar.py:45 ../dtop/aqt/toolbar.py:46
 #: ../dtop/aqt/toolbar.py:47
 #, python-format
@@ -2990,7 +2984,7 @@ msgstr ""
 msgid "Show %s"
 msgstr "%s 보기"
 
-#: ../dtop/aqt/reviewer.py:587
+#: ../dtop/aqt/reviewer.py:591
 msgid "Show Answer"
 msgstr "답 보기"
 
@@ -2998,7 +2992,7 @@ msgstr "답 보기"
 msgid "Show Duplicates"
 msgstr "중복된 항목 보기"
 
-#: ../dtop/aqt/forms/dconf.py:397
+#: ../dtop/aqt/forms/dconf.py:366
 msgid "Show answer timer"
 msgstr "답변 시간 표시"
 
@@ -3035,6 +3029,10 @@ msgstr "통계 보기. 단축키: %s"
 msgid "Size:"
 msgstr "크기:"
 
+#: ../dtop/anki/sched.py:1144
+msgid "Some related or buried cards were delayed until tomorrow."
+msgstr ""
+
 #: ../dtop/aqt/forms/preferences.py:225
 msgid "Some settings will take effect after you restart Anki."
 msgstr "일부 사항은 앙키를 다시 시작한 뒤 적용됩니다."
@@ -3055,19 +3053,15 @@ msgstr "이 세로열을 기준으로 정렬할 수 없습니다. 다른 열을 
 msgid "Sounds & Images"
 msgstr "사운드와 이미지"
 
-#: ../dtop/aqt/importing.py:124 ../dtop/aqt/reviewer.py:587
+#: ../dtop/aqt/importing.py:124 ../dtop/aqt/reviewer.py:591
 msgid "Space"
 msgstr "스페이스 바"
-
-#: ../dtop/aqt/forms/dconf.py:376
-msgid "Space siblings by up to"
-msgstr "형제 카드 최대 간격"
 
 #: ../dtop/aqt/forms/reposition.py:73
 msgid "Start position:"
 msgstr "시작 위치:"
 
-#: ../dtop/aqt/forms/dconf.py:369
+#: ../dtop/aqt/forms/dconf.py:335
 msgid "Starting ease"
 msgstr "초기 수월함"
 
@@ -3079,11 +3073,11 @@ msgstr "통계"
 msgid "Step:"
 msgstr "단계:"
 
-#: ../dtop/aqt/forms/dconf.py:364 ../dtop/aqt/forms/dconf.py:384
+#: ../dtop/aqt/forms/dconf.py:340 ../dtop/aqt/forms/dconf.py:353
 msgid "Steps (in minutes)"
 msgstr "익힘 단계(분 단위)"
 
-#: ../dtop/aqt/deckconf.py:245 ../dtop/aqt/dyndeckconf.py:108
+#: ../dtop/aqt/deckconf.py:243 ../dtop/aqt/dyndeckconf.py:108
 msgid "Steps must be numbers."
 msgstr "익힘 단계는 반드시 숫자로 지정하세요."
 
@@ -3112,7 +3106,7 @@ msgstr "공부할 뭉치"
 msgid "Study Deck..."
 msgstr "공부할 뭉치..."
 
-#: ../dtop/aqt/overview.py:140
+#: ../dtop/aqt/overview.py:146
 msgid "Study Now"
 msgstr "공부 시작"
 
@@ -3140,16 +3134,16 @@ msgstr "Supermemo XML (*.xml)"
 msgid "Superscript (Ctrl+Shift+=)"
 msgstr ""
 
-#: ../dtop/aqt/browser.py:1634 ../dtop/aqt/reviewer.py:713
-#: ../dtop/aqt/reviewer.py:720
+#: ../dtop/aqt/browser.py:1634 ../dtop/aqt/reviewer.py:717
+#: ../dtop/aqt/reviewer.py:724
 msgid "Suspend"
 msgstr "보류"
 
-#: ../dtop/aqt/reviewer.py:678 ../dtop/aqt/forms/dconf.py:391
+#: ../dtop/aqt/reviewer.py:682 ../dtop/aqt/forms/dconf.py:360
 msgid "Suspend Card"
 msgstr "카드 보류"
 
-#: ../dtop/aqt/reviewer.py:679
+#: ../dtop/aqt/reviewer.py:683
 msgid "Suspend Note"
 msgstr "노트 보류"
 
@@ -3197,7 +3191,7 @@ msgstr "동기화 중..."
 msgid "Tab"
 msgstr "탭"
 
-#: ../dtop/aqt/forms/dconf.py:392
+#: ../dtop/aqt/forms/dconf.py:361
 msgid "Tag Only"
 msgstr "태그만 달기"
 
@@ -3221,7 +3215,7 @@ msgstr "내용"
 msgid "Text separated by tabs or semicolons (*)"
 msgstr "탭이나 쌍반점으로 구분한 텍스트 파일 (*)"
 
-#: ../dtop/anki/decks.py:223
+#: ../dtop/anki/decks.py:225
 msgid "That deck already exists."
 msgstr "그 뭉치는 이미 존재합니다."
 
@@ -3325,7 +3319,7 @@ msgstr ""
 "<p>\n"
 "%s<br><br>"
 
-#: ../dtop/anki/sched.py:1162
+#: ../dtop/anki/sched.py:1138
 msgid ""
 "There are more new cards available, but the daily limit has been\n"
 "reached. You can increase the limit in the options, but please\n"
@@ -3381,7 +3375,7 @@ msgstr ""
 "\n"
 "%s\n"
 
-#: ../dtop/aqt/overview.py:97
+#: ../dtop/aqt/overview.py:103
 msgid "This is a special deck for studying outside of the normal schedule."
 msgstr "이것은 정상 복습 일정에서 벗어난 공부를 할 때 사용하는 특별한 뭉치입니다."
 
@@ -3411,7 +3405,7 @@ msgstr "시간"
 msgid "Timebox time limit"
 msgstr "시간 제한"
 
-#: ../dtop/aqt/overview.py:139
+#: ../dtop/aqt/overview.py:145
 msgid "To Review"
 msgstr "복습 카드"
 
@@ -3434,7 +3428,7 @@ msgid ""
 "cloze type first, via Edit>Change Note Type."
 msgstr "이미 존재하는 노트에 빈칸 뚫기를 만들려면, 편집>노트 유형 바꾸기를 통해서 빈칸 뚫기 유형으로 먼저 바꾸어야 합니다."
 
-#: ../dtop/anki/sched.py:1168
+#: ../dtop/anki/sched.py:1147
 msgid ""
 "To study outside of the normal schedule, click the Custom Study button below."
 msgstr "정상 복습 일정을 벗어나 공부를 하고 싶다면, 아래에 있는 맞춤 공부 버튼을 클릭하세요."
@@ -3443,7 +3437,7 @@ msgstr "정상 복습 일정을 벗어나 공부를 하고 싶다면, 아래에 
 msgid "Today"
 msgstr "오늘"
 
-#: ../dtop/anki/sched.py:1157
+#: ../dtop/anki/sched.py:1133
 msgid ""
 "Today's review limit has been reached, but there are still cards\n"
 "waiting to be reviewed. For optimum memory, consider increasing\n"
@@ -3473,10 +3467,6 @@ msgstr "전체 노트"
 msgid "Treat input as regular expression"
 msgstr "정규식으로 취급"
 
-#: ../dtop/aqt/forms/dconf.py:365
-msgid "Try not to show sibling cards next to each other"
-msgstr "형제 카드를 가능하면 연달아 보지 않기"
-
 #: ../dtop/aqt/browser.py:867 ../dtop/aqt/modelchooser.py:26
 #: ../dtop/aqt/forms/importing.py:106
 msgid "Type"
@@ -3490,6 +3480,10 @@ msgstr "답 입력: 알 수 없는 필드 %s"
 #: ../dtop/aqt/importing.py:322
 msgid "Unable to import from a read-only file."
 msgstr "읽기 전용 파일은 가져올 수 없습니다."
+
+#: ../dtop/aqt/overview.py:195
+msgid "Unbury"
+msgstr ""
 
 #: ../dtop/aqt/editor.py:364
 msgid "Underline text (Ctrl+U)"
@@ -3520,6 +3514,11 @@ msgstr ""
 #: ../dtop/aqt/forms/importing.py:108
 msgid "Update existing notes when first field matches"
 msgstr "첫 필드가 일치할 경우 기존의 노트를 업데이트"
+
+#: ../dtop/anki/importing/anki2.py:106
+#, python-format
+msgid "Updated %(a)d of %(b)d existing notes."
+msgstr ""
 
 #: ../dtop/aqt/upgrade.py:198
 msgid "Upgrade Complete"
@@ -3581,7 +3580,7 @@ msgstr "환영합니다"
 msgid "When adding, default to current deck"
 msgstr "카드를 추가할 때, 현재 뭉치에 넣도록 기본 설정"
 
-#: ../dtop/aqt/forms/dconf.py:399
+#: ../dtop/aqt/forms/dconf.py:368
 msgid "When answer shown, replay both question and answer audio"
 msgstr "답이 표시되면, 질문과 답에 들어있는 오디오 모두를 다시 재생"
 
@@ -3647,7 +3646,7 @@ msgstr ""
 msgid "You have a lot of decks. Please see %(a)s. %(b)s"
 msgstr ""
 
-#: ../dtop/aqt/reviewer.py:751
+#: ../dtop/aqt/reviewer.py:755
 msgid "You haven't recorded your voice yet."
 msgstr "음성을 녹음하지 않았습니다."
 
@@ -3727,7 +3726,7 @@ msgstr ""
 "\n"
 "모든 기기들이 동기화된 뒤에 이루어지는 복습과 카드 추가는 자동적으로 병합됩니다."
 
-#: ../dtop/anki/decks.py:368
+#: ../dtop/anki/decks.py:370
 msgid "[no deck]"
 msgstr "[뭉치 없음]"
 
@@ -3756,10 +3755,9 @@ msgid "d"
 msgstr "일"
 
 #: ../dtop/aqt/customstudy.py:68 ../dtop/aqt/customstudy.py:72
-#: ../dtop/aqt/customstudy.py:75 ../dtop/aqt/forms/dconf.py:366
-#: ../dtop/aqt/forms/dconf.py:367 ../dtop/aqt/forms/dconf.py:373
-#: ../dtop/aqt/forms/dconf.py:382 ../dtop/aqt/forms/dconf.py:390
-#: ../dtop/aqt/forms/reschedule.py:80
+#: ../dtop/aqt/customstudy.py:75 ../dtop/aqt/forms/dconf.py:342
+#: ../dtop/aqt/forms/dconf.py:343 ../dtop/aqt/forms/dconf.py:351
+#: ../dtop/aqt/forms/dconf.py:359 ../dtop/aqt/forms/reschedule.py:80
 msgid "days"
 msgstr "일"
 
@@ -3771,7 +3769,7 @@ msgstr "뭉치"
 msgid "deck life"
 msgstr "뭉치 일생"
 
-#: ../dtop/anki/collection.py:520
+#: ../dtop/anki/collection.py:507
 msgid "help"
 msgstr "도움말"
 
@@ -3787,7 +3785,7 @@ msgstr "시간"
 msgid "hours past midnight"
 msgstr "시간 뒤"
 
-#: ../dtop/aqt/forms/dconf.py:387
+#: ../dtop/aqt/forms/dconf.py:356
 msgid "lapses"
 msgstr "실패"
 
@@ -3816,7 +3814,7 @@ msgstr "달"
 msgid "reviews"
 msgstr "복습"
 
-#: ../dtop/aqt/forms/dconf.py:396
+#: ../dtop/aqt/forms/dconf.py:365
 msgid "seconds"
 msgstr "초"
 
