@@ -14,7 +14,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ankiqt_de_DE\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2013-07-24 01:06+0900\n"
+"POT-Creation-Date: 2013-08-10 16:01+0900\n"
 "PO-Revision-Date: 2013-07-15 12:54+0000\n"
 "Last-Translator: Immanuel Asmus <Unknown>\n"
 "Language-Team: polski <pl@li.org>\n"
@@ -22,8 +22,8 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Launchpad-Export-Date: 2013-07-24 05:34+0000\n"
-"X-Generator: Launchpad (build 16700)\n"
+"X-Launchpad-Export-Date: 2013-08-11 04:44+0000\n"
+"X-Generator: Launchpad (build 16723)\n"
 "Language: \n"
 
 #: ../dtop/aqt/sound.py:18
@@ -50,9 +50,8 @@ msgid_plural " It has %d cards."
 msgstr[0] " Dort befindet sich %d Karte."
 msgstr[1] " Dort befinden sich %d Karten."
 
-#: ../dtop/aqt/forms/dconf.py:370 ../dtop/aqt/forms/dconf.py:375
-#: ../dtop/aqt/forms/dconf.py:377 ../dtop/aqt/forms/dconf.py:378
-#: ../dtop/aqt/forms/dconf.py:393
+#: ../dtop/aqt/forms/dconf.py:334 ../dtop/aqt/forms/dconf.py:346
+#: ../dtop/aqt/forms/dconf.py:347 ../dtop/aqt/forms/dconf.py:362
 msgid "%"
 msgstr "%"
 
@@ -104,7 +103,7 @@ msgid_plural "%d cards exported."
 msgstr[0] "%d Karte wurde exportiert."
 msgstr[1] "%d Karten wurden exportiert."
 
-#: ../dtop/anki/importing/anki2.py:293
+#: ../dtop/anki/importing/anki2.py:308
 #: ../dtop/anki/importing/supermemo_xml.py:218
 #, python-format
 msgid "%d card imported."
@@ -140,9 +139,9 @@ msgid_plural "%d groups"
 msgstr[0] "%d Gruppe"
 msgstr[1] "%d Gruppen"
 
-#: ../dtop/anki/importing/anki2.py:99 ../dtop/aqt/browser.py:1071
-#: ../dtop/aqt/browser.py:1348 ../dtop/aqt/browser.py:1354
-#: ../dtop/aqt/fields.py:97 ../dtop/aqt/models.py:72
+#: ../dtop/aqt/browser.py:1071 ../dtop/aqt/browser.py:1348
+#: ../dtop/aqt/browser.py:1354 ../dtop/aqt/fields.py:97
+#: ../dtop/aqt/models.py:72
 #, python-format
 msgid "%d note"
 msgid_plural "%d notes"
@@ -436,7 +435,7 @@ msgstr "'%(row)s' hat %(num1)d Felder, erwartet waren %(num2)d"
 msgid "(%s correct)"
 msgstr "(%s richtig)"
 
-#: ../dtop/anki/sched.py:1192
+#: ../dtop/anki/sched.py:1177
 msgid "(end)"
 msgstr "(Ende)"
 
@@ -745,7 +744,7 @@ msgstr "Heute hinzugefügt"
 msgid "Added duplicate with first field: %s"
 msgstr "Duplikat zu %s hinzugefügt"
 
-#: ../dtop/aqt/reviewer.py:625
+#: ../dtop/aqt/reviewer.py:629
 msgid "Again"
 msgstr "Nochmal"
 
@@ -780,11 +779,6 @@ msgstr ""
 #: ../dtop/aqt/forms/importing.py:111
 msgid "Allow HTML in fields"
 msgstr "HTML in Feldern zulassen"
-
-#: ../dtop/anki/importing/anki2.py:98
-#, python-format
-msgid "Already in collection: %s."
-msgstr "Bereits in Ihrer Sammlung: %s."
 
 #: ../dtop/aqt/errors.py:66
 #, python-format
@@ -968,7 +962,7 @@ msgstr "Möchten Sie %s wirklich löschen?"
 msgid "At least one card type is required."
 msgstr "Mindestens ein Kartentyp muss vorhanden sein."
 
-#: ../dtop/aqt/deckconf.py:248 ../dtop/aqt/dyndeckconf.py:111
+#: ../dtop/aqt/deckconf.py:246 ../dtop/aqt/dyndeckconf.py:111
 msgid "At least one step is required."
 msgstr "Mindestens ein Schritt ist erforderlich."
 
@@ -976,7 +970,7 @@ msgstr "Mindestens ein Schritt ist erforderlich."
 msgid "Attach pictures/audio/video (F3)"
 msgstr "Bilder/Audio/Video anhängen (F3)"
 
-#: ../dtop/aqt/forms/dconf.py:398
+#: ../dtop/aqt/forms/dconf.py:367
 msgid "Automatically play audio"
 msgstr "Audio-Datei automatisch abspielen"
 
@@ -1082,13 +1076,17 @@ msgstr "Tags zu markierten Karten hinzufügen (Strg+Umschalt+T)"
 msgid "Bulk Remove Tags (Ctrl+Alt+T)"
 msgstr "Ausgewählte Tags markierter Karten entfernen (Strg+Alt+T)"
 
-#: ../dtop/aqt/reviewer.py:740
+#: ../dtop/aqt/reviewer.py:744
 msgid "Bury"
 msgstr "Zurückstellen"
 
-#: ../dtop/aqt/reviewer.py:677
+#: ../dtop/aqt/reviewer.py:681
 msgid "Bury Note"
 msgstr "Notiz zurückstellen"
+
+#: ../dtop/aqt/forms/dconf.py:341
+msgid "Bury related new cards until the next day"
+msgstr ""
 
 #: ../dtop/aqt/importing.py:98
 msgid ""
@@ -1143,11 +1141,11 @@ msgstr "Kartentypen"
 msgid "Card Types for %s"
 msgstr "Kartentypen für %s"
 
-#: ../dtop/aqt/reviewer.py:722
+#: ../dtop/aqt/reviewer.py:726
 msgid "Card suspended."
 msgstr "Karte wurde ausgesetzt."
 
-#: ../dtop/aqt/reviewer.py:665
+#: ../dtop/aqt/reviewer.py:669
 msgid "Card was a leech."
 msgstr "Karte war eine Lernbremse."
 
@@ -1168,7 +1166,7 @@ msgstr ""
 msgid "Cards in Plain Text"
 msgstr "Karten als Plain Text"
 
-#: ../dtop/aqt/overview.py:99
+#: ../dtop/aqt/overview.py:105
 msgid ""
 "Cards will be automatically returned to their original decks after you "
 "review them."
@@ -1271,7 +1269,7 @@ msgstr "Lückentext (Strg+Umschalt+C)"
 msgid "Code:"
 msgstr "Code:"
 
-#: ../dtop/anki/collection.py:666
+#: ../dtop/anki/collection.py:657
 msgid "Collection is corrupt. Please see the manual."
 msgstr ""
 "Die Sammlung ist beschädigt. Bitte konsultieren Sie das Benutzerhandbuch."
@@ -1292,7 +1290,7 @@ msgstr "Menüsprache und Optionen anpassen"
 msgid "Confirm password:"
 msgstr "Passwort bestätigen:"
 
-#: ../dtop/anki/sched.py:1151
+#: ../dtop/anki/sched.py:1125
 msgid "Congratulations! You have finished this deck for now."
 msgstr "Herzlichen Glückwunsch! Sie sind für heute mit diesem Stapel fertig."
 
@@ -1477,7 +1475,7 @@ msgstr "Aktueller Stapel"
 msgid "Current note type:"
 msgstr "Aktueller Notiztyp:"
 
-#: ../dtop/aqt/overview.py:186 ../dtop/aqt/forms/customstudy.py:97
+#: ../dtop/aqt/overview.py:192 ../dtop/aqt/forms/customstudy.py:97
 msgid "Custom Study"
 msgstr "Benutzerdefiniertes Lernen"
 
@@ -1501,7 +1499,7 @@ msgstr "Felder anpassen"
 msgid "Cut"
 msgstr "Ausschneiden"
 
-#: ../dtop/anki/collection.py:744
+#: ../dtop/anki/collection.py:735
 msgid "Database rebuilt and optimized."
 msgstr "Datenbank neu generiert und optimiert."
 
@@ -1543,7 +1541,7 @@ msgstr "Stapel"
 msgid "Decreasing intervals"
 msgstr "Intervall (absteigend)"
 
-#: ../dtop/anki/decks.py:48 ../dtop/anki/decks.py:142
+#: ../dtop/anki/decks.py:48 ../dtop/anki/decks.py:144
 #: ../dtop/anki/storage.py:292 ../dtop/aqt/deckchooser.py:49
 #: ../dtop/aqt/deckchooser.py:52 ../dtop/aqt/deckchooser.py:71
 msgid "Default"
@@ -1555,7 +1553,7 @@ msgstr "Zeit, bis Karten erneut angezeigt werden."
 
 #: ../dtop/aqt/browser.py:1642 ../dtop/aqt/deckbrowser.py:269
 #: ../dtop/aqt/deckconf.py:77 ../dtop/aqt/models.py:40
-#: ../dtop/aqt/reviewer.py:730 ../dtop/aqt/forms/fields.py:104
+#: ../dtop/aqt/reviewer.py:734 ../dtop/aqt/forms/fields.py:104
 #: ../dtop/aqt/forms/profiles.py:82
 msgid "Delete"
 msgstr "Löschen"
@@ -1577,7 +1575,7 @@ msgstr "Stapel löschen"
 msgid "Delete Empty"
 msgstr "Leere Karten entfernen"
 
-#: ../dtop/aqt/reviewer.py:680
+#: ../dtop/aqt/reviewer.py:684
 msgid "Delete Note"
 msgstr "Notiz löschen"
 
@@ -1619,35 +1617,35 @@ msgstr "Unbenutzte Medien löschen?"
 msgid "Delete..."
 msgstr "Löschen..."
 
-#: ../dtop/anki/collection.py:718
+#: ../dtop/anki/collection.py:709
 #, python-format
 msgid "Deleted %d card with missing note."
 msgid_plural "Deleted %d cards with missing note."
 msgstr[0] "%d Karte ohne zugehörige Notiz wurde gelöscht."
 msgstr[1] "%d Karten ohne zugehörige Notiz wurden gelöscht."
 
-#: ../dtop/anki/collection.py:687
+#: ../dtop/anki/collection.py:678
 #, python-format
 msgid "Deleted %d card with missing template."
 msgid_plural "Deleted %d cards with missing template."
 msgstr[0] "%d Karte ohne Vorlage wurde gelöscht."
 msgstr[1] "%d Karten ohne Vorlage wurden gelöscht."
 
-#: ../dtop/anki/collection.py:672
+#: ../dtop/anki/collection.py:663
 #, python-format
 msgid "Deleted %d note with missing note type."
 msgid_plural "Deleted %d notes with missing note type."
 msgstr[0] "%d Notiz ohne zugeordneten Notiztyp wurde gelöscht."
 msgstr[1] "%d Notizen ohne zugeordneten Notiztyp wurden gelöscht."
 
-#: ../dtop/anki/collection.py:709
+#: ../dtop/anki/collection.py:700
 #, python-format
 msgid "Deleted %d note with no cards."
 msgid_plural "Deleted %d notes with no cards."
 msgstr[0] "%d Notiz ohne Karten wurde gelöscht."
 msgstr[1] "%d Notizen ohne Karten wurden gelöscht."
 
-#: ../dtop/anki/collection.py:699
+#: ../dtop/anki/collection.py:690
 #, python-format
 msgid "Deleted %d note with wrong field count."
 msgid_plural "Deleted %d notes with wrong field count."
@@ -1662,7 +1660,7 @@ msgstr "Gelöscht."
 msgid "Deleted. Please restart Anki."
 msgstr "Gelöscht. Bitte starten Sie Anki neu."
 
-#: ../dtop/aqt/overview.py:102
+#: ../dtop/aqt/overview.py:108
 msgid ""
 "Deleting this deck from the deck list will return all remaining cards to "
 "their original deck."
@@ -1670,11 +1668,11 @@ msgstr ""
 "Wenn Sie diesen Stapel entfernen, werden alle verbleibenden Karten wieder "
 "ihrem Heimatstapel zugeführt."
 
-#: ../dtop/aqt/forms/dconf.py:402
+#: ../dtop/aqt/forms/dconf.py:371
 msgid "Description"
 msgstr "Beschreibung"
 
-#: ../dtop/aqt/forms/dconf.py:401
+#: ../dtop/aqt/forms/dconf.py:370
 msgid "Description to show on study screen (current deck only):"
 msgstr "Beschreibung auf dem Lernbildschirm (nur für ausgewählten Stapel):"
 
@@ -1726,19 +1724,19 @@ msgstr "Anki &beenden"
 msgid "Ease"
 msgstr "Leichtigkeit"
 
-#: ../dtop/aqt/reviewer.py:630 ../dtop/aqt/reviewer.py:632
+#: ../dtop/aqt/reviewer.py:634 ../dtop/aqt/reviewer.py:636
 msgid "Easy"
 msgstr "Einfach"
 
-#: ../dtop/aqt/forms/dconf.py:372
+#: ../dtop/aqt/forms/dconf.py:345
 msgid "Easy bonus"
 msgstr "Leichtigkeitsbonus"
 
-#: ../dtop/aqt/forms/dconf.py:361
+#: ../dtop/aqt/forms/dconf.py:337
 msgid "Easy interval"
 msgstr "Intervall für einfache Karten"
 
-#: ../dtop/aqt/reviewer.py:576
+#: ../dtop/aqt/reviewer.py:580
 msgid "Edit"
 msgstr "Bearbeiten"
 
@@ -1775,7 +1773,7 @@ msgstr "Schrift bearbeiten"
 msgid "Edits saved. Please restart Anki."
 msgstr "Änderungen gespeichert. Bitte starten Sie Anki neu."
 
-#: ../dtop/aqt/overview.py:184
+#: ../dtop/aqt/overview.py:190
 msgid "Empty"
 msgstr "Leeren"
 
@@ -1783,7 +1781,7 @@ msgstr "Leeren"
 msgid "Empty Cards..."
 msgstr "Leere Karten..."
 
-#: ../dtop/anki/collection.py:432
+#: ../dtop/anki/collection.py:419
 #, python-format
 msgid ""
 "Empty card numbers: %(c)s\n"
@@ -2042,7 +2040,7 @@ msgstr "Vorschau für Vorderseite"
 msgid "Front Template"
 msgstr "Vorlage für Vorderseite"
 
-#: ../dtop/aqt/forms/dconf.py:400
+#: ../dtop/aqt/forms/dconf.py:369
 msgid "General"
 msgstr "Allgemein"
 
@@ -2060,12 +2058,12 @@ msgstr "Erstellt am %s"
 msgid "Get Shared"
 msgstr "Stapel herunterladen"
 
-#: ../dtop/aqt/reviewer.py:628 ../dtop/aqt/reviewer.py:630
-#: ../dtop/aqt/reviewer.py:632
+#: ../dtop/aqt/reviewer.py:632 ../dtop/aqt/reviewer.py:634
+#: ../dtop/aqt/reviewer.py:636
 msgid "Good"
 msgstr "Gut"
 
-#: ../dtop/aqt/forms/dconf.py:362
+#: ../dtop/aqt/forms/dconf.py:338
 msgid "Graduating interval"
 msgstr "Intervall für Aufstieg"
 
@@ -2073,7 +2071,7 @@ msgstr "Intervall für Aufstieg"
 msgid "HTML Editor"
 msgstr "HTML-Editor"
 
-#: ../dtop/aqt/reviewer.py:632
+#: ../dtop/aqt/reviewer.py:636
 msgid "Hard"
 msgstr "Schwer"
 
@@ -2125,7 +2123,7 @@ msgstr ""
 msgid "If you studied every day"
 msgstr "Wenn Sie jeden Tag lernten"
 
-#: ../dtop/aqt/forms/dconf.py:395
+#: ../dtop/aqt/forms/dconf.py:364
 msgid "Ignore answer times longer than"
 msgstr "Ignoriere Antwortzeiten über"
 
@@ -2227,7 +2225,7 @@ msgstr "Sprache der Benutzeroberfläche:"
 msgid "Interval"
 msgstr "Intervall"
 
-#: ../dtop/aqt/forms/dconf.py:379
+#: ../dtop/aqt/forms/dconf.py:348
 msgid "Interval modifier"
 msgstr "Intervallfaktor"
 
@@ -2251,7 +2249,7 @@ msgstr "Passwort ungültig."
 msgid "Invalid regular expression."
 msgstr "Ungültiger regulärer Ausdruck."
 
-#: ../dtop/aqt/reviewer.py:667
+#: ../dtop/aqt/reviewer.py:671
 msgid "It has been suspended."
 msgstr "Sie wurde ausgesetzt."
 
@@ -2285,7 +2283,7 @@ msgid "LaTeX math env."
 msgstr "LaTeX-Mathematikumgebung"
 
 #: ../dtop/anki/stats.py:47 ../dtop/aqt/browser.py:489
-#: ../dtop/aqt/forms/dconf.py:394
+#: ../dtop/aqt/forms/dconf.py:363
 msgid "Lapses"
 msgstr "Fehlschläge"
 
@@ -2318,7 +2316,7 @@ msgstr ""
 "%(d)s"
 
 #: ../dtop/anki/stats.py:512 ../dtop/aqt/browser.py:781
-#: ../dtop/aqt/overview.py:138
+#: ../dtop/aqt/overview.py:144
 msgid "Learning"
 msgstr "Lernen"
 
@@ -2326,11 +2324,11 @@ msgstr "Lernen"
 msgid "Leech"
 msgstr "Lernbremse"
 
-#: ../dtop/aqt/forms/dconf.py:388
+#: ../dtop/aqt/forms/dconf.py:357
 msgid "Leech action"
 msgstr "Aktion für Lernbremsen"
 
-#: ../dtop/aqt/forms/dconf.py:386
+#: ../dtop/aqt/forms/dconf.py:355
 msgid "Leech threshold"
 msgstr "Grenzwert für Lernbremsen"
 
@@ -2383,7 +2381,7 @@ msgstr "Tags zuordnen"
 msgid "Mark"
 msgstr "Markieren"
 
-#: ../dtop/aqt/reviewer.py:676
+#: ../dtop/aqt/reviewer.py:680
 msgid "Mark Note"
 msgstr "Notiz markieren"
 
@@ -2401,11 +2399,11 @@ msgstr "Markiert"
 msgid "Mature"
 msgstr "Alte Karten"
 
-#: ../dtop/aqt/forms/dconf.py:381
+#: ../dtop/aqt/forms/dconf.py:350
 msgid "Maximum interval"
 msgstr "Maximales Intervall"
 
-#: ../dtop/aqt/forms/dconf.py:380
+#: ../dtop/aqt/forms/dconf.py:349
 msgid "Maximum reviews/day"
 msgstr "Max. Wiederholungen/Tag"
 
@@ -2413,13 +2411,9 @@ msgstr "Max. Wiederholungen/Tag"
 msgid "Media"
 msgstr "Medien"
 
-#: ../dtop/aqt/forms/dconf.py:389
+#: ../dtop/aqt/forms/dconf.py:358
 msgid "Minimum interval"
 msgstr "Mindestintervall"
-
-#: ../dtop/aqt/forms/dconf.py:374
-msgid "Minimum sibling range"
-msgstr "Mindestabstand zusammengehöriger Karten"
 
 #: ../dtop/anki/stats.py:300
 msgid "Minutes"
@@ -2433,7 +2427,7 @@ msgstr "Neue Karten und Wiederholungen mischen"
 msgid "Mnemosyne 2.0 Deck (*.db)"
 msgstr "Mnemosyne 2.0-Kartenstapel (*.db)"
 
-#: ../dtop/aqt/clayout.py:168 ../dtop/aqt/reviewer.py:578
+#: ../dtop/aqt/clayout.py:168 ../dtop/aqt/reviewer.py:582
 msgid "More"
 msgstr "Mehr"
 
@@ -2474,11 +2468,11 @@ msgid "Network"
 msgstr "Netzwerk"
 
 #: ../dtop/aqt/browser.py:780 ../dtop/aqt/deckbrowser.py:185
-#: ../dtop/aqt/overview.py:137
+#: ../dtop/aqt/overview.py:143
 msgid "New"
 msgstr "Neu"
 
-#: ../dtop/aqt/forms/dconf.py:371
+#: ../dtop/aqt/forms/dconf.py:344
 msgid "New Cards"
 msgstr "Neue Karten"
 
@@ -2491,7 +2485,7 @@ msgstr "Neue Karten dieses Stapels: %s"
 msgid "New cards only"
 msgstr "Nur neue Karten"
 
-#: ../dtop/aqt/forms/dconf.py:363
+#: ../dtop/aqt/forms/dconf.py:339
 msgid "New cards/day"
 msgstr "Neue Karten/Tag"
 
@@ -2499,7 +2493,7 @@ msgstr "Neue Karten/Tag"
 msgid "New deck name:"
 msgstr "Neuer Stapelname:"
 
-#: ../dtop/aqt/forms/dconf.py:385
+#: ../dtop/aqt/forms/dconf.py:354
 msgid "New interval"
 msgstr "Neues Intervall"
 
@@ -2557,18 +2551,18 @@ msgstr "Notiztyp"
 msgid "Note Types"
 msgstr "Notiztypen:"
 
-#: ../dtop/aqt/reviewer.py:735
+#: ../dtop/aqt/reviewer.py:739
 #, python-format
 msgid "Note and its %d card deleted."
 msgid_plural "Note and its %d cards deleted."
 msgstr[0] "Notiz und %d zugehörige Karte gelöscht."
 msgstr[1] "Notiz und %d zugehörige Karten gelöscht."
 
-#: ../dtop/aqt/reviewer.py:743
+#: ../dtop/aqt/reviewer.py:747
 msgid "Note buried."
 msgstr "Notiz zurückgestellt."
 
-#: ../dtop/aqt/reviewer.py:716
+#: ../dtop/aqt/reviewer.py:720
 msgid "Note suspended."
 msgstr "Notiz ausgesetzt."
 
@@ -2640,8 +2634,8 @@ msgid "Optional limit:"
 msgstr "Grenzwert (optional):"
 
 #: ../dtop/aqt/deckbrowser.py:267 ../dtop/aqt/deckconf.py:22
-#: ../dtop/aqt/dyndeckconf.py:23 ../dtop/aqt/overview.py:180
-#: ../dtop/aqt/reviewer.py:681 ../dtop/aqt/forms/dyndconf.py:91
+#: ../dtop/aqt/dyndeckconf.py:23 ../dtop/aqt/overview.py:186
+#: ../dtop/aqt/reviewer.py:685 ../dtop/aqt/forms/dyndconf.py:91
 #: ../dtop/aqt/forms/fields.py:110
 msgid "Options"
 msgstr "Optionen"
@@ -2652,7 +2646,7 @@ msgstr "Optionen"
 msgid "Options for %s"
 msgstr "Optionen für %s"
 
-#: ../dtop/aqt/forms/dconf.py:360
+#: ../dtop/aqt/forms/dconf.py:333
 msgid "Options group:"
 msgstr "Optionengruppe:"
 
@@ -2660,7 +2654,7 @@ msgstr "Optionengruppe:"
 msgid "Options..."
 msgstr "Einstellungen..."
 
-#: ../dtop/aqt/forms/dconf.py:368
+#: ../dtop/aqt/forms/dconf.py:336
 msgid "Order"
 msgstr "Reihenfolge"
 
@@ -2743,7 +2737,7 @@ msgstr ""
 "Schließen Sie ein Mikrofon an und stellen Sie sicher, dass andere Programme "
 "nicht auf das Audiogerät zugreifen."
 
-#: ../dtop/anki/collection.py:519
+#: ../dtop/anki/collection.py:506
 #, python-format
 msgid "Please edit this note and add some cloze deletions. (%s)"
 msgstr "Bitte bearbeiten Sie diese Notiz und fügen Sie Lückentexte ein. (%s)"
@@ -2875,11 +2869,11 @@ msgstr "Wertung"
 msgid "Ready to Upgrade"
 msgstr "Bereit zum Upgrade"
 
-#: ../dtop/aqt/dyndeckconf.py:20 ../dtop/aqt/overview.py:183
+#: ../dtop/aqt/dyndeckconf.py:20 ../dtop/aqt/overview.py:189
 msgid "Rebuild"
 msgstr "Neu erstellen"
 
-#: ../dtop/aqt/reviewer.py:684
+#: ../dtop/aqt/reviewer.py:688
 msgid "Record Own Voice"
 msgstr "Eigene Stimme aufzeichnen"
 
@@ -2927,11 +2921,11 @@ msgstr "Umbenennen"
 msgid "Rename Deck"
 msgstr "Stapel umbenennen"
 
-#: ../dtop/aqt/reviewer.py:683
+#: ../dtop/aqt/reviewer.py:687
 msgid "Replay Audio"
 msgstr "Erneut abspielen"
 
-#: ../dtop/aqt/reviewer.py:685
+#: ../dtop/aqt/reviewer.py:689
 msgid "Replay Own Voice"
 msgstr "Aufnahme abspielen"
 
@@ -2977,7 +2971,7 @@ msgstr "Textrichtung umkehren"
 msgid "Reverted to state prior to '%s'."
 msgstr "'%s' rückgängig gemacht."
 
-#: ../dtop/anki/collection.py:599 ../dtop/aqt/browser.py:782
+#: ../dtop/anki/collection.py:586 ../dtop/aqt/browser.py:782
 #: ../dtop/aqt/browser.py:873
 msgid "Review"
 msgstr "Wiederholen"
@@ -3011,7 +3005,7 @@ msgid "Review success rate for each hour of the day."
 msgstr "Erfolgsrate für Wiederholungen je nach Uhrzeit"
 
 #: ../dtop/anki/stats.py:46 ../dtop/anki/stats.py:617
-#: ../dtop/aqt/browser.py:488 ../dtop/aqt/forms/dconf.py:383
+#: ../dtop/aqt/browser.py:488 ../dtop/aqt/forms/dconf.py:352
 msgid "Reviews"
 msgstr "Wiederholungen"
 
@@ -3107,8 +3101,8 @@ msgid "Shift position of existing cards"
 msgstr "Position existierender Karten verändern"
 
 #: ../dtop/aqt/deckbrowser.py:339 ../dtop/aqt/main.py:457
-#: ../dtop/aqt/overview.py:191 ../dtop/aqt/reviewer.py:577
-#: ../dtop/aqt/reviewer.py:587 ../dtop/aqt/reviewer.py:645
+#: ../dtop/aqt/overview.py:199 ../dtop/aqt/reviewer.py:581
+#: ../dtop/aqt/reviewer.py:591 ../dtop/aqt/reviewer.py:649
 #: ../dtop/aqt/toolbar.py:45 ../dtop/aqt/toolbar.py:46
 #: ../dtop/aqt/toolbar.py:47
 #, python-format
@@ -3125,7 +3119,7 @@ msgstr "Tastenkürzel: %s"
 msgid "Show %s"
 msgstr "%s zeigen"
 
-#: ../dtop/aqt/reviewer.py:587
+#: ../dtop/aqt/reviewer.py:591
 msgid "Show Answer"
 msgstr "Antwort zeigen"
 
@@ -3133,7 +3127,7 @@ msgstr "Antwort zeigen"
 msgid "Show Duplicates"
 msgstr "Duplikate anzeigen"
 
-#: ../dtop/aqt/forms/dconf.py:397
+#: ../dtop/aqt/forms/dconf.py:366
 msgid "Show answer timer"
 msgstr "Antwortzeit anzeigen"
 
@@ -3170,6 +3164,10 @@ msgstr "Statistik zeigen. Tastenkürzel: %s"
 msgid "Size:"
 msgstr "Größe:"
 
+#: ../dtop/anki/sched.py:1144
+msgid "Some related or buried cards were delayed until tomorrow."
+msgstr ""
+
 #: ../dtop/aqt/forms/preferences.py:225
 msgid "Some settings will take effect after you restart Anki."
 msgstr ""
@@ -3193,19 +3191,15 @@ msgstr ""
 msgid "Sounds & Images"
 msgstr "Tonaufnahmen & Bilder"
 
-#: ../dtop/aqt/importing.py:124 ../dtop/aqt/reviewer.py:587
+#: ../dtop/aqt/importing.py:124 ../dtop/aqt/reviewer.py:591
 msgid "Space"
 msgstr "Leerzeichen"
-
-#: ../dtop/aqt/forms/dconf.py:376
-msgid "Space siblings by up to"
-msgstr "Maximaler Abstand zusammengehöriger Karten"
 
 #: ../dtop/aqt/forms/reposition.py:73
 msgid "Start position:"
 msgstr "Anfangsposition:"
 
-#: ../dtop/aqt/forms/dconf.py:369
+#: ../dtop/aqt/forms/dconf.py:335
 msgid "Starting ease"
 msgstr "anfänglicher Leichtigkeitsbonus"
 
@@ -3217,11 +3211,11 @@ msgstr "Statistik"
 msgid "Step:"
 msgstr "Schrittweite:"
 
-#: ../dtop/aqt/forms/dconf.py:364 ../dtop/aqt/forms/dconf.py:384
+#: ../dtop/aqt/forms/dconf.py:340 ../dtop/aqt/forms/dconf.py:353
 msgid "Steps (in minutes)"
 msgstr "Lernstufen (in Minuten)"
 
-#: ../dtop/aqt/deckconf.py:245 ../dtop/aqt/dyndeckconf.py:108
+#: ../dtop/aqt/deckconf.py:243 ../dtop/aqt/dyndeckconf.py:108
 msgid "Steps must be numbers."
 msgstr "Bitte geben Sie Zahlen ein."
 
@@ -3250,7 +3244,7 @@ msgstr "Stapel lernen"
 msgid "Study Deck..."
 msgstr "Stapel lernen..."
 
-#: ../dtop/aqt/overview.py:140
+#: ../dtop/aqt/overview.py:146
 msgid "Study Now"
 msgstr "Jetzt lernen"
 
@@ -3278,16 +3272,16 @@ msgstr "Supermemo XML-Export (*.xml)"
 msgid "Superscript (Ctrl+Shift+=)"
 msgstr "Hochgestellt (Strg+')"
 
-#: ../dtop/aqt/browser.py:1634 ../dtop/aqt/reviewer.py:713
-#: ../dtop/aqt/reviewer.py:720
+#: ../dtop/aqt/browser.py:1634 ../dtop/aqt/reviewer.py:717
+#: ../dtop/aqt/reviewer.py:724
 msgid "Suspend"
 msgstr "Aussetzen"
 
-#: ../dtop/aqt/reviewer.py:678 ../dtop/aqt/forms/dconf.py:391
+#: ../dtop/aqt/reviewer.py:682 ../dtop/aqt/forms/dconf.py:360
 msgid "Suspend Card"
 msgstr "Karte aussetzen"
 
-#: ../dtop/aqt/reviewer.py:679
+#: ../dtop/aqt/reviewer.py:683
 msgid "Suspend Note"
 msgstr "Notiz aussetzen"
 
@@ -3338,7 +3332,7 @@ msgstr "Synchronisiere..."
 msgid "Tab"
 msgstr "Tabulator"
 
-#: ../dtop/aqt/forms/dconf.py:392
+#: ../dtop/aqt/forms/dconf.py:361
 msgid "Tag Only"
 msgstr "Nur taggen"
 
@@ -3362,7 +3356,7 @@ msgstr "Text"
 msgid "Text separated by tabs or semicolons (*)"
 msgstr "Durch Absatzmarken oder Semikola getrennter Text (*)"
 
-#: ../dtop/anki/decks.py:223
+#: ../dtop/anki/decks.py:225
 msgid "That deck already exists."
 msgstr "Dieser Stapel existiert bereits."
 
@@ -3476,7 +3470,7 @@ msgstr ""
 "<p>\n"
 "%s<br><br>"
 
-#: ../dtop/anki/sched.py:1162
+#: ../dtop/anki/sched.py:1138
 msgid ""
 "There are more new cards available, but the daily limit has been\n"
 "reached. You can increase the limit in the options, but please\n"
@@ -3541,7 +3535,7 @@ msgstr ""
 "\n"
 "%s\n"
 
-#: ../dtop/aqt/overview.py:97
+#: ../dtop/aqt/overview.py:103
 msgid "This is a special deck for studying outside of the normal schedule."
 msgstr ""
 "Dies ist ein besonderer Stapel, dafür angelegt, Karten außerhalb des "
@@ -3576,7 +3570,7 @@ msgstr "Zeit"
 msgid "Timebox time limit"
 msgstr "Zeitbegrenzung für Sitzungen"
 
-#: ../dtop/aqt/overview.py:139
+#: ../dtop/aqt/overview.py:145
 msgid "To Review"
 msgstr "Wiederholen"
 
@@ -3606,7 +3600,7 @@ msgstr ""
 "Sie dieser erst den Notiztyp Lückentext zuweisen. Wählen Sie dazu "
 "Bearbeiten>Notiztyp ändern."
 
-#: ../dtop/anki/sched.py:1168
+#: ../dtop/anki/sched.py:1147
 msgid ""
 "To study outside of the normal schedule, click the Custom Study button below."
 msgstr ""
@@ -3617,7 +3611,7 @@ msgstr ""
 msgid "Today"
 msgstr "Heute"
 
-#: ../dtop/anki/sched.py:1157
+#: ../dtop/anki/sched.py:1133
 msgid ""
 "Today's review limit has been reached, but there are still cards\n"
 "waiting to be reviewed. For optimum memory, consider increasing\n"
@@ -3649,10 +3643,6 @@ msgstr "Notizen insgesamt"
 msgid "Treat input as regular expression"
 msgstr "Eingabe als regulären Ausdruck behandeln"
 
-#: ../dtop/aqt/forms/dconf.py:365
-msgid "Try not to show sibling cards next to each other"
-msgstr "Versuche, zusammengehörige Karten nicht nacheinander zu zeigen"
-
 #: ../dtop/aqt/browser.py:867 ../dtop/aqt/modelchooser.py:26
 #: ../dtop/aqt/forms/importing.py:106
 msgid "Type"
@@ -3666,6 +3656,10 @@ msgstr "Antwort eingeben: Unbekanntes Feld %s"
 #: ../dtop/aqt/importing.py:322
 msgid "Unable to import from a read-only file."
 msgstr "Import nicht möglich: Die Datei ist schreibgeschützt."
+
+#: ../dtop/aqt/overview.py:195
+msgid "Unbury"
+msgstr ""
 
 #: ../dtop/aqt/editor.py:364
 msgid "Underline text (Ctrl+U)"
@@ -3696,6 +3690,11 @@ msgstr "Aktualisiere Notiz mit übereinstimmendem ersten Feld %s"
 #: ../dtop/aqt/forms/importing.py:108
 msgid "Update existing notes when first field matches"
 msgstr "Notizen mit übereinstimmendem erstem Feld aktualisieren"
+
+#: ../dtop/anki/importing/anki2.py:106
+#, python-format
+msgid "Updated %(a)d of %(b)d existing notes."
+msgstr ""
 
 #: ../dtop/aqt/upgrade.py:198
 msgid "Upgrade Complete"
@@ -3759,7 +3758,7 @@ msgstr "Willkommen"
 msgid "When adding, default to current deck"
 msgstr "Beim Hinzufügen aktuellen Stapel als Standard festlegen"
 
-#: ../dtop/aqt/forms/dconf.py:399
+#: ../dtop/aqt/forms/dconf.py:368
 msgid "When answer shown, replay both question and answer audio"
 msgstr "Bei aufgedeckter Antwort Audio beider Seiten abspielen"
 
@@ -3840,7 +3839,7 @@ msgstr ""
 msgid "You have a lot of decks. Please see %(a)s. %(b)s"
 msgstr "Sie haben sehr viele Kartenstapel. Bitte lesen Sie %(a)s. %(b)s"
 
-#: ../dtop/aqt/reviewer.py:751
+#: ../dtop/aqt/reviewer.py:755
 msgid "You haven't recorded your voice yet."
 msgstr "Sie haben Ihre Stimme noch nicht aufgezeichnet"
 
@@ -3937,7 +3936,7 @@ msgstr ""
 "Nachdem die Stapel auf allen Geräten synchron sind, werden zukünftige "
 "Reviews und neu hinzugefügte Karten automatisch zusammengeführt."
 
-#: ../dtop/anki/decks.py:368
+#: ../dtop/anki/decks.py:370
 msgid "[no deck]"
 msgstr "[kein Stapel]"
 
@@ -3966,10 +3965,9 @@ msgid "d"
 msgstr "d"
 
 #: ../dtop/aqt/customstudy.py:68 ../dtop/aqt/customstudy.py:72
-#: ../dtop/aqt/customstudy.py:75 ../dtop/aqt/forms/dconf.py:366
-#: ../dtop/aqt/forms/dconf.py:367 ../dtop/aqt/forms/dconf.py:373
-#: ../dtop/aqt/forms/dconf.py:382 ../dtop/aqt/forms/dconf.py:390
-#: ../dtop/aqt/forms/reschedule.py:80
+#: ../dtop/aqt/customstudy.py:75 ../dtop/aqt/forms/dconf.py:342
+#: ../dtop/aqt/forms/dconf.py:343 ../dtop/aqt/forms/dconf.py:351
+#: ../dtop/aqt/forms/dconf.py:359 ../dtop/aqt/forms/reschedule.py:80
 msgid "days"
 msgstr "Tagen"
 
@@ -3981,7 +3979,7 @@ msgstr "Kartenstapel"
 msgid "deck life"
 msgstr "Lebensdauer des Stapels"
 
-#: ../dtop/anki/collection.py:520
+#: ../dtop/anki/collection.py:507
 msgid "help"
 msgstr "Hilfe"
 
@@ -3997,7 +3995,7 @@ msgstr "Stunden"
 msgid "hours past midnight"
 msgstr "Stunden nach Mitternacht"
 
-#: ../dtop/aqt/forms/dconf.py:387
+#: ../dtop/aqt/forms/dconf.py:356
 msgid "lapses"
 msgstr "Fehler"
 
@@ -4026,7 +4024,7 @@ msgstr "Mo"
 msgid "reviews"
 msgstr "Wiederholungen"
 
-#: ../dtop/aqt/forms/dconf.py:396
+#: ../dtop/aqt/forms/dconf.py:365
 msgid "seconds"
 msgstr "Sekunden"
 
