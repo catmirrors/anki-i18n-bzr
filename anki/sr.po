@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: anki\n"
 "Report-Msgid-Bugs-To: FULL NAME <EMAIL@ADDRESS>\n"
-"POT-Creation-Date: 2013-09-04 04:38+0900\n"
+"POT-Creation-Date: 2013-09-20 20:23+0900\n"
 "PO-Revision-Date: 2013-08-19 15:40+0000\n"
 "Last-Translator: Snezana <pismo4you@gmail.com>\n"
 "Language-Team: Serbian <sr@li.org>\n"
@@ -16,8 +16,8 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
 "n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
-"X-Launchpad-Export-Date: 2013-09-04 04:43+0000\n"
-"X-Generator: Launchpad (build 16753)\n"
+"X-Launchpad-Export-Date: 2013-09-21 05:43+0000\n"
+"X-Generator: Launchpad (build 16765)\n"
 
 #: ../dtop/aqt/sound.py:18
 msgid "  Stop"
@@ -101,7 +101,7 @@ msgstr[0] "%d карта извезена."
 msgstr[1] "%d карте извезене."
 msgstr[2] "%d карата извезено."
 
-#: ../dtop/anki/importing/anki2.py:317
+#: ../dtop/anki/importing/anki2.py:318
 #: ../dtop/anki/importing/supermemo_xml.py:218
 #, python-format
 msgid "%d card imported."
@@ -442,10 +442,6 @@ msgstr "Алатке"
 msgid "&Undo"
 msgstr "&Poništi"
 
-#: ../dtop/aqt/forms/main.py:142
-msgid "&Unused Media..."
-msgstr "&Некоришћене медија датотеке..."
-
 #: ../dtop/anki/importing/csvfile.py:42
 #, python-format
 msgid "'%(row)s' had %(num1)d fields, expected %(num2)d"
@@ -456,7 +452,7 @@ msgstr "'%(row)s' садржи %(num1)d поља, очекујућих %(num2)d"
 msgid "(%s correct)"
 msgstr "(%s тачних)"
 
-#: ../dtop/anki/sched.py:1180
+#: ../dtop/anki/sched.py:1190
 msgid "(end)"
 msgstr "(крај)"
 
@@ -703,7 +699,7 @@ msgstr "О Anki"
 
 #: ../dtop/aqt/addcards.py:22 ../dtop/aqt/addcards.py:55
 #: ../dtop/aqt/browser.py:1632 ../dtop/aqt/deckconf.py:75
-#: ../dtop/aqt/models.py:36 ../dtop/aqt/studydeck.py:28
+#: ../dtop/aqt/models.py:36 ../dtop/aqt/studydeck.py:30
 #: ../dtop/aqt/toolbar.py:46 ../dtop/aqt/forms/addcards.py:65
 #: ../dtop/aqt/forms/fields.py:103 ../dtop/aqt/forms/profiles.py:80
 msgid "Add"
@@ -721,7 +717,7 @@ msgstr "Додај поље"
 msgid "Add Media"
 msgstr "Додај медија датотеку"
 
-#: ../dtop/aqt/studydeck.py:30
+#: ../dtop/aqt/studydeck.py:32
 msgid "Add New Deck (Ctrl+N)"
 msgstr "Додај нови шпил (Ctrl+N)"
 
@@ -807,7 +803,7 @@ msgstr ""
 "Догодила се грешка у додатку.<br>\n"
 "Напишите о томе на форуму додатка:<br>%s<br>"
 
-#: ../dtop/aqt/editor.py:832
+#: ../dtop/aqt/editor.py:835
 #, python-format
 msgid "An error occurred while opening %s"
 msgstr "Грешка при отварању %s"
@@ -1224,6 +1220,10 @@ msgstr "Промени шпил зависно од типа белешке"
 msgid "Changed"
 msgstr "Измењени"
 
+#: ../dtop/aqt/forms/main.py:142
+msgid "Check &Media..."
+msgstr ""
+
 #: ../dtop/aqt/forms/main.py:143
 msgid "Check the files in the media directory"
 msgstr "Провери фасциклу с медија датотекама"
@@ -1295,7 +1295,7 @@ msgstr "Изабери језик сучеља и друге могућност�
 msgid "Confirm password:"
 msgstr "Потврди лозинку:"
 
-#: ../dtop/anki/sched.py:1128
+#: ../dtop/anki/sched.py:1138
 msgid "Congratulations! You have finished this deck for now."
 msgstr "Честитамо! Завршили сте овај шпил за сада."
 
@@ -1307,7 +1307,7 @@ msgstr "Повезивање..."
 msgid "Continue"
 msgstr "Настави"
 
-#: ../dtop/aqt/editor.py:1184 ../dtop/aqt/webview.py:86
+#: ../dtop/aqt/editor.py:1195 ../dtop/aqt/webview.py:86
 msgid "Copy"
 msgstr "Копирај"
 
@@ -1500,7 +1500,7 @@ msgstr "Прилагођавање карата (Ctrl+L)"
 msgid "Customize Fields"
 msgstr "Прилагођавање поља"
 
-#: ../dtop/aqt/editor.py:1182
+#: ../dtop/aqt/editor.py:1193
 msgid "Cut"
 msgstr "Исеци"
 
@@ -1759,7 +1759,7 @@ msgstr "Измени %s"
 msgid "Edit Current"
 msgstr "Уређивање параметара"
 
-#: ../dtop/aqt/editor.py:927
+#: ../dtop/aqt/editor.py:930
 msgid "Edit HTML"
 msgstr "Уређивање HTML"
 
@@ -1987,6 +1987,11 @@ msgstr "Прва карта"
 msgid "First Review"
 msgstr "Виђена први пут"
 
+#: ../dtop/anki/importing/noteimp.py:114
+#, python-format
+msgid "First field matched: %s"
+msgstr ""
+
 #: ../dtop/aqt/clayout.py:164
 msgid "Flip"
 msgstr "Преврни"
@@ -2162,7 +2167,7 @@ msgstr "Увези датотеку"
 msgid "Import even if existing note has same first field"
 msgstr "Увези иако постојећа белешка има исто прво поље"
 
-#: ../dtop/aqt/importing.py:157 ../dtop/aqt/importing.py:326
+#: ../dtop/aqt/importing.py:157 ../dtop/aqt/importing.py:333
 msgid "Import failed.\n"
 msgstr "Неуспешан увоз.\n"
 
@@ -2244,7 +2249,7 @@ msgstr "Интервали"
 msgid "Invalid code."
 msgstr "Недозвољен код."
 
-#: ../dtop/aqt/importing.py:319
+#: ../dtop/aqt/importing.py:326
 msgid "Invalid file. Please restore from backup."
 msgstr "Датотека је оштећена. Обновите је из резервне копије."
 
@@ -2277,15 +2282,15 @@ msgstr "Пређи на ознаке са Ctrl+Shift+T"
 msgid "Keep"
 msgstr "Сачувај до"
 
-#: ../dtop/aqt/editor.py:918 ../dtop/aqt/forms/modelopts.py:65
+#: ../dtop/aqt/editor.py:921 ../dtop/aqt/forms/modelopts.py:65
 msgid "LaTeX"
 msgstr "LaTeX"
 
-#: ../dtop/aqt/editor.py:921
+#: ../dtop/aqt/editor.py:924
 msgid "LaTeX equation"
 msgstr "LaTeX формула"
 
-#: ../dtop/aqt/editor.py:924
+#: ../dtop/aqt/editor.py:927
 msgid "LaTeX math env."
 msgstr "Искључена формула LaTeX"
 
@@ -2495,7 +2500,7 @@ msgstr "Само нове карте"
 msgid "New cards/day"
 msgstr "Нових карата у дану"
 
-#: ../dtop/aqt/deckbrowser.py:277 ../dtop/aqt/studydeck.py:129
+#: ../dtop/aqt/deckbrowser.py:277 ../dtop/aqt/studydeck.py:132
 msgid "New deck name:"
 msgstr "Назив за шпил:"
 
@@ -2685,8 +2690,8 @@ msgid "Override front template:"
 msgstr "Замена шаблона фонта:"
 
 #: ../dtop/anki/importing/__init__.py:16
-msgid "Packaged Anki Deck (*.apkg)"
-msgstr "Упадован шпил Anki (*.apkg)"
+msgid "Packaged Anki Deck (*.apkg *.zip)"
+msgstr ""
 
 #: ../dtop/aqt/sync.py:191 ../dtop/aqt/forms/profiles.py:78
 msgid "Password:"
@@ -2696,7 +2701,7 @@ msgstr "Лозинка:"
 msgid "Passwords didn't match"
 msgstr "Лозинке се не поклапају."
 
-#: ../dtop/aqt/editor.py:1186
+#: ../dtop/aqt/editor.py:1197
 msgid "Paste"
 msgstr "Налепи"
 
@@ -2776,7 +2781,7 @@ msgstr "Изаберите шпил."
 msgid "Please select cards from only one note type."
 msgstr "Одаберите карте из само једне врсте бележака."
 
-#: ../dtop/aqt/studydeck.py:112
+#: ../dtop/aqt/studydeck.py:115
 msgid "Please select something."
 msgstr "Одаберите нешто."
 
@@ -3171,7 +3176,7 @@ msgstr "Покажи статистику. На тастатури: %s"
 msgid "Size:"
 msgstr "Величина:"
 
-#: ../dtop/anki/sched.py:1147
+#: ../dtop/anki/sched.py:1157
 msgid "Some related or buried cards were delayed until tomorrow."
 msgstr "Неке везане или сачуване карте су одложене за сутра."
 
@@ -3179,7 +3184,7 @@ msgstr "Неке везане или сачуване карте су одлож
 msgid "Some settings will take effect after you restart Anki."
 msgstr "Нека подешавања ће почети деловати тек када поново покренете Anki."
 
-#: ../dtop/anki/importing/anki2.py:115
+#: ../dtop/anki/importing/anki2.py:116
 msgid "Some updates were ignored because note type has changed:"
 msgstr ""
 
@@ -3240,7 +3245,7 @@ msgstr "Данас прегледано %(a)s за %(b)s."
 msgid "Studied Today"
 msgstr "Прегледано данас"
 
-#: ../dtop/aqt/studydeck.py:44
+#: ../dtop/aqt/studydeck.py:46
 msgid "Study"
 msgstr "Учи"
 
@@ -3437,6 +3442,10 @@ msgstr "Број понављања планираних у будућности
 msgid "The number of times you have pressed each button."
 msgstr "Колико пута сте притиснули свако дугме."
 
+#: ../dtop/aqt/importing.py:309
+msgid "The provided file is not a valid .apkg file."
+msgstr ""
+
 #: ../dtop/aqt/dyndeckconf.py:81
 msgid ""
 "The provided search did not match any cards. Would you like to revise it?"
@@ -3472,7 +3481,7 @@ msgstr ""
 "<p>\n"
 "%s<br><br>"
 
-#: ../dtop/anki/sched.py:1141
+#: ../dtop/anki/sched.py:1151
 msgid ""
 "There are more new cards available, but the daily limit has been\n"
 "reached. You can increase the limit in the options, but please\n"
@@ -3503,7 +3512,7 @@ msgstr ""
 "Ова колона не може бити сортирана, али можете тражити специфичан шпил, "
 "кликнувши на један са леве стране."
 
-#: ../dtop/aqt/importing.py:311
+#: ../dtop/aqt/importing.py:318
 msgid ""
 "This file does not appear to be a valid .apkg file. If you're getting this "
 "error from a file downloaded from AnkiWeb, chances are that your download "
@@ -3543,7 +3552,7 @@ msgstr "Ово је специјални шпил за учење ван оби�
 msgid "This is a {{c1::sample}} cloze deletion."
 msgstr "Ево га {{c1::пример}} попуњавања пропуштеног."
 
-#: ../dtop/aqt/importing.py:346
+#: ../dtop/aqt/importing.py:353
 msgid ""
 "This will delete your existing collection and replace it with the data in "
 "the file you're importing. Are you sure?"
@@ -3593,7 +3602,7 @@ msgstr ""
 "Да бисте додали попуњавање пропуста у постојећој белешци, потребно је да јој "
 "прво измените тип у \"пропуст\" (cloze), преко Уреди>Измени тип белешке"
 
-#: ../dtop/anki/sched.py:1150
+#: ../dtop/anki/sched.py:1160
 msgid ""
 "To study outside of the normal schedule, click the Custom Study button below."
 msgstr ""
@@ -3603,7 +3612,7 @@ msgstr ""
 msgid "Today"
 msgstr "Данас"
 
-#: ../dtop/anki/sched.py:1136
+#: ../dtop/anki/sched.py:1146
 msgid ""
 "Today's review limit has been reached, but there are still cards\n"
 "waiting to be reviewed. For optimum memory, consider increasing\n"
@@ -3643,7 +3652,7 @@ msgstr "Тип"
 msgid "Type answer: unknown field %s"
 msgstr "Напишите одговор: непознато поље %s"
 
-#: ../dtop/aqt/importing.py:323
+#: ../dtop/aqt/importing.py:330
 msgid "Unable to import from a read-only file."
 msgstr "Није успео увоз из датотеке која је доступна само за читање."
 
@@ -3672,16 +3681,11 @@ msgstr "Непознат формат датотеке."
 msgid "Unseen"
 msgstr "Невиђено"
 
-#: ../dtop/anki/importing/noteimp.py:114
-#, python-format
-msgid "Update as first field matched: %s"
-msgstr "Ажурирај када се прво поље подудара: %s"
-
 #: ../dtop/aqt/forms/importing.py:108
 msgid "Update existing notes when first field matches"
 msgstr "Ажурирај постојеће белешке када се прво поље подудара"
 
-#: ../dtop/anki/importing/anki2.py:112
+#: ../dtop/anki/importing/anki2.py:113
 #, python-format
 msgid "Updated %(a)d of %(b)d existing notes."
 msgstr "Ажурирано %(a)d од %(b)d постојећих бележака."

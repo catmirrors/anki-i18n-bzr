@@ -7,16 +7,16 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Anki 0.9.7.7\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2013-09-04 04:38+0900\n"
-"PO-Revision-Date: 2013-08-17 10:20+0000\n"
-"Last-Translator: Miguel Anxo Bouzada <mbouzada@gmail.com>\n"
+"POT-Creation-Date: 2013-09-20 20:23+0900\n"
+"PO-Revision-Date: 2013-09-21 09:00+0000\n"
+"Last-Translator: Tonil Megaton <Walti.co@hotmail.com>\n"
 "Language-Team: Spanish <pcsl88@gmail.com>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Launchpad-Export-Date: 2013-09-04 04:43+0000\n"
-"X-Generator: Launchpad (build 16753)\n"
+"X-Launchpad-Export-Date: 2013-09-22 05:18+0000\n"
+"X-Generator: Launchpad (build 16765)\n"
 "X-Poedit-Country: SPAIN\n"
 "Language: es\n"
 "X-Poedit-Language: Spanish\n"
@@ -98,7 +98,7 @@ msgid_plural "%d cards exported."
 msgstr[0] "%d tarjeta exportada."
 msgstr[1] "%d tarjetas exportadas."
 
-#: ../dtop/anki/importing/anki2.py:317
+#: ../dtop/anki/importing/anki2.py:318
 #: ../dtop/anki/importing/supermemo_xml.py:218
 #, python-format
 msgid "%d card imported."
@@ -415,10 +415,6 @@ msgstr "&Herramientas"
 msgid "&Undo"
 msgstr "&Deshacer"
 
-#: ../dtop/aqt/forms/main.py:142
-msgid "&Unused Media..."
-msgstr "&Archivos media sin utilizar..."
-
 #: ../dtop/anki/importing/csvfile.py:42
 #, python-format
 msgid "'%(row)s' had %(num1)d fields, expected %(num2)d"
@@ -429,7 +425,7 @@ msgstr "'%(row)s' tenía %(num1)d campos, se esperaban %(num2)d"
 msgid "(%s correct)"
 msgstr "(%s correctas)"
 
-#: ../dtop/anki/sched.py:1180
+#: ../dtop/anki/sched.py:1190
 msgid "(end)"
 msgstr "(fin)"
 
@@ -676,7 +672,7 @@ msgstr "Acerca de Anki"
 
 #: ../dtop/aqt/addcards.py:22 ../dtop/aqt/addcards.py:55
 #: ../dtop/aqt/browser.py:1632 ../dtop/aqt/deckconf.py:75
-#: ../dtop/aqt/models.py:36 ../dtop/aqt/studydeck.py:28
+#: ../dtop/aqt/models.py:36 ../dtop/aqt/studydeck.py:30
 #: ../dtop/aqt/toolbar.py:46 ../dtop/aqt/forms/addcards.py:65
 #: ../dtop/aqt/forms/fields.py:103 ../dtop/aqt/forms/profiles.py:80
 msgid "Add"
@@ -694,7 +690,7 @@ msgstr "Añadir campo"
 msgid "Add Media"
 msgstr "Añadir archivos de medios"
 
-#: ../dtop/aqt/studydeck.py:30
+#: ../dtop/aqt/studydeck.py:32
 msgid "Add New Deck (Ctrl+N)"
 msgstr "Añadir Nuevo Mazo (Ctrl+N)"
 
@@ -781,7 +777,7 @@ msgstr ""
 "Ocurrió un error en un complemento<br>\n"
 "Repórtalo en el foro de complementos:<br>%s<br>"
 
-#: ../dtop/aqt/editor.py:832
+#: ../dtop/aqt/editor.py:835
 #, python-format
 msgid "An error occurred while opening %s"
 msgstr "Ocurrió un error al abrir %s"
@@ -1208,6 +1204,10 @@ msgstr "Cambiar mazo en función del tipo de nota"
 msgid "Changed"
 msgstr "Modificada"
 
+#: ../dtop/aqt/forms/main.py:142
+msgid "Check &Media..."
+msgstr "Comprobar &Multimedia"
+
 #: ../dtop/aqt/forms/main.py:143
 msgid "Check the files in the media directory"
 msgstr "Comprobar archivos en el directorio multimedia"
@@ -1279,7 +1279,7 @@ msgstr "Configurar idioma de la interfaz y las opciones"
 msgid "Confirm password:"
 msgstr "Confirme contraseña:"
 
-#: ../dtop/anki/sched.py:1128
+#: ../dtop/anki/sched.py:1138
 msgid "Congratulations! You have finished this deck for now."
 msgstr "¡Enhorabuena! Has finalizado este mazo por hoy."
 
@@ -1291,7 +1291,7 @@ msgstr "Conectando..."
 msgid "Continue"
 msgstr "Continuar"
 
-#: ../dtop/aqt/editor.py:1184 ../dtop/aqt/webview.py:86
+#: ../dtop/aqt/editor.py:1195 ../dtop/aqt/webview.py:86
 msgid "Copy"
 msgstr "Copiar"
 
@@ -1484,7 +1484,7 @@ msgstr "Personalizar Tarjetas (Ctrl+L)"
 msgid "Customize Fields"
 msgstr "Personalizar Campos"
 
-#: ../dtop/aqt/editor.py:1182
+#: ../dtop/aqt/editor.py:1193
 msgid "Cut"
 msgstr "Cortar"
 
@@ -1739,7 +1739,7 @@ msgstr "Editar %s"
 msgid "Edit Current"
 msgstr "Editar Actual"
 
-#: ../dtop/aqt/editor.py:927
+#: ../dtop/aqt/editor.py:930
 msgid "Edit HTML"
 msgstr "Editar HTML"
 
@@ -1971,6 +1971,11 @@ msgstr "Primera Tarjeta"
 msgid "First Review"
 msgstr "Primer repaso"
 
+#: ../dtop/anki/importing/noteimp.py:114
+#, python-format
+msgid "First field matched: %s"
+msgstr "Primer campo coincidente: %s"
+
 #: ../dtop/aqt/clayout.py:164
 msgid "Flip"
 msgstr "Invertir"
@@ -2144,7 +2149,7 @@ msgstr "Importar archivo"
 msgid "Import even if existing note has same first field"
 msgstr "Importar aún cuando exista alguna nota con el mismo primer campo"
 
-#: ../dtop/aqt/importing.py:157 ../dtop/aqt/importing.py:326
+#: ../dtop/aqt/importing.py:157 ../dtop/aqt/importing.py:333
 msgid "Import failed.\n"
 msgstr "Importación errónea.\n"
 
@@ -2225,7 +2230,7 @@ msgstr "Intervalos"
 msgid "Invalid code."
 msgstr "Código no válido."
 
-#: ../dtop/aqt/importing.py:319
+#: ../dtop/aqt/importing.py:326
 msgid "Invalid file. Please restore from backup."
 msgstr ""
 "Archivo no válido. Por favor, restáuralo desde una copia de seguridad."
@@ -2259,15 +2264,15 @@ msgstr "Saltar a etiquetas con Ctrl+Mayus+T"
 msgid "Keep"
 msgstr "Conservar"
 
-#: ../dtop/aqt/editor.py:918 ../dtop/aqt/forms/modelopts.py:65
+#: ../dtop/aqt/editor.py:921 ../dtop/aqt/forms/modelopts.py:65
 msgid "LaTeX"
 msgstr "LaTeX"
 
-#: ../dtop/aqt/editor.py:921
+#: ../dtop/aqt/editor.py:924
 msgid "LaTeX equation"
 msgstr "Ecuación LaTeX"
 
-#: ../dtop/aqt/editor.py:924
+#: ../dtop/aqt/editor.py:927
 msgid "LaTeX math env."
 msgstr "Entorno matemático LaTeX"
 
@@ -2476,7 +2481,7 @@ msgstr "Sólo tarjetas nuevas"
 msgid "New cards/day"
 msgstr "Tarjetas nuevas/día"
 
-#: ../dtop/aqt/deckbrowser.py:277 ../dtop/aqt/studydeck.py:129
+#: ../dtop/aqt/deckbrowser.py:277 ../dtop/aqt/studydeck.py:132
 msgid "New deck name:"
 msgstr "Nombre del nuevo mazo:"
 
@@ -2665,8 +2670,8 @@ msgid "Override front template:"
 msgstr "Reemplazar plantilla del anverso:"
 
 #: ../dtop/anki/importing/__init__.py:16
-msgid "Packaged Anki Deck (*.apkg)"
-msgstr "Packaged Anki Deck (*.apkg)"
+msgid "Packaged Anki Deck (*.apkg *.zip)"
+msgstr "Mazo de Anki Comprimido (*.apkg *.zip)"
 
 #: ../dtop/aqt/sync.py:191 ../dtop/aqt/forms/profiles.py:78
 msgid "Password:"
@@ -2676,7 +2681,7 @@ msgstr "Contraseña:"
 msgid "Passwords didn't match"
 msgstr "Las contraseñas no coinciden"
 
-#: ../dtop/aqt/editor.py:1186
+#: ../dtop/aqt/editor.py:1197
 msgid "Paste"
 msgstr "Pegar"
 
@@ -2757,7 +2762,7 @@ msgstr "Selecciona un mazo"
 msgid "Please select cards from only one note type."
 msgstr "Por favor, selecciona tarjetas de un solo tipo de nota."
 
-#: ../dtop/aqt/studydeck.py:112
+#: ../dtop/aqt/studydeck.py:115
 msgid "Please select something."
 msgstr "Por favor, selecciona algo."
 
@@ -2871,7 +2876,7 @@ msgstr "Grabando...<br>Tiempo: %0.1f"
 
 #: ../dtop/anki/consts.py:87
 msgid "Relative overdueness"
-msgstr ""
+msgstr "Atraso relativo"
 
 #: ../dtop/anki/stats.py:282 ../dtop/anki/stats.py:296
 #: ../dtop/aqt/browser.py:876
@@ -3152,7 +3157,7 @@ msgstr "Mostrar estadísticas. Tecla de atajo: %s"
 msgid "Size:"
 msgstr "Tamaño:"
 
-#: ../dtop/anki/sched.py:1147
+#: ../dtop/anki/sched.py:1157
 msgid "Some related or buried cards were delayed until tomorrow."
 msgstr "Algunas cartas relacionadas u ocultas se han retrasado hasta mañana"
 
@@ -3160,9 +3165,10 @@ msgstr "Algunas cartas relacionadas u ocultas se han retrasado hasta mañana"
 msgid "Some settings will take effect after you restart Anki."
 msgstr "Algunos ajustes tendrán efecto después de reiniciar Anki."
 
-#: ../dtop/anki/importing/anki2.py:115
+#: ../dtop/anki/importing/anki2.py:116
 msgid "Some updates were ignored because note type has changed:"
 msgstr ""
+"Algunas actualizaciones fueron ignoradas porque el tipo de nota ha cambiado:"
 
 #: ../dtop/aqt/browser.py:483
 msgid "Sort Field"
@@ -3222,7 +3228,7 @@ msgstr "Hoy has estudiado %(a)s en %(b)s."
 msgid "Studied Today"
 msgstr "Estudiadas Hoy"
 
-#: ../dtop/aqt/studydeck.py:44
+#: ../dtop/aqt/studydeck.py:46
 msgid "Study"
 msgstr "Estudiar"
 
@@ -3424,6 +3430,10 @@ msgstr "El número de repasos programados en el futuro"
 msgid "The number of times you have pressed each button."
 msgstr "El número de veces que has presionado cada botón."
 
+#: ../dtop/aqt/importing.py:309
+msgid "The provided file is not a valid .apkg file."
+msgstr "El archivo proporcionado no es un archivo .apkg valido."
+
 #: ../dtop/aqt/dyndeckconf.py:81
 msgid ""
 "The provided search did not match any cards. Would you like to revise it?"
@@ -3461,7 +3471,7 @@ msgstr ""
 "<p>\n"
 "%s<br><br>"
 
-#: ../dtop/anki/sched.py:1141
+#: ../dtop/anki/sched.py:1151
 msgid ""
 "There are more new cards available, but the daily limit has been\n"
 "reached. You can increase the limit in the options, but please\n"
@@ -3493,7 +3503,7 @@ msgstr ""
 "Esta columna no puede ser ordenada, pero puedes buscar mazos específicos "
 "haciendo clic en uno en la izquierda."
 
-#: ../dtop/aqt/importing.py:311
+#: ../dtop/aqt/importing.py:318
 msgid ""
 "This file does not appear to be a valid .apkg file. If you're getting this "
 "error from a file downloaded from AnkiWeb, chances are that your download "
@@ -3532,7 +3542,7 @@ msgstr "Este es un mazo especial para estudiar fuera del horario normal."
 msgid "This is a {{c1::sample}} cloze deletion."
 msgstr "Este es un {{c1::ejemplo}} de hueco."
 
-#: ../dtop/aqt/importing.py:346
+#: ../dtop/aqt/importing.py:353
 msgid ""
 "This will delete your existing collection and replace it with the data in "
 "the file you're importing. Are you sure?"
@@ -3587,7 +3597,7 @@ msgstr ""
 "Para crear huecos en una nota existente, primero debes cambiarla a un tipo "
 "de nota de huecos, mediante Editar>Cambiar Tipo de Nota."
 
-#: ../dtop/anki/sched.py:1150
+#: ../dtop/anki/sched.py:1160
 msgid ""
 "To study outside of the normal schedule, click the Custom Study button below."
 msgstr ""
@@ -3598,7 +3608,7 @@ msgstr ""
 msgid "Today"
 msgstr "Hoy"
 
-#: ../dtop/anki/sched.py:1136
+#: ../dtop/anki/sched.py:1146
 msgid ""
 "Today's review limit has been reached, but there are still cards\n"
 "waiting to be reviewed. For optimum memory, consider increasing\n"
@@ -3638,7 +3648,7 @@ msgstr "Tipo"
 msgid "Type answer: unknown field %s"
 msgstr "Tipo de respuesta: campo desconocido %s"
 
-#: ../dtop/aqt/importing.py:323
+#: ../dtop/aqt/importing.py:330
 msgid "Unable to import from a read-only file."
 msgstr "No es posible importar desde un archivo de sólo lectura."
 
@@ -3667,16 +3677,11 @@ msgstr "Formato de archivo desconocido."
 msgid "Unseen"
 msgstr "No vistas"
 
-#: ../dtop/anki/importing/noteimp.py:114
-#, python-format
-msgid "Update as first field matched: %s"
-msgstr "Actualizada al coincidir el primer campo: %s"
-
 #: ../dtop/aqt/forms/importing.py:108
 msgid "Update existing notes when first field matches"
 msgstr "Actualizar las tarjetas existentes cuando el primer campo coincida"
 
-#: ../dtop/anki/importing/anki2.py:112
+#: ../dtop/anki/importing/anki2.py:113
 #, python-format
 msgid "Updated %(a)d of %(b)d existing notes."
 msgstr "Actualizadas %(a)d de %(b)d notas existentes."

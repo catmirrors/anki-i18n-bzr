@@ -14,7 +14,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION1\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2013-09-04 04:38+0900\n"
+"POT-Creation-Date: 2013-09-20 20:23+0900\n"
 "PO-Revision-Date: 2013-09-12 08:52+0000\n"
 "Last-Translator: wlhunag <wlhunag@gmail.com>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -22,8 +22,8 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Launchpad-Export-Date: 2013-09-13 05:42+0000\n"
-"X-Generator: Launchpad (build 16761)\n"
+"X-Launchpad-Export-Date: 2013-09-21 05:44+0000\n"
+"X-Generator: Launchpad (build 16765)\n"
 
 #: ../dtop/aqt/sound.py:18
 msgid "  Stop"
@@ -97,7 +97,7 @@ msgid "%d card exported."
 msgid_plural "%d cards exported."
 msgstr[0] "匯出%d 張卡片"
 
-#: ../dtop/anki/importing/anki2.py:317
+#: ../dtop/anki/importing/anki2.py:318
 #: ../dtop/anki/importing/supermemo_xml.py:218
 #, python-format
 msgid "%d card imported."
@@ -390,10 +390,6 @@ msgstr "工具(&T)"
 msgid "&Undo"
 msgstr "復原(&U)"
 
-#: ../dtop/aqt/forms/main.py:142
-msgid "&Unused Media..."
-msgstr "未使用的媒體檔(&U)"
-
 #: ../dtop/anki/importing/csvfile.py:42
 #, python-format
 msgid "'%(row)s' had %(num1)d fields, expected %(num2)d"
@@ -404,7 +400,7 @@ msgstr "'%(row)s' 行有 %(num1)d 個欄位, 預期 %(num2)d"
 msgid "(%s correct)"
 msgstr "(%s 正確)"
 
-#: ../dtop/anki/sched.py:1180
+#: ../dtop/anki/sched.py:1190
 msgid "(end)"
 msgstr "(結束)"
 
@@ -632,7 +628,7 @@ msgstr "關於Anki"
 
 #: ../dtop/aqt/addcards.py:22 ../dtop/aqt/addcards.py:55
 #: ../dtop/aqt/browser.py:1632 ../dtop/aqt/deckconf.py:75
-#: ../dtop/aqt/models.py:36 ../dtop/aqt/studydeck.py:28
+#: ../dtop/aqt/models.py:36 ../dtop/aqt/studydeck.py:30
 #: ../dtop/aqt/toolbar.py:46 ../dtop/aqt/forms/addcards.py:65
 #: ../dtop/aqt/forms/fields.py:103 ../dtop/aqt/forms/profiles.py:80
 msgid "Add"
@@ -650,7 +646,7 @@ msgstr "新增欄位"
 msgid "Add Media"
 msgstr "新增媒體"
 
-#: ../dtop/aqt/studydeck.py:30
+#: ../dtop/aqt/studydeck.py:32
 msgid "Add New Deck (Ctrl+N)"
 msgstr "新增牌組 (Ctrl+N)"
 
@@ -735,7 +731,7 @@ msgstr ""
 "附加元件出現錯誤<br>\n"
 "請到附加元件的論壇上回報此問題：<br>%s<br>"
 
-#: ../dtop/aqt/editor.py:832
+#: ../dtop/aqt/editor.py:835
 #, python-format
 msgid "An error occurred while opening %s"
 msgstr "打開 %s 時發生錯誤"
@@ -1133,6 +1129,10 @@ msgstr "依照筆記類型來更改牌組"
 msgid "Changed"
 msgstr "已改變"
 
+#: ../dtop/aqt/forms/main.py:142
+msgid "Check &Media..."
+msgstr ""
+
 #: ../dtop/aqt/forms/main.py:143
 msgid "Check the files in the media directory"
 msgstr "檢查多媒體資料夾的檔案"
@@ -1204,7 +1204,7 @@ msgstr "設定介面語言與選項"
 msgid "Confirm password:"
 msgstr "確認密碼："
 
-#: ../dtop/anki/sched.py:1128
+#: ../dtop/anki/sched.py:1138
 msgid "Congratulations! You have finished this deck for now."
 msgstr "恭喜！您完成本牌組了。"
 
@@ -1216,7 +1216,7 @@ msgstr "連線中..."
 msgid "Continue"
 msgstr "下一步"
 
-#: ../dtop/aqt/editor.py:1184 ../dtop/aqt/webview.py:86
+#: ../dtop/aqt/editor.py:1195 ../dtop/aqt/webview.py:86
 msgid "Copy"
 msgstr "複製"
 
@@ -1407,7 +1407,7 @@ msgstr "自訂卡片 (Ctrl+L)"
 msgid "Customize Fields"
 msgstr "自訂欄位"
 
-#: ../dtop/aqt/editor.py:1182
+#: ../dtop/aqt/editor.py:1193
 msgid "Cut"
 msgstr "剪下"
 
@@ -1654,7 +1654,7 @@ msgstr "編輯 %s"
 msgid "Edit Current"
 msgstr "編輯目前的卡片"
 
-#: ../dtop/aqt/editor.py:927
+#: ../dtop/aqt/editor.py:930
 msgid "Edit HTML"
 msgstr "編輯HTML"
 
@@ -1881,6 +1881,11 @@ msgstr "第一張卡片"
 msgid "First Review"
 msgstr "首次復習日期"
 
+#: ../dtop/anki/importing/noteimp.py:114
+#, python-format
+msgid "First field matched: %s"
+msgstr ""
+
 #: ../dtop/aqt/clayout.py:164
 msgid "Flip"
 msgstr "反轉"
@@ -2050,7 +2055,7 @@ msgstr "匯入檔案"
 msgid "Import even if existing note has same first field"
 msgstr "即使第一個欄位與現有筆記相同，也要匯入"
 
-#: ../dtop/aqt/importing.py:157 ../dtop/aqt/importing.py:326
+#: ../dtop/aqt/importing.py:157 ../dtop/aqt/importing.py:333
 msgid "Import failed.\n"
 msgstr "匯入失敗.\n"
 
@@ -2131,7 +2136,7 @@ msgstr "間隔"
 msgid "Invalid code."
 msgstr "無效的代碼"
 
-#: ../dtop/aqt/importing.py:319
+#: ../dtop/aqt/importing.py:326
 msgid "Invalid file. Please restore from backup."
 msgstr "檔案錯誤，請使用備份回復。"
 
@@ -2164,15 +2169,15 @@ msgstr "跳至標籤(Ctrl+Shift+T)"
 msgid "Keep"
 msgstr "保留"
 
-#: ../dtop/aqt/editor.py:918 ../dtop/aqt/forms/modelopts.py:65
+#: ../dtop/aqt/editor.py:921 ../dtop/aqt/forms/modelopts.py:65
 msgid "LaTeX"
 msgstr "LaTeX"
 
-#: ../dtop/aqt/editor.py:921
+#: ../dtop/aqt/editor.py:924
 msgid "LaTeX equation"
 msgstr "LaTeX 公式"
 
-#: ../dtop/aqt/editor.py:924
+#: ../dtop/aqt/editor.py:927
 msgid "LaTeX math env."
 msgstr "LaTeX 數學環境"
 
@@ -2381,7 +2386,7 @@ msgstr "僅新卡片"
 msgid "New cards/day"
 msgstr "每天的新卡片數量"
 
-#: ../dtop/aqt/deckbrowser.py:277 ../dtop/aqt/studydeck.py:129
+#: ../dtop/aqt/deckbrowser.py:277 ../dtop/aqt/studydeck.py:132
 msgid "New deck name:"
 msgstr "輸入新的牌組名稱："
 
@@ -2562,8 +2567,8 @@ msgid "Override front template:"
 msgstr "覆寫正面樣板："
 
 #: ../dtop/anki/importing/__init__.py:16
-msgid "Packaged Anki Deck (*.apkg)"
-msgstr "Anki 牌組包 (*.apkg)"
+msgid "Packaged Anki Deck (*.apkg *.zip)"
+msgstr ""
 
 #: ../dtop/aqt/sync.py:191 ../dtop/aqt/forms/profiles.py:78
 msgid "Password:"
@@ -2573,7 +2578,7 @@ msgstr "密碼:"
 msgid "Passwords didn't match"
 msgstr "密碼錯誤"
 
-#: ../dtop/aqt/editor.py:1186
+#: ../dtop/aqt/editor.py:1197
 msgid "Paste"
 msgstr "貼上"
 
@@ -2649,7 +2654,7 @@ msgstr "請選擇一個牌組"
 msgid "Please select cards from only one note type."
 msgstr "請僅從一種筆記類型選出卡片"
 
-#: ../dtop/aqt/studydeck.py:112
+#: ../dtop/aqt/studydeck.py:115
 msgid "Please select something."
 msgstr "請選擇一個牌組"
 
@@ -3035,7 +3040,7 @@ msgstr "顯示統計。快速鍵：%s"
 msgid "Size:"
 msgstr "大小："
 
-#: ../dtop/anki/sched.py:1147
+#: ../dtop/anki/sched.py:1157
 msgid "Some related or buried cards were delayed until tomorrow."
 msgstr "有些相關或暫時隱藏的卡片延遲至明天"
 
@@ -3043,7 +3048,7 @@ msgstr "有些相關或暫時隱藏的卡片延遲至明天"
 msgid "Some settings will take effect after you restart Anki."
 msgstr "部分設定在重新啟動 Anki 後才會生效."
 
-#: ../dtop/anki/importing/anki2.py:115
+#: ../dtop/anki/importing/anki2.py:116
 msgid "Some updates were ignored because note type has changed:"
 msgstr "忽略了某些更新，因為筆記類型已經改變："
 
@@ -3104,7 +3109,7 @@ msgstr "今天花了 %(b)s 學習 %(a)s"
 msgid "Studied Today"
 msgstr "今日已學習"
 
-#: ../dtop/aqt/studydeck.py:44
+#: ../dtop/aqt/studydeck.py:46
 msgid "Study"
 msgstr "學習"
 
@@ -3295,6 +3300,10 @@ msgstr "將來會到期的複習卡數量"
 msgid "The number of times you have pressed each button."
 msgstr "各按鈕已按鍵次數"
 
+#: ../dtop/aqt/importing.py:309
+msgid "The provided file is not a valid .apkg file."
+msgstr ""
+
 #: ../dtop/aqt/dyndeckconf.py:81
 msgid ""
 "The provided search did not match any cards. Would you like to revise it?"
@@ -3328,7 +3337,7 @@ msgstr ""
 "<p>\n"
 "%s<br><br>"
 
-#: ../dtop/anki/sched.py:1141
+#: ../dtop/anki/sched.py:1151
 msgid ""
 "There are more new cards available, but the daily limit has been\n"
 "reached. You can increase the limit in the options, but please\n"
@@ -3355,7 +3364,7 @@ msgid ""
 "clicking on one on the left."
 msgstr "此欄位無法進行排序，不過您可以點一下左側的牌組，以搜尋特定牌組。"
 
-#: ../dtop/aqt/importing.py:311
+#: ../dtop/aqt/importing.py:318
 msgid ""
 "This file does not appear to be a valid .apkg file. If you're getting this "
 "error from a file downloaded from AnkiWeb, chances are that your download "
@@ -3393,7 +3402,7 @@ msgstr "這是專門用來進行額外學習進度的牌組。"
 msgid "This is a {{c1::sample}} cloze deletion."
 msgstr "這是克漏字的{{c1::範}}例。"
 
-#: ../dtop/aqt/importing.py:346
+#: ../dtop/aqt/importing.py:353
 msgid ""
 "This will delete your existing collection and replace it with the data in "
 "the file you're importing. Are you sure?"
@@ -3437,7 +3446,7 @@ msgid ""
 "cloze type first, via Edit>Change Note Type."
 msgstr "若要在現有的筆記上做出克漏字，您必須先將其改變成克漏字類型。按一下「編輯」>「改變筆記類型」。"
 
-#: ../dtop/anki/sched.py:1150
+#: ../dtop/anki/sched.py:1160
 msgid ""
 "To study outside of the normal schedule, click the Custom Study button below."
 msgstr "如果要有額外的學習進度，請按下方的「自訂學習」按鈕。"
@@ -3446,7 +3455,7 @@ msgstr "如果要有額外的學習進度，請按下方的「自訂學習」按
 msgid "Today"
 msgstr "今天"
 
-#: ../dtop/anki/sched.py:1136
+#: ../dtop/anki/sched.py:1146
 msgid ""
 "Today's review limit has been reached, but there are still cards\n"
 "waiting to be reviewed. For optimum memory, consider increasing\n"
@@ -3485,7 +3494,7 @@ msgstr "類型"
 msgid "Type answer: unknown field %s"
 msgstr "輸入答案：未知的欄位 %s"
 
-#: ../dtop/aqt/importing.py:323
+#: ../dtop/aqt/importing.py:330
 msgid "Unable to import from a read-only file."
 msgstr "無法匯入唯讀檔案。"
 
@@ -3514,16 +3523,11 @@ msgstr "未知的檔案格式"
 msgid "Unseen"
 msgstr "尚未看過"
 
-#: ../dtop/anki/importing/noteimp.py:114
-#, python-format
-msgid "Update as first field matched: %s"
-msgstr "依照符合的第一個欄位來更新：%s"
-
 #: ../dtop/aqt/forms/importing.py:108
 msgid "Update existing notes when first field matches"
 msgstr "第一個欄位相符時，更新現有筆記"
 
-#: ../dtop/anki/importing/anki2.py:112
+#: ../dtop/anki/importing/anki2.py:113
 #, python-format
 msgid "Updated %(a)d of %(b)d existing notes."
 msgstr "更新 %(a)d 張現有的卡片，共 %(b)d 張"

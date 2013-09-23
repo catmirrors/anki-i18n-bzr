@@ -16,7 +16,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ankiqt_fi_FI\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2013-09-04 04:38+0900\n"
+"POT-Creation-Date: 2013-09-20 20:23+0900\n"
 "PO-Revision-Date: 2013-08-15 16:24+0000\n"
 "Last-Translator: Silja Ijas <silja.ijas@gmail.com>\n"
 "Language-Team: Finnish <>\n"
@@ -24,8 +24,8 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Launchpad-Export-Date: 2013-09-04 04:42+0000\n"
-"X-Generator: Launchpad (build 16753)\n"
+"X-Launchpad-Export-Date: 2013-09-21 05:42+0000\n"
+"X-Generator: Launchpad (build 16765)\n"
 "Language: fi\n"
 
 #: ../dtop/aqt/sound.py:18
@@ -105,7 +105,7 @@ msgid_plural "%d cards exported."
 msgstr[0] "%d kortti tuotu."
 msgstr[1] "%d korttia tuotu."
 
-#: ../dtop/anki/importing/anki2.py:317
+#: ../dtop/anki/importing/anki2.py:318
 #: ../dtop/anki/importing/supermemo_xml.py:218
 #, python-format
 msgid "%d card imported."
@@ -423,10 +423,6 @@ msgstr "T&yökalut"
 msgid "&Undo"
 msgstr "&Kumoa"
 
-#: ../dtop/aqt/forms/main.py:142
-msgid "&Unused Media..."
-msgstr "&Käyttämättömät mediatiedostot..."
-
 #: ../dtop/anki/importing/csvfile.py:42
 #, python-format
 msgid "'%(row)s' had %(num1)d fields, expected %(num2)d"
@@ -437,7 +433,7 @@ msgstr "'%(row)s':ssa oli %(num1)d kenttää, pitäisi olla %(num2)d"
 msgid "(%s correct)"
 msgstr "(%s oikein)"
 
-#: ../dtop/anki/sched.py:1180
+#: ../dtop/anki/sched.py:1190
 msgid "(end)"
 msgstr "(loppu)"
 
@@ -683,7 +679,7 @@ msgstr "Tietoja Ankista"
 
 #: ../dtop/aqt/addcards.py:22 ../dtop/aqt/addcards.py:55
 #: ../dtop/aqt/browser.py:1632 ../dtop/aqt/deckconf.py:75
-#: ../dtop/aqt/models.py:36 ../dtop/aqt/studydeck.py:28
+#: ../dtop/aqt/models.py:36 ../dtop/aqt/studydeck.py:30
 #: ../dtop/aqt/toolbar.py:46 ../dtop/aqt/forms/addcards.py:65
 #: ../dtop/aqt/forms/fields.py:103 ../dtop/aqt/forms/profiles.py:80
 msgid "Add"
@@ -701,7 +697,7 @@ msgstr "Lisää kenttä"
 msgid "Add Media"
 msgstr "Lisää mediatiedosto"
 
-#: ../dtop/aqt/studydeck.py:30
+#: ../dtop/aqt/studydeck.py:32
 msgid "Add New Deck (Ctrl+N)"
 msgstr "Lisää uusi pakka (Ctrl + N)"
 
@@ -788,7 +784,7 @@ msgstr ""
 "Lisäosassa tapahtui virhe.<br>\n"
 "Kirjoita viesti lisäosafoorumille:<br>%s<br>"
 
-#: ../dtop/aqt/editor.py:832
+#: ../dtop/aqt/editor.py:835
 #, python-format
 msgid "An error occurred while opening %s"
 msgstr "Kohdetta %s avattaessa tapahtui virhe"
@@ -1212,6 +1208,10 @@ msgstr "Vaihda pakkaa muistiinpanotyypistä riippuen"
 msgid "Changed"
 msgstr "Muutettu"
 
+#: ../dtop/aqt/forms/main.py:142
+msgid "Check &Media..."
+msgstr ""
+
 #: ../dtop/aqt/forms/main.py:143
 msgid "Check the files in the media directory"
 msgstr "Tarkasta tiedostot mediakansiossa"
@@ -1283,7 +1283,7 @@ msgstr "Käyttöliittymän kieli ja asetukset"
 msgid "Confirm password:"
 msgstr "Vahvista salasana:"
 
-#: ../dtop/anki/sched.py:1128
+#: ../dtop/anki/sched.py:1138
 msgid "Congratulations! You have finished this deck for now."
 msgstr ""
 "Onneksi olkoon! Olet käynyt tämän pakan kertaukset läpi toistaiseksi."
@@ -1296,7 +1296,7 @@ msgstr "Yhdistetään..."
 msgid "Continue"
 msgstr "Jatka"
 
-#: ../dtop/aqt/editor.py:1184 ../dtop/aqt/webview.py:86
+#: ../dtop/aqt/editor.py:1195 ../dtop/aqt/webview.py:86
 msgid "Copy"
 msgstr "Kopioi"
 
@@ -1487,7 +1487,7 @@ msgstr "Mukauta kortteja (Ctrl + L)"
 msgid "Customize Fields"
 msgstr "Mukauta kenttiä"
 
-#: ../dtop/aqt/editor.py:1182
+#: ../dtop/aqt/editor.py:1193
 msgid "Cut"
 msgstr "Leikkaa"
 
@@ -1742,7 +1742,7 @@ msgstr "Muokkaa %s"
 msgid "Edit Current"
 msgstr "Muokkaa nykyistä"
 
-#: ../dtop/aqt/editor.py:927
+#: ../dtop/aqt/editor.py:930
 msgid "Edit HTML"
 msgstr "Muokkaa HTML:ää"
 
@@ -1969,6 +1969,11 @@ msgstr "Ensimmäinen kortti"
 msgid "First Review"
 msgstr "Ensimmäinen kertaus"
 
+#: ../dtop/anki/importing/noteimp.py:114
+#, python-format
+msgid "First field matched: %s"
+msgstr ""
+
 #: ../dtop/aqt/clayout.py:164
 msgid "Flip"
 msgstr "Käännä ympäri"
@@ -2146,7 +2151,7 @@ msgid "Import even if existing note has same first field"
 msgstr ""
 "Tuo vaikka olemassa olevassa muistiinpanossa on sama ensimmäinen kenttä"
 
-#: ../dtop/aqt/importing.py:157 ../dtop/aqt/importing.py:326
+#: ../dtop/aqt/importing.py:157 ../dtop/aqt/importing.py:333
 msgid "Import failed.\n"
 msgstr "Tuonti epäonnistui.\n"
 
@@ -2227,7 +2232,7 @@ msgstr "Kertausvälit"
 msgid "Invalid code."
 msgstr "Virheellinen koodi"
 
-#: ../dtop/aqt/importing.py:319
+#: ../dtop/aqt/importing.py:326
 msgid "Invalid file. Please restore from backup."
 msgstr "Viallinen tiedosto. Palauta aikaisempi versio varmuuskopiosta."
 
@@ -2260,15 +2265,15 @@ msgstr "Siirry tunnisteisiin painamalla Ctrl+Shift+T"
 msgid "Keep"
 msgstr "Pidä"
 
-#: ../dtop/aqt/editor.py:918 ../dtop/aqt/forms/modelopts.py:65
+#: ../dtop/aqt/editor.py:921 ../dtop/aqt/forms/modelopts.py:65
 msgid "LaTeX"
 msgstr "LaTeX"
 
-#: ../dtop/aqt/editor.py:921
+#: ../dtop/aqt/editor.py:924
 msgid "LaTeX equation"
 msgstr "LaTeX-yhtälö"
 
-#: ../dtop/aqt/editor.py:924
+#: ../dtop/aqt/editor.py:927
 msgid "LaTeX math env."
 msgstr "LaTeX matem. ympär."
 
@@ -2478,7 +2483,7 @@ msgstr "Vain uudet kortit"
 msgid "New cards/day"
 msgstr "Uusia kortteja/päivä"
 
-#: ../dtop/aqt/deckbrowser.py:277 ../dtop/aqt/studydeck.py:129
+#: ../dtop/aqt/deckbrowser.py:277 ../dtop/aqt/studydeck.py:132
 msgid "New deck name:"
 msgstr "Uuden pakan nimi:"
 
@@ -2668,8 +2673,8 @@ msgid "Override front template:"
 msgstr "Syrjäytä etupuolen malline:"
 
 #: ../dtop/anki/importing/__init__.py:16
-msgid "Packaged Anki Deck (*.apkg)"
-msgstr "Pakattu Anki-pakka (*.apkg)"
+msgid "Packaged Anki Deck (*.apkg *.zip)"
+msgstr ""
 
 #: ../dtop/aqt/sync.py:191 ../dtop/aqt/forms/profiles.py:78
 msgid "Password:"
@@ -2679,7 +2684,7 @@ msgstr "Salasana:"
 msgid "Passwords didn't match"
 msgstr "Salasanat eivät täsmää"
 
-#: ../dtop/aqt/editor.py:1186
+#: ../dtop/aqt/editor.py:1197
 msgid "Paste"
 msgstr "Liitä"
 
@@ -2758,7 +2763,7 @@ msgstr "Valitse pakka"
 msgid "Please select cards from only one note type."
 msgstr "Valitse vain yhden muistiinpanotyypin kortteja."
 
-#: ../dtop/aqt/studydeck.py:112
+#: ../dtop/aqt/studydeck.py:115
 msgid "Please select something."
 msgstr "Valitse jotain."
 
@@ -3151,7 +3156,7 @@ msgstr "Näytä tilastot. Pikanäppäinyhdistelmä: %s"
 msgid "Size:"
 msgstr "Koko:"
 
-#: ../dtop/anki/sched.py:1147
+#: ../dtop/anki/sched.py:1157
 msgid "Some related or buried cards were delayed until tomorrow."
 msgstr "Jotakin liittyviä tai piilotettuja kortteja viivästettiin huomiseen."
 
@@ -3161,7 +3166,7 @@ msgstr ""
 "Osa asetuksista tulee voimaa vasta</ br>\r\n"
 "Ankin uudelleen käynnistyksen jälkeen."
 
-#: ../dtop/anki/importing/anki2.py:115
+#: ../dtop/anki/importing/anki2.py:116
 msgid "Some updates were ignored because note type has changed:"
 msgstr ""
 
@@ -3223,7 +3228,7 @@ msgstr "Opiskelit tänään %(a)s ja käytit siihen aikaa %(b)s."
 msgid "Studied Today"
 msgstr "Opiskeltu tänään"
 
-#: ../dtop/aqt/studydeck.py:44
+#: ../dtop/aqt/studydeck.py:46
 msgid "Study"
 msgstr "Opiskele"
 
@@ -3420,6 +3425,10 @@ msgstr "Tulevaisuudessa erääntyvien kertausten määrä."
 msgid "The number of times you have pressed each button."
 msgstr "Kunkin painikkeen painalluskertojen määrä."
 
+#: ../dtop/aqt/importing.py:309
+msgid "The provided file is not a valid .apkg file."
+msgstr ""
+
 #: ../dtop/aqt/dyndeckconf.py:81
 msgid ""
 "The provided search did not match any cards. Would you like to revise it?"
@@ -3458,7 +3467,7 @@ msgstr ""
 "<p>\n"
 "%s<br><br>"
 
-#: ../dtop/anki/sched.py:1141
+#: ../dtop/anki/sched.py:1151
 msgid ""
 "There are more new cards available, but the daily limit has been\n"
 "reached. You can increase the limit in the options, but please\n"
@@ -3490,7 +3499,7 @@ msgstr ""
 "Et voi lajitella tämän sarekkeen mukaan, mutta voit etsiä tietystä pakasta "
 "klikkaamalla haluamaasi pakan nimeä vasemmalta."
 
-#: ../dtop/aqt/importing.py:311
+#: ../dtop/aqt/importing.py:318
 msgid ""
 "This file does not appear to be a valid .apkg file. If you're getting this "
 "error from a file downloaded from AnkiWeb, chances are that your download "
@@ -3531,7 +3540,7 @@ msgstr ""
 msgid "This is a {{c1::sample}} cloze deletion."
 msgstr "Tämä on {{c1::sample}} aukkotehtävä."
 
-#: ../dtop/aqt/importing.py:346
+#: ../dtop/aqt/importing.py:353
 msgid ""
 "This will delete your existing collection and replace it with the data in "
 "the file you're importing. Are you sure?"
@@ -3585,7 +3594,7 @@ msgstr ""
 "täytyy ensin muuttaa se aukkotehtävätyypiksi: Muokkaa>Vaihda "
 "muistiinpanotyyppiä"
 
-#: ../dtop/anki/sched.py:1150
+#: ../dtop/anki/sched.py:1160
 msgid ""
 "To study outside of the normal schedule, click the Custom Study button below."
 msgstr ""
@@ -3596,7 +3605,7 @@ msgstr ""
 msgid "Today"
 msgstr "Tänään"
 
-#: ../dtop/anki/sched.py:1136
+#: ../dtop/anki/sched.py:1146
 msgid ""
 "Today's review limit has been reached, but there are still cards\n"
 "waiting to be reviewed. For optimum memory, consider increasing\n"
@@ -3636,7 +3645,7 @@ msgstr "Tyyppi"
 msgid "Type answer: unknown field %s"
 msgstr "Kirjoita vastaus: tuntematon kenttä %s"
 
-#: ../dtop/aqt/importing.py:323
+#: ../dtop/aqt/importing.py:330
 msgid "Unable to import from a read-only file."
 msgstr "Vain luku -tilassa olevaa tiedostoa ei voida tuoda."
 
@@ -3665,16 +3674,11 @@ msgstr "Tuntematon tiedostotyyppi"
 msgid "Unseen"
 msgstr "Ei vielä nähdyt"
 
-#: ../dtop/anki/importing/noteimp.py:114
-#, python-format
-msgid "Update as first field matched: %s"
-msgstr "Päivitä ensimmäisen kentän täsmätessä: %s"
-
 #: ../dtop/aqt/forms/importing.py:108
 msgid "Update existing notes when first field matches"
 msgstr "Päivitä olemassa olevat muistiinpanot kun ensimmäinen kenttä täsmää"
 
-#: ../dtop/anki/importing/anki2.py:112
+#: ../dtop/anki/importing/anki2.py:113
 #, python-format
 msgid "Updated %(a)d of %(b)d existing notes."
 msgstr "Päivitettiin %(a)d/%(b)d olemassa olevista muistiinpanoista."
