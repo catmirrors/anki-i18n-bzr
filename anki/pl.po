@@ -13,8 +13,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ankiqt_pl_PL\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2013-10-20 11:05+0900\n"
-"PO-Revision-Date: 2013-10-18 07:10+0000\n"
+"POT-Creation-Date: 2013-10-21 17:05+0900\n"
+"PO-Revision-Date: 2013-10-21 07:38+0000\n"
 "Last-Translator: Piotr Kubowicz <derbeth@interia.pl>\n"
 "Language-Team: s120801-translate\n"
 "MIME-Version: 1.0\n"
@@ -22,7 +22,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=n==1 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 "
 "|| n%100>=20) ? 1 : 2;\n"
-"X-Launchpad-Export-Date: 2013-10-21 04:40+0000\n"
+"X-Launchpad-Export-Date: 2013-10-22 04:48+0000\n"
 "X-Generator: Launchpad (build 16807)\n"
 "Language: pl\n"
 
@@ -84,7 +84,7 @@ msgid "%(tot)s %(unit)s"
 msgstr "%(tot)s %(unit)s"
 
 #: ../dtop/anki/stats.py:236 ../dtop/aqt/clayout.py:139
-#: ../dtop/aqt/main.py:983
+#: ../dtop/aqt/main.py:984
 #, python-format
 msgid "%d card"
 msgid_plural "%d cards"
@@ -92,7 +92,7 @@ msgstr[0] "%d karta"
 msgstr[1] "%d karty"
 msgstr[2] "%d kart"
 
-#: ../dtop/aqt/main.py:992
+#: ../dtop/aqt/main.py:993
 #, python-format
 msgid "%d card deleted."
 msgid_plural "%d cards deleted."
@@ -286,7 +286,7 @@ msgstr[0] "%s miesiąc"
 msgstr[1] "%s miesiące"
 msgstr[2] "%s miesiący"
 
-#: ../dtop/anki/utils.py:35
+#: ../dtop/anki/utils.py:35 ../dtop/aqt/main.py:812
 #, python-format
 msgid "%s second"
 msgid_plural "%s seconds"
@@ -302,7 +302,7 @@ msgstr[0] "%s sekundę"
 msgstr[1] "%s sekundy"
 msgstr[2] "%s sekund"
 
-#: ../dtop/aqt/main.py:984
+#: ../dtop/aqt/main.py:985
 #, python-format
 msgid "%s to delete:"
 msgstr "%s do usunięcia:"
@@ -654,7 +654,7 @@ msgstr ""
 msgid "<ignored>"
 msgstr "<zignorowane>"
 
-#: ../dtop/aqt/main.py:1061
+#: ../dtop/aqt/main.py:1062
 msgid "<non-unicode text>"
 msgstr "<tekst nie w unicode>"
 
@@ -1552,7 +1552,7 @@ msgstr "Talia"
 msgid "Deck Override"
 msgstr "Wymuś talię"
 
-#: ../dtop/aqt/main.py:1128
+#: ../dtop/aqt/main.py:1125
 msgid "Deck will be imported when a profile is opened."
 msgstr "Talia zostanie zaimportowana przy otwarciu profilu."
 
@@ -1586,7 +1586,7 @@ msgstr "Usuń"
 msgid "Delete %s?"
 msgstr "Usunąć %s?"
 
-#: ../dtop/aqt/main.py:986
+#: ../dtop/aqt/main.py:987
 msgid "Delete Cards"
 msgstr "Usuń karty"
 
@@ -1594,7 +1594,7 @@ msgstr "Usuń karty"
 msgid "Delete Deck"
 msgstr "Usuń talię"
 
-#: ../dtop/aqt/main.py:990
+#: ../dtop/aqt/main.py:991
 msgid "Delete Empty"
 msgstr "Usuń puste"
 
@@ -1610,7 +1610,7 @@ msgstr "Usuń notatki"
 msgid "Delete Tags"
 msgstr "Usuń etykiety"
 
-#: ../dtop/aqt/main.py:945
+#: ../dtop/aqt/main.py:946
 msgid "Delete Unused"
 msgstr "Usuń nieużywane"
 
@@ -1632,7 +1632,7 @@ msgstr "Usunąć ten typ notatki i wszystkie jego karty?"
 msgid "Delete this unused note type?"
 msgstr "Usunąć ten nieużywany typ notatki?"
 
-#: ../dtop/aqt/main.py:957
+#: ../dtop/aqt/main.py:958
 msgid "Delete unused media?"
 msgstr "Usunąć nieużywane pliki?"
 
@@ -1680,7 +1680,7 @@ msgstr[0] "Usunięto %d notatkę ze złą liczbą pól."
 msgstr[1] "Usunięto %d notatki ze złą liczbą pól."
 msgstr[2] "Usunięto %d notatek ze złą liczbą pól."
 
-#: ../dtop/aqt/main.py:963
+#: ../dtop/aqt/main.py:964
 msgid "Deleted."
 msgstr "Usunięto."
 
@@ -2198,11 +2198,11 @@ msgstr "Opcje importowania"
 msgid "Importing complete."
 msgstr "Import zakończony powodzeniem."
 
-#: ../dtop/aqt/main.py:923
+#: ../dtop/aqt/main.py:924
 msgid "In media folder but not used by any cards:"
 msgstr "W katalogu z mediami, ale nieużywane przez żadne karty:"
 
-#: ../dtop/aqt/main.py:812
+#: ../dtop/aqt/main.py:813
 #, python-format
 msgid ""
 "In order to ensure your collection works correctly when moved between "
@@ -2218,7 +2218,7 @@ msgid ""
 "- Timezone\n"
 "- Daylight savings\n"
 "\n"
-"Difference to correct time: %d seconds."
+"Difference to correct time: %s."
 msgstr ""
 
 #: ../dtop/aqt/forms/exporting.py:77
@@ -2572,7 +2572,7 @@ msgstr "Nie oczekują jeszcze żadne karty."
 msgid "No cards matched the criteria you provided."
 msgstr "Żadne karty nie odpowiadają podanym kryteriom."
 
-#: ../dtop/aqt/main.py:979
+#: ../dtop/aqt/main.py:980
 msgid "No empty cards."
 msgstr "Brak pustych kart."
 
@@ -2580,7 +2580,7 @@ msgstr "Brak pustych kart."
 msgid "No mature cards were studied today."
 msgstr "Nie przejrzano dzisiaj żadnych dojrzałych kart."
 
-#: ../dtop/aqt/main.py:932
+#: ../dtop/aqt/main.py:933
 msgid "No unused or missing files found."
 msgstr "Nie znaleziono nieużywanych lub brakujących plików."
 
@@ -2802,7 +2802,7 @@ msgstr ""
 msgid "Please edit this note and add some cloze deletions. (%s)"
 msgstr "Należy edytować tę notatkę i usunąć luki. (%s)"
 
-#: ../dtop/aqt/main.py:1132
+#: ../dtop/aqt/main.py:1129
 msgid "Please ensure a profile is open and Anki is not busy, then try again."
 msgstr ""
 "Proszę upewnić się, że profil jest otwarty i program Anki nie jest zajęty, a "
@@ -3515,7 +3515,7 @@ msgstr ""
 "Nie znaleziono kart odpowiadającym kryteriom wyszukiwania. Chcesz spróbować "
 "z innym hasłem?"
 
-#: ../dtop/aqt/main.py:894
+#: ../dtop/aqt/main.py:895
 msgid ""
 "The requested change will require a full upload of the database when you "
 "next synchronize your collection. If you have reviews or other changes "
@@ -3790,7 +3790,7 @@ msgstr "Wyślij do AnkiWeb"
 msgid "Uploading to AnkiWeb..."
 msgstr "Wysyłanie do AnkiWeb..."
 
-#: ../dtop/aqt/main.py:929
+#: ../dtop/aqt/main.py:930
 msgid "Used on cards but missing from media folder:"
 msgstr "Użyte w kartach, ale brakujące w folderze z plikami:"
 

@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: anki\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2013-10-20 11:05+0900\n"
+"POT-Creation-Date: 2013-10-21 17:05+0900\n"
 "PO-Revision-Date: 2013-09-09 07:42+0000\n"
 "Last-Translator: Sercan Ulucan <sercanu48@gmail.com>\n"
 "Language-Team: Turkish <tr@li.org>\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Launchpad-Export-Date: 2013-10-21 04:41+0000\n"
+"X-Launchpad-Export-Date: 2013-10-22 04:49+0000\n"
 "X-Generator: Launchpad (build 16807)\n"
 "Language: tr\n"
 
@@ -75,14 +75,14 @@ msgid "%(tot)s %(unit)s"
 msgstr "%(tot)s %(unit)s"
 
 #: ../dtop/anki/stats.py:236 ../dtop/aqt/clayout.py:139
-#: ../dtop/aqt/main.py:983
+#: ../dtop/aqt/main.py:984
 #, python-format
 msgid "%d card"
 msgid_plural "%d cards"
 msgstr[0] "%d kart"
 msgstr[1] "%d kart"
 
-#: ../dtop/aqt/main.py:992
+#: ../dtop/aqt/main.py:993
 #, python-format
 msgid "%d card deleted."
 msgid_plural "%d cards deleted."
@@ -254,7 +254,7 @@ msgid_plural "%s months<!--after-->"
 msgstr[0] "%s ay<!--after-->"
 msgstr[1] "%s ay<!--after-->"
 
-#: ../dtop/anki/utils.py:35
+#: ../dtop/anki/utils.py:35 ../dtop/aqt/main.py:812
 #, python-format
 msgid "%s second"
 msgid_plural "%s seconds"
@@ -268,7 +268,7 @@ msgid_plural "%s seconds<!--after-->"
 msgstr[0] "%s saniye<!--after-->"
 msgstr[1] "%s saniye<!--after-->"
 
-#: ../dtop/aqt/main.py:984
+#: ../dtop/aqt/main.py:985
 #, python-format
 msgid "%s to delete:"
 msgstr "%s silinecek"
@@ -614,7 +614,7 @@ msgstr "<h1>Anki Güncellendi</h1>Anki %s sürümü çıktı.<br><br>"
 msgid "<ignored>"
 msgstr "<yoksay>"
 
-#: ../dtop/aqt/main.py:1061
+#: ../dtop/aqt/main.py:1062
 msgid "<non-unicode text>"
 msgstr "<unicode olmayan yazı>"
 
@@ -1508,7 +1508,7 @@ msgstr "Deste"
 msgid "Deck Override"
 msgstr "Desteyi Geçersiz Kılma"
 
-#: ../dtop/aqt/main.py:1128
+#: ../dtop/aqt/main.py:1125
 msgid "Deck will be imported when a profile is opened."
 msgstr "Bir oturum açıldığında deste içe aktarılacaktır."
 
@@ -1542,7 +1542,7 @@ msgstr "Sil"
 msgid "Delete %s?"
 msgstr "Sil %s?"
 
-#: ../dtop/aqt/main.py:986
+#: ../dtop/aqt/main.py:987
 msgid "Delete Cards"
 msgstr "Kartları Sil"
 
@@ -1550,7 +1550,7 @@ msgstr "Kartları Sil"
 msgid "Delete Deck"
 msgstr "Desteyi kaldır"
 
-#: ../dtop/aqt/main.py:990
+#: ../dtop/aqt/main.py:991
 msgid "Delete Empty"
 msgstr "İçeriksizi sil"
 
@@ -1566,7 +1566,7 @@ msgstr "Notu Sil"
 msgid "Delete Tags"
 msgstr "Etiketleri sil"
 
-#: ../dtop/aqt/main.py:945
+#: ../dtop/aqt/main.py:946
 msgid "Delete Unused"
 msgstr "Kullanılmayanları sil"
 
@@ -1588,7 +1588,7 @@ msgstr "Bu not kategorisini ve içindeki tüm kartları sil"
 msgid "Delete this unused note type?"
 msgstr "Kullanılmayan bu not kategorisini kaldır"
 
-#: ../dtop/aqt/main.py:957
+#: ../dtop/aqt/main.py:958
 msgid "Delete unused media?"
 msgstr "Kullanılmayan ortamlar silinsin mi?"
 
@@ -1631,7 +1631,7 @@ msgid_plural "Deleted %d notes with wrong field count."
 msgstr[0] "Hatalı alan sayılı %d not silindi."
 msgstr[1] "Hatalı alan sayılı %d not silindi."
 
-#: ../dtop/aqt/main.py:963
+#: ../dtop/aqt/main.py:964
 msgid "Deleted."
 msgstr "Silindi."
 
@@ -2151,11 +2151,11 @@ msgstr "İçe aktarma seçenekleri"
 msgid "Importing complete."
 msgstr "İçe aktarma tamamlandı."
 
-#: ../dtop/aqt/main.py:923
+#: ../dtop/aqt/main.py:924
 msgid "In media folder but not used by any cards:"
 msgstr "Medya dosyasında, ancak hiçbir kart tarafından kullanılmıyor:"
 
-#: ../dtop/aqt/main.py:812
+#: ../dtop/aqt/main.py:813
 #, python-format
 msgid ""
 "In order to ensure your collection works correctly when moved between "
@@ -2171,7 +2171,7 @@ msgid ""
 "- Timezone\n"
 "- Daylight savings\n"
 "\n"
-"Difference to correct time: %d seconds."
+"Difference to correct time: %s."
 msgstr ""
 
 #: ../dtop/aqt/forms/exporting.py:77
@@ -2525,7 +2525,7 @@ msgstr "Henüz zamanı gelmiş kart yok."
 msgid "No cards matched the criteria you provided."
 msgstr "Girdiğiniz kritere uygun kart bulunamadı."
 
-#: ../dtop/aqt/main.py:979
+#: ../dtop/aqt/main.py:980
 msgid "No empty cards."
 msgstr "Boş kart bulunamadı."
 
@@ -2533,7 +2533,7 @@ msgstr "Boş kart bulunamadı."
 msgid "No mature cards were studied today."
 msgstr "Bugün çalışılan geçmiş kart yok."
 
-#: ../dtop/aqt/main.py:932
+#: ../dtop/aqt/main.py:933
 msgid "No unused or missing files found."
 msgstr "Kullanılmayan ya da eksi belge bulunmadı."
 
@@ -2751,7 +2751,7 @@ msgstr ""
 msgid "Please edit this note and add some cloze deletions. (%s)"
 msgstr ""
 
-#: ../dtop/aqt/main.py:1132
+#: ../dtop/aqt/main.py:1129
 msgid "Please ensure a profile is open and Anki is not busy, then try again."
 msgstr ""
 
@@ -3436,7 +3436,7 @@ msgid ""
 "The provided search did not match any cards. Would you like to revise it?"
 msgstr ""
 
-#: ../dtop/aqt/main.py:894
+#: ../dtop/aqt/main.py:895
 msgid ""
 "The requested change will require a full upload of the database when you "
 "next synchronize your collection. If you have reviews or other changes "
@@ -3669,7 +3669,7 @@ msgstr ""
 msgid "Uploading to AnkiWeb..."
 msgstr ""
 
-#: ../dtop/aqt/main.py:929
+#: ../dtop/aqt/main.py:930
 msgid "Used on cards but missing from media folder:"
 msgstr ""
 
