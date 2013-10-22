@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: anki\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2013-10-20 11:05+0900\n"
+"POT-Creation-Date: 2013-10-21 17:05+0900\n"
 "PO-Revision-Date: 2013-09-22 22:34+0000\n"
 "Last-Translator: Adam <adam.78@freemail.hu>\n"
 "Language-Team: Hungarian <hu@li.org>\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Launchpad-Export-Date: 2013-10-21 04:40+0000\n"
+"X-Launchpad-Export-Date: 2013-10-22 04:47+0000\n"
 "X-Generator: Launchpad (build 16807)\n"
 "Language: hu\n"
 
@@ -75,14 +75,14 @@ msgid "%(tot)s %(unit)s"
 msgstr "%(tot)s %(unit)s"
 
 #: ../dtop/anki/stats.py:236 ../dtop/aqt/clayout.py:139
-#: ../dtop/aqt/main.py:983
+#: ../dtop/aqt/main.py:984
 #, python-format
 msgid "%d card"
 msgid_plural "%d cards"
 msgstr[0] "%d kártya"
 msgstr[1] "%d kártya"
 
-#: ../dtop/aqt/main.py:992
+#: ../dtop/aqt/main.py:993
 #, python-format
 msgid "%d card deleted."
 msgid_plural "%d cards deleted."
@@ -254,7 +254,7 @@ msgid_plural "%s months<!--after-->"
 msgstr[0] "%s hónap"
 msgstr[1] "%s hónap"
 
-#: ../dtop/anki/utils.py:35
+#: ../dtop/anki/utils.py:35 ../dtop/aqt/main.py:812
 #, python-format
 msgid "%s second"
 msgid_plural "%s seconds"
@@ -268,7 +268,7 @@ msgid_plural "%s seconds<!--after-->"
 msgstr[0] "%s másodperc"
 msgstr[1] "%s másodperc"
 
-#: ../dtop/aqt/main.py:984
+#: ../dtop/aqt/main.py:985
 #, python-format
 msgid "%s to delete:"
 msgstr "%s törlése:"
@@ -616,7 +616,7 @@ msgstr "<h1>Frissült az Anki</h1>Megjelent az Anki %s verziója.<br><br>"
 msgid "<ignored>"
 msgstr "<figyelmen kívül hagyva>"
 
-#: ../dtop/aqt/main.py:1061
+#: ../dtop/aqt/main.py:1062
 msgid "<non-unicode text>"
 msgstr "<nem unicode-os szöveg>"
 
@@ -1514,7 +1514,7 @@ msgstr "Csomag"
 msgid "Deck Override"
 msgstr "Csomag felülbírálása"
 
-#: ../dtop/aqt/main.py:1128
+#: ../dtop/aqt/main.py:1125
 msgid "Deck will be imported when a profile is opened."
 msgstr ""
 "A kártyacsomag importálására egy profil megnyitásakor kerül majd sor."
@@ -1549,7 +1549,7 @@ msgstr "Törlés"
 msgid "Delete %s?"
 msgstr "Törlöd ezt: %s ?"
 
-#: ../dtop/aqt/main.py:986
+#: ../dtop/aqt/main.py:987
 msgid "Delete Cards"
 msgstr "Kártyák törlése"
 
@@ -1557,7 +1557,7 @@ msgstr "Kártyák törlése"
 msgid "Delete Deck"
 msgstr "Kártyacsomag törlése"
 
-#: ../dtop/aqt/main.py:990
+#: ../dtop/aqt/main.py:991
 msgid "Delete Empty"
 msgstr "Üresek törlése"
 
@@ -1573,7 +1573,7 @@ msgstr "Jegyzetek törlése"
 msgid "Delete Tags"
 msgstr "Címke törlése"
 
-#: ../dtop/aqt/main.py:945
+#: ../dtop/aqt/main.py:946
 msgid "Delete Unused"
 msgstr "Nem használtak törlése"
 
@@ -1595,7 +1595,7 @@ msgstr "Törlöd ezt a jegyzettípust és az összes hozzá tartozó kártyát?"
 msgid "Delete this unused note type?"
 msgstr "Törlöd ezt a nem használt jegyzettípust?"
 
-#: ../dtop/aqt/main.py:957
+#: ../dtop/aqt/main.py:958
 msgid "Delete unused media?"
 msgstr "Töröljem a nem használt médiaállományokat?"
 
@@ -1638,7 +1638,7 @@ msgid_plural "Deleted %d notes with wrong field count."
 msgstr[0] "%d jegyzet törölve, amelyen a mezők száma tévesen szerepelt."
 msgstr[1] "%d jegyzet törölve, amelyeken a mezők száma tévesen szerepelt."
 
-#: ../dtop/aqt/main.py:963
+#: ../dtop/aqt/main.py:964
 msgid "Deleted."
 msgstr "Törölve."
 
@@ -2165,11 +2165,11 @@ msgstr "Beállítások importálása"
 msgid "Importing complete."
 msgstr "Az importálás befejeződött."
 
-#: ../dtop/aqt/main.py:923
+#: ../dtop/aqt/main.py:924
 msgid "In media folder but not used by any cards:"
 msgstr "A médiamappában van, de egyetlen kártya sem használja:"
 
-#: ../dtop/aqt/main.py:812
+#: ../dtop/aqt/main.py:813
 #, python-format
 msgid ""
 "In order to ensure your collection works correctly when moved between "
@@ -2185,7 +2185,7 @@ msgid ""
 "- Timezone\n"
 "- Daylight savings\n"
 "\n"
-"Difference to correct time: %d seconds."
+"Difference to correct time: %s."
 msgstr ""
 
 #: ../dtop/aqt/forms/exporting.py:77
@@ -2539,7 +2539,7 @@ msgstr "Egyetlen kártya sem esedékes még."
 msgid "No cards matched the criteria you provided."
 msgstr "A megadott feltételeknek egyetlen kártya sem felelt meg."
 
-#: ../dtop/aqt/main.py:979
+#: ../dtop/aqt/main.py:980
 msgid "No empty cards."
 msgstr "Nincs üres kártya."
 
@@ -2547,7 +2547,7 @@ msgstr "Nincs üres kártya."
 msgid "No mature cards were studied today."
 msgstr "Ma még egyetlen veterán kártyát sem tanultál."
 
-#: ../dtop/aqt/main.py:932
+#: ../dtop/aqt/main.py:933
 msgid "No unused or missing files found."
 msgstr "Egyetlen hiányzó vagy használaton kívüli fájl sem volt."
 
@@ -2766,7 +2766,7 @@ msgstr ""
 msgid "Please edit this note and add some cloze deletions. (%s)"
 msgstr "Kérlek, módosítsd ezt a jegyzetet: adj hozzá lyukas szöveget. (%s)"
 
-#: ../dtop/aqt/main.py:1132
+#: ../dtop/aqt/main.py:1129
 msgid "Please ensure a profile is open and Anki is not busy, then try again."
 msgstr ""
 "Kérlek, győződj meg róla, hogy az egyik profil meg legyen nyitva, az Anki "
@@ -3478,7 +3478,7 @@ msgid ""
 msgstr ""
 "A megadott keresésnek egyetlen kártya sem felelt meg. Szeretnéd módosítani?"
 
-#: ../dtop/aqt/main.py:894
+#: ../dtop/aqt/main.py:895
 msgid ""
 "The requested change will require a full upload of the database when you "
 "next synchronize your collection. If you have reviews or other changes "
@@ -3756,7 +3756,7 @@ msgstr "Feltöltés az AnkiWebre"
 msgid "Uploading to AnkiWeb..."
 msgstr "Feltöltés az AnkiWebre..."
 
-#: ../dtop/aqt/main.py:929
+#: ../dtop/aqt/main.py:930
 msgid "Used on cards but missing from media folder:"
 msgstr "Egyes kártyák hivatkoznak rá, de a médiamappában nem található:"
 

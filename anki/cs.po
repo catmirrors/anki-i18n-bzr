@@ -14,7 +14,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2013-10-20 11:05+0900\n"
+"POT-Creation-Date: 2013-10-21 17:05+0900\n"
 "PO-Revision-Date: 2013-06-04 08:48+0000\n"
 "Last-Translator: Petr Kvasil <kvasil@seznam.cz>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -22,7 +22,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
-"X-Launchpad-Export-Date: 2013-10-21 04:39+0000\n"
+"X-Launchpad-Export-Date: 2013-10-22 04:47+0000\n"
 "X-Generator: Launchpad (build 16807)\n"
 "Language: \n"
 
@@ -84,7 +84,7 @@ msgid "%(tot)s %(unit)s"
 msgstr "%(tot)s %(unit)s"
 
 #: ../dtop/anki/stats.py:236 ../dtop/aqt/clayout.py:139
-#: ../dtop/aqt/main.py:983
+#: ../dtop/aqt/main.py:984
 #, python-format
 msgid "%d card"
 msgid_plural "%d cards"
@@ -92,7 +92,7 @@ msgstr[0] "%d karta"
 msgstr[1] "%d karet"
 msgstr[2] "%d karet"
 
-#: ../dtop/aqt/main.py:992
+#: ../dtop/aqt/main.py:993
 #, python-format
 msgid "%d card deleted."
 msgid_plural "%d cards deleted."
@@ -286,7 +286,7 @@ msgstr[0] "%s měsíc<!--after-->"
 msgstr[1] "%s měsíce<!--after-->"
 msgstr[2] "%s měsíců<!--after-->"
 
-#: ../dtop/anki/utils.py:35
+#: ../dtop/anki/utils.py:35 ../dtop/aqt/main.py:812
 #, python-format
 msgid "%s second"
 msgid_plural "%s seconds"
@@ -302,7 +302,7 @@ msgstr[0] "%s sekunda<!--after-->"
 msgstr[1] "%s sekundy<!--after-->"
 msgstr[2] "%s sekund<!--after-->"
 
-#: ../dtop/aqt/main.py:984
+#: ../dtop/aqt/main.py:985
 #, python-format
 msgid "%s to delete:"
 msgstr "%s k vymazání:"
@@ -649,7 +649,7 @@ msgstr "<h1>Anki aktualizováno</h1>Byla vydána Anki verze %s.<br><br>"
 msgid "<ignored>"
 msgstr "<ignorováno>"
 
-#: ../dtop/aqt/main.py:1061
+#: ../dtop/aqt/main.py:1062
 msgid "<non-unicode text>"
 msgstr ""
 
@@ -1531,7 +1531,7 @@ msgstr "Balík"
 msgid "Deck Override"
 msgstr "Přeskočit balík"
 
-#: ../dtop/aqt/main.py:1128
+#: ../dtop/aqt/main.py:1125
 msgid "Deck will be imported when a profile is opened."
 msgstr "Balík bude importován při otevření profilu."
 
@@ -1565,7 +1565,7 @@ msgstr "Smazat"
 msgid "Delete %s?"
 msgstr "Odstranit %s?"
 
-#: ../dtop/aqt/main.py:986
+#: ../dtop/aqt/main.py:987
 msgid "Delete Cards"
 msgstr "Vymazat karty"
 
@@ -1573,7 +1573,7 @@ msgstr "Vymazat karty"
 msgid "Delete Deck"
 msgstr "Odstranit balík"
 
-#: ../dtop/aqt/main.py:990
+#: ../dtop/aqt/main.py:991
 msgid "Delete Empty"
 msgstr "Vymazat prázdné"
 
@@ -1589,7 +1589,7 @@ msgstr "Odstranit poznámky"
 msgid "Delete Tags"
 msgstr "Smazat štítky"
 
-#: ../dtop/aqt/main.py:945
+#: ../dtop/aqt/main.py:946
 msgid "Delete Unused"
 msgstr "Vymaž nepoužívané"
 
@@ -1611,7 +1611,7 @@ msgstr "Vymazat tento typ poznámky a všechny jeho karty?"
 msgid "Delete this unused note type?"
 msgstr "Vymazat tento  nepoužívaný typ poznámek?"
 
-#: ../dtop/aqt/main.py:957
+#: ../dtop/aqt/main.py:958
 msgid "Delete unused media?"
 msgstr ""
 
@@ -1658,7 +1658,7 @@ msgid_plural "Deleted %d notes with wrong field count."
 msgstr[0] ""
 msgstr[1] ""
 
-#: ../dtop/aqt/main.py:963
+#: ../dtop/aqt/main.py:964
 msgid "Deleted."
 msgstr "Smazáno."
 
@@ -2176,11 +2176,11 @@ msgstr "Importovat nastavení"
 msgid "Importing complete."
 msgstr "Import kompletní"
 
-#: ../dtop/aqt/main.py:923
+#: ../dtop/aqt/main.py:924
 msgid "In media folder but not used by any cards:"
 msgstr "Ve složce s médii, ale nepoužívané v žádných kartách:"
 
-#: ../dtop/aqt/main.py:812
+#: ../dtop/aqt/main.py:813
 #, python-format
 msgid ""
 "In order to ensure your collection works correctly when moved between "
@@ -2196,7 +2196,7 @@ msgid ""
 "- Timezone\n"
 "- Daylight savings\n"
 "\n"
-"Difference to correct time: %d seconds."
+"Difference to correct time: %s."
 msgstr ""
 
 #: ../dtop/aqt/forms/exporting.py:77
@@ -2549,7 +2549,7 @@ msgstr ""
 msgid "No cards matched the criteria you provided."
 msgstr "Žádná karta neodpovídá kritériu, které jste zadali."
 
-#: ../dtop/aqt/main.py:979
+#: ../dtop/aqt/main.py:980
 msgid "No empty cards."
 msgstr "Žádné prázdné karty."
 
@@ -2557,7 +2557,7 @@ msgstr "Žádné prázdné karty."
 msgid "No mature cards were studied today."
 msgstr ""
 
-#: ../dtop/aqt/main.py:932
+#: ../dtop/aqt/main.py:933
 msgid "No unused or missing files found."
 msgstr "Nenalezeny žádné nepoužívané nebo chybějící soubory."
 
@@ -2774,7 +2774,7 @@ msgstr ""
 msgid "Please edit this note and add some cloze deletions. (%s)"
 msgstr "Upravte prosím tuto poznámku a přidejte nějaké doplňovačky. (%s)"
 
-#: ../dtop/aqt/main.py:1132
+#: ../dtop/aqt/main.py:1129
 msgid "Please ensure a profile is open and Anki is not busy, then try again."
 msgstr ""
 "Zajistěte, aby byl profil otevřen a aby Anki nebyl zaneprázdněn. Pak to "
@@ -3474,7 +3474,7 @@ msgid ""
 msgstr ""
 "Zadaná vyhledávací kritéria neodpovídají žádným kartám. Chcete je upravit?"
 
-#: ../dtop/aqt/main.py:894
+#: ../dtop/aqt/main.py:895
 msgid ""
 "The requested change will require a full upload of the database when you "
 "next synchronize your collection. If you have reviews or other changes "
@@ -3740,7 +3740,7 @@ msgstr "Nahrát na AnkiWeb..."
 msgid "Uploading to AnkiWeb..."
 msgstr "Nahrává se na AnkiWeb..."
 
-#: ../dtop/aqt/main.py:929
+#: ../dtop/aqt/main.py:930
 msgid "Used on cards but missing from media folder:"
 msgstr "Použito v kartách, ale chybí ve složce s médii:"
 
