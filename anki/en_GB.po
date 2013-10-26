@@ -14,7 +14,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: anki\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2013-10-22 14:46+0900\n"
+"POT-Creation-Date: 2013-10-26 10:59+0900\n"
 "PO-Revision-Date: 2013-10-24 02:07+0000\n"
 "Last-Translator: Anthony Harrington <untaintableangel@ubuntu.com>\n"
 "Language-Team: English (United Kingdom) <en_GB@li.org>\n"
@@ -22,7 +22,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Launchpad-Export-Date: 2013-10-25 05:45+0000\n"
+"X-Launchpad-Export-Date: 2013-10-26 05:52+0000\n"
 "X-Generator: Launchpad (build 16810)\n"
 "Language: \n"
 
@@ -64,6 +64,11 @@ msgstr "% Correct"
 msgid "%(a)0.1f %(b)s/day"
 msgstr "%(a)0.1f %(b)s/day"
 
+#: ../dtop/anki/stats.py:359
+#, python-format
+msgid "%(a)0.1fs (%(b)s)"
+msgstr ""
+
 #: ../dtop/aqt/browser.py:1316
 #, python-format
 msgid "%(a)d of %(b)d note updated"
@@ -82,14 +87,14 @@ msgid "%(tot)s %(unit)s"
 msgstr "%(tot)s %(unit)s"
 
 #: ../dtop/anki/stats.py:236 ../dtop/aqt/clayout.py:139
-#: ../dtop/aqt/main.py:992
+#: ../dtop/aqt/main.py:1001
 #, python-format
 msgid "%d card"
 msgid_plural "%d cards"
 msgstr[0] "%d card"
 msgstr[1] "%d cards"
 
-#: ../dtop/aqt/main.py:1001
+#: ../dtop/aqt/main.py:1010
 #, python-format
 msgid "%d card deleted."
 msgid_plural "%d cards deleted."
@@ -261,7 +266,7 @@ msgid_plural "%s months<!--after-->"
 msgstr[0] "%s month<!--after-->"
 msgstr[1] "%s months<!--after-->"
 
-#: ../dtop/anki/utils.py:35 ../dtop/aqt/main.py:820
+#: ../dtop/anki/utils.py:35 ../dtop/aqt/main.py:829
 #, python-format
 msgid "%s second"
 msgid_plural "%s seconds"
@@ -275,7 +280,7 @@ msgid_plural "%s seconds<!--after-->"
 msgstr[0] "%s second<!--after-->"
 msgstr[1] "%s seconds<!--after-->"
 
-#: ../dtop/aqt/main.py:993
+#: ../dtop/aqt/main.py:1002
 #, python-format
 msgid "%s to delete:"
 msgstr "%s to delete:"
@@ -621,7 +626,7 @@ msgstr "<h1>Anki Updated</h1>Anki %s has been released.<br><br>"
 msgid "<ignored>"
 msgstr "<ignored>"
 
-#: ../dtop/aqt/main.py:1070
+#: ../dtop/aqt/main.py:1079
 msgid "<non-unicode text>"
 msgstr "<non-unicode text>"
 
@@ -763,7 +768,7 @@ msgstr ""
 msgid "Allow HTML in fields"
 msgstr "Allow HTML in fields"
 
-#: ../dtop/aqt/errors.py:66
+#: ../dtop/aqt/errors.py:75
 #, python-format
 msgid ""
 "An error occurred in an add-on.<br>\n"
@@ -777,7 +782,7 @@ msgstr ""
 msgid "An error occurred while opening %s"
 msgstr "An error occurred while opening %s"
 
-#: ../dtop/aqt/errors.py:59
+#: ../dtop/aqt/errors.py:68
 msgid ""
 "An error occurred. It may have been caused by a harmless bug, <br>\n"
 "or your deck may have a problem.\n"
@@ -1522,7 +1527,7 @@ msgstr "Deck"
 msgid "Deck Override"
 msgstr "Deck Override"
 
-#: ../dtop/aqt/main.py:1134
+#: ../dtop/aqt/main.py:1142
 msgid "Deck will be imported when a profile is opened."
 msgstr "Deck will be imported when a profile is opened."
 
@@ -1556,7 +1561,7 @@ msgstr "Delete"
 msgid "Delete %s?"
 msgstr "Delete %s?"
 
-#: ../dtop/aqt/main.py:995
+#: ../dtop/aqt/main.py:1004
 msgid "Delete Cards"
 msgstr "Delete Cards"
 
@@ -1564,7 +1569,7 @@ msgstr "Delete Cards"
 msgid "Delete Deck"
 msgstr "Delete Deck"
 
-#: ../dtop/aqt/main.py:999
+#: ../dtop/aqt/main.py:1008
 msgid "Delete Empty"
 msgstr "Delete Empty"
 
@@ -1580,7 +1585,7 @@ msgstr "Delete Notes"
 msgid "Delete Tags"
 msgstr "Delete Tags"
 
-#: ../dtop/aqt/main.py:954
+#: ../dtop/aqt/main.py:963
 msgid "Delete Unused"
 msgstr "Delete Unused"
 
@@ -1602,7 +1607,7 @@ msgstr "Delete this note type and all its cards?"
 msgid "Delete this unused note type?"
 msgstr "Delete this unused note type?"
 
-#: ../dtop/aqt/main.py:966
+#: ../dtop/aqt/main.py:975
 msgid "Delete unused media?"
 msgstr "Delete unused media?"
 
@@ -1645,7 +1650,7 @@ msgid_plural "Deleted %d notes with wrong field count."
 msgstr[0] "Deleted %d note with wrong field count."
 msgstr[1] "Deleted %d notes with wrong field count."
 
-#: ../dtop/aqt/main.py:972
+#: ../dtop/aqt/main.py:981
 msgid "Deleted."
 msgstr "Deleted."
 
@@ -1936,7 +1941,7 @@ msgstr "Filter:"
 msgid "Filtered"
 msgstr "Filtered"
 
-#: ../dtop/aqt/main.py:763 ../dtop/aqt/main.py:765
+#: ../dtop/aqt/main.py:772 ../dtop/aqt/main.py:774
 #, python-format
 msgid "Filtered Deck %d"
 msgstr "Filtered Deck %d"
@@ -2163,11 +2168,11 @@ msgstr "Import options"
 msgid "Importing complete."
 msgstr "Importing complete."
 
-#: ../dtop/aqt/main.py:932
+#: ../dtop/aqt/main.py:941
 msgid "In media folder but not used by any cards:"
 msgstr "In media folder but not used by any cards:"
 
-#: ../dtop/aqt/main.py:821
+#: ../dtop/aqt/main.py:830
 #, python-format
 msgid ""
 "In order to ensure your collection works correctly when moved between "
@@ -2549,7 +2554,7 @@ msgstr "No cards are due yet."
 msgid "No cards matched the criteria you provided."
 msgstr "No cards matched the criteria you provided."
 
-#: ../dtop/aqt/main.py:988
+#: ../dtop/aqt/main.py:997
 msgid "No empty cards."
 msgstr "No empty cards."
 
@@ -2557,7 +2562,7 @@ msgstr "No empty cards."
 msgid "No mature cards were studied today."
 msgstr "No mature cards were studied today."
 
-#: ../dtop/aqt/main.py:941
+#: ../dtop/aqt/main.py:950
 msgid "No unused or missing files found."
 msgstr "No unused or missing files found."
 
@@ -2662,7 +2667,7 @@ msgstr ""
 msgid "Open"
 msgstr "Open"
 
-#: ../dtop/aqt/main.py:355
+#: ../dtop/aqt/main.py:364
 msgid "Optimizing..."
 msgstr "Optimising..."
 
@@ -2764,7 +2769,7 @@ msgstr "Please add another note type first."
 msgid "Please be patient; this can take a while."
 msgstr "Please be patient; this can take a while."
 
-#: ../dtop/aqt/errors.py:57
+#: ../dtop/aqt/errors.py:64
 msgid ""
 "Please connect a microphone, and ensure other programs are not using the "
 "audio device."
@@ -2777,16 +2782,16 @@ msgstr ""
 msgid "Please edit this note and add some cloze deletions. (%s)"
 msgstr "Please edit this note and add some cloze deletions. (%s)"
 
-#: ../dtop/aqt/main.py:1138
+#: ../dtop/aqt/main.py:1146
 msgid "Please ensure a profile is open and Anki is not busy, then try again."
 msgstr ""
 "Please ensure a profile is open and Anki is not busy, then try again."
 
-#: ../dtop/aqt/errors.py:53
+#: ../dtop/aqt/errors.py:60
 msgid "Please install PyAudio"
 msgstr "Please install PyAudio"
 
-#: ../dtop/aqt/errors.py:55
+#: ../dtop/aqt/errors.py:62
 msgid "Please install mplayer"
 msgstr "Please install mplayer"
 
@@ -2798,7 +2803,7 @@ msgstr "Please open a profile first."
 msgid "Please run Tools>Empty Cards"
 msgstr "Please run Tools>Empty Cards"
 
-#: ../dtop/aqt/main.py:387
+#: ../dtop/aqt/main.py:396
 msgid "Please select a deck."
 msgstr "Please select a deck."
 
@@ -2814,7 +2819,7 @@ msgstr "Please select something."
 msgid "Please upgrade to the latest version of Anki."
 msgstr "Please upgrade to the latest version of Anki."
 
-#: ../dtop/aqt/main.py:740
+#: ../dtop/aqt/main.py:749
 msgid "Please use File>Import to import this file."
 msgstr "Please use File>Import to import this file."
 
@@ -2994,7 +2999,7 @@ msgstr "Reschedule"
 msgid "Reschedule cards based on my answers in this deck"
 msgstr "Reschedule cards based on my answers in this deck"
 
-#: ../dtop/aqt/main.py:450
+#: ../dtop/aqt/main.py:459
 msgid "Resume Now"
 msgstr "Resume Now"
 
@@ -3002,7 +3007,7 @@ msgstr "Resume Now"
 msgid "Reverse text direction (RTL)"
 msgstr "Reverse text direction (RTL)"
 
-#: ../dtop/aqt/main.py:661
+#: ../dtop/aqt/main.py:670
 #, python-format
 msgid "Reverted to state prior to '%s'."
 msgstr "Reverted to state prior to '%s'."
@@ -3135,7 +3140,7 @@ msgstr ""
 msgid "Shift position of existing cards"
 msgstr "Shift position of existing cards"
 
-#: ../dtop/aqt/deckbrowser.py:339 ../dtop/aqt/main.py:475
+#: ../dtop/aqt/deckbrowser.py:339 ../dtop/aqt/main.py:484
 #: ../dtop/aqt/overview.py:199 ../dtop/aqt/reviewer.py:587
 #: ../dtop/aqt/reviewer.py:597 ../dtop/aqt/reviewer.py:655
 #: ../dtop/aqt/toolbar.py:45 ../dtop/aqt/toolbar.py:46
@@ -3470,6 +3475,13 @@ msgstr "The number of reviews due in the future."
 msgid "The number of times you have pressed each button."
 msgstr "The number of times you have pressed each button."
 
+#: ../dtop/aqt/errors.py:48
+msgid ""
+"The permissions on your system's temporary folder are incorrect, and Anki is "
+"not able to correct them automatically. Please search for 'temp folder' in "
+"the Anki manual for more information."
+msgstr ""
+
 #: ../dtop/aqt/importing.py:318
 msgid "The provided file is not a valid .apkg file."
 msgstr "The provided file is not a valid .apkg file."
@@ -3480,7 +3492,7 @@ msgid ""
 msgstr ""
 "The provided search did not match any cards. Would you like to revise it?"
 
-#: ../dtop/aqt/main.py:903
+#: ../dtop/aqt/main.py:912
 msgid ""
 "The requested change will require a full upload of the database when you "
 "next synchronize your collection. If you have reviews or other changes "
@@ -3700,11 +3712,11 @@ msgstr "Unbury"
 msgid "Underline text (Ctrl+U)"
 msgstr "Underline text (Ctrl+U)"
 
-#: ../dtop/aqt/main.py:672
+#: ../dtop/aqt/main.py:681
 msgid "Undo"
 msgstr "Undo"
 
-#: ../dtop/aqt/main.py:667
+#: ../dtop/aqt/main.py:676
 #, python-format
 msgid "Undo %s"
 msgstr "Undo %s"
@@ -3755,7 +3767,7 @@ msgstr "Upload to AnkiWeb"
 msgid "Uploading to AnkiWeb..."
 msgstr "Uploading to AnkiWeb..."
 
-#: ../dtop/aqt/main.py:938
+#: ../dtop/aqt/main.py:947
 msgid "Used on cards but missing from media folder:"
 msgstr "Used on cards but missing from media folder:"
 
@@ -3768,7 +3780,7 @@ msgstr "User 1"
 msgid "Version %s"
 msgstr "Version %s"
 
-#: ../dtop/aqt/main.py:449
+#: ../dtop/aqt/main.py:458
 msgid "Waiting for editing to finish."
 msgstr "Waiting for editing to finish."
 
@@ -3894,7 +3906,7 @@ msgstr ""
 "Your changes will affect multiple decks. If you wish to change only the "
 "current deck, please add a new options group first."
 
-#: ../dtop/aqt/main.py:303
+#: ../dtop/aqt/main.py:312
 msgid ""
 "Your collection file appears to be corrupt. This can happen when the file is "
 "copied or moved while Anki is open, or when the collection is stored on a "
