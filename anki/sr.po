@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: anki\n"
 "Report-Msgid-Bugs-To: FULL NAME <EMAIL@ADDRESS>\n"
-"POT-Creation-Date: 2013-10-22 14:46+0900\n"
+"POT-Creation-Date: 2013-10-26 10:59+0900\n"
 "PO-Revision-Date: 2013-08-19 15:40+0000\n"
 "Last-Translator: Snezana <pismo4you@gmail.com>\n"
 "Language-Team: Serbian <sr@li.org>\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
 "n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
-"X-Launchpad-Export-Date: 2013-10-23 04:39+0000\n"
+"X-Launchpad-Export-Date: 2013-10-27 05:54+0000\n"
 "X-Generator: Launchpad (build 16810)\n"
 
 #: ../dtop/aqt/sound.py:18
@@ -58,6 +58,11 @@ msgstr "% тачних"
 msgid "%(a)0.1f %(b)s/day"
 msgstr "%(a)0.1f %(b)s/ дневно"
 
+#: ../dtop/anki/stats.py:359
+#, python-format
+msgid "%(a)0.1fs (%(b)s)"
+msgstr ""
+
 #: ../dtop/aqt/browser.py:1316
 #, python-format
 msgid "%(a)d of %(b)d note updated"
@@ -77,7 +82,7 @@ msgid "%(tot)s %(unit)s"
 msgstr "%(tot)s %(unit)s"
 
 #: ../dtop/anki/stats.py:236 ../dtop/aqt/clayout.py:139
-#: ../dtop/aqt/main.py:992
+#: ../dtop/aqt/main.py:1001
 #, python-format
 msgid "%d card"
 msgid_plural "%d cards"
@@ -85,7 +90,7 @@ msgstr[0] "%d карата"
 msgstr[1] "%d карте"
 msgstr[2] "%d карата"
 
-#: ../dtop/aqt/main.py:1001
+#: ../dtop/aqt/main.py:1010
 #, python-format
 msgid "%d card deleted."
 msgid_plural "%d cards deleted."
@@ -279,7 +284,7 @@ msgstr[0] "%s месец"
 msgstr[1] "%s месеца"
 msgstr[2] "%s месеци"
 
-#: ../dtop/anki/utils.py:35 ../dtop/aqt/main.py:820
+#: ../dtop/anki/utils.py:35 ../dtop/aqt/main.py:829
 #, python-format
 msgid "%s second"
 msgid_plural "%s seconds"
@@ -295,7 +300,7 @@ msgstr[0] "%s секунда"
 msgstr[1] "%s секунде"
 msgstr[2] "%s секунди"
 
-#: ../dtop/aqt/main.py:993
+#: ../dtop/aqt/main.py:1002
 #, python-format
 msgid "%s to delete:"
 msgstr "%s за брисање:"
@@ -645,7 +650,7 @@ msgstr "<h1>Anki је ажуриран</h1>Објављен је Anki %s.<br><br
 msgid "<ignored>"
 msgstr "<игнорисано>"
 
-#: ../dtop/aqt/main.py:1070
+#: ../dtop/aqt/main.py:1079
 msgid "<non-unicode text>"
 msgstr "<текст није у Unicode>"
 
@@ -789,7 +794,7 @@ msgstr ""
 msgid "Allow HTML in fields"
 msgstr "Дозволи коришћење HTML у пољима"
 
-#: ../dtop/aqt/errors.py:66
+#: ../dtop/aqt/errors.py:75
 #, python-format
 msgid ""
 "An error occurred in an add-on.<br>\n"
@@ -803,7 +808,7 @@ msgstr ""
 msgid "An error occurred while opening %s"
 msgstr "Грешка при отварању %s"
 
-#: ../dtop/aqt/errors.py:59
+#: ../dtop/aqt/errors.py:68
 msgid ""
 "An error occurred. It may have been caused by a harmless bug, <br>\n"
 "or your deck may have a problem.\n"
@@ -1545,7 +1550,7 @@ msgstr "Шпил"
 msgid "Deck Override"
 msgstr "Редефиниши шпил"
 
-#: ../dtop/aqt/main.py:1134
+#: ../dtop/aqt/main.py:1142
 msgid "Deck will be imported when a profile is opened."
 msgstr "Шпил ће бити увезен после отварања профила."
 
@@ -1579,7 +1584,7 @@ msgstr "Избриши"
 msgid "Delete %s?"
 msgstr "Избриши %s?"
 
-#: ../dtop/aqt/main.py:995
+#: ../dtop/aqt/main.py:1004
 msgid "Delete Cards"
 msgstr "Избриши карте"
 
@@ -1587,7 +1592,7 @@ msgstr "Избриши карте"
 msgid "Delete Deck"
 msgstr "Избриши шпил"
 
-#: ../dtop/aqt/main.py:999
+#: ../dtop/aqt/main.py:1008
 msgid "Delete Empty"
 msgstr "Избриши празне"
 
@@ -1603,7 +1608,7 @@ msgstr "Избриши белешке"
 msgid "Delete Tags"
 msgstr "Избриши ознаке"
 
-#: ../dtop/aqt/main.py:954
+#: ../dtop/aqt/main.py:963
 msgid "Delete Unused"
 msgstr "Избриши некоришћене"
 
@@ -1625,7 +1630,7 @@ msgstr "Да избришем овај тип белешке и све карт�
 msgid "Delete this unused note type?"
 msgstr "Да избришем овај некоришћени тип белешке?"
 
-#: ../dtop/aqt/main.py:966
+#: ../dtop/aqt/main.py:975
 msgid "Delete unused media?"
 msgstr "Да избришем некоришћени тип медија датотеке?"
 
@@ -1673,7 +1678,7 @@ msgstr[0] "Избрисана %d белешка са погрешним поље
 msgstr[1] "Избрисане %d белешке са погрешним пољем рачуна."
 msgstr[2] "Избрисано %d бележака са погрешним пољем рачуна."
 
-#: ../dtop/aqt/main.py:972
+#: ../dtop/aqt/main.py:981
 msgid "Deleted."
 msgstr "Избрисано."
 
@@ -1965,7 +1970,7 @@ msgstr "Филтер:"
 msgid "Filtered"
 msgstr "Филтрирано"
 
-#: ../dtop/aqt/main.py:763 ../dtop/aqt/main.py:765
+#: ../dtop/aqt/main.py:772 ../dtop/aqt/main.py:774
 #, python-format
 msgid "Filtered Deck %d"
 msgstr "Филтриран је шпил %d"
@@ -2194,12 +2199,12 @@ msgstr "Опције увоза"
 msgid "Importing complete."
 msgstr "Завршен увоз."
 
-#: ../dtop/aqt/main.py:932
+#: ../dtop/aqt/main.py:941
 msgid "In media folder but not used by any cards:"
 msgstr ""
 "Постоји у фасцикли за медија датотеке, али се не користи у ниједној карти:"
 
-#: ../dtop/aqt/main.py:821
+#: ../dtop/aqt/main.py:830
 #, python-format
 msgid ""
 "In order to ensure your collection works correctly when moved between "
@@ -2568,7 +2573,7 @@ msgstr "Никакве карте још нису обавезне."
 msgid "No cards matched the criteria you provided."
 msgstr "Нема карата које одговарају задатим критеријумима."
 
-#: ../dtop/aqt/main.py:988
+#: ../dtop/aqt/main.py:997
 msgid "No empty cards."
 msgstr "Нема празних карата."
 
@@ -2576,7 +2581,7 @@ msgstr "Нема празних карата."
 msgid "No mature cards were studied today."
 msgstr "Нема доспелих карата за изучавање данас."
 
-#: ../dtop/aqt/main.py:941
+#: ../dtop/aqt/main.py:950
 msgid "No unused or missing files found."
 msgstr "Нема некоришћених или непостојећих датотека."
 
@@ -2680,7 +2685,7 @@ msgstr ""
 msgid "Open"
 msgstr "Отвори"
 
-#: ../dtop/aqt/main.py:355
+#: ../dtop/aqt/main.py:364
 msgid "Optimizing..."
 msgstr "Оптимизација..."
 
@@ -2782,7 +2787,7 @@ msgstr "Најпре додај нову врсту белешке."
 msgid "Please be patient; this can take a while."
 msgstr "Молимо будите стрпљиви, ово може потрајати."
 
-#: ../dtop/aqt/errors.py:57
+#: ../dtop/aqt/errors.py:64
 msgid ""
 "Please connect a microphone, and ensure other programs are not using the "
 "audio device."
@@ -2795,17 +2800,17 @@ msgid "Please edit this note and add some cloze deletions. (%s)"
 msgstr ""
 "Молимо уредите ову белешку, додајући неколико пропуста за попуњавање. (%s)"
 
-#: ../dtop/aqt/main.py:1138
+#: ../dtop/aqt/main.py:1146
 msgid "Please ensure a profile is open and Anki is not busy, then try again."
 msgstr ""
 "Уверите се да је профил отворен и да Anki није заузет, а затим покушајте "
 "поново."
 
-#: ../dtop/aqt/errors.py:53
+#: ../dtop/aqt/errors.py:60
 msgid "Please install PyAudio"
 msgstr "Молимо, инсталирајте PyAudio"
 
-#: ../dtop/aqt/errors.py:55
+#: ../dtop/aqt/errors.py:62
 msgid "Please install mplayer"
 msgstr "Молимо, инсталирајте mplayer"
 
@@ -2817,7 +2822,7 @@ msgstr "На почетку,  прво отворите профил."
 msgid "Please run Tools>Empty Cards"
 msgstr "Покрените Алатке>Празне карте"
 
-#: ../dtop/aqt/main.py:387
+#: ../dtop/aqt/main.py:396
 msgid "Please select a deck."
 msgstr "Изаберите шпил."
 
@@ -2833,7 +2838,7 @@ msgstr "Одаберите нешто."
 msgid "Please upgrade to the latest version of Anki."
 msgstr "Ажурирајте Anki до последње верзије."
 
-#: ../dtop/aqt/main.py:740
+#: ../dtop/aqt/main.py:749
 msgid "Please use File>Import to import this file."
 msgstr "За увоз ове датотеке, користите Датотека>Увоз."
 
@@ -3014,7 +3019,7 @@ msgstr "Измени редослед"
 msgid "Reschedule cards based on my answers in this deck"
 msgstr "Измени редослед картица на основу мојих одговора у овом шпилу."
 
-#: ../dtop/aqt/main.py:450
+#: ../dtop/aqt/main.py:459
 msgid "Resume Now"
 msgstr "Настави сад"
 
@@ -3022,7 +3027,7 @@ msgstr "Настави сад"
 msgid "Reverse text direction (RTL)"
 msgstr "Смер текста с десна на лево (RTL)"
 
-#: ../dtop/aqt/main.py:661
+#: ../dtop/aqt/main.py:670
 #, python-format
 msgid "Reverted to state prior to '%s'."
 msgstr "Врати на стање пре '%s'."
@@ -3156,7 +3161,7 @@ msgstr ""
 msgid "Shift position of existing cards"
 msgstr "Промени позицију других карата"
 
-#: ../dtop/aqt/deckbrowser.py:339 ../dtop/aqt/main.py:475
+#: ../dtop/aqt/deckbrowser.py:339 ../dtop/aqt/main.py:484
 #: ../dtop/aqt/overview.py:199 ../dtop/aqt/reviewer.py:587
 #: ../dtop/aqt/reviewer.py:597 ../dtop/aqt/reviewer.py:655
 #: ../dtop/aqt/toolbar.py:45 ../dtop/aqt/toolbar.py:46
@@ -3490,6 +3495,13 @@ msgstr "Број понављања планираних у будућности
 msgid "The number of times you have pressed each button."
 msgstr "Колико пута сте притиснули свако дугме."
 
+#: ../dtop/aqt/errors.py:48
+msgid ""
+"The permissions on your system's temporary folder are incorrect, and Anki is "
+"not able to correct them automatically. Please search for 'temp folder' in "
+"the Anki manual for more information."
+msgstr ""
+
 #: ../dtop/aqt/importing.py:318
 msgid "The provided file is not a valid .apkg file."
 msgstr ""
@@ -3499,7 +3511,7 @@ msgid ""
 "The provided search did not match any cards. Would you like to revise it?"
 msgstr "Нема картица које задовољавају упит. Желите ли да задате нове?"
 
-#: ../dtop/aqt/main.py:903
+#: ../dtop/aqt/main.py:912
 msgid ""
 "The requested change will require a full upload of the database when you "
 "next synchronize your collection. If you have reviews or other changes "
@@ -3716,11 +3728,11 @@ msgstr "Одвезано"
 msgid "Underline text (Ctrl+U)"
 msgstr "Подвучено (Ctrl+U)"
 
-#: ../dtop/aqt/main.py:672
+#: ../dtop/aqt/main.py:681
 msgid "Undo"
 msgstr "Опозови"
 
-#: ../dtop/aqt/main.py:667
+#: ../dtop/aqt/main.py:676
 #, python-format
 msgid "Undo %s"
 msgstr "Опозови %s"
@@ -3771,7 +3783,7 @@ msgstr "Учитај на AnkiWeb"
 msgid "Uploading to AnkiWeb..."
 msgstr "Учитавање на AnkiWeb..."
 
-#: ../dtop/aqt/main.py:938
+#: ../dtop/aqt/main.py:947
 msgid "Used on cards but missing from media folder:"
 msgstr "Коришћено на картама, али недостаје у фасцикли за слике и звуке:"
 
@@ -3784,7 +3796,7 @@ msgstr "Корисник 1"
 msgid "Version %s"
 msgstr "Верзија %s"
 
-#: ../dtop/aqt/main.py:449
+#: ../dtop/aqt/main.py:458
 msgid "Waiting for editing to finish."
 msgstr "Очекивање завршетка уређивања."
 
@@ -3906,7 +3918,7 @@ msgstr ""
 "Промена ће утицати на више шпилова. Ако желите да промените само тренутни "
 "шпил, додајте прво нову групу опција."
 
-#: ../dtop/aqt/main.py:303
+#: ../dtop/aqt/main.py:312
 msgid ""
 "Your collection file appears to be corrupt. This can happen when the file is "
 "copied or moved while Anki is open, or when the collection is stored on a "

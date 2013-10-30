@@ -14,15 +14,15 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Anki Japanese Translation v0.2\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2013-10-22 14:46+0900\n"
-"PO-Revision-Date: 2013-10-22 08:53+0000\n"
+"POT-Creation-Date: 2013-10-26 10:59+0900\n"
+"PO-Revision-Date: 2013-10-26 02:40+0000\n"
 "Last-Translator: luminousspice <Unknown>\n"
 "Language-Team: Jarvik7 <jarvik7@gmail.com>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Launchpad-Export-Date: 2013-10-23 04:38+0000\n"
+"X-Launchpad-Export-Date: 2013-10-27 05:53+0000\n"
 "X-Generator: Launchpad (build 16810)\n"
 "Language: ja_JP\n"
 
@@ -63,6 +63,11 @@ msgstr "% 正解"
 msgid "%(a)0.1f %(b)s/day"
 msgstr "%(a)0.1f %(b)s/日"
 
+#: ../dtop/anki/stats.py:359
+#, python-format
+msgid "%(a)0.1fs (%(b)s)"
+msgstr "%(a)0.1f 秒 (%(b)s)"
+
 #: ../dtop/aqt/browser.py:1316
 #, python-format
 msgid "%(a)d of %(b)d note updated"
@@ -80,13 +85,13 @@ msgid "%(tot)s %(unit)s"
 msgstr "%(tot)s %(unit)s"
 
 #: ../dtop/anki/stats.py:236 ../dtop/aqt/clayout.py:139
-#: ../dtop/aqt/main.py:992
+#: ../dtop/aqt/main.py:1001
 #, python-format
 msgid "%d card"
 msgid_plural "%d cards"
 msgstr[0] "%d 枚のカード"
 
-#: ../dtop/aqt/main.py:1001
+#: ../dtop/aqt/main.py:1010
 #, python-format
 msgid "%d card deleted."
 msgid_plural "%d cards deleted."
@@ -236,7 +241,7 @@ msgid "%s month<!--after-->"
 msgid_plural "%s months<!--after-->"
 msgstr[0] "%s か月<!--after-->"
 
-#: ../dtop/anki/utils.py:35 ../dtop/aqt/main.py:820
+#: ../dtop/anki/utils.py:35 ../dtop/aqt/main.py:829
 #, python-format
 msgid "%s second"
 msgid_plural "%s seconds"
@@ -248,7 +253,7 @@ msgid "%s second<!--after-->"
 msgid_plural "%s seconds<!--after-->"
 msgstr[0] "%s 秒<!--after-->"
 
-#: ../dtop/aqt/main.py:993
+#: ../dtop/aqt/main.py:1002
 #, python-format
 msgid "%s to delete:"
 msgstr "%s を削除します:"
@@ -587,7 +592,7 @@ msgstr "<h1>Anki アップデート</h1>Anki %s がリリースされました�
 msgid "<ignored>"
 msgstr "<無視されています>"
 
-#: ../dtop/aqt/main.py:1070
+#: ../dtop/aqt/main.py:1079
 msgid "<non-unicode text>"
 msgstr "<Unicode ではないテキスト>"
 
@@ -722,7 +727,7 @@ msgstr "このプロファイルのカードやノート、画像や音声など
 msgid "Allow HTML in fields"
 msgstr "フィールドに HTML を使う"
 
-#: ../dtop/aqt/errors.py:66
+#: ../dtop/aqt/errors.py:75
 #, python-format
 msgid ""
 "An error occurred in an add-on.<br>\n"
@@ -736,7 +741,7 @@ msgstr ""
 msgid "An error occurred while opening %s"
 msgstr "%s を開いた時にエラーが発生しました。"
 
-#: ../dtop/aqt/errors.py:59
+#: ../dtop/aqt/errors.py:68
 msgid ""
 "An error occurred. It may have been caused by a harmless bug, <br>\n"
 "or your deck may have a problem.\n"
@@ -1463,7 +1468,7 @@ msgstr "単語帳"
 msgid "Deck Override"
 msgstr "単語帳を指定"
 
-#: ../dtop/aqt/main.py:1134
+#: ../dtop/aqt/main.py:1142
 msgid "Deck will be imported when a profile is opened."
 msgstr "プロファイルを開いた時に単語帳を読み込みます。"
 
@@ -1497,7 +1502,7 @@ msgstr "削除"
 msgid "Delete %s?"
 msgstr "%s を削除しますか?"
 
-#: ../dtop/aqt/main.py:995
+#: ../dtop/aqt/main.py:1004
 msgid "Delete Cards"
 msgstr "カードを削除する"
 
@@ -1505,7 +1510,7 @@ msgstr "カードを削除する"
 msgid "Delete Deck"
 msgstr "単語帳を削除"
 
-#: ../dtop/aqt/main.py:999
+#: ../dtop/aqt/main.py:1008
 msgid "Delete Empty"
 msgstr "白紙を削除する"
 
@@ -1521,7 +1526,7 @@ msgstr "ノートを削除する"
 msgid "Delete Tags"
 msgstr "タグを削除"
 
-#: ../dtop/aqt/main.py:954
+#: ../dtop/aqt/main.py:963
 msgid "Delete Unused"
 msgstr "未使用のファイルを削除する"
 
@@ -1543,7 +1548,7 @@ msgstr "このノートタイプとその全てのカードを削除してもよ
 msgid "Delete this unused note type?"
 msgstr "この未使用ノートタイプを削除しますか。"
 
-#: ../dtop/aqt/main.py:966
+#: ../dtop/aqt/main.py:975
 msgid "Delete unused media?"
 msgstr "未使用のメディアを削除しますか。"
 
@@ -1581,7 +1586,7 @@ msgid "Deleted %d note with wrong field count."
 msgid_plural "Deleted %d notes with wrong field count."
 msgstr[0] "間違ったフィールド数を持つ %d 個のノートを削除しました。"
 
-#: ../dtop/aqt/main.py:972
+#: ../dtop/aqt/main.py:981
 msgid "Deleted."
 msgstr "削除しました。"
 
@@ -1870,7 +1875,7 @@ msgstr "フィルター："
 msgid "Filtered"
 msgstr "フィルター"
 
-#: ../dtop/aqt/main.py:763 ../dtop/aqt/main.py:765
+#: ../dtop/aqt/main.py:772 ../dtop/aqt/main.py:774
 #, python-format
 msgid "Filtered Deck %d"
 msgstr "フィルター単語帳の %d"
@@ -2095,11 +2100,11 @@ msgstr "読み込みオプション"
 msgid "Importing complete."
 msgstr "読み込みが完了しました。"
 
-#: ../dtop/aqt/main.py:932
+#: ../dtop/aqt/main.py:941
 msgid "In media folder but not used by any cards:"
 msgstr "カードに未使用で、メディアフォルダーに存在するファイル:"
 
-#: ../dtop/aqt/main.py:821
+#: ../dtop/aqt/main.py:830
 #, python-format
 msgid ""
 "In order to ensure your collection works correctly when moved between "
@@ -2479,7 +2484,7 @@ msgstr "期日に達したカードはありません。"
 msgid "No cards matched the criteria you provided."
 msgstr "指定した条件に一致するカードはありませんでした。"
 
-#: ../dtop/aqt/main.py:988
+#: ../dtop/aqt/main.py:997
 msgid "No empty cards."
 msgstr "白紙はありません。"
 
@@ -2487,7 +2492,7 @@ msgstr "白紙はありません。"
 msgid "No mature cards were studied today."
 msgstr "今日は熟知なカードを学習しませんでした。"
 
-#: ../dtop/aqt/main.py:941
+#: ../dtop/aqt/main.py:950
 msgid "No unused or missing files found."
 msgstr "未使用のファイル、行方不明のファイルはありませんでした。"
 
@@ -2585,7 +2590,7 @@ msgstr ""
 msgid "Open"
 msgstr "開く"
 
-#: ../dtop/aqt/main.py:355
+#: ../dtop/aqt/main.py:364
 msgid "Optimizing..."
 msgstr "最適化しています..."
 
@@ -2687,7 +2692,7 @@ msgstr "まず別のノートタイプを追加してください。"
 msgid "Please be patient; this can take a while."
 msgstr "しばらくお待ちください。"
 
-#: ../dtop/aqt/errors.py:57
+#: ../dtop/aqt/errors.py:64
 msgid ""
 "Please connect a microphone, and ensure other programs are not using the "
 "audio device."
@@ -2698,15 +2703,15 @@ msgstr "マイクを接続して、他のプログラムがオーディオデバ
 msgid "Please edit this note and add some cloze deletions. (%s)"
 msgstr "このノートを編集して、穴埋めを追加してください。(%s)"
 
-#: ../dtop/aqt/main.py:1138
+#: ../dtop/aqt/main.py:1146
 msgid "Please ensure a profile is open and Anki is not busy, then try again."
 msgstr "プロファイルが開いていて、Anki は処理中でないことを確認してから、もう一度実行してください。"
 
-#: ../dtop/aqt/errors.py:53
+#: ../dtop/aqt/errors.py:60
 msgid "Please install PyAudio"
 msgstr "PyAudio をインストールしてください"
 
-#: ../dtop/aqt/errors.py:55
+#: ../dtop/aqt/errors.py:62
 msgid "Please install mplayer"
 msgstr "mplayer をインストールしてください"
 
@@ -2718,7 +2723,7 @@ msgstr "まずプロファイルを開いてください。"
 msgid "Please run Tools>Empty Cards"
 msgstr "[ツール] から [白紙] を実行してください。"
 
-#: ../dtop/aqt/main.py:387
+#: ../dtop/aqt/main.py:396
 msgid "Please select a deck."
 msgstr "単語帳を選択してください。"
 
@@ -2734,7 +2739,7 @@ msgstr "何かを選択してください。"
 msgid "Please upgrade to the latest version of Anki."
 msgstr "Anki に最新バージョンにアップグレードしてください。"
 
-#: ../dtop/aqt/main.py:740
+#: ../dtop/aqt/main.py:749
 msgid "Please use File>Import to import this file."
 msgstr "このファイルを読み込むには、 [ファイル] から [読み込む] を実行してください。"
 
@@ -2912,7 +2917,7 @@ msgstr "次の解答時刻を再計算"
 msgid "Reschedule cards based on my answers in this deck"
 msgstr "この単語帳の解答に基づいてカードをスケジュールし直す"
 
-#: ../dtop/aqt/main.py:450
+#: ../dtop/aqt/main.py:459
 msgid "Resume Now"
 msgstr "学習し続ける"
 
@@ -2920,7 +2925,7 @@ msgstr "学習し続ける"
 msgid "Reverse text direction (RTL)"
 msgstr "右から左入力 (RTL)"
 
-#: ../dtop/aqt/main.py:661
+#: ../dtop/aqt/main.py:670
 #, python-format
 msgid "Reverted to state prior to '%s'."
 msgstr "「%s」より前の状態に戻りました。"
@@ -3049,7 +3054,7 @@ msgstr "シフトキーを押したまま起動しましたので、自動的な
 msgid "Shift position of existing cards"
 msgstr "既存のカードの順序を移動する"
 
-#: ../dtop/aqt/deckbrowser.py:339 ../dtop/aqt/main.py:475
+#: ../dtop/aqt/deckbrowser.py:339 ../dtop/aqt/main.py:484
 #: ../dtop/aqt/overview.py:199 ../dtop/aqt/reviewer.py:587
 #: ../dtop/aqt/reviewer.py:597 ../dtop/aqt/reviewer.py:655
 #: ../dtop/aqt/toolbar.py:45 ../dtop/aqt/toolbar.py:46
@@ -3377,6 +3382,16 @@ msgstr "復習期日が来るカードの枚数"
 msgid "The number of times you have pressed each button."
 msgstr "各ボタンを押した回数"
 
+#: ../dtop/aqt/errors.py:48
+msgid ""
+"The permissions on your system's temporary folder are incorrect, and Anki is "
+"not able to correct them automatically. Please search for 'temp folder' in "
+"the Anki manual for more information."
+msgstr ""
+"お使いになっているシステムの temp フォルダ (一時フォルダ) "
+"のパーミッションが間違っています。Ankiは自動的に訂正できません。更に詳しい情報をご覧になるには、Anki マニュアルを 'temp folder' "
+"で検索してください。"
+
 #: ../dtop/aqt/importing.py:318
 msgid "The provided file is not a valid .apkg file."
 msgstr "指定したファイルは正当な .apkg ファイルではありません。"
@@ -3386,7 +3401,7 @@ msgid ""
 "The provided search did not match any cards. Would you like to revise it?"
 msgstr "指定した検索項目は、どのカードにも一致しませんでした。検索項目を変えてみてください。"
 
-#: ../dtop/aqt/main.py:903
+#: ../dtop/aqt/main.py:912
 msgid ""
 "The requested change will require a full upload of the database when you "
 "next synchronize your collection. If you have reviews or other changes "
@@ -3589,11 +3604,11 @@ msgstr "延期を解除"
 msgid "Underline text (Ctrl+U)"
 msgstr "下線 (Ctrl+U)"
 
-#: ../dtop/aqt/main.py:672
+#: ../dtop/aqt/main.py:681
 msgid "Undo"
 msgstr "元に戻す"
 
-#: ../dtop/aqt/main.py:667
+#: ../dtop/aqt/main.py:676
 #, python-format
 msgid "Undo %s"
 msgstr "元に戻す - %s"
@@ -3644,7 +3659,7 @@ msgstr "AnkiWeb にアップロード"
 msgid "Uploading to AnkiWeb..."
 msgstr "AnkiWeb にアップロード中..."
 
-#: ../dtop/aqt/main.py:938
+#: ../dtop/aqt/main.py:947
 msgid "Used on cards but missing from media folder:"
 msgstr "カードに使用中で、メディアフォルダーに存在しないファイル:"
 
@@ -3657,7 +3672,7 @@ msgstr "ユーザー 1"
 msgid "Version %s"
 msgstr "バージョン %s"
 
-#: ../dtop/aqt/main.py:449
+#: ../dtop/aqt/main.py:458
 msgid "Waiting for editing to finish."
 msgstr "編集が終わるのを待っています。"
 
@@ -3766,7 +3781,7 @@ msgid ""
 "current deck, please add a new options group first."
 msgstr "この変更は複数の単語帳に影響が及びます。現在の単語帳のみに変更を加えたい時には、まず最初にオプショングループを新規追加してください。"
 
-#: ../dtop/aqt/main.py:303
+#: ../dtop/aqt/main.py:312
 msgid ""
 "Your collection file appears to be corrupt. This can happen when the file is "
 "copied or moved while Anki is open, or when the collection is stored on a "
