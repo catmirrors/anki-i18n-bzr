@@ -15,15 +15,15 @@ msgstr ""
 "Project-Id-Version: ankiqt_de_DE\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2013-12-04 12:13+0900\n"
-"PO-Revision-Date: 2013-12-02 18:21+0000\n"
+"PO-Revision-Date: 2013-12-04 19:29+0000\n"
 "Last-Translator: Thomas Kahn <thomas_k4hn@hotmail.com>\n"
 "Language-Team: polski <pl@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Launchpad-Export-Date: 2013-12-04 05:36+0000\n"
-"X-Generator: Launchpad (build 16861)\n"
+"X-Launchpad-Export-Date: 2013-12-05 05:34+0000\n"
+"X-Generator: Launchpad (build 16863)\n"
 "Language: \n"
 
 #: ../dtop/aqt/sound.py:18
@@ -204,7 +204,7 @@ msgstr "Kopie von %s"
 msgid "%s day"
 msgid_plural "%s days"
 msgstr[0] "%s Tag"
-msgstr[1] "%s Tagen"
+msgstr[1] "%s Tage"
 
 #: ../dtop/anki/utils.py:61
 #, python-format
@@ -653,8 +653,8 @@ msgid ""
 "A card's <i>ease</i> is the size of the next interval when you answer "
 "\"good\" on a review."
 msgstr ""
-"Die <i>Leichtigkeit</i> einer Karte ist das Intervall, welches bei der "
-"Wertung \"gut\" angewandt wird."
+"Die <i>Leichtigkeit</i> einer Karte ist der Faktor, um den das letzte "
+"Intervall erhöht wird, wenn Sie eine Wiederholung als \"gut\" bewerten."
 
 #: ../dtop/aqt/exporting.py:97
 msgid "A file called collection.apkg was saved on your desktop."
@@ -750,11 +750,11 @@ msgstr "Heute fehlgeschlagen"
 #: ../dtop/anki/stats.py:167
 #, python-format
 msgid "Again count: %s"
-msgstr "Wiederholungen: %s"
+msgstr "Falsch: %s"
 
 #: ../dtop/aqt/exporting.py:30
 msgid "All Decks"
-msgstr "Alle Kartenstapel"
+msgstr "Alle Stapel"
 
 #: ../dtop/aqt/browser.py:1290
 msgid "All Fields"
@@ -798,14 +798,15 @@ msgid ""
 "<p>If that doesn't fix the problem, please copy the following<br>\n"
 "into a bug report:"
 msgstr ""
-"Es ist ein Fehler aufgetreten. Uhrsache könnte ein harmloser "
-"Programmierfehler sein, \n"
-"oder es liegt ein Problem mit Ihrem Kartenstapel vor.\n"
-"<p>Um sicherzugehen, dass der Fehler nicht bei Ihrem Stapel liegt, führen "
-"Sie bitte\n"
+"Es ist ein Fehler aufgetreten. Die Ursache könnte ein Programmierfehler in "
+"Anki sein, \n"
+"oder es liegt ein Problem mit Ihrem Stapel vor.\n"
+"<p>Um sicherzustellen, dass der Fehler nicht durch Ihren Stapel verursacht "
+"wird, führen Sie bitte\n"
 "<b>Werkzeuge &gt; Datenbank prüfen</b> aus.\n"
-"<p>Sollte dies den Fehler nicht beheben, melden Sie bitte den Fehler<br>\n"
-"und kopieren dafür die folgenden Zeilen:"
+"<p>Sollte der Fehler dadurch nicht behoben werden, melden Sie bitte den "
+"Fehler<br>\n"
+"unter Angabe der folgenden Informationen:"
 
 #: ../dtop/aqt/stats.py:66
 msgid "An image was saved to your desktop."
@@ -837,7 +838,7 @@ msgstr ""
 
 #: ../dtop/anki/exporting.py:104
 msgid "Anki 2.0 Deck"
-msgstr "Anki 2.0-Kartenstapel"
+msgstr "Anki 2.0-Stapel"
 
 #: ../dtop/aqt/upgrade.py:65
 msgid ""
@@ -845,9 +846,9 @@ msgid ""
 "please open them in Anki 1.2 to upgrade them, and then import them into Anki "
 "2.0."
 msgstr ""
-"Anki 2.0 kann nur Kartenstapel aus Anki 1.2 automatisch aktualisieren. Wenn "
-"Sie ältere Stapel laden möchten, öffnen Sie diese zunächst mit Anki 1.2 und "
-"importieren sie danach in Anki 2.0."
+"Anki 2.0 kann nur Stapel aus Anki 1.2 automatisch aktualisieren. Wenn Sie "
+"Stapel aus älteren Anki-Versionen in Anki 2.0 verwenden möchten, öffnen Sie "
+"diese zunächst mit Anki 1.2 und importieren Sie sie danach in Anki 2.0."
 
 #: ../dtop/anki/exporting.py:215
 msgid "Anki Deck Package"
@@ -882,8 +883,8 @@ msgid ""
 "Anki wasn't able to load your old config file. Please use File>Import to "
 "import your decks from previous Anki versions."
 msgstr ""
-"Anki konnte Ihre alte Konfigurationsdatei nicht öffnen. Um Kartenstapel aus "
-"einer früheren Anki-Version zu übernehmen, wählen Sie Datei>Importieren."
+"Anki konnte Ihre alte Konfigurationsdatei nicht öffnen. Um Stapel aus einer "
+"früheren Anki-Version zu übernehmen, wählen Sie Datei>Importieren."
 
 #: ../dtop/aqt/sync.py:85
 msgid "AnkiWeb ID or password was incorrect; please try again."
@@ -920,7 +921,7 @@ msgstr "Antwort"
 
 #: ../dtop/anki/stats.py:517
 msgid "Answer Buttons"
-msgstr "Antwortschaltflächen"
+msgstr "Bewertung"
 
 #: ../dtop/anki/stats.py:293 ../dtop/anki/stats.py:525
 #: ../dtop/anki/stats.py:619
@@ -1085,11 +1086,15 @@ msgstr "Notiz zurückstellen"
 
 #: ../dtop/aqt/forms/dconf.py:345
 msgid "Bury related new cards until the next day"
-msgstr "Zugehörige neue Karten bis zum Folgetag zurückstellen"
+msgstr ""
+"Verwandte neue Karten nicht am selben Tag lernen, sondern bis zum Folgetag "
+"zurückstellen"
 
 #: ../dtop/aqt/forms/dconf.py:356
 msgid "Bury related reviews until the next day"
-msgstr "Zugehörige neue Wiederholungen bis zum Folgetag zurückstellen"
+msgstr ""
+"Verwandte Karten nicht am selben Tag wiederholen, sondern bis zum Folgetag "
+"zurückstellen"
 
 #: ../dtop/aqt/importing.py:107
 msgid ""
@@ -1166,7 +1171,7 @@ msgstr "Karten"
 
 #: ../dtop/anki/stats.py:676
 msgid "Cards Types"
-msgstr "Kartentypen"
+msgstr "Kartenstatus"
 
 #: ../dtop/aqt/browser.py:1106
 msgid "Cards can't be manually moved into a filtered deck."
@@ -1538,7 +1543,7 @@ msgstr "Fehlerbehebung (Konsole)"
 #: ../dtop/aqt/deckbrowser.py:185 ../dtop/aqt/deckchooser.py:25
 #: ../dtop/aqt/forms/importing.py:107
 msgid "Deck"
-msgstr "Kartenstapel"
+msgstr "Stapel"
 
 #: ../dtop/aqt/clayout.py:343
 msgid "Deck Override"
@@ -2387,7 +2392,7 @@ msgstr "Grenzwert für vorzeitiges Lernen"
 #, python-format
 msgid "Learn: %(a)s, Review: %(b)s, Relearn: %(c)s, Filtered: %(d)s"
 msgstr ""
-"Lernen: %(a)s, Wiederholungen: %(b)s, Erneut lernen: %(c)s, Auswahlstapel: "
+"Neu: %(a)s, wiederholt: %(b)s, erneut gelernt: %(c)s, ausgewählte Karten: "
 "%(d)s"
 
 #: ../dtop/anki/stats.py:520 ../dtop/aqt/browser.py:795
@@ -2500,7 +2505,7 @@ msgstr "Neue Karten und Wiederholungen mischen"
 
 #: ../dtop/anki/importing/__init__.py:18
 msgid "Mnemosyne 2.0 Deck (*.db)"
-msgstr "Mnemosyne 2.0-Kartenstapel (*.db)"
+msgstr "Mnemosyne 2.0-Stapel (*.db)"
 
 #: ../dtop/aqt/clayout.py:170 ../dtop/aqt/reviewer.py:588
 msgid "More"
@@ -3077,7 +3082,7 @@ msgstr "Anzahl der Wiederholungen"
 
 #: ../dtop/anki/stats.py:270
 msgid "Review Time"
-msgstr "Zeit für Wiederholungen"
+msgstr "Dauer"
 
 #: ../dtop/aqt/forms/customstudy.py:98
 msgid "Review ahead"
@@ -3097,7 +3102,7 @@ msgstr "Vergessene Karten wiederholen"
 
 #: ../dtop/anki/stats.py:616
 msgid "Review success rate for each hour of the day."
-msgstr "Erfolgsrate für Wiederholungen je nach Uhrzeit"
+msgstr "Erfolgsrate für Wiederholungen nach Uhrzeit"
 
 #: ../dtop/anki/stats.py:50 ../dtop/anki/stats.py:625
 #: ../dtop/aqt/browser.py:491 ../dtop/aqt/forms/dconf.py:357
@@ -3303,7 +3308,7 @@ msgstr "Anfangsposition:"
 
 #: ../dtop/aqt/forms/dconf.py:339
 msgid "Starting ease"
-msgstr "anfänglicher Leichtigkeitsbonus"
+msgstr "Anfängliche Leichtigkeit"
 
 #: ../dtop/aqt/forms/stats.py:77
 msgid "Statistics"
@@ -3536,7 +3541,7 @@ msgstr "Anzahl der in Zukunft anfallenden Wiederholungen."
 
 #: ../dtop/anki/stats.py:518
 msgid "The number of times you have pressed each button."
-msgstr "Anzahl der Benutzungen der einzelnen Schaltflächen."
+msgstr "Wie häufig Sie welche Antwortmöglichkeit gewählt haben."
 
 #: ../dtop/aqt/errors.py:48
 msgid ""
@@ -3574,7 +3579,7 @@ msgstr ""
 
 #: ../dtop/anki/stats.py:311
 msgid "The time taken to answer the questions."
-msgstr "Antwortzeit"
+msgstr "Bis zur Beantwortung der Frage vergangene Zeit."
 
 #: ../dtop/aqt/upgrade.py:199
 #, python-format
@@ -3913,22 +3918,22 @@ msgid ""
 "and\n"
 "media will be synchronized along with your cards when you sync to AnkiWeb."
 msgstr ""
-"Bei der Aktualisierung Ihrer Kartenstapel wird Anki versuchen, alle "
-"Tonaufnahmen und Bilder\n"
+"Bei der Aktualisierung Ihrer Stapel wird Anki versuchen, alle Tonaufnahmen "
+"und Bilder\n"
 "aus den alten Stapeln zu kopieren. Wenn Sie einen eigenen DropBox- oder "
 "Medienordner verwendet\n"
 "haben, kann es sein, dass Ihre Medien bei der Aktualisierung nicht gefunden "
-"werden. Am Ende des\n"
-"Prozesses werden Sie ein Aktualisierungsprotokoll sehen. Wenn Sie "
-"feststellen, dass Medien, die kopiert\n"
-"werden sollten, nicht kopiert wurden, entnehmen Sie weitere Hinweise bitte "
-"dem Leitfaden zur\n"
-"Aktualisierung.\n"
+"werden. Überprüfen Sie\n"
+"deshalb bitte das Aktualisierungsprotokoll, das Ihnen nach der "
+"Aktualisierung angezeigt wird. Wenn Sie\n"
+"feststellen, dass Medien, die kopiert werden sollten, nicht kopiert wurden, "
+"entnehmen Sie weitere\n"
+"Hinweise bitte dem Leitfaden zur Aktualisierung.\n"
 "<p>\n"
-"AnkiWeb unterstützt nun die direkte Synchronisierung von Medien. Dafür sind "
-"keine zusätzlichen Schritte notwendig;\n"
+"AnkiWeb unterstützt inzwischen die direkte Synchronisierung von Medien. "
+"Dafür sind keine zusätzlichen Schritte notwendig;\n"
 "Medien werden gemeinsam mit Ihren Karten synchronisiert, wenn Sie die "
-"Synchronisierung mit AnkiWeb einschalten."
+"Synchronisierung mit AnkiWeb aktivieren."
 
 #: ../dtop/aqt/browser.py:789
 msgid "Whole Collection"
@@ -3958,7 +3963,7 @@ msgstr ""
 #: ../dtop/aqt/deckbrowser.py:173
 #, python-format
 msgid "You have a lot of decks. Please see %(a)s. %(b)s"
-msgstr "Sie haben sehr viele Kartenstapel. Bitte lesen Sie %(a)s. %(b)s"
+msgstr "Sie haben sehr viele Stapel angelegt. Bitte lesen Sie %(a)s. %(b)s"
 
 #: ../dtop/aqt/reviewer.py:768
 msgid "You haven't recorded your voice yet."
@@ -3975,18 +3980,18 @@ msgstr "Junge Karten"
 
 #: ../dtop/anki/stats.py:656
 msgid "Young+Learn"
-msgstr "Junge + neue Karten"
+msgstr "Junge & neue Karten"
 
 #: ../dtop/aqt/upgrade.py:113
 msgid "Your Decks"
-msgstr "Ihre Kartenstapel"
+msgstr "Ihre Stapel"
 
 #: ../dtop/aqt/deckconf.py:102
 msgid ""
 "Your changes will affect multiple decks. If you wish to change only the "
 "current deck, please add a new options group first."
 msgstr ""
-"Ihre Änderungen betreffen mehrere Kartenstapel. Soll nur der aktuelle Stapel "
+"Ihre Änderungen betreffen mehrere Stapel. Soll nur der aktuelle Stapel "
 "angepasst werden, erstellen Sie bitte zunächst eine neue Optionengruppe."
 
 #: ../dtop/aqt/main.py:311
@@ -4095,11 +4100,11 @@ msgstr "d"
 #: ../dtop/aqt/forms/dconf.py:347 ../dtop/aqt/forms/dconf.py:355
 #: ../dtop/aqt/forms/dconf.py:364 ../dtop/aqt/forms/reschedule.py:80
 msgid "days"
-msgstr "Tagen"
+msgstr "Tage"
 
 #: ../dtop/aqt/forms/stats.py:78
 msgid "deck"
-msgstr "Kartenstapel"
+msgstr "Stapel"
 
 #: ../dtop/anki/stats.py:727 ../dtop/aqt/forms/stats.py:82
 msgid "deck life"
