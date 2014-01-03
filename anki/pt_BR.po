@@ -15,15 +15,15 @@ msgstr ""
 "Project-Id-Version: Anki 0.9.7.7\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2013-12-15 00:09+0900\n"
-"PO-Revision-Date: 2013-11-10 04:33+0000\n"
-"Last-Translator: Celio Alves <Unknown>\n"
+"PO-Revision-Date: 2014-01-02 15:56+0000\n"
+"Last-Translator: Manoel Afonso <ayaher.hayer.inaher@gmail.com>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
-"X-Launchpad-Export-Date: 2013-12-15 05:29+0000\n"
-"X-Generator: Launchpad (build 16869)\n"
+"X-Launchpad-Export-Date: 2014-01-03 05:51+0000\n"
+"X-Generator: Launchpad (build 16877)\n"
 "X-Poedit-Country: BRAZIL\n"
 "Language: \n"
 "X-Poedit-Language: Português\n"
@@ -69,7 +69,7 @@ msgstr "%(a)0.1f %(b)s/dia"
 #: ../dtop/anki/stats.py:359
 #, python-format
 msgid "%(a)0.1fs (%(b)s)"
-msgstr ""
+msgstr "%(a)0.1fs (%(b)s)"
 
 #: ../dtop/aqt/browser.py:1319
 #, python-format
@@ -664,6 +664,8 @@ msgid ""
 "A problem occurred while syncing media. Please use Tools>Check Media, then "
 "sync again to correct the issue."
 msgstr ""
+"Um problema ocorreu durante a sincronização. Por favor, vá em "
+"Ferramentas>Verificar Mídia, e sincronize novamente para corrigir o problema."
 
 #: ../dtop/anki/importing/csvfile.py:53
 #, python-format
@@ -1068,7 +1070,7 @@ msgstr "Ocultar"
 
 #: ../dtop/aqt/reviewer.py:687
 msgid "Bury Card"
-msgstr ""
+msgstr "Ocultar Cartão"
 
 #: ../dtop/aqt/reviewer.py:688
 msgid "Bury Note"
@@ -1076,11 +1078,11 @@ msgstr "Ocultar Nota"
 
 #: ../dtop/aqt/forms/dconf.py:345
 msgid "Bury related new cards until the next day"
-msgstr ""
+msgstr "Ocultar cartões relacionados até o próximo dia"
 
 #: ../dtop/aqt/forms/dconf.py:356
 msgid "Bury related reviews until the next day"
-msgstr ""
+msgstr "Ocultar revisões relacionadas até o próximo dia"
 
 #: ../dtop/aqt/importing.py:107
 msgid ""
@@ -1115,7 +1117,7 @@ msgstr "Cartão 2"
 
 #: ../dtop/anki/stats.py:64
 msgid "Card ID"
-msgstr ""
+msgstr "ID do Cartão"
 
 #: ../dtop/aqt/browser.py:1664
 msgid "Card Info (Ctrl+Shift+I)"
@@ -1140,7 +1142,7 @@ msgstr "Tipos de Cartão para %s"
 
 #: ../dtop/aqt/reviewer.py:754
 msgid "Card buried."
-msgstr ""
+msgstr "Cartão ocultado."
 
 #: ../dtop/aqt/reviewer.py:733
 msgid "Card suspended."
@@ -1223,7 +1225,7 @@ msgstr "Alterado"
 
 #: ../dtop/aqt/forms/main.py:142
 msgid "Check &Media..."
-msgstr ""
+msgstr "Verificação e Mídia..."
 
 #: ../dtop/aqt/forms/main.py:143
 msgid "Check the files in the media directory"
@@ -1290,7 +1292,7 @@ msgstr "Vírgula"
 
 #: ../dtop/aqt/forms/preferences.py:230
 msgid "Compress backups (slower)"
-msgstr ""
+msgstr "Comprimir backups (mais lento)"
 
 #: ../dtop/aqt/forms/main.py:137
 msgid "Configure interface language and options"
@@ -1993,19 +1995,19 @@ msgstr "Primeia Revisão"
 #: ../dtop/anki/importing/noteimp.py:114
 #, python-format
 msgid "First field matched: %s"
-msgstr ""
+msgstr "Primeiro campo encontrado: %s"
 
 #: ../dtop/anki/collection.py:752
 #, python-format
 msgid "Fixed %d card with invalid properties."
 msgid_plural "Fixed %d cards with invalid properties."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d cartão com propriedades inválidas foi concertado."
+msgstr[1] "%d cartões com propriedades inválidas foram concertados."
 
 #: ../dtop/anki/collection.py:703
 #, python-format
 msgid "Fixed note type: %s"
-msgstr ""
+msgstr "Tipo de nota corrigida: %s"
 
 #: ../dtop/aqt/clayout.py:166
 msgid "Flip"
@@ -2220,6 +2222,19 @@ msgid ""
 "\n"
 "Difference to correct time: %s."
 msgstr ""
+"Para garantir que a sua coleção funcione corretamente caso seja transferida "
+"entre dispositivos, é preciso que o relógio interno de seu computador esteja "
+"configurado corretamente. O relógio interno pode estar errado mesmo se seu "
+"sistema esteja mostrando a hora local correta.\n"
+"Por favor, abra as configurações do seu computador e verifique o seguinte:\n"
+"\n"
+"- AM/PM\n"
+"- Clock drift\n"
+"- Dia, mês e ano\n"
+"- Fuso horário\n"
+"- Horário de verão\n"
+"\n"
+"Diferença para corrigir o tempo: %s."
 
 #: ../dtop/aqt/forms/exporting.py:77
 msgid "Include media"
@@ -2284,7 +2299,7 @@ msgstr "Código inválido."
 
 #: ../dtop/aqt/main.py:928
 msgid "Invalid encoding; please rename:"
-msgstr ""
+msgstr "Codificação inválida; por favor, renomeie:"
 
 #: ../dtop/aqt/importing.py:338
 msgid "Invalid file. Please restore from backup."
@@ -2299,6 +2314,9 @@ msgid ""
 "Invalid property found on card. Please use Tools>Check Database, and if the "
 "problem comes up again, please ask on the support site."
 msgstr ""
+"Propriedade inválida encontrada no cartão. Por favor, vá em "
+"Ferramentas>Verificar Banco de Dados, e se o problema aparecer de novo, faça "
+"uma pergunta no site de suporte."
 
 #: ../dtop/aqt/browser.py:1310
 msgid "Invalid regular expression."
@@ -2599,7 +2617,7 @@ msgstr "Nota"
 
 #: ../dtop/anki/stats.py:63
 msgid "Note ID"
-msgstr ""
+msgstr "ID nota"
 
 #: ../dtop/anki/stats.py:61
 msgid "Note Type"
@@ -2650,7 +2668,7 @@ msgstr "As notas requerem ao menos um campo."
 
 #: ../dtop/aqt/browser.py:1392
 msgid "Notes tagged."
-msgstr ""
+msgstr "Notas marcadas."
 
 #: ../dtop/aqt/browser.py:1539
 msgid "Nothing"
@@ -2687,6 +2705,8 @@ msgid ""
 "Only one client can access AnkiWeb at a time. If a previous sync failed, "
 "please try again in a few minutes."
 msgstr ""
+"Apenas um cliente pode acessar o AnkiWeb por vez. Se uma sincronização "
+"anterior falhou, por favor tente novamente em alguns minutos."
 
 #: ../dtop/aqt/forms/profiles.py:79
 msgid "Open"
@@ -2747,7 +2767,7 @@ msgstr "Substituir modelo da frente:"
 
 #: ../dtop/anki/importing/__init__.py:16
 msgid "Packaged Anki Deck (*.apkg *.zip)"
-msgstr ""
+msgstr "Pacotes Anki Deck (*.apkg *.zip)"
 
 #: ../dtop/aqt/sync.py:203 ../dtop/aqt/forms/profiles.py:78
 msgid "Password:"
@@ -2953,7 +2973,7 @@ msgstr "Gravando...<br>Tempo: %0.1f"
 
 #: ../dtop/anki/consts.py:87
 msgid "Relative overdueness"
-msgstr ""
+msgstr "Atrasos relativos"
 
 #: ../dtop/anki/stats.py:288 ../dtop/anki/stats.py:302
 #: ../dtop/aqt/browser.py:887
@@ -3236,6 +3256,8 @@ msgstr "Tamanho:"
 #: ../dtop/anki/sched.py:1184
 msgid "Some related or buried cards were delayed until a later session."
 msgstr ""
+"Alguns cartões relacionados ou ocultos foram atrasados até uma próxima "
+"sessão."
 
 #: ../dtop/aqt/forms/preferences.py:233
 msgid "Some settings will take effect after you restart Anki."
@@ -3245,6 +3267,7 @@ msgstr ""
 #: ../dtop/anki/importing/anki2.py:116
 msgid "Some updates were ignored because note type has changed:"
 msgstr ""
+"Algumas atualizações foram ignoradas porque o tipo de nota foi alterado:"
 
 #: ../dtop/aqt/browser.py:484
 msgid "Sort Field"
@@ -3404,7 +3427,7 @@ msgstr "Tab"
 
 #: ../dtop/aqt/browser.py:1361 ../dtop/aqt/browser.py:1384
 msgid "Tag Duplicates"
-msgstr ""
+msgstr "Marcadores duplicados"
 
 #: ../dtop/aqt/forms/dconf.py:366
 msgid "Tag Only"
@@ -3478,6 +3501,8 @@ msgstr "O seguinte caracter não pode ser usado: %s"
 #: ../dtop/aqt/reviewer.py:197
 msgid "The front of this card is empty. Please run Tools>Empty Cards."
 msgstr ""
+"A frente deste cartão está vazia. Por favor, execute Ferramentas>Cartões "
+"Vazios."
 
 #: ../dtop/aqt/about.py:44
 msgid ""
@@ -3511,10 +3536,13 @@ msgid ""
 "not able to correct them automatically. Please search for 'temp folder' in "
 "the Anki manual for more information."
 msgstr ""
+"As permissões na pasta temporária de seu sistema estão incorretas, e por "
+"isso o Anki não pode corrigí-los automáticamente. Por favor, procure por "
+"'pasta temporária' no manual do Anki para mais informações."
 
 #: ../dtop/aqt/importing.py:320
 msgid "The provided file is not a valid .apkg file."
-msgstr ""
+msgstr "O arquivo fornecido não é um arquivo .apkg válido."
 
 #: ../dtop/aqt/dyndeckconf.py:81
 msgid ""
@@ -3679,7 +3707,7 @@ msgstr ""
 
 #: ../dtop/anki/sched.py:1181
 msgid "To see them now, click the Unbury button below."
-msgstr ""
+msgstr "Para vê-los agora, clique no botão Desocultar abaixo."
 
 #: ../dtop/anki/sched.py:1187
 msgid ""
@@ -3738,7 +3766,7 @@ msgstr "Não é possível importar de arquivo somente leitura."
 
 #: ../dtop/aqt/overview.py:195
 msgid "Unbury"
-msgstr ""
+msgstr "Desocultar"
 
 #: ../dtop/aqt/editor.py:372
 msgid "Underline text (Ctrl+U)"
@@ -3768,7 +3796,7 @@ msgstr "Atualizar notas existentes quando o primeiro campo coincidir"
 #: ../dtop/anki/importing/anki2.py:113
 #, python-format
 msgid "Updated %(a)d of %(b)d existing notes."
-msgstr ""
+msgstr "%(a)d de %(b)d notas existentes foram autalizadas."
 
 #: ../dtop/aqt/upgrade.py:198
 msgid "Upgrade Complete"
@@ -3961,7 +3989,7 @@ msgstr ""
 
 #: ../dtop/aqt/sync.py:180
 msgid "Your collection or a media file is too large to sync."
-msgstr ""
+msgstr "Sua coleção ou um arquivo de mídia é grande demais para sincronizar."
 
 #: ../dtop/aqt/sync.py:65
 msgid ""
@@ -4053,7 +4081,7 @@ msgstr "sempre"
 
 #: ../dtop/aqt/browser.py:1388
 msgid "duplicate"
-msgstr ""
+msgstr "duplicata"
 
 #: ../dtop/anki/collection.py:537
 msgid "help"
