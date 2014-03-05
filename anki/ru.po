@@ -3,17 +3,17 @@ msgid ""
 msgstr ""
 "Project-Id-Version: 0.9.9.8.4\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2014-01-22 17:13+0900\n"
-"PO-Revision-Date: 2014-01-21 18:27+0000\n"
-"Last-Translator: Oleg Baykov <krimdono@yandex.ru>\n"
+"POT-Creation-Date: 2014-01-30 00:35+0900\n"
+"PO-Revision-Date: 2014-02-18 20:22+0000\n"
+"Last-Translator: Rodion R. <rodikr2005@yandex.ru>\n"
 "Language-Team: JKL\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
 "n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
-"X-Launchpad-Export-Date: 2014-01-23 05:28+0000\n"
-"X-Generator: Launchpad (build 16901)\n"
+"X-Launchpad-Export-Date: 2014-02-19 05:25+0000\n"
+"X-Generator: Launchpad (build 16916)\n"
 "Language: ru\n"
 
 #: ../dtop/aqt/sound.py:18
@@ -104,7 +104,7 @@ msgstr[1] "%d карточки экспортировано."
 msgstr[2] "%d карточек экспортированы."
 
 #: ../dtop/anki/importing/anki2.py:318
-#: ../dtop/anki/importing/supermemo_xml.py:218
+#: ../dtop/anki/importing/supermemo_xml.py:182
 #, python-format
 msgid "%d card imported."
 msgid_plural "%d cards imported."
@@ -683,9 +683,9 @@ msgid ""
 "A problem occurred while syncing media. Please use Tools>Check Media, then "
 "sync again to correct the issue."
 msgstr ""
-"Возникла проблема во время синхронизации медиа. Пожалуйста воспользуйтесь "
-"Инструменты>Проверка Медиа, затем синхронизируйтесь вновь для исправления "
-"неполадки."
+"Возникла проблема при синхронизации медиа-файлов. Пожалуйста, используйте "
+"Инструменты>Проверка медиа-файлов, затем синхронизируйтесь вновь для "
+"исправления неполадки."
 
 #: ../dtop/anki/importing/csvfile.py:53
 #, python-format
@@ -714,7 +714,7 @@ msgstr "Добавить поле"
 
 #: ../dtop/aqt/editor.py:763
 msgid "Add Media"
-msgstr "Добавить медиафайл"
+msgstr "Добавить медиа-файл"
 
 #: ../dtop/aqt/studydeck.py:32
 msgid "Add New Deck (Ctrl+N)"
@@ -758,7 +758,7 @@ msgstr "Добавленные сегодня"
 msgid "Added duplicate with first field: %s"
 msgstr "Добавлен дубликат с первым полем: %s"
 
-#: ../dtop/aqt/reviewer.py:635
+#: ../dtop/aqt/reviewer.py:642
 msgid "Again"
 msgstr "Не помню"
 
@@ -787,7 +787,7 @@ msgstr "Все карточки в случайном порядке (режим
 msgid ""
 "All cards, notes, and media for this profile will be deleted. Are you sure?"
 msgstr ""
-"Все карточки, записи и медиафайлы этого профиля будут удалены.  Вы уверены?"
+"Все карточки, записи и медиа-файлы этого профиля будут удалены.  Вы уверены?"
 
 #: ../dtop/aqt/forms/importing.py:111
 msgid "Allow HTML in fields"
@@ -1086,15 +1086,15 @@ msgstr "Массовое добавление меток (Ctrl+Shift+T)"
 msgid "Bulk Remove Tags (Ctrl+Alt+T)"
 msgstr "Массовое удаление меток (Ctrl+Alt+T)"
 
-#: ../dtop/aqt/reviewer.py:751 ../dtop/aqt/reviewer.py:757
+#: ../dtop/aqt/reviewer.py:758 ../dtop/aqt/reviewer.py:764
 msgid "Bury"
 msgstr "Отложить"
 
-#: ../dtop/aqt/reviewer.py:687
+#: ../dtop/aqt/reviewer.py:694
 msgid "Bury Card"
 msgstr "Отложить карточку"
 
-#: ../dtop/aqt/reviewer.py:688
+#: ../dtop/aqt/reviewer.py:695
 msgid "Bury Note"
 msgstr "Отложить запись"
 
@@ -1162,15 +1162,15 @@ msgstr "Типы карточек"
 msgid "Card Types for %s"
 msgstr "Типы карточек для %s"
 
-#: ../dtop/aqt/reviewer.py:754
+#: ../dtop/aqt/reviewer.py:761
 msgid "Card buried."
 msgstr "Карточка отложена"
 
-#: ../dtop/aqt/reviewer.py:733
+#: ../dtop/aqt/reviewer.py:740
 msgid "Card suspended."
 msgstr "Карточка исключена"
 
-#: ../dtop/aqt/reviewer.py:675
+#: ../dtop/aqt/reviewer.py:682
 msgid "Card was a leech."
 msgstr "Карточка была «приставучей»."
 
@@ -1246,11 +1246,11 @@ msgstr "Изменена"
 
 #: ../dtop/aqt/forms/main.py:142
 msgid "Check &Media..."
-msgstr ""
+msgstr "Проверка &медиа-файлов..."
 
 #: ../dtop/aqt/forms/main.py:143
 msgid "Check the files in the media directory"
-msgstr "Проверить директорию с медиа-файлами"
+msgstr "Проверить файлы в медиа-каталоге"
 
 #: ../dtop/aqt/sync.py:110
 msgid "Checking..."
@@ -1337,8 +1337,8 @@ msgid ""
 "Connection timed out. Either your internet connection is experiencing "
 "problems, or you have a very large file in your media folder."
 msgstr ""
-"Вышло время подключения. Возможно, у Вас проблемы с подключением, или же "
-"слишком большой файл в папке Медиа"
+"Превышено время ожидания подключения. Либо у вас проблемы с интернет-"
+"соединением, либо в медиа-папке есть очень большой файл."
 
 #: ../dtop/aqt/reviewer.py:78
 msgid "Continue"
@@ -1595,7 +1595,7 @@ msgstr "Задержки перед следующим показом обзор
 
 #: ../dtop/aqt/browser.py:1681 ../dtop/aqt/deckbrowser.py:269
 #: ../dtop/aqt/deckconf.py:77 ../dtop/aqt/models.py:40
-#: ../dtop/aqt/reviewer.py:741 ../dtop/aqt/forms/fields.py:104
+#: ../dtop/aqt/reviewer.py:748 ../dtop/aqt/forms/fields.py:104
 #: ../dtop/aqt/forms/profiles.py:82
 msgid "Delete"
 msgstr "Удалить"
@@ -1617,7 +1617,7 @@ msgstr "Удалить колоду"
 msgid "Delete Empty"
 msgstr "Удалить пустые"
 
-#: ../dtop/aqt/reviewer.py:691
+#: ../dtop/aqt/reviewer.py:698
 msgid "Delete Note"
 msgstr "Удалить запись"
 
@@ -1641,7 +1641,7 @@ msgstr "Удалить поле из %s?"
 #: ../dtop/aqt/clayout.py:140
 #, python-format
 msgid "Delete the '%(a)s' card type, and its %(b)s?"
-msgstr ""
+msgstr "Удалить тип карточек '%(a)s' и соответсвующие %(b)s?"
 
 #: ../dtop/aqt/models.py:99
 msgid "Delete this note type and all its cards?"
@@ -1653,7 +1653,7 @@ msgstr "Удалить этот неиспользуемый тип записи
 
 #: ../dtop/aqt/main.py:972
 msgid "Delete unused media?"
-msgstr "Удалить неиспользуемую графику (картинки / ролики)?"
+msgstr "Удалить неиспользуемые медиа-файлы?"
 
 #: ../dtop/aqt/addons.py:64
 msgid "Delete..."
@@ -1757,7 +1757,7 @@ msgstr "Пора"
 
 #: ../dtop/aqt/forms/customstudy.py:112
 msgid "Due cards only"
-msgstr "Покрасить только карты"
+msgstr "Только карточки, которые пора повторять"
 
 #: ../dtop/anki/stats.py:237
 msgid "Due tomorrow"
@@ -1772,7 +1772,7 @@ msgstr "&Выход"
 msgid "Ease"
 msgstr "Лёгкость"
 
-#: ../dtop/aqt/reviewer.py:640 ../dtop/aqt/reviewer.py:642
+#: ../dtop/aqt/reviewer.py:647 ../dtop/aqt/reviewer.py:649
 msgid "Easy"
 msgstr "Очень легко"
 
@@ -1784,7 +1784,7 @@ msgstr "Бонус для лёгких"
 msgid "Easy interval"
 msgstr "Интервал для «легко»"
 
-#: ../dtop/aqt/reviewer.py:586
+#: ../dtop/aqt/reviewer.py:593
 msgid "Edit"
 msgstr "Редактирование"
 
@@ -2126,8 +2126,8 @@ msgstr "Создан на %s"
 msgid "Get Shared"
 msgstr "Скачать"
 
-#: ../dtop/aqt/reviewer.py:638 ../dtop/aqt/reviewer.py:640
-#: ../dtop/aqt/reviewer.py:642
+#: ../dtop/aqt/reviewer.py:645 ../dtop/aqt/reviewer.py:647
+#: ../dtop/aqt/reviewer.py:649
 msgid "Good"
 msgstr "В самый раз"
 
@@ -2139,7 +2139,7 @@ msgstr "Интервал"
 msgid "HTML Editor"
 msgstr "HTML Редактор"
 
-#: ../dtop/aqt/reviewer.py:642
+#: ../dtop/aqt/reviewer.py:649
 msgid "Hard"
 msgstr "Трудно"
 
@@ -2240,8 +2240,7 @@ msgstr "Импортировано."
 
 #: ../dtop/aqt/main.py:938
 msgid "In media folder but not used by any cards:"
-msgstr ""
-"Есть в папке для медиафайлов, но не используются ни в одной из карточек:"
+msgstr "Есть в медиа-папке, но не используется никакими карточками:"
 
 #: ../dtop/aqt/main.py:834
 #, python-format
@@ -2279,7 +2278,7 @@ msgstr ""
 
 #: ../dtop/aqt/forms/exporting.py:77
 msgid "Include media"
-msgstr "Включая медиафайлы"
+msgstr "Присоединить медиа-файлы"
 
 #: ../dtop/aqt/forms/exporting.py:76
 msgid "Include scheduling information"
@@ -2363,7 +2362,7 @@ msgstr ""
 msgid "Invalid regular expression."
 msgstr "Неправильное регулярное выражение."
 
-#: ../dtop/aqt/reviewer.py:677
+#: ../dtop/aqt/reviewer.py:684
 msgid "It has been suspended."
 msgstr "Исключено."
 
@@ -2495,7 +2494,7 @@ msgstr "Отображение для заметок"
 msgid "Mark"
 msgstr "Отметить"
 
-#: ../dtop/aqt/reviewer.py:686
+#: ../dtop/aqt/reviewer.py:693
 msgid "Mark Note"
 msgstr "Пометить запись"
 
@@ -2523,7 +2522,7 @@ msgstr "Максимум просмотров в день"
 
 #: ../dtop/aqt/editor.py:757
 msgid "Media"
-msgstr "Носитель"
+msgstr "Медиа-файлы"
 
 #: ../dtop/aqt/forms/dconf.py:363
 msgid "Minimum interval"
@@ -2541,7 +2540,7 @@ msgstr "Перемешать изучение новых карт и повто�
 msgid "Mnemosyne 2.0 Deck (*.db)"
 msgstr "Колода Mnemosyne 2.0 (*.db)"
 
-#: ../dtop/aqt/clayout.py:170 ../dtop/aqt/reviewer.py:588
+#: ../dtop/aqt/clayout.py:170 ../dtop/aqt/reviewer.py:595
 msgid "More"
 msgstr "Ещё"
 
@@ -2635,7 +2634,7 @@ msgstr "Следующий день начнется с"
 
 #: ../dtop/aqt/overview.py:39
 msgid "No cards are due yet."
-msgstr "Пока еще нет покрашенных карт"
+msgstr "Пока нет карточек, которые пора повторять"
 
 #: ../dtop/aqt/customstudy.py:160
 msgid "No cards matched the criteria you provided."
@@ -2669,7 +2668,7 @@ msgstr "Тип записи"
 msgid "Note Types"
 msgstr "Типы записи"
 
-#: ../dtop/aqt/reviewer.py:746
+#: ../dtop/aqt/reviewer.py:753
 #, python-format
 msgid "Note and its %d card deleted."
 msgid_plural "Note and its %d cards deleted."
@@ -2677,11 +2676,11 @@ msgstr[0] "Запись и %d карточка удалены."
 msgstr[1] "Запись и %d карточки удалены."
 msgstr[2] "Запись и %d карточек удалены."
 
-#: ../dtop/aqt/reviewer.py:760
+#: ../dtop/aqt/reviewer.py:767
 msgid "Note buried."
 msgstr "Запись отложена."
 
-#: ../dtop/aqt/reviewer.py:727
+#: ../dtop/aqt/reviewer.py:734
 msgid "Note suspended."
 msgstr "Запись исключена"
 
@@ -2690,8 +2689,8 @@ msgid ""
 "Note: Media is not backed up. Please create a periodic backup of your Anki "
 "folder to be safe."
 msgstr ""
-"Внимание: вставленные в карточки файлы не копируются.  Пожалуйста, делайте "
-"на всякий случай резервные копии своей папки Anki."
+"Примечание: медиа-файлы не резервируются.  Пожалуйста, на всякий случай "
+"делайте резервные копии своей папки Anki."
 
 #: ../dtop/aqt/browser.py:920
 msgid ""
@@ -2762,7 +2761,7 @@ msgstr "Опциональный лимит:"
 
 #: ../dtop/aqt/deckbrowser.py:267 ../dtop/aqt/deckconf.py:22
 #: ../dtop/aqt/dyndeckconf.py:23 ../dtop/aqt/overview.py:186
-#: ../dtop/aqt/reviewer.py:692 ../dtop/aqt/forms/dyndconf.py:91
+#: ../dtop/aqt/reviewer.py:699 ../dtop/aqt/forms/dyndconf.py:91
 #: ../dtop/aqt/forms/fields.py:110
 msgid "Options"
 msgstr "Настройки"
@@ -2999,7 +2998,7 @@ msgstr "Подготовка к обновлению"
 msgid "Rebuild"
 msgstr "Перестроить"
 
-#: ../dtop/aqt/reviewer.py:695
+#: ../dtop/aqt/reviewer.py:702
 msgid "Record Own Voice"
 msgstr "Записать свой голос"
 
@@ -3051,11 +3050,11 @@ msgstr "Переименовать"
 msgid "Rename Deck"
 msgstr "Переименовать колоду"
 
-#: ../dtop/aqt/reviewer.py:694
+#: ../dtop/aqt/reviewer.py:701
 msgid "Replay Audio"
 msgstr "Повторное воспроизведение аудио"
 
-#: ../dtop/aqt/reviewer.py:696
+#: ../dtop/aqt/reviewer.py:703
 msgid "Replay Own Voice"
 msgstr "Воспроизвести свой голос"
 
@@ -3112,7 +3111,7 @@ msgstr "Количество повторений"
 
 #: ../dtop/anki/stats.py:270
 msgid "Review Time"
-msgstr ""
+msgstr "Время на повторения"
 
 #: ../dtop/aqt/forms/customstudy.py:98
 msgid "Review ahead"
@@ -3231,8 +3230,8 @@ msgid "Shift position of existing cards"
 msgstr "Сдвигать позиции других карточек"
 
 #: ../dtop/aqt/deckbrowser.py:339 ../dtop/aqt/main.py:488
-#: ../dtop/aqt/overview.py:199 ../dtop/aqt/reviewer.py:587
-#: ../dtop/aqt/reviewer.py:597 ../dtop/aqt/reviewer.py:655
+#: ../dtop/aqt/overview.py:199 ../dtop/aqt/reviewer.py:594
+#: ../dtop/aqt/reviewer.py:604 ../dtop/aqt/reviewer.py:662
 #: ../dtop/aqt/toolbar.py:45 ../dtop/aqt/toolbar.py:46
 #: ../dtop/aqt/toolbar.py:47
 #, python-format
@@ -3249,7 +3248,7 @@ msgstr "Горячая клавиша: %s"
 msgid "Show %s"
 msgstr "Показать %s"
 
-#: ../dtop/aqt/reviewer.py:597
+#: ../dtop/aqt/reviewer.py:604
 msgid "Show Answer"
 msgstr "Показать ответ"
 
@@ -3324,7 +3323,7 @@ msgstr ""
 msgid "Sounds & Images"
 msgstr "Музыка & Изображения"
 
-#: ../dtop/aqt/importing.py:133 ../dtop/aqt/reviewer.py:597
+#: ../dtop/aqt/importing.py:133 ../dtop/aqt/reviewer.py:604
 msgid "Space"
 msgstr "Пробел"
 
@@ -3405,16 +3404,16 @@ msgstr "Экспорт в Supermemo XML (*.xml)"
 msgid "Superscript (Ctrl+Shift+=)"
 msgstr "Верхний индекс"
 
-#: ../dtop/aqt/browser.py:1673 ../dtop/aqt/reviewer.py:724
-#: ../dtop/aqt/reviewer.py:731
+#: ../dtop/aqt/browser.py:1673 ../dtop/aqt/reviewer.py:731
+#: ../dtop/aqt/reviewer.py:738
 msgid "Suspend"
 msgstr "Исключить"
 
-#: ../dtop/aqt/reviewer.py:689 ../dtop/aqt/forms/dconf.py:365
+#: ../dtop/aqt/reviewer.py:696 ../dtop/aqt/forms/dconf.py:365
 msgid "Suspend Card"
 msgstr "Выключить карточку"
 
-#: ../dtop/aqt/reviewer.py:690
+#: ../dtop/aqt/reviewer.py:697
 msgid "Suspend Note"
 msgstr "Выключить запись"
 
@@ -3618,6 +3617,10 @@ msgid ""
 "bear in mind that the more new cards you introduce, the higher\n"
 "your short-term review workload will become."
 msgstr ""
+"Есть ещё новые карточки, но дневной лимит \n"
+"исчерпан. Вы можете увеличить лимит в настройках, но, пожалуйста,\n"
+"имейте в виду, что чем больше новых карточек вы просмотрите, тем больше\n"
+"будет ваша нагрузка во время краткосрочных повторений."
 
 #: ../dtop/aqt/main.py:200
 msgid "There must be at least one profile."
@@ -3628,12 +3631,16 @@ msgid ""
 "This column can't be sorted on, but you can search for individual card "
 "types, such as 'card:Card 1'."
 msgstr ""
+"Нельзя сортировать по этому столбцу, но вы можете искать по индивидуальным "
+"типам карточек, например 'card:Карточка 1'."
 
 #: ../dtop/aqt/browser.py:650
 msgid ""
 "This column can't be sorted on, but you can search for specific decks by "
 "clicking on one on the left."
 msgstr ""
+"Нельзя сортировать по этому столбцу, но вы можете найти конкретную колоду, "
+"щёлкнув по ней слева."
 
 #: ../dtop/aqt/importing.py:329
 msgid ""
@@ -3678,6 +3685,9 @@ msgid ""
 "This wizard will guide you through the Anki 2.0 upgrade process.\n"
 "For a smooth upgrade, please read the following pages carefully.\n"
 msgstr ""
+"Мастер поможет вам провести процесс обновления Anki 2.0.\n"
+"Для беспроблемного обновления, пожалуйста, внимательно прочтите следующие "
+"страницы.\n"
 
 #: ../dtop/aqt/browser.py:885
 msgid "Time"
@@ -3834,8 +3844,7 @@ msgstr "Загрузка на AnkiWeb…"
 
 #: ../dtop/aqt/main.py:944
 msgid "Used on cards but missing from media folder:"
-msgstr ""
-"Использовано в карточках, но отсутствует в папке для изображений и звуков:"
+msgstr "Использовано в карточках, но отсутствует в медиа-папке:"
 
 #: ../dtop/aqt/profiles.py:230
 msgid "User 1"
@@ -3855,6 +3864,8 @@ msgid ""
 "Warning, cloze deletions will not work until you switch the type at the top "
 "to Cloze."
 msgstr ""
+"Предупреждение. Заполнение пропусков не будет работать, пока вы не смените "
+"тип на «Пропуски» выше."
 
 #: ../dtop/aqt/upgrade.py:107
 msgid "Welcome"
@@ -3866,7 +3877,7 @@ msgstr "По умолчанию помещать создаваемое в те�
 
 #: ../dtop/aqt/forms/dconf.py:373
 msgid "When answer shown, replay both question and answer audio"
-msgstr ""
+msgstr "При показе ответа воспроизвести аудиозаписи вопроса и ответа"
 
 #: ../dtop/aqt/upgrade.py:136
 msgid ""
@@ -3892,6 +3903,19 @@ msgid ""
 "and\n"
 "media will be synchronized along with your cards when you sync to AnkiWeb."
 msgstr ""
+"Когда ваши колоды обновятся, Anki попытается скопировать все звуки и "
+"изображения\n"
+"из старых колод. Если вы использовали папку DropBox или другую нестандартную "
+"медиа-\n"
+"папку, процесс обновления может не найти ваши медиа-файлы. Позже\n"
+"вам будет представлен отчёт об обновлении. Если есть не скопированные медиа-"
+"файлы,\n"
+"пожалуйста, см. руководство по обновлению для дальнейших\n"
+"инструкций.\n"
+"<p>\n"
+"AnkiWeb теперь поддерживает синхронизацию медиа-файлов напрямую. "
+"Спецнастройка не нужна,\n"
+"медиа-файлы будут синхронизироваться вместе с вашими карточками."
 
 #: ../dtop/aqt/browser.py:793
 msgid "Whole Collection"
@@ -3921,7 +3945,7 @@ msgstr ""
 msgid "You have a lot of decks. Please see %(a)s. %(b)s"
 msgstr "У вас много колод. Пожалуйста, посмотрите %(a)s. %(b)s"
 
-#: ../dtop/aqt/reviewer.py:768
+#: ../dtop/aqt/reviewer.py:775
 msgid "You haven't recorded your voice yet."
 msgstr "Вы ещё не записали своего голоса"
 
@@ -3966,7 +3990,7 @@ msgstr ""
 
 #: ../dtop/aqt/sync.py:182
 msgid "Your collection or a media file is too large to sync."
-msgstr ""
+msgstr "Ваша коллекция или медиа-файлы слишком большие для синхронизации."
 
 #: ../dtop/aqt/sync.py:65
 msgid ""
