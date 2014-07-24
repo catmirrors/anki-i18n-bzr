@@ -8,14 +8,14 @@ msgstr ""
 "Project-Id-Version: anki\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2014-07-21 20:16+0900\n"
-"PO-Revision-Date: 2014-05-26 22:53+0000\n"
+"PO-Revision-Date: 2014-07-23 21:59+0000\n"
 "Last-Translator: Adam <adam.78@freemail.hu>\n"
 "Language-Team: Hungarian <hu@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Launchpad-Export-Date: 2014-07-22 06:34+0000\n"
+"X-Launchpad-Export-Date: 2014-07-24 05:45+0000\n"
 "X-Generator: Launchpad (build 17114)\n"
 "Language: hu\n"
 
@@ -82,7 +82,7 @@ msgstr "%(tot)s %(unit)s"
 #: ../dtop/anki/stats.py:361
 #, python-format
 msgid "%.01f cards/minute"
-msgstr ""
+msgstr "%.01f kártya/perc"
 
 #: ../dtop/anki/stats.py:236 ../dtop/aqt/clayout.py:139
 #: ../dtop/aqt/main.py:1011
@@ -162,8 +162,8 @@ msgstr[1] "%d jegyzet importálva."
 #, python-format
 msgid "%d note unchanged"
 msgid_plural "%d notes unchanged"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d jegyzet változatlan"
+msgstr[1] "%d jegyzet változatlan"
 
 #: ../dtop/anki/importing/noteimp.py:197
 #, python-format
@@ -653,7 +653,7 @@ msgstr "A collection.apkg fájlt mentettem az asztalodra."
 
 #: ../dtop/anki/decks.py:270
 msgid "A filtered deck cannot have subdecks."
-msgstr ""
+msgstr "Egy szűrt csomagnak nem lehetnek alcsomagjai."
 
 #: ../dtop/aqt/sync.py:128
 msgid ""
@@ -850,12 +850,18 @@ msgid ""
 "folder on disk. Please ensure you have permission to write to Documents/Anki "
 "and no other programs are accessing your profile folders, then try again."
 msgstr ""
+"Az Anki nem tudta átnevezni a profilod, mert a profil mappája nem nevezhető "
+"át a merevlemezen. Kérlek, győződj meg róla, hogy van írási jogosultságod a "
+"Documents/Anki mappához, és más program nem használja a profilmappáidat, "
+"majd próbálkozz újra."
 
 #: ../dtop/aqt/stats.py:68
 msgid ""
 "Anki could not save the image. Please check that you have permission to "
 "write to your desktop."
 msgstr ""
+"Az Anki nem tudta elmenteni a képet. Kérlek, ellenőrizd, van-e írási "
+"jogosultságod az Asztalhoz."
 
 #: ../dtop/aqt/clayout.py:321
 msgid ""
@@ -2558,7 +2564,7 @@ msgstr "Kártyák áthelyezése ebbe a csomagba:"
 
 #: ../dtop/aqt/browser.py:825
 msgid "My Searches"
-msgstr ""
+msgstr "Saját keresések"
 
 #: ../dtop/aqt/forms/browser.py:284
 msgid "N&ote"
@@ -2890,7 +2896,7 @@ msgstr "Kérlek, előbb nyiss meg egy profilt."
 #: ../dtop/aqt/profiles.py:154
 #, python-format
 msgid "Please remove the folder %s and try again."
-msgstr ""
+msgstr "Kérlek, töröld a(z) %s mappát, és próbálkozz újra."
 
 #: ../dtop/aqt/reviewer.py:387
 msgid "Please run Tools>Empty Cards"
@@ -3034,7 +3040,7 @@ msgstr "Legutóbbi szöveg megjelenítése hozzáadáskor"
 #: ../dtop/aqt/browser.py:1828
 #, python-format
 msgid "Remove \"%s\" from your saved searches?"
-msgstr ""
+msgstr "Törlöd ezt:  „%s” a mentett kereséseid közül?"
 
 #: ../dtop/aqt/browser.py:1713
 msgid "Remove Tags"
@@ -3046,7 +3052,7 @@ msgstr "Formázás törlése (Ctrl+R)"
 
 #: ../dtop/aqt/browser.py:1829
 msgid "Remove search"
-msgstr ""
+msgstr "Keresés törlése"
 
 #: ../dtop/aqt/clayout.py:145
 msgid ""
@@ -3169,7 +3175,7 @@ msgstr "Kép mentése"
 
 #: ../dtop/aqt/browser.py:1818
 msgid "Save search"
-msgstr ""
+msgstr "Keresés mentése"
 
 #: ../dtop/anki/stats.py:727
 #, python-format
@@ -3444,7 +3450,7 @@ msgstr "Felfüggesztve"
 
 #: ../dtop/anki/stats.py:663
 msgid "Suspended+Buried"
-msgstr ""
+msgstr "Felfüggesztett+félretett"
 
 #: ../dtop/aqt/forms/preferences.py:231
 msgid "Synchronize audio and images too"
@@ -3541,6 +3547,8 @@ msgid ""
 "The current search terms will be added as a new item in the sidebar.\n"
 "Search name:"
 msgstr ""
+"Az aktuális keresőkifejezés új elemként lesz felvéve az oldalsávra.\n"
+"A keresés neve:"
 
 #: ../dtop/aqt/deckconf.py:124
 msgid "The default configuration can't be removed."
@@ -4057,6 +4065,10 @@ msgid ""
 "\n"
 "Debug info:\n"
 msgstr ""
+"A gyűjteményed sérült. Kérlek, hozz létre új profilt, majd nézz utána az "
+"útmutatóban, hogyan lehet automatikus mentésből helyreállítani.\n"
+"\n"
+"Információ a hibaelhárításhoz:\n"
 
 #: ../dtop/aqt/sync.py:261
 msgid ""
@@ -4186,7 +4198,7 @@ msgstr "elakadás"
 
 #: ../dtop/anki/stats.py:359
 msgid "less than 0.1 cards/minute"
-msgstr ""
+msgstr "kevesebb, mint 0,1 kártya/perc"
 
 #: ../dtop/aqt/importing.py:221
 #, python-format
