@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: anki\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2014-07-21 20:16+0900\n"
+"POT-Creation-Date: 2014-07-28 17:01+0900\n"
 "PO-Revision-Date: 2014-05-26 23:03+0000\n"
 "Last-Translator: Tada Saki <a4e484b@hotmail.com>\n"
 "Language-Team: Vietnamese <vi@li.org>\n"
@@ -15,8 +15,8 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Launchpad-Export-Date: 2014-07-22 06:37+0000\n"
-"X-Generator: Launchpad (build 17114)\n"
+"X-Launchpad-Export-Date: 2014-07-29 06:05+0000\n"
+"X-Generator: Launchpad (build 17131)\n"
 "Language: vi\n"
 
 #: ../dtop/aqt/sound.py:18
@@ -125,6 +125,20 @@ msgstr[0] "Đã cập nhật %d bộ thẻ."
 msgid "%d group"
 msgid_plural "%d groups"
 msgstr[0] "%d nhóm"
+
+#: ../dtop/anki/sync.py:800
+#, python-format
+msgid "%d media change to upload"
+msgid_plural "%d media changes to upload"
+msgstr[0] ""
+msgstr[1] ""
+
+#: ../dtop/anki/sync.py:839
+#, python-format
+msgid "%d media file to download"
+msgid_plural "%d media files to download"
+msgstr[0] ""
+msgstr[1] ""
 
 #: ../dtop/aqt/browser.py:1120 ../dtop/aqt/browser.py:1407
 #: ../dtop/aqt/browser.py:1413 ../dtop/aqt/fields.py:97
@@ -479,7 +493,7 @@ msgstr "4 SA"
 msgid "4PM"
 msgstr "4 CH"
 
-#: ../dtop/aqt/sync.py:167
+#: ../dtop/aqt/sync.py:170
 msgid ""
 "504 gateway timeout error received. Please try temporarily disabling your "
 "antivirus."
@@ -571,7 +585,7 @@ msgstr ""
 "<b>Đồng bộ hóa</b><br>\n"
 "Hiện đang tắt; nhấp nút đồng bộ trong cửa sổ chính để bật đồng bộ."
 
-#: ../dtop/aqt/sync.py:192
+#: ../dtop/aqt/sync.py:195
 #, python-format
 msgid ""
 "<h1>Account Required</h1>\n"
@@ -623,7 +637,7 @@ msgstr "Đã lưu tập tin collection.apkg lên màn hình làm việc."
 msgid "A filtered deck cannot have subdecks."
 msgstr ""
 
-#: ../dtop/aqt/sync.py:128
+#: ../dtop/aqt/sync.py:131
 msgid ""
 "A problem occurred while syncing media. Please use Tools>Check Media, then "
 "sync again to correct the issue."
@@ -656,7 +670,7 @@ msgstr "Thêm (phím tắt: Ctrl+Enter)"
 msgid "Add Field"
 msgstr "Thêm Trường tin"
 
-#: ../dtop/aqt/editor.py:763
+#: ../dtop/aqt/editor.py:760
 msgid "Add Media"
 msgstr "Thêm dữ liệu Phương tiện"
 
@@ -738,7 +752,7 @@ msgstr ""
 msgid "Allow HTML in fields"
 msgstr "Cho phép HTML trong trường tin"
 
-#: ../dtop/aqt/errors.py:75
+#: ../dtop/aqt/errors.py:92
 #, python-format
 msgid ""
 "An error occurred in an add-on.<br>\n"
@@ -747,12 +761,30 @@ msgstr ""
 "Có lỗi xảy ra trong phần gắn thêm.<br>\n"
 "Xin vui lòng gửi lên diễn đàn phần gắn thêm:<br>%s<br>"
 
-#: ../dtop/aqt/editor.py:843
+#: ../dtop/aqt/errors.py:69
+msgid ""
+"An error occurred while accessing the database.\n"
+"\n"
+"Possible causes:\n"
+"\n"
+"- Antivirus, firewall, backup, or synchronization software may be   "
+"interfering with Anki. Try disabling such software and see if the   problem "
+"goes away.\n"
+"- Your disk may be full.\n"
+"- The Documents/Anki folder may be on a network drive.\n"
+"- Files in the Documents/Anki folder may not be writeable.\n"
+"- Your hard disk may have errors.\n"
+"\n"
+"It's a good idea to run Tools>Check Database to ensure your collection is "
+"not corrupt.\n"
+msgstr ""
+
+#: ../dtop/aqt/editor.py:840
 #, python-format
 msgid "An error occurred while opening %s"
 msgstr "Có lỗi xảy ra khi mở %s"
 
-#: ../dtop/aqt/errors.py:68
+#: ../dtop/aqt/errors.py:85
 msgid ""
 "An error occurred. It may have been caused by a harmless bug, <br>\n"
 "or your deck may have a problem.\n"
@@ -859,11 +891,11 @@ msgstr ""
 msgid "AnkiWeb ID or password was incorrect; please try again."
 msgstr "ID hoặc mật khẩu Anki Web không chính xác; xin vui lòng thử lại."
 
-#: ../dtop/aqt/sync.py:203
+#: ../dtop/aqt/sync.py:206
 msgid "AnkiWeb ID:"
 msgstr "ID AnkiWeb:"
 
-#: ../dtop/aqt/sync.py:153
+#: ../dtop/aqt/sync.py:156
 msgid ""
 "AnkiWeb encountered an error. Please try again in a few minutes, and if the "
 "problem persists, please file a bug report."
@@ -871,11 +903,11 @@ msgstr ""
 "AnkiWeb gặp lỗi. Xin vui lòng thử lại sau ít phút. Nếu vấn đề vẫn không khắc "
 "phục, xin vui lòng gửi báo cáo lỗi."
 
-#: ../dtop/aqt/sync.py:164
+#: ../dtop/aqt/sync.py:167
 msgid "AnkiWeb is too busy at the moment. Please try again in a few minutes."
 msgstr "AnkiWeb hiện đang rất bận. Xin vui lòng thử lại sau ít phút."
 
-#: ../dtop/aqt/sync.py:162
+#: ../dtop/aqt/sync.py:165
 msgid "AnkiWeb is under maintenance. Please try again in a few minutes."
 msgstr "AnkiWeb hiện đang bảo trì. Vui lòng thử lại sau ít phút."
 
@@ -892,7 +924,7 @@ msgstr "Nút Trả lời"
 msgid "Answers"
 msgstr "Trả lời"
 
-#: ../dtop/aqt/sync.py:172
+#: ../dtop/aqt/sync.py:175
 msgid ""
 "Antivirus or firewall software is preventing Anki from connecting to the "
 "internet."
@@ -1064,7 +1096,7 @@ msgstr ""
 "như tab, phẩy...v.v Nếu Anki phát hiện không chính xác,\n"
 "bạn có thể nhập vào đây. Dùng \\t để biểu diễn ký tự tab."
 
-#: ../dtop/aqt/sync.py:245
+#: ../dtop/aqt/sync.py:248
 msgid "Cancel"
 msgstr "Hủy"
 
@@ -1277,7 +1309,7 @@ msgstr "Xin chúc mừng! Hiện giờ bạn đã học xong bộ thẻ này."
 msgid "Connecting..."
 msgstr "Đang kết nối..."
 
-#: ../dtop/aqt/sync.py:174
+#: ../dtop/aqt/sync.py:177
 msgid ""
 "Connection timed out. Either your internet connection is experiencing "
 "problems, or you have a very large file in your media folder."
@@ -1289,7 +1321,7 @@ msgstr ""
 msgid "Continue"
 msgstr "Tiếp"
 
-#: ../dtop/aqt/editor.py:1210 ../dtop/aqt/webview.py:87
+#: ../dtop/aqt/editor.py:1207 ../dtop/aqt/webview.py:87
 msgid "Copy"
 msgstr "Chép"
 
@@ -1303,7 +1335,7 @@ msgstr "Số trả lời đúng thẻ trưởng thành: %(a)d/%(b)d (%(c).1f%%)"
 msgid "Correct: <b>%(pct)0.2f%%</b><br>(%(good)d of %(tot)d)"
 msgstr "Chính xác: <b>%(pct)0.2f%%</b><br>(%(good)d trên %(tot)d)"
 
-#: ../dtop/aqt/sync.py:145
+#: ../dtop/aqt/sync.py:148
 msgid ""
 "Couldn't connect to AnkiWeb. Please check your network connection and try "
 "again."
@@ -1311,7 +1343,7 @@ msgstr ""
 "Không kết nối đến AnkiWeb được. Xin vui lòng kiểm tra kết nối mạng và thử "
 "lại."
 
-#: ../dtop/aqt/editor.py:789
+#: ../dtop/aqt/editor.py:786
 msgid "Couldn't record audio. Have you installed lame and sox?"
 msgstr "Không thu âm được. Bạn đã cài lame và sox chưa?"
 
@@ -1482,7 +1514,7 @@ msgstr "Tùy biến Thẻ (Ctrl+L)"
 msgid "Customize Fields"
 msgstr "Tùy biến Trường tin"
 
-#: ../dtop/aqt/editor.py:1208
+#: ../dtop/aqt/editor.py:1205
 msgid "Cut"
 msgstr "Cắt"
 
@@ -1672,7 +1704,7 @@ msgstr "Bỏ trường tin"
 msgid "Download failed: %s"
 msgstr "Tải thất bại: %s"
 
-#: ../dtop/aqt/sync.py:244 ../dtop/aqt/sync.py:250
+#: ../dtop/aqt/sync.py:247 ../dtop/aqt/sync.py:253
 msgid "Download from AnkiWeb"
 msgstr "Tải xuống từ AnkiWeb"
 
@@ -1731,7 +1763,7 @@ msgstr "Sửa %s"
 msgid "Edit Current"
 msgstr "Sửa Ghi chú Hiện hành"
 
-#: ../dtop/aqt/editor.py:938
+#: ../dtop/aqt/editor.py:935
 msgid "Edit HTML"
 msgstr "Sửa HTML"
 
@@ -1819,7 +1851,7 @@ msgstr ""
 "Có lỗi trong quá trình khởi chạy:\n"
 "%s"
 
-#: ../dtop/aqt/sync.py:184
+#: ../dtop/aqt/sync.py:187
 msgid ""
 "Error establishing a secure connection. This is usually caused by filtering "
 "software, or problems with your ISP."
@@ -2313,7 +2345,7 @@ msgstr "Chữ nghiêng (Ctrl+I)"
 msgid "JS error on line %(a)d: %(b)s"
 msgstr "Lỗi JS ở dòng %(a)d: %(b)s"
 
-#: ../dtop/aqt/editor.py:639
+#: ../dtop/aqt/editor.py:636
 msgid "Jump to tags with Ctrl+Shift+T"
 msgstr "Nhảy đến nhãn với Ctrl+Shift+T"
 
@@ -2321,15 +2353,15 @@ msgstr "Nhảy đến nhãn với Ctrl+Shift+T"
 msgid "Keep"
 msgstr "Giữ"
 
-#: ../dtop/aqt/editor.py:929 ../dtop/aqt/forms/modelopts.py:74
+#: ../dtop/aqt/editor.py:926 ../dtop/aqt/forms/modelopts.py:74
 msgid "LaTeX"
 msgstr "LaTeX"
 
-#: ../dtop/aqt/editor.py:932
+#: ../dtop/aqt/editor.py:929
 msgid "LaTeX equation"
 msgstr "Phương trình LaTeX"
 
-#: ../dtop/aqt/editor.py:935
+#: ../dtop/aqt/editor.py:932
 msgid "LaTeX math env."
 msgstr "Môi trường toán LaTeX"
 
@@ -2456,7 +2488,7 @@ msgstr "Khoảng tối đa"
 msgid "Maximum reviews/day"
 msgstr "Ôn tập tối đa/ngày"
 
-#: ../dtop/aqt/editor.py:757
+#: ../dtop/aqt/editor.py:754
 msgid "Media"
 msgstr "Phương tiện"
 
@@ -2680,7 +2712,7 @@ msgstr ""
 msgid "Only new cards can be repositioned."
 msgstr "Chỉ có thể định vị lại thẻ mới."
 
-#: ../dtop/aqt/sync.py:169
+#: ../dtop/aqt/sync.py:172
 msgid ""
 "Only one client can access AnkiWeb at a time. If a previous sync failed, "
 "please try again in a few minutes."
@@ -2749,7 +2781,7 @@ msgstr "Thay thế kiểu mẫu mặt trước:"
 msgid "Packaged Anki Deck (*.apkg *.zip)"
 msgstr "Bộ thẻ Anki Đóng gói (*.apkg *.zip)"
 
-#: ../dtop/aqt/sync.py:207 ../dtop/aqt/forms/profiles.py:87
+#: ../dtop/aqt/sync.py:210 ../dtop/aqt/forms/profiles.py:87
 msgid "Password:"
 msgstr "Mật khẩu:"
 
@@ -2757,7 +2789,7 @@ msgstr "Mật khẩu:"
 msgid "Passwords didn't match"
 msgstr "Mật khẩu không khớp"
 
-#: ../dtop/aqt/editor.py:1212
+#: ../dtop/aqt/editor.py:1209
 msgid "Paste"
 msgstr "Dán"
 
@@ -2844,7 +2876,7 @@ msgstr "Xin vui lòng chọn thẻ từ một kiểu ghi chú duy nhất."
 msgid "Please select something."
 msgstr "Xin vui lòng chọn một cái gì đó."
 
-#: ../dtop/aqt/sync.py:157
+#: ../dtop/aqt/sync.py:160
 msgid "Please upgrade to the latest version of Anki."
 msgstr "Xin vui lòng nâng cấp lên phiên bản Anki mới nhất."
 
@@ -2897,7 +2929,7 @@ msgstr "Hồ sơ:"
 msgid "Profiles"
 msgstr "Hồ sơ"
 
-#: ../dtop/aqt/sync.py:180
+#: ../dtop/aqt/sync.py:183
 msgid "Proxy authentication required."
 msgstr "Yêu cầu xác thực ủy nhiệm."
 
@@ -3151,7 +3183,7 @@ msgstr "Học tập Lựa chọn"
 msgid "Semicolon"
 msgstr "Dấu chấm phẩy"
 
-#: ../dtop/aqt/sync.py:177
+#: ../dtop/aqt/sync.py:180
 msgid ""
 "Server not found. Either your connection is down, or antivirus/firewall "
 "software is blocking Anki from connecting to the internet."
@@ -3205,7 +3237,7 @@ msgstr "Hiện %s"
 msgid "Show Answer"
 msgstr "Hiện Đáp án"
 
-#: ../dtop/aqt/editor.py:519
+#: ../dtop/aqt/editor.py:516
 msgid "Show Duplicates"
 msgstr "Hiện Thẻ trùng"
 
@@ -3389,7 +3421,7 @@ msgstr "Đồng bộ hóa với AnkiWeb. Phím tắt: %s"
 msgid "Syncing Media..."
 msgstr "Đang đồng bộ dữ liệu Phương tiện..."
 
-#: ../dtop/aqt/sync.py:121
+#: ../dtop/aqt/sync.py:124
 #, python-format
 msgid ""
 "Syncing failed:\n"
@@ -3402,7 +3434,7 @@ msgstr ""
 msgid "Syncing failed; internet offline."
 msgstr "Đồng bộ thất bại; kết nối ngoại tuyến."
 
-#: ../dtop/aqt/sync.py:256
+#: ../dtop/aqt/sync.py:259
 msgid ""
 "Syncing requires the clock on your computer to be set correctly. Please fix "
 "the clock and try again."
@@ -3426,7 +3458,7 @@ msgstr "Nhãn Trùng"
 msgid "Tag Only"
 msgstr "Chỉ gắn Nhãn"
 
-#: ../dtop/aqt/browser.py:497 ../dtop/aqt/editor.py:634
+#: ../dtop/aqt/browser.py:497 ../dtop/aqt/editor.py:631
 msgid "Tags"
 msgstr "Nhãn"
 
@@ -3458,7 +3490,7 @@ msgstr "Tên trường tin này đã được dùng."
 msgid "That name is already used."
 msgstr "Tên này đã được dùng."
 
-#: ../dtop/aqt/sync.py:149
+#: ../dtop/aqt/sync.py:152
 msgid ""
 "The connection to AnkiWeb timed out. Please check your network connection "
 "and try again."
@@ -3626,7 +3658,7 @@ msgstr ""
 msgid "This file exists. Are you sure you want to overwrite it?"
 msgstr "Tập tin này đã tồn tại. Bạn có chắc chắn muốn ghi đè không?"
 
-#: ../dtop/aqt/profiles.py:277
+#: ../dtop/aqt/profiles.py:284
 #, python-format
 msgid ""
 "This folder stores all of your Anki data in a single location,\n"
@@ -3693,7 +3725,7 @@ msgid ""
 msgstr ""
 "Để nhập vào một hồ sơ bảo vệ bằng mật khẩu, vui lòng mở hồ sơ trước khi nhập."
 
-#: ../dtop/aqt/editor.py:698
+#: ../dtop/aqt/editor.py:695
 msgid ""
 "To make a cloze deletion on an existing note, you need to change it to a "
 "cloze type first, via Edit>Change Note Type."
@@ -3814,7 +3846,7 @@ msgstr ""
 "Đang nâng cấp bộ thẻ %(a)s trong %(b)s...\n"
 "%(c)s"
 
-#: ../dtop/aqt/sync.py:243 ../dtop/aqt/sync.py:248
+#: ../dtop/aqt/sync.py:246 ../dtop/aqt/sync.py:251
 msgid "Upload to AnkiWeb"
 msgstr "Tải lên AnkiWeb"
 
@@ -3827,7 +3859,7 @@ msgid "Used on cards but missing from media folder:"
 msgstr ""
 "Phương tiện được thẻ sử dụng nhưng không có trong thư mục phương tiện:"
 
-#: ../dtop/aqt/profiles.py:275
+#: ../dtop/aqt/profiles.py:282
 msgid "User 1"
 msgstr "Người dùng 1"
 
@@ -3840,7 +3872,7 @@ msgstr "Phiên bản %s"
 msgid "Waiting for editing to finish."
 msgstr "Chờ hoàn tất chỉnh sửa."
 
-#: ../dtop/aqt/editor.py:695
+#: ../dtop/aqt/editor.py:692
 msgid ""
 "Warning, cloze deletions will not work until you switch the type at the top "
 "to Cloze."
@@ -3976,7 +4008,7 @@ msgid ""
 "Debug info:\n"
 msgstr ""
 
-#: ../dtop/aqt/sync.py:261
+#: ../dtop/aqt/sync.py:264
 msgid ""
 "Your collection is in an inconsistent state. Please run Tools>Check "
 "Database, then sync again."
@@ -3984,7 +4016,7 @@ msgstr ""
 "Bộ sưu tập thẻ của bạn đang trong tình trạng thiếu nhất quán. Vui lòng chạy "
 "Công cụ > Kiểm tra Cơ sở dữ liệu, rồi đồng bộ lại."
 
-#: ../dtop/aqt/sync.py:182
+#: ../dtop/aqt/sync.py:185
 msgid "Your collection or a media file is too large to sync."
 msgstr "Bộ sưu tập hoặc tập tin phương tiện của bạn quá lớn để đồng bộ."
 
@@ -4002,7 +4034,7 @@ msgstr ""
 "về bộ sưu tập mà bạn vừa tải lên từ máy này. Sau đó, những bước ôn tập và "
 "thẻ mới thêm vào trong tương lai sẽ được tự động kết hợp lại."
 
-#: ../dtop/aqt/sync.py:228
+#: ../dtop/aqt/sync.py:231
 msgid ""
 "Your decks here and on AnkiWeb differ in such a way that they can't be "
 "merged together, so it's necessary to overwrite the decks on one side with "
