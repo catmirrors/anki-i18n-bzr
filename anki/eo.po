@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: anki\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2014-07-21 20:16+0900\n"
+"POT-Creation-Date: 2014-07-28 17:01+0900\n"
 "PO-Revision-Date: 2014-05-26 22:51+0000\n"
 "Last-Translator: Damien Elmes <Unknown>\n"
 "Language-Team: Esperanto <eo@li.org>\n"
@@ -15,8 +15,8 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Launchpad-Export-Date: 2014-07-22 06:33+0000\n"
-"X-Generator: Launchpad (build 17114)\n"
+"X-Launchpad-Export-Date: 2014-07-29 06:00+0000\n"
+"X-Generator: Launchpad (build 17131)\n"
 "Language: eo\n"
 
 #: ../dtop/aqt/sound.py:18
@@ -134,6 +134,20 @@ msgid "%d group"
 msgid_plural "%d groups"
 msgstr[0] "%d grupo"
 msgstr[1] "%d grupoj"
+
+#: ../dtop/anki/sync.py:800
+#, python-format
+msgid "%d media change to upload"
+msgid_plural "%d media changes to upload"
+msgstr[0] ""
+msgstr[1] ""
+
+#: ../dtop/anki/sync.py:839
+#, python-format
+msgid "%d media file to download"
+msgid_plural "%d media files to download"
+msgstr[0] ""
+msgstr[1] ""
 
 #: ../dtop/aqt/browser.py:1120 ../dtop/aqt/browser.py:1407
 #: ../dtop/aqt/browser.py:1413 ../dtop/aqt/fields.py:97
@@ -507,7 +521,7 @@ msgstr "4 atm"
 msgid "4PM"
 msgstr "4 ptm"
 
-#: ../dtop/aqt/sync.py:167
+#: ../dtop/aqt/sync.py:170
 msgid ""
 "504 gateway timeout error received. Please try temporarily disabling your "
 "antivirus."
@@ -599,7 +613,7 @@ msgstr ""
 "Nuntemple ne enabligita; klaku la Sinkronigo-butonon en la ĉefa fenestro por "
 "enabligi ĝin."
 
-#: ../dtop/aqt/sync.py:192
+#: ../dtop/aqt/sync.py:195
 #, python-format
 msgid ""
 "<h1>Account Required</h1>\n"
@@ -650,7 +664,7 @@ msgstr "Dosiero nomita collection.apkg estas konservita sur via labortablo."
 msgid "A filtered deck cannot have subdecks."
 msgstr ""
 
-#: ../dtop/aqt/sync.py:128
+#: ../dtop/aqt/sync.py:131
 msgid ""
 "A problem occurred while syncing media. Please use Tools>Check Media, then "
 "sync again to correct the issue."
@@ -681,7 +695,7 @@ msgstr "Aldoni (fulmoklavo: Ctrl+Enter)"
 msgid "Add Field"
 msgstr "Aldoni kampon"
 
-#: ../dtop/aqt/editor.py:763
+#: ../dtop/aqt/editor.py:760
 msgid "Add Media"
 msgstr "Aldoni aŭdvidaĵon"
 
@@ -763,7 +777,7 @@ msgstr ""
 msgid "Allow HTML in fields"
 msgstr "Permesi HTML-on en kampoj"
 
-#: ../dtop/aqt/errors.py:75
+#: ../dtop/aqt/errors.py:92
 #, python-format
 msgid ""
 "An error occurred in an add-on.<br>\n"
@@ -772,12 +786,30 @@ msgstr ""
 "Okazis eraro en aldonaĵo.<br>\n"
 "Bonvolu sciigi la aldonaĵo-forumon:<br>%s<br>"
 
-#: ../dtop/aqt/editor.py:843
+#: ../dtop/aqt/errors.py:69
+msgid ""
+"An error occurred while accessing the database.\n"
+"\n"
+"Possible causes:\n"
+"\n"
+"- Antivirus, firewall, backup, or synchronization software may be   "
+"interfering with Anki. Try disabling such software and see if the   problem "
+"goes away.\n"
+"- Your disk may be full.\n"
+"- The Documents/Anki folder may be on a network drive.\n"
+"- Files in the Documents/Anki folder may not be writeable.\n"
+"- Your hard disk may have errors.\n"
+"\n"
+"It's a good idea to run Tools>Check Database to ensure your collection is "
+"not corrupt.\n"
+msgstr ""
+
+#: ../dtop/aqt/editor.py:840
 #, python-format
 msgid "An error occurred while opening %s"
 msgstr "Okazis eraro dum malfermo de %s"
 
-#: ../dtop/aqt/errors.py:68
+#: ../dtop/aqt/errors.py:85
 msgid ""
 "An error occurred. It may have been caused by a harmless bug, <br>\n"
 "or your deck may have a problem.\n"
@@ -884,11 +916,11 @@ msgstr ""
 msgid "AnkiWeb ID or password was incorrect; please try again."
 msgstr "AnkiWeb-identeco aŭ -pasvorto estis malĝusta; bonvolu provi denove."
 
-#: ../dtop/aqt/sync.py:203
+#: ../dtop/aqt/sync.py:206
 msgid "AnkiWeb ID:"
 msgstr "AnkiWeb-identeco:"
 
-#: ../dtop/aqt/sync.py:153
+#: ../dtop/aqt/sync.py:156
 msgid ""
 "AnkiWeb encountered an error. Please try again in a few minutes, and if the "
 "problem persists, please file a bug report."
@@ -896,12 +928,12 @@ msgstr ""
 "Eraro okazis ĉe AnkiWeb. Bonvolu provi denove post kelkaj minutoj, kaj se la "
 "problemo daŭros, bonvolu sendi cimraporton."
 
-#: ../dtop/aqt/sync.py:164
+#: ../dtop/aqt/sync.py:167
 msgid "AnkiWeb is too busy at the moment. Please try again in a few minutes."
 msgstr ""
 "AnkiWeb estas nuntempe tro okupata. Bonvolu provi denove post kelkaj minutoj."
 
-#: ../dtop/aqt/sync.py:162
+#: ../dtop/aqt/sync.py:165
 msgid "AnkiWeb is under maintenance. Please try again in a few minutes."
 msgstr ""
 
@@ -918,7 +950,7 @@ msgstr "Respondobutonoj"
 msgid "Answers"
 msgstr "Respondoj"
 
-#: ../dtop/aqt/sync.py:172
+#: ../dtop/aqt/sync.py:175
 msgid ""
 "Antivirus or firewall software is preventing Anki from connecting to the "
 "internet."
@@ -1091,7 +1123,7 @@ msgstr ""
 "tabulatoron, komon, ktp. Se Anki malkorekte detektas signon,\n"
 "vi povas enmeti ĝin ĉi tie. Uzu \\t por reprezenti tabulatoron."
 
-#: ../dtop/aqt/sync.py:245
+#: ../dtop/aqt/sync.py:248
 msgid "Cancel"
 msgstr "Nuligi"
 
@@ -1306,7 +1338,7 @@ msgstr "Gratulon! Vi finis ĉi tiun kartaron por hodiaŭ."
 msgid "Connecting..."
 msgstr "Konektado..."
 
-#: ../dtop/aqt/sync.py:174
+#: ../dtop/aqt/sync.py:177
 msgid ""
 "Connection timed out. Either your internet connection is experiencing "
 "problems, or you have a very large file in your media folder."
@@ -1316,7 +1348,7 @@ msgstr ""
 msgid "Continue"
 msgstr "Daŭrigi"
 
-#: ../dtop/aqt/editor.py:1210 ../dtop/aqt/webview.py:87
+#: ../dtop/aqt/editor.py:1207 ../dtop/aqt/webview.py:87
 msgid "Copy"
 msgstr "Kopii"
 
@@ -1330,7 +1362,7 @@ msgstr ""
 msgid "Correct: <b>%(pct)0.2f%%</b><br>(%(good)d of %(tot)d)"
 msgstr "Ĝusta: <b>%(pct)0.2f%%</b><br>(%(good)d el %(tot)d)"
 
-#: ../dtop/aqt/sync.py:145
+#: ../dtop/aqt/sync.py:148
 msgid ""
 "Couldn't connect to AnkiWeb. Please check your network connection and try "
 "again."
@@ -1338,7 +1370,7 @@ msgstr ""
 "Ne povis konekti al AnkiWeb. Bonvolu kontroli vian retkonekton kaj provu "
 "denove."
 
-#: ../dtop/aqt/editor.py:789
+#: ../dtop/aqt/editor.py:786
 msgid "Couldn't record audio. Have you installed lame and sox?"
 msgstr "Ne povis registri sonon. Ĉu vi instalis lame'on kaj sox'on?"
 
@@ -1509,7 +1541,7 @@ msgstr "Adapti kartojn (Ctrl+L)"
 msgid "Customize Fields"
 msgstr "Adapti kampojn"
 
-#: ../dtop/aqt/editor.py:1208
+#: ../dtop/aqt/editor.py:1205
 msgid "Cut"
 msgstr "Eltondi"
 
@@ -1704,7 +1736,7 @@ msgstr "Forĵeti kampon"
 msgid "Download failed: %s"
 msgstr "Elŝuto malsukcesis: %s"
 
-#: ../dtop/aqt/sync.py:244 ../dtop/aqt/sync.py:250
+#: ../dtop/aqt/sync.py:247 ../dtop/aqt/sync.py:253
 msgid "Download from AnkiWeb"
 msgstr "Elŝuto el AnkiWeb"
 
@@ -1763,7 +1795,7 @@ msgstr "Redakti %s-n"
 msgid "Edit Current"
 msgstr "Redakti aktualan"
 
-#: ../dtop/aqt/editor.py:938
+#: ../dtop/aqt/editor.py:935
 msgid "Edit HTML"
 msgstr "Redakti HTML'on"
 
@@ -1851,7 +1883,7 @@ msgstr ""
 "Eraro dum lanĉo:\n"
 "%s"
 
-#: ../dtop/aqt/sync.py:184
+#: ../dtop/aqt/sync.py:187
 msgid ""
 "Error establishing a secure connection. This is usually caused by filtering "
 "software, or problems with your ISP."
@@ -2328,7 +2360,7 @@ msgstr "Kursiva teksto (Ctrl+I)"
 msgid "JS error on line %(a)d: %(b)s"
 msgstr "Ĝavoskripto-eraro en linio %(a)d: %(b)s"
 
-#: ../dtop/aqt/editor.py:639
+#: ../dtop/aqt/editor.py:636
 msgid "Jump to tags with Ctrl+Shift+T"
 msgstr ""
 
@@ -2336,15 +2368,15 @@ msgstr ""
 msgid "Keep"
 msgstr "Konservi"
 
-#: ../dtop/aqt/editor.py:929 ../dtop/aqt/forms/modelopts.py:74
+#: ../dtop/aqt/editor.py:926 ../dtop/aqt/forms/modelopts.py:74
 msgid "LaTeX"
 msgstr "LaTeX"
 
-#: ../dtop/aqt/editor.py:932
+#: ../dtop/aqt/editor.py:929
 msgid "LaTeX equation"
 msgstr "LaTeX-formulo"
 
-#: ../dtop/aqt/editor.py:935
+#: ../dtop/aqt/editor.py:932
 msgid "LaTeX math env."
 msgstr "LaTeX matematika ĉirkaŭaĵo"
 
@@ -2471,7 +2503,7 @@ msgstr "Maksimuma intertempo"
 msgid "Maximum reviews/day"
 msgstr "Maksimumaj ripetoj/tago"
 
-#: ../dtop/aqt/editor.py:757
+#: ../dtop/aqt/editor.py:754
 msgid "Media"
 msgstr "Aŭdvidaĵo"
 
@@ -2696,7 +2728,7 @@ msgstr ""
 msgid "Only new cards can be repositioned."
 msgstr "Nur novaj kartoj povas esti repoziciitaj."
 
-#: ../dtop/aqt/sync.py:169
+#: ../dtop/aqt/sync.py:172
 msgid ""
 "Only one client can access AnkiWeb at a time. If a previous sync failed, "
 "please try again in a few minutes."
@@ -2763,7 +2795,7 @@ msgstr "Anstataŭigu la frontflankan ŝablonon:"
 msgid "Packaged Anki Deck (*.apkg *.zip)"
 msgstr ""
 
-#: ../dtop/aqt/sync.py:207 ../dtop/aqt/forms/profiles.py:87
+#: ../dtop/aqt/sync.py:210 ../dtop/aqt/forms/profiles.py:87
 msgid "Password:"
 msgstr "Pasvorto:"
 
@@ -2771,7 +2803,7 @@ msgstr "Pasvorto:"
 msgid "Passwords didn't match"
 msgstr "Pasvortoj ne laŭas"
 
-#: ../dtop/aqt/editor.py:1212
+#: ../dtop/aqt/editor.py:1209
 msgid "Paste"
 msgstr "Alglui"
 
@@ -2860,7 +2892,7 @@ msgstr "Bonvolu elekti kartojn el nur unu nototipo."
 msgid "Please select something."
 msgstr "Bonvolu elekti ion."
 
-#: ../dtop/aqt/sync.py:157
+#: ../dtop/aqt/sync.py:160
 msgid "Please upgrade to the latest version of Anki."
 msgstr "Bonvolu ĝisdatigi al la plej lasta versio de Anki."
 
@@ -2914,7 +2946,7 @@ msgstr "Profilo:"
 msgid "Profiles"
 msgstr "Profiloj"
 
-#: ../dtop/aqt/sync.py:180
+#: ../dtop/aqt/sync.py:183
 msgid "Proxy authentication required."
 msgstr "Rajtigo de prokurilo necesas."
 
@@ -3166,7 +3198,7 @@ msgstr "Selektiva lernado"
 msgid "Semicolon"
 msgstr "Punktokomo"
 
-#: ../dtop/aqt/sync.py:177
+#: ../dtop/aqt/sync.py:180
 msgid ""
 "Server not found. Either your connection is down, or antivirus/firewall "
 "software is blocking Anki from connecting to the internet."
@@ -3217,7 +3249,7 @@ msgstr ""
 msgid "Show Answer"
 msgstr "Montru la respondon"
 
-#: ../dtop/aqt/editor.py:519
+#: ../dtop/aqt/editor.py:516
 msgid "Show Duplicates"
 msgstr "Montri duoblaĵojn"
 
@@ -3401,7 +3433,7 @@ msgstr "Sinkronigi kun AnkiWeb. Fulmoklavo: %s"
 msgid "Syncing Media..."
 msgstr "Sinkronigo de aŭdvidaĵoj..."
 
-#: ../dtop/aqt/sync.py:121
+#: ../dtop/aqt/sync.py:124
 #, python-format
 msgid ""
 "Syncing failed:\n"
@@ -3414,7 +3446,7 @@ msgstr ""
 msgid "Syncing failed; internet offline."
 msgstr "Sinkronigo malsukcesis; interreto estas nekonektita."
 
-#: ../dtop/aqt/sync.py:256
+#: ../dtop/aqt/sync.py:259
 msgid ""
 "Syncing requires the clock on your computer to be set correctly. Please fix "
 "the clock and try again."
@@ -3438,7 +3470,7 @@ msgstr ""
 msgid "Tag Only"
 msgstr "Aldoni nur etikedon"
 
-#: ../dtop/aqt/browser.py:497 ../dtop/aqt/editor.py:634
+#: ../dtop/aqt/browser.py:497 ../dtop/aqt/editor.py:631
 msgid "Tags"
 msgstr "Etikedoj"
 
@@ -3470,7 +3502,7 @@ msgstr "Tiu kamponomo jam estas uzata."
 msgid "That name is already used."
 msgstr "Tiu nomo jam estas uzata."
 
-#: ../dtop/aqt/sync.py:149
+#: ../dtop/aqt/sync.py:152
 msgid ""
 "The connection to AnkiWeb timed out. Please check your network connection "
 "and try again."
@@ -3625,7 +3657,7 @@ msgstr ""
 msgid "This file exists. Are you sure you want to overwrite it?"
 msgstr "Tiu dosiero ekzistas. Ĉu vi volas anstataŭigi ĝin?"
 
-#: ../dtop/aqt/profiles.py:277
+#: ../dtop/aqt/profiles.py:284
 #, python-format
 msgid ""
 "This folder stores all of your Anki data in a single location,\n"
@@ -3692,7 +3724,7 @@ msgstr ""
 "Antaŭ importante en pasvort-protektitan profilon, bonvolu malfermi la "
 "profilon."
 
-#: ../dtop/aqt/editor.py:698
+#: ../dtop/aqt/editor.py:695
 msgid ""
 "To make a cloze deletion on an existing note, you need to change it to a "
 "cloze type first, via Edit>Change Note Type."
@@ -3814,7 +3846,7 @@ msgstr ""
 "Ĝisdatigante kartaron %(a)s el %(b)s...\n"
 "%(c)s"
 
-#: ../dtop/aqt/sync.py:243 ../dtop/aqt/sync.py:248
+#: ../dtop/aqt/sync.py:246 ../dtop/aqt/sync.py:251
 msgid "Upload to AnkiWeb"
 msgstr "Alŝuti al AnkiWeb"
 
@@ -3826,7 +3858,7 @@ msgstr "Alŝutante al AnkiWeb..."
 msgid "Used on cards but missing from media folder:"
 msgstr "Uzita sur kartoj sed mankanta el aŭdvidaĵo-dosierujo:"
 
-#: ../dtop/aqt/profiles.py:275
+#: ../dtop/aqt/profiles.py:282
 msgid "User 1"
 msgstr "1-a uzanto"
 
@@ -3839,7 +3871,7 @@ msgstr "Versio %s"
 msgid "Waiting for editing to finish."
 msgstr "Atendante por fino de redakto."
 
-#: ../dtop/aqt/editor.py:695
+#: ../dtop/aqt/editor.py:692
 msgid ""
 "Warning, cloze deletions will not work until you switch the type at the top "
 "to Cloze."
@@ -3968,13 +4000,13 @@ msgid ""
 "Debug info:\n"
 msgstr ""
 
-#: ../dtop/aqt/sync.py:261
+#: ../dtop/aqt/sync.py:264
 msgid ""
 "Your collection is in an inconsistent state. Please run Tools>Check "
 "Database, then sync again."
 msgstr ""
 
-#: ../dtop/aqt/sync.py:182
+#: ../dtop/aqt/sync.py:185
 msgid "Your collection or a media file is too large to sync."
 msgstr ""
 
@@ -3987,7 +4019,7 @@ msgid ""
 "future reviews and added cards will be merged automatically."
 msgstr ""
 
-#: ../dtop/aqt/sync.py:228
+#: ../dtop/aqt/sync.py:231
 msgid ""
 "Your decks here and on AnkiWeb differ in such a way that they can't be "
 "merged together, so it's necessary to overwrite the decks on one side with "

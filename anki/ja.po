@@ -14,16 +14,16 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Anki Japanese Translation v0.2\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2014-07-21 20:16+0900\n"
-"PO-Revision-Date: 2014-07-05 06:55+0000\n"
+"POT-Creation-Date: 2014-07-28 17:01+0900\n"
+"PO-Revision-Date: 2014-07-29 06:16+0000\n"
 "Last-Translator: luminousspice <Unknown>\n"
 "Language-Team: Jarvik7 <jarvik7@gmail.com>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Launchpad-Export-Date: 2014-07-22 06:34+0000\n"
-"X-Generator: Launchpad (build 17114)\n"
+"X-Launchpad-Export-Date: 2014-07-30 06:18+0000\n"
+"X-Generator: Launchpad (build 17131)\n"
 "Language: ja_JP\n"
 
 #: ../dtop/aqt/sound.py:18
@@ -132,6 +132,18 @@ msgstr[0] "%d 個の単語帳を更新しました。"
 msgid "%d group"
 msgid_plural "%d groups"
 msgstr[0] "%d グループ"
+
+#: ../dtop/anki/sync.py:800
+#, python-format
+msgid "%d media change to upload"
+msgid_plural "%d media changes to upload"
+msgstr[0] "%d 個の変更したメディアをアップロードします。"
+
+#: ../dtop/anki/sync.py:839
+#, python-format
+msgid "%d media file to download"
+msgid_plural "%d media files to download"
+msgstr[0] "%d 個のメディアファイルをダウンロードします。"
 
 #: ../dtop/aqt/browser.py:1120 ../dtop/aqt/browser.py:1407
 #: ../dtop/aqt/browser.py:1413 ../dtop/aqt/fields.py:97
@@ -485,7 +497,7 @@ msgstr "04:00"
 msgid "4PM"
 msgstr "16:00"
 
-#: ../dtop/aqt/sync.py:167
+#: ../dtop/aqt/sync.py:170
 msgid ""
 "504 gateway timeout error received. Please try temporarily disabling your "
 "antivirus."
@@ -574,7 +586,7 @@ msgstr ""
 "<b>同期</b><br>\n"
 "現在有効になっていません。有効にするにはメインウィンドウの同期ボタンを押してください。"
 
-#: ../dtop/aqt/sync.py:192
+#: ../dtop/aqt/sync.py:195
 #, python-format
 msgid ""
 "<h1>Account Required</h1>\n"
@@ -621,7 +633,7 @@ msgstr "collection.apkg というファイルをデスクトップに保存し�
 msgid "A filtered deck cannot have subdecks."
 msgstr "フィルター単語帳にサブ単語帳は作れません。"
 
-#: ../dtop/aqt/sync.py:128
+#: ../dtop/aqt/sync.py:131
 msgid ""
 "A problem occurred while syncing media. Please use Tools>Check Media, then "
 "sync again to correct the issue."
@@ -653,7 +665,7 @@ msgstr "追加（ショートカット: ctrl+enter）"
 msgid "Add Field"
 msgstr "フィールドを追加"
 
-#: ../dtop/aqt/editor.py:763
+#: ../dtop/aqt/editor.py:760
 msgid "Add Media"
 msgstr "メディアを追加"
 
@@ -733,7 +745,7 @@ msgstr "このプロファイルのカードやノート、画像や音声など
 msgid "Allow HTML in fields"
 msgstr "フィールドに HTML を使う"
 
-#: ../dtop/aqt/errors.py:75
+#: ../dtop/aqt/errors.py:92
 #, python-format
 msgid ""
 "An error occurred in an add-on.<br>\n"
@@ -742,12 +754,42 @@ msgstr ""
 "アドオンの中でエラーが発生しました。<br>\n"
 "次のアドオンフォーラムに記事を投稿してください:<br>%s<br>"
 
-#: ../dtop/aqt/editor.py:843
+#: ../dtop/aqt/errors.py:69
+msgid ""
+"An error occurred while accessing the database.\n"
+"\n"
+"Possible causes:\n"
+"\n"
+"- Antivirus, firewall, backup, or synchronization software may be   "
+"interfering with Anki. Try disabling such software and see if the   problem "
+"goes away.\n"
+"- Your disk may be full.\n"
+"- The Documents/Anki folder may be on a network drive.\n"
+"- Files in the Documents/Anki folder may not be writeable.\n"
+"- Your hard disk may have errors.\n"
+"\n"
+"It's a good idea to run Tools>Check Database to ensure your collection is "
+"not corrupt.\n"
+msgstr ""
+"データベースにアクセスしたところエラーが発生しました。\n"
+"\n"
+"考えられる理由:\n"
+"\n"
+"- アンチウイルス、ファイアウォール、バックアップ、同期機能のソフトが Anki "
+"との接続の障害になっている。このようなソフトを無効にして、問題が解決するか調べてみてください。\n"
+"- お使いになっているディスクに空き容量がない。\n"
+"- Documents/Anki フォルダをネットワークドライブに設定している。\n"
+"- Documents/Anki フォルダ内のファイルに書き込みができない。\n"
+"- お使いになっているハードディスクにエラーが発生している。\n"
+"\n"
+"[ツール] から [データベースをチェック] を実行して、お使いになっているコレクションが壊れてないか確かめるのはいい考えです。\n"
+
+#: ../dtop/aqt/editor.py:840
 #, python-format
 msgid "An error occurred while opening %s"
 msgstr "%s を開いた時にエラーが発生しました。"
 
-#: ../dtop/aqt/errors.py:68
+#: ../dtop/aqt/errors.py:85
 msgid ""
 "An error occurred. It may have been caused by a harmless bug, <br>\n"
 "or your deck may have a problem.\n"
@@ -851,21 +893,21 @@ msgstr ""
 msgid "AnkiWeb ID or password was incorrect; please try again."
 msgstr "AnkiWeb の ID 又は パスワード が間違っています。もう一度入力してください。"
 
-#: ../dtop/aqt/sync.py:203
+#: ../dtop/aqt/sync.py:206
 msgid "AnkiWeb ID:"
 msgstr "AnkiWeb ID:"
 
-#: ../dtop/aqt/sync.py:153
+#: ../dtop/aqt/sync.py:156
 msgid ""
 "AnkiWeb encountered an error. Please try again in a few minutes, and if the "
 "problem persists, please file a bug report."
 msgstr "AnkiWeb にエラーが発生しました。しばらくしてからもう一度実行してください。エラーが続く場合はバグレポートを送信してください。"
 
-#: ../dtop/aqt/sync.py:164
+#: ../dtop/aqt/sync.py:167
 msgid "AnkiWeb is too busy at the moment. Please try again in a few minutes."
 msgstr "AnkiWeb は現在非常に混雑しています。しばらくしてからもう一度実行してください。"
 
-#: ../dtop/aqt/sync.py:162
+#: ../dtop/aqt/sync.py:165
 msgid "AnkiWeb is under maintenance. Please try again in a few minutes."
 msgstr "AnkiWeb はメンテナンス中です。しばらくしてからもう一度実行してください。"
 
@@ -882,7 +924,7 @@ msgstr "答えたボタン"
 msgid "Answers"
 msgstr "答えた回数"
 
-#: ../dtop/aqt/sync.py:172
+#: ../dtop/aqt/sync.py:175
 msgid ""
 "Antivirus or firewall software is preventing Anki from connecting to the "
 "internet."
@@ -1051,7 +1093,7 @@ msgstr ""
 "もし Anki がこのような文字をうまく識別できないときは、ここで入力してください。\n"
 "タブを使う時は \\t と入力します。"
 
-#: ../dtop/aqt/sync.py:245
+#: ../dtop/aqt/sync.py:248
 msgid "Cancel"
 msgstr "キャンセル"
 
@@ -1264,7 +1306,7 @@ msgstr "おめでとう！この単語帳の学習は終わりました。"
 msgid "Connecting..."
 msgstr "接続中..."
 
-#: ../dtop/aqt/sync.py:174
+#: ../dtop/aqt/sync.py:177
 msgid ""
 "Connection timed out. Either your internet connection is experiencing "
 "problems, or you have a very large file in your media folder."
@@ -1275,7 +1317,7 @@ msgstr ""
 msgid "Continue"
 msgstr "継続"
 
-#: ../dtop/aqt/editor.py:1210 ../dtop/aqt/webview.py:87
+#: ../dtop/aqt/editor.py:1207 ../dtop/aqt/webview.py:87
 msgid "Copy"
 msgstr "コピー"
 
@@ -1289,13 +1331,13 @@ msgstr "熟知なカードの正解: %(a)d/%(b)d (%(c).1f%%)"
 msgid "Correct: <b>%(pct)0.2f%%</b><br>(%(good)d of %(tot)d)"
 msgstr "正解: <b>%(pct)0.2f%%</b><br>(%(good)d / %(tot)d)"
 
-#: ../dtop/aqt/sync.py:145
+#: ../dtop/aqt/sync.py:148
 msgid ""
 "Couldn't connect to AnkiWeb. Please check your network connection and try "
 "again."
 msgstr "AnkiWeb に接続できません。ネットワーク接続を確認してから、もう一度実行してください。"
 
-#: ../dtop/aqt/editor.py:789
+#: ../dtop/aqt/editor.py:786
 msgid "Couldn't record audio. Have you installed lame and sox?"
 msgstr "録音できません。lame と sox がインストール済みか確認してください。"
 
@@ -1466,7 +1508,7 @@ msgstr "カードの設定 (Ctrl+L)"
 msgid "Customize Fields"
 msgstr "フィールドの設定"
 
-#: ../dtop/aqt/editor.py:1208
+#: ../dtop/aqt/editor.py:1205
 msgid "Cut"
 msgstr "カット"
 
@@ -1654,7 +1696,7 @@ msgstr "フィールドを取り消す"
 msgid "Download failed: %s"
 msgstr "ダウンロードは失敗しました：%s"
 
-#: ../dtop/aqt/sync.py:244 ../dtop/aqt/sync.py:250
+#: ../dtop/aqt/sync.py:247 ../dtop/aqt/sync.py:253
 msgid "Download from AnkiWeb"
 msgstr "AnkiWeb からダウンロード"
 
@@ -1713,7 +1755,7 @@ msgstr "%s を編集"
 msgid "Edit Current"
 msgstr "現在のノートを編集"
 
-#: ../dtop/aqt/editor.py:938
+#: ../dtop/aqt/editor.py:935
 msgid "Edit HTML"
 msgstr "HTML を編集"
 
@@ -1801,7 +1843,7 @@ msgstr ""
 "起動中にエラーが発生しました：\n"
 "%s"
 
-#: ../dtop/aqt/sync.py:184
+#: ../dtop/aqt/sync.py:187
 msgid ""
 "Error establishing a secure connection. This is usually caused by filtering "
 "software, or problems with your ISP."
@@ -2290,7 +2332,7 @@ msgstr "イタリック (Ctrl+I)"
 msgid "JS error on line %(a)d: %(b)s"
 msgstr "JS エラー  行 %(a)d: %(b)s"
 
-#: ../dtop/aqt/editor.py:639
+#: ../dtop/aqt/editor.py:636
 msgid "Jump to tags with Ctrl+Shift+T"
 msgstr "Ctrl+Shift+T でタグフィールドに移動します。"
 
@@ -2298,15 +2340,15 @@ msgstr "Ctrl+Shift+T でタグフィールドに移動します。"
 msgid "Keep"
 msgstr "保存ファイル数"
 
-#: ../dtop/aqt/editor.py:929 ../dtop/aqt/forms/modelopts.py:74
+#: ../dtop/aqt/editor.py:926 ../dtop/aqt/forms/modelopts.py:74
 msgid "LaTeX"
 msgstr "LaTeX"
 
-#: ../dtop/aqt/editor.py:932
+#: ../dtop/aqt/editor.py:929
 msgid "LaTeX equation"
 msgstr "LaTeX インライン数式"
 
-#: ../dtop/aqt/editor.py:935
+#: ../dtop/aqt/editor.py:932
 msgid "LaTeX math env."
 msgstr "LaTeX ディスプレイ数式"
 
@@ -2433,7 +2475,7 @@ msgstr "間隔の上限"
 msgid "Maximum reviews/day"
 msgstr "一日あたりの復習上限"
 
-#: ../dtop/aqt/editor.py:757
+#: ../dtop/aqt/editor.py:754
 msgid "Media"
 msgstr "メディア"
 
@@ -2652,7 +2694,7 @@ msgstr ""
 msgid "Only new cards can be repositioned."
 msgstr "新規カードだけが表示順を変更できます。"
 
-#: ../dtop/aqt/sync.py:169
+#: ../dtop/aqt/sync.py:172
 msgid ""
 "Only one client can access AnkiWeb at a time. If a previous sync failed, "
 "please try again in a few minutes."
@@ -2720,7 +2762,7 @@ msgstr "質問のテンプレート:"
 msgid "Packaged Anki Deck (*.apkg *.zip)"
 msgstr "Anki 単語帳パッケージ  (*.apkg *.zip)"
 
-#: ../dtop/aqt/sync.py:207 ../dtop/aqt/forms/profiles.py:87
+#: ../dtop/aqt/sync.py:210 ../dtop/aqt/forms/profiles.py:87
 msgid "Password:"
 msgstr "パスワード："
 
@@ -2728,7 +2770,7 @@ msgstr "パスワード："
 msgid "Passwords didn't match"
 msgstr "パスワードが一致しません"
 
-#: ../dtop/aqt/editor.py:1212
+#: ../dtop/aqt/editor.py:1209
 msgid "Paste"
 msgstr "貼り付け"
 
@@ -2813,7 +2855,7 @@ msgstr "一つのノートタイプからカードを選択してください。
 msgid "Please select something."
 msgstr "何かを選択してください。"
 
-#: ../dtop/aqt/sync.py:157
+#: ../dtop/aqt/sync.py:160
 msgid "Please upgrade to the latest version of Anki."
 msgstr "Anki に最新バージョンにアップグレードしてください。"
 
@@ -2866,7 +2908,7 @@ msgstr "プロファイル:"
 msgid "Profiles"
 msgstr "プロファイル"
 
-#: ../dtop/aqt/sync.py:180
+#: ../dtop/aqt/sync.py:183
 msgid "Proxy authentication required."
 msgstr "プロキシ認証が必要です。"
 
@@ -3116,7 +3158,7 @@ msgstr "選択学習"
 msgid "Semicolon"
 msgstr "セミコロン"
 
-#: ../dtop/aqt/sync.py:177
+#: ../dtop/aqt/sync.py:180
 msgid ""
 "Server not found. Either your connection is down, or antivirus/firewall "
 "software is blocking Anki from connecting to the internet."
@@ -3168,7 +3210,7 @@ msgstr "%s を表示"
 msgid "Show Answer"
 msgstr "解答を表示"
 
-#: ../dtop/aqt/editor.py:519
+#: ../dtop/aqt/editor.py:516
 msgid "Show Duplicates"
 msgstr "重複を表示する"
 
@@ -3352,7 +3394,7 @@ msgstr "AnkiWeb と同期する。ショートカットキーは「%s」"
 msgid "Syncing Media..."
 msgstr "メディアを同期中..."
 
-#: ../dtop/aqt/sync.py:121
+#: ../dtop/aqt/sync.py:124
 #, python-format
 msgid ""
 "Syncing failed:\n"
@@ -3365,7 +3407,7 @@ msgstr ""
 msgid "Syncing failed; internet offline."
 msgstr "同期できませんでした。インターネットに接続していません。"
 
-#: ../dtop/aqt/sync.py:256
+#: ../dtop/aqt/sync.py:259
 msgid ""
 "Syncing requires the clock on your computer to be set correctly. Please fix "
 "the clock and try again."
@@ -3387,7 +3429,7 @@ msgstr "重複にタグを付ける"
 msgid "Tag Only"
 msgstr "タグを付けるだけ"
 
-#: ../dtop/aqt/browser.py:497 ../dtop/aqt/editor.py:634
+#: ../dtop/aqt/browser.py:497 ../dtop/aqt/editor.py:631
 msgid "Tags"
 msgstr "タグ"
 
@@ -3419,7 +3461,7 @@ msgstr "そのフィールド名は既に使用しています。"
 msgid "That name is already used."
 msgstr "その名前は既に使用しています。"
 
-#: ../dtop/aqt/sync.py:149
+#: ../dtop/aqt/sync.py:152
 msgid ""
 "The connection to AnkiWeb timed out. Please check your network connection "
 "and try again."
@@ -3575,7 +3617,7 @@ msgstr ""
 msgid "This file exists. Are you sure you want to overwrite it?"
 msgstr "このファイルは既に存在します。上書きしますか。"
 
-#: ../dtop/aqt/profiles.py:277
+#: ../dtop/aqt/profiles.py:284
 #, python-format
 msgid ""
 "This folder stores all of your Anki data in a single location,\n"
@@ -3635,7 +3677,7 @@ msgid ""
 "attempting to import."
 msgstr "パスワードで保護されたプロファイルに読み込むには、読み込みの前にプロファイルを開いてください。"
 
-#: ../dtop/aqt/editor.py:698
+#: ../dtop/aqt/editor.py:695
 msgid ""
 "To make a cloze deletion on an existing note, you need to change it to a "
 "cloze type first, via Edit>Change Note Type."
@@ -3754,7 +3796,7 @@ msgstr ""
 "%(b)s 個の中から %(a)s 個目をアップグレード中...\n"
 "%(c)s"
 
-#: ../dtop/aqt/sync.py:243 ../dtop/aqt/sync.py:248
+#: ../dtop/aqt/sync.py:246 ../dtop/aqt/sync.py:251
 msgid "Upload to AnkiWeb"
 msgstr "AnkiWeb にアップロード"
 
@@ -3766,7 +3808,7 @@ msgstr "AnkiWeb にアップロード中..."
 msgid "Used on cards but missing from media folder:"
 msgstr "カードに使用中で、メディアフォルダーに存在しないファイル:"
 
-#: ../dtop/aqt/profiles.py:275
+#: ../dtop/aqt/profiles.py:282
 msgid "User 1"
 msgstr "ユーザー 1"
 
@@ -3779,7 +3821,7 @@ msgstr "バージョン %s"
 msgid "Waiting for editing to finish."
 msgstr "編集が終わるのを待っています。"
 
-#: ../dtop/aqt/editor.py:695
+#: ../dtop/aqt/editor.py:692
 msgid ""
 "Warning, cloze deletions will not work until you switch the type at the top "
 "to Cloze."
@@ -3905,14 +3947,14 @@ msgstr ""
 "お使いになっているコレクションが壊れています。新しいプロファイルを作ってから、自動バックアップ (automatic backup) "
 "から復元する方法をマニュアルで説明しておりますのでご覧ください。\n"
 
-#: ../dtop/aqt/sync.py:261
+#: ../dtop/aqt/sync.py:264
 msgid ""
 "Your collection is in an inconsistent state. Please run Tools>Check "
 "Database, then sync again."
 msgstr ""
 "お使いになっているコレクションは一貫性が失われています。[ツール] から [データベースをチェック] を実行してから、再度同期してください。"
 
-#: ../dtop/aqt/sync.py:182
+#: ../dtop/aqt/sync.py:185
 msgid "Your collection or a media file is too large to sync."
 msgstr "お使いになっているコレクションかメディアファイルが大きすぎて同期できません。"
 
@@ -3928,7 +3970,7 @@ msgstr ""
 "他のデバイスを使っている場合は、直ちにそのデバイスで同期して、このコンピュータからアップロードしたコレクションをダウンロードしてください。この処理の後は、"
 "復習やカードの追加は自動的に統合します。"
 
-#: ../dtop/aqt/sync.py:228
+#: ../dtop/aqt/sync.py:231
 msgid ""
 "Your decks here and on AnkiWeb differ in such a way that they can't be "
 "merged together, so it's necessary to overwrite the decks on one side with "

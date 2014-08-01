@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: anki\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2014-07-21 20:16+0900\n"
+"POT-Creation-Date: 2014-07-28 17:01+0900\n"
 "PO-Revision-Date: 2014-05-26 22:53+0000\n"
 "Last-Translator: Damien Elmes <Unknown>\n"
 "Language-Team: Croatian <hr@li.org>\n"
@@ -16,8 +16,8 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
 "n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
-"X-Launchpad-Export-Date: 2014-07-22 06:36+0000\n"
-"X-Generator: Launchpad (build 17114)\n"
+"X-Launchpad-Export-Date: 2014-07-29 06:04+0000\n"
+"X-Generator: Launchpad (build 17131)\n"
 "Language: hr\n"
 
 #: ../dtop/aqt/sound.py:18
@@ -144,6 +144,20 @@ msgid_plural "%d groups"
 msgstr[0] "%d grupa"
 msgstr[1] "%d grupe"
 msgstr[2] "%d grupa"
+
+#: ../dtop/anki/sync.py:800
+#, python-format
+msgid "%d media change to upload"
+msgid_plural "%d media changes to upload"
+msgstr[0] ""
+msgstr[1] ""
+
+#: ../dtop/anki/sync.py:839
+#, python-format
+msgid "%d media file to download"
+msgid_plural "%d media files to download"
+msgstr[0] ""
+msgstr[1] ""
 
 #: ../dtop/aqt/browser.py:1120 ../dtop/aqt/browser.py:1407
 #: ../dtop/aqt/browser.py:1413 ../dtop/aqt/fields.py:97
@@ -532,7 +546,7 @@ msgstr ""
 msgid "4PM"
 msgstr ""
 
-#: ../dtop/aqt/sync.py:167
+#: ../dtop/aqt/sync.py:170
 msgid ""
 "504 gateway timeout error received. Please try temporarily disabling your "
 "antivirus."
@@ -624,7 +638,7 @@ msgstr ""
 "Nije uključena; za uključivanje kliknite tipku za sinkronizaciju u glavnom "
 "prozoru."
 
-#: ../dtop/aqt/sync.py:192
+#: ../dtop/aqt/sync.py:195
 #, python-format
 msgid ""
 "<h1>Account Required</h1>\n"
@@ -675,7 +689,7 @@ msgstr ""
 msgid "A filtered deck cannot have subdecks."
 msgstr ""
 
-#: ../dtop/aqt/sync.py:128
+#: ../dtop/aqt/sync.py:131
 msgid ""
 "A problem occurred while syncing media. Please use Tools>Check Media, then "
 "sync again to correct the issue."
@@ -706,7 +720,7 @@ msgstr "Dodaj (prečac: ctrl+enter)"
 msgid "Add Field"
 msgstr "Dodaj polje"
 
-#: ../dtop/aqt/editor.py:763
+#: ../dtop/aqt/editor.py:760
 msgid "Add Media"
 msgstr "Dodaj medije"
 
@@ -787,19 +801,37 @@ msgstr ""
 msgid "Allow HTML in fields"
 msgstr "Dozvoli HTML u poljima"
 
-#: ../dtop/aqt/errors.py:75
+#: ../dtop/aqt/errors.py:92
 #, python-format
 msgid ""
 "An error occurred in an add-on.<br>\n"
 "Please post on the add-on forum:<br>%s<br>"
 msgstr ""
 
-#: ../dtop/aqt/editor.py:843
+#: ../dtop/aqt/errors.py:69
+msgid ""
+"An error occurred while accessing the database.\n"
+"\n"
+"Possible causes:\n"
+"\n"
+"- Antivirus, firewall, backup, or synchronization software may be   "
+"interfering with Anki. Try disabling such software and see if the   problem "
+"goes away.\n"
+"- Your disk may be full.\n"
+"- The Documents/Anki folder may be on a network drive.\n"
+"- Files in the Documents/Anki folder may not be writeable.\n"
+"- Your hard disk may have errors.\n"
+"\n"
+"It's a good idea to run Tools>Check Database to ensure your collection is "
+"not corrupt.\n"
+msgstr ""
+
+#: ../dtop/aqt/editor.py:840
 #, python-format
 msgid "An error occurred while opening %s"
 msgstr ""
 
-#: ../dtop/aqt/errors.py:68
+#: ../dtop/aqt/errors.py:85
 msgid ""
 "An error occurred. It may have been caused by a harmless bug, <br>\n"
 "or your deck may have a problem.\n"
@@ -900,11 +932,11 @@ msgstr ""
 msgid "AnkiWeb ID or password was incorrect; please try again."
 msgstr "AnkiWeb ID ili lozinka su bili pogrešni; pokušajte ponovno."
 
-#: ../dtop/aqt/sync.py:203
+#: ../dtop/aqt/sync.py:206
 msgid "AnkiWeb ID:"
 msgstr "AnkiWeb ID:"
 
-#: ../dtop/aqt/sync.py:153
+#: ../dtop/aqt/sync.py:156
 msgid ""
 "AnkiWeb encountered an error. Please try again in a few minutes, and if the "
 "problem persists, please file a bug report."
@@ -912,12 +944,12 @@ msgstr ""
 "Došlo je do greške u AnkiWebu. Pokušajte ponovno za nekoliko minuta, a ako "
 "se problem nastavi, ispunite izvještaj o programskoj pogrešci."
 
-#: ../dtop/aqt/sync.py:164
+#: ../dtop/aqt/sync.py:167
 msgid "AnkiWeb is too busy at the moment. Please try again in a few minutes."
 msgstr ""
 "AnkiWeb je trenutno prezaposlen. Pokušajte ponovno za nekoliko minuta."
 
-#: ../dtop/aqt/sync.py:162
+#: ../dtop/aqt/sync.py:165
 msgid "AnkiWeb is under maintenance. Please try again in a few minutes."
 msgstr ""
 
@@ -934,7 +966,7 @@ msgstr ""
 msgid "Answers"
 msgstr ""
 
-#: ../dtop/aqt/sync.py:172
+#: ../dtop/aqt/sync.py:175
 msgid ""
 "Antivirus or firewall software is preventing Anki from connecting to the "
 "internet."
@@ -1109,7 +1141,7 @@ msgstr ""
 "tabulator, zarez itd. Ako Anki pogrešno prepozna znak,\n"
 "možete ga unijeti ovdje. Upotrijebite \\t za tabulator."
 
-#: ../dtop/aqt/sync.py:245
+#: ../dtop/aqt/sync.py:248
 msgid "Cancel"
 msgstr "Otkaži"
 
@@ -1322,7 +1354,7 @@ msgstr ""
 msgid "Connecting..."
 msgstr "Povezivanje…"
 
-#: ../dtop/aqt/sync.py:174
+#: ../dtop/aqt/sync.py:177
 msgid ""
 "Connection timed out. Either your internet connection is experiencing "
 "problems, or you have a very large file in your media folder."
@@ -1332,7 +1364,7 @@ msgstr ""
 msgid "Continue"
 msgstr ""
 
-#: ../dtop/aqt/editor.py:1210 ../dtop/aqt/webview.py:87
+#: ../dtop/aqt/editor.py:1207 ../dtop/aqt/webview.py:87
 msgid "Copy"
 msgstr "Kopiraj"
 
@@ -1346,7 +1378,7 @@ msgstr ""
 msgid "Correct: <b>%(pct)0.2f%%</b><br>(%(good)d of %(tot)d)"
 msgstr ""
 
-#: ../dtop/aqt/sync.py:145
+#: ../dtop/aqt/sync.py:148
 msgid ""
 "Couldn't connect to AnkiWeb. Please check your network connection and try "
 "again."
@@ -1354,7 +1386,7 @@ msgstr ""
 "Nije uspjelo povezivanje s AnkiWebom. Provjerite svoje mrežne postavke i "
 "pokušajte ponovno."
 
-#: ../dtop/aqt/editor.py:789
+#: ../dtop/aqt/editor.py:786
 msgid "Couldn't record audio. Have you installed lame and sox?"
 msgstr "Zvuk nije snimljen. Jeste li instalirali lame i sox?"
 
@@ -1525,7 +1557,7 @@ msgstr "Prilagođavanje kartica (Ctrl+L)"
 msgid "Customize Fields"
 msgstr "Prilagođavanje polja"
 
-#: ../dtop/aqt/editor.py:1208
+#: ../dtop/aqt/editor.py:1205
 msgid "Cut"
 msgstr "Izreži"
 
@@ -1718,7 +1750,7 @@ msgstr "Odbaci polje"
 msgid "Download failed: %s"
 msgstr "Preuzimanje nije uspjelo: %s"
 
-#: ../dtop/aqt/sync.py:244 ../dtop/aqt/sync.py:250
+#: ../dtop/aqt/sync.py:247 ../dtop/aqt/sync.py:253
 msgid "Download from AnkiWeb"
 msgstr "Preuzmi sa AnkiWeb-a"
 
@@ -1777,7 +1809,7 @@ msgstr "Promijeni %s"
 msgid "Edit Current"
 msgstr "Uređivanje aktualnog"
 
-#: ../dtop/aqt/editor.py:938
+#: ../dtop/aqt/editor.py:935
 msgid "Edit HTML"
 msgstr "Promijeni HTML"
 
@@ -1862,7 +1894,7 @@ msgstr ""
 "Greška tijekom pokretanja:\n"
 "%s"
 
-#: ../dtop/aqt/sync.py:184
+#: ../dtop/aqt/sync.py:187
 msgid ""
 "Error establishing a secure connection. This is usually caused by filtering "
 "software, or problems with your ISP."
@@ -2334,7 +2366,7 @@ msgstr "Nakošen tekst (Ctrl+I)"
 msgid "JS error on line %(a)d: %(b)s"
 msgstr "JS greška na liniji %(a)d: %(b)s"
 
-#: ../dtop/aqt/editor.py:639
+#: ../dtop/aqt/editor.py:636
 msgid "Jump to tags with Ctrl+Shift+T"
 msgstr ""
 
@@ -2342,15 +2374,15 @@ msgstr ""
 msgid "Keep"
 msgstr "Zadrži"
 
-#: ../dtop/aqt/editor.py:929 ../dtop/aqt/forms/modelopts.py:74
+#: ../dtop/aqt/editor.py:926 ../dtop/aqt/forms/modelopts.py:74
 msgid "LaTeX"
 msgstr "LaTeX"
 
-#: ../dtop/aqt/editor.py:932
+#: ../dtop/aqt/editor.py:929
 msgid "LaTeX equation"
 msgstr "LaTeX jednadžba"
 
-#: ../dtop/aqt/editor.py:935
+#: ../dtop/aqt/editor.py:932
 msgid "LaTeX math env."
 msgstr "LaTeX math okr."
 
@@ -2477,7 +2509,7 @@ msgstr "Najveći razmak"
 msgid "Maximum reviews/day"
 msgstr "Maksimalan broj ponavljanja po danu"
 
-#: ../dtop/aqt/editor.py:757
+#: ../dtop/aqt/editor.py:754
 msgid "Media"
 msgstr "Medijske datoteke"
 
@@ -2700,7 +2732,7 @@ msgstr ""
 msgid "Only new cards can be repositioned."
 msgstr "Samo novim karticama se može promijeniti položaj."
 
-#: ../dtop/aqt/sync.py:169
+#: ../dtop/aqt/sync.py:172
 msgid ""
 "Only one client can access AnkiWeb at a time. If a previous sync failed, "
 "please try again in a few minutes."
@@ -2767,7 +2799,7 @@ msgstr ""
 msgid "Packaged Anki Deck (*.apkg *.zip)"
 msgstr ""
 
-#: ../dtop/aqt/sync.py:207 ../dtop/aqt/forms/profiles.py:87
+#: ../dtop/aqt/sync.py:210 ../dtop/aqt/forms/profiles.py:87
 msgid "Password:"
 msgstr "Lozinka:"
 
@@ -2775,7 +2807,7 @@ msgstr "Lozinka:"
 msgid "Passwords didn't match"
 msgstr "Lozinke se ne poklapaju"
 
-#: ../dtop/aqt/editor.py:1212
+#: ../dtop/aqt/editor.py:1209
 msgid "Paste"
 msgstr "Zalijepi"
 
@@ -2862,7 +2894,7 @@ msgstr "Odaberite kartice iz samo jedne vrste bilježaka."
 msgid "Please select something."
 msgstr "Odaberite nešto."
 
-#: ../dtop/aqt/sync.py:157
+#: ../dtop/aqt/sync.py:160
 msgid "Please upgrade to the latest version of Anki."
 msgstr "Aktualizirajte Anki. na posljednju verziju"
 
@@ -2916,7 +2948,7 @@ msgstr "Profil:"
 msgid "Profiles"
 msgstr "Profili"
 
-#: ../dtop/aqt/sync.py:180
+#: ../dtop/aqt/sync.py:183
 msgid "Proxy authentication required."
 msgstr ""
 
@@ -3168,7 +3200,7 @@ msgstr ""
 msgid "Semicolon"
 msgstr "Točka-zarez"
 
-#: ../dtop/aqt/sync.py:177
+#: ../dtop/aqt/sync.py:180
 msgid ""
 "Server not found. Either your connection is down, or antivirus/firewall "
 "software is blocking Anki from connecting to the internet."
@@ -3219,7 +3251,7 @@ msgstr ""
 msgid "Show Answer"
 msgstr "Prikaži odgovor"
 
-#: ../dtop/aqt/editor.py:519
+#: ../dtop/aqt/editor.py:516
 msgid "Show Duplicates"
 msgstr "Prikaži duplikate"
 
@@ -3403,7 +3435,7 @@ msgstr "Sinkroniziraj s AnkiWebom. Prečac: %s"
 msgid "Syncing Media..."
 msgstr "Sinkronizacija medijskih datoteka"
 
-#: ../dtop/aqt/sync.py:121
+#: ../dtop/aqt/sync.py:124
 #, python-format
 msgid ""
 "Syncing failed:\n"
@@ -3416,7 +3448,7 @@ msgstr ""
 msgid "Syncing failed; internet offline."
 msgstr "Sinkronizacija nije uspjela; nema veze s internetom."
 
-#: ../dtop/aqt/sync.py:256
+#: ../dtop/aqt/sync.py:259
 msgid ""
 "Syncing requires the clock on your computer to be set correctly. Please fix "
 "the clock and try again."
@@ -3440,7 +3472,7 @@ msgstr ""
 msgid "Tag Only"
 msgstr "Samo oznaka"
 
-#: ../dtop/aqt/browser.py:497 ../dtop/aqt/editor.py:634
+#: ../dtop/aqt/browser.py:497 ../dtop/aqt/editor.py:631
 msgid "Tags"
 msgstr "Oznake"
 
@@ -3472,7 +3504,7 @@ msgstr "Taj naziv za polje je već u uporabi."
 msgid "That name is already used."
 msgstr "Taj naziv je već u uporabi."
 
-#: ../dtop/aqt/sync.py:149
+#: ../dtop/aqt/sync.py:152
 msgid ""
 "The connection to AnkiWeb timed out. Please check your network connection "
 "and try again."
@@ -3623,7 +3655,7 @@ msgstr ""
 msgid "This file exists. Are you sure you want to overwrite it?"
 msgstr "Ta datoteka već postoji. Jeste li sigurni da ju želite prebrisati?"
 
-#: ../dtop/aqt/profiles.py:277
+#: ../dtop/aqt/profiles.py:284
 #, python-format
 msgid ""
 "This folder stores all of your Anki data in a single location,\n"
@@ -3689,7 +3721,7 @@ msgid ""
 "attempting to import."
 msgstr "Za uvoz u profil zaštićen lozinkom prije uvoza otvorite profil."
 
-#: ../dtop/aqt/editor.py:698
+#: ../dtop/aqt/editor.py:695
 msgid ""
 "To make a cloze deletion on an existing note, you need to change it to a "
 "cloze type first, via Edit>Change Note Type."
@@ -3804,7 +3836,7 @@ msgstr ""
 "Nadograđujem špil %(a)s od %(b)s...\n"
 "%(c)s"
 
-#: ../dtop/aqt/sync.py:243 ../dtop/aqt/sync.py:248
+#: ../dtop/aqt/sync.py:246 ../dtop/aqt/sync.py:251
 msgid "Upload to AnkiWeb"
 msgstr "Pošalji na AnkiWeb"
 
@@ -3816,7 +3848,7 @@ msgstr "Šaljem na AnkiWeb..."
 msgid "Used on cards but missing from media folder:"
 msgstr "Košisteno na karticama, ali nedostaje u mapi medija:"
 
-#: ../dtop/aqt/profiles.py:275
+#: ../dtop/aqt/profiles.py:282
 msgid "User 1"
 msgstr "Korisnik 1"
 
@@ -3829,7 +3861,7 @@ msgstr "Inačica %s"
 msgid "Waiting for editing to finish."
 msgstr "Čekam da uređivanje završi."
 
-#: ../dtop/aqt/editor.py:695
+#: ../dtop/aqt/editor.py:692
 msgid ""
 "Warning, cloze deletions will not work until you switch the type at the top "
 "to Cloze."
@@ -3942,13 +3974,13 @@ msgid ""
 "Debug info:\n"
 msgstr ""
 
-#: ../dtop/aqt/sync.py:261
+#: ../dtop/aqt/sync.py:264
 msgid ""
 "Your collection is in an inconsistent state. Please run Tools>Check "
 "Database, then sync again."
 msgstr ""
 
-#: ../dtop/aqt/sync.py:182
+#: ../dtop/aqt/sync.py:185
 msgid "Your collection or a media file is too large to sync."
 msgstr ""
 
@@ -3961,7 +3993,7 @@ msgid ""
 "future reviews and added cards will be merged automatically."
 msgstr ""
 
-#: ../dtop/aqt/sync.py:228
+#: ../dtop/aqt/sync.py:231
 msgid ""
 "Your decks here and on AnkiWeb differ in such a way that they can't be "
 "merged together, so it's necessary to overwrite the decks on one side with "

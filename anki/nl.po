@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: anki\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2014-07-21 20:16+0900\n"
+"POT-Creation-Date: 2014-07-28 17:01+0900\n"
 "PO-Revision-Date: 2014-06-01 13:34+0000\n"
 "Last-Translator: Karel Heyse <vortexfive@gmail.com>\n"
 "Language-Team: Dutch <nl@li.org>\n"
@@ -15,8 +15,8 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Launchpad-Export-Date: 2014-07-22 06:32+0000\n"
-"X-Generator: Launchpad (build 17114)\n"
+"X-Launchpad-Export-Date: 2014-07-29 06:00+0000\n"
+"X-Generator: Launchpad (build 17131)\n"
 "Language: nl\n"
 
 #: ../dtop/aqt/sound.py:18
@@ -134,6 +134,20 @@ msgid "%d group"
 msgid_plural "%d groups"
 msgstr[0] "%d groep"
 msgstr[1] "%d groepen"
+
+#: ../dtop/anki/sync.py:800
+#, python-format
+msgid "%d media change to upload"
+msgid_plural "%d media changes to upload"
+msgstr[0] ""
+msgstr[1] ""
+
+#: ../dtop/anki/sync.py:839
+#, python-format
+msgid "%d media file to download"
+msgid_plural "%d media files to download"
+msgstr[0] ""
+msgstr[1] ""
 
 #: ../dtop/aqt/browser.py:1120 ../dtop/aqt/browser.py:1407
 #: ../dtop/aqt/browser.py:1413 ../dtop/aqt/fields.py:97
@@ -508,7 +522,7 @@ msgstr "4AM"
 msgid "4PM"
 msgstr "4PM"
 
-#: ../dtop/aqt/sync.py:167
+#: ../dtop/aqt/sync.py:170
 msgid ""
 "504 gateway timeout error received. Please try temporarily disabling your "
 "antivirus."
@@ -602,7 +616,7 @@ msgstr ""
 "Uitgeschakeld; klik op de Sync-knop in het hoofdscherm om deze functie in te "
 "schakelen."
 
-#: ../dtop/aqt/sync.py:192
+#: ../dtop/aqt/sync.py:195
 #, python-format
 msgid ""
 "<h1>Account Required</h1>\n"
@@ -655,7 +669,7 @@ msgstr "Een bestand genaamd collection.apkg is op uw bureaublad opgeslagen."
 msgid "A filtered deck cannot have subdecks."
 msgstr ""
 
-#: ../dtop/aqt/sync.py:128
+#: ../dtop/aqt/sync.py:131
 msgid ""
 "A problem occurred while syncing media. Please use Tools>Check Media, then "
 "sync again to correct the issue."
@@ -689,7 +703,7 @@ msgstr "Toevoegen (sneltoets: ctrl+enter)"
 msgid "Add Field"
 msgstr "Veld toevoegen"
 
-#: ../dtop/aqt/editor.py:763
+#: ../dtop/aqt/editor.py:760
 msgid "Add Media"
 msgstr "Media toevoegen"
 
@@ -771,7 +785,7 @@ msgstr ""
 msgid "Allow HTML in fields"
 msgstr "HTML in velden toestaan"
 
-#: ../dtop/aqt/errors.py:75
+#: ../dtop/aqt/errors.py:92
 #, python-format
 msgid ""
 "An error occurred in an add-on.<br>\n"
@@ -781,12 +795,30 @@ msgstr ""
 "Gelieve een bericht te plaatsen op het forum voor "
 "invoegtoepassingen:<br>%s<br>"
 
-#: ../dtop/aqt/editor.py:843
+#: ../dtop/aqt/errors.py:69
+msgid ""
+"An error occurred while accessing the database.\n"
+"\n"
+"Possible causes:\n"
+"\n"
+"- Antivirus, firewall, backup, or synchronization software may be   "
+"interfering with Anki. Try disabling such software and see if the   problem "
+"goes away.\n"
+"- Your disk may be full.\n"
+"- The Documents/Anki folder may be on a network drive.\n"
+"- Files in the Documents/Anki folder may not be writeable.\n"
+"- Your hard disk may have errors.\n"
+"\n"
+"It's a good idea to run Tools>Check Database to ensure your collection is "
+"not corrupt.\n"
+msgstr ""
+
+#: ../dtop/aqt/editor.py:840
 #, python-format
 msgid "An error occurred while opening %s"
 msgstr "Er deed zich een probleem voor bij het openen van %s"
 
-#: ../dtop/aqt/errors.py:68
+#: ../dtop/aqt/errors.py:85
 msgid ""
 "An error occurred. It may have been caused by a harmless bug, <br>\n"
 "or your deck may have a problem.\n"
@@ -897,11 +929,11 @@ msgstr ""
 msgid "AnkiWeb ID or password was incorrect; please try again."
 msgstr "AnkiWeb ID of wachtwoord was onjuist; probeer het opnieuw."
 
-#: ../dtop/aqt/sync.py:203
+#: ../dtop/aqt/sync.py:206
 msgid "AnkiWeb ID:"
 msgstr "AnkiWeb ID:"
 
-#: ../dtop/aqt/sync.py:153
+#: ../dtop/aqt/sync.py:156
 msgid ""
 "AnkiWeb encountered an error. Please try again in a few minutes, and if the "
 "problem persists, please file a bug report."
@@ -909,13 +941,13 @@ msgstr ""
 "Er is een fout in AnkiWeb opgetreden. Probeer het over een paar minuten "
 "opnieuw, en dien een foutenrapport in als het probleem blijft optreden."
 
-#: ../dtop/aqt/sync.py:164
+#: ../dtop/aqt/sync.py:167
 msgid "AnkiWeb is too busy at the moment. Please try again in a few minutes."
 msgstr ""
 "AnkiWeb is momenteel te zwaar belast. Probeer het over enkele minuten "
 "opnieuw."
 
-#: ../dtop/aqt/sync.py:162
+#: ../dtop/aqt/sync.py:165
 msgid "AnkiWeb is under maintenance. Please try again in a few minutes."
 msgstr ""
 "AnkiWeb is in onderhoud. Gelieve over enkele minuten opnieuw te proberen."
@@ -933,7 +965,7 @@ msgstr "Antwoordknoppen"
 msgid "Answers"
 msgstr "Antwoorden"
 
-#: ../dtop/aqt/sync.py:172
+#: ../dtop/aqt/sync.py:175
 msgid ""
 "Antivirus or firewall software is preventing Anki from connecting to the "
 "internet."
@@ -1108,7 +1140,7 @@ msgstr ""
 "komma's, etc. Indien Anki het karakter verkeerd detecteert kan u\n"
 "het hier invoeren. Gebruik \\t voor een tab."
 
-#: ../dtop/aqt/sync.py:245
+#: ../dtop/aqt/sync.py:248
 msgid "Cancel"
 msgstr "Annuleren"
 
@@ -1324,7 +1356,7 @@ msgstr "Proficiat! U bent voorlopig klaar met deze set."
 msgid "Connecting..."
 msgstr "Bezig met verbinden..."
 
-#: ../dtop/aqt/sync.py:174
+#: ../dtop/aqt/sync.py:177
 msgid ""
 "Connection timed out. Either your internet connection is experiencing "
 "problems, or you have a very large file in your media folder."
@@ -1336,7 +1368,7 @@ msgstr ""
 msgid "Continue"
 msgstr "Doorgaan"
 
-#: ../dtop/aqt/editor.py:1210 ../dtop/aqt/webview.py:87
+#: ../dtop/aqt/editor.py:1207 ../dtop/aqt/webview.py:87
 msgid "Copy"
 msgstr "Kopiëren"
 
@@ -1350,7 +1382,7 @@ msgstr "Juiste antwoorden voor rijpe kaarten: %(a)d/%(b)d (%(c).1f%%)"
 msgid "Correct: <b>%(pct)0.2f%%</b><br>(%(good)d of %(tot)d)"
 msgstr "Juist: <b>%(pct)0.2f%%</b><br>(%(good)d van de %(tot)d)"
 
-#: ../dtop/aqt/sync.py:145
+#: ../dtop/aqt/sync.py:148
 msgid ""
 "Couldn't connect to AnkiWeb. Please check your network connection and try "
 "again."
@@ -1358,7 +1390,7 @@ msgstr ""
 "Kon geen verbinding maken met AnkiWeb. Gelieve uw netwerkverbinding te "
 "controleren en dan opnieuw te proberen."
 
-#: ../dtop/aqt/editor.py:789
+#: ../dtop/aqt/editor.py:786
 msgid "Couldn't record audio. Have you installed lame and sox?"
 msgstr "Kon geen geluid opnemen. Heeft u lame en sox geïnstalleerd?"
 
@@ -1529,7 +1561,7 @@ msgstr "Kaarten aanpassen (Ctrl+L)"
 msgid "Customize Fields"
 msgstr "Velden aanpassen"
 
-#: ../dtop/aqt/editor.py:1208
+#: ../dtop/aqt/editor.py:1205
 msgid "Cut"
 msgstr "Knippen"
 
@@ -1726,7 +1758,7 @@ msgstr "Veld verwerpen"
 msgid "Download failed: %s"
 msgstr "Downloaden mislukt: %s"
 
-#: ../dtop/aqt/sync.py:244 ../dtop/aqt/sync.py:250
+#: ../dtop/aqt/sync.py:247 ../dtop/aqt/sync.py:253
 msgid "Download from AnkiWeb"
 msgstr "Downloaden van AnkiWeb"
 
@@ -1785,7 +1817,7 @@ msgstr "%s bewerken"
 msgid "Edit Current"
 msgstr "Huidige bewerken"
 
-#: ../dtop/aqt/editor.py:938
+#: ../dtop/aqt/editor.py:935
 msgid "Edit HTML"
 msgstr "HTML bewerken"
 
@@ -1875,7 +1907,7 @@ msgstr ""
 "Fout tijdens opstarten:\n"
 "%s"
 
-#: ../dtop/aqt/sync.py:184
+#: ../dtop/aqt/sync.py:187
 msgid ""
 "Error establishing a secure connection. This is usually caused by filtering "
 "software, or problems with your ISP."
@@ -2373,7 +2405,7 @@ msgstr "Schuine tekst  (Ctrl+I)"
 msgid "JS error on line %(a)d: %(b)s"
 msgstr "JavaScript-fout op regel %(a)d: %(b)s"
 
-#: ../dtop/aqt/editor.py:639
+#: ../dtop/aqt/editor.py:636
 msgid "Jump to tags with Ctrl+Shift+T"
 msgstr "Spring naar tags met Ctrl+Shift+T"
 
@@ -2381,15 +2413,15 @@ msgstr "Spring naar tags met Ctrl+Shift+T"
 msgid "Keep"
 msgstr "Bewaar"
 
-#: ../dtop/aqt/editor.py:929 ../dtop/aqt/forms/modelopts.py:74
+#: ../dtop/aqt/editor.py:926 ../dtop/aqt/forms/modelopts.py:74
 msgid "LaTeX"
 msgstr "LaTeX"
 
-#: ../dtop/aqt/editor.py:932
+#: ../dtop/aqt/editor.py:929
 msgid "LaTeX equation"
 msgstr "LaTeX-formule"
 
-#: ../dtop/aqt/editor.py:935
+#: ../dtop/aqt/editor.py:932
 msgid "LaTeX math env."
 msgstr "LaTeX wiskunde-omgeving"
 
@@ -2517,7 +2549,7 @@ msgstr "Maximuminterval"
 msgid "Maximum reviews/day"
 msgstr "Maximum herhalingen/dag"
 
-#: ../dtop/aqt/editor.py:757
+#: ../dtop/aqt/editor.py:754
 msgid "Media"
 msgstr "Media"
 
@@ -2742,7 +2774,7 @@ msgstr ""
 msgid "Only new cards can be repositioned."
 msgstr "Alleen nieuwe kaarten kunnen hun volgorde veranderen."
 
-#: ../dtop/aqt/sync.py:169
+#: ../dtop/aqt/sync.py:172
 msgid ""
 "Only one client can access AnkiWeb at a time. If a previous sync failed, "
 "please try again in a few minutes."
@@ -2812,7 +2844,7 @@ msgstr "Voorkant sjabloon overschrijven:"
 msgid "Packaged Anki Deck (*.apkg *.zip)"
 msgstr "Ingepakte Anki set (*.apkg *.zip)"
 
-#: ../dtop/aqt/sync.py:207 ../dtop/aqt/forms/profiles.py:87
+#: ../dtop/aqt/sync.py:210 ../dtop/aqt/forms/profiles.py:87
 msgid "Password:"
 msgstr "Wachtwoord:"
 
@@ -2820,7 +2852,7 @@ msgstr "Wachtwoord:"
 msgid "Passwords didn't match"
 msgstr "Wachtwoorden kwamen niet overeen"
 
-#: ../dtop/aqt/editor.py:1212
+#: ../dtop/aqt/editor.py:1209
 msgid "Paste"
 msgstr "Plakken"
 
@@ -2909,7 +2941,7 @@ msgstr "Gelieve kaarten van één aantekeningstype te selecteren."
 msgid "Please select something."
 msgstr "Gelieve iets te selecteren."
 
-#: ../dtop/aqt/sync.py:157
+#: ../dtop/aqt/sync.py:160
 msgid "Please upgrade to the latest version of Anki."
 msgstr "Gelieve de laatste versie van Anki te installeren."
 
@@ -2965,7 +2997,7 @@ msgstr "Profiel:"
 msgid "Profiles"
 msgstr "Profielen"
 
-#: ../dtop/aqt/sync.py:180
+#: ../dtop/aqt/sync.py:183
 msgid "Proxy authentication required."
 msgstr "Proxy vereist authenticatie."
 
@@ -3219,7 +3251,7 @@ msgstr "Selectief studeren"
 msgid "Semicolon"
 msgstr "Puntkomma"
 
-#: ../dtop/aqt/sync.py:177
+#: ../dtop/aqt/sync.py:180
 msgid ""
 "Server not found. Either your connection is down, or antivirus/firewall "
 "software is blocking Anki from connecting to the internet."
@@ -3274,7 +3306,7 @@ msgstr "%s tonen"
 msgid "Show Answer"
 msgstr "Antwoord tonen"
 
-#: ../dtop/aqt/editor.py:519
+#: ../dtop/aqt/editor.py:516
 msgid "Show Duplicates"
 msgstr "Dubbels tonen"
 
@@ -3464,7 +3496,7 @@ msgstr "Synchroniseren met AnkiWeb. Sneltoets: %s"
 msgid "Syncing Media..."
 msgstr "Bezig met synchroniseren van media..."
 
-#: ../dtop/aqt/sync.py:121
+#: ../dtop/aqt/sync.py:124
 #, python-format
 msgid ""
 "Syncing failed:\n"
@@ -3477,7 +3509,7 @@ msgstr ""
 msgid "Syncing failed; internet offline."
 msgstr "Synchronisatie mislukt; internet offline."
 
-#: ../dtop/aqt/sync.py:256
+#: ../dtop/aqt/sync.py:259
 msgid ""
 "Syncing requires the clock on your computer to be set correctly. Please fix "
 "the clock and try again."
@@ -3501,7 +3533,7 @@ msgstr "Tag dubbels"
 msgid "Tag Only"
 msgstr "Alleen taggen"
 
-#: ../dtop/aqt/browser.py:497 ../dtop/aqt/editor.py:634
+#: ../dtop/aqt/browser.py:497 ../dtop/aqt/editor.py:631
 msgid "Tags"
 msgstr "Tags"
 
@@ -3533,7 +3565,7 @@ msgstr "Die veldnaam is al in gebruik."
 msgid "That name is already used."
 msgstr "Die naam is al in gebruik."
 
-#: ../dtop/aqt/sync.py:149
+#: ../dtop/aqt/sync.py:152
 msgid ""
 "The connection to AnkiWeb timed out. Please check your network connection "
 "and try again."
@@ -3699,7 +3731,7 @@ msgstr ""
 msgid "This file exists. Are you sure you want to overwrite it?"
 msgstr "Dit bestand bestaat. Bent u zeker dat u het wil overschrijven?"
 
-#: ../dtop/aqt/profiles.py:277
+#: ../dtop/aqt/profiles.py:284
 #, python-format
 msgid ""
 "This folder stores all of your Anki data in a single location,\n"
@@ -3769,7 +3801,7 @@ msgstr ""
 "Om te kunnen importeren in een met een wachtwoord beveiligd profiel, dient u "
 "dit profiel te openen voordat u het importeerproces start."
 
-#: ../dtop/aqt/editor.py:698
+#: ../dtop/aqt/editor.py:695
 msgid ""
 "To make a cloze deletion on an existing note, you need to change it to a "
 "cloze type first, via Edit>Change Note Type."
@@ -3891,7 +3923,7 @@ msgstr ""
 "Bezig met upgrade van set %(a)s van %(b)s...\n"
 "%(c)s"
 
-#: ../dtop/aqt/sync.py:243 ../dtop/aqt/sync.py:248
+#: ../dtop/aqt/sync.py:246 ../dtop/aqt/sync.py:251
 msgid "Upload to AnkiWeb"
 msgstr "Opladen naar AnkiWeb"
 
@@ -3903,7 +3935,7 @@ msgstr "Bezig met opladen naar AnkiWeb..."
 msgid "Used on cards but missing from media folder:"
 msgstr "Gebruikt in kaarten maar niet gevonden in media-map:"
 
-#: ../dtop/aqt/profiles.py:275
+#: ../dtop/aqt/profiles.py:282
 msgid "User 1"
 msgstr "Gebruiker 1"
 
@@ -3916,7 +3948,7 @@ msgstr "Versie %s"
 msgid "Waiting for editing to finish."
 msgstr "Aan het wachten tot u klaar bent met bewerken."
 
-#: ../dtop/aqt/editor.py:695
+#: ../dtop/aqt/editor.py:692
 msgid ""
 "Warning, cloze deletions will not work until you switch the type at the top "
 "to Cloze."
@@ -4067,7 +4099,7 @@ msgid ""
 "Debug info:\n"
 msgstr ""
 
-#: ../dtop/aqt/sync.py:261
+#: ../dtop/aqt/sync.py:264
 msgid ""
 "Your collection is in an inconsistent state. Please run Tools>Check "
 "Database, then sync again."
@@ -4075,7 +4107,7 @@ msgstr ""
 "Uw collectie is in een inconsistente staat. Gelieve Extra>Database "
 "controleren uit te voeren, en dan opnieuw te synchroniseren."
 
-#: ../dtop/aqt/sync.py:182
+#: ../dtop/aqt/sync.py:185
 msgid "Your collection or a media file is too large to sync."
 msgstr "Uw collectie of een mediabestand is te groot om te synchroniseren."
 
@@ -4094,7 +4126,7 @@ msgstr ""
 "opgeladen van deze computer. Eenmaal gebeurd zullen toekomstige herhalingen "
 "en toegevoegde kaarten automatisch worden samengevoegd."
 
-#: ../dtop/aqt/sync.py:228
+#: ../dtop/aqt/sync.py:231
 msgid ""
 "Your decks here and on AnkiWeb differ in such a way that they can't be "
 "merged together, so it's necessary to overwrite the decks on one side with "

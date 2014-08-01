@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: anki\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2014-07-21 20:16+0900\n"
+"POT-Creation-Date: 2014-07-28 17:01+0900\n"
 "PO-Revision-Date: 2014-07-23 21:59+0000\n"
 "Last-Translator: Adam <adam.78@freemail.hu>\n"
 "Language-Team: Hungarian <hu@li.org>\n"
@@ -15,8 +15,8 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Launchpad-Export-Date: 2014-07-24 05:45+0000\n"
-"X-Generator: Launchpad (build 17114)\n"
+"X-Launchpad-Export-Date: 2014-07-29 06:01+0000\n"
+"X-Generator: Launchpad (build 17131)\n"
 "Language: hu\n"
 
 #: ../dtop/aqt/sound.py:18
@@ -134,6 +134,20 @@ msgid "%d group"
 msgid_plural "%d groups"
 msgstr[0] "%d csoport"
 msgstr[1] "%d csoport"
+
+#: ../dtop/anki/sync.py:800
+#, python-format
+msgid "%d media change to upload"
+msgid_plural "%d media changes to upload"
+msgstr[0] ""
+msgstr[1] ""
+
+#: ../dtop/anki/sync.py:839
+#, python-format
+msgid "%d media file to download"
+msgid_plural "%d media files to download"
+msgstr[0] ""
+msgstr[1] ""
 
 #: ../dtop/aqt/browser.py:1120 ../dtop/aqt/browser.py:1407
 #: ../dtop/aqt/browser.py:1413 ../dtop/aqt/fields.py:97
@@ -508,7 +522,7 @@ msgstr "éjjel 4"
 msgid "4PM"
 msgstr "du. 4"
 
-#: ../dtop/aqt/sync.py:167
+#: ../dtop/aqt/sync.py:170
 msgid ""
 "504 gateway timeout error received. Please try temporarily disabling your "
 "antivirus."
@@ -601,7 +615,7 @@ msgstr ""
 "<b>Szinkronizálás</b><br>\n"
 "Jelenleg nem üzemel; a főablak „sync” gombjával lehet bekapcsolni."
 
-#: ../dtop/aqt/sync.py:192
+#: ../dtop/aqt/sync.py:195
 #, python-format
 msgid ""
 "<h1>Account Required</h1>\n"
@@ -655,7 +669,7 @@ msgstr "A collection.apkg fájlt mentettem az asztalodra."
 msgid "A filtered deck cannot have subdecks."
 msgstr "Egy szűrt csomagnak nem lehetnek alcsomagjai."
 
-#: ../dtop/aqt/sync.py:128
+#: ../dtop/aqt/sync.py:131
 msgid ""
 "A problem occurred while syncing media. Please use Tools>Check Media, then "
 "sync again to correct the issue."
@@ -689,7 +703,7 @@ msgstr "Hozzáadás (gyorsbillentyű: Ctrl+Enter)"
 msgid "Add Field"
 msgstr "Mező hozzáadása"
 
-#: ../dtop/aqt/editor.py:763
+#: ../dtop/aqt/editor.py:760
 msgid "Add Media"
 msgstr "Média hozzáadása"
 
@@ -771,7 +785,7 @@ msgstr ""
 msgid "Allow HTML in fields"
 msgstr "HTML-formázás engedélyezése a mezőkben"
 
-#: ../dtop/aqt/errors.py:75
+#: ../dtop/aqt/errors.py:92
 #, python-format
 msgid ""
 "An error occurred in an add-on.<br>\n"
@@ -780,12 +794,30 @@ msgstr ""
 "Hiba történt egy kiegészítőben.<br>\n"
 "Kérlek, tedd közzé a kiegészítőkre vonatkozó fórumon:<br>%s<br>"
 
-#: ../dtop/aqt/editor.py:843
+#: ../dtop/aqt/errors.py:69
+msgid ""
+"An error occurred while accessing the database.\n"
+"\n"
+"Possible causes:\n"
+"\n"
+"- Antivirus, firewall, backup, or synchronization software may be   "
+"interfering with Anki. Try disabling such software and see if the   problem "
+"goes away.\n"
+"- Your disk may be full.\n"
+"- The Documents/Anki folder may be on a network drive.\n"
+"- Files in the Documents/Anki folder may not be writeable.\n"
+"- Your hard disk may have errors.\n"
+"\n"
+"It's a good idea to run Tools>Check Database to ensure your collection is "
+"not corrupt.\n"
+msgstr ""
+
+#: ../dtop/aqt/editor.py:840
 #, python-format
 msgid "An error occurred while opening %s"
 msgstr "Az alábbi fájl megnyitása során hiba történt: %s"
 
-#: ../dtop/aqt/errors.py:68
+#: ../dtop/aqt/errors.py:85
 msgid ""
 "An error occurred. It may have been caused by a harmless bug, <br>\n"
 "or your deck may have a problem.\n"
@@ -901,11 +933,11 @@ msgid "AnkiWeb ID or password was incorrect; please try again."
 msgstr ""
 "Az AnkiWeb-azonosító vagy -jelszó nem megfelelő: kérlek, próbálkozz újra."
 
-#: ../dtop/aqt/sync.py:203
+#: ../dtop/aqt/sync.py:206
 msgid "AnkiWeb ID:"
 msgstr "AnkiWeb-azonosító:"
 
-#: ../dtop/aqt/sync.py:153
+#: ../dtop/aqt/sync.py:156
 msgid ""
 "AnkiWeb encountered an error. Please try again in a few minutes, and if the "
 "problem persists, please file a bug report."
@@ -913,12 +945,12 @@ msgstr ""
 "Az AnkiWeb hibát észlelt. Kérlek, próbálkozz újra néhány perc múlva, és ha a "
 "probléma továbbra is fennáll, kérlek, küldj róla hibajelentést."
 
-#: ../dtop/aqt/sync.py:164
+#: ../dtop/aqt/sync.py:167
 msgid "AnkiWeb is too busy at the moment. Please try again in a few minutes."
 msgstr ""
 "Az AnkiWeb jelenleg elfoglalt. Kérlek, próbálkozz újra néhány perc múlva."
 
-#: ../dtop/aqt/sync.py:162
+#: ../dtop/aqt/sync.py:165
 msgid "AnkiWeb is under maintenance. Please try again in a few minutes."
 msgstr ""
 "Az AnkiWeb karbantartás alatt áll. Kérlek, próbálkozz újra néhány perc múlva."
@@ -936,7 +968,7 @@ msgstr "Válaszgombok"
 msgid "Answers"
 msgstr "Válaszok"
 
-#: ../dtop/aqt/sync.py:172
+#: ../dtop/aqt/sync.py:175
 msgid ""
 "Antivirus or firewall software is preventing Anki from connecting to the "
 "internet."
@@ -1110,7 +1142,7 @@ msgstr ""
 "a tabulátort, a vesszőt stb. Ha rosszul ismerné fel, akkor itt megadhatod.\n"
 "A tabulátort a \\t jelöli."
 
-#: ../dtop/aqt/sync.py:245
+#: ../dtop/aqt/sync.py:248
 msgid "Cancel"
 msgstr "Mégsem"
 
@@ -1325,7 +1357,7 @@ msgstr "Gratulálok! Mára végeztél ezzel a csomaggal."
 msgid "Connecting..."
 msgstr "Kapcsolódás..."
 
-#: ../dtop/aqt/sync.py:174
+#: ../dtop/aqt/sync.py:177
 msgid ""
 "Connection timed out. Either your internet connection is experiencing "
 "problems, or you have a very large file in your media folder."
@@ -1337,7 +1369,7 @@ msgstr ""
 msgid "Continue"
 msgstr "Folytatás"
 
-#: ../dtop/aqt/editor.py:1210 ../dtop/aqt/webview.py:87
+#: ../dtop/aqt/editor.py:1207 ../dtop/aqt/webview.py:87
 msgid "Copy"
 msgstr "Másolás"
 
@@ -1351,7 +1383,7 @@ msgstr "Helyes válaszok a veterán kártyákra: %(a)d/%(b)d (%(c).1f%%)"
 msgid "Correct: <b>%(pct)0.2f%%</b><br>(%(good)d of %(tot)d)"
 msgstr "Helyes: <b>%(pct)0.2f%%</b><br>(%(tot)d közül %(good)d)"
 
-#: ../dtop/aqt/sync.py:145
+#: ../dtop/aqt/sync.py:148
 msgid ""
 "Couldn't connect to AnkiWeb. Please check your network connection and try "
 "again."
@@ -1359,7 +1391,7 @@ msgstr ""
 "Nem sikerült csatlakozni az AnkiWebhez. Kérlek, ellenőrizd az "
 "internetkapcsolatodat, és próbálkozz újra."
 
-#: ../dtop/aqt/editor.py:789
+#: ../dtop/aqt/editor.py:786
 msgid "Couldn't record audio. Have you installed lame and sox?"
 msgstr "Nem sikerült a hangfelvétel. Van már telepítve Lame és Sox?"
 
@@ -1530,7 +1562,7 @@ msgstr "Kártyák testreszabása (Ctrl+L)"
 msgid "Customize Fields"
 msgstr "Mezőnevek testreszabása"
 
-#: ../dtop/aqt/editor.py:1208
+#: ../dtop/aqt/editor.py:1205
 msgid "Cut"
 msgstr "Kivágás"
 
@@ -1726,7 +1758,7 @@ msgstr "Mező elvetése"
 msgid "Download failed: %s"
 msgstr "A letöltés sikertelen volt: %s"
 
-#: ../dtop/aqt/sync.py:244 ../dtop/aqt/sync.py:250
+#: ../dtop/aqt/sync.py:247 ../dtop/aqt/sync.py:253
 msgid "Download from AnkiWeb"
 msgstr "Letöltés az AnkiWebről"
 
@@ -1785,7 +1817,7 @@ msgstr "%s szerkesztése"
 msgid "Edit Current"
 msgstr "Aktuális jegyzet szerkesztése"
 
-#: ../dtop/aqt/editor.py:938
+#: ../dtop/aqt/editor.py:935
 msgid "Edit HTML"
 msgstr "HTML szerkesztése"
 
@@ -1876,7 +1908,7 @@ msgstr ""
 "Hiba a program indítása során:\n"
 "%s"
 
-#: ../dtop/aqt/sync.py:184
+#: ../dtop/aqt/sync.py:187
 msgid ""
 "Error establishing a secure connection. This is usually caused by filtering "
 "software, or problems with your ISP."
@@ -2378,7 +2410,7 @@ msgstr "Dőlt (Ctrl+I)"
 msgid "JS error on line %(a)d: %(b)s"
 msgstr "JavaScript-hiba a %(a)d. sorban: %(b)s"
 
-#: ../dtop/aqt/editor.py:639
+#: ../dtop/aqt/editor.py:636
 msgid "Jump to tags with Ctrl+Shift+T"
 msgstr "Címkékre ugrás: Ctrl+Shift+T."
 
@@ -2386,15 +2418,15 @@ msgstr "Címkékre ugrás: Ctrl+Shift+T."
 msgid "Keep"
 msgstr "Megőrzendő:"
 
-#: ../dtop/aqt/editor.py:929 ../dtop/aqt/forms/modelopts.py:74
+#: ../dtop/aqt/editor.py:926 ../dtop/aqt/forms/modelopts.py:74
 msgid "LaTeX"
 msgstr "LaTeX"
 
-#: ../dtop/aqt/editor.py:932
+#: ../dtop/aqt/editor.py:929
 msgid "LaTeX equation"
 msgstr "LaTeX-képlet"
 
-#: ../dtop/aqt/editor.py:935
+#: ../dtop/aqt/editor.py:932
 msgid "LaTeX math env."
 msgstr "LaTeX matematikai környezet"
 
@@ -2522,7 +2554,7 @@ msgstr "Maximális időköz"
 msgid "Maximum reviews/day"
 msgstr "Napi maximális ismétlések száma"
 
-#: ../dtop/aqt/editor.py:757
+#: ../dtop/aqt/editor.py:754
 msgid "Media"
 msgstr "Médiaállomány"
 
@@ -2748,7 +2780,7 @@ msgstr ""
 msgid "Only new cards can be repositioned."
 msgstr "Csak új kártyáknál módosíthatod a kikérdezés sorrendjét."
 
-#: ../dtop/aqt/sync.py:169
+#: ../dtop/aqt/sync.py:172
 msgid ""
 "Only one client can access AnkiWeb at a time. If a previous sync failed, "
 "please try again in a few minutes."
@@ -2817,7 +2849,7 @@ msgstr "Előlapsablon felülbírálása:"
 msgid "Packaged Anki Deck (*.apkg *.zip)"
 msgstr "Kötegelt Anki-kártyacsomag (*.apkg *.zip)"
 
-#: ../dtop/aqt/sync.py:207 ../dtop/aqt/forms/profiles.py:87
+#: ../dtop/aqt/sync.py:210 ../dtop/aqt/forms/profiles.py:87
 msgid "Password:"
 msgstr "Jelszó:"
 
@@ -2825,7 +2857,7 @@ msgstr "Jelszó:"
 msgid "Passwords didn't match"
 msgstr "A két jelszó nem egyezik."
 
-#: ../dtop/aqt/editor.py:1212
+#: ../dtop/aqt/editor.py:1209
 msgid "Paste"
 msgstr "Beillesztés"
 
@@ -2914,7 +2946,7 @@ msgstr "Kérlek, egyazon jegyzettípusból válassz kártyákat."
 msgid "Please select something."
 msgstr "Kérlek, válassz ki valamit."
 
-#: ../dtop/aqt/sync.py:157
+#: ../dtop/aqt/sync.py:160
 msgid "Please upgrade to the latest version of Anki."
 msgstr "Kérlek, frissíts az Anki legújabb verziójára."
 
@@ -2969,7 +3001,7 @@ msgstr "Profil:"
 msgid "Profiles"
 msgstr "Profilok"
 
-#: ../dtop/aqt/sync.py:180
+#: ../dtop/aqt/sync.py:183
 msgid "Proxy authentication required."
 msgstr "Proxy-hitelesítés szükséges."
 
@@ -3223,7 +3255,7 @@ msgstr "Célzott tanulás"
 msgid "Semicolon"
 msgstr "Pontosvessző"
 
-#: ../dtop/aqt/sync.py:177
+#: ../dtop/aqt/sync.py:180
 msgid ""
 "Server not found. Either your connection is down, or antivirus/firewall "
 "software is blocking Anki from connecting to the internet."
@@ -3278,7 +3310,7 @@ msgstr "%s megjelenítése"
 msgid "Show Answer"
 msgstr "Válasz mutatása"
 
-#: ../dtop/aqt/editor.py:519
+#: ../dtop/aqt/editor.py:516
 msgid "Show Duplicates"
 msgstr "Azonosak kijelzése"
 
@@ -3465,7 +3497,7 @@ msgstr "Szinkronizálás az AnkiWebbel. Gyorsbillentyű: %s"
 msgid "Syncing Media..."
 msgstr "Média szinkronizálása..."
 
-#: ../dtop/aqt/sync.py:121
+#: ../dtop/aqt/sync.py:124
 #, python-format
 msgid ""
 "Syncing failed:\n"
@@ -3478,7 +3510,7 @@ msgstr ""
 msgid "Syncing failed; internet offline."
 msgstr "A szinkronizálás sikertelen volt: nincs internetkapcsolat."
 
-#: ../dtop/aqt/sync.py:256
+#: ../dtop/aqt/sync.py:259
 msgid ""
 "Syncing requires the clock on your computer to be set correctly. Please fix "
 "the clock and try again."
@@ -3502,7 +3534,7 @@ msgstr "Azonosak felcímkézése"
 msgid "Tag Only"
 msgstr "Csak címke"
 
-#: ../dtop/aqt/browser.py:497 ../dtop/aqt/editor.py:634
+#: ../dtop/aqt/browser.py:497 ../dtop/aqt/editor.py:631
 msgid "Tags"
 msgstr "Címkék"
 
@@ -3534,7 +3566,7 @@ msgstr "Ez a mezőnév már használatban van."
 msgid "That name is already used."
 msgstr "Ez a név már használatban van."
 
-#: ../dtop/aqt/sync.py:149
+#: ../dtop/aqt/sync.py:152
 msgid ""
 "The connection to AnkiWeb timed out. Please check your network connection "
 "and try again."
@@ -3706,7 +3738,7 @@ msgstr ""
 msgid "This file exists. Are you sure you want to overwrite it?"
 msgstr "A fájl már létezik. Biztosan felül szeretnéd írni?"
 
-#: ../dtop/aqt/profiles.py:277
+#: ../dtop/aqt/profiles.py:284
 #, python-format
 msgid ""
 "This folder stores all of your Anki data in a single location,\n"
@@ -3775,7 +3807,7 @@ msgid ""
 msgstr ""
 "Jelszóval védett profilba való importálás előtt, kérlek, nyisd meg a profilt!"
 
-#: ../dtop/aqt/editor.py:698
+#: ../dtop/aqt/editor.py:695
 msgid ""
 "To make a cloze deletion on an existing note, you need to change it to a "
 "cloze type first, via Edit>Change Note Type."
@@ -3899,7 +3931,7 @@ msgstr ""
 "%(b)s gyűjtemény %(a)s csomagjának frissítése...\n"
 "%(c)s"
 
-#: ../dtop/aqt/sync.py:243 ../dtop/aqt/sync.py:248
+#: ../dtop/aqt/sync.py:246 ../dtop/aqt/sync.py:251
 msgid "Upload to AnkiWeb"
 msgstr "Feltöltés az AnkiWebre"
 
@@ -3911,7 +3943,7 @@ msgstr "Feltöltés az AnkiWebre..."
 msgid "Used on cards but missing from media folder:"
 msgstr "Egyes kártyák hivatkoznak rá, de a médiamappában nem található:"
 
-#: ../dtop/aqt/profiles.py:275
+#: ../dtop/aqt/profiles.py:282
 msgid "User 1"
 msgstr "1. felhasználó"
 
@@ -3924,7 +3956,7 @@ msgstr "%s verzió"
 msgid "Waiting for editing to finish."
 msgstr "Várakozás a szerkesztés befejezésére"
 
-#: ../dtop/aqt/editor.py:695
+#: ../dtop/aqt/editor.py:692
 msgid ""
 "Warning, cloze deletions will not work until you switch the type at the top "
 "to Cloze."
@@ -4070,7 +4102,7 @@ msgstr ""
 "\n"
 "Információ a hibaelhárításhoz:\n"
 
-#: ../dtop/aqt/sync.py:261
+#: ../dtop/aqt/sync.py:264
 msgid ""
 "Your collection is in an inconsistent state. Please run Tools>Check "
 "Database, then sync again."
@@ -4078,7 +4110,7 @@ msgstr ""
 "A gyűjteményed ellentmondásos állapotban van. Kérlek, futtasd az Eszközök > "
 "Adatbázis ellenőrzése menüpontot, majd végezd el újból a szinkronizálást."
 
-#: ../dtop/aqt/sync.py:182
+#: ../dtop/aqt/sync.py:185
 msgid "Your collection or a media file is too large to sync."
 msgstr "A gyűjteményed vagy egy médiafájl túl nagy a szinkronizáláshoz."
 
@@ -4097,7 +4129,7 @@ msgstr ""
 "töltöttél fel erről a gépről. A későbbi kikérdezések és a hozzáadott kártyák "
 "ezt követően automatikusan be lesznek illesztve ebbe az állományba."
 
-#: ../dtop/aqt/sync.py:228
+#: ../dtop/aqt/sync.py:231
 msgid ""
 "Your decks here and on AnkiWeb differ in such a way that they can't be "
 "merged together, so it's necessary to overwrite the decks on one side with "
