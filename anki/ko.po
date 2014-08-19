@@ -8,15 +8,15 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2014-08-05 12:59+0900\n"
-"PO-Revision-Date: 2014-05-26 22:55+0000\n"
-"Last-Translator: Damien Elmes <Unknown>\n"
+"PO-Revision-Date: 2014-08-18 08:05+0000\n"
+"Last-Translator: jnnk <Unknown>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Launchpad-Export-Date: 2014-08-06 06:22+0000\n"
-"X-Generator: Launchpad (build 17147)\n"
+"X-Launchpad-Export-Date: 2014-08-19 06:11+0000\n"
+"X-Generator: Launchpad (build 17156)\n"
 "Language: \n"
 
 #: ../dtop/aqt/sound.py:18
@@ -80,7 +80,7 @@ msgstr "%(tot)s %(unit)s"
 #: ../dtop/anki/stats.py:361
 #, python-format
 msgid "%.01f cards/minute"
-msgstr ""
+msgstr "%.01f 카드/분"
 
 #: ../dtop/anki/stats.py:236 ../dtop/aqt/clayout.py:139
 #: ../dtop/aqt/main.py:1011
@@ -602,7 +602,7 @@ msgstr "<무시>"
 
 #: ../dtop/aqt/main.py:1091
 msgid "<non-unicode text>"
-msgstr ""
+msgstr "<비 유니코드 텍스트>"
 
 #: ../dtop/aqt/browser.py:520 ../dtop/aqt/browser.py:791
 msgid "<type here to search; hit enter to show current deck>"
@@ -626,13 +626,13 @@ msgstr "collection.apkg이라는 이름의 파일을 바탕화면에 저장했�
 
 #: ../dtop/anki/decks.py:270
 msgid "A filtered deck cannot have subdecks."
-msgstr ""
+msgstr "여과된 뭉치는 하위 뭉치를 가질 수 없습니다."
 
 #: ../dtop/aqt/sync.py:131
 msgid ""
 "A problem occurred while syncing media. Please use Tools>Check Media, then "
 "sync again to correct the issue."
-msgstr ""
+msgstr "미디어를 동기화하는 도중 문제가 발생했습니다. 도구>미디어 검사를 실행한 뒤, 다시 동기화하여 이 문제를 해결하세요."
 
 #: ../dtop/anki/importing/csvfile.py:53
 #, python-format
@@ -765,6 +765,18 @@ msgid ""
 "It's a good idea to run Tools>Check Database to ensure your collection is "
 "not corrupt.\n"
 msgstr ""
+"데이터베이스에 접근 도중 오류가 발생했습니다.\n"
+"\n"
+"가능한 유발 원인:\n"
+"\n"
+"- 바이러스 백신 프로그램, 방화벽, 백업, 또는 동기화 소프트웨어가 앙키를 방해할 수도 있습니다. 그러한 소프트웨어를 꺼보시고,  해당 "
+"문제가 사라지는지 확인하세요.\n"
+"- 하드디스크가 꽉 찼을 수도 있습니다.\n"
+"- 내 문서/앙키 폴더가 네트워크 폴더에 존재할 수 도 있습니다.\n"
+"- 내 문서/앙키 폴더가 쓰기 불가 상태일 수도 있습니다.\n"
+"- 하드디스크에 오류가 있을 수도 있습니다.\n"
+"\n"
+"\"도구>데이터베이스 검사\"를 실행해서 모음집이 깨진 것은 아닌지 확인하는 것도 좋은 방법입니다.\n"
 
 #: ../dtop/aqt/editor.py:842
 #, python-format
@@ -829,6 +841,8 @@ msgid ""
 "folder on disk. Please ensure you have permission to write to Documents/Anki "
 "and no other programs are accessing your profile folders, then try again."
 msgstr ""
+"앙키가 하드디스크에 있는 프로필 폴더의 이름을 바꿀 수 없습니다. 내 문서/Anki 폴더에 쓰기 권한을 가지고 있는지 확인하고, 다른 "
+"프로그램이 프로필 폴더를 접근 중은 아닌지 확인한 후 다시 시도하세요."
 
 #: ../dtop/aqt/stats.py:68
 msgid ""
@@ -880,7 +894,7 @@ msgstr "현재 앙키웹에 과도한 접속이 이루어지고 있습니다. �
 
 #: ../dtop/aqt/sync.py:165
 msgid "AnkiWeb is under maintenance. Please try again in a few minutes."
-msgstr ""
+msgstr "AnkiWeb은 현재 점검 중입니다. 몇 분 후에 다시 시도하세요."
 
 #: ../dtop/aqt/browser.py:485
 msgid "Answer"
@@ -1087,7 +1101,7 @@ msgstr "카드 2"
 
 #: ../dtop/anki/stats.py:64
 msgid "Card ID"
-msgstr ""
+msgstr "카드 ID"
 
 #: ../dtop/aqt/browser.py:1704
 msgid "Card Info (Ctrl+Shift+I)"
@@ -1192,7 +1206,7 @@ msgstr "변경"
 
 #: ../dtop/aqt/forms/main.py:151
 msgid "Check &Media..."
-msgstr ""
+msgstr "미디어 검사(&M)..."
 
 #: ../dtop/aqt/forms/main.py:152
 msgid "Check the files in the media directory"
@@ -1259,7 +1273,7 @@ msgstr "쉼표"
 
 #: ../dtop/aqt/forms/preferences.py:239
 msgid "Compress backups (slower)"
-msgstr ""
+msgstr "백업 압축(느림)"
 
 #: ../dtop/aqt/forms/main.py:146
 msgid "Configure interface language and options"
@@ -2253,7 +2267,7 @@ msgstr "잘못된 코드."
 
 #: ../dtop/aqt/main.py:942
 msgid "Invalid encoding; please rename:"
-msgstr ""
+msgstr "잘못된 인코딩; 이름을 변경하세요:"
 
 #: ../dtop/aqt/importing.py:333
 msgid "Invalid file. Please restore from backup."
@@ -2571,7 +2585,7 @@ msgstr "노트"
 
 #: ../dtop/anki/stats.py:63
 msgid "Note ID"
-msgstr ""
+msgstr "노트 ID"
 
 #: ../dtop/anki/stats.py:61
 msgid "Note Type"
@@ -2652,7 +2666,7 @@ msgstr "위치 수정은 새 카드만 가능합니다."
 msgid ""
 "Only one client can access AnkiWeb at a time. If a previous sync failed, "
 "please try again in a few minutes."
-msgstr ""
+msgstr "오직 한 클라이언트만이 AnkiWeb에 접근할 수 있습니다. 만약 이전 동기화가 실패했다면, 몇 분 뒤에 다시 시도하세요."
 
 #: ../dtop/aqt/forms/profiles.py:88
 msgid "Open"
