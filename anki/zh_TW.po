@@ -14,7 +14,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION1\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2014-08-05 12:59+0900\n"
+"POT-Creation-Date: 2014-08-28 09:40+0900\n"
 "PO-Revision-Date: 2014-05-26 23:04+0000\n"
 "Last-Translator: wlhunag <wlhunag@gmail.com>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -22,8 +22,8 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Launchpad-Export-Date: 2014-08-06 06:25+0000\n"
-"X-Generator: Launchpad (build 17147)\n"
+"X-Launchpad-Export-Date: 2014-08-28 05:58+0000\n"
+"X-Generator: Launchpad (build 17174)\n"
 
 #: ../dtop/aqt/sound.py:18
 msgid "  Stop"
@@ -34,11 +34,11 @@ msgstr "  停止"
 msgid " (1 of %d)"
 msgstr " (%d分之 1)"
 
-#: ../dtop/aqt/clayout.py:342
+#: ../dtop/aqt/clayout.py:348
 msgid " (off)"
 msgstr " (關閉)"
 
-#: ../dtop/aqt/clayout.py:340
+#: ../dtop/aqt/clayout.py:346
 msgid " (on)"
 msgstr " (開啟)"
 
@@ -53,21 +53,21 @@ msgstr[0] " 有 %d 張卡片"
 msgid "%"
 msgstr "%"
 
-#: ../dtop/anki/stats.py:623 ../dtop/anki/stats.py:630
+#: ../dtop/anki/stats.py:677 ../dtop/anki/stats.py:684
 msgid "% Correct"
 msgstr "% 正確"
 
-#: ../dtop/anki/stats.py:853
+#: ../dtop/anki/stats.py:923
 #, python-format
 msgid "%(a)0.1f %(b)s/day"
 msgstr "%(a)0.1f %(b)s/天"
 
-#: ../dtop/anki/stats.py:364
+#: ../dtop/anki/stats.py:397
 #, python-format
 msgid "%(a)0.1fs (%(b)s)"
 msgstr "%(a)0.1f 秒 (%(b)s)"
 
-#: ../dtop/aqt/browser.py:1359
+#: ../dtop/aqt/browser.py:1373
 #, python-format
 msgid "%(a)d of %(b)d note updated"
 msgid_plural "%(a)d of %(b)d notes updated"
@@ -78,17 +78,22 @@ msgstr[0] "在%(b)d 筆筆記中更新了 %(a)d 筆"
 msgid "%(a)dkB up, %(b)dkB down"
 msgstr "上傳%(a)dkB，下載%(b)dkB"
 
-#: ../dtop/anki/stats.py:343
+#: ../dtop/anki/stats.py:376
 #, python-format
 msgid "%(tot)s %(unit)s"
 msgstr "%(tot)s %(unit)s"
 
-#: ../dtop/anki/stats.py:361
+#: ../dtop/anki/stats.py:296
+#, python-format
+msgid "%.01f cards/day"
+msgstr ""
+
+#: ../dtop/anki/stats.py:394
 #, python-format
 msgid "%.01f cards/minute"
 msgstr ""
 
-#: ../dtop/anki/stats.py:236 ../dtop/aqt/clayout.py:139
+#: ../dtop/anki/stats.py:237 ../dtop/aqt/clayout.py:139
 #: ../dtop/aqt/main.py:1011
 #, python-format
 msgid "%d card"
@@ -101,7 +106,7 @@ msgid "%d card deleted."
 msgid_plural "%d cards deleted."
 msgstr[0] "刪除了%d 張卡片"
 
-#: ../dtop/aqt/exporting.py:106
+#: ../dtop/aqt/exporting.py:122
 #, python-format
 msgid "%d card exported."
 msgid_plural "%d cards exported."
@@ -126,7 +131,7 @@ msgid "%d deck updated."
 msgid_plural "%d decks updated."
 msgstr[0] "已更新 %d 牌組"
 
-#: ../dtop/aqt/browser.py:1406
+#: ../dtop/aqt/browser.py:1420
 #, python-format
 msgid "%d group"
 msgid_plural "%d groups"
@@ -146,9 +151,8 @@ msgid_plural "%d media files downloaded"
 msgstr[0] ""
 msgstr[1] ""
 
-#: ../dtop/aqt/browser.py:1120 ../dtop/aqt/browser.py:1407
-#: ../dtop/aqt/browser.py:1413 ../dtop/aqt/fields.py:97
-#: ../dtop/aqt/models.py:72
+#: ../dtop/aqt/browser.py:1421 ../dtop/aqt/browser.py:1427
+#: ../dtop/aqt/fields.py:97 ../dtop/aqt/models.py:72
 #, python-format
 msgid "%d note"
 msgid_plural "%d notes"
@@ -159,6 +163,20 @@ msgstr[0] "%d 筆筆記"
 msgid "%d note added"
 msgid_plural "%d notes added"
 msgstr[0] "已新增 %d 筆筆記"
+
+#: ../dtop/aqt/browser.py:1134
+#, python-format
+msgid "%d note deleted."
+msgid_plural "%d notes deleted."
+msgstr[0] ""
+msgstr[1] ""
+
+#: ../dtop/aqt/exporting.py:119
+#, python-format
+msgid "%d note exported."
+msgid_plural "%d notes exported."
+msgstr[0] ""
+msgstr[1] ""
 
 #: ../dtop/anki/importing/mnemo.py:91
 #, python-format
@@ -179,7 +197,7 @@ msgid "%d note updated"
 msgid_plural "%d notes updated"
 msgstr[0] "更新了 %d 筆資料"
 
-#: ../dtop/anki/stats.py:230
+#: ../dtop/anki/stats.py:231
 #, python-format
 msgid "%d review"
 msgid_plural "%d reviews"
@@ -191,7 +209,17 @@ msgid "%d selected"
 msgid_plural "%d selected"
 msgstr[0] "選了 %d 張"
 
-#: ../dtop/aqt/exporting.py:71
+#: ../dtop/anki/stats.py:295
+#, python-format
+msgid "%i cards"
+msgstr ""
+
+#: ../dtop/aqt/exporting.py:77
+#, python-format
+msgid "%s already exists in your home directory. Overwrite it?"
+msgstr ""
+
+#: ../dtop/aqt/exporting.py:79
 #, python-format
 msgid "%s already exists on your desktop. Overwrite it?"
 msgstr "%s 已存在於您的桌面。是否覆蓋它？"
@@ -212,11 +240,6 @@ msgstr[0] "%s天"
 msgid "%s day<!--after-->"
 msgid_plural "%s days<!--after-->"
 msgstr[0] "%s 日<!--之後-->"
-
-#: ../dtop/aqt/browser.py:1120
-#, python-format
-msgid "%s deleted."
-msgstr "%s 已刪除"
 
 #: ../dtop/anki/utils.py:54
 #, python-format
@@ -416,7 +439,7 @@ msgstr "復原(&U)"
 msgid "'%(row)s' had %(num1)d fields, expected %(num2)d"
 msgstr "'%(row)s' 行有 %(num1)d 個欄位, 預期 %(num2)d"
 
-#: ../dtop/anki/stats.py:169
+#: ../dtop/anki/stats.py:170
 #, python-format
 msgid "(%s correct)"
 msgstr "(%s 正確)"
@@ -469,31 +492,31 @@ msgstr "0天"
 msgid "1 10"
 msgstr "1 10"
 
-#: ../dtop/anki/stats.py:730 ../dtop/aqt/forms/stats.py:89
+#: ../dtop/anki/stats.py:784 ../dtop/aqt/forms/stats.py:89
 msgid "1 month"
 msgstr "一個月"
 
-#: ../dtop/anki/stats.py:731 ../dtop/aqt/forms/stats.py:90
+#: ../dtop/anki/stats.py:785 ../dtop/aqt/forms/stats.py:90
 msgid "1 year"
 msgstr "一年"
 
-#: ../dtop/anki/stats.py:627
+#: ../dtop/anki/stats.py:681
 msgid "10AM"
 msgstr "10AM"
 
-#: ../dtop/anki/stats.py:628
+#: ../dtop/anki/stats.py:682
 msgid "10PM"
 msgstr "10PM"
 
-#: ../dtop/anki/stats.py:628
+#: ../dtop/anki/stats.py:682
 msgid "3AM"
 msgstr "3AM"
 
-#: ../dtop/anki/stats.py:627
+#: ../dtop/anki/stats.py:681
 msgid "4AM"
 msgstr "4AM"
 
-#: ../dtop/anki/stats.py:628
+#: ../dtop/anki/stats.py:682
 msgid "4PM"
 msgstr "4PM"
 
@@ -503,7 +526,7 @@ msgid ""
 "antivirus."
 msgstr "遇到錯誤：504 gateway timeout。 請暫時關閉您的防毒軟體。"
 
-#: ../dtop/anki/stats.py:690
+#: ../dtop/anki/stats.py:744
 msgid ":"
 msgstr "："
 
@@ -511,7 +534,7 @@ msgstr "："
 msgid "<!--about diag--> and"
 msgstr "<!--about diag--> 以及"
 
-#: ../dtop/anki/stats.py:163 ../dtop/aqt/deckbrowser.py:165
+#: ../dtop/anki/stats.py:164 ../dtop/aqt/deckbrowser.py:165
 #, python-format
 msgid "<!--studied-->%d card"
 msgid_plural "<!--studied-->%d cards"
@@ -526,7 +549,7 @@ msgstr "<a href=\"backups\">開啟備份資料夾</a>"
 msgid "<a href='%s'>Visit website</a>"
 msgstr "<a href='%s'>造訪網站</a>"
 
-#: ../dtop/anki/stats.py:336
+#: ../dtop/anki/stats.py:369
 #, python-format
 msgid "<b>%(pct)d%%</b> (%(x)s of %(y)s)"
 msgstr "<b>%(pct)d%%</b> (%(x)s of %(y)s)"
@@ -618,17 +641,23 @@ msgid ""
 "and donations."
 msgstr "謹向所有曾提供建議、回報錯誤與贊助資金的各位致以莫大的感謝。"
 
-#: ../dtop/anki/stats.py:678
+#: ../dtop/anki/stats.py:732
 msgid ""
 "A card's <i>ease</i> is the size of the next interval when you answer "
 "\"good\" on a review."
 msgstr "一張卡片的<b>難易度</b>是當你在複習時回答「中等」時，卡片下次出現的時間間隔。"
 
-#: ../dtop/aqt/exporting.py:102
-msgid "A file called collection.apkg was saved on your desktop."
-msgstr "檔案 collection.apkg 已存到您的桌面"
+#: ../dtop/aqt/exporting.py:111
+#, python-format
+msgid "A file called %s was saved in your home directory."
+msgstr ""
 
-#: ../dtop/anki/decks.py:270
+#: ../dtop/aqt/exporting.py:113
+#, python-format
+msgid "A file called %s was saved on your desktop."
+msgstr ""
+
+#: ../dtop/anki/decks.py:240
 msgid "A filtered deck cannot have subdecks."
 msgstr ""
 
@@ -648,7 +677,7 @@ msgid "About Anki"
 msgstr "關於Anki"
 
 #: ../dtop/aqt/addcards.py:22 ../dtop/aqt/addcards.py:55
-#: ../dtop/aqt/browser.py:1702 ../dtop/aqt/deckconf.py:76
+#: ../dtop/aqt/browser.py:1716 ../dtop/aqt/deckconf.py:76
 #: ../dtop/aqt/models.py:36 ../dtop/aqt/studydeck.py:30
 #: ../dtop/aqt/toolbar.py:46 ../dtop/aqt/forms/addcards.py:74
 #: ../dtop/aqt/forms/fields.py:112 ../dtop/aqt/forms/profiles.py:89
@@ -679,7 +708,7 @@ msgstr "新增筆記類型"
 msgid "Add Reverse"
 msgstr "新增反向的資料"
 
-#: ../dtop/aqt/browser.py:1173 ../dtop/aqt/browser.py:1710
+#: ../dtop/aqt/browser.py:1187 ../dtop/aqt/browser.py:1724
 msgid "Add Tags"
 msgstr "新增標籤"
 
@@ -696,7 +725,8 @@ msgstr "新增至："
 msgid "Add: %s"
 msgstr "新增: %s"
 
-#: ../dtop/anki/stats.py:28 ../dtop/aqt/addcards.py:165
+#: ../dtop/anki/stats.py:28 ../dtop/anki/stats.py:269
+#: ../dtop/aqt/addcards.py:165
 msgid "Added"
 msgstr "已新增"
 
@@ -717,7 +747,7 @@ msgstr "再一次"
 msgid "Again Today"
 msgstr "今日按「再一次」的"
 
-#: ../dtop/anki/stats.py:167
+#: ../dtop/anki/stats.py:168
 #, python-format
 msgid "Again count: %s"
 msgstr "按了幾次「再一次」： %s"
@@ -726,7 +756,7 @@ msgstr "按了幾次「再一次」： %s"
 msgid "All Decks"
 msgstr "全部牌組"
 
-#: ../dtop/aqt/browser.py:1327
+#: ../dtop/aqt/browser.py:1341
 msgid "All Fields"
 msgstr "全部欄位"
 
@@ -831,7 +861,7 @@ msgstr ""
 msgid "Anki Deck Package"
 msgstr "Anki牌組包"
 
-#: ../dtop/aqt/profiles.py:172
+#: ../dtop/aqt/profiles.py:173
 msgid ""
 "Anki could not rename your profile because it could not rename the profile "
 "folder on disk. Please ensure you have permission to write to Documents/Anki "
@@ -844,7 +874,7 @@ msgid ""
 "write to your desktop."
 msgstr ""
 
-#: ../dtop/aqt/clayout.py:321
+#: ../dtop/aqt/clayout.py:327
 msgid ""
 "Anki couldn't find the line between the question and answer. Please adjust "
 "the template manually to switch the question and answer."
@@ -894,12 +924,12 @@ msgstr "AnkiWeb 正在進行維護，請幾分鐘後重試一次。"
 msgid "Answer"
 msgstr "答案"
 
-#: ../dtop/anki/stats.py:522
+#: ../dtop/anki/stats.py:576
 msgid "Answer Buttons"
 msgstr "答題鈕"
 
-#: ../dtop/anki/stats.py:293 ../dtop/anki/stats.py:530
-#: ../dtop/anki/stats.py:624
+#: ../dtop/anki/stats.py:334 ../dtop/anki/stats.py:584
+#: ../dtop/anki/stats.py:678
 msgid "Answers"
 msgstr "答案"
 
@@ -909,7 +939,7 @@ msgid ""
 "internet."
 msgstr "防毒軟體或防火牆導致 Anki 無法連至網際網路。"
 
-#: ../dtop/aqt/browser.py:1659
+#: ../dtop/aqt/browser.py:1673
 msgid ""
 "Any cards mapped to nothing will be deleted. If a note has no remaining "
 "cards, it will be lost. Are you sure you want to continue?"
@@ -945,7 +975,7 @@ msgstr "自動播放聲音檔"
 msgid "Automatically sync on profile open/close"
 msgstr "在開啟或關閉個人檔案時自動進行同步"
 
-#: ../dtop/anki/stats.py:231
+#: ../dtop/anki/stats.py:232 ../dtop/anki/stats.py:296
 msgid "Average"
 msgstr "平均"
 
@@ -953,19 +983,19 @@ msgstr "平均"
 msgid "Average Time"
 msgstr "平均時間"
 
-#: ../dtop/anki/stats.py:363
+#: ../dtop/anki/stats.py:396
 msgid "Average answer time"
 msgstr "平均答題時間"
 
-#: ../dtop/anki/stats.py:675
+#: ../dtop/anki/stats.py:729
 msgid "Average ease"
 msgstr "平均難易度"
 
-#: ../dtop/anki/stats.py:348
+#: ../dtop/anki/stats.py:381
 msgid "Average for days studied"
 msgstr "只算學習天數的平均"
 
-#: ../dtop/anki/stats.py:482
+#: ../dtop/anki/stats.py:536
 msgid "Average interval"
 msgstr "平均間隔"
 
@@ -1022,7 +1052,7 @@ msgid "Browser (%(cur)d card shown; %(sel)s)"
 msgid_plural "Browser (%(cur)d cards shown; %(sel)s)"
 msgstr[0] "卡片瀏覽器 (顯示 %(cur)d 張卡片； %(sel)s)"
 
-#: ../dtop/aqt/clayout.py:346 ../dtop/aqt/forms/browserdisp.py:80
+#: ../dtop/aqt/clayout.py:352 ../dtop/aqt/forms/browserdisp.py:80
 msgid "Browser Appearance"
 msgstr "卡片瀏覽器外觀"
 
@@ -1034,11 +1064,11 @@ msgstr "卡片瀏覽器選項"
 msgid "Build"
 msgstr "建立"
 
-#: ../dtop/aqt/browser.py:1711
+#: ../dtop/aqt/browser.py:1725
 msgid "Bulk Add Tags (Ctrl+Shift+T)"
 msgstr "批次新增標籤(Ctrl+Shift+T)"
 
-#: ../dtop/aqt/browser.py:1714
+#: ../dtop/aqt/browser.py:1728
 msgid "Bulk Remove Tags (Ctrl+Alt+T)"
 msgstr "批次移除標籤(Ctrl+Alt+T)"
 
@@ -1079,7 +1109,7 @@ msgstr "取消"
 msgid "Card"
 msgstr "卡片"
 
-#: ../dtop/aqt/clayout.py:297
+#: ../dtop/aqt/clayout.py:303
 #, python-format
 msgid "Card %d"
 msgstr "卡片 %d"
@@ -1096,7 +1126,7 @@ msgstr "卡片 2"
 msgid "Card ID"
 msgstr "卡片ID"
 
-#: ../dtop/aqt/browser.py:1704
+#: ../dtop/aqt/browser.py:1718
 msgid "Card Info (Ctrl+Shift+I)"
 msgstr "卡片資訊 (Ctrl+Shift+I)"
 
@@ -1129,15 +1159,16 @@ msgstr "擱置卡片了"
 msgid "Card was a leech."
 msgstr "這是榨時卡"
 
-#: ../dtop/anki/stats.py:740 ../dtop/aqt/forms/changemodel.py:124
+#: ../dtop/anki/stats.py:287 ../dtop/anki/stats.py:794
+#: ../dtop/aqt/forms/changemodel.py:124
 msgid "Cards"
 msgstr "卡片"
 
-#: ../dtop/anki/stats.py:681
+#: ../dtop/anki/stats.py:735
 msgid "Cards Types"
 msgstr "卡片類型"
 
-#: ../dtop/aqt/browser.py:1141
+#: ../dtop/aqt/browser.py:1155
 msgid "Cards can't be manually moved into a filtered deck."
 msgstr "卡片無法手動移到篩選過的牌組"
 
@@ -1163,17 +1194,17 @@ msgstr "中"
 msgid "Change"
 msgstr "變更"
 
-#: ../dtop/aqt/browser.py:1582
+#: ../dtop/aqt/browser.py:1596
 #, python-format
 msgid "Change %s to:"
 msgstr "改變 %s 到:"
 
-#: ../dtop/aqt/browser.py:1135 ../dtop/aqt/browser.py:1144
-#: ../dtop/aqt/browser.py:1708
+#: ../dtop/aqt/browser.py:1149 ../dtop/aqt/browser.py:1158
+#: ../dtop/aqt/browser.py:1722
 msgid "Change Deck"
 msgstr "改變牌組"
 
-#: ../dtop/aqt/browser.py:1665 ../dtop/aqt/forms/changemodel.py:121
+#: ../dtop/aqt/browser.py:1679 ../dtop/aqt/forms/changemodel.py:121
 msgid "Change Note Type"
 msgstr "改變筆記類型"
 
@@ -1298,12 +1329,12 @@ msgstr "下一步"
 msgid "Copy"
 msgstr "複製"
 
-#: ../dtop/anki/stats.py:181
+#: ../dtop/anki/stats.py:182
 #, python-format
 msgid "Correct answers on mature cards: %(a)d/%(b)d (%(c).1f%%)"
 msgstr "熟練卡片的正確答案 %(a)d/%(b)d (%(c).1f%%)"
 
-#: ../dtop/anki/stats.py:550
+#: ../dtop/anki/stats.py:604
 #, python-format
 msgid "Correct: <b>%(pct)0.2f%%</b><br>(%(good)d of %(tot)d)"
 msgstr "正確: <b>%(pct)0.2f%%</b><br>(%(good)d of %(tot)d)"
@@ -1318,12 +1349,12 @@ msgstr "無法連接上 AnkiWeb。請檢查您的網路連線，然後再試一�
 msgid "Couldn't record audio. Have you installed lame and sox?"
 msgstr "無法錄音喔，您是否有安裝 lame 和 sox ？"
 
-#: ../dtop/aqt/exporting.py:97
+#: ../dtop/aqt/exporting.py:105
 #, python-format
 msgid "Couldn't save file: %s"
 msgstr "無法存檔：%s"
 
-#: ../dtop/anki/stats.py:290 ../dtop/anki/stats.py:304
+#: ../dtop/anki/stats.py:331 ../dtop/anki/stats.py:345
 msgid "Cram"
 msgstr "填鴨模式"
 
@@ -1440,20 +1471,20 @@ msgstr "Ctrl+W"
 msgid "Ctrl+Z"
 msgstr "Ctrl+Z"
 
-#: ../dtop/anki/stats.py:213
+#: ../dtop/anki/stats.py:214
 msgid "Cumulative"
 msgstr "累計"
 
-#: ../dtop/anki/stats.py:312
+#: ../dtop/anki/stats.py:353
 #, python-format
 msgid "Cumulative %s"
 msgstr "累計 %s"
 
-#: ../dtop/anki/stats.py:294
+#: ../dtop/anki/stats.py:335
 msgid "Cumulative Answers"
 msgstr "累計題數"
 
-#: ../dtop/anki/stats.py:222
+#: ../dtop/anki/stats.py:223 ../dtop/anki/stats.py:287
 msgid "Cumulative Cards"
 msgstr "累計卡片"
 
@@ -1497,7 +1528,7 @@ msgstr "已重整資料庫並最佳化"
 msgid "Date"
 msgstr "日期"
 
-#: ../dtop/anki/stats.py:335
+#: ../dtop/anki/stats.py:368
 msgid "Days studied"
 msgstr "學習天數"
 
@@ -1515,7 +1546,7 @@ msgstr "除錯指令列"
 msgid "Deck"
 msgstr "牌組"
 
-#: ../dtop/aqt/clayout.py:343
+#: ../dtop/aqt/clayout.py:349
 msgid "Deck Override"
 msgstr "覆寫牌組"
 
@@ -1537,11 +1568,11 @@ msgstr "間隔由大至小排列"
 msgid "Default"
 msgstr "預設"
 
-#: ../dtop/anki/stats.py:473
+#: ../dtop/anki/stats.py:527
 msgid "Delays until reviews are shown again."
 msgstr "延遲至複習卡再度出現"
 
-#: ../dtop/aqt/browser.py:1715 ../dtop/aqt/deckbrowser.py:273
+#: ../dtop/aqt/browser.py:1729 ../dtop/aqt/deckbrowser.py:273
 #: ../dtop/aqt/deckconf.py:78 ../dtop/aqt/models.py:40
 #: ../dtop/aqt/reviewer.py:749 ../dtop/aqt/forms/fields.py:113
 #: ../dtop/aqt/forms/profiles.py:91
@@ -1573,7 +1604,7 @@ msgstr "刪除筆記"
 msgid "Delete Notes"
 msgstr "刪除筆記"
 
-#: ../dtop/aqt/browser.py:1183
+#: ../dtop/aqt/browser.py:1197
 msgid "Delete Tags"
 msgstr "刪除標籤"
 
@@ -1664,10 +1695,6 @@ msgstr "學習畫面上所顯示的敘述 (僅當前牌組)："
 msgid "Dialog"
 msgstr "對話視窗"
 
-#: ../dtop/aqt/importing.py:37
-msgid "Discard field"
-msgstr "捨棄欄位"
-
 #: ../dtop/aqt/downloader.py:42
 #, python-format
 msgid "Download failed: %s"
@@ -1694,7 +1721,7 @@ msgstr "到期"
 msgid "Due cards only"
 msgstr "僅到期的卡片"
 
-#: ../dtop/anki/stats.py:237
+#: ../dtop/anki/stats.py:238
 msgid "Due tomorrow"
 msgstr "明日到期"
 
@@ -1736,7 +1763,7 @@ msgstr "編輯目前的卡片"
 msgid "Edit HTML"
 msgstr "編輯HTML"
 
-#: ../dtop/aqt/clayout.py:307
+#: ../dtop/aqt/clayout.py:313
 msgid "Edit to customize"
 msgstr "隨您編輯"
 
@@ -1788,21 +1815,21 @@ msgstr "清空第一個欄位: %s"
 msgid "End"
 msgstr "End"
 
-#: ../dtop/aqt/clayout.py:378
+#: ../dtop/aqt/clayout.py:384
 #, python-format
 msgid "Enter deck to place new %s cards in, or leave blank:"
 msgstr "您想將新的 %s 卡片放在哪個牌組(此欄位可留白)："
 
-#: ../dtop/aqt/clayout.py:277
+#: ../dtop/aqt/clayout.py:283
 #, python-format
 msgid "Enter new card position (1...%s):"
 msgstr "輸入新的卡片順序(1...%s)："
 
-#: ../dtop/aqt/browser.py:1163
+#: ../dtop/aqt/browser.py:1177
 msgid "Enter tags to add:"
 msgstr "輸入要添加的標籤："
 
-#: ../dtop/aqt/browser.py:1184
+#: ../dtop/aqt/browser.py:1198
 msgid "Enter tags to delete:"
 msgstr "輸入要刪除的標籤："
 
@@ -1836,7 +1863,7 @@ msgstr "執行 %s 發生錯誤"
 msgid "Error running %s"
 msgstr "執行 %s 時發生錯誤"
 
-#: ../dtop/aqt/deckbrowser.py:271 ../dtop/aqt/exporting.py:82
+#: ../dtop/aqt/deckbrowser.py:271 ../dtop/aqt/exporting.py:90
 #: ../dtop/aqt/forms/exporting.py:82
 msgid "Export"
 msgstr "匯出"
@@ -1950,7 +1977,7 @@ msgstr "尋找重複項目"
 msgid "Find and Re&place..."
 msgstr "搜尋並取代(&P)..."
 
-#: ../dtop/aqt/browser.py:1339 ../dtop/aqt/forms/findreplace.py:79
+#: ../dtop/aqt/browser.py:1353 ../dtop/aqt/forms/findreplace.py:79
 msgid "Find and Replace"
 msgstr "搜尋並取代"
 
@@ -1990,7 +2017,7 @@ msgstr "修復筆記類型: %s"
 msgid "Flip"
 msgstr "反轉"
 
-#: ../dtop/aqt/profiles.py:159
+#: ../dtop/aqt/profiles.py:160
 msgid "Folder already exists."
 msgstr "資料夾已存在"
 
@@ -2010,7 +2037,7 @@ msgid ""
 "the LaTeX header instead."
 msgstr "基於安全性理由，卡片上不可出現〔%s〕。但您仍可將指令放在其他的套件中，並將其匯入LaTeX 標頭中。"
 
-#: ../dtop/anki/stats.py:216
+#: ../dtop/anki/stats.py:217
 msgid "Forecast"
 msgstr "預測"
 
@@ -2026,7 +2053,7 @@ msgstr "前向 & 可選用的反向卡片"
 msgid "Forward & Reverse"
 msgstr "前向 & 反向卡片"
 
-#: ../dtop/aqt/browser.py:1408
+#: ../dtop/aqt/browser.py:1422
 #, python-format
 msgid "Found %(a)s across %(b)s."
 msgstr "在 %(b)s 中找到 %(a)s 。"
@@ -2054,7 +2081,7 @@ msgstr "一般"
 msgid "Generated file: %s"
 msgstr "生成檔案： %s"
 
-#: ../dtop/anki/stats.py:721
+#: ../dtop/anki/stats.py:775
 #, python-format
 msgid "Generated on %s"
 msgstr "建立日期： %s"
@@ -2093,7 +2120,7 @@ msgstr "頭部"
 msgid "Help"
 msgstr "說明"
 
-#: ../dtop/anki/stats.py:676
+#: ../dtop/anki/stats.py:730
 msgid "Highest ease"
 msgstr "最簡單"
 
@@ -2105,15 +2132,15 @@ msgstr "歷史"
 msgid "Home"
 msgstr "Home"
 
-#: ../dtop/anki/stats.py:620
+#: ../dtop/anki/stats.py:674
 msgid "Hourly Breakdown"
 msgstr "每小時的分析"
 
-#: ../dtop/anki/stats.py:309
+#: ../dtop/anki/stats.py:350
 msgid "Hours"
 msgstr "小時"
 
-#: ../dtop/anki/stats.py:631
+#: ../dtop/anki/stats.py:685
 msgid "Hours with less than 30 reviews are not shown."
 msgstr "未顯示少於30次複習的時段"
 
@@ -2122,7 +2149,7 @@ msgid ""
 "If you have contributed and are not on this list, please get in touch."
 msgstr "如果您有貢獻但是未列於清單中，請跟我們聯絡。"
 
-#: ../dtop/anki/stats.py:352
+#: ../dtop/anki/stats.py:385
 msgid "If you studied every day"
 msgstr "如果您每天學習的話"
 
@@ -2133,6 +2160,10 @@ msgstr "忽略答題時間，若超過"
 #: ../dtop/aqt/forms/findreplace.py:84
 msgid "Ignore case"
 msgstr "忽略大小寫"
+
+#: ../dtop/aqt/importing.py:37
+msgid "Ignore field"
+msgstr ""
 
 #: ../dtop/aqt/forms/importing.py:110
 msgid "Ignore lines where first field matches existing note"
@@ -2238,7 +2269,7 @@ msgstr "增加今日複習卡的數量上限："
 msgid "Increasing intervals"
 msgstr "間隔由小至大排列"
 
-#: ../dtop/aqt/browser.py:1703
+#: ../dtop/aqt/browser.py:1717
 msgid "Info"
 msgstr "資訊"
 
@@ -2259,7 +2290,7 @@ msgstr "間隔"
 msgid "Interval modifier"
 msgstr "間隔調節器"
 
-#: ../dtop/anki/stats.py:472
+#: ../dtop/anki/stats.py:526
 msgid "Intervals"
 msgstr "間隔"
 
@@ -2285,7 +2316,7 @@ msgid ""
 "problem comes up again, please ask on the support site."
 msgstr "卡片上有無效的屬性，請按 工具>檢查資料庫。如果問題再次出現，請至支援網站提問。"
 
-#: ../dtop/aqt/browser.py:1350
+#: ../dtop/aqt/browser.py:1364
 msgid "Invalid regular expression."
 msgstr "無效的正規表達式"
 
@@ -2339,7 +2370,7 @@ msgstr "最近的複習"
 msgid "Latest added first"
 msgstr "最後加入的先"
 
-#: ../dtop/anki/stats.py:289 ../dtop/anki/stats.py:303
+#: ../dtop/anki/stats.py:330 ../dtop/anki/stats.py:344
 #: ../dtop/aqt/browser.py:915
 msgid "Learn"
 msgstr "新學習的卡"
@@ -2348,12 +2379,12 @@ msgstr "新學習的卡"
 msgid "Learn ahead limit"
 msgstr "超前進度"
 
-#: ../dtop/anki/stats.py:173
+#: ../dtop/anki/stats.py:174
 #, python-format
 msgid "Learn: %(a)s, Review: %(b)s, Relearn: %(c)s, Filtered: %(d)s"
 msgstr "學習：%(a)s　複習：%(b)s　重複學習：%(c)s　已篩選：%(d)s"
 
-#: ../dtop/anki/stats.py:525 ../dtop/aqt/browser.py:808
+#: ../dtop/anki/stats.py:579 ../dtop/aqt/browser.py:808
 #: ../dtop/aqt/overview.py:144
 msgid "Learning"
 msgstr "學習中"
@@ -2386,7 +2417,7 @@ msgstr "讀取中..."
 msgid "Lock account with password, or leave blank:"
 msgstr "使用密碼鎖定您的帳號，否則留白。"
 
-#: ../dtop/anki/stats.py:483
+#: ../dtop/anki/stats.py:537
 msgid "Longest interval"
 msgstr "最長的間隔"
 
@@ -2394,7 +2425,7 @@ msgstr "最長的間隔"
 msgid "Look in field:"
 msgstr "尋找欄位："
 
-#: ../dtop/anki/stats.py:674
+#: ../dtop/anki/stats.py:728
 msgid "Lowest ease"
 msgstr "最難"
 
@@ -2415,7 +2446,7 @@ msgstr "對應到 %s"
 msgid "Map to Tags"
 msgstr "對應到標籤"
 
-#: ../dtop/aqt/browser.py:1705
+#: ../dtop/aqt/browser.py:1719
 msgid "Mark"
 msgstr "標記"
 
@@ -2423,7 +2454,7 @@ msgstr "標記"
 msgid "Mark Note"
 msgstr "標記筆記"
 
-#: ../dtop/aqt/browser.py:1706
+#: ../dtop/aqt/browser.py:1720
 msgid "Mark Note (Ctrl+K)"
 msgstr "標記筆記(Ctrl+K)"
 
@@ -2431,9 +2462,9 @@ msgstr "標記筆記(Ctrl+K)"
 msgid "Marked"
 msgstr "標記"
 
-#: ../dtop/anki/stats.py:208 ../dtop/anki/stats.py:286
-#: ../dtop/anki/stats.py:300 ../dtop/anki/stats.py:527
-#: ../dtop/anki/stats.py:660
+#: ../dtop/anki/stats.py:209 ../dtop/anki/stats.py:327
+#: ../dtop/anki/stats.py:341 ../dtop/anki/stats.py:581
+#: ../dtop/anki/stats.py:714
 msgid "Mature"
 msgstr "熟練"
 
@@ -2453,7 +2484,7 @@ msgstr "媒體"
 msgid "Minimum interval"
 msgstr "至少間隔"
 
-#: ../dtop/anki/stats.py:306
+#: ../dtop/anki/stats.py:347
 msgid "Minutes"
 msgstr "分鐘"
 
@@ -2473,11 +2504,11 @@ msgstr "其他"
 msgid "Most lapses"
 msgstr "最常忘記"
 
-#: ../dtop/aqt/browser.py:1134
+#: ../dtop/aqt/browser.py:1148
 msgid "Move Cards"
 msgstr "移動卡片"
 
-#: ../dtop/aqt/browser.py:1709
+#: ../dtop/aqt/browser.py:1723
 msgid "Move To Deck (Ctrl+D)"
 msgstr "移動到其他牌組 (Ctrl+D)"
 
@@ -2539,7 +2570,7 @@ msgstr "輸入新的牌組名稱："
 msgid "New interval"
 msgstr "設定新的間隔為"
 
-#: ../dtop/aqt/clayout.py:263 ../dtop/aqt/deckconf.py:132
+#: ../dtop/aqt/clayout.py:269 ../dtop/aqt/deckconf.py:132
 #: ../dtop/aqt/fields.py:73 ../dtop/aqt/main.py:185 ../dtop/aqt/models.py:57
 msgid "New name:"
 msgstr "新名稱："
@@ -2573,7 +2604,7 @@ msgstr "沒有卡片符合您的標準"
 msgid "No empty cards."
 msgstr "沒有空的卡片"
 
-#: ../dtop/anki/stats.py:184
+#: ../dtop/anki/stats.py:185
 msgid "No mature cards were studied today."
 msgstr "今天沒有學習熟練的卡片"
 
@@ -2631,11 +2662,11 @@ msgstr "純文字的筆記"
 msgid "Notes require at least one field."
 msgstr "筆記至少要有一個欄位"
 
-#: ../dtop/aqt/browser.py:1432
+#: ../dtop/aqt/browser.py:1446
 msgid "Notes tagged."
 msgstr "記事加上了標籤"
 
-#: ../dtop/aqt/browser.py:1579
+#: ../dtop/aqt/browser.py:1593
 msgid "Nothing"
 msgstr "無"
 
@@ -2658,7 +2689,7 @@ msgid ""
 "content in the text file to the correct fields."
 msgstr "某些筆記沒有產生任何卡片，因此未被匯入。這可能是由於有些欄位是空白的，或是您沒有將文字檔中的內容對應至正確的欄位。"
 
-#: ../dtop/aqt/browser.py:1225
+#: ../dtop/aqt/browser.py:1239
 msgid "Only new cards can be repositioned."
 msgstr "僅新卡片能調整順序"
 
@@ -2749,11 +2780,11 @@ msgstr "把剪貼簿圖像存為PNG格式"
 msgid "Pauker 1.8 Lesson (*.pau.gz)"
 msgstr "Pauker 1.8 課程 (*.pau.gz)"
 
-#: ../dtop/anki/stats.py:474
+#: ../dtop/anki/stats.py:528
 msgid "Percentage"
 msgstr "百分比"
 
-#: ../dtop/anki/stats.py:729
+#: ../dtop/anki/stats.py:783
 #, python-format
 msgid "Period: %s"
 msgstr "期間： %s"
@@ -2801,7 +2832,7 @@ msgstr "請安裝mplayer"
 msgid "Please open a profile first."
 msgstr "請先打開個人檔案"
 
-#: ../dtop/aqt/profiles.py:154
+#: ../dtop/aqt/profiles.py:155
 #, python-format
 msgid "Please remove the folder %s and try again."
 msgstr ""
@@ -2883,12 +2914,12 @@ msgstr "需要 Proxy 的授權。"
 msgid "Question"
 msgstr "問題"
 
-#: ../dtop/aqt/browser.py:1235
+#: ../dtop/aqt/browser.py:1249
 #, python-format
 msgid "Queue bottom: %d"
 msgstr "佇列底端： %d"
 
-#: ../dtop/aqt/browser.py:1234
+#: ../dtop/aqt/browser.py:1248
 #, python-format
 msgid "Queue top: %d"
 msgstr "佇列頂端： %d"
@@ -2934,7 +2965,7 @@ msgstr "錄音中...<br>時間: %0.1f"
 msgid "Relative overdueness"
 msgstr "依相對過期程度"
 
-#: ../dtop/anki/stats.py:288 ../dtop/anki/stats.py:302
+#: ../dtop/anki/stats.py:329 ../dtop/anki/stats.py:343
 #: ../dtop/aqt/browser.py:915
 msgid "Relearn"
 msgstr "重複學習"
@@ -2943,12 +2974,12 @@ msgstr "重複學習"
 msgid "Remember last input when adding"
 msgstr "新增時，記住上次輸入的內容"
 
-#: ../dtop/aqt/browser.py:1828
+#: ../dtop/aqt/browser.py:1842
 #, python-format
 msgid "Remove \"%s\" from your saved searches?"
 msgstr ""
 
-#: ../dtop/aqt/browser.py:1713
+#: ../dtop/aqt/browser.py:1727
 msgid "Remove Tags"
 msgstr "移除標籤"
 
@@ -2956,7 +2987,7 @@ msgstr "移除標籤"
 msgid "Remove formatting (Ctrl+R)"
 msgstr "移除格式 (Ctrl+R)"
 
-#: ../dtop/aqt/browser.py:1829
+#: ../dtop/aqt/browser.py:1843
 msgid "Remove search"
 msgstr ""
 
@@ -2966,7 +2997,7 @@ msgid ""
 "create a new card type first."
 msgstr "移除此卡片類型也同時會刪除幾個筆記，因此請先新建一個卡片類型。"
 
-#: ../dtop/aqt/clayout.py:331 ../dtop/aqt/deckbrowser.py:267
+#: ../dtop/aqt/clayout.py:337 ../dtop/aqt/deckbrowser.py:267
 #: ../dtop/aqt/deckconf.py:80 ../dtop/aqt/models.py:38
 #: ../dtop/aqt/forms/fields.py:114 ../dtop/aqt/forms/profiles.py:90
 msgid "Rename"
@@ -2984,7 +3015,7 @@ msgstr "重播聲音"
 msgid "Replay Own Voice"
 msgstr "重播自己的聲音"
 
-#: ../dtop/aqt/browser.py:1240 ../dtop/aqt/clayout.py:335
+#: ../dtop/aqt/browser.py:1254 ../dtop/aqt/clayout.py:341
 #: ../dtop/aqt/forms/fields.py:115
 msgid "Reposition"
 msgstr "移動順序"
@@ -3005,7 +3036,7 @@ msgstr "需要其中一個以上的標籤："
 msgid "Resched"
 msgstr "重新排程的"
 
-#: ../dtop/aqt/browser.py:1259 ../dtop/aqt/forms/reschedule.py:85
+#: ../dtop/aqt/browser.py:1273 ../dtop/aqt/forms/reschedule.py:85
 msgid "Reschedule"
 msgstr "重新排程"
 
@@ -3031,11 +3062,11 @@ msgstr "回復至 「%s」 狀態以前"
 msgid "Review"
 msgstr "複習"
 
-#: ../dtop/anki/stats.py:269
+#: ../dtop/anki/stats.py:310
 msgid "Review Count"
 msgstr "複習的次數"
 
-#: ../dtop/anki/stats.py:270
+#: ../dtop/anki/stats.py:311
 msgid "Review Time"
 msgstr "複習的時間"
 
@@ -3055,11 +3086,11 @@ msgstr "複習幾天以內忘記的卡片："
 msgid "Review forgotten cards"
 msgstr "複習忘記的卡片"
 
-#: ../dtop/anki/stats.py:621
+#: ../dtop/anki/stats.py:675
 msgid "Review success rate for each hour of the day."
 msgstr "當日每小時的複習成功率。"
 
-#: ../dtop/anki/stats.py:50 ../dtop/anki/stats.py:630
+#: ../dtop/anki/stats.py:50 ../dtop/anki/stats.py:684
 #: ../dtop/aqt/browser.py:495 ../dtop/aqt/forms/dconf.py:366
 msgid "Reviews"
 msgstr "複習卡"
@@ -3077,16 +3108,16 @@ msgstr "右對齊"
 msgid "Save Image"
 msgstr "儲存圖像"
 
-#: ../dtop/aqt/browser.py:1818
+#: ../dtop/aqt/browser.py:1832
 msgid "Save search"
 msgstr ""
 
-#: ../dtop/anki/stats.py:727
+#: ../dtop/anki/stats.py:781
 #, python-format
 msgid "Scope: %s"
 msgstr "範圍： %s"
 
-#: ../dtop/aqt/browser.py:1392 ../dtop/aqt/forms/browser.py:270
+#: ../dtop/aqt/browser.py:1406 ../dtop/aqt/forms/browser.py:270
 #: ../dtop/aqt/forms/dyndconf.py:98
 msgid "Search"
 msgstr "搜尋"
@@ -3277,7 +3308,7 @@ msgstr "步必須是數字。"
 msgid "Strip HTML when pasting text"
 msgstr "貼上文字時去除HTML標記"
 
-#: ../dtop/anki/stats.py:164 ../dtop/aqt/deckbrowser.py:166
+#: ../dtop/anki/stats.py:165 ../dtop/aqt/deckbrowser.py:166
 #, python-format
 msgid "Studied %(a)s in %(b)s today."
 msgstr "今天花了 %(b)s 學習 %(a)s"
@@ -3326,7 +3357,7 @@ msgstr "Supermemo XML 匯出檔 (*.xml)"
 msgid "Superscript (Ctrl+Shift+=)"
 msgstr "上標 (Ctrl+Shift+=)"
 
-#: ../dtop/aqt/browser.py:1707 ../dtop/aqt/reviewer.py:732
+#: ../dtop/aqt/browser.py:1721 ../dtop/aqt/reviewer.py:732
 #: ../dtop/aqt/reviewer.py:739
 msgid "Suspend"
 msgstr "長久擱置"
@@ -3343,7 +3374,7 @@ msgstr "長久擱置筆記"
 msgid "Suspended"
 msgstr "長久擱置"
 
-#: ../dtop/anki/stats.py:663
+#: ../dtop/anki/stats.py:717
 msgid "Suspended+Buried"
 msgstr ""
 
@@ -3387,7 +3418,7 @@ msgstr "同步中..."
 msgid "Tab"
 msgstr "Tab"
 
-#: ../dtop/aqt/browser.py:1401 ../dtop/aqt/browser.py:1424
+#: ../dtop/aqt/browser.py:1415 ../dtop/aqt/browser.py:1438
 msgid "Tag Duplicates"
 msgstr "把重複的卡片加上標籤"
 
@@ -3423,7 +3454,7 @@ msgstr "該牌組已存在"
 msgid "That field name is already used."
 msgstr "已經有這個欄位名稱了"
 
-#: ../dtop/aqt/clayout.py:269
+#: ../dtop/aqt/clayout.py:275
 msgid "That name is already used."
 msgstr "已經用過這個名字了"
 
@@ -3433,7 +3464,7 @@ msgid ""
 "and try again."
 msgstr "AnkiWeb 的連接已逾時，請檢查您的網路並且再試一次。"
 
-#: ../dtop/aqt/browser.py:1815
+#: ../dtop/aqt/browser.py:1829
 msgid ""
 "The current search terms will be added as a new item in the sidebar.\n"
 "Search name:"
@@ -3447,7 +3478,7 @@ msgstr "無法刪除預設的設定"
 msgid "The default deck can't be deleted."
 msgstr "無法刪除預設牌組"
 
-#: ../dtop/anki/stats.py:682
+#: ../dtop/anki/stats.py:736
 msgid "The division of cards in your deck(s)."
 msgstr "您牌組中的卡片分類圖表"
 
@@ -3479,15 +3510,19 @@ msgid ""
 "The input you have provided would make an empty question on all cards."
 msgstr "您輸入的內容會清空所有卡片上的問題。"
 
-#: ../dtop/anki/stats.py:292
+#: ../dtop/anki/stats.py:286
+msgid "The number of new cards you have added."
+msgstr ""
+
+#: ../dtop/anki/stats.py:333
 msgid "The number of questions you have answered."
 msgstr "您已經回答的題數"
 
-#: ../dtop/anki/stats.py:217
+#: ../dtop/anki/stats.py:218
 msgid "The number of reviews due in the future."
 msgstr "將來會到期的複習卡數量"
 
-#: ../dtop/anki/stats.py:523
+#: ../dtop/anki/stats.py:577
 msgid "The number of times you have pressed each button."
 msgstr "各按鈕已按鍵次數"
 
@@ -3516,7 +3551,7 @@ msgid ""
 msgstr ""
 "此變動會使您下一次同步您的收藏時，需要完整上傳您的資料庫。如果同步的話，您其他的裝置上尚未同步的複習卡片或其他變動的部分將會遺失，您是否要繼續？"
 
-#: ../dtop/anki/stats.py:311
+#: ../dtop/anki/stats.py:352
 msgid "The time taken to answer the questions."
 msgstr "答題佔用的時間"
 
@@ -3576,7 +3611,7 @@ msgstr ""
 msgid "This file exists. Are you sure you want to overwrite it?"
 msgstr "檔案已經存在了, 請問您要覆蓋檔案嗎?"
 
-#: ../dtop/aqt/profiles.py:284
+#: ../dtop/aqt/profiles.py:285
 #, python-format
 msgid ""
 "This folder stores all of your Anki data in a single location,\n"
@@ -3653,7 +3688,7 @@ msgid ""
 "To study outside of the normal schedule, click the Custom Study button below."
 msgstr "如果要有額外的學習進度，請按下方的「自訂學習」按鈕。"
 
-#: ../dtop/anki/stats.py:140
+#: ../dtop/anki/stats.py:141
 msgid "Today"
 msgstr "今天"
 
@@ -3666,7 +3701,8 @@ msgstr ""
 "今天的複習上限已經達到了，但還有卡片尚待複習。\n"
 "為達最佳記憶效果，可考慮在選項中增加每日複習上限。"
 
-#: ../dtop/anki/stats.py:230 ../dtop/anki/stats.py:343
+#: ../dtop/anki/stats.py:231 ../dtop/anki/stats.py:295
+#: ../dtop/anki/stats.py:376
 msgid "Total"
 msgstr "全部"
 
@@ -3674,11 +3710,11 @@ msgstr "全部"
 msgid "Total Time"
 msgstr "總計時間"
 
-#: ../dtop/anki/stats.py:670
+#: ../dtop/anki/stats.py:724
 msgid "Total cards"
 msgstr "卡片總數"
 
-#: ../dtop/anki/stats.py:671
+#: ../dtop/anki/stats.py:725
 msgid "Total notes"
 msgstr "筆記總數"
 
@@ -3721,7 +3757,7 @@ msgstr "復原 %s"
 msgid "Unknown file format."
 msgstr "未知的檔案格式"
 
-#: ../dtop/anki/stats.py:662
+#: ../dtop/anki/stats.py:716
 msgid "Unseen"
 msgstr "尚未看過"
 
@@ -3767,7 +3803,7 @@ msgstr "正在上傳到AnkiWeb..."
 msgid "Used on cards but missing from media folder:"
 msgstr "有卡片使用但在媒體資料夾找不到:"
 
-#: ../dtop/aqt/profiles.py:282
+#: ../dtop/aqt/profiles.py:283
 msgid "User 1"
 msgstr "個人檔案 1"
 
@@ -3868,12 +3904,12 @@ msgstr "您尚未錄音"
 msgid "You must have at least one column."
 msgstr "您至少需要有一個欄位"
 
-#: ../dtop/anki/stats.py:209 ../dtop/anki/stats.py:287
-#: ../dtop/anki/stats.py:301 ../dtop/anki/stats.py:526
+#: ../dtop/anki/stats.py:210 ../dtop/anki/stats.py:328
+#: ../dtop/anki/stats.py:342 ../dtop/anki/stats.py:580
 msgid "Young"
 msgstr "年輕卡"
 
-#: ../dtop/anki/stats.py:661
+#: ../dtop/anki/stats.py:715
 msgid "Young+Learn"
 msgstr "年輕+學習中"
 
@@ -3952,7 +3988,7 @@ msgstr ""
 "\n"
 "當所有的裝置都同步以後，新增的卡片和複習的卡片都能自動合併。"
 
-#: ../dtop/anki/decks.py:383
+#: ../dtop/anki/decks.py:386
 msgid "[no deck]"
 msgstr "沒有牌組"
 
@@ -3976,7 +4012,7 @@ msgstr "張卡片，選擇方式為"
 msgid "collection"
 msgstr "收藏"
 
-#: ../dtop/anki/stats.py:753
+#: ../dtop/anki/stats.py:807
 msgid "d"
 msgstr "日"
 
@@ -3991,11 +4027,11 @@ msgstr "天"
 msgid "deck"
 msgstr "牌組"
 
-#: ../dtop/anki/stats.py:732 ../dtop/aqt/forms/stats.py:91
+#: ../dtop/anki/stats.py:786 ../dtop/aqt/forms/stats.py:91
 msgid "deck life"
 msgstr "全部時間"
 
-#: ../dtop/aqt/browser.py:1428
+#: ../dtop/aqt/browser.py:1442
 msgid "duplicate"
 msgstr "重複"
 
@@ -4007,7 +4043,7 @@ msgstr "說明"
 msgid "hide"
 msgstr "隱藏"
 
-#: ../dtop/anki/stats.py:340
+#: ../dtop/anki/stats.py:373
 msgid "hours"
 msgstr "小時"
 
@@ -4019,7 +4055,7 @@ msgstr "點"
 msgid "lapses"
 msgstr "忘記"
 
-#: ../dtop/anki/stats.py:359
+#: ../dtop/anki/stats.py:392
 msgid "less than 0.1 cards/minute"
 msgstr ""
 
@@ -4036,15 +4072,15 @@ msgstr "對應到 <b>標籤</b>"
 msgid "mins"
 msgstr "分鐘"
 
-#: ../dtop/anki/stats.py:314
+#: ../dtop/anki/stats.py:355
 msgid "minutes"
 msgstr "分鐘"
 
-#: ../dtop/anki/stats.py:753
+#: ../dtop/anki/stats.py:807
 msgid "mo"
 msgstr "月"
 
-#: ../dtop/anki/stats.py:232 ../dtop/anki/stats.py:296
+#: ../dtop/anki/stats.py:233 ../dtop/anki/stats.py:337
 msgid "reviews"
 msgstr "複習"
 
@@ -4060,14 +4096,24 @@ msgstr "統計"
 msgid "this page"
 msgstr "本頁面"
 
-#: ../dtop/anki/stats.py:753
+#: ../dtop/anki/stats.py:807
 msgid "w"
 msgstr "周"
 
-#: ../dtop/anki/stats.py:724
+#: ../dtop/anki/stats.py:778
 msgid "whole collection"
 msgstr "所有的收藏"
 
 #: ../dtop/aqt/forms/reschedule.py:88
 msgid "~"
 msgstr "~"
+
+#, python-format
+#~ msgid "%s deleted."
+#~ msgstr "%s 已刪除"
+
+#~ msgid "Discard field"
+#~ msgstr "捨棄欄位"
+
+#~ msgid "A file called collection.apkg was saved on your desktop."
+#~ msgstr "檔案 collection.apkg 已存到您的桌面"

@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: anki\n"
 "Report-Msgid-Bugs-To: FULL NAME <EMAIL@ADDRESS>\n"
-"POT-Creation-Date: 2014-08-05 12:59+0900\n"
+"POT-Creation-Date: 2014-08-28 09:40+0900\n"
 "PO-Revision-Date: 2014-04-08 07:36+0000\n"
 "Last-Translator: Damien Elmes <Unknown>\n"
 "Language-Team: Wolof <wo@li.org>\n"
@@ -15,8 +15,8 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
-"X-Launchpad-Export-Date: 2014-08-06 06:24+0000\n"
-"X-Generator: Launchpad (build 17147)\n"
+"X-Launchpad-Export-Date: 2014-08-28 05:58+0000\n"
+"X-Generator: Launchpad (build 17174)\n"
 
 #: ../dtop/aqt/sound.py:18
 msgid "  Stop"
@@ -27,11 +27,11 @@ msgstr "  Taxaw"
 msgid " (1 of %d)"
 msgstr ""
 
-#: ../dtop/aqt/clayout.py:342
+#: ../dtop/aqt/clayout.py:348
 msgid " (off)"
 msgstr ""
 
-#: ../dtop/aqt/clayout.py:340
+#: ../dtop/aqt/clayout.py:346
 msgid " (on)"
 msgstr ""
 
@@ -47,21 +47,21 @@ msgstr[1] " Am na %d kart."
 msgid "%"
 msgstr "%"
 
-#: ../dtop/anki/stats.py:623 ../dtop/anki/stats.py:630
+#: ../dtop/anki/stats.py:677 ../dtop/anki/stats.py:684
 msgid "% Correct"
 msgstr "% Baax"
 
-#: ../dtop/anki/stats.py:853
+#: ../dtop/anki/stats.py:923
 #, python-format
 msgid "%(a)0.1f %(b)s/day"
 msgstr "%(a)0.1f %(b)s/bés"
 
-#: ../dtop/anki/stats.py:364
+#: ../dtop/anki/stats.py:397
 #, python-format
 msgid "%(a)0.1fs (%(b)s)"
 msgstr ""
 
-#: ../dtop/aqt/browser.py:1359
+#: ../dtop/aqt/browser.py:1373
 #, python-format
 msgid "%(a)d of %(b)d note updated"
 msgid_plural "%(a)d of %(b)d notes updated"
@@ -73,17 +73,22 @@ msgstr[1] ""
 msgid "%(a)dkB up, %(b)dkB down"
 msgstr ""
 
-#: ../dtop/anki/stats.py:343
+#: ../dtop/anki/stats.py:376
 #, python-format
 msgid "%(tot)s %(unit)s"
 msgstr ""
 
-#: ../dtop/anki/stats.py:361
+#: ../dtop/anki/stats.py:296
+#, python-format
+msgid "%.01f cards/day"
+msgstr ""
+
+#: ../dtop/anki/stats.py:394
 #, python-format
 msgid "%.01f cards/minute"
 msgstr ""
 
-#: ../dtop/anki/stats.py:236 ../dtop/aqt/clayout.py:139
+#: ../dtop/anki/stats.py:237 ../dtop/aqt/clayout.py:139
 #: ../dtop/aqt/main.py:1011
 #, python-format
 msgid "%d card"
@@ -97,7 +102,7 @@ msgid "%d card deleted."
 msgid_plural "%d cards deleted."
 msgstr[0] "%d kart"
 
-#: ../dtop/aqt/exporting.py:106
+#: ../dtop/aqt/exporting.py:122
 #, python-format
 msgid "%d card exported."
 msgid_plural "%d cards exported."
@@ -126,7 +131,7 @@ msgid_plural "%d decks updated."
 msgstr[0] ""
 msgstr[1] ""
 
-#: ../dtop/aqt/browser.py:1406
+#: ../dtop/aqt/browser.py:1420
 #, python-format
 msgid "%d group"
 msgid_plural "%d groups"
@@ -147,9 +152,8 @@ msgid_plural "%d media files downloaded"
 msgstr[0] ""
 msgstr[1] ""
 
-#: ../dtop/aqt/browser.py:1120 ../dtop/aqt/browser.py:1407
-#: ../dtop/aqt/browser.py:1413 ../dtop/aqt/fields.py:97
-#: ../dtop/aqt/models.py:72
+#: ../dtop/aqt/browser.py:1421 ../dtop/aqt/browser.py:1427
+#: ../dtop/aqt/fields.py:97 ../dtop/aqt/models.py:72
 #, python-format
 msgid "%d note"
 msgid_plural "%d notes"
@@ -160,6 +164,20 @@ msgstr[1] ""
 #, python-format
 msgid "%d note added"
 msgid_plural "%d notes added"
+msgstr[0] ""
+msgstr[1] ""
+
+#: ../dtop/aqt/browser.py:1134
+#, python-format
+msgid "%d note deleted."
+msgid_plural "%d notes deleted."
+msgstr[0] ""
+msgstr[1] ""
+
+#: ../dtop/aqt/exporting.py:119
+#, python-format
+msgid "%d note exported."
+msgid_plural "%d notes exported."
 msgstr[0] ""
 msgstr[1] ""
 
@@ -184,7 +202,7 @@ msgid_plural "%d notes updated"
 msgstr[0] ""
 msgstr[1] ""
 
-#: ../dtop/anki/stats.py:230
+#: ../dtop/anki/stats.py:231
 #, python-format
 msgid "%d review"
 msgid_plural "%d reviews"
@@ -198,7 +216,17 @@ msgid_plural "%d selected"
 msgstr[0] ""
 msgstr[1] ""
 
-#: ../dtop/aqt/exporting.py:71
+#: ../dtop/anki/stats.py:295
+#, python-format
+msgid "%i cards"
+msgstr ""
+
+#: ../dtop/aqt/exporting.py:77
+#, python-format
+msgid "%s already exists in your home directory. Overwrite it?"
+msgstr ""
+
+#: ../dtop/aqt/exporting.py:79
 #, python-format
 msgid "%s already exists on your desktop. Overwrite it?"
 msgstr ""
@@ -221,11 +249,6 @@ msgid "%s day<!--after-->"
 msgid_plural "%s days<!--after-->"
 msgstr[0] "%s fan<!--after-->"
 msgstr[1] "%s fan<!--after-->"
-
-#: ../dtop/aqt/browser.py:1120
-#, python-format
-msgid "%s deleted."
-msgstr ""
 
 #: ../dtop/anki/utils.py:54
 #, python-format
@@ -436,7 +459,7 @@ msgstr ""
 msgid "'%(row)s' had %(num1)d fields, expected %(num2)d"
 msgstr ""
 
-#: ../dtop/anki/stats.py:169
+#: ../dtop/anki/stats.py:170
 #, python-format
 msgid "(%s correct)"
 msgstr ""
@@ -489,31 +512,31 @@ msgstr ""
 msgid "1 10"
 msgstr ""
 
-#: ../dtop/anki/stats.py:730 ../dtop/aqt/forms/stats.py:89
+#: ../dtop/anki/stats.py:784 ../dtop/aqt/forms/stats.py:89
 msgid "1 month"
 msgstr ""
 
-#: ../dtop/anki/stats.py:731 ../dtop/aqt/forms/stats.py:90
+#: ../dtop/anki/stats.py:785 ../dtop/aqt/forms/stats.py:90
 msgid "1 year"
 msgstr ""
 
-#: ../dtop/anki/stats.py:627
+#: ../dtop/anki/stats.py:681
 msgid "10AM"
 msgstr ""
 
-#: ../dtop/anki/stats.py:628
+#: ../dtop/anki/stats.py:682
 msgid "10PM"
 msgstr ""
 
-#: ../dtop/anki/stats.py:628
+#: ../dtop/anki/stats.py:682
 msgid "3AM"
 msgstr ""
 
-#: ../dtop/anki/stats.py:627
+#: ../dtop/anki/stats.py:681
 msgid "4AM"
 msgstr ""
 
-#: ../dtop/anki/stats.py:628
+#: ../dtop/anki/stats.py:682
 msgid "4PM"
 msgstr ""
 
@@ -523,7 +546,7 @@ msgid ""
 "antivirus."
 msgstr ""
 
-#: ../dtop/anki/stats.py:690
+#: ../dtop/anki/stats.py:744
 msgid ":"
 msgstr ""
 
@@ -531,7 +554,7 @@ msgstr ""
 msgid "<!--about diag--> and"
 msgstr ""
 
-#: ../dtop/anki/stats.py:163 ../dtop/aqt/deckbrowser.py:165
+#: ../dtop/anki/stats.py:164 ../dtop/aqt/deckbrowser.py:165
 #, python-format
 msgid "<!--studied-->%d card"
 msgid_plural "<!--studied-->%d cards"
@@ -547,7 +570,7 @@ msgstr ""
 msgid "<a href='%s'>Visit website</a>"
 msgstr ""
 
-#: ../dtop/anki/stats.py:336
+#: ../dtop/anki/stats.py:369
 #, python-format
 msgid "<b>%(pct)d%%</b> (%(x)s of %(y)s)"
 msgstr ""
@@ -635,17 +658,23 @@ msgid ""
 "and donations."
 msgstr ""
 
-#: ../dtop/anki/stats.py:678
+#: ../dtop/anki/stats.py:732
 msgid ""
 "A card's <i>ease</i> is the size of the next interval when you answer "
 "\"good\" on a review."
 msgstr ""
 
-#: ../dtop/aqt/exporting.py:102
-msgid "A file called collection.apkg was saved on your desktop."
+#: ../dtop/aqt/exporting.py:111
+#, python-format
+msgid "A file called %s was saved in your home directory."
 msgstr ""
 
-#: ../dtop/anki/decks.py:270
+#: ../dtop/aqt/exporting.py:113
+#, python-format
+msgid "A file called %s was saved on your desktop."
+msgstr ""
+
+#: ../dtop/anki/decks.py:240
 msgid "A filtered deck cannot have subdecks."
 msgstr ""
 
@@ -665,7 +694,7 @@ msgid "About Anki"
 msgstr ""
 
 #: ../dtop/aqt/addcards.py:22 ../dtop/aqt/addcards.py:55
-#: ../dtop/aqt/browser.py:1702 ../dtop/aqt/deckconf.py:76
+#: ../dtop/aqt/browser.py:1716 ../dtop/aqt/deckconf.py:76
 #: ../dtop/aqt/models.py:36 ../dtop/aqt/studydeck.py:30
 #: ../dtop/aqt/toolbar.py:46 ../dtop/aqt/forms/addcards.py:74
 #: ../dtop/aqt/forms/fields.py:112 ../dtop/aqt/forms/profiles.py:89
@@ -696,7 +725,7 @@ msgstr ""
 msgid "Add Reverse"
 msgstr ""
 
-#: ../dtop/aqt/browser.py:1173 ../dtop/aqt/browser.py:1710
+#: ../dtop/aqt/browser.py:1187 ../dtop/aqt/browser.py:1724
 msgid "Add Tags"
 msgstr ""
 
@@ -713,7 +742,8 @@ msgstr "Dolli ci biir :"
 msgid "Add: %s"
 msgstr "Dolli : %s"
 
-#: ../dtop/anki/stats.py:28 ../dtop/aqt/addcards.py:165
+#: ../dtop/anki/stats.py:28 ../dtop/anki/stats.py:269
+#: ../dtop/aqt/addcards.py:165
 msgid "Added"
 msgstr ""
 
@@ -734,7 +764,7 @@ msgstr ""
 msgid "Again Today"
 msgstr ""
 
-#: ../dtop/anki/stats.py:167
+#: ../dtop/anki/stats.py:168
 #, python-format
 msgid "Again count: %s"
 msgstr ""
@@ -743,7 +773,7 @@ msgstr ""
 msgid "All Decks"
 msgstr ""
 
-#: ../dtop/aqt/browser.py:1327
+#: ../dtop/aqt/browser.py:1341
 msgid "All Fields"
 msgstr ""
 
@@ -836,7 +866,7 @@ msgstr ""
 msgid "Anki Deck Package"
 msgstr ""
 
-#: ../dtop/aqt/profiles.py:172
+#: ../dtop/aqt/profiles.py:173
 msgid ""
 "Anki could not rename your profile because it could not rename the profile "
 "folder on disk. Please ensure you have permission to write to Documents/Anki "
@@ -849,7 +879,7 @@ msgid ""
 "write to your desktop."
 msgstr ""
 
-#: ../dtop/aqt/clayout.py:321
+#: ../dtop/aqt/clayout.py:327
 msgid ""
 "Anki couldn't find the line between the question and answer. Please adjust "
 "the template manually to switch the question and answer."
@@ -899,12 +929,12 @@ msgstr ""
 msgid "Answer"
 msgstr ""
 
-#: ../dtop/anki/stats.py:522
+#: ../dtop/anki/stats.py:576
 msgid "Answer Buttons"
 msgstr ""
 
-#: ../dtop/anki/stats.py:293 ../dtop/anki/stats.py:530
-#: ../dtop/anki/stats.py:624
+#: ../dtop/anki/stats.py:334 ../dtop/anki/stats.py:584
+#: ../dtop/anki/stats.py:678
 msgid "Answers"
 msgstr ""
 
@@ -914,7 +944,7 @@ msgid ""
 "internet."
 msgstr ""
 
-#: ../dtop/aqt/browser.py:1659
+#: ../dtop/aqt/browser.py:1673
 msgid ""
 "Any cards mapped to nothing will be deleted. If a note has no remaining "
 "cards, it will be lost. Are you sure you want to continue?"
@@ -950,7 +980,7 @@ msgstr ""
 msgid "Automatically sync on profile open/close"
 msgstr ""
 
-#: ../dtop/anki/stats.py:231
+#: ../dtop/anki/stats.py:232 ../dtop/anki/stats.py:296
 msgid "Average"
 msgstr ""
 
@@ -958,19 +988,19 @@ msgstr ""
 msgid "Average Time"
 msgstr ""
 
-#: ../dtop/anki/stats.py:363
+#: ../dtop/anki/stats.py:396
 msgid "Average answer time"
 msgstr ""
 
-#: ../dtop/anki/stats.py:675
+#: ../dtop/anki/stats.py:729
 msgid "Average ease"
 msgstr ""
 
-#: ../dtop/anki/stats.py:348
+#: ../dtop/anki/stats.py:381
 msgid "Average for days studied"
 msgstr ""
 
-#: ../dtop/anki/stats.py:482
+#: ../dtop/anki/stats.py:536
 msgid "Average interval"
 msgstr ""
 
@@ -1028,7 +1058,7 @@ msgid_plural "Browser (%(cur)d cards shown; %(sel)s)"
 msgstr[0] ""
 msgstr[1] ""
 
-#: ../dtop/aqt/clayout.py:346 ../dtop/aqt/forms/browserdisp.py:80
+#: ../dtop/aqt/clayout.py:352 ../dtop/aqt/forms/browserdisp.py:80
 msgid "Browser Appearance"
 msgstr ""
 
@@ -1040,11 +1070,11 @@ msgstr ""
 msgid "Build"
 msgstr ""
 
-#: ../dtop/aqt/browser.py:1711
+#: ../dtop/aqt/browser.py:1725
 msgid "Bulk Add Tags (Ctrl+Shift+T)"
 msgstr ""
 
-#: ../dtop/aqt/browser.py:1714
+#: ../dtop/aqt/browser.py:1728
 msgid "Bulk Remove Tags (Ctrl+Alt+T)"
 msgstr ""
 
@@ -1083,7 +1113,7 @@ msgstr ""
 msgid "Card"
 msgstr "Kart"
 
-#: ../dtop/aqt/clayout.py:297
+#: ../dtop/aqt/clayout.py:303
 #, python-format
 msgid "Card %d"
 msgstr "Kart %d"
@@ -1100,7 +1130,7 @@ msgstr "Kart 2"
 msgid "Card ID"
 msgstr ""
 
-#: ../dtop/aqt/browser.py:1704
+#: ../dtop/aqt/browser.py:1718
 msgid "Card Info (Ctrl+Shift+I)"
 msgstr ""
 
@@ -1133,15 +1163,16 @@ msgstr ""
 msgid "Card was a leech."
 msgstr ""
 
-#: ../dtop/anki/stats.py:740 ../dtop/aqt/forms/changemodel.py:124
+#: ../dtop/anki/stats.py:287 ../dtop/anki/stats.py:794
+#: ../dtop/aqt/forms/changemodel.py:124
 msgid "Cards"
 msgstr "Kart yi"
 
-#: ../dtop/anki/stats.py:681
+#: ../dtop/anki/stats.py:735
 msgid "Cards Types"
 msgstr "Giiru Kart yi"
 
-#: ../dtop/aqt/browser.py:1141
+#: ../dtop/aqt/browser.py:1155
 msgid "Cards can't be manually moved into a filtered deck."
 msgstr ""
 
@@ -1167,17 +1198,17 @@ msgstr ""
 msgid "Change"
 msgstr ""
 
-#: ../dtop/aqt/browser.py:1582
+#: ../dtop/aqt/browser.py:1596
 #, python-format
 msgid "Change %s to:"
 msgstr ""
 
-#: ../dtop/aqt/browser.py:1135 ../dtop/aqt/browser.py:1144
-#: ../dtop/aqt/browser.py:1708
+#: ../dtop/aqt/browser.py:1149 ../dtop/aqt/browser.py:1158
+#: ../dtop/aqt/browser.py:1722
 msgid "Change Deck"
 msgstr ""
 
-#: ../dtop/aqt/browser.py:1665 ../dtop/aqt/forms/changemodel.py:121
+#: ../dtop/aqt/browser.py:1679 ../dtop/aqt/forms/changemodel.py:121
 msgid "Change Note Type"
 msgstr ""
 
@@ -1302,12 +1333,12 @@ msgstr ""
 msgid "Copy"
 msgstr "Duppi"
 
-#: ../dtop/anki/stats.py:181
+#: ../dtop/anki/stats.py:182
 #, python-format
 msgid "Correct answers on mature cards: %(a)d/%(b)d (%(c).1f%%)"
 msgstr ""
 
-#: ../dtop/anki/stats.py:550
+#: ../dtop/anki/stats.py:604
 #, python-format
 msgid "Correct: <b>%(pct)0.2f%%</b><br>(%(good)d of %(tot)d)"
 msgstr ""
@@ -1322,12 +1353,12 @@ msgstr ""
 msgid "Couldn't record audio. Have you installed lame and sox?"
 msgstr ""
 
-#: ../dtop/aqt/exporting.py:97
+#: ../dtop/aqt/exporting.py:105
 #, python-format
 msgid "Couldn't save file: %s"
 msgstr ""
 
-#: ../dtop/anki/stats.py:290 ../dtop/anki/stats.py:304
+#: ../dtop/anki/stats.py:331 ../dtop/anki/stats.py:345
 msgid "Cram"
 msgstr ""
 
@@ -1444,20 +1475,20 @@ msgstr ""
 msgid "Ctrl+Z"
 msgstr ""
 
-#: ../dtop/anki/stats.py:213
+#: ../dtop/anki/stats.py:214
 msgid "Cumulative"
 msgstr ""
 
-#: ../dtop/anki/stats.py:312
+#: ../dtop/anki/stats.py:353
 #, python-format
 msgid "Cumulative %s"
 msgstr ""
 
-#: ../dtop/anki/stats.py:294
+#: ../dtop/anki/stats.py:335
 msgid "Cumulative Answers"
 msgstr ""
 
-#: ../dtop/anki/stats.py:222
+#: ../dtop/anki/stats.py:223 ../dtop/anki/stats.py:287
 msgid "Cumulative Cards"
 msgstr ""
 
@@ -1501,7 +1532,7 @@ msgstr ""
 msgid "Date"
 msgstr ""
 
-#: ../dtop/anki/stats.py:335
+#: ../dtop/anki/stats.py:368
 msgid "Days studied"
 msgstr ""
 
@@ -1519,7 +1550,7 @@ msgstr ""
 msgid "Deck"
 msgstr ""
 
-#: ../dtop/aqt/clayout.py:343
+#: ../dtop/aqt/clayout.py:349
 msgid "Deck Override"
 msgstr ""
 
@@ -1541,11 +1572,11 @@ msgstr ""
 msgid "Default"
 msgstr ""
 
-#: ../dtop/anki/stats.py:473
+#: ../dtop/anki/stats.py:527
 msgid "Delays until reviews are shown again."
 msgstr ""
 
-#: ../dtop/aqt/browser.py:1715 ../dtop/aqt/deckbrowser.py:273
+#: ../dtop/aqt/browser.py:1729 ../dtop/aqt/deckbrowser.py:273
 #: ../dtop/aqt/deckconf.py:78 ../dtop/aqt/models.py:40
 #: ../dtop/aqt/reviewer.py:749 ../dtop/aqt/forms/fields.py:113
 #: ../dtop/aqt/forms/profiles.py:91
@@ -1577,7 +1608,7 @@ msgstr ""
 msgid "Delete Notes"
 msgstr ""
 
-#: ../dtop/aqt/browser.py:1183
+#: ../dtop/aqt/browser.py:1197
 msgid "Delete Tags"
 msgstr ""
 
@@ -1673,10 +1704,6 @@ msgstr ""
 msgid "Dialog"
 msgstr ""
 
-#: ../dtop/aqt/importing.py:37
-msgid "Discard field"
-msgstr ""
-
 #: ../dtop/aqt/downloader.py:42
 #, python-format
 msgid "Download failed: %s"
@@ -1703,7 +1730,7 @@ msgstr ""
 msgid "Due cards only"
 msgstr ""
 
-#: ../dtop/anki/stats.py:237
+#: ../dtop/anki/stats.py:238
 msgid "Due tomorrow"
 msgstr ""
 
@@ -1745,7 +1772,7 @@ msgstr ""
 msgid "Edit HTML"
 msgstr ""
 
-#: ../dtop/aqt/clayout.py:307
+#: ../dtop/aqt/clayout.py:313
 msgid "Edit to customize"
 msgstr ""
 
@@ -1794,21 +1821,21 @@ msgstr ""
 msgid "End"
 msgstr ""
 
-#: ../dtop/aqt/clayout.py:378
+#: ../dtop/aqt/clayout.py:384
 #, python-format
 msgid "Enter deck to place new %s cards in, or leave blank:"
 msgstr ""
 
-#: ../dtop/aqt/clayout.py:277
+#: ../dtop/aqt/clayout.py:283
 #, python-format
 msgid "Enter new card position (1...%s):"
 msgstr ""
 
-#: ../dtop/aqt/browser.py:1163
+#: ../dtop/aqt/browser.py:1177
 msgid "Enter tags to add:"
 msgstr ""
 
-#: ../dtop/aqt/browser.py:1184
+#: ../dtop/aqt/browser.py:1198
 msgid "Enter tags to delete:"
 msgstr ""
 
@@ -1840,7 +1867,7 @@ msgstr ""
 msgid "Error running %s"
 msgstr ""
 
-#: ../dtop/aqt/deckbrowser.py:271 ../dtop/aqt/exporting.py:82
+#: ../dtop/aqt/deckbrowser.py:271 ../dtop/aqt/exporting.py:90
 #: ../dtop/aqt/forms/exporting.py:82
 msgid "Export"
 msgstr ""
@@ -1954,7 +1981,7 @@ msgstr ""
 msgid "Find and Re&place..."
 msgstr ""
 
-#: ../dtop/aqt/browser.py:1339 ../dtop/aqt/forms/findreplace.py:79
+#: ../dtop/aqt/browser.py:1353 ../dtop/aqt/forms/findreplace.py:79
 msgid "Find and Replace"
 msgstr "Wut ag Wuutal"
 
@@ -1995,7 +2022,7 @@ msgstr ""
 msgid "Flip"
 msgstr ""
 
-#: ../dtop/aqt/profiles.py:159
+#: ../dtop/aqt/profiles.py:160
 msgid "Folder already exists."
 msgstr ""
 
@@ -2015,7 +2042,7 @@ msgid ""
 "the LaTeX header instead."
 msgstr ""
 
-#: ../dtop/anki/stats.py:216
+#: ../dtop/anki/stats.py:217
 msgid "Forecast"
 msgstr ""
 
@@ -2031,7 +2058,7 @@ msgstr ""
 msgid "Forward & Reverse"
 msgstr ""
 
-#: ../dtop/aqt/browser.py:1408
+#: ../dtop/aqt/browser.py:1422
 #, python-format
 msgid "Found %(a)s across %(b)s."
 msgstr ""
@@ -2059,7 +2086,7 @@ msgstr ""
 msgid "Generated file: %s"
 msgstr ""
 
-#: ../dtop/anki/stats.py:721
+#: ../dtop/anki/stats.py:775
 #, python-format
 msgid "Generated on %s"
 msgstr ""
@@ -2098,7 +2125,7 @@ msgstr ""
 msgid "Help"
 msgstr ""
 
-#: ../dtop/anki/stats.py:676
+#: ../dtop/anki/stats.py:730
 msgid "Highest ease"
 msgstr ""
 
@@ -2110,15 +2137,15 @@ msgstr ""
 msgid "Home"
 msgstr ""
 
-#: ../dtop/anki/stats.py:620
+#: ../dtop/anki/stats.py:674
 msgid "Hourly Breakdown"
 msgstr ""
 
-#: ../dtop/anki/stats.py:309
+#: ../dtop/anki/stats.py:350
 msgid "Hours"
 msgstr ""
 
-#: ../dtop/anki/stats.py:631
+#: ../dtop/anki/stats.py:685
 msgid "Hours with less than 30 reviews are not shown."
 msgstr ""
 
@@ -2127,7 +2154,7 @@ msgid ""
 "If you have contributed and are not on this list, please get in touch."
 msgstr ""
 
-#: ../dtop/anki/stats.py:352
+#: ../dtop/anki/stats.py:385
 msgid "If you studied every day"
 msgstr ""
 
@@ -2137,6 +2164,10 @@ msgstr ""
 
 #: ../dtop/aqt/forms/findreplace.py:84
 msgid "Ignore case"
+msgstr ""
+
+#: ../dtop/aqt/importing.py:37
+msgid "Ignore field"
 msgstr ""
 
 #: ../dtop/aqt/forms/importing.py:110
@@ -2232,7 +2263,7 @@ msgstr ""
 msgid "Increasing intervals"
 msgstr ""
 
-#: ../dtop/aqt/browser.py:1703
+#: ../dtop/aqt/browser.py:1717
 msgid "Info"
 msgstr ""
 
@@ -2253,7 +2284,7 @@ msgstr ""
 msgid "Interval modifier"
 msgstr ""
 
-#: ../dtop/anki/stats.py:472
+#: ../dtop/anki/stats.py:526
 msgid "Intervals"
 msgstr ""
 
@@ -2279,7 +2310,7 @@ msgid ""
 "problem comes up again, please ask on the support site."
 msgstr ""
 
-#: ../dtop/aqt/browser.py:1350
+#: ../dtop/aqt/browser.py:1364
 msgid "Invalid regular expression."
 msgstr ""
 
@@ -2333,7 +2364,7 @@ msgstr ""
 msgid "Latest added first"
 msgstr ""
 
-#: ../dtop/anki/stats.py:289 ../dtop/anki/stats.py:303
+#: ../dtop/anki/stats.py:330 ../dtop/anki/stats.py:344
 #: ../dtop/aqt/browser.py:915
 msgid "Learn"
 msgstr ""
@@ -2342,12 +2373,12 @@ msgstr ""
 msgid "Learn ahead limit"
 msgstr ""
 
-#: ../dtop/anki/stats.py:173
+#: ../dtop/anki/stats.py:174
 #, python-format
 msgid "Learn: %(a)s, Review: %(b)s, Relearn: %(c)s, Filtered: %(d)s"
 msgstr ""
 
-#: ../dtop/anki/stats.py:525 ../dtop/aqt/browser.py:808
+#: ../dtop/anki/stats.py:579 ../dtop/aqt/browser.py:808
 #: ../dtop/aqt/overview.py:144
 msgid "Learning"
 msgstr ""
@@ -2380,7 +2411,7 @@ msgstr ""
 msgid "Lock account with password, or leave blank:"
 msgstr ""
 
-#: ../dtop/anki/stats.py:483
+#: ../dtop/anki/stats.py:537
 msgid "Longest interval"
 msgstr ""
 
@@ -2388,7 +2419,7 @@ msgstr ""
 msgid "Look in field:"
 msgstr ""
 
-#: ../dtop/anki/stats.py:674
+#: ../dtop/anki/stats.py:728
 msgid "Lowest ease"
 msgstr ""
 
@@ -2409,7 +2440,7 @@ msgstr ""
 msgid "Map to Tags"
 msgstr ""
 
-#: ../dtop/aqt/browser.py:1705
+#: ../dtop/aqt/browser.py:1719
 msgid "Mark"
 msgstr ""
 
@@ -2417,7 +2448,7 @@ msgstr ""
 msgid "Mark Note"
 msgstr ""
 
-#: ../dtop/aqt/browser.py:1706
+#: ../dtop/aqt/browser.py:1720
 msgid "Mark Note (Ctrl+K)"
 msgstr ""
 
@@ -2425,9 +2456,9 @@ msgstr ""
 msgid "Marked"
 msgstr ""
 
-#: ../dtop/anki/stats.py:208 ../dtop/anki/stats.py:286
-#: ../dtop/anki/stats.py:300 ../dtop/anki/stats.py:527
-#: ../dtop/anki/stats.py:660
+#: ../dtop/anki/stats.py:209 ../dtop/anki/stats.py:327
+#: ../dtop/anki/stats.py:341 ../dtop/anki/stats.py:581
+#: ../dtop/anki/stats.py:714
 msgid "Mature"
 msgstr ""
 
@@ -2447,7 +2478,7 @@ msgstr ""
 msgid "Minimum interval"
 msgstr ""
 
-#: ../dtop/anki/stats.py:306
+#: ../dtop/anki/stats.py:347
 msgid "Minutes"
 msgstr ""
 
@@ -2467,11 +2498,11 @@ msgstr ""
 msgid "Most lapses"
 msgstr ""
 
-#: ../dtop/aqt/browser.py:1134
+#: ../dtop/aqt/browser.py:1148
 msgid "Move Cards"
 msgstr ""
 
-#: ../dtop/aqt/browser.py:1709
+#: ../dtop/aqt/browser.py:1723
 msgid "Move To Deck (Ctrl+D)"
 msgstr ""
 
@@ -2533,7 +2564,7 @@ msgstr ""
 msgid "New interval"
 msgstr ""
 
-#: ../dtop/aqt/clayout.py:263 ../dtop/aqt/deckconf.py:132
+#: ../dtop/aqt/clayout.py:269 ../dtop/aqt/deckconf.py:132
 #: ../dtop/aqt/fields.py:73 ../dtop/aqt/main.py:185 ../dtop/aqt/models.py:57
 msgid "New name:"
 msgstr ""
@@ -2567,7 +2598,7 @@ msgstr ""
 msgid "No empty cards."
 msgstr ""
 
-#: ../dtop/anki/stats.py:184
+#: ../dtop/anki/stats.py:185
 msgid "No mature cards were studied today."
 msgstr ""
 
@@ -2626,11 +2657,11 @@ msgstr ""
 msgid "Notes require at least one field."
 msgstr ""
 
-#: ../dtop/aqt/browser.py:1432
+#: ../dtop/aqt/browser.py:1446
 msgid "Notes tagged."
 msgstr ""
 
-#: ../dtop/aqt/browser.py:1579
+#: ../dtop/aqt/browser.py:1593
 msgid "Nothing"
 msgstr ""
 
@@ -2653,7 +2684,7 @@ msgid ""
 "content in the text file to the correct fields."
 msgstr ""
 
-#: ../dtop/aqt/browser.py:1225
+#: ../dtop/aqt/browser.py:1239
 msgid "Only new cards can be repositioned."
 msgstr ""
 
@@ -2744,11 +2775,11 @@ msgstr ""
 msgid "Pauker 1.8 Lesson (*.pau.gz)"
 msgstr ""
 
-#: ../dtop/anki/stats.py:474
+#: ../dtop/anki/stats.py:528
 msgid "Percentage"
 msgstr ""
 
-#: ../dtop/anki/stats.py:729
+#: ../dtop/anki/stats.py:783
 #, python-format
 msgid "Period: %s"
 msgstr ""
@@ -2796,7 +2827,7 @@ msgstr ""
 msgid "Please open a profile first."
 msgstr ""
 
-#: ../dtop/aqt/profiles.py:154
+#: ../dtop/aqt/profiles.py:155
 #, python-format
 msgid "Please remove the folder %s and try again."
 msgstr ""
@@ -2878,12 +2909,12 @@ msgstr ""
 msgid "Question"
 msgstr ""
 
-#: ../dtop/aqt/browser.py:1235
+#: ../dtop/aqt/browser.py:1249
 #, python-format
 msgid "Queue bottom: %d"
 msgstr ""
 
-#: ../dtop/aqt/browser.py:1234
+#: ../dtop/aqt/browser.py:1248
 #, python-format
 msgid "Queue top: %d"
 msgstr ""
@@ -2929,7 +2960,7 @@ msgstr ""
 msgid "Relative overdueness"
 msgstr ""
 
-#: ../dtop/anki/stats.py:288 ../dtop/anki/stats.py:302
+#: ../dtop/anki/stats.py:329 ../dtop/anki/stats.py:343
 #: ../dtop/aqt/browser.py:915
 msgid "Relearn"
 msgstr ""
@@ -2938,12 +2969,12 @@ msgstr ""
 msgid "Remember last input when adding"
 msgstr ""
 
-#: ../dtop/aqt/browser.py:1828
+#: ../dtop/aqt/browser.py:1842
 #, python-format
 msgid "Remove \"%s\" from your saved searches?"
 msgstr ""
 
-#: ../dtop/aqt/browser.py:1713
+#: ../dtop/aqt/browser.py:1727
 msgid "Remove Tags"
 msgstr ""
 
@@ -2951,7 +2982,7 @@ msgstr ""
 msgid "Remove formatting (Ctrl+R)"
 msgstr ""
 
-#: ../dtop/aqt/browser.py:1829
+#: ../dtop/aqt/browser.py:1843
 msgid "Remove search"
 msgstr ""
 
@@ -2961,7 +2992,7 @@ msgid ""
 "create a new card type first."
 msgstr ""
 
-#: ../dtop/aqt/clayout.py:331 ../dtop/aqt/deckbrowser.py:267
+#: ../dtop/aqt/clayout.py:337 ../dtop/aqt/deckbrowser.py:267
 #: ../dtop/aqt/deckconf.py:80 ../dtop/aqt/models.py:38
 #: ../dtop/aqt/forms/fields.py:114 ../dtop/aqt/forms/profiles.py:90
 msgid "Rename"
@@ -2979,7 +3010,7 @@ msgstr ""
 msgid "Replay Own Voice"
 msgstr ""
 
-#: ../dtop/aqt/browser.py:1240 ../dtop/aqt/clayout.py:335
+#: ../dtop/aqt/browser.py:1254 ../dtop/aqt/clayout.py:341
 #: ../dtop/aqt/forms/fields.py:115
 msgid "Reposition"
 msgstr ""
@@ -3000,7 +3031,7 @@ msgstr ""
 msgid "Resched"
 msgstr ""
 
-#: ../dtop/aqt/browser.py:1259 ../dtop/aqt/forms/reschedule.py:85
+#: ../dtop/aqt/browser.py:1273 ../dtop/aqt/forms/reschedule.py:85
 msgid "Reschedule"
 msgstr ""
 
@@ -3026,11 +3057,11 @@ msgstr ""
 msgid "Review"
 msgstr ""
 
-#: ../dtop/anki/stats.py:269
+#: ../dtop/anki/stats.py:310
 msgid "Review Count"
 msgstr ""
 
-#: ../dtop/anki/stats.py:270
+#: ../dtop/anki/stats.py:311
 msgid "Review Time"
 msgstr ""
 
@@ -3050,11 +3081,11 @@ msgstr ""
 msgid "Review forgotten cards"
 msgstr ""
 
-#: ../dtop/anki/stats.py:621
+#: ../dtop/anki/stats.py:675
 msgid "Review success rate for each hour of the day."
 msgstr ""
 
-#: ../dtop/anki/stats.py:50 ../dtop/anki/stats.py:630
+#: ../dtop/anki/stats.py:50 ../dtop/anki/stats.py:684
 #: ../dtop/aqt/browser.py:495 ../dtop/aqt/forms/dconf.py:366
 msgid "Reviews"
 msgstr ""
@@ -3072,16 +3103,16 @@ msgstr ""
 msgid "Save Image"
 msgstr ""
 
-#: ../dtop/aqt/browser.py:1818
+#: ../dtop/aqt/browser.py:1832
 msgid "Save search"
 msgstr ""
 
-#: ../dtop/anki/stats.py:727
+#: ../dtop/anki/stats.py:781
 #, python-format
 msgid "Scope: %s"
 msgstr ""
 
-#: ../dtop/aqt/browser.py:1392 ../dtop/aqt/forms/browser.py:270
+#: ../dtop/aqt/browser.py:1406 ../dtop/aqt/forms/browser.py:270
 #: ../dtop/aqt/forms/dyndconf.py:98
 msgid "Search"
 msgstr ""
@@ -3272,7 +3303,7 @@ msgstr ""
 msgid "Strip HTML when pasting text"
 msgstr ""
 
-#: ../dtop/anki/stats.py:164 ../dtop/aqt/deckbrowser.py:166
+#: ../dtop/anki/stats.py:165 ../dtop/aqt/deckbrowser.py:166
 #, python-format
 msgid "Studied %(a)s in %(b)s today."
 msgstr ""
@@ -3321,7 +3352,7 @@ msgstr ""
 msgid "Superscript (Ctrl+Shift+=)"
 msgstr ""
 
-#: ../dtop/aqt/browser.py:1707 ../dtop/aqt/reviewer.py:732
+#: ../dtop/aqt/browser.py:1721 ../dtop/aqt/reviewer.py:732
 #: ../dtop/aqt/reviewer.py:739
 msgid "Suspend"
 msgstr ""
@@ -3338,7 +3369,7 @@ msgstr ""
 msgid "Suspended"
 msgstr ""
 
-#: ../dtop/anki/stats.py:663
+#: ../dtop/anki/stats.py:717
 msgid "Suspended+Buried"
 msgstr ""
 
@@ -3380,7 +3411,7 @@ msgstr ""
 msgid "Tab"
 msgstr ""
 
-#: ../dtop/aqt/browser.py:1401 ../dtop/aqt/browser.py:1424
+#: ../dtop/aqt/browser.py:1415 ../dtop/aqt/browser.py:1438
 msgid "Tag Duplicates"
 msgstr ""
 
@@ -3416,7 +3447,7 @@ msgstr ""
 msgid "That field name is already used."
 msgstr ""
 
-#: ../dtop/aqt/clayout.py:269
+#: ../dtop/aqt/clayout.py:275
 msgid "That name is already used."
 msgstr ""
 
@@ -3426,7 +3457,7 @@ msgid ""
 "and try again."
 msgstr ""
 
-#: ../dtop/aqt/browser.py:1815
+#: ../dtop/aqt/browser.py:1829
 msgid ""
 "The current search terms will be added as a new item in the sidebar.\n"
 "Search name:"
@@ -3440,7 +3471,7 @@ msgstr ""
 msgid "The default deck can't be deleted."
 msgstr ""
 
-#: ../dtop/anki/stats.py:682
+#: ../dtop/anki/stats.py:736
 msgid "The division of cards in your deck(s)."
 msgstr ""
 
@@ -3472,15 +3503,19 @@ msgid ""
 "The input you have provided would make an empty question on all cards."
 msgstr ""
 
-#: ../dtop/anki/stats.py:292
+#: ../dtop/anki/stats.py:286
+msgid "The number of new cards you have added."
+msgstr ""
+
+#: ../dtop/anki/stats.py:333
 msgid "The number of questions you have answered."
 msgstr ""
 
-#: ../dtop/anki/stats.py:217
+#: ../dtop/anki/stats.py:218
 msgid "The number of reviews due in the future."
 msgstr ""
 
-#: ../dtop/anki/stats.py:523
+#: ../dtop/anki/stats.py:577
 msgid "The number of times you have pressed each button."
 msgstr ""
 
@@ -3508,7 +3543,7 @@ msgid ""
 "be lost. Continue?"
 msgstr ""
 
-#: ../dtop/anki/stats.py:311
+#: ../dtop/anki/stats.py:352
 msgid "The time taken to answer the questions."
 msgstr ""
 
@@ -3558,7 +3593,7 @@ msgstr ""
 msgid "This file exists. Are you sure you want to overwrite it?"
 msgstr ""
 
-#: ../dtop/aqt/profiles.py:284
+#: ../dtop/aqt/profiles.py:285
 #, python-format
 msgid ""
 "This folder stores all of your Anki data in a single location,\n"
@@ -3627,7 +3662,7 @@ msgid ""
 "To study outside of the normal schedule, click the Custom Study button below."
 msgstr ""
 
-#: ../dtop/anki/stats.py:140
+#: ../dtop/anki/stats.py:141
 msgid "Today"
 msgstr ""
 
@@ -3638,7 +3673,8 @@ msgid ""
 "the daily limit in the options."
 msgstr ""
 
-#: ../dtop/anki/stats.py:230 ../dtop/anki/stats.py:343
+#: ../dtop/anki/stats.py:231 ../dtop/anki/stats.py:295
+#: ../dtop/anki/stats.py:376
 msgid "Total"
 msgstr ""
 
@@ -3646,11 +3682,11 @@ msgstr ""
 msgid "Total Time"
 msgstr ""
 
-#: ../dtop/anki/stats.py:670
+#: ../dtop/anki/stats.py:724
 msgid "Total cards"
 msgstr ""
 
-#: ../dtop/anki/stats.py:671
+#: ../dtop/anki/stats.py:725
 msgid "Total notes"
 msgstr ""
 
@@ -3693,7 +3729,7 @@ msgstr ""
 msgid "Unknown file format."
 msgstr ""
 
-#: ../dtop/anki/stats.py:662
+#: ../dtop/anki/stats.py:716
 msgid "Unseen"
 msgstr ""
 
@@ -3737,7 +3773,7 @@ msgstr ""
 msgid "Used on cards but missing from media folder:"
 msgstr ""
 
-#: ../dtop/aqt/profiles.py:282
+#: ../dtop/aqt/profiles.py:283
 msgid "User 1"
 msgstr ""
 
@@ -3827,12 +3863,12 @@ msgstr ""
 msgid "You must have at least one column."
 msgstr ""
 
-#: ../dtop/anki/stats.py:209 ../dtop/anki/stats.py:287
-#: ../dtop/anki/stats.py:301 ../dtop/anki/stats.py:526
+#: ../dtop/anki/stats.py:210 ../dtop/anki/stats.py:328
+#: ../dtop/anki/stats.py:342 ../dtop/anki/stats.py:580
 msgid "Young"
 msgstr ""
 
-#: ../dtop/anki/stats.py:661
+#: ../dtop/anki/stats.py:715
 msgid "Young+Learn"
 msgstr ""
 
@@ -3899,7 +3935,7 @@ msgid ""
 "automatically."
 msgstr ""
 
-#: ../dtop/anki/decks.py:383
+#: ../dtop/anki/decks.py:386
 msgid "[no deck]"
 msgstr ""
 
@@ -3923,7 +3959,7 @@ msgstr ""
 msgid "collection"
 msgstr ""
 
-#: ../dtop/anki/stats.py:753
+#: ../dtop/anki/stats.py:807
 msgid "d"
 msgstr ""
 
@@ -3938,11 +3974,11 @@ msgstr ""
 msgid "deck"
 msgstr ""
 
-#: ../dtop/anki/stats.py:732 ../dtop/aqt/forms/stats.py:91
+#: ../dtop/anki/stats.py:786 ../dtop/aqt/forms/stats.py:91
 msgid "deck life"
 msgstr ""
 
-#: ../dtop/aqt/browser.py:1428
+#: ../dtop/aqt/browser.py:1442
 msgid "duplicate"
 msgstr ""
 
@@ -3954,7 +3990,7 @@ msgstr "ndimbal"
 msgid "hide"
 msgstr "nëbb"
 
-#: ../dtop/anki/stats.py:340
+#: ../dtop/anki/stats.py:373
 msgid "hours"
 msgstr "waxtu"
 
@@ -3966,7 +4002,7 @@ msgstr ""
 msgid "lapses"
 msgstr ""
 
-#: ../dtop/anki/stats.py:359
+#: ../dtop/anki/stats.py:392
 msgid "less than 0.1 cards/minute"
 msgstr ""
 
@@ -3983,15 +4019,15 @@ msgstr ""
 msgid "mins"
 msgstr ""
 
-#: ../dtop/anki/stats.py:314
+#: ../dtop/anki/stats.py:355
 msgid "minutes"
 msgstr "simili"
 
-#: ../dtop/anki/stats.py:753
+#: ../dtop/anki/stats.py:807
 msgid "mo"
 msgstr "mo"
 
-#: ../dtop/anki/stats.py:232 ../dtop/anki/stats.py:296
+#: ../dtop/anki/stats.py:233 ../dtop/anki/stats.py:337
 msgid "reviews"
 msgstr ""
 
@@ -4007,11 +4043,11 @@ msgstr ""
 msgid "this page"
 msgstr ""
 
-#: ../dtop/anki/stats.py:753
+#: ../dtop/anki/stats.py:807
 msgid "w"
 msgstr ""
 
-#: ../dtop/anki/stats.py:724
+#: ../dtop/anki/stats.py:778
 msgid "whole collection"
 msgstr ""
 
