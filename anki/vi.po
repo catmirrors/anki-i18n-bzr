@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: anki\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2014-08-05 12:59+0900\n"
+"POT-Creation-Date: 2014-08-28 09:40+0900\n"
 "PO-Revision-Date: 2014-05-26 23:03+0000\n"
 "Last-Translator: Tada Saki <a4e484b@hotmail.com>\n"
 "Language-Team: Vietnamese <vi@li.org>\n"
@@ -15,8 +15,8 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Launchpad-Export-Date: 2014-08-06 06:24+0000\n"
-"X-Generator: Launchpad (build 17147)\n"
+"X-Launchpad-Export-Date: 2014-08-28 05:58+0000\n"
+"X-Generator: Launchpad (build 17174)\n"
 "Language: vi\n"
 
 #: ../dtop/aqt/sound.py:18
@@ -28,11 +28,11 @@ msgstr "  Dừng"
 msgid " (1 of %d)"
 msgstr " (1 trên %d)"
 
-#: ../dtop/aqt/clayout.py:342
+#: ../dtop/aqt/clayout.py:348
 msgid " (off)"
 msgstr " (tắt)"
 
-#: ../dtop/aqt/clayout.py:340
+#: ../dtop/aqt/clayout.py:346
 msgid " (on)"
 msgstr " (bật)"
 
@@ -47,21 +47,21 @@ msgstr[0] " Có %d thẻ."
 msgid "%"
 msgstr "%"
 
-#: ../dtop/anki/stats.py:623 ../dtop/anki/stats.py:630
+#: ../dtop/anki/stats.py:677 ../dtop/anki/stats.py:684
 msgid "% Correct"
 msgstr "% Chính xác"
 
-#: ../dtop/anki/stats.py:853
+#: ../dtop/anki/stats.py:923
 #, python-format
 msgid "%(a)0.1f %(b)s/day"
 msgstr "%(a)0.1f %(b)s/ngày"
 
-#: ../dtop/anki/stats.py:364
+#: ../dtop/anki/stats.py:397
 #, python-format
 msgid "%(a)0.1fs (%(b)s)"
 msgstr "%(a)0.1fs (%(b)s)"
 
-#: ../dtop/aqt/browser.py:1359
+#: ../dtop/aqt/browser.py:1373
 #, python-format
 msgid "%(a)d of %(b)d note updated"
 msgid_plural "%(a)d of %(b)d notes updated"
@@ -72,17 +72,22 @@ msgstr[0] "Đã cập nhật %(a)d trên %(b)d ghi chú"
 msgid "%(a)dkB up, %(b)dkB down"
 msgstr "%(a)dkB lên, %(b)dkB xuống"
 
-#: ../dtop/anki/stats.py:343
+#: ../dtop/anki/stats.py:376
 #, python-format
 msgid "%(tot)s %(unit)s"
 msgstr "%(tot)s %(unit)s"
 
-#: ../dtop/anki/stats.py:361
+#: ../dtop/anki/stats.py:296
+#, python-format
+msgid "%.01f cards/day"
+msgstr ""
+
+#: ../dtop/anki/stats.py:394
 #, python-format
 msgid "%.01f cards/minute"
 msgstr ""
 
-#: ../dtop/anki/stats.py:236 ../dtop/aqt/clayout.py:139
+#: ../dtop/anki/stats.py:237 ../dtop/aqt/clayout.py:139
 #: ../dtop/aqt/main.py:1011
 #, python-format
 msgid "%d card"
@@ -95,7 +100,7 @@ msgid "%d card deleted."
 msgid_plural "%d cards deleted."
 msgstr[0] "Đã xóa %d thẻ."
 
-#: ../dtop/aqt/exporting.py:106
+#: ../dtop/aqt/exporting.py:122
 #, python-format
 msgid "%d card exported."
 msgid_plural "%d cards exported."
@@ -120,7 +125,7 @@ msgid "%d deck updated."
 msgid_plural "%d decks updated."
 msgstr[0] "Đã cập nhật %d bộ thẻ."
 
-#: ../dtop/aqt/browser.py:1406
+#: ../dtop/aqt/browser.py:1420
 #, python-format
 msgid "%d group"
 msgid_plural "%d groups"
@@ -140,9 +145,8 @@ msgid_plural "%d media files downloaded"
 msgstr[0] ""
 msgstr[1] ""
 
-#: ../dtop/aqt/browser.py:1120 ../dtop/aqt/browser.py:1407
-#: ../dtop/aqt/browser.py:1413 ../dtop/aqt/fields.py:97
-#: ../dtop/aqt/models.py:72
+#: ../dtop/aqt/browser.py:1421 ../dtop/aqt/browser.py:1427
+#: ../dtop/aqt/fields.py:97 ../dtop/aqt/models.py:72
 #, python-format
 msgid "%d note"
 msgid_plural "%d notes"
@@ -153,6 +157,20 @@ msgstr[0] "%d ghi chú"
 msgid "%d note added"
 msgid_plural "%d notes added"
 msgstr[0] "Đã thêm %d ghi chú"
+
+#: ../dtop/aqt/browser.py:1134
+#, python-format
+msgid "%d note deleted."
+msgid_plural "%d notes deleted."
+msgstr[0] ""
+msgstr[1] ""
+
+#: ../dtop/aqt/exporting.py:119
+#, python-format
+msgid "%d note exported."
+msgid_plural "%d notes exported."
+msgstr[0] ""
+msgstr[1] ""
 
 #: ../dtop/anki/importing/mnemo.py:91
 #, python-format
@@ -173,7 +191,7 @@ msgid "%d note updated"
 msgid_plural "%d notes updated"
 msgstr[0] "Đã cập nhật %d ghi chú"
 
-#: ../dtop/anki/stats.py:230
+#: ../dtop/anki/stats.py:231
 #, python-format
 msgid "%d review"
 msgid_plural "%d reviews"
@@ -185,7 +203,17 @@ msgid "%d selected"
 msgid_plural "%d selected"
 msgstr[0] "%d được chọn"
 
-#: ../dtop/aqt/exporting.py:71
+#: ../dtop/anki/stats.py:295
+#, python-format
+msgid "%i cards"
+msgstr ""
+
+#: ../dtop/aqt/exporting.py:77
+#, python-format
+msgid "%s already exists in your home directory. Overwrite it?"
+msgstr ""
+
+#: ../dtop/aqt/exporting.py:79
 #, python-format
 msgid "%s already exists on your desktop. Overwrite it?"
 msgstr "Đã có %s trên màn hình làm việc. Ghi đè không?"
@@ -206,11 +234,6 @@ msgstr[0] "%s ngày"
 msgid "%s day<!--after-->"
 msgid_plural "%s days<!--after-->"
 msgstr[0] "%s ngày<!--sau-->"
-
-#: ../dtop/aqt/browser.py:1120
-#, python-format
-msgid "%s deleted."
-msgstr "Đã xóa %s."
 
 #: ../dtop/anki/utils.py:54
 #, python-format
@@ -410,7 +433,7 @@ msgstr "&Hoàn tác"
 msgid "'%(row)s' had %(num1)d fields, expected %(num2)d"
 msgstr "'%(row)s' có %(num1)d trường tin, yêu cầu %(num2)d"
 
-#: ../dtop/anki/stats.py:169
+#: ../dtop/anki/stats.py:170
 #, python-format
 msgid "(%s correct)"
 msgstr "(chính xác %s)"
@@ -465,31 +488,31 @@ msgstr "0ng"
 msgid "1 10"
 msgstr "1 10"
 
-#: ../dtop/anki/stats.py:730 ../dtop/aqt/forms/stats.py:89
+#: ../dtop/anki/stats.py:784 ../dtop/aqt/forms/stats.py:89
 msgid "1 month"
 msgstr "1 tháng"
 
-#: ../dtop/anki/stats.py:731 ../dtop/aqt/forms/stats.py:90
+#: ../dtop/anki/stats.py:785 ../dtop/aqt/forms/stats.py:90
 msgid "1 year"
 msgstr "1 năm"
 
-#: ../dtop/anki/stats.py:627
+#: ../dtop/anki/stats.py:681
 msgid "10AM"
 msgstr "10 SA"
 
-#: ../dtop/anki/stats.py:628
+#: ../dtop/anki/stats.py:682
 msgid "10PM"
 msgstr "10 CH"
 
-#: ../dtop/anki/stats.py:628
+#: ../dtop/anki/stats.py:682
 msgid "3AM"
 msgstr "3 SA"
 
-#: ../dtop/anki/stats.py:627
+#: ../dtop/anki/stats.py:681
 msgid "4AM"
 msgstr "4 SA"
 
-#: ../dtop/anki/stats.py:628
+#: ../dtop/anki/stats.py:682
 msgid "4PM"
 msgstr "4 CH"
 
@@ -501,7 +524,7 @@ msgstr ""
 "Nhận được lỗi quá hạn cổng truy cập 504. Xin vui lòng thử tạm thời vô hiệu "
 "hoá trình quét virus của bạn"
 
-#: ../dtop/anki/stats.py:690
+#: ../dtop/anki/stats.py:744
 msgid ":"
 msgstr ":"
 
@@ -509,7 +532,7 @@ msgstr ":"
 msgid "<!--about diag--> and"
 msgstr "<!--về diag--> và"
 
-#: ../dtop/anki/stats.py:163 ../dtop/aqt/deckbrowser.py:165
+#: ../dtop/anki/stats.py:164 ../dtop/aqt/deckbrowser.py:165
 #, python-format
 msgid "<!--studied-->%d card"
 msgid_plural "<!--studied-->%d cards"
@@ -524,7 +547,7 @@ msgstr "<a href=\"backups\">Mở thư mục sao lưu</a>"
 msgid "<a href='%s'>Visit website</a>"
 msgstr "<a href='%s'>Ghé thăm trang web</a>"
 
-#: ../dtop/anki/stats.py:336
+#: ../dtop/anki/stats.py:369
 #, python-format
 msgid "<b>%(pct)d%%</b> (%(x)s of %(y)s)"
 msgstr "<b>%(pct)d%%</b> (%(x)s trên %(y)s)"
@@ -621,7 +644,7 @@ msgstr ""
 "Xin cảm ơn tất cả những bạn đã đưa đến cho chúng tôi gợi ý, báo cáo lỗi và "
 "đóng góp."
 
-#: ../dtop/anki/stats.py:678
+#: ../dtop/anki/stats.py:732
 msgid ""
 "A card's <i>ease</i> is the size of the next interval when you answer "
 "\"good\" on a review."
@@ -629,11 +652,17 @@ msgstr ""
 "Độ <i>dễ</i> của thẻ là kích thước của khoảng cách tiếp theo khi bạn trả lời "
 "\"Tốt\" trong lần ôn tập,"
 
-#: ../dtop/aqt/exporting.py:102
-msgid "A file called collection.apkg was saved on your desktop."
-msgstr "Đã lưu tập tin collection.apkg lên màn hình làm việc."
+#: ../dtop/aqt/exporting.py:111
+#, python-format
+msgid "A file called %s was saved in your home directory."
+msgstr ""
 
-#: ../dtop/anki/decks.py:270
+#: ../dtop/aqt/exporting.py:113
+#, python-format
+msgid "A file called %s was saved on your desktop."
+msgstr ""
+
+#: ../dtop/anki/decks.py:240
 msgid "A filtered deck cannot have subdecks."
 msgstr ""
 
@@ -655,7 +684,7 @@ msgid "About Anki"
 msgstr "Giới thiệu về Anki"
 
 #: ../dtop/aqt/addcards.py:22 ../dtop/aqt/addcards.py:55
-#: ../dtop/aqt/browser.py:1702 ../dtop/aqt/deckconf.py:76
+#: ../dtop/aqt/browser.py:1716 ../dtop/aqt/deckconf.py:76
 #: ../dtop/aqt/models.py:36 ../dtop/aqt/studydeck.py:30
 #: ../dtop/aqt/toolbar.py:46 ../dtop/aqt/forms/addcards.py:74
 #: ../dtop/aqt/forms/fields.py:112 ../dtop/aqt/forms/profiles.py:89
@@ -686,7 +715,7 @@ msgstr "Thêm Kiểu Ghi chú"
 msgid "Add Reverse"
 msgstr "Thêm Thẻ ngược"
 
-#: ../dtop/aqt/browser.py:1173 ../dtop/aqt/browser.py:1710
+#: ../dtop/aqt/browser.py:1187 ../dtop/aqt/browser.py:1724
 msgid "Add Tags"
 msgstr "Thêm Nhãn"
 
@@ -703,7 +732,8 @@ msgstr "Thêm vào:"
 msgid "Add: %s"
 msgstr "Thêm: %s"
 
-#: ../dtop/anki/stats.py:28 ../dtop/aqt/addcards.py:165
+#: ../dtop/anki/stats.py:28 ../dtop/anki/stats.py:269
+#: ../dtop/aqt/addcards.py:165
 msgid "Added"
 msgstr "Đã thêm"
 
@@ -724,7 +754,7 @@ msgstr "Lại"
 msgid "Again Today"
 msgstr "Học lại Hôm nay"
 
-#: ../dtop/anki/stats.py:167
+#: ../dtop/anki/stats.py:168
 #, python-format
 msgid "Again count: %s"
 msgstr "Học lại: %s"
@@ -733,7 +763,7 @@ msgstr "Học lại: %s"
 msgid "All Decks"
 msgstr "Mọi Bộ thẻ"
 
-#: ../dtop/aqt/browser.py:1327
+#: ../dtop/aqt/browser.py:1341
 msgid "All Fields"
 msgstr "Mọi Trường tin"
 
@@ -842,7 +872,7 @@ msgstr ""
 msgid "Anki Deck Package"
 msgstr "Gói Bộ thẻ Anki"
 
-#: ../dtop/aqt/profiles.py:172
+#: ../dtop/aqt/profiles.py:173
 msgid ""
 "Anki could not rename your profile because it could not rename the profile "
 "folder on disk. Please ensure you have permission to write to Documents/Anki "
@@ -855,7 +885,7 @@ msgid ""
 "write to your desktop."
 msgstr ""
 
-#: ../dtop/aqt/clayout.py:321
+#: ../dtop/aqt/clayout.py:327
 msgid ""
 "Anki couldn't find the line between the question and answer. Please adjust "
 "the template manually to switch the question and answer."
@@ -915,12 +945,12 @@ msgstr "AnkiWeb hiện đang bảo trì. Vui lòng thử lại sau ít phút."
 msgid "Answer"
 msgstr "Trả lời"
 
-#: ../dtop/anki/stats.py:522
+#: ../dtop/anki/stats.py:576
 msgid "Answer Buttons"
 msgstr "Nút Trả lời"
 
-#: ../dtop/anki/stats.py:293 ../dtop/anki/stats.py:530
-#: ../dtop/anki/stats.py:624
+#: ../dtop/anki/stats.py:334 ../dtop/anki/stats.py:584
+#: ../dtop/anki/stats.py:678
 msgid "Answers"
 msgstr "Trả lời"
 
@@ -931,7 +961,7 @@ msgid ""
 msgstr ""
 "Phần mềm chống virus hoặc tường lửa đang ngăn cản Anki kết nối Internet."
 
-#: ../dtop/aqt/browser.py:1659
+#: ../dtop/aqt/browser.py:1673
 msgid ""
 "Any cards mapped to nothing will be deleted. If a note has no remaining "
 "cards, it will be lost. Are you sure you want to continue?"
@@ -969,7 +999,7 @@ msgstr "Tự động phát âm thanh"
 msgid "Automatically sync on profile open/close"
 msgstr "Tự động đồng bộ khi đóng/mở hồ sơ"
 
-#: ../dtop/anki/stats.py:231
+#: ../dtop/anki/stats.py:232 ../dtop/anki/stats.py:296
 msgid "Average"
 msgstr "Trung bình"
 
@@ -977,19 +1007,19 @@ msgstr "Trung bình"
 msgid "Average Time"
 msgstr "Thời lượng Trung bình"
 
-#: ../dtop/anki/stats.py:363
+#: ../dtop/anki/stats.py:396
 msgid "Average answer time"
 msgstr "Thời gian trả lời trung bình"
 
-#: ../dtop/anki/stats.py:675
+#: ../dtop/anki/stats.py:729
 msgid "Average ease"
 msgstr "Độ dễ trung bình"
 
-#: ../dtop/anki/stats.py:348
+#: ../dtop/anki/stats.py:381
 msgid "Average for days studied"
 msgstr "Số ngày trung bình đã học"
 
-#: ../dtop/anki/stats.py:482
+#: ../dtop/anki/stats.py:536
 msgid "Average interval"
 msgstr "Khoảng cách trung bình"
 
@@ -1046,7 +1076,7 @@ msgid "Browser (%(cur)d card shown; %(sel)s)"
 msgid_plural "Browser (%(cur)d cards shown; %(sel)s)"
 msgstr[0] "Duyệt (hiện %(cur)d thẻ; %(sel)s)"
 
-#: ../dtop/aqt/clayout.py:346 ../dtop/aqt/forms/browserdisp.py:80
+#: ../dtop/aqt/clayout.py:352 ../dtop/aqt/forms/browserdisp.py:80
 msgid "Browser Appearance"
 msgstr "Thể hiện Trình duyệt"
 
@@ -1058,11 +1088,11 @@ msgstr "Tùy chọn Trình duyệt"
 msgid "Build"
 msgstr "Tạo"
 
-#: ../dtop/aqt/browser.py:1711
+#: ../dtop/aqt/browser.py:1725
 msgid "Bulk Add Tags (Ctrl+Shift+T)"
 msgstr "Thêm Nhãn Hàng loạt (Ctrl+Shift+T)"
 
-#: ../dtop/aqt/browser.py:1714
+#: ../dtop/aqt/browser.py:1728
 msgid "Bulk Remove Tags (Ctrl+Alt+T)"
 msgstr "Xóa Nhãn Hàng loạt (Ctrl+T)"
 
@@ -1104,7 +1134,7 @@ msgstr "Hủy"
 msgid "Card"
 msgstr "Thẻ"
 
-#: ../dtop/aqt/clayout.py:297
+#: ../dtop/aqt/clayout.py:303
 #, python-format
 msgid "Card %d"
 msgstr "Thẻ %d"
@@ -1121,7 +1151,7 @@ msgstr "Thẻ 2"
 msgid "Card ID"
 msgstr "Số Thẻ"
 
-#: ../dtop/aqt/browser.py:1704
+#: ../dtop/aqt/browser.py:1718
 msgid "Card Info (Ctrl+Shift+I)"
 msgstr "Thông tin Thẻ (Ctrl+Shift+I)"
 
@@ -1154,15 +1184,16 @@ msgstr "Đã dừng thẻ."
 msgid "Card was a leech."
 msgstr "Thẻ bám."
 
-#: ../dtop/anki/stats.py:740 ../dtop/aqt/forms/changemodel.py:124
+#: ../dtop/anki/stats.py:287 ../dtop/anki/stats.py:794
+#: ../dtop/aqt/forms/changemodel.py:124
 msgid "Cards"
 msgstr "Thẻ"
 
-#: ../dtop/anki/stats.py:681
+#: ../dtop/anki/stats.py:735
 msgid "Cards Types"
 msgstr "Kiểu Thẻ"
 
-#: ../dtop/aqt/browser.py:1141
+#: ../dtop/aqt/browser.py:1155
 msgid "Cards can't be manually moved into a filtered deck."
 msgstr "Không thể di chuyển thủ công thẻ vào bộ thẻ lọc."
 
@@ -1188,17 +1219,17 @@ msgstr "Giữa"
 msgid "Change"
 msgstr "Thay đổi"
 
-#: ../dtop/aqt/browser.py:1582
+#: ../dtop/aqt/browser.py:1596
 #, python-format
 msgid "Change %s to:"
 msgstr "Đổi %s thành:"
 
-#: ../dtop/aqt/browser.py:1135 ../dtop/aqt/browser.py:1144
-#: ../dtop/aqt/browser.py:1708
+#: ../dtop/aqt/browser.py:1149 ../dtop/aqt/browser.py:1158
+#: ../dtop/aqt/browser.py:1722
 msgid "Change Deck"
 msgstr "Đổi Bộ thẻ"
 
-#: ../dtop/aqt/browser.py:1665 ../dtop/aqt/forms/changemodel.py:121
+#: ../dtop/aqt/browser.py:1679 ../dtop/aqt/forms/changemodel.py:121
 msgid "Change Note Type"
 msgstr "Đổi Kiểu Ghi chú"
 
@@ -1325,12 +1356,12 @@ msgstr "Tiếp"
 msgid "Copy"
 msgstr "Chép"
 
-#: ../dtop/anki/stats.py:181
+#: ../dtop/anki/stats.py:182
 #, python-format
 msgid "Correct answers on mature cards: %(a)d/%(b)d (%(c).1f%%)"
 msgstr "Số trả lời đúng thẻ trưởng thành: %(a)d/%(b)d (%(c).1f%%)"
 
-#: ../dtop/anki/stats.py:550
+#: ../dtop/anki/stats.py:604
 #, python-format
 msgid "Correct: <b>%(pct)0.2f%%</b><br>(%(good)d of %(tot)d)"
 msgstr "Chính xác: <b>%(pct)0.2f%%</b><br>(%(good)d trên %(tot)d)"
@@ -1347,12 +1378,12 @@ msgstr ""
 msgid "Couldn't record audio. Have you installed lame and sox?"
 msgstr "Không thu âm được. Bạn đã cài lame và sox chưa?"
 
-#: ../dtop/aqt/exporting.py:97
+#: ../dtop/aqt/exporting.py:105
 #, python-format
 msgid "Couldn't save file: %s"
 msgstr "Không lưu tập tin được : %s"
 
-#: ../dtop/anki/stats.py:290 ../dtop/anki/stats.py:304
+#: ../dtop/anki/stats.py:331 ../dtop/anki/stats.py:345
 msgid "Cram"
 msgstr "Luyện thi"
 
@@ -1469,20 +1500,20 @@ msgstr "Ctrl+W"
 msgid "Ctrl+Z"
 msgstr "Ctrl+Z"
 
-#: ../dtop/anki/stats.py:213
+#: ../dtop/anki/stats.py:214
 msgid "Cumulative"
 msgstr "Tích lũy"
 
-#: ../dtop/anki/stats.py:312
+#: ../dtop/anki/stats.py:353
 #, python-format
 msgid "Cumulative %s"
 msgstr "%s Tích lũy"
 
-#: ../dtop/anki/stats.py:294
+#: ../dtop/anki/stats.py:335
 msgid "Cumulative Answers"
 msgstr "Trả lời Tích lũy"
 
-#: ../dtop/anki/stats.py:222
+#: ../dtop/anki/stats.py:223 ../dtop/anki/stats.py:287
 msgid "Cumulative Cards"
 msgstr "Thẻ Tích lũy"
 
@@ -1526,7 +1557,7 @@ msgstr "Đã tái dựng và tối ưu hóa cơ sở dữ liệu."
 msgid "Date"
 msgstr "Ngày"
 
-#: ../dtop/anki/stats.py:335
+#: ../dtop/anki/stats.py:368
 msgid "Days studied"
 msgstr "Số ngày đã học"
 
@@ -1544,7 +1575,7 @@ msgstr "Màn hình Gỡ lỗi"
 msgid "Deck"
 msgstr "Bộ thẻ"
 
-#: ../dtop/aqt/clayout.py:343
+#: ../dtop/aqt/clayout.py:349
 msgid "Deck Override"
 msgstr "Thay thế Bộ thẻ"
 
@@ -1566,11 +1597,11 @@ msgstr "Khoảng cách giảm dần"
 msgid "Default"
 msgstr "Mặc định"
 
-#: ../dtop/anki/stats.py:473
+#: ../dtop/anki/stats.py:527
 msgid "Delays until reviews are shown again."
 msgstr "Thời gian giãn cách đến khi hiện thẻ ôn tập lần nữa"
 
-#: ../dtop/aqt/browser.py:1715 ../dtop/aqt/deckbrowser.py:273
+#: ../dtop/aqt/browser.py:1729 ../dtop/aqt/deckbrowser.py:273
 #: ../dtop/aqt/deckconf.py:78 ../dtop/aqt/models.py:40
 #: ../dtop/aqt/reviewer.py:749 ../dtop/aqt/forms/fields.py:113
 #: ../dtop/aqt/forms/profiles.py:91
@@ -1602,7 +1633,7 @@ msgstr "Xóa Ghi chú"
 msgid "Delete Notes"
 msgstr "Xóa Ghi chú"
 
-#: ../dtop/aqt/browser.py:1183
+#: ../dtop/aqt/browser.py:1197
 msgid "Delete Tags"
 msgstr "Xóa Nhãn"
 
@@ -1695,10 +1726,6 @@ msgstr "Mô tả hiển thị trên màn hình học tập (chỉ với bộ th�
 msgid "Dialog"
 msgstr "Hộp thoại"
 
-#: ../dtop/aqt/importing.py:37
-msgid "Discard field"
-msgstr "Bỏ trường tin"
-
 #: ../dtop/aqt/downloader.py:42
 #, python-format
 msgid "Download failed: %s"
@@ -1725,7 +1752,7 @@ msgstr "Đến hạn"
 msgid "Due cards only"
 msgstr "Chỉ thẻ nợ"
 
-#: ../dtop/anki/stats.py:237
+#: ../dtop/anki/stats.py:238
 msgid "Due tomorrow"
 msgstr "Đến hạn ngày mai"
 
@@ -1767,7 +1794,7 @@ msgstr "Sửa Ghi chú Hiện hành"
 msgid "Edit HTML"
 msgstr "Sửa HTML"
 
-#: ../dtop/aqt/clayout.py:307
+#: ../dtop/aqt/clayout.py:313
 msgid "Edit to customize"
 msgstr "Chỉnh sửa để tùy biến"
 
@@ -1819,21 +1846,21 @@ msgstr "Trống trường tin đầu tiên: %s"
 msgid "End"
 msgstr "Kết thúc"
 
-#: ../dtop/aqt/clayout.py:378
+#: ../dtop/aqt/clayout.py:384
 #, python-format
 msgid "Enter deck to place new %s cards in, or leave blank:"
 msgstr "Nhập bộ thẻ để thêm thẻ mới kiểu %s, hoặc để trống:"
 
-#: ../dtop/aqt/clayout.py:277
+#: ../dtop/aqt/clayout.py:283
 #, python-format
 msgid "Enter new card position (1...%s):"
 msgstr "Nhập vị trí thẻ mới (1...%s):"
 
-#: ../dtop/aqt/browser.py:1163
+#: ../dtop/aqt/browser.py:1177
 msgid "Enter tags to add:"
 msgstr "Nhập nhãn cần thêm:"
 
-#: ../dtop/aqt/browser.py:1184
+#: ../dtop/aqt/browser.py:1198
 msgid "Enter tags to delete:"
 msgstr "Nhập nhãn cần xóa:"
 
@@ -1869,7 +1896,7 @@ msgstr "Gặp lỗi khi thực thi %s."
 msgid "Error running %s"
 msgstr "Gặp lỗi khi chạy %s"
 
-#: ../dtop/aqt/deckbrowser.py:271 ../dtop/aqt/exporting.py:82
+#: ../dtop/aqt/deckbrowser.py:271 ../dtop/aqt/exporting.py:90
 #: ../dtop/aqt/forms/exporting.py:82
 msgid "Export"
 msgstr "Xuất"
@@ -1983,7 +2010,7 @@ msgstr "Tìm Thẻ trùng"
 msgid "Find and Re&place..."
 msgstr "Tìm và Th&ay..."
 
-#: ../dtop/aqt/browser.py:1339 ../dtop/aqt/forms/findreplace.py:79
+#: ../dtop/aqt/browser.py:1353 ../dtop/aqt/forms/findreplace.py:79
 msgid "Find and Replace"
 msgstr "Tìm và Thay"
 
@@ -2023,7 +2050,7 @@ msgstr "Kiểu ghi chú cố định: %s"
 msgid "Flip"
 msgstr "Lật"
 
-#: ../dtop/aqt/profiles.py:159
+#: ../dtop/aqt/profiles.py:160
 msgid "Folder already exists."
 msgstr "Thư mục đã tồn tại."
 
@@ -2045,7 +2072,7 @@ msgstr ""
 "Vì lý do an ninh, bạn không được dùng '%s' trên thẻ. Bạn vẫn có thể dùng nó "
 "bằng cách đặt lệnh trong một gói khác, rồi nhập gói đó vào đầu đề LaTeX."
 
-#: ../dtop/anki/stats.py:216
+#: ../dtop/anki/stats.py:217
 msgid "Forecast"
 msgstr "Dự báo"
 
@@ -2061,7 +2088,7 @@ msgstr "Thẻ đúng & Thẻ ngược tùy chọn"
 msgid "Forward & Reverse"
 msgstr "Thẻ đúng & Thẻ ngược"
 
-#: ../dtop/aqt/browser.py:1408
+#: ../dtop/aqt/browser.py:1422
 #, python-format
 msgid "Found %(a)s across %(b)s."
 msgstr "Tìm thấy %(a)s trên %(b)s."
@@ -2089,7 +2116,7 @@ msgstr "Tổng quát"
 msgid "Generated file: %s"
 msgstr "Tập tin đã phát sinh: %s"
 
-#: ../dtop/anki/stats.py:721
+#: ../dtop/anki/stats.py:775
 #, python-format
 msgid "Generated on %s"
 msgstr "Đã phát sinh vào %s"
@@ -2128,7 +2155,7 @@ msgstr "Đầu trang"
 msgid "Help"
 msgstr "Trợ giúp"
 
-#: ../dtop/anki/stats.py:676
+#: ../dtop/anki/stats.py:730
 msgid "Highest ease"
 msgstr "Độ dễ cao nhất"
 
@@ -2140,15 +2167,15 @@ msgstr "Lịch sử"
 msgid "Home"
 msgstr "Gốc"
 
-#: ../dtop/anki/stats.py:620
+#: ../dtop/anki/stats.py:674
 msgid "Hourly Breakdown"
 msgstr "Chia nhỏ Theo giờ"
 
-#: ../dtop/anki/stats.py:309
+#: ../dtop/anki/stats.py:350
 msgid "Hours"
 msgstr "Giờ"
 
-#: ../dtop/anki/stats.py:631
+#: ../dtop/anki/stats.py:685
 msgid "Hours with less than 30 reviews are not shown."
 msgstr "Những mốc giờ có ít hơn 30 thẻ ôn tập sẽ không được hiển thị."
 
@@ -2159,7 +2186,7 @@ msgstr ""
 "Xin vui lòng liên lạc với chúng tôi nếu bạn có tham gia đóng góp mà không "
 "thấy tên mình trên danh sách."
 
-#: ../dtop/anki/stats.py:352
+#: ../dtop/anki/stats.py:385
 msgid "If you studied every day"
 msgstr "Nếu học hàng ngày thì"
 
@@ -2170,6 +2197,10 @@ msgstr "Bỏ qua mỗi khi thời gian trả lời lâu hơn"
 #: ../dtop/aqt/forms/findreplace.py:84
 msgid "Ignore case"
 msgstr "Bỏ qua phân biệt hoa thường"
+
+#: ../dtop/aqt/importing.py:37
+msgid "Ignore field"
+msgstr ""
 
 #: ../dtop/aqt/forms/importing.py:110
 msgid "Ignore lines where first field matches existing note"
@@ -2279,7 +2310,7 @@ msgstr "Tăng giới hạn thẻ ôn tập cho hôm nay với"
 msgid "Increasing intervals"
 msgstr "Khoảng cách tăng dần"
 
-#: ../dtop/aqt/browser.py:1703
+#: ../dtop/aqt/browser.py:1717
 msgid "Info"
 msgstr "Thông tin"
 
@@ -2300,7 +2331,7 @@ msgstr "Khoảng cách"
 msgid "Interval modifier"
 msgstr "Hệ số khoảng cách"
 
-#: ../dtop/anki/stats.py:472
+#: ../dtop/anki/stats.py:526
 msgid "Intervals"
 msgstr "Khoảng cách"
 
@@ -2328,7 +2359,7 @@ msgstr ""
 "Tìm thấy thuộc tính không hợp lệ trên thẻ. Vui  lòng dùng Công cụ > Kiểm tra "
 "CSDL và nếu vẫn có vấn đề, vui lòng hỏi trên trang hỗ trợ."
 
-#: ../dtop/aqt/browser.py:1350
+#: ../dtop/aqt/browser.py:1364
 msgid "Invalid regular expression."
 msgstr "Biểu thức chính quy không hợp lệ."
 
@@ -2382,7 +2413,7 @@ msgstr "Ôn tập Sau cùng"
 msgid "Latest added first"
 msgstr "Thẻ thêm mới nhất trước"
 
-#: ../dtop/anki/stats.py:289 ../dtop/anki/stats.py:303
+#: ../dtop/anki/stats.py:330 ../dtop/anki/stats.py:344
 #: ../dtop/aqt/browser.py:915
 msgid "Learn"
 msgstr "Học"
@@ -2391,12 +2422,12 @@ msgstr "Học"
 msgid "Learn ahead limit"
 msgstr "Giới hạn học trước"
 
-#: ../dtop/anki/stats.py:173
+#: ../dtop/anki/stats.py:174
 #, python-format
 msgid "Learn: %(a)s, Review: %(b)s, Relearn: %(c)s, Filtered: %(d)s"
 msgstr "Học: %(a)s, Ôn: %(b)s, Học lại: %(c)s, Lọc: %(d)s"
 
-#: ../dtop/anki/stats.py:525 ../dtop/aqt/browser.py:808
+#: ../dtop/anki/stats.py:579 ../dtop/aqt/browser.py:808
 #: ../dtop/aqt/overview.py:144
 msgid "Learning"
 msgstr "Đang học"
@@ -2429,7 +2460,7 @@ msgstr "Đang nạp..."
 msgid "Lock account with password, or leave blank:"
 msgstr "Khóa tài khoản bằng mật khẩu, hoặc để trống:"
 
-#: ../dtop/anki/stats.py:483
+#: ../dtop/anki/stats.py:537
 msgid "Longest interval"
 msgstr "Khoảng lâu nhất"
 
@@ -2437,7 +2468,7 @@ msgstr "Khoảng lâu nhất"
 msgid "Look in field:"
 msgstr "Tìm trong trường tin:"
 
-#: ../dtop/anki/stats.py:674
+#: ../dtop/anki/stats.py:728
 msgid "Lowest ease"
 msgstr "Độ dễ thấp nhất"
 
@@ -2458,7 +2489,7 @@ msgstr "Ánh xạ với %s"
 msgid "Map to Tags"
 msgstr "Ánh xạ với Nhãn"
 
-#: ../dtop/aqt/browser.py:1705
+#: ../dtop/aqt/browser.py:1719
 msgid "Mark"
 msgstr "Đánh dấu"
 
@@ -2466,7 +2497,7 @@ msgstr "Đánh dấu"
 msgid "Mark Note"
 msgstr "Đánh dấu Ghi chú"
 
-#: ../dtop/aqt/browser.py:1706
+#: ../dtop/aqt/browser.py:1720
 msgid "Mark Note (Ctrl+K)"
 msgstr "Đánh dấu Ghi chú (Ctrl+K)"
 
@@ -2474,9 +2505,9 @@ msgstr "Đánh dấu Ghi chú (Ctrl+K)"
 msgid "Marked"
 msgstr "Đã đánh dấu"
 
-#: ../dtop/anki/stats.py:208 ../dtop/anki/stats.py:286
-#: ../dtop/anki/stats.py:300 ../dtop/anki/stats.py:527
-#: ../dtop/anki/stats.py:660
+#: ../dtop/anki/stats.py:209 ../dtop/anki/stats.py:327
+#: ../dtop/anki/stats.py:341 ../dtop/anki/stats.py:581
+#: ../dtop/anki/stats.py:714
 msgid "Mature"
 msgstr "Trưởng thành"
 
@@ -2496,7 +2527,7 @@ msgstr "Phương tiện"
 msgid "Minimum interval"
 msgstr "Khoảng tối thiểu"
 
-#: ../dtop/anki/stats.py:306
+#: ../dtop/anki/stats.py:347
 msgid "Minutes"
 msgstr "Phút"
 
@@ -2516,11 +2547,11 @@ msgstr "Thêm"
 msgid "Most lapses"
 msgstr "Nhiều lần hỏng nhất"
 
-#: ../dtop/aqt/browser.py:1134
+#: ../dtop/aqt/browser.py:1148
 msgid "Move Cards"
 msgstr "Di chuyển Thẻ"
 
-#: ../dtop/aqt/browser.py:1709
+#: ../dtop/aqt/browser.py:1723
 msgid "Move To Deck (Ctrl+D)"
 msgstr "Di chuyển Đến Bộ thẻ (Ctrl+D)"
 
@@ -2582,7 +2613,7 @@ msgstr "Tên bộ thẻ mới:"
 msgid "New interval"
 msgstr "Khoảng mới"
 
-#: ../dtop/aqt/clayout.py:263 ../dtop/aqt/deckconf.py:132
+#: ../dtop/aqt/clayout.py:269 ../dtop/aqt/deckconf.py:132
 #: ../dtop/aqt/fields.py:73 ../dtop/aqt/main.py:185 ../dtop/aqt/models.py:57
 msgid "New name:"
 msgstr "Tên mới:"
@@ -2616,7 +2647,7 @@ msgstr "Không có thẻ ứng với tiêu chí bạn đã đưa."
 msgid "No empty cards."
 msgstr "Không có thẻ trống."
 
-#: ../dtop/anki/stats.py:184
+#: ../dtop/anki/stats.py:185
 msgid "No mature cards were studied today."
 msgstr "Chưa có thẻ trưởng thành học trong hôm nay."
 
@@ -2678,11 +2709,11 @@ msgstr "Ghi chú dạng Văn bản Thô"
 msgid "Notes require at least one field."
 msgstr "Ghi chú cần ít nhất một trường tin."
 
-#: ../dtop/aqt/browser.py:1432
+#: ../dtop/aqt/browser.py:1446
 msgid "Notes tagged."
 msgstr "Ghi chú đã gắn nhãn"
 
-#: ../dtop/aqt/browser.py:1579
+#: ../dtop/aqt/browser.py:1593
 msgid "Nothing"
 msgstr "Không gì"
 
@@ -2708,7 +2739,7 @@ msgstr ""
 "xảy ra khi bạn có trường tin trống hay bạn chưa ánh xạ nội dung trong tập "
 "tin văn bản vào các trường tin tương ứng."
 
-#: ../dtop/aqt/browser.py:1225
+#: ../dtop/aqt/browser.py:1239
 msgid "Only new cards can be repositioned."
 msgstr "Chỉ có thể định vị lại thẻ mới."
 
@@ -2801,11 +2832,11 @@ msgstr "Dán hình ảnh clipboard với dạng PNG"
 msgid "Pauker 1.8 Lesson (*.pau.gz)"
 msgstr "Bài học Pauker 1.8 (*.pau.gz)"
 
-#: ../dtop/anki/stats.py:474
+#: ../dtop/anki/stats.py:528
 msgid "Percentage"
 msgstr "Phần trăm"
 
-#: ../dtop/anki/stats.py:729
+#: ../dtop/anki/stats.py:783
 #, python-format
 msgid "Period: %s"
 msgstr "Thời gian: %s"
@@ -2855,7 +2886,7 @@ msgstr "Xin vui lòng cài đặt mplayer."
 msgid "Please open a profile first."
 msgstr "Xin vui lòng mở một hồ sơ trước."
 
-#: ../dtop/aqt/profiles.py:154
+#: ../dtop/aqt/profiles.py:155
 #, python-format
 msgid "Please remove the folder %s and try again."
 msgstr ""
@@ -2937,12 +2968,12 @@ msgstr "Yêu cầu xác thực ủy nhiệm."
 msgid "Question"
 msgstr "Câu hỏi"
 
-#: ../dtop/aqt/browser.py:1235
+#: ../dtop/aqt/browser.py:1249
 #, python-format
 msgid "Queue bottom: %d"
 msgstr "Cuối hàng đợi: %d"
 
-#: ../dtop/aqt/browser.py:1234
+#: ../dtop/aqt/browser.py:1248
 #, python-format
 msgid "Queue top: %d"
 msgstr "Đầu hàng đợi: %d"
@@ -2988,7 +3019,7 @@ msgstr "Đang thu... <br>Thời gian:%0.1f"
 msgid "Relative overdueness"
 msgstr "Tình trạng đến hạn liên quan"
 
-#: ../dtop/anki/stats.py:288 ../dtop/anki/stats.py:302
+#: ../dtop/anki/stats.py:329 ../dtop/anki/stats.py:343
 #: ../dtop/aqt/browser.py:915
 msgid "Relearn"
 msgstr "Học lại"
@@ -2997,12 +3028,12 @@ msgstr "Học lại"
 msgid "Remember last input when adding"
 msgstr "Ghi nhớ nhập liệu sau cùng khi thêm mới"
 
-#: ../dtop/aqt/browser.py:1828
+#: ../dtop/aqt/browser.py:1842
 #, python-format
 msgid "Remove \"%s\" from your saved searches?"
 msgstr ""
 
-#: ../dtop/aqt/browser.py:1713
+#: ../dtop/aqt/browser.py:1727
 msgid "Remove Tags"
 msgstr "Bỏ Nhãn"
 
@@ -3010,7 +3041,7 @@ msgstr "Bỏ Nhãn"
 msgid "Remove formatting (Ctrl+R)"
 msgstr "Bỏ định dạng (Ctrl+R)"
 
-#: ../dtop/aqt/browser.py:1829
+#: ../dtop/aqt/browser.py:1843
 msgid "Remove search"
 msgstr ""
 
@@ -3022,7 +3053,7 @@ msgstr ""
 "Loại bỏ kiểu thẻ này sẽ khiến cho một hoặc nhiều ghi chú bị xóa. XIn vui "
 "lòng tạo một kiểu thẻ mới trước."
 
-#: ../dtop/aqt/clayout.py:331 ../dtop/aqt/deckbrowser.py:267
+#: ../dtop/aqt/clayout.py:337 ../dtop/aqt/deckbrowser.py:267
 #: ../dtop/aqt/deckconf.py:80 ../dtop/aqt/models.py:38
 #: ../dtop/aqt/forms/fields.py:114 ../dtop/aqt/forms/profiles.py:90
 msgid "Rename"
@@ -3040,7 +3071,7 @@ msgstr "Phát lại Âm thanh"
 msgid "Replay Own Voice"
 msgstr "Phát lại Tiếng"
 
-#: ../dtop/aqt/browser.py:1240 ../dtop/aqt/clayout.py:335
+#: ../dtop/aqt/browser.py:1254 ../dtop/aqt/clayout.py:341
 #: ../dtop/aqt/forms/fields.py:115
 msgid "Reposition"
 msgstr "Định vị lại"
@@ -3061,7 +3092,7 @@ msgstr "Yêu cầu một hoặc một số nhãn sau:"
 msgid "Resched"
 msgstr "Lập lịch lại"
 
-#: ../dtop/aqt/browser.py:1259 ../dtop/aqt/forms/reschedule.py:85
+#: ../dtop/aqt/browser.py:1273 ../dtop/aqt/forms/reschedule.py:85
 msgid "Reschedule"
 msgstr "Lập lịch lại"
 
@@ -3087,11 +3118,11 @@ msgstr "Phục hồi lại trạng thái trước '%s'."
 msgid "Review"
 msgstr "Ôn tập"
 
-#: ../dtop/anki/stats.py:269
+#: ../dtop/anki/stats.py:310
 msgid "Review Count"
 msgstr "Số Ôn tập"
 
-#: ../dtop/anki/stats.py:270
+#: ../dtop/anki/stats.py:311
 msgid "Review Time"
 msgstr "Thời gian Ôn tập"
 
@@ -3111,11 +3142,11 @@ msgstr "Ôn thẻ quên sau cùng"
 msgid "Review forgotten cards"
 msgstr "Ôn thẻ quên"
 
-#: ../dtop/anki/stats.py:621
+#: ../dtop/anki/stats.py:675
 msgid "Review success rate for each hour of the day."
 msgstr "Tỷ lệ ôn tập thành công mỗi giờ trong ngày"
 
-#: ../dtop/anki/stats.py:50 ../dtop/anki/stats.py:630
+#: ../dtop/anki/stats.py:50 ../dtop/anki/stats.py:684
 #: ../dtop/aqt/browser.py:495 ../dtop/aqt/forms/dconf.py:366
 msgid "Reviews"
 msgstr "Ôn tập"
@@ -3133,16 +3164,16 @@ msgstr "Phải"
 msgid "Save Image"
 msgstr "Lưu Ảnh"
 
-#: ../dtop/aqt/browser.py:1818
+#: ../dtop/aqt/browser.py:1832
 msgid "Save search"
 msgstr ""
 
-#: ../dtop/anki/stats.py:727
+#: ../dtop/anki/stats.py:781
 #, python-format
 msgid "Scope: %s"
 msgstr "Phạm vi: %s"
 
-#: ../dtop/aqt/browser.py:1392 ../dtop/aqt/forms/browser.py:270
+#: ../dtop/aqt/browser.py:1406 ../dtop/aqt/forms/browser.py:270
 #: ../dtop/aqt/forms/dyndconf.py:98
 msgid "Search"
 msgstr "Tìm"
@@ -3338,7 +3369,7 @@ msgstr "Bước phải là số"
 msgid "Strip HTML when pasting text"
 msgstr "Gỡ bỏ HTML khi dán văn bản"
 
-#: ../dtop/anki/stats.py:164 ../dtop/aqt/deckbrowser.py:166
+#: ../dtop/anki/stats.py:165 ../dtop/aqt/deckbrowser.py:166
 #, python-format
 msgid "Studied %(a)s in %(b)s today."
 msgstr "Đã học %(a)s trong %(b)s hôm nay."
@@ -3387,7 +3418,7 @@ msgstr "Tập tin xuất XML của Sumermemo (*.xml)"
 msgid "Superscript (Ctrl+Shift+=)"
 msgstr "Chỉ số trên (Ctrl+Shift+=)"
 
-#: ../dtop/aqt/browser.py:1707 ../dtop/aqt/reviewer.py:732
+#: ../dtop/aqt/browser.py:1721 ../dtop/aqt/reviewer.py:732
 #: ../dtop/aqt/reviewer.py:739
 msgid "Suspend"
 msgstr "Dừng"
@@ -3404,7 +3435,7 @@ msgstr "Dừng Ghi chú"
 msgid "Suspended"
 msgstr "Dừng"
 
-#: ../dtop/anki/stats.py:663
+#: ../dtop/anki/stats.py:717
 msgid "Suspended+Buried"
 msgstr ""
 
@@ -3450,7 +3481,7 @@ msgstr "Đang đồng bộ..."
 msgid "Tab"
 msgstr "Tab"
 
-#: ../dtop/aqt/browser.py:1401 ../dtop/aqt/browser.py:1424
+#: ../dtop/aqt/browser.py:1415 ../dtop/aqt/browser.py:1438
 msgid "Tag Duplicates"
 msgstr "Nhãn Trùng"
 
@@ -3486,7 +3517,7 @@ msgstr "Bộ thẻ đã tồn tại."
 msgid "That field name is already used."
 msgstr "Tên trường tin này đã được dùng."
 
-#: ../dtop/aqt/clayout.py:269
+#: ../dtop/aqt/clayout.py:275
 msgid "That name is already used."
 msgstr "Tên này đã được dùng."
 
@@ -3498,7 +3529,7 @@ msgstr ""
 "Kết nối đến AnkiWeb bị quá thời gian. Xin vui lòng kiểm tra kết nối mạng rồi "
 "thử lại."
 
-#: ../dtop/aqt/browser.py:1815
+#: ../dtop/aqt/browser.py:1829
 msgid ""
 "The current search terms will be added as a new item in the sidebar.\n"
 "Search name:"
@@ -3512,7 +3543,7 @@ msgstr "Không thể loại bỏ cấu hình mặc định."
 msgid "The default deck can't be deleted."
 msgstr "Không thể xóa bộ thẻ mặc định."
 
-#: ../dtop/anki/stats.py:682
+#: ../dtop/anki/stats.py:736
 msgid "The division of cards in your deck(s)."
 msgstr "Sự phân chia thẻ trong bộ."
 
@@ -3547,15 +3578,19 @@ msgid ""
 msgstr ""
 "Phần nhập liệu bạn cung cấp sẽ tạo ra một câu hỏi trống trên mọi thẻ."
 
-#: ../dtop/anki/stats.py:292
+#: ../dtop/anki/stats.py:286
+msgid "The number of new cards you have added."
+msgstr ""
+
+#: ../dtop/anki/stats.py:333
 msgid "The number of questions you have answered."
 msgstr "Số câu hỏi đã trả lời."
 
-#: ../dtop/anki/stats.py:217
+#: ../dtop/anki/stats.py:218
 msgid "The number of reviews due in the future."
 msgstr "Số thẻ ôn tập đến hạn trong tương lai."
 
-#: ../dtop/anki/stats.py:523
+#: ../dtop/anki/stats.py:577
 msgid "The number of times you have pressed each button."
 msgstr "Số lần nhấn mỗi nút."
 
@@ -3591,7 +3626,7 @@ msgstr ""
 "bộ bộ sưu tập kế tiếp. Nếu bạn có phần ôn tập hoặc thay đổi khác trên thiết "
 "bị khác chưa được đồng bộ thì chúng sẽ bị mất. Tiếp tục chứ?"
 
-#: ../dtop/anki/stats.py:311
+#: ../dtop/anki/stats.py:352
 msgid "The time taken to answer the questions."
 msgstr "Thời gian trả lời câu hỏi."
 
@@ -3658,7 +3693,7 @@ msgstr ""
 msgid "This file exists. Are you sure you want to overwrite it?"
 msgstr "Tập tin này đã tồn tại. Bạn có chắc chắn muốn ghi đè không?"
 
-#: ../dtop/aqt/profiles.py:284
+#: ../dtop/aqt/profiles.py:285
 #, python-format
 msgid ""
 "This folder stores all of your Anki data in a single location,\n"
@@ -3743,7 +3778,7 @@ msgid ""
 msgstr ""
 "Để học thêm ngoài thời khóa biểu bình thường, nhấp nút Học Tùy biến bên dưới."
 
-#: ../dtop/anki/stats.py:140
+#: ../dtop/anki/stats.py:141
 msgid "Today"
 msgstr "Hôm nay"
 
@@ -3757,7 +3792,8 @@ msgstr ""
 "đang chờ ôn tập. Để giúp trí nhớ hoạt động hiệu quả hơn, bạn\n"
 "có thể xem xét tăng giới hạn hàng ngày trong phần tùy chọn."
 
-#: ../dtop/anki/stats.py:230 ../dtop/anki/stats.py:343
+#: ../dtop/anki/stats.py:231 ../dtop/anki/stats.py:295
+#: ../dtop/anki/stats.py:376
 msgid "Total"
 msgstr "Tổng"
 
@@ -3765,11 +3801,11 @@ msgstr "Tổng"
 msgid "Total Time"
 msgstr "Tổng Thời gian"
 
-#: ../dtop/anki/stats.py:670
+#: ../dtop/anki/stats.py:724
 msgid "Total cards"
 msgstr "Tổng số thẻ"
 
-#: ../dtop/anki/stats.py:671
+#: ../dtop/anki/stats.py:725
 msgid "Total notes"
 msgstr "Tổng số ghi chú"
 
@@ -3812,7 +3848,7 @@ msgstr "Hoàn tác %s"
 msgid "Unknown file format."
 msgstr "Định dạng tập tin không xác định."
 
-#: ../dtop/anki/stats.py:662
+#: ../dtop/anki/stats.py:716
 msgid "Unseen"
 msgstr "Chưa thấy"
 
@@ -3859,7 +3895,7 @@ msgid "Used on cards but missing from media folder:"
 msgstr ""
 "Phương tiện được thẻ sử dụng nhưng không có trong thư mục phương tiện:"
 
-#: ../dtop/aqt/profiles.py:282
+#: ../dtop/aqt/profiles.py:283
 msgid "User 1"
 msgstr "Người dùng 1"
 
@@ -3967,12 +4003,12 @@ msgstr "Bạn chưa thu tiếng."
 msgid "You must have at least one column."
 msgstr "Bạn phải có ít nhất một cột."
 
-#: ../dtop/anki/stats.py:209 ../dtop/anki/stats.py:287
-#: ../dtop/anki/stats.py:301 ../dtop/anki/stats.py:526
+#: ../dtop/anki/stats.py:210 ../dtop/anki/stats.py:328
+#: ../dtop/anki/stats.py:342 ../dtop/anki/stats.py:580
 msgid "Young"
 msgstr "Trẻ"
 
-#: ../dtop/anki/stats.py:661
+#: ../dtop/anki/stats.py:715
 msgid "Young+Learn"
 msgstr "Trẻ+Học"
 
@@ -4063,7 +4099,7 @@ msgstr ""
 "Sau khi mọi thiết bị đã được đồng bộ, những lần ôn tập và thêm thẻ mới trong "
 "tương lai sẽ được tự động kết hợp với nhau."
 
-#: ../dtop/anki/decks.py:383
+#: ../dtop/anki/decks.py:386
 msgid "[no deck]"
 msgstr "[không có bộ thẻ]"
 
@@ -4087,7 +4123,7 @@ msgstr "thẻ được chọn theo"
 msgid "collection"
 msgstr "bộ sưu tập"
 
-#: ../dtop/anki/stats.py:753
+#: ../dtop/anki/stats.py:807
 msgid "d"
 msgstr "ng"
 
@@ -4102,11 +4138,11 @@ msgstr "ngày"
 msgid "deck"
 msgstr "bộ thẻ"
 
-#: ../dtop/anki/stats.py:732 ../dtop/aqt/forms/stats.py:91
+#: ../dtop/anki/stats.py:786 ../dtop/aqt/forms/stats.py:91
 msgid "deck life"
 msgstr "dòng đời bộ thẻ"
 
-#: ../dtop/aqt/browser.py:1428
+#: ../dtop/aqt/browser.py:1442
 msgid "duplicate"
 msgstr "trùng"
 
@@ -4118,7 +4154,7 @@ msgstr "trợ giúp"
 msgid "hide"
 msgstr "ẩn"
 
-#: ../dtop/anki/stats.py:340
+#: ../dtop/anki/stats.py:373
 msgid "hours"
 msgstr "giờ"
 
@@ -4130,7 +4166,7 @@ msgstr "giờ qua nửa đêm"
 msgid "lapses"
 msgstr "lần hỏng"
 
-#: ../dtop/anki/stats.py:359
+#: ../dtop/anki/stats.py:392
 msgid "less than 0.1 cards/minute"
 msgstr ""
 
@@ -4147,15 +4183,15 @@ msgstr "ánh xạ với <b>Nhãn</b>"
 msgid "mins"
 msgstr "phút"
 
-#: ../dtop/anki/stats.py:314
+#: ../dtop/anki/stats.py:355
 msgid "minutes"
 msgstr "phút"
 
-#: ../dtop/anki/stats.py:753
+#: ../dtop/anki/stats.py:807
 msgid "mo"
 msgstr "th"
 
-#: ../dtop/anki/stats.py:232 ../dtop/anki/stats.py:296
+#: ../dtop/anki/stats.py:233 ../dtop/anki/stats.py:337
 msgid "reviews"
 msgstr "thẻ ôn tập"
 
@@ -4171,14 +4207,24 @@ msgstr "thống kê"
 msgid "this page"
 msgstr "trang này"
 
-#: ../dtop/anki/stats.py:753
+#: ../dtop/anki/stats.py:807
 msgid "w"
 msgstr "t"
 
-#: ../dtop/anki/stats.py:724
+#: ../dtop/anki/stats.py:778
 msgid "whole collection"
 msgstr "cả bộ sưu tập"
 
 #: ../dtop/aqt/forms/reschedule.py:88
 msgid "~"
 msgstr "~"
+
+#~ msgid "A file called collection.apkg was saved on your desktop."
+#~ msgstr "Đã lưu tập tin collection.apkg lên màn hình làm việc."
+
+#~ msgid "Discard field"
+#~ msgstr "Bỏ trường tin"
+
+#, python-format
+#~ msgid "%s deleted."
+#~ msgstr "Đã xóa %s."
