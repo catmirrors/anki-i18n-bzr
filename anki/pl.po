@@ -13,8 +13,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ankiqt_pl_PL\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2014-08-28 09:40+0900\n"
-"PO-Revision-Date: 2014-08-25 09:35+0000\n"
+"POT-Creation-Date: 2014-08-28 17:08+0900\n"
+"PO-Revision-Date: 2014-08-29 13:57+0000\n"
 "Last-Translator: Piotr Kubowicz <derbeth@interia.pl>\n"
 "Language-Team: s120801-translate\n"
 "MIME-Version: 1.0\n"
@@ -22,8 +22,8 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=n==1 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 "
 "|| n%100>=20) ? 1 : 2;\n"
-"X-Launchpad-Export-Date: 2014-08-28 05:56+0000\n"
-"X-Generator: Launchpad (build 17174)\n"
+"X-Launchpad-Export-Date: 2014-08-30 06:59+0000\n"
+"X-Generator: Launchpad (build 17176)\n"
 "Language: pl\n"
 
 #: ../dtop/aqt/sound.py:18
@@ -88,18 +88,13 @@ msgstr "wysłano %(a)dkB, ściągnięto %(b)dkB"
 msgid "%(tot)s %(unit)s"
 msgstr "%(tot)s %(unit)s"
 
-#: ../dtop/anki/stats.py:296
-#, python-format
-msgid "%.01f cards/day"
-msgstr ""
-
 #: ../dtop/anki/stats.py:394
 #, python-format
 msgid "%.01f cards/minute"
 msgstr "%0.1f kart/minutę"
 
-#: ../dtop/anki/stats.py:237 ../dtop/aqt/clayout.py:139
-#: ../dtop/aqt/main.py:1011
+#: ../dtop/anki/stats.py:237 ../dtop/anki/stats.py:295
+#: ../dtop/aqt/clayout.py:139 ../dtop/aqt/main.py:1011
 #, python-format
 msgid "%d card"
 msgid_plural "%d cards"
@@ -193,15 +188,17 @@ msgstr[2] "dodano %d notatek"
 #, python-format
 msgid "%d note deleted."
 msgid_plural "%d notes deleted."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Usunięto %d notatkę."
+msgstr[1] "Usunięto %d notatki."
+msgstr[2] "Usunięto %d notatek."
 
 #: ../dtop/aqt/exporting.py:119
 #, python-format
 msgid "%d note exported."
 msgid_plural "%d notes exported."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Wyeksportowano %d notatkę."
+msgstr[1] "Wyeksportowano %d notatki."
+msgstr[2] "Wyeksportowano %d notatek."
 
 #: ../dtop/anki/importing/mnemo.py:91
 #, python-format
@@ -243,15 +240,10 @@ msgstr[0] "%d wybrana"
 msgstr[1] "%d wybrane"
 msgstr[2] "%d wybranych"
 
-#: ../dtop/anki/stats.py:295
-#, python-format
-msgid "%i cards"
-msgstr ""
-
 #: ../dtop/aqt/exporting.py:77
 #, python-format
 msgid "%s already exists in your home directory. Overwrite it?"
-msgstr ""
+msgstr "%s istnieje w Twoim katalogu domowym. Nadpisać?"
 
 #: ../dtop/aqt/exporting.py:79
 #, python-format
@@ -726,12 +718,12 @@ msgstr ""
 #: ../dtop/aqt/exporting.py:111
 #, python-format
 msgid "A file called %s was saved in your home directory."
-msgstr ""
+msgstr "Plik %s został zapisany w Twoim katalogu domowym."
 
 #: ../dtop/aqt/exporting.py:113
 #, python-format
 msgid "A file called %s was saved on your desktop."
-msgstr ""
+msgstr "Plik %s został zapisany na Twoim pulpicie."
 
 #: ../dtop/anki/decks.py:240
 msgid "A filtered deck cannot have subdecks."
@@ -2312,7 +2304,7 @@ msgstr "Ignoruj wielkość liter"
 
 #: ../dtop/aqt/importing.py:37
 msgid "Ignore field"
-msgstr ""
+msgstr "Ignoruj pole"
 
 #: ../dtop/aqt/forms/importing.py:110
 msgid "Ignore lines where first field matches existing note"
@@ -3707,7 +3699,7 @@ msgstr ""
 
 #: ../dtop/anki/stats.py:286
 msgid "The number of new cards you have added."
-msgstr ""
+msgstr "Liczba dodanych nowych kart."
 
 #: ../dtop/anki/stats.py:333
 msgid "The number of questions you have answered."
@@ -4249,7 +4241,7 @@ msgstr "[brak talii]"
 msgid "backups"
 msgstr "kopii zapasowych"
 
-#: ../dtop/aqt/customstudy.py:45
+#: ../dtop/anki/stats.py:296 ../dtop/aqt/customstudy.py:45
 msgid "cards"
 msgstr "kart"
 
@@ -4360,13 +4352,3 @@ msgstr "cała kolekcja"
 #: ../dtop/aqt/forms/reschedule.py:88
 msgid "~"
 msgstr "~"
-
-#~ msgid "Discard field"
-#~ msgstr "Odrzuć pole"
-
-#, python-format
-#~ msgid "%s deleted."
-#~ msgstr "usunięto %s."
-
-#~ msgid "A file called collection.apkg was saved on your desktop."
-#~ msgstr "Plik collection.apkg zostal zapisany na pulpicie."
