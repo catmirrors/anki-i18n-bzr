@@ -14,16 +14,16 @@ msgid ""
 msgstr ""
 "Project-Id-Version: anki\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2014-08-28 09:40+0900\n"
-"PO-Revision-Date: 2014-08-04 20:51+0000\n"
+"POT-Creation-Date: 2014-08-28 17:08+0900\n"
+"PO-Revision-Date: 2014-08-31 12:24+0000\n"
 "Last-Translator: Anthony Harrington <untaintableangel@ubuntu.com>\n"
 "Language-Team: English (United Kingdom) <en_GB@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Launchpad-Export-Date: 2014-08-28 05:58+0000\n"
-"X-Generator: Launchpad (build 17174)\n"
+"X-Launchpad-Export-Date: 2014-09-01 07:02+0000\n"
+"X-Generator: Launchpad (build 17176)\n"
 "Language: \n"
 
 #: ../dtop/aqt/sound.py:18
@@ -86,18 +86,13 @@ msgstr "%(a)dkB up, %(b)dkB down"
 msgid "%(tot)s %(unit)s"
 msgstr "%(tot)s %(unit)s"
 
-#: ../dtop/anki/stats.py:296
-#, python-format
-msgid "%.01f cards/day"
-msgstr ""
-
 #: ../dtop/anki/stats.py:394
 #, python-format
 msgid "%.01f cards/minute"
 msgstr "%.01f cards/minute"
 
-#: ../dtop/anki/stats.py:237 ../dtop/aqt/clayout.py:139
-#: ../dtop/aqt/main.py:1011
+#: ../dtop/anki/stats.py:237 ../dtop/anki/stats.py:295
+#: ../dtop/aqt/clayout.py:139 ../dtop/aqt/main.py:1011
 #, python-format
 msgid "%d card"
 msgid_plural "%d cards"
@@ -180,15 +175,15 @@ msgstr[1] "%d notes added"
 #, python-format
 msgid "%d note deleted."
 msgid_plural "%d notes deleted."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d note deleted."
+msgstr[1] "%d notes deleted."
 
 #: ../dtop/aqt/exporting.py:119
 #, python-format
 msgid "%d note exported."
 msgid_plural "%d notes exported."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d note exported."
+msgstr[1] "%d notes exported."
 
 #: ../dtop/anki/importing/mnemo.py:91
 #, python-format
@@ -225,15 +220,10 @@ msgid_plural "%d selected"
 msgstr[0] "%d selected"
 msgstr[1] "%d selected"
 
-#: ../dtop/anki/stats.py:295
-#, python-format
-msgid "%i cards"
-msgstr ""
-
 #: ../dtop/aqt/exporting.py:77
 #, python-format
 msgid "%s already exists in your home directory. Overwrite it?"
-msgstr ""
+msgstr "%s already exists in your home directory. Overwrite it?"
 
 #: ../dtop/aqt/exporting.py:79
 #, python-format
@@ -691,12 +681,12 @@ msgstr ""
 #: ../dtop/aqt/exporting.py:111
 #, python-format
 msgid "A file called %s was saved in your home directory."
-msgstr ""
+msgstr "A file called %s was saved in your home directory."
 
 #: ../dtop/aqt/exporting.py:113
 #, python-format
 msgid "A file called %s was saved on your desktop."
-msgstr ""
+msgstr "A file called %s was saved on your desktop."
 
 #: ../dtop/anki/decks.py:240
 msgid "A filtered deck cannot have subdecks."
@@ -2266,7 +2256,7 @@ msgstr "Ignore case"
 
 #: ../dtop/aqt/importing.py:37
 msgid "Ignore field"
-msgstr ""
+msgstr "Ignore field"
 
 #: ../dtop/aqt/forms/importing.py:110
 msgid "Ignore lines where first field matches existing note"
@@ -3649,7 +3639,7 @@ msgstr ""
 
 #: ../dtop/anki/stats.py:286
 msgid "The number of new cards you have added."
-msgstr ""
+msgstr "The number of new cards you have added."
 
 #: ../dtop/anki/stats.py:333
 msgid "The number of questions you have answered."
@@ -4188,7 +4178,7 @@ msgstr "[no deck]"
 msgid "backups"
 msgstr "backups"
 
-#: ../dtop/aqt/customstudy.py:45
+#: ../dtop/anki/stats.py:296 ../dtop/aqt/customstudy.py:45
 msgid "cards"
 msgstr "cards"
 
@@ -4299,13 +4289,3 @@ msgstr "whole collection"
 #: ../dtop/aqt/forms/reschedule.py:88
 msgid "~"
 msgstr "~"
-
-#, python-format
-#~ msgid "%s deleted."
-#~ msgstr "%s deleted."
-
-#~ msgid "Discard field"
-#~ msgstr "Discard field"
-
-#~ msgid "A file called collection.apkg was saved on your desktop."
-#~ msgstr "A file called collection.apkg was saved on your desktop."
