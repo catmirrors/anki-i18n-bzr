@@ -14,16 +14,16 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Anki Japanese Translation v0.2\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2014-08-28 17:08+0900\n"
-"PO-Revision-Date: 2014-08-29 13:35+0000\n"
-"Last-Translator: Damien Elmes <Unknown>\n"
+"POT-Creation-Date: 2014-09-01 21:07+0900\n"
+"PO-Revision-Date: 2014-09-14 01:39+0000\n"
+"Last-Translator: luminousspice <Unknown>\n"
 "Language-Team: Jarvik7 <jarvik7@gmail.com>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Launchpad-Export-Date: 2014-08-30 06:58+0000\n"
-"X-Generator: Launchpad (build 17176)\n"
+"X-Launchpad-Export-Date: 2014-09-15 06:18+0000\n"
+"X-Generator: Launchpad (build 17196)\n"
 "Language: ja_JP\n"
 
 #: ../dtop/aqt/sound.py:18
@@ -162,15 +162,13 @@ msgstr[0] "%d 個のノートを追加しました。"
 #, python-format
 msgid "%d note deleted."
 msgid_plural "%d notes deleted."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d 個のノートを削除しました。"
 
 #: ../dtop/aqt/exporting.py:119
 #, python-format
 msgid "%d note exported."
 msgid_plural "%d notes exported."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d 個のノートを書き出しました。"
 
 #: ../dtop/anki/importing/mnemo.py:91
 #, python-format
@@ -205,7 +203,7 @@ msgstr[0] "%d 枚を選択"
 #: ../dtop/aqt/exporting.py:77
 #, python-format
 msgid "%s already exists in your home directory. Overwrite it?"
-msgstr ""
+msgstr "%s は既にホームディレクトリに存在します。上書きしますか。"
 
 #: ../dtop/aqt/exporting.py:79
 #, python-format
@@ -599,7 +597,7 @@ msgstr ""
 "<b>同期</b><br>\n"
 "現在有効になっていません。有効にするにはメインウィンドウの同期ボタンを押してください。"
 
-#: ../dtop/aqt/sync.py:195
+#: ../dtop/aqt/sync.py:197
 #, python-format
 msgid ""
 "<h1>Account Required</h1>\n"
@@ -641,12 +639,12 @@ msgstr "カードの<b>易しさ</b>とは、復習で [普通] を選んだ時�
 #: ../dtop/aqt/exporting.py:111
 #, python-format
 msgid "A file called %s was saved in your home directory."
-msgstr ""
+msgstr "%s というファイルをホームディレクトリに保存しました。"
 
 #: ../dtop/aqt/exporting.py:113
 #, python-format
 msgid "A file called %s was saved on your desktop."
-msgstr ""
+msgstr "%s というファイルをデスクトップに保存しました。"
 
 #: ../dtop/anki/decks.py:240
 msgid "A filtered deck cannot have subdecks."
@@ -913,7 +911,7 @@ msgstr ""
 msgid "AnkiWeb ID or password was incorrect; please try again."
 msgstr "AnkiWeb の ID 又は パスワード が間違っています。もう一度入力してください。"
 
-#: ../dtop/aqt/sync.py:206
+#: ../dtop/aqt/sync.py:208
 msgid "AnkiWeb ID:"
 msgstr "AnkiWeb ID:"
 
@@ -1113,7 +1111,7 @@ msgstr ""
 "もし Anki がこのような文字をうまく識別できないときは、ここで入力してください。\n"
 "タブを使う時は \\t と入力します。"
 
-#: ../dtop/aqt/sync.py:248
+#: ../dtop/aqt/sync.py:250
 msgid "Cancel"
 msgstr "キャンセル"
 
@@ -1381,7 +1379,7 @@ msgstr "フィルター単語帳を作成..."
 
 #: ../dtop/aqt/browser.py:489
 msgid "Created"
-msgstr "カードの登録日"
+msgstr "作成"
 
 #: ../dtop/aqt/editor.py:375
 msgid "Ctrl+="
@@ -1713,7 +1711,7 @@ msgstr "ダイアログ"
 msgid "Download failed: %s"
 msgstr "ダウンロードは失敗しました：%s"
 
-#: ../dtop/aqt/sync.py:247 ../dtop/aqt/sync.py:253
+#: ../dtop/aqt/sync.py:249 ../dtop/aqt/sync.py:255
 msgid "Download from AnkiWeb"
 msgstr "AnkiWeb からダウンロード"
 
@@ -1860,13 +1858,13 @@ msgstr ""
 "起動中にエラーが発生しました：\n"
 "%s"
 
-#: ../dtop/aqt/sync.py:187
+#: ../dtop/aqt/sync.py:187 ../dtop/aqt/sync.py:189
 msgid ""
-"Error establishing a secure connection. This is usually caused by filtering "
-"software, or problems with your ISP."
+"Error establishing a secure connection. This is usually caused by antivirus, "
+"firewall or VPN software, or problems with your ISP."
 msgstr ""
-"安全な接続を確立する際にエラーが発生しました。通常は、フィルタリングソフトウェアやお使いになっている ISP (インターネットサービスプロバイダ) "
-"の問題が原因で発生します。"
+"安全な接続を確立する際にエラーが発生しました。通常このエラーは、アンチウイルスソフト、ファイアウォールソフト、VPN ソフトあるいは、お使いになっている "
+"ISP の問題が原因で発生します。"
 
 #: ../dtop/anki/latex.py:109
 #, python-format
@@ -1978,7 +1976,7 @@ msgstr "フィルター"
 #: ../dtop/aqt/main.py:786 ../dtop/aqt/main.py:788
 #, python-format
 msgid "Filtered Deck %d"
-msgstr "フィルター単語帳の %d"
+msgstr "フィルター単語帳 %d"
 
 #: ../dtop/aqt/forms/browser.py:303
 msgid "Find &Duplicates..."
@@ -2180,7 +2178,7 @@ msgstr "大文字小文字を区別しない"
 
 #: ../dtop/aqt/importing.py:37
 msgid "Ignore field"
-msgstr ""
+msgstr "フィールドを無視する"
 
 #: ../dtop/aqt/forms/importing.py:110
 msgid "Ignore lines where first field matches existing note"
@@ -2783,7 +2781,7 @@ msgstr "質問のテンプレート:"
 msgid "Packaged Anki Deck (*.apkg *.zip)"
 msgstr "Anki 単語帳パッケージ  (*.apkg *.zip)"
 
-#: ../dtop/aqt/sync.py:210 ../dtop/aqt/forms/profiles.py:87
+#: ../dtop/aqt/sync.py:212 ../dtop/aqt/forms/profiles.py:87
 msgid "Password:"
 msgstr "パスワード："
 
@@ -2911,7 +2909,7 @@ msgstr "新規のカードをプレビューする"
 
 #: ../dtop/aqt/customstudy.py:74
 msgid "Preview new cards added in the last"
-msgstr "最新の追加カードをプレビューする"
+msgstr "新規カードのプレビュー: 追加日が過去"
 
 #: ../dtop/aqt/progress.py:93
 msgid "Processing..."
@@ -3428,7 +3426,7 @@ msgstr ""
 msgid "Syncing failed; internet offline."
 msgstr "同期できませんでした。インターネットに接続していません。"
 
-#: ../dtop/aqt/sync.py:259
+#: ../dtop/aqt/sync.py:261
 msgid ""
 "Syncing requires the clock on your computer to be set correctly. Please fix "
 "the clock and try again."
@@ -3538,7 +3536,7 @@ msgstr "追加するカードは全て白紙になります。"
 
 #: ../dtop/anki/stats.py:286
 msgid "The number of new cards you have added."
-msgstr ""
+msgstr "新規カードの追加枚数"
 
 #: ../dtop/anki/stats.py:333
 msgid "The number of questions you have answered."
@@ -3822,7 +3820,7 @@ msgstr ""
 "%(b)s 個の中から %(a)s 個目をアップグレード中...\n"
 "%(c)s"
 
-#: ../dtop/aqt/sync.py:246 ../dtop/aqt/sync.py:251
+#: ../dtop/aqt/sync.py:248 ../dtop/aqt/sync.py:253
 msgid "Upload to AnkiWeb"
 msgstr "AnkiWeb にアップロード"
 
@@ -3973,7 +3971,7 @@ msgstr ""
 "お使いになっているコレクションが壊れています。新しいプロファイルを作ってから、自動バックアップ (automatic backup) "
 "から復元する方法をマニュアルで説明しておりますのでご覧ください。\n"
 
-#: ../dtop/aqt/sync.py:264
+#: ../dtop/aqt/sync.py:266
 msgid ""
 "Your collection is in an inconsistent state. Please run Tools>Check "
 "Database, then sync again."
@@ -3996,7 +3994,7 @@ msgstr ""
 "他のデバイスを使っている場合は、直ちにそのデバイスで同期して、このコンピュータからアップロードしたコレクションをダウンロードしてください。この処理の後は、"
 "復習やカードの追加は自動的に統合します。"
 
-#: ../dtop/aqt/sync.py:231
+#: ../dtop/aqt/sync.py:233
 msgid ""
 "Your decks here and on AnkiWeb differ in such a way that they can't be "
 "merged together, so it's necessary to overwrite the decks on one side with "
