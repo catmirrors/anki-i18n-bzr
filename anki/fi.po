@@ -16,15 +16,15 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ankiqt_fi_FI\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2014-09-21 17:02+0900\n"
-"PO-Revision-Date: 2014-08-29 13:27+0000\n"
+"POT-Creation-Date: 2014-09-27 10:32+0900\n"
+"PO-Revision-Date: 2014-10-07 21:16+0000\n"
 "Last-Translator: Silja Ijas <silja.ijas@gmail.com>\n"
 "Language-Team: Finnish <>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Launchpad-Export-Date: 2014-09-22 06:26+0000\n"
+"X-Launchpad-Export-Date: 2014-10-08 06:37+0000\n"
 "X-Generator: Launchpad (build 17196)\n"
 "Language: fi\n"
 
@@ -177,15 +177,15 @@ msgstr[1] "%d muistiinpanoa lisätty"
 #, python-format
 msgid "%d note deleted."
 msgid_plural "%d notes deleted."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d muistiinpano poistettu."
+msgstr[1] "%d muistiinpanoa poistettu."
 
 #: ../dtop/aqt/exporting.py:119
 #, python-format
 msgid "%d note exported."
 msgid_plural "%d notes exported."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d muistiinpano tuotu."
+msgstr[1] "%d muistiinpanoa tuoto."
 
 #: ../dtop/anki/importing/mnemo.py:91
 #, python-format
@@ -225,7 +225,7 @@ msgstr[1] "%d valittua"
 #: ../dtop/aqt/exporting.py:77
 #, python-format
 msgid "%s already exists in your home directory. Overwrite it?"
-msgstr ""
+msgstr "%s on jo kotihakemistossasi. Haluatko kirjoittaa sen päälle?"
 
 #: ../dtop/aqt/exporting.py:79
 #, python-format
@@ -686,12 +686,12 @@ msgstr ""
 #: ../dtop/aqt/exporting.py:111
 #, python-format
 msgid "A file called %s was saved in your home directory."
-msgstr ""
+msgstr "Tiedosto nimeltä ”%s” tallennettiin kotihakemistoosi."
 
 #: ../dtop/aqt/exporting.py:113
 #, python-format
 msgid "A file called %s was saved on your desktop."
-msgstr ""
+msgstr "Tiedosto nimeltä ”%s” tallennettiin työpöydällesi."
 
 #: ../dtop/anki/decks.py:240
 msgid "A filtered deck cannot have subdecks."
@@ -1540,6 +1540,10 @@ msgstr "Ctrl + Shift + L"
 msgid "Ctrl+Shift+M"
 msgstr "Ctrl + Shift + M"
 
+#: ../dtop/aqt/forms/main.py:171
+msgid "Ctrl+Shift+N"
+msgstr "Ctrl + Shift + N"
+
 #: ../dtop/aqt/browser.py:396 ../dtop/aqt/forms/browser.py:272
 #: ../dtop/aqt/forms/main.py:160
 msgid "Ctrl+Shift+P"
@@ -1610,7 +1614,7 @@ msgstr "Mukauta kenttiä"
 msgid "Cut"
 msgstr "Leikkaa"
 
-#: ../dtop/anki/collection.py:793
+#: ../dtop/anki/collection.py:794
 msgid "Database rebuilt and optimized."
 msgstr "Tietokanta on rakennettu uudelleen ja optimoitu"
 
@@ -1728,14 +1732,14 @@ msgstr "Poistetaanko käyttämätön media?"
 msgid "Delete..."
 msgstr "Poista..."
 
-#: ../dtop/anki/collection.py:746
+#: ../dtop/anki/collection.py:747
 #, python-format
 msgid "Deleted %d card with missing note."
 msgid_plural "Deleted %d cards with missing note."
 msgstr[0] "Poistettu %d kortti, josta puuttui muistiinpanot."
 msgstr[1] "Poistettu %d korttia, joista puuttui muistiinpanot."
 
-#: ../dtop/anki/collection.py:715
+#: ../dtop/anki/collection.py:716
 #, python-format
 msgid "Deleted %d card with missing template."
 msgid_plural "Deleted %d cards with missing template."
@@ -1749,14 +1753,14 @@ msgid_plural "Deleted %d notes with missing note type."
 msgstr[0] "Poistettiin %d muistiinpano, josta puuttui muistiinpanotyyppi."
 msgstr[1] "Poistettiin %d muistiinpanoa, joista puuttui muistiinpanotyyppi."
 
-#: ../dtop/anki/collection.py:737
+#: ../dtop/anki/collection.py:738
 #, python-format
 msgid "Deleted %d note with no cards."
 msgid_plural "Deleted %d notes with no cards."
 msgstr[0] "Poistettiin %d muistiinpano, jolla ei ole yhtään korttia."
 msgstr[1] "Poistettiin %d muistiinpanoa, joilla ei ole yhtään korttia."
 
-#: ../dtop/anki/collection.py:727
+#: ../dtop/anki/collection.py:728
 #, python-format
 msgid "Deleted %d note with wrong field count."
 msgid_plural "Deleted %d notes with wrong field count."
@@ -1950,6 +1954,9 @@ msgid ""
 "Error establishing a secure connection. This is usually caused by antivirus, "
 "firewall or VPN software, or problems with your ISP."
 msgstr ""
+"Virhe muodostettaessa turvattua yhteyttä. Tämä johtuu yleensä virustorjunta-"
+", palomuuri tai VPN-ohjelmistosta tai internet-palveluntarjoajastasi "
+"johtuvasta ongelmasta."
 
 #: ../dtop/anki/latex.py:109
 #, python-format
@@ -2096,7 +2103,7 @@ msgstr "Ensimmäinen kertaus"
 msgid "First field matched: %s"
 msgstr "Ensimmäinen kenttä täsmää: %s"
 
-#: ../dtop/anki/collection.py:755 ../dtop/anki/collection.py:766
+#: ../dtop/anki/collection.py:756 ../dtop/anki/collection.py:767
 #, python-format
 msgid "Fixed %d card with invalid properties."
 msgid_plural "Fixed %d cards with invalid properties."
@@ -2107,7 +2114,7 @@ msgstr[1] "Korjattiin %d korttia, joissa oli virheellisiä ominaisuuksia."
 msgid "Fixed AnkiDroid deck override bug."
 msgstr "Korjattu AnkiDroid-pankan päälletallennusvirhe"
 
-#: ../dtop/anki/collection.py:706
+#: ../dtop/anki/collection.py:707
 #, python-format
 msgid "Fixed note type: %s"
 msgstr "Korjattu muistiinpanotyyppi: %s"
@@ -2267,7 +2274,7 @@ msgstr "Älä huomioi kirjasinkokoa"
 
 #: ../dtop/aqt/importing.py:37
 msgid "Ignore field"
-msgstr ""
+msgstr "Jätä kenttä huomioimatta"
 
 #: ../dtop/aqt/forms/importing.py:110
 msgid "Ignore lines where first field matches existing note"
@@ -2752,7 +2759,7 @@ msgstr[1] "Muistiinpano ja sen %d korttia poistettu."
 
 #: ../dtop/aqt/reviewer.py:768
 msgid "Note buried."
-msgstr "Muistiinpano haudattu."
+msgstr "Muistiinpano piilotettu."
 
 #: ../dtop/aqt/reviewer.py:735
 msgid "Note suspended."
@@ -3638,7 +3645,7 @@ msgstr "Ensimmäinen kenttä on tyhjä."
 msgid "The first field of the note type must be mapped."
 msgstr "Muistiinpanotyypin ensimmäinen kenttä on liitettävä."
 
-#: ../dtop/aqt/utils.py:432
+#: ../dtop/aqt/utils.py:436
 #, python-format
 msgid "The following character can not be used: %s"
 msgstr "Seuraavaa merkkiä ei voida käyttää: %s"
@@ -3663,7 +3670,7 @@ msgstr "Syöttämäsi tieto lisää tyhjän kysymyksen kaikkiin kortteihin."
 
 #: ../dtop/anki/stats.py:286
 msgid "The number of new cards you have added."
-msgstr ""
+msgstr "Uusien lisäämiesi korttien lukumäärä."
 
 #: ../dtop/anki/stats.py:333
 msgid "The number of questions you have answered."
