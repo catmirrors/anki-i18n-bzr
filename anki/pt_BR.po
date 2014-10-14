@@ -15,14 +15,14 @@ msgstr ""
 "Project-Id-Version: Anki 0.9.7.7\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2014-10-09 10:32+0900\n"
-"PO-Revision-Date: 2014-08-29 13:47+0000\n"
-"Last-Translator: Damien Elmes <Unknown>\n"
+"PO-Revision-Date: 2014-10-14 02:52+0000\n"
+"Last-Translator: Manoel Afonso <ayaher.hayer.inaher@gmail.com>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
-"X-Launchpad-Export-Date: 2014-10-10 04:58+0000\n"
+"X-Launchpad-Export-Date: 2014-10-14 06:15+0000\n"
 "X-Generator: Launchpad (build 17196)\n"
 "X-Poedit-Country: BRAZIL\n"
 "Language: \n"
@@ -91,7 +91,7 @@ msgstr "%(tot)s %(unit)s"
 #: ../dtop/anki/stats.py:394
 #, python-format
 msgid "%.01f cards/minute"
-msgstr ""
+msgstr "%.01f cartões/minuto"
 
 #: ../dtop/anki/stats.py:237 ../dtop/anki/stats.py:295
 #: ../dtop/aqt/clayout.py:139 ../dtop/aqt/main.py:1009
@@ -148,15 +148,15 @@ msgstr[1] "%d grupos"
 #, python-format
 msgid "%d media change to upload"
 msgid_plural "%d media changes to upload"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d alteração de mídia para fazer upload"
+msgstr[1] "%d alterações de mídia para fazer upload"
 
 #: ../dtop/anki/sync.py:848
 #, python-format
 msgid "%d media file downloaded"
 msgid_plural "%d media files downloaded"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d arquivo de mídia baixado"
+msgstr[1] "%d arquivos de mídia baixados"
 
 #: ../dtop/aqt/browser.py:1421 ../dtop/aqt/browser.py:1427
 #: ../dtop/aqt/fields.py:97 ../dtop/aqt/models.py:72
@@ -177,15 +177,15 @@ msgstr[1] "%d notas adicionadas"
 #, python-format
 msgid "%d note deleted."
 msgid_plural "%d notes deleted."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d nota excluída."
+msgstr[1] "%d notas excluídas."
 
 #: ../dtop/aqt/exporting.py:119
 #, python-format
 msgid "%d note exported."
 msgid_plural "%d notes exported."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d nota exportada."
+msgstr[1] "%d notas exportadas."
 
 #: ../dtop/anki/importing/mnemo.py:91
 #, python-format
@@ -198,8 +198,8 @@ msgstr[1] "%d notas importadas."
 #, python-format
 msgid "%d note unchanged"
 msgid_plural "%d notes unchanged"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d nota inalterada"
+msgstr[1] "%d notas inalteradas"
 
 #: ../dtop/anki/importing/noteimp.py:199
 #, python-format
@@ -225,7 +225,7 @@ msgstr[1] "%d selecionados"
 #: ../dtop/aqt/exporting.py:77
 #, python-format
 msgid "%s already exists in your home directory. Overwrite it?"
-msgstr ""
+msgstr "%s já existe no seu diretório inicial. Substituí-lo?"
 
 #: ../dtop/aqt/exporting.py:79
 #, python-format
@@ -365,7 +365,7 @@ msgstr "%sy"
 
 #: ../dtop/aqt/forms/main.py:148
 msgid "&About..."
-msgstr "&Sobre"
+msgstr "&Sobre..."
 
 #: ../dtop/aqt/forms/main.py:142
 msgid "&Add-ons"
@@ -389,11 +389,11 @@ msgstr "&Exportar..."
 
 #: ../dtop/aqt/forms/main.py:140
 msgid "&File"
-msgstr "Ar&quivo"
+msgstr "&Arquivo"
 
 #: ../dtop/aqt/forms/browser.py:282
 msgid "&Find"
-msgstr "&Localizar"
+msgstr "&Procurar"
 
 #: ../dtop/aqt/forms/browser.py:274
 msgid "&Go"
@@ -686,16 +686,16 @@ msgstr ""
 #: ../dtop/aqt/exporting.py:111
 #, python-format
 msgid "A file called %s was saved in your home directory."
-msgstr ""
+msgstr "O arquivo %s foi salvo no seu diretório inicial."
 
 #: ../dtop/aqt/exporting.py:113
 #, python-format
 msgid "A file called %s was saved on your desktop."
-msgstr ""
+msgstr "O arquivo %s foi salvo na sua aréa de trabalho."
 
 #: ../dtop/anki/decks.py:240
 msgid "A filtered deck cannot have subdecks."
-msgstr ""
+msgstr "Um baralho filtrado não pode possuir os subbaralhos."
 
 #: ../dtop/aqt/sync.py:131
 msgid ""
@@ -839,6 +839,20 @@ msgid ""
 "It's a good idea to run Tools>Check Database to ensure your collection is "
 "not corrupt.\n"
 msgstr ""
+"Ocorreu um erro ao acessar o banco de dados. \n"
+"\n"
+"As causas possíveis:\n"
+"\n"
+"- Antivírus, firewall, backup ou o software de sincronização pode estar "
+"interferindo com o Anki. Tente desativar tais softwares e verifique se o "
+"problema desaparece.\n"
+"- O disco rígido pode estar cheio.\n"
+"- A pasta Documentos/Anki pode estar numa unidade de rede.\n"
+"- Os arquivos na pasta Documentos/Anki não pode estar gravável.\n"
+"- Pode haver erros no disco rígido.\n"
+"\n"
+"É aconselhável executar Ferramentos>Verificar banco de dados, a fim de "
+"garantir a coleção não é corrupto.\n"
 
 #: ../dtop/aqt/editor.py:842
 #, python-format
@@ -909,12 +923,18 @@ msgid ""
 "folder on disk. Please ensure you have permission to write to Documents/Anki "
 "and no other programs are accessing your profile folders, then try again."
 msgstr ""
+"O Anki não poderia alterar o nome do perfil porque não poderia alterar o "
+"nome da pasta de perfil no disco. Por favor, verifique se você possuir a "
+"permissão de escrita ao Arquivos/Anki e outros programas não estiver "
+"acessando as pastas de perfil, em seguida, tente novamente."
 
 #: ../dtop/aqt/stats.py:68
 msgid ""
 "Anki could not save the image. Please check that you have permission to "
 "write to your desktop."
 msgstr ""
+"Anki não conseguiu salvar a imagem. Por favor verifique se você possui a "
+"permissão de gravação na sua aréa de trabalho."
 
 #: ../dtop/aqt/clayout.py:327
 msgid ""
@@ -1524,7 +1544,7 @@ msgstr "Ctrl+Shift+M"
 
 #: ../dtop/aqt/forms/main.py:171
 msgid "Ctrl+Shift+N"
-msgstr ""
+msgstr "Ctrl+Shift+N"
 
 #: ../dtop/aqt/browser.py:396 ../dtop/aqt/forms/browser.py:272
 #: ../dtop/aqt/forms/main.py:160
@@ -1937,6 +1957,8 @@ msgid ""
 "Error establishing a secure connection. This is usually caused by antivirus, "
 "firewall or VPN software, or problems with your ISP."
 msgstr ""
+"Erro ao estabelecer uma conexão segura. Isso é geralmente causado pelo "
+"antivírus, firewall ou software de VPN, ou pelas problemas com o seu ISP."
 
 #: ../dtop/anki/latex.py:109
 #, python-format
@@ -2254,7 +2276,7 @@ msgstr "Ignorar maiúsculas / minúsculas"
 
 #: ../dtop/aqt/importing.py:37
 msgid "Ignore field"
-msgstr ""
+msgstr "Ignorar o campo"
 
 #: ../dtop/aqt/forms/importing.py:110
 msgid "Ignore lines where first field matches existing note"
@@ -2735,7 +2757,7 @@ msgstr[1] "A nota e seus %d cartões foram excluídos."
 
 #: ../dtop/aqt/reviewer.py:768
 msgid "Note buried."
-msgstr "A nota ficará oculta até o Anki ser reaberto."
+msgstr "Nota ocultada."
 
 #: ../dtop/aqt/reviewer.py:735
 msgid "Note suspended."
@@ -2949,7 +2971,7 @@ msgstr "Por favor, primeiro escolha o usuário."
 #: ../dtop/aqt/profiles.py:155
 #, python-format
 msgid "Please remove the folder %s and try again."
-msgstr ""
+msgstr "Por favor. remova a pasta %s e tente novamente."
 
 #: ../dtop/aqt/reviewer.py:387
 msgid "Please run Tools>Empty Cards"
@@ -3373,8 +3395,8 @@ msgstr "Tamanho:"
 #: ../dtop/anki/sched.py:1186
 msgid "Some related or buried cards were delayed until a later session."
 msgstr ""
-"Alguns cartões relacionados ou ocultos foram atrasados até uma próxima "
-"sessão."
+"Alguns cartões relacionados ou ocultos foram adiadas até que uma sessão mais "
+"tarde."
 
 #: ../dtop/aqt/forms/preferences.py:242
 msgid "Some settings will take effect after you restart Anki."
@@ -3502,7 +3524,7 @@ msgstr "Suspenso"
 
 #: ../dtop/anki/stats.py:717
 msgid "Suspended+Buried"
-msgstr ""
+msgstr "Suspenso+Oculto"
 
 #: ../dtop/aqt/forms/preferences.py:231
 msgid "Synchronize audio and images too"
@@ -3650,7 +3672,7 @@ msgstr ""
 
 #: ../dtop/anki/stats.py:286
 msgid "The number of new cards you have added."
-msgstr ""
+msgstr "O número de novos cartões que você adicionou."
 
 #: ../dtop/anki/stats.py:333
 msgid "The number of questions you have answered."
@@ -4121,6 +4143,10 @@ msgid ""
 "\n"
 "Debug info:\n"
 msgstr ""
+"Sua coleção é corrupta. Por favor crie um novo perfil, em seguida, consulte "
+"o manual para saber como fazer a restauração de backup automático.\n"
+"\n"
+"Informações de depuração:\n"
 
 #: ../dtop/aqt/sync.py:266
 msgid ""
@@ -4248,7 +4274,7 @@ msgstr "respostas erradas"
 
 #: ../dtop/anki/stats.py:392
 msgid "less than 0.1 cards/minute"
-msgstr ""
+msgstr "menos que 0,1 cartoẽs/minuto"
 
 #: ../dtop/aqt/importing.py:221
 #, python-format
