@@ -15,16 +15,21 @@ msgstr ""
 "Project-Id-Version: ankiqt_de_DE\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2014-10-24 16:39+0900\n"
-"PO-Revision-Date: 2014-11-04 14:28+0000\n"
-"Last-Translator: Roland Sieker <Unknown>\n"
+"PO-Revision-Date: 2014-11-21 21:05+0000\n"
+"Last-Translator: Thomas Kahn <thomas_k4hn@hotmail.com>\n"
 "Language-Team: polski <pl@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Launchpad-Export-Date: 2014-11-05 06:30+0000\n"
-"X-Generator: Launchpad (build 17223)\n"
+"X-Launchpad-Export-Date: 2014-11-22 05:40+0000\n"
+"X-Generator: Launchpad (build 17252)\n"
 "Language: \n"
+
+#: ../dtop/aqt/addcards.py:123
+#, python-format
+msgid "Edit %s"
+msgstr "%s ..."
 
 #: ../dtop/aqt/sound.py:18
 msgid "  Stop"
@@ -146,15 +151,15 @@ msgstr[1] "%d Gruppen"
 #, python-format
 msgid "%d media change to upload"
 msgid_plural "%d media changes to upload"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d veränderte Mediendatei wird hochgeladen"
+msgstr[1] "%d veränderte Mediendateien werden hochgeladen"
 
 #: ../dtop/anki/sync.py:848
 #, python-format
 msgid "%d media file downloaded"
 msgid_plural "%d media files downloaded"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d veränderte Mediendatei wird heruntergeladen"
+msgstr[1] "%d veränderte Mediendateien werden heruntergeladen"
 
 #: ../dtop/aqt/browser.py:1417 ../dtop/aqt/browser.py:1423
 #: ../dtop/aqt/fields.py:97 ../dtop/aqt/models.py:72
@@ -223,7 +228,7 @@ msgstr[1] "%d ausgewählt"
 #: ../dtop/aqt/exporting.py:77
 #, python-format
 msgid "%s already exists in your home directory. Overwrite it?"
-msgstr ""
+msgstr "%s existiert bereits in Ihrem Home-Verzeichnis. Überschreiben?"
 
 #: ../dtop/aqt/exporting.py:79
 #, python-format
@@ -688,11 +693,12 @@ msgstr ""
 #, python-format
 msgid "A file called %s was saved in your home directory."
 msgstr ""
+"Eine Datei mit dem Namen %s wurde in Ihrem Home-Verzeichnis gespeichert."
 
 #: ../dtop/aqt/exporting.py:113
 #, python-format
 msgid "A file called %s was saved on your desktop."
-msgstr ""
+msgstr "Eine Datei mit dem Namen %s wurde auf Ihrem Desktop gespeichert."
 
 #: ../dtop/anki/decks.py:240
 msgid "A filtered deck cannot have subdecks."
@@ -840,6 +846,21 @@ msgid ""
 "It's a good idea to run Tools>Check Database to ensure your collection is "
 "not corrupt.\n"
 msgstr ""
+"Beim Zugriff auf die Datenbank ist ein Fehler aufgetreten.\n"
+"\n"
+"Mögliche Gründe:\n"
+"- Antivirus-, Firewall-, Backup- oder Synchronisationsprogramme hindert Anki "
+"an einer erfolgreichen Verbindung. Schalten Sie derartige Software ab und "
+"testen Sie, ob das Problem weiterhin besteht.\n"
+"- Ihre Festplatte ist voll.\n"
+"- Der Anki-Ordner (in Ihrem Dokumente-Verzeichnis) liegt auf einem "
+"Netzlaufwerk.\n"
+"- Dateien in Ihrem Anki-Ordner (in Ihrem Dokumente-Verzeichnis) sind "
+"schreibgeschützt.\n"
+"- Ihre Festplatte ist fehlerhaft.\n"
+"\n"
+"Sie sollten sicherstellen, dass Ihre Datenbank nicht beschädigt ist. Wählen "
+"Sie dazu Werkzeuge>Datenbank überprüfen...\n"
 
 #: ../dtop/aqt/editor.py:842
 #, python-format
@@ -1541,7 +1562,7 @@ msgstr "Strg+Umschalt+M"
 
 #: ../dtop/aqt/forms/main.py:171
 msgid "Ctrl+Shift+N"
-msgstr ""
+msgstr "Strg+Umschalt+N"
 
 #: ../dtop/aqt/browser.py:396 ../dtop/aqt/forms/browser.py:272
 #: ../dtop/aqt/forms/main.py:160
@@ -1850,11 +1871,6 @@ msgstr "Intervall für einfache Karten"
 msgid "Edit"
 msgstr "Bearbeiten"
 
-#: ../dtop/aqt/addcards.py:123
-#, python-format
-msgid "Edit %s"
-msgstr "%s bearbeiten  …"
-
 #: ../dtop/aqt/editcurrent.py:23
 msgid "Edit Current"
 msgstr "Angezeigte Karte bearbeiten"
@@ -1954,6 +1970,9 @@ msgid ""
 "Error establishing a secure connection. This is usually caused by antivirus, "
 "firewall or VPN software, or problems with your ISP."
 msgstr ""
+"Es konnte keine sichere Verbindung hergestellt werden. Dies liegt in der "
+"Regel an einem Antivirus-, Firewall- oder VPN-Programm oder ist auf "
+"Verbindungsprobleme mit ihrem Internetprovider zurückzuführen."
 
 #: ../dtop/anki/latex.py:110
 #, python-format
@@ -2109,7 +2128,7 @@ msgstr[1] "Ungültige Eigenschaften bei %d Karten korrigiert."
 
 #: ../dtop/anki/collection.py:702
 msgid "Fixed AnkiDroid deck override bug."
-msgstr ""
+msgstr "Der AnkiDroid-deck-override-Bug wurde behoben."
 
 #: ../dtop/anki/collection.py:708
 #, python-format
@@ -2263,7 +2282,7 @@ msgstr "Groß-/Kleinschreibung ignorieren"
 
 #: ../dtop/aqt/importing.py:37
 msgid "Ignore field"
-msgstr ""
+msgstr "Feld ignorieren"
 
 #: ../dtop/aqt/forms/importing.py:110
 msgid "Ignore lines where first field matches existing note"
@@ -3518,7 +3537,7 @@ msgstr "Ausgesetzt"
 
 #: ../dtop/anki/stats.py:717
 msgid "Suspended+Buried"
-msgstr ""
+msgstr "Ausgesetzt+Begraben"
 
 #: ../dtop/aqt/forms/preferences.py:231
 msgid "Synchronize audio and images too"
@@ -3616,6 +3635,8 @@ msgid ""
 "The current search terms will be added as a new item in the sidebar.\n"
 "Search name:"
 msgstr ""
+"Die aktuelle Suchanfrage wird als neuer EIntrag in der Sidebar erscheinen.\n"
+"Name der Suche:"
 
 #: ../dtop/aqt/deckconf.py:124
 msgid "The default configuration can't be removed."
@@ -3663,7 +3684,7 @@ msgstr "Ihre Eingabe würde nur Karten mit leerer Vorderseite erzeugen."
 
 #: ../dtop/anki/stats.py:286
 msgid "The number of new cards you have added."
-msgstr ""
+msgstr "Die Anzahl der neu hinzugefügten Karten."
 
 #: ../dtop/anki/stats.py:333
 msgid "The number of questions you have answered."
@@ -4149,6 +4170,11 @@ msgid ""
 "\n"
 "Debug info:\n"
 msgstr ""
+"Ihre Sammlung ist beschädigt. Bitte erstellen Sie ein neues Profil und sehen "
+"Sie im Handbuch nach, wie Sie von einem automatischen Backup "
+"wiederherstellen können.\n"
+"\n"
+"Debug Information:\n"
 
 #: ../dtop/aqt/sync.py:266
 msgid ""
