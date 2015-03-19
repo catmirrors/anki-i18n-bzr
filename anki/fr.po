@@ -8,16 +8,16 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Anki 0.3\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2014-10-19 17:00+0900\n"
-"PO-Revision-Date: 2014-08-29 13:28+0000\n"
-"Last-Translator: A Bz <beuzon.a@gmail.com>\n"
+"POT-Creation-Date: 2014-10-24 16:39+0900\n"
+"PO-Revision-Date: 2015-03-14 13:52+0000\n"
+"Last-Translator: fuentes <marc.fuentes@tiscali.it>\n"
 "Language-Team: LMS <anki_tradu@laurentsteffan.com>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
-"X-Launchpad-Export-Date: 2014-10-20 06:19+0000\n"
-"X-Generator: Launchpad (build 17196)\n"
+"X-Launchpad-Export-Date: 2015-03-15 05:12+0000\n"
+"X-Generator: Launchpad (build 17389)\n"
 "X-Poedit-Country: FRANCE\n"
 "Language: \n"
 "X-Poedit-Language: French\n"
@@ -150,15 +150,15 @@ msgstr[1] "%d groupes"
 #, python-format
 msgid "%d media change to upload"
 msgid_plural "%d media changes to upload"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Il y a %d changement de médias à uploader"
+msgstr[1] "Il y a %d changements de médias à uploader"
 
 #: ../dtop/anki/sync.py:848
 #, python-format
 msgid "%d media file downloaded"
 msgid_plural "%d media files downloaded"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d fichier média téléchargé"
+msgstr[1] "%d fichiers média téléchargés"
 
 #: ../dtop/aqt/browser.py:1417 ../dtop/aqt/browser.py:1423
 #: ../dtop/aqt/fields.py:97 ../dtop/aqt/models.py:72
@@ -179,15 +179,15 @@ msgstr[1] "%d notes de plus"
 #, python-format
 msgid "%d note deleted."
 msgid_plural "%d notes deleted."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d note a été supprimée"
+msgstr[1] "%d notes ont été supprimées"
 
 #: ../dtop/aqt/exporting.py:119
 #, python-format
 msgid "%d note exported."
 msgid_plural "%d notes exported."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d note a été exportée."
+msgstr[1] "%d notes ont été exportées."
 
 #: ../dtop/anki/importing/mnemo.py:91
 #, python-format
@@ -694,7 +694,7 @@ msgstr ""
 #: ../dtop/aqt/exporting.py:113
 #, python-format
 msgid "A file called %s was saved on your desktop."
-msgstr ""
+msgstr "Un fichier nommé %s a été sauvegardé sur votre bureau."
 
 #: ../dtop/anki/decks.py:240
 msgid "A filtered deck cannot have subdecks."
@@ -843,6 +843,21 @@ msgid ""
 "It's a good idea to run Tools>Check Database to ensure your collection is "
 "not corrupt.\n"
 msgstr ""
+"Une erreur est survenue lors de l'accès à la base de données.\n"
+"\n"
+"Causes possibles :\n"
+"\n"
+"- Un logiciel antivirus, pare-feu, de sauvegarde, ou de synchronization "
+"interfère peut-être avec Anki. Essayez de désactiver ce genre de logiciels "
+"et voyez si le problème persiste.\n"
+"- Votre disque est peut-être plein.\n"
+"- Le dossier Documents/Anki est peut-être sur un disque réseau.\n"
+"- Anki n'a peut-être pas la possibilité d'écrire des fichiers dans le "
+"dossier Documents/Anki.\n"
+"- Votre disque présente peut-être des erreurs.\n"
+"\n"
+"Il serait bien de faire Outils > Vérifier l’intégrité de la base de données… "
+"pour s'assurer que la collection n'est pas corrompue.\n"
 
 #: ../dtop/aqt/editor.py:842
 #, python-format
@@ -930,8 +945,8 @@ msgid ""
 "Anki could not save the image. Please check that you have permission to "
 "write to your desktop."
 msgstr ""
-"Anki ne peut pas sauvegarder l'image. S'il vous plaît que vous avez la "
-"permission d'écrire sur votre Bureau"
+"Anki ne peut pas sauvegarder l'image. S'il vous plaît, vérifiez que vous "
+"avez la permission d'écrire sur votre Bureau"
 
 #: ../dtop/aqt/clayout.py:327
 msgid ""
@@ -1092,11 +1107,11 @@ msgstr "Sauvegardes"
 msgid "Basic"
 msgstr "Basique"
 
-#: ../dtop/anki/stdmodels.py:35
+#: ../dtop/anki/stdmodels.py:35 ../dtop/anki/stdmodels.py:42
 msgid "Basic (and reversed card)"
 msgstr "Généralités (deux sens)"
 
-#: ../dtop/anki/stdmodels.py:50
+#: ../dtop/anki/stdmodels.py:50 ../dtop/anki/stdmodels.py:60
 msgid "Basic (optional reversed card)"
 msgstr "Généralités (converse facultative)"
 
@@ -1344,8 +1359,8 @@ msgstr "Fermer"
 msgid "Close and lose current input?"
 msgstr "Fermer en perdant la saisie en cours ?"
 
-#: ../dtop/anki/stdmodels.py:67 ../dtop/anki/stdmodels.py:74
-#: ../dtop/anki/stdmodels.py:87 ../dtop/anki/storage.py:190
+#: ../dtop/anki/stdmodels.py:68 ../dtop/anki/stdmodels.py:75
+#: ../dtop/anki/stdmodels.py:88 ../dtop/anki/storage.py:190
 msgid "Cloze"
 msgstr "Texte à trous"
 
@@ -1357,7 +1372,7 @@ msgstr "Texte à trous (Ctrl+Maj+C)"
 msgid "Code:"
 msgstr "Code :"
 
-#: ../dtop/anki/collection.py:686
+#: ../dtop/anki/collection.py:687
 msgid "Collection is corrupt. Please see the manual."
 msgstr ""
 "Le fichier de la collection est corrompu. Il existe un manuel en ligne."
@@ -1531,7 +1546,7 @@ msgstr "Ctrl+Maj+M"
 
 #: ../dtop/aqt/forms/main.py:171
 msgid "Ctrl+Shift+N"
-msgstr ""
+msgstr "Ctrl+Shift+N"
 
 #: ../dtop/aqt/browser.py:396 ../dtop/aqt/forms/browser.py:272
 #: ../dtop/aqt/forms/main.py:160
@@ -1603,7 +1618,7 @@ msgstr "Modifier les champs"
 msgid "Cut"
 msgstr "Couper"
 
-#: ../dtop/anki/collection.py:794
+#: ../dtop/anki/collection.py:795
 msgid "Database rebuilt and optimized."
 msgstr "La base de données est reconstruite et optimisée."
 
@@ -1721,35 +1736,35 @@ msgstr "Supprimer les médias inutilisés ?"
 msgid "Delete..."
 msgstr "Supprimer…"
 
-#: ../dtop/anki/collection.py:747
+#: ../dtop/anki/collection.py:748
 #, python-format
 msgid "Deleted %d card with missing note."
 msgid_plural "Deleted %d cards with missing note."
 msgstr[0] "Carte %d supprimée avec une note manquante."
 msgstr[1] "Cartes %d supprimées avec une note manquante."
 
-#: ../dtop/anki/collection.py:716
+#: ../dtop/anki/collection.py:717
 #, python-format
 msgid "Deleted %d card with missing template."
 msgid_plural "Deleted %d cards with missing template."
 msgstr[0] "%d carte sans modèle supprimée."
 msgstr[1] "%d cartes sans modèle supprimées."
 
-#: ../dtop/anki/collection.py:692
+#: ../dtop/anki/collection.py:693
 #, python-format
 msgid "Deleted %d note with missing note type."
 msgid_plural "Deleted %d notes with missing note type."
 msgstr[0] "Suppression d’une note dont il manquait le type."
 msgstr[1] "Suppression de %d notes dont il manquait le type."
 
-#: ../dtop/anki/collection.py:738
+#: ../dtop/anki/collection.py:739
 #, python-format
 msgid "Deleted %d note with no cards."
 msgid_plural "Deleted %d notes with no cards."
 msgstr[0] "Suppression d’%d note sans cartes."
 msgstr[1] "Suppression de %d notes sans cartes."
 
-#: ../dtop/anki/collection.py:728
+#: ../dtop/anki/collection.py:729
 #, python-format
 msgid "Deleted %d note with wrong field count."
 msgid_plural "Deleted %d notes with wrong field count."
@@ -1943,6 +1958,9 @@ msgid ""
 "Error establishing a secure connection. This is usually caused by antivirus, "
 "firewall or VPN software, or problems with your ISP."
 msgstr ""
+"Erreur lors de l'établissement d'une connection sécurisée. Cela est "
+"généralement causé par des antivirus, pare-feux ou des logiciels VPN, ou des "
+"problèmes avec votre FAI."
 
 #: ../dtop/anki/latex.py:110
 #, python-format
@@ -1963,7 +1981,7 @@ msgstr "Exporter"
 msgid "Export..."
 msgstr "Exporter…"
 
-#: ../dtop/anki/stdmodels.py:72 ../dtop/anki/stdmodels.py:82
+#: ../dtop/anki/stdmodels.py:73 ../dtop/anki/stdmodels.py:83
 msgid "Extra"
 msgstr "Extra"
 
@@ -2089,18 +2107,18 @@ msgstr "Première révision"
 msgid "First field matched: %s"
 msgstr "Correspondant au premier champs : %s"
 
-#: ../dtop/anki/collection.py:756 ../dtop/anki/collection.py:767
+#: ../dtop/anki/collection.py:757 ../dtop/anki/collection.py:768
 #, python-format
 msgid "Fixed %d card with invalid properties."
 msgid_plural "Fixed %d cards with invalid properties."
 msgstr[0] "Corrigé %d carte invalide."
 msgstr[1] "Corrigé %d cartes invalides."
 
-#: ../dtop/anki/collection.py:701
+#: ../dtop/anki/collection.py:702
 msgid "Fixed AnkiDroid deck override bug."
 msgstr "Corrigé sur AnkiDroid : bug du dépassement du paquet de cartes"
 
-#: ../dtop/anki/collection.py:707
+#: ../dtop/anki/collection.py:708
 #, python-format
 msgid "Fixed note type: %s"
 msgstr "Corrigé le type de note : %s"
@@ -2139,14 +2157,6 @@ msgstr "Charge de travail"
 #: ../dtop/aqt/forms/preview.py:50 ../dtop/aqt/forms/template.py:117
 msgid "Form"
 msgstr "Formulaire"
-
-#: ../dtop/anki/stdmodels.py:60
-msgid "Forward & Optional Reverse"
-msgstr "Sens normal & converse facultative"
-
-#: ../dtop/anki/stdmodels.py:42
-msgid "Forward & Reverse"
-msgstr "Deux sens, normal & converse"
 
 #: ../dtop/aqt/browser.py:1418
 #, python-format
@@ -2260,7 +2270,7 @@ msgstr "Ignorer la casse"
 
 #: ../dtop/aqt/importing.py:37
 msgid "Ignore field"
-msgstr ""
+msgstr "Ignorer ce champ"
 
 #: ../dtop/aqt/forms/importing.py:110
 msgid "Ignore lines where first field matches existing note"
@@ -2929,7 +2939,7 @@ msgstr ""
 "Veuillez connecter le microphone et rassurez-vous que le dispositif audio "
 "n'est pas utilisé par un autre logiciel."
 
-#: ../dtop/anki/collection.py:529
+#: ../dtop/anki/collection.py:530
 #, python-format
 msgid "Please edit this note and add some cloze deletions. (%s)"
 msgstr "Corrigez cette note et faites-en un texte à trous. (%s)"
@@ -3180,7 +3190,7 @@ msgstr "Sens de lecture inversé (DàG)"
 msgid "Reverted to state prior to '%s'."
 msgstr "Revenu à l’état antérieur à « %s »."
 
-#: ../dtop/anki/collection.py:610 ../dtop/aqt/browser.py:805
+#: ../dtop/anki/collection.py:611 ../dtop/aqt/browser.py:805
 #: ../dtop/aqt/browser.py:911
 msgid "Review"
 msgstr "Révision"
@@ -3571,7 +3581,7 @@ msgstr "Paquet cible (Ctrl+D)"
 msgid "Target field:"
 msgstr "Champ visé"
 
-#: ../dtop/anki/stdmodels.py:69
+#: ../dtop/anki/stdmodels.py:70
 msgid "Text"
 msgstr "Texte"
 
@@ -3653,7 +3663,7 @@ msgstr "Votre saisie générerait une question vide sur toutes les cartes."
 
 #: ../dtop/anki/stats.py:286
 msgid "The number of new cards you have added."
-msgstr ""
+msgstr "Le nombre de nouvelles cartes que vous avez ajoutées."
 
 #: ../dtop/anki/stats.py:333
 msgid "The number of questions you have answered."
@@ -3851,8 +3861,7 @@ msgstr ""
 
 #: ../dtop/anki/sched.py:1183
 msgid "To see them now, click the Unbury button below."
-msgstr ""
-"Pour les voir maintenant, cliquez sur le bouton Désenfouir ci-dessous."
+msgstr "Pour les voir maintenant, cliquez sur le bouton Exhumer ci-dessous."
 
 #: ../dtop/anki/sched.py:1189
 msgid ""
@@ -3913,7 +3922,7 @@ msgstr "Incapable d’importer à partir d’un fichier en lecture seule."
 
 #: ../dtop/aqt/overview.py:195
 msgid "Unbury"
-msgstr "Désenfouir"
+msgstr "exhumer"
 
 #: ../dtop/aqt/editor.py:372
 msgid "Underline text (Ctrl+U)"
@@ -4137,6 +4146,10 @@ msgid ""
 "\n"
 "Debug info:\n"
 msgstr ""
+"Votre collection est corrompue. Veuillez créer un nouveau profil, puis "
+"référez-vous au manuel pour restaurer une sauvegarde automatique.\n"
+"\n"
+"Informations de déboggage :\n"
 
 #: ../dtop/aqt/sync.py:266
 msgid ""
@@ -4240,7 +4253,7 @@ msgstr "vie du paquet"
 msgid "duplicate"
 msgstr "doublon"
 
-#: ../dtop/anki/collection.py:530
+#: ../dtop/anki/collection.py:531
 msgid "help"
 msgstr "aide"
 

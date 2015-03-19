@@ -8,16 +8,16 @@ msgid ""
 msgstr ""
 "Project-Id-Version: anki\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2014-10-19 17:00+0900\n"
-"PO-Revision-Date: 2014-08-29 13:26+0000\n"
-"Last-Translator: fuentes <marc.fuentes@tiscali.it>\n"
+"POT-Creation-Date: 2014-10-24 16:39+0900\n"
+"PO-Revision-Date: 2015-03-16 17:50+0000\n"
+"Last-Translator: Let33 <letolagain@gmail.com>\n"
 "Language-Team: Basque <eu@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Launchpad-Export-Date: 2014-10-20 06:18+0000\n"
-"X-Generator: Launchpad (build 17196)\n"
+"X-Launchpad-Export-Date: 2015-03-17 05:22+0000\n"
+"X-Generator: Launchpad (build 17389)\n"
 "Language: eu\n"
 
 #: ../dtop/aqt/sound.py:18
@@ -61,7 +61,7 @@ msgstr "%(a)0.1f %(b)s/egun"
 #: ../dtop/anki/stats.py:397
 #, python-format
 msgid "%(a)0.1fs (%(b)s)"
-msgstr ""
+msgstr "%(a)0.1fs (%(b)s)"
 
 #: ../dtop/aqt/browser.py:1369
 #, python-format
@@ -140,15 +140,15 @@ msgstr[1] "%d talde"
 #, python-format
 msgid "%d media change to upload"
 msgid_plural "%d media changes to upload"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d euskarri aldaketa kargatzeko"
+msgstr[1] "%d euskarri aldaketak kargatzeko"
 
 #: ../dtop/anki/sync.py:848
 #, python-format
 msgid "%d media file downloaded"
 msgid_plural "%d media files downloaded"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d mediako fitxategi deskargatuta"
+msgstr[1] "%d mediako fitxategi deskargatuta"
 
 #: ../dtop/aqt/browser.py:1417 ../dtop/aqt/browser.py:1423
 #: ../dtop/aqt/fields.py:97 ../dtop/aqt/models.py:72
@@ -169,15 +169,15 @@ msgstr[1] "%d ohar erantsita"
 #, python-format
 msgid "%d note deleted."
 msgid_plural "%d notes deleted."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d nota ezabatuta"
+msgstr[1] "%d nota ezabatuta"
 
 #: ../dtop/aqt/exporting.py:119
 #, python-format
 msgid "%d note exported."
 msgid_plural "%d notes exported."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d ohar esportatuta"
+msgstr[1] "%d ohar esportatuta"
 
 #: ../dtop/anki/importing/mnemo.py:91
 #, python-format
@@ -217,7 +217,7 @@ msgstr[1] "%d hautatuta"
 #: ../dtop/aqt/exporting.py:77
 #, python-format
 msgid "%s already exists in your home directory. Overwrite it?"
-msgstr ""
+msgstr "zure direktorioan %s existitzen da jadanik.  ordezten al du ?"
 
 #: ../dtop/aqt/exporting.py:79
 #, python-format
@@ -677,12 +677,12 @@ msgstr ""
 #: ../dtop/aqt/exporting.py:111
 #, python-format
 msgid "A file called %s was saved in your home directory."
-msgstr ""
+msgstr "%s izena duen fitxategi bat erabiltzailearen direktorioa gorde da"
 
 #: ../dtop/aqt/exporting.py:113
 #, python-format
 msgid "A file called %s was saved on your desktop."
-msgstr ""
+msgstr "%s izena duen fitxategi bat zure mahaigainean gorde da"
 
 #: ../dtop/anki/decks.py:240
 msgid "A filtered deck cannot have subdecks."
@@ -693,7 +693,7 @@ msgid ""
 "A problem occurred while syncing media. Please use Tools>Check Media, then "
 "sync again to correct the issue."
 msgstr ""
-"arazo bat agertu zen media sinkronizatzean : mesedez erabili Tresnak > "
+"arazo bat agertu zen media sinkronizatzean : Mesedez erabili Tresnak > "
 "Egiaztatu Media eta berriro sinkronizatu arazoa konpontzeko"
 
 #: ../dtop/anki/importing/csvfile.py:53
@@ -829,6 +829,21 @@ msgid ""
 "It's a good idea to run Tools>Check Database to ensure your collection is "
 "not corrupt.\n"
 msgstr ""
+"Akats bat gertatu zen datu-basean sartzean.\n"
+"Kari posibleak dira :\n"
+"- Antibirus , suhebaki, segurtasun kopiako programa nahas dezake Anki-"
+"rekin.\n"
+" mota horreko softwarea desaktibatzen saiatu eta ea honek arazoa kenduko "
+"duen \n"
+" egiaztatu.\n"
+"- Zure disko gogorra beteta dago.\n"
+"- Documents/Anki direktorioa sare-unitate batean dago \n"
+"- Documents/Anki direktorioan dauden fitxategiak irakurketarako soilik\n"
+"  dira \n"
+"- Zure disko gogorrak akatsak dauzka\n"
+"\n"
+"Tresnak> Egiaztatu Datu-basea exekutatzea idea ona izango litzateke \n"
+"zure bilduma ustel ez dela egiaztatzeko\n"
 
 #: ../dtop/aqt/editor.py:842
 #, python-format
@@ -844,6 +859,12 @@ msgid ""
 "<p>If that doesn't fix the problem, please copy the following<br>\n"
 "into a bug report:"
 msgstr ""
+"Akats bat gertatu zen. Kalterik egiten ez duen zorri batengandik da, <br> \n"
+"edo zure sorta arazo bat lezake.\n"
+"<p> Zure sortarekin ararozik ez dagoelako egiaztatzeko, mesedez exekutatu\n"
+"<b> Tresnak &gt; Egiaztatu Data-basea</b>.\n"
+"<p> Horrek problema finkatu ez badu, zorriko txostenan hori <br>\n"
+"kopiatu:"
 
 #: ../dtop/aqt/stats.py:66
 msgid "An image was saved to your desktop."
@@ -895,13 +916,19 @@ msgid ""
 "folder on disk. Please ensure you have permission to write to Documents/Anki "
 "and no other programs are accessing your profile folders, then try again."
 msgstr ""
+"Zure profilaren izena alda ez dezake Anki-k, diskoan profil direktorio "
+"alda\r\n"
+"ez dezakelako. Mesedez, egiaztatu Documents/Anki-n idazteko baimendua\r\n"
+"daukazula, eta beste programek zure profile karpetak erabiltzen ez "
+"dituztela.\r\n"
+"Berriz saiatu beranduago"
 
 #: ../dtop/aqt/stats.py:68
 msgid ""
 "Anki could not save the image. Please check that you have permission to "
 "write to your desktop."
 msgstr ""
-"Anki-k ezin du irudia salbatzen. Mesedez, egiaztatu baimendua daukazu "
+"Anki-k ezin du irudia salbatzen. Mesedez, egiaztatu baimena daukazula "
 "mahaigainean idazteko"
 
 #: ../dtop/aqt/clayout.py:327
@@ -1070,11 +1097,11 @@ msgstr "Babeskopiak"
 msgid "Basic"
 msgstr "Oinarrizkoa"
 
-#: ../dtop/anki/stdmodels.py:35
+#: ../dtop/anki/stdmodels.py:35 ../dtop/anki/stdmodels.py:42
 msgid "Basic (and reversed card)"
 msgstr "Oinarrizko (eta alderantzizko karta)"
 
-#: ../dtop/anki/stdmodels.py:50
+#: ../dtop/anki/stdmodels.py:50 ../dtop/anki/stdmodels.py:60
 msgid "Basic (optional reversed card)"
 msgstr "Oinarrizko( aukerako alderantzizko karta)"
 
@@ -1131,7 +1158,7 @@ msgstr "Karta lurperatu"
 
 #: ../dtop/aqt/reviewer.py:696
 msgid "Bury Note"
-msgstr "Ohar lurperatu"
+msgstr "Oharra lurperatu"
 
 #: ../dtop/aqt/forms/dconf.py:354
 msgid "Bury related new cards until the next day"
@@ -1147,6 +1174,9 @@ msgid ""
 "a tab, comma, and so on. If Anki is detecting the character incorrectly,\n"
 "you can enter it here. Use \\t to represent tab."
 msgstr ""
+"Lehenetsiz, Ankik eremuen artean karakterea antzemango du : Tabulazio bat,\n"
+"kakotx bat eta abar. Anki karakterea zuzenki detektatzen ez badu, han sar\n"
+"dezakezu. Erabili \\t tabulazio irudikatzeko."
 
 #: ../dtop/aqt/sync.py:250
 msgid "Cancel"
@@ -1217,7 +1247,7 @@ msgstr "Karta motak"
 
 #: ../dtop/aqt/browser.py:1151
 msgid "Cards can't be manually moved into a filtered deck."
-msgstr ""
+msgstr "Kartak sorta iragazitako batera ezin mugi daitezke  eskuz"
 
 #: ../dtop/anki/exporting.py:44
 msgid "Cards in Plain Text"
@@ -1227,7 +1257,9 @@ msgstr "Kartak in testu xumea"
 msgid ""
 "Cards will be automatically returned to their original decks after you "
 "review them."
-msgstr "jj"
+msgstr ""
+"zuk berrikusi eta gero kartak bere jatorrizko sortetara automatikoki "
+"itzuliko dira"
 
 #: ../dtop/aqt/editor.py:364 ../dtop/aqt/models.py:45
 msgid "Cards..."
@@ -1317,8 +1349,8 @@ msgstr "Irten"
 msgid "Close and lose current input?"
 msgstr "Irten eta uneko sarrera galdu?"
 
-#: ../dtop/anki/stdmodels.py:67 ../dtop/anki/stdmodels.py:74
-#: ../dtop/anki/stdmodels.py:87 ../dtop/anki/storage.py:190
+#: ../dtop/anki/stdmodels.py:68 ../dtop/anki/stdmodels.py:75
+#: ../dtop/anki/stdmodels.py:88 ../dtop/anki/storage.py:190
 msgid "Cloze"
 msgstr "hutsuneak betetzea"
 
@@ -1330,9 +1362,9 @@ msgstr "hutsuneak betetzea kendu (Ktrl+Shift+C)"
 msgid "Code:"
 msgstr "Kodea:"
 
-#: ../dtop/anki/collection.py:686
+#: ../dtop/anki/collection.py:687
 msgid "Collection is corrupt. Please see the manual."
-msgstr ""
+msgstr "Bilduma oker dago. Mezedez jo ezazu eskuliburura."
 
 #: ../dtop/aqt/importing.py:137
 msgid "Colon"
@@ -1367,6 +1399,8 @@ msgid ""
 "Connection timed out. Either your internet connection is experiencing "
 "problems, or you have a very large file in your media folder."
 msgstr ""
+"Konexio epea  gaindituta dago : zure internet konexioak  zenbat arazo dauzka "
+"edo oso fixtategi handi bat daukazu zure euskarri direktorioan"
 
 #: ../dtop/aqt/reviewer.py:78
 msgid "Continue"
@@ -1501,7 +1535,7 @@ msgstr "Ktrl+Shift+M"
 
 #: ../dtop/aqt/forms/main.py:171
 msgid "Ctrl+Shift+N"
-msgstr ""
+msgstr "Ktrl-Shift-N"
 
 #: ../dtop/aqt/browser.py:396 ../dtop/aqt/forms/browser.py:272
 #: ../dtop/aqt/forms/main.py:160
@@ -1573,7 +1607,7 @@ msgstr "Pertsonalizatu eremuak"
 msgid "Cut"
 msgstr "Ebaki"
 
-#: ../dtop/anki/collection.py:794
+#: ../dtop/anki/collection.py:795
 msgid "Database rebuilt and optimized."
 msgstr "Datu-basea berreraiki eta optimizatuta."
 
@@ -1601,11 +1635,11 @@ msgstr "Sorta"
 
 #: ../dtop/aqt/clayout.py:349
 msgid "Deck Override"
-msgstr ""
+msgstr "Sorta ordeztu"
 
 #: ../dtop/aqt/main.py:1152
 msgid "Deck will be imported when a profile is opened."
-msgstr ""
+msgstr "profila ireki bezain laster sorta inportuta izango da"
 
 #: ../dtop/aqt/toolbar.py:45
 msgid "Decks"
@@ -1613,17 +1647,17 @@ msgstr "Karta-sortak"
 
 #: ../dtop/anki/consts.py:84
 msgid "Decreasing intervals"
-msgstr ""
+msgstr "Tarte beherakorrak"
 
 #: ../dtop/anki/decks.py:48 ../dtop/anki/decks.py:146
 #: ../dtop/anki/storage.py:296 ../dtop/aqt/deckchooser.py:49
 #: ../dtop/aqt/deckchooser.py:52 ../dtop/aqt/deckchooser.py:71
 msgid "Default"
-msgstr ""
+msgstr "Lehenetsia"
 
 #: ../dtop/anki/stats.py:527
 msgid "Delays until reviews are shown again."
-msgstr ""
+msgstr "berrikusi arte epeak berriro erakutsiak dira"
 
 #: ../dtop/aqt/browser.py:1725 ../dtop/aqt/deckbrowser.py:273
 #: ../dtop/aqt/deckconf.py:78 ../dtop/aqt/models.py:40
@@ -1691,40 +1725,40 @@ msgstr "ez dena erabiltzen media kendu ?"
 msgid "Delete..."
 msgstr "Ezabatu..."
 
-#: ../dtop/anki/collection.py:747
+#: ../dtop/anki/collection.py:748
 #, python-format
 msgid "Deleted %d card with missing note."
 msgid_plural "Deleted %d cards with missing note."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "oharrik gabeko %d karta kenduta"
+msgstr[1] "oharrik gabeko %d karta kenduta"
 
-#: ../dtop/anki/collection.py:716
+#: ../dtop/anki/collection.py:717
 #, python-format
 msgid "Deleted %d card with missing template."
 msgid_plural "Deleted %d cards with missing template."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "eremurik gabeko %d karta kenduta"
+msgstr[1] "eremurik gabeko %d karta kendutak"
 
-#: ../dtop/anki/collection.py:692
+#: ../dtop/anki/collection.py:693
 #, python-format
 msgid "Deleted %d note with missing note type."
 msgid_plural "Deleted %d notes with missing note type."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "ohar motarrik gabeko %d karta ezabatuta"
+msgstr[1] "ohar motarrik gabeko %d karta ezabatutak"
 
-#: ../dtop/anki/collection.py:738
+#: ../dtop/anki/collection.py:739
 #, python-format
 msgid "Deleted %d note with no cards."
 msgid_plural "Deleted %d notes with no cards."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "kartarik gabe %d oharra"
+msgstr[1] "kartarik gabe %d oharrak"
 
-#: ../dtop/anki/collection.py:728
+#: ../dtop/anki/collection.py:729
 #, python-format
 msgid "Deleted %d note with wrong field count."
 msgid_plural "Deleted %d notes with wrong field count."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "eremu zenbaketa okerrarekin %d ohar ezabatuta"
+msgstr[1] "eremu zenbaketa okerrarekin %d ohar ezabatuta"
 
 #: ../dtop/aqt/main.py:989
 msgid "Deleted."
@@ -1739,6 +1773,8 @@ msgid ""
 "Deleting this deck from the deck list will return all remaining cards to "
 "their original deck."
 msgstr ""
+"Sorta zerrendatik sorta hau kentzeak geratutako karta guztiak bere "
+"jatorrizko sortetara mugituko ditu"
 
 #: ../dtop/aqt/forms/dconf.py:385
 msgid "Description"
@@ -1747,6 +1783,7 @@ msgstr "Deskribapena"
 #: ../dtop/aqt/forms/dconf.py:384
 msgid "Description to show on study screen (current deck only):"
 msgstr ""
+"Ikasi pantailan erakusteko deskribapena (bakarrik sorta azkenerako ):"
 
 #: ../dtop/aqt/forms/dyndconf.py:95 ../dtop/aqt/forms/editaddon.py:51
 #: ../dtop/aqt/forms/editcurrent.py:49
@@ -1756,7 +1793,7 @@ msgstr "Elkarrizketa"
 #: ../dtop/aqt/downloader.py:42
 #, python-format
 msgid "Download failed: %s"
-msgstr ""
+msgstr "Deskargatua huts egin du : %s"
 
 #: ../dtop/aqt/sync.py:249 ../dtop/aqt/sync.py:255
 msgid "Download from AnkiWeb"
@@ -1764,7 +1801,7 @@ msgstr "AnkiWebetik deskargatu"
 
 #: ../dtop/aqt/addons.py:160
 msgid "Download successful. Please restart Anki."
-msgstr ""
+msgstr "Deskargatua arrakasta izan du"
 
 #: ../dtop/aqt/sync.py:108
 msgid "Downloading from AnkiWeb..."
@@ -1773,15 +1810,15 @@ msgstr "AnkiWebetik deskargatzen ...."
 #: ../dtop/anki/stats.py:46 ../dtop/aqt/browser.py:488
 #: ../dtop/aqt/browser.py:806 ../dtop/aqt/deckbrowser.py:187
 msgid "Due"
-msgstr ""
+msgstr "Zor izanda"
 
 #: ../dtop/aqt/forms/customstudy.py:121
 msgid "Due cards only"
-msgstr ""
+msgstr "Bakarrik zor izanda dauden kartak"
 
 #: ../dtop/anki/stats.py:238
 msgid "Due tomorrow"
-msgstr ""
+msgstr "Biharko zor izanda"
 
 #: ../dtop/aqt/forms/main.py:143
 msgid "E&xit"
@@ -1790,64 +1827,64 @@ msgstr "I&rten"
 #: ../dtop/anki/stats.py:49 ../dtop/aqt/browser.py:490
 #: ../dtop/aqt/browser.py:905
 msgid "Ease"
-msgstr ""
+msgstr "Erraztasun"
 
 #: ../dtop/aqt/reviewer.py:648 ../dtop/aqt/reviewer.py:650
 msgid "Easy"
-msgstr ""
+msgstr "Erraza"
 
 #: ../dtop/aqt/forms/dconf.py:358
 msgid "Easy bonus"
-msgstr ""
+msgstr "Erraztasunako hobaria"
 
 #: ../dtop/aqt/forms/dconf.py:350
 msgid "Easy interval"
-msgstr ""
+msgstr "Erraztasunako tarte"
 
 #: ../dtop/aqt/reviewer.py:594
 msgid "Edit"
-msgstr ""
+msgstr "Editatu"
 
 #: ../dtop/aqt/addcards.py:123
 #, python-format
 msgid "Edit %s"
-msgstr ""
+msgstr "Editatu %s"
 
 #: ../dtop/aqt/editcurrent.py:23
 msgid "Edit Current"
-msgstr ""
+msgstr "Editatu azkena"
 
 #: ../dtop/aqt/editor.py:937
 msgid "Edit HTML"
-msgstr ""
+msgstr "HTML editatu"
 
 #: ../dtop/aqt/clayout.py:313
 msgid "Edit to customize"
-msgstr ""
+msgstr "Editatu pertsonalizatzeko"
 
 #: ../dtop/aqt/addons.py:59
 msgid "Edit..."
-msgstr ""
+msgstr "Editatu..."
 
 #: ../dtop/aqt/browser.py:486
 msgid "Edited"
-msgstr ""
+msgstr "Editatua"
 
 #: ../dtop/aqt/forms/fields.py:116
 msgid "Editing Font"
-msgstr ""
+msgstr "Letra-Tipoa editatzen"
 
 #: ../dtop/aqt/addons.py:81
 msgid "Edits saved. Please restart Anki."
-msgstr ""
+msgstr "Editatze gordetutak daude. Mesedez berrabiarazi"
 
 #: ../dtop/aqt/overview.py:190
 msgid "Empty"
-msgstr ""
+msgstr "Huts"
 
 #: ../dtop/aqt/forms/main.py:167
 msgid "Empty Cards..."
-msgstr ""
+msgstr "Karta hutsak"
 
 #: ../dtop/anki/collection.py:444
 #, python-format
@@ -1856,29 +1893,32 @@ msgid ""
 "Fields: %(f)s\n"
 "\n"
 msgstr ""
+"Karta hutsetako zenbakiak : %(c)s\n"
+"Eremuak : %(f)s\n"
+"\n"
 
 #: ../dtop/anki/importing/noteimp.py:185
 msgid "Empty cards found. Please run Tools>Empty Cards."
-msgstr ""
+msgstr "Karta huts aurkitutakoak. Mesedez, exekutatu Tresnak> Karta Hutsak"
 
 #: ../dtop/anki/importing/noteimp.py:133
 #, python-format
 msgid "Empty first field: %s"
-msgstr ""
+msgstr "Hustu lehenengo eremua: %s"
 
 #: ../dtop/aqt/forms/browser.py:308
 msgid "End"
-msgstr ""
+msgstr "Bukatu"
 
 #: ../dtop/aqt/clayout.py:384
 #, python-format
 msgid "Enter deck to place new %s cards in, or leave blank:"
-msgstr ""
+msgstr "non %s karta berriak jarriko duen sorta sartu edo huts utzi"
 
 #: ../dtop/aqt/clayout.py:283
 #, python-format
 msgid "Enter new card position (1...%s):"
-msgstr ""
+msgstr "karta berriaren lekua sartu (1.. %s):"
 
 #: ../dtop/aqt/browser.py:1173
 msgid "Enter tags to add:"
@@ -1886,12 +1926,12 @@ msgstr "Etiketak sartu eransteko"
 
 #: ../dtop/aqt/browser.py:1194
 msgid "Enter tags to delete:"
-msgstr ""
+msgstr "Sartu ezabatzeko etiketak"
 
 #: ../dtop/aqt/downloader.py:85
 #, python-format
 msgid "Error downloading: %s"
-msgstr ""
+msgstr "Behera kargatzeko akatsa: %s"
 
 #: ../dtop/aqt/main.py:55
 #, python-format
@@ -1899,12 +1939,14 @@ msgid ""
 "Error during startup:\n"
 "%s"
 msgstr ""
+"Abiarazteko akatsa:\n"
+"%s"
 
 #: ../dtop/aqt/sync.py:187 ../dtop/aqt/sync.py:189
 msgid ""
 "Error establishing a secure connection. This is usually caused by antivirus, "
 "firewall or VPN software, or problems with your ISP."
-msgstr ""
+msgstr "Akats bat gertatu zen konexio segur bat jarririk."
 
 #: ../dtop/anki/latex.py:110
 #, python-format
@@ -1919,128 +1961,128 @@ msgstr "Errorea %s martxan jartzean"
 #: ../dtop/aqt/deckbrowser.py:271 ../dtop/aqt/exporting.py:90
 #: ../dtop/aqt/forms/exporting.py:82
 msgid "Export"
-msgstr ""
+msgstr "Esportatu"
 
 #: ../dtop/aqt/exporting.py:33
 msgid "Export..."
-msgstr ""
+msgstr "Esportatu..."
 
-#: ../dtop/anki/stdmodels.py:72 ../dtop/anki/stdmodels.py:82
+#: ../dtop/anki/stdmodels.py:73 ../dtop/anki/stdmodels.py:83
 msgid "Extra"
 msgstr "Estra"
 
 #: ../dtop/aqt/forms/main.py:169
 msgid "F"
-msgstr ""
+msgstr "F"
 
 #: ../dtop/aqt/forms/browser.py:291 ../dtop/aqt/forms/main.py:158
 msgid "F1"
-msgstr ""
+msgstr "F1"
 
 #: ../dtop/aqt/editor.py:392
 msgid "F3"
-msgstr ""
+msgstr "F3"
 
 #: ../dtop/aqt/editor.py:394
 msgid "F5"
-msgstr ""
+msgstr "F5"
 
 #: ../dtop/aqt/editor.py:379
 msgid "F7"
-msgstr ""
+msgstr "F7"
 
 #: ../dtop/aqt/editor.py:382
 msgid "F8"
-msgstr ""
+msgstr "F8"
 
 #: ../dtop/aqt/importing.py:216
 #, python-format
 msgid "Field <b>%d</b> of file is:"
-msgstr ""
+msgstr "filtxategiko  <b>%d</b> eremua da :"
 
 #: ../dtop/aqt/forms/importing.py:113
 msgid "Field mapping"
-msgstr ""
+msgstr "Eremutako korrespondentzia"
 
 #: ../dtop/aqt/fields.py:82
 msgid "Field name:"
-msgstr ""
+msgstr "Eremu izena"
 
 #: ../dtop/aqt/forms/addfield.py:86
 msgid "Field:"
-msgstr ""
+msgstr "Eremua:"
 
 #: ../dtop/aqt/fields.py:19 ../dtop/aqt/forms/changemodel.py:125
 #: ../dtop/aqt/forms/fields.py:111
 msgid "Fields"
-msgstr ""
+msgstr "Eremuak"
 
 #: ../dtop/aqt/fields.py:22
 #, python-format
 msgid "Fields for %s"
-msgstr ""
+msgstr "%s-ko eremuak"
 
 #: ../dtop/aqt/importing.py:140
 #, python-format
 msgid "Fields separated by: %s"
-msgstr ""
+msgstr "%s-(e)k banatzen dituen eremuak"
 
 #: ../dtop/aqt/editor.py:359 ../dtop/aqt/models.py:43
 msgid "Fields..."
-msgstr ""
+msgstr "Eremuak..."
 
 #: ../dtop/aqt/forms/browser.py:299
 msgid "Fil&ters"
-msgstr ""
+msgstr "Iragazke&tak"
 
 #: ../dtop/anki/importing/anki1.py:20
 msgid "File is invalid. Please restore from backup."
-msgstr ""
+msgstr "Fitxategia baliogabea da. Mesedez, babeskopiatik  legengoratu"
 
 #: ../dtop/aqt/upgrade.py:256
 msgid "File was missing."
-msgstr ""
+msgstr "Fitxategia falta zen"
 
 #: ../dtop/aqt/forms/dyndconf.py:96
 msgid "Filter"
-msgstr ""
+msgstr "Iragazia"
 
 #: ../dtop/aqt/forms/studydeck.py:57
 msgid "Filter:"
-msgstr ""
+msgstr "Iragazkia:"
 
 #: ../dtop/aqt/browser.py:911
 msgid "Filtered"
-msgstr ""
+msgstr "Iragazia"
 
 #: ../dtop/aqt/main.py:784 ../dtop/aqt/main.py:786
 #, python-format
 msgid "Filtered Deck %d"
-msgstr ""
+msgstr "Sorta iragazitakoa %d"
 
 #: ../dtop/aqt/forms/browser.py:303
 msgid "Find &Duplicates..."
-msgstr ""
+msgstr "Aurkitu bizkoitutak"
 
 #: ../dtop/aqt/forms/finddupes.py:73
 msgid "Find Duplicates"
-msgstr ""
+msgstr "Bilatu bikoiztuak"
 
 #: ../dtop/aqt/forms/browser.py:296
 msgid "Find and Re&place..."
-msgstr ""
+msgstr "Aurkitu eta  ordeztu"
 
 #: ../dtop/aqt/browser.py:1349 ../dtop/aqt/forms/findreplace.py:79
 msgid "Find and Replace"
-msgstr ""
+msgstr "Bilatu eta ordeztu"
 
 #: ../dtop/aqt/reviewer.py:76
 msgid "Finish"
-msgstr ""
+msgstr "Bukatu"
 
 #: ../dtop/aqt/forms/browser.py:305
 msgid "First Card"
-msgstr ""
+msgstr "Lehengo karta"
 
 #: ../dtop/anki/stats.py:34
 msgid "First Review"
@@ -2049,39 +2091,39 @@ msgstr "Lehen berrikuspena"
 #: ../dtop/anki/importing/noteimp.py:114
 #, python-format
 msgid "First field matched: %s"
-msgstr ""
+msgstr "bat datorren lehen eremua : %s"
 
-#: ../dtop/anki/collection.py:756 ../dtop/anki/collection.py:767
+#: ../dtop/anki/collection.py:757 ../dtop/anki/collection.py:768
 #, python-format
 msgid "Fixed %d card with invalid properties."
 msgid_plural "Fixed %d cards with invalid properties."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Ezaugarri baliogabe dauzkan %d karta finkatuta"
+msgstr[1] "Ezaugarri baliogabe dauzkan %d karta finkatutak"
 
-#: ../dtop/anki/collection.py:701
+#: ../dtop/anki/collection.py:702
 msgid "Fixed AnkiDroid deck override bug."
-msgstr ""
+msgstr "AnkiDroid sorta ordezteko zorria finkatuta da."
 
-#: ../dtop/anki/collection.py:707
+#: ../dtop/anki/collection.py:708
 #, python-format
 msgid "Fixed note type: %s"
-msgstr ""
+msgstr "ohar mota finkatuta : %s"
 
 #: ../dtop/aqt/clayout.py:166
 msgid "Flip"
-msgstr ""
+msgstr "alderantzikatu"
 
 #: ../dtop/aqt/profiles.py:160
 msgid "Folder already exists."
-msgstr ""
+msgstr "Jadanik direktorioa existitzen da"
 
 #: ../dtop/aqt/forms/addfield.py:87
 msgid "Font:"
-msgstr ""
+msgstr "Letra-tipoa:"
 
 #: ../dtop/aqt/forms/modelopts.py:73
 msgid "Footer"
-msgstr ""
+msgstr "Oina"
 
 #: ../dtop/anki/latex.py:84
 #, python-format
@@ -2090,6 +2132,9 @@ msgid ""
 "placing the command in a different package, and importing that package in "
 "the LaTeX header instead."
 msgstr ""
+"Segurtasunagatik, '%s' kartetan sartzea  debekatuta dago. Alabaina, erabil "
+"dezakezu beste pakete batean kommandoa sartzerik eta gero LateX goiburukoan "
+"pakete hori inportaŧzea beharrean."
 
 #: ../dtop/anki/stats.py:217
 msgid "Forecast"
@@ -2097,57 +2142,49 @@ msgstr "Iragarpena"
 
 #: ../dtop/aqt/forms/preview.py:50 ../dtop/aqt/forms/template.py:117
 msgid "Form"
-msgstr ""
-
-#: ../dtop/anki/stdmodels.py:60
-msgid "Forward & Optional Reverse"
-msgstr ""
-
-#: ../dtop/anki/stdmodels.py:42
-msgid "Forward & Reverse"
-msgstr ""
+msgstr "Forma"
 
 #: ../dtop/aqt/browser.py:1418
 #, python-format
 msgid "Found %(a)s across %(b)s."
-msgstr ""
+msgstr "Found %(a)s across %(b)s%(b)s -en zehar %(a)s aurkituta"
 
 #: ../dtop/anki/stdmodels.py:16 ../dtop/anki/stdmodels.py:21
 #: ../dtop/anki/stdmodels.py:38 ../dtop/anki/stdmodels.py:56
 #: ../dtop/aqt/forms/addfield.py:85
 msgid "Front"
-msgstr ""
+msgstr "Aurrea"
 
 #: ../dtop/aqt/forms/preview.py:51
 msgid "Front Preview"
-msgstr ""
+msgstr "Aurreko aurreikustea"
 
 #: ../dtop/aqt/forms/template.py:118
 msgid "Front Template"
-msgstr ""
+msgstr "Aurreko txantxiloia"
 
 #: ../dtop/aqt/forms/dconf.py:383
 msgid "General"
-msgstr ""
+msgstr "Orokorra"
 
 #: ../dtop/anki/latex.py:111
 #, python-format
 msgid "Generated file: %s"
-msgstr ""
+msgstr "fitxategi sortua : %s"
 
 #: ../dtop/anki/stats.py:775
 #, python-format
 msgid "Generated on %s"
-msgstr ""
+msgstr "%s-(e)an sortuta"
 
 #: ../dtop/aqt/deckbrowser.py:339
 msgid "Get Shared"
-msgstr ""
+msgstr "partekatuta lortu"
 
 #: ../dtop/aqt/reviewer.py:646 ../dtop/aqt/reviewer.py:648
 #: ../dtop/aqt/reviewer.py:650
 msgid "Good"
-msgstr ""
+msgstr "Ondo"
 
 #: ../dtop/aqt/forms/dconf.py:351
 msgid "Graduating interval"
@@ -2155,11 +2192,11 @@ msgstr ""
 
 #: ../dtop/aqt/forms/edithtml.py:48
 msgid "HTML Editor"
-msgstr ""
+msgstr "HTML editorea"
 
 #: ../dtop/aqt/reviewer.py:650
 msgid "Hard"
-msgstr ""
+msgstr "Gogorra"
 
 #: ../dtop/anki/latex.py:118
 msgid "Have you installed latex and dvipng?"
@@ -2167,28 +2204,28 @@ msgstr "latex eta dvipng instalatu dituzu?"
 
 #: ../dtop/aqt/forms/modelopts.py:72
 msgid "Header"
-msgstr ""
+msgstr "Goiburua"
 
 #: ../dtop/aqt/addcards.py:65 ../dtop/aqt/clayout.py:156
 #: ../dtop/aqt/utils.py:120 ../dtop/aqt/utils.py:121
 msgid "Help"
-msgstr ""
+msgstr "Laguntza"
 
 #: ../dtop/anki/stats.py:730
 msgid "Highest ease"
-msgstr ""
+msgstr "erraztasun handiena"
 
 #: ../dtop/aqt/addcards.py:72
 msgid "History"
-msgstr ""
+msgstr "Historia"
 
 #: ../dtop/aqt/forms/browser.py:306
 msgid "Home"
-msgstr ""
+msgstr "Direktorio Pertsonala"
 
 #: ../dtop/anki/stats.py:674
 msgid "Hourly Breakdown"
-msgstr ""
+msgstr "ordu-zatiketa"
 
 #: ../dtop/anki/stats.py:350
 msgid "Hours"
@@ -2202,10 +2239,11 @@ msgstr "30 berrikuspen baino gutxiagoko orduak ez dira erakusten."
 msgid ""
 "If you have contributed and are not on this list, please get in touch."
 msgstr ""
+"parte hartu baduzu eta zerrenda honetan ez bazaude, berria eman mesedez"
 
 #: ../dtop/anki/stats.py:385
 msgid "If you studied every day"
-msgstr ""
+msgstr "egunero ikasi baduzu"
 
 #: ../dtop/aqt/forms/dconf.py:378
 msgid "Ignore answer times longer than"
@@ -2213,11 +2251,11 @@ msgstr ""
 
 #: ../dtop/aqt/forms/findreplace.py:84
 msgid "Ignore case"
-msgstr ""
+msgstr "Ezikusi maius./minus."
 
 #: ../dtop/aqt/importing.py:37
 msgid "Ignore field"
-msgstr ""
+msgstr "Ezikusi egin eremuari"
 
 #: ../dtop/aqt/forms/importing.py:110
 msgid "Ignore lines where first field matches existing note"
@@ -2225,37 +2263,38 @@ msgstr ""
 
 #: ../dtop/aqt/update.py:61
 msgid "Ignore this update"
-msgstr ""
+msgstr "Ezikusi egin eguneratze honi"
 
 #: ../dtop/aqt/importing.py:83 ../dtop/aqt/importing.py:159
 #: ../dtop/aqt/importing.py:265 ../dtop/aqt/forms/changemap.py:52
 #: ../dtop/aqt/forms/importing.py:105
 msgid "Import"
-msgstr ""
+msgstr "Inportatu"
 
 #: ../dtop/aqt/deckbrowser.py:341
 msgid "Import File"
-msgstr ""
+msgstr "Inportatu fitxategia"
 
 #: ../dtop/aqt/forms/importing.py:111
 msgid "Import even if existing note has same first field"
 msgstr ""
+"lehen eremu berea daukan ohar existitua bat dagoen arren, inportatzen da ?"
 
 #: ../dtop/aqt/importing.py:166 ../dtop/aqt/importing.py:342
 msgid "Import failed.\n"
-msgstr ""
+msgstr "Inportatzea huts eginda\n"
 
 #: ../dtop/aqt/importing.py:306
 msgid "Import failed. Debugging info:\n"
-msgstr ""
+msgstr "inportatzea huts eginda. Arazketako informazioa :\n"
 
 #: ../dtop/aqt/forms/importing.py:106
 msgid "Import options"
-msgstr ""
+msgstr "Inportatzeko aukerak"
 
 #: ../dtop/aqt/importing.py:178
 msgid "Importing complete."
-msgstr ""
+msgstr "inportatzea osatuta"
 
 #: ../dtop/aqt/main.py:946
 msgid "In media folder but not used by any cards:"
@@ -2282,19 +2321,19 @@ msgstr ""
 
 #: ../dtop/aqt/forms/exporting.py:86
 msgid "Include media"
-msgstr ""
+msgstr "Sartu euskarria"
 
 #: ../dtop/aqt/forms/exporting.py:85
 msgid "Include scheduling information"
-msgstr ""
+msgstr "Sartu antolaketako informazioa"
 
 #: ../dtop/aqt/forms/exporting.py:87
 msgid "Include tags"
-msgstr ""
+msgstr "Sartu etiketak"
 
 #: ../dtop/aqt/forms/customstudy.py:109
 msgid "Increase today's new card limit"
-msgstr ""
+msgstr "Gaurko karta berrietan muga handitu"
 
 #: ../dtop/aqt/customstudy.py:58
 msgid "Increase today's new card limit by"
@@ -2310,100 +2349,102 @@ msgstr ""
 
 #: ../dtop/anki/consts.py:83
 msgid "Increasing intervals"
-msgstr ""
+msgstr "tarteak handitik"
 
 #: ../dtop/aqt/browser.py:1713
 msgid "Info"
-msgstr ""
+msgstr "Informazioa"
 
 #: ../dtop/aqt/forms/getaddons.py:59
 msgid "Install Add-on"
-msgstr ""
+msgstr "Hedadura  instalatu"
 
 #: ../dtop/aqt/forms/setlang.py:51
 msgid "Interface language:"
-msgstr ""
+msgstr "Interfazeko hizkuntza"
 
 #: ../dtop/anki/stats.py:48 ../dtop/aqt/browser.py:489
 #: ../dtop/aqt/browser.py:905
 msgid "Interval"
-msgstr ""
+msgstr "Denbora-tartea"
 
 #: ../dtop/aqt/forms/dconf.py:361
 msgid "Interval modifier"
-msgstr ""
+msgstr "tarte aldatzaile"
 
 #: ../dtop/anki/stats.py:526
 msgid "Intervals"
-msgstr ""
+msgstr "Tarteak"
 
 #: ../dtop/aqt/downloader.py:18 ../dtop/aqt/downloader.py:83
 msgid "Invalid code."
-msgstr ""
+msgstr "Kode baliogabea."
 
 #: ../dtop/aqt/main.py:940
 msgid "Invalid encoding; please rename:"
-msgstr ""
+msgstr "Kodetze baliogabea; berrizendatu mesedez :"
 
 #: ../dtop/aqt/importing.py:333
 msgid "Invalid file. Please restore from backup."
-msgstr ""
+msgstr "Fitxategia baliogabea. Mesedez, babeskopiatik lehengoratu."
 
 #: ../dtop/aqt/main.py:163 ../dtop/aqt/main.py:187
 msgid "Invalid password."
-msgstr ""
+msgstr "pasahitza baliogabea"
 
 #: ../dtop/aqt/main.py:882
 msgid ""
 "Invalid property found on card. Please use Tools>Check Database, and if the "
 "problem comes up again, please ask on the support site."
 msgstr ""
+"kartan ezaugarri baliogabe bat dago. Mesedez erabili Tresnak> Egiaztatu Datu-"
+"basea eta arazoak agertzen bada berriro, Anki webgunean galdetu"
 
 #: ../dtop/aqt/browser.py:1360
 msgid "Invalid regular expression."
-msgstr ""
+msgstr "Adierazpen erregularra baliogabea."
 
 #: ../dtop/aqt/reviewer.py:685
 msgid "It has been suspended."
-msgstr ""
+msgstr "zintzilikatuta zegoen"
 
 #: ../dtop/aqt/editor.py:369
 msgid "Italic text (Ctrl+I)"
-msgstr ""
+msgstr "textu italikoa (Ktrl + I)"
 
 #: ../dtop/aqt/webview.py:148
 #, python-format
 msgid "JS error on line %(a)d: %(b)s"
-msgstr ""
+msgstr "JS akats bat dago lerroan %(a)d: %(b)s"
 
 #: ../dtop/aqt/editor.py:638
 msgid "Jump to tags with Ctrl+Shift+T"
-msgstr ""
+msgstr "Krtl+Shift+T etiketetara joateko"
 
 #: ../dtop/aqt/forms/preferences.py:237
 msgid "Keep"
-msgstr ""
+msgstr "Gorde"
 
 #: ../dtop/aqt/editor.py:928 ../dtop/aqt/forms/modelopts.py:74
 msgid "LaTeX"
-msgstr ""
+msgstr "LaTeX"
 
 #: ../dtop/aqt/editor.py:931
 msgid "LaTeX equation"
-msgstr ""
+msgstr "LaTeX ekuazioa"
 
 #: ../dtop/aqt/editor.py:934
 msgid "LaTeX math env."
-msgstr ""
+msgstr "Latex Math  ingurunea"
 
 #: ../dtop/anki/stats.py:51 ../dtop/aqt/browser.py:492
 #: ../dtop/aqt/forms/dconf.py:377
 msgid "Lapses"
-msgstr ""
+msgstr "Hutsegiteak"
 
 #: ../dtop/aqt/forms/browser.py:307
 msgid "Last Card"
-msgstr ""
+msgstr "Karta azkena"
 
 #: ../dtop/anki/stats.py:35
 msgid "Latest Review"
@@ -2434,27 +2475,27 @@ msgstr "Ikasten"
 
 #: ../dtop/aqt/browser.py:809
 msgid "Leech"
-msgstr ""
+msgstr "Neketsua"
 
 #: ../dtop/aqt/forms/dconf.py:371
 msgid "Leech action"
-msgstr ""
+msgstr "Neketsuko tratamendua"
 
 #: ../dtop/aqt/forms/dconf.py:369
 msgid "Leech threshold"
-msgstr ""
+msgstr "Neketsua izateko ataria"
 
 #: ../dtop/anki/consts.py:75
 msgid "Left"
-msgstr ""
+msgstr "Ezkerra"
 
 #: ../dtop/aqt/forms/dyndconf.py:97
 msgid "Limit to"
-msgstr ""
+msgstr "Mugatu hona:"
 
 #: ../dtop/aqt/utils.py:17
 msgid "Loading..."
-msgstr ""
+msgstr "Kargatzen..."
 
 #: ../dtop/aqt/preferences.py:145
 msgid "Lock account with password, or leave blank:"
@@ -2466,7 +2507,7 @@ msgstr ""
 
 #: ../dtop/aqt/forms/finddupes.py:75
 msgid "Look in field:"
-msgstr ""
+msgstr "beitu eremuan :"
 
 #: ../dtop/anki/stats.py:728
 msgid "Lowest ease"
@@ -2474,11 +2515,11 @@ msgstr ""
 
 #: ../dtop/aqt/modelchooser.py:64
 msgid "Manage"
-msgstr ""
+msgstr "Kudeatu"
 
 #: ../dtop/aqt/forms/main.py:170
 msgid "Manage Note Types..."
-msgstr ""
+msgstr "ohar motakoak kudeatu..."
 
 #: ../dtop/aqt/importing.py:30
 #, python-format
@@ -2487,45 +2528,45 @@ msgstr ""
 
 #: ../dtop/aqt/importing.py:36
 msgid "Map to Tags"
-msgstr ""
+msgstr "Etiketeekin kidetu"
 
 #: ../dtop/aqt/browser.py:1715
 msgid "Mark"
-msgstr ""
+msgstr "Markatu"
 
 #: ../dtop/aqt/reviewer.py:694
 msgid "Mark Note"
-msgstr ""
+msgstr "Oharra markatu"
 
 #: ../dtop/aqt/browser.py:1716
 msgid "Mark Note (Ctrl+K)"
-msgstr ""
+msgstr "Oharra markatu (Ktrl+K)"
 
 #: ../dtop/aqt/browser.py:807
 msgid "Marked"
-msgstr ""
+msgstr "Markatua"
 
 #: ../dtop/anki/stats.py:209 ../dtop/anki/stats.py:327
 #: ../dtop/anki/stats.py:341 ../dtop/anki/stats.py:581
 #: ../dtop/anki/stats.py:714
 msgid "Mature"
-msgstr ""
+msgstr "heldua"
 
 #: ../dtop/aqt/forms/dconf.py:363
 msgid "Maximum interval"
-msgstr ""
+msgstr "denbora-tarte handiena"
 
 #: ../dtop/aqt/forms/dconf.py:362
 msgid "Maximum reviews/day"
-msgstr ""
+msgstr "Genieneko berrikuspen/egun"
 
 #: ../dtop/aqt/editor.py:756
 msgid "Media"
-msgstr ""
+msgstr "Euskarria"
 
 #: ../dtop/aqt/forms/dconf.py:372
 msgid "Minimum interval"
-msgstr ""
+msgstr "Denbora-tarte txikiena"
 
 #: ../dtop/anki/stats.py:347
 msgid "Minutes"
@@ -2541,7 +2582,7 @@ msgstr "Mnemosyne 2.0 karta-sorta (*.db)"
 
 #: ../dtop/aqt/clayout.py:170 ../dtop/aqt/reviewer.py:596
 msgid "More"
-msgstr ""
+msgstr "Gehiago"
 
 #: ../dtop/anki/consts.py:85
 msgid "Most lapses"
@@ -2553,7 +2594,7 @@ msgstr ""
 
 #: ../dtop/aqt/browser.py:1719
 msgid "Move To Deck (Ctrl+D)"
-msgstr ""
+msgstr "Sortan jarri (Ktrl + D)"
 
 #: ../dtop/aqt/forms/setgroup.py:50
 msgid "Move cards to deck:"
@@ -2561,19 +2602,19 @@ msgstr ""
 
 #: ../dtop/aqt/browser.py:821
 msgid "My Searches"
-msgstr ""
+msgstr "Nire bilaketak"
 
 #: ../dtop/aqt/forms/browser.py:284
 msgid "N&ote"
-msgstr ""
+msgstr "&Oharra"
 
 #: ../dtop/aqt/main.py:177 ../dtop/aqt/main.py:193
 msgid "Name exists."
-msgstr ""
+msgstr "Izena existitzen da jadanik."
 
 #: ../dtop/aqt/deckbrowser.py:54
 msgid "Name for deck:"
-msgstr ""
+msgstr "Sortarako izena"
 
 #: ../dtop/aqt/main.py:173 ../dtop/aqt/models.py:86
 msgid "Name:"
@@ -2599,7 +2640,7 @@ msgstr "Bilduman karta berriak: %s"
 
 #: ../dtop/aqt/forms/customstudy.py:119
 msgid "New cards only"
-msgstr ""
+msgstr "Soilik karta berriak"
 
 #: ../dtop/aqt/forms/dconf.py:352
 msgid "New cards/day"
@@ -2657,7 +2698,7 @@ msgstr ""
 
 #: ../dtop/aqt/browser.py:494
 msgid "Note"
-msgstr ""
+msgstr "Oharra"
 
 #: ../dtop/anki/stats.py:63
 msgid "Note ID"
@@ -2712,11 +2753,11 @@ msgstr ""
 
 #: ../dtop/aqt/browser.py:1589
 msgid "Nothing"
-msgstr ""
+msgstr "Ezer ez"
 
 #: ../dtop/aqt/customstudy.py:49
 msgid "OK"
-msgstr ""
+msgstr "Ongi"
 
 #: ../dtop/anki/consts.py:81
 msgid "Oldest seen first"
@@ -2806,7 +2847,7 @@ msgstr ""
 
 #: ../dtop/aqt/sync.py:212 ../dtop/aqt/forms/profiles.py:87
 msgid "Password:"
-msgstr ""
+msgstr "Pasahitza"
 
 #: ../dtop/aqt/preferences.py:156
 msgid "Passwords didn't match"
@@ -2855,7 +2896,7 @@ msgid ""
 "audio device."
 msgstr ""
 
-#: ../dtop/anki/collection.py:529
+#: ../dtop/anki/collection.py:530
 #, python-format
 msgid "Please edit this note and add some cloze deletions. (%s)"
 msgstr ""
@@ -3101,7 +3142,7 @@ msgstr ""
 msgid "Reverted to state prior to '%s'."
 msgstr ""
 
-#: ../dtop/anki/collection.py:610 ../dtop/aqt/browser.py:805
+#: ../dtop/anki/collection.py:611 ../dtop/aqt/browser.py:805
 #: ../dtop/aqt/browser.py:911
 msgid "Review"
 msgstr "Berrikusi"
@@ -3480,7 +3521,7 @@ msgstr ""
 msgid "Target field:"
 msgstr ""
 
-#: ../dtop/anki/stdmodels.py:69
+#: ../dtop/anki/stdmodels.py:70
 msgid "Text"
 msgstr "Testua"
 
@@ -3780,7 +3821,7 @@ msgstr "Fitxategi-formatu ezezaguna."
 
 #: ../dtop/anki/stats.py:716
 msgid "Unseen"
-msgstr ""
+msgstr "Ikusi gabe"
 
 #: ../dtop/aqt/forms/importing.py:109
 msgid "Update existing notes when first field matches"
@@ -3797,7 +3838,7 @@ msgstr "Bertsio-berritzea osatuta"
 
 #: ../dtop/aqt/upgrade.py:89
 msgid "Upgrade Wizard"
-msgstr ""
+msgstr "Eguneratzeko morroia"
 
 #: ../dtop/aqt/upgrade.py:159
 msgid "Upgrading"
@@ -3902,7 +3943,7 @@ msgstr ""
 #: ../dtop/aqt/deckbrowser.py:175
 #, python-format
 msgid "You have a lot of decks. Please see %(a)s. %(b)s"
-msgstr ""
+msgstr "sorta asko dauzkazu. Mesedez ikusi %(a)s. %(b)s"
 
 #: ../dtop/aqt/reviewer.py:776
 msgid "You haven't recorded your voice yet."
@@ -3915,7 +3956,7 @@ msgstr "Gutxienez zutabe bat izan behar duzu."
 #: ../dtop/anki/stats.py:210 ../dtop/anki/stats.py:328
 #: ../dtop/anki/stats.py:342 ../dtop/anki/stats.py:580
 msgid "Young"
-msgstr ""
+msgstr "Gazte"
 
 #: ../dtop/anki/stats.py:715
 msgid "Young+Learn"
@@ -3948,16 +3989,20 @@ msgid ""
 "\n"
 "Debug info:\n"
 msgstr ""
+"Zure bilduma ustel da. Mesedez, sortu profil berri bat eta nola babeskopia "
+"automatiko batetik lehenaratu ikusi eskuliburuan\n"
 
 #: ../dtop/aqt/sync.py:266
 msgid ""
 "Your collection is in an inconsistent state. Please run Tools>Check "
 "Database, then sync again."
 msgstr ""
+"zure bilduma ez da egoera trinkoa. Mesedez exekutatu Tresnak>Egiaztatu Datu-"
+"basea eta Sinkronizatu berriro"
 
 #: ../dtop/aqt/sync.py:185
 msgid "Your collection or a media file is too large to sync."
-msgstr ""
+msgstr "zure bilduma edo media fitxategi bat handiegia sinkronizatzeko"
 
 #: ../dtop/aqt/sync.py:65
 msgid ""
@@ -3992,7 +4037,7 @@ msgstr "[karta-sortarik ez]"
 
 #: ../dtop/aqt/forms/preferences.py:238
 msgid "backups"
-msgstr ""
+msgstr "segurtasun kopiak"
 
 #: ../dtop/anki/stats.py:296 ../dtop/aqt/customstudy.py:45
 msgid "cards"
@@ -4033,7 +4078,7 @@ msgstr "Sortko bizitza"
 msgid "duplicate"
 msgstr "bikoiztua"
 
-#: ../dtop/anki/collection.py:530
+#: ../dtop/anki/collection.py:531
 msgid "help"
 msgstr "laguntza"
 

@@ -3,17 +3,17 @@ msgid ""
 msgstr ""
 "Project-Id-Version: 0.9.9.8.4\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2014-10-19 17:00+0900\n"
-"PO-Revision-Date: 2014-08-29 12:41+0000\n"
-"Last-Translator: Anton Melnikov <Skilrex@live.ru>\n"
+"POT-Creation-Date: 2014-10-24 16:39+0900\n"
+"PO-Revision-Date: 2015-01-14 09:40+0000\n"
+"Last-Translator: siasteaw <siasteaw@squizzy.de>\n"
 "Language-Team: JKL\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
 "n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
-"X-Launchpad-Export-Date: 2014-10-20 06:22+0000\n"
-"X-Generator: Launchpad (build 17196)\n"
+"X-Launchpad-Export-Date: 2015-01-15 05:37+0000\n"
+"X-Generator: Launchpad (build 17303)\n"
 "Language: ru\n"
 
 #: ../dtop/aqt/sound.py:18
@@ -145,15 +145,17 @@ msgstr[2] "%d групп"
 #, python-format
 msgid "%d media change to upload"
 msgid_plural "%d media changes to upload"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "загрузить изменения в %d медиефайле"
+msgstr[1] "загрузить изменения в %d медиефайлах"
+msgstr[2] "загрузить изменения в %d медиефайлах"
 
 #: ../dtop/anki/sync.py:848
 #, python-format
 msgid "%d media file downloaded"
 msgid_plural "%d media files downloaded"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d медиафайл загружен"
+msgstr[1] "%d медиафайлы загружены"
+msgstr[2] "%d медиафайл загружен"
 
 #: ../dtop/aqt/browser.py:1417 ../dtop/aqt/browser.py:1423
 #: ../dtop/aqt/fields.py:97 ../dtop/aqt/models.py:72
@@ -176,15 +178,17 @@ msgstr[2] "%d записей добавлено"
 #, python-format
 msgid "%d note deleted."
 msgid_plural "%d notes deleted."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d запись удалена."
+msgstr[1] "%d записи удалены."
+msgstr[2] "%d записей удалены."
 
 #: ../dtop/aqt/exporting.py:119
 #, python-format
 msgid "%d note exported."
 msgid_plural "%d notes exported."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d запись экспортирована."
+msgstr[1] "%d записи экспортированы."
+msgstr[2] "%d записей экспортированы."
 
 #: ../dtop/anki/importing/mnemo.py:91
 #, python-format
@@ -198,8 +202,9 @@ msgstr[2] "%d записей импортировано."
 #, python-format
 msgid "%d note unchanged"
 msgid_plural "%d notes unchanged"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d заметка не изменина"
+msgstr[1] "%d заметки не изменини"
+msgstr[2] "%d заметок не изменино"
 
 #: ../dtop/anki/importing/noteimp.py:199
 #, python-format
@@ -228,7 +233,7 @@ msgstr[2] "%d выбрано"
 #: ../dtop/aqt/exporting.py:77
 #, python-format
 msgid "%s already exists in your home directory. Overwrite it?"
-msgstr ""
+msgstr "%s уже существует в вашей домашней директории. Перезаписать его?"
 
 #: ../dtop/aqt/exporting.py:79
 #, python-format
@@ -704,16 +709,16 @@ msgstr ""
 #: ../dtop/aqt/exporting.py:111
 #, python-format
 msgid "A file called %s was saved in your home directory."
-msgstr ""
+msgstr "Файл %s сохранён в вашей домашней директории."
 
 #: ../dtop/aqt/exporting.py:113
 #, python-format
 msgid "A file called %s was saved on your desktop."
-msgstr ""
+msgstr "Файл %s сохранён на рабочем столе."
 
 #: ../dtop/anki/decks.py:240
 msgid "A filtered deck cannot have subdecks."
-msgstr ""
+msgstr "Профильтрованная колода не может иметь суб-колод."
 
 #: ../dtop/aqt/sync.py:131
 msgid ""
@@ -857,6 +862,20 @@ msgid ""
 "It's a good idea to run Tools>Check Database to ensure your collection is "
 "not corrupt.\n"
 msgstr ""
+"Произошла ошибка при обращении к базе данных.\n"
+"\n"
+"Возможные причины:\n"
+"\n"
+"- Антивирус, брандмауэр, резервное копирование, или программное обеспечение "
+"для синхронизации может быть мешает Анки. Попробуйте отключить такие "
+"программы и посмотреть, если проблема исчезнет.\n"
+"- Ваш диск переполнен.\n"
+"- Документы/папка Анки может быть на сетевом диске.\n"
+"- Файлы в документах / папке Анки могут быть не доступнымы к записи.\n"
+"- Ваш жесткий диск может иметь ошибки.\n"
+"\n"
+"Хорошая идея будеть запустить Инструменты(Tools) > Проверти базу данных "
+"чтобы обеспечить что ваша коллекция не поврежденa.\n"
 
 #: ../dtop/aqt/editor.py:842
 #, python-format
@@ -956,7 +975,7 @@ msgid ""
 "source."
 msgstr ""
 "Anki — это дружелюбная, интеллектуальная обучающая система, основанная на "
-"методе «интервалов и повторений». Полностью бесплатная, с открытым исходным "
+"методе «интервальных повторений». Полностью бесплатная, с открытым исходным "
 "кодом."
 
 #: ../dtop/aqt/about.py:23
@@ -1109,11 +1128,11 @@ msgstr "Резервные копии"
 msgid "Basic"
 msgstr "Основная"
 
-#: ../dtop/anki/stdmodels.py:35
+#: ../dtop/anki/stdmodels.py:35 ../dtop/anki/stdmodels.py:42
 msgid "Basic (and reversed card)"
 msgstr "Основная (+ обратные карточки)"
 
-#: ../dtop/anki/stdmodels.py:50
+#: ../dtop/anki/stdmodels.py:50 ../dtop/anki/stdmodels.py:60
 msgid "Basic (optional reversed card)"
 msgstr "Основная (обратные по выбору)"
 
@@ -1362,8 +1381,8 @@ msgstr "Закрыть"
 msgid "Close and lose current input?"
 msgstr "Закрыть и потерять данный ввод?"
 
-#: ../dtop/anki/stdmodels.py:67 ../dtop/anki/stdmodels.py:74
-#: ../dtop/anki/stdmodels.py:87 ../dtop/anki/storage.py:190
+#: ../dtop/anki/stdmodels.py:68 ../dtop/anki/stdmodels.py:75
+#: ../dtop/anki/stdmodels.py:88 ../dtop/anki/storage.py:190
 msgid "Cloze"
 msgstr "Пропуски"
 
@@ -1375,7 +1394,7 @@ msgstr "Заполнение пропусков (Ctrl+Shift+C)"
 msgid "Code:"
 msgstr "Код:"
 
-#: ../dtop/anki/collection.py:686
+#: ../dtop/anki/collection.py:687
 msgid "Collection is corrupt. Please see the manual."
 msgstr ""
 "Коллекция повреждена.  Пожалуйста, обратитесь к руководству пользователя."
@@ -1549,7 +1568,7 @@ msgstr "Ctrl+Shift+M"
 
 #: ../dtop/aqt/forms/main.py:171
 msgid "Ctrl+Shift+N"
-msgstr ""
+msgstr "Ctrl+Shift+N"
 
 #: ../dtop/aqt/browser.py:396 ../dtop/aqt/forms/browser.py:272
 #: ../dtop/aqt/forms/main.py:160
@@ -1621,7 +1640,7 @@ msgstr "Настроить поля"
 msgid "Cut"
 msgstr "Вырезать"
 
-#: ../dtop/anki/collection.py:794
+#: ../dtop/anki/collection.py:795
 msgid "Database rebuilt and optimized."
 msgstr "База данных перестроена и оптимизирована."
 
@@ -1739,7 +1758,7 @@ msgstr "Удалить неиспользуемые медиа-файлы?"
 msgid "Delete..."
 msgstr "Удалить..."
 
-#: ../dtop/anki/collection.py:747
+#: ../dtop/anki/collection.py:748
 #, python-format
 msgid "Deleted %d card with missing note."
 msgid_plural "Deleted %d cards with missing note."
@@ -1747,7 +1766,7 @@ msgstr[0] "Удалена %d карточка с отсутствующей за
 msgstr[1] "Удалены %d карточки с отсутствующей записью."
 msgstr[2] "Удалено %d карточек с отсутствующей записью."
 
-#: ../dtop/anki/collection.py:716
+#: ../dtop/anki/collection.py:717
 #, python-format
 msgid "Deleted %d card with missing template."
 msgid_plural "Deleted %d cards with missing template."
@@ -1755,7 +1774,7 @@ msgstr[0] "Удалена %d карточка с отсутствующим ша
 msgstr[1] "Удалены %d карточки с отсутствующим шаблоном."
 msgstr[2] "Удалено %d карточек с отсутствующим шаблоном."
 
-#: ../dtop/anki/collection.py:692
+#: ../dtop/anki/collection.py:693
 #, python-format
 msgid "Deleted %d note with missing note type."
 msgid_plural "Deleted %d notes with missing note type."
@@ -1763,7 +1782,7 @@ msgstr[0] "Удалена %d запись с отсутствующим типо
 msgstr[1] "Удалены %d записи с отсутствующим типом записи."
 msgstr[2] "Удалено %d записей с отсутсвующим типом записи."
 
-#: ../dtop/anki/collection.py:738
+#: ../dtop/anki/collection.py:739
 #, python-format
 msgid "Deleted %d note with no cards."
 msgid_plural "Deleted %d notes with no cards."
@@ -1771,7 +1790,7 @@ msgstr[0] "Удалена %d запись без карточек."
 msgstr[1] "Удалены %d записи без карточек."
 msgstr[2] "Удалено %d записей без карточек."
 
-#: ../dtop/anki/collection.py:728
+#: ../dtop/anki/collection.py:729
 #, python-format
 msgid "Deleted %d note with wrong field count."
 msgid_plural "Deleted %d notes with wrong field count."
@@ -1974,6 +1993,8 @@ msgid ""
 "Error establishing a secure connection. This is usually caused by antivirus, "
 "firewall or VPN software, or problems with your ISP."
 msgstr ""
+"Ошибка создания защищенного соединения. Это, как правило, вызвано "
+"антивирусом, брандмауэром, VPN программой , или проблемы с вашим провайдером."
 
 #: ../dtop/anki/latex.py:110
 #, python-format
@@ -1994,7 +2015,7 @@ msgstr "Экспорт, колоды в любой другой удобный �
 msgid "Export..."
 msgstr "Экспорт..."
 
-#: ../dtop/anki/stdmodels.py:72 ../dtop/anki/stdmodels.py:82
+#: ../dtop/anki/stdmodels.py:73 ../dtop/anki/stdmodels.py:83
 msgid "Extra"
 msgstr "Дополнительно"
 
@@ -2120,7 +2141,7 @@ msgstr "Увидена впервые"
 msgid "First field matched: %s"
 msgstr "Совпадение первого поля: %s"
 
-#: ../dtop/anki/collection.py:756 ../dtop/anki/collection.py:767
+#: ../dtop/anki/collection.py:757 ../dtop/anki/collection.py:768
 #, python-format
 msgid "Fixed %d card with invalid properties."
 msgid_plural "Fixed %d cards with invalid properties."
@@ -2128,11 +2149,11 @@ msgstr[0] "Исправлена %d карточка с неправильным�
 msgstr[1] "Исправлены %d карточки с неправильными свойствами."
 msgstr[2] "Исправлены %d карточек с неправильными свойствами."
 
-#: ../dtop/anki/collection.py:701
+#: ../dtop/anki/collection.py:702
 msgid "Fixed AnkiDroid deck override bug."
 msgstr "Исправлен баг с перезаписью колоды AnkiDroid"
 
-#: ../dtop/anki/collection.py:707
+#: ../dtop/anki/collection.py:708
 #, python-format
 msgid "Fixed note type: %s"
 msgstr "Исправлен тип записи: %s"
@@ -2171,14 +2192,6 @@ msgstr "Прогноз"
 #: ../dtop/aqt/forms/preview.py:50 ../dtop/aqt/forms/template.py:117
 msgid "Form"
 msgstr "Форма"
-
-#: ../dtop/anki/stdmodels.py:60
-msgid "Forward & Optional Reverse"
-msgstr "Лицевая и обратная по выбору"
-
-#: ../dtop/anki/stdmodels.py:42
-msgid "Forward & Reverse"
-msgstr "Лицевая и обратная"
 
 #: ../dtop/aqt/browser.py:1418
 #, python-format
@@ -2292,7 +2305,7 @@ msgstr "Без учёта регистра"
 
 #: ../dtop/aqt/importing.py:37
 msgid "Ignore field"
-msgstr ""
+msgstr "Игнорировать поле"
 
 #: ../dtop/aqt/forms/importing.py:110
 msgid "Ignore lines where first field matches existing note"
@@ -2378,7 +2391,7 @@ msgstr "Присоединить медиа-файлы"
 
 #: ../dtop/aqt/forms/exporting.py:85
 msgid "Include scheduling information"
-msgstr "Добавить в экспорт информацию об расписании"
+msgstr "Добавить в экспорт информацию о расписании"
 
 #: ../dtop/aqt/forms/exporting.py:87
 msgid "Include tags"
@@ -2658,7 +2671,7 @@ msgstr "Переместить карточки в колоду:"
 
 #: ../dtop/aqt/browser.py:821
 msgid "My Searches"
-msgstr ""
+msgstr "Поисковые запросы"
 
 #: ../dtop/aqt/forms/browser.py:284
 msgid "N&ote"
@@ -2826,7 +2839,7 @@ msgstr "Сначала старейшие"
 
 #: ../dtop/aqt/forms/preferences.py:233
 msgid "On next sync, force changes in one direction"
-msgstr "При следующей синхронизации, перезаписать в одном направлении"
+msgstr "При следующей синхронизации перезаписать в одном направлении"
 
 #: ../dtop/anki/importing/noteimp.py:212
 msgid ""
@@ -2964,7 +2977,7 @@ msgstr ""
 "Пожалуйста, подсоедините микрофон и убедитесь, что другие программы не "
 "используют это аудиоустройтво."
 
-#: ../dtop/anki/collection.py:529
+#: ../dtop/anki/collection.py:530
 #, python-format
 msgid "Please edit this note and add some cloze deletions. (%s)"
 msgstr ""
@@ -3136,7 +3149,7 @@ msgstr "Помнить последние введённые данные"
 #: ../dtop/aqt/browser.py:1839
 #, python-format
 msgid "Remove \"%s\" from your saved searches?"
-msgstr ""
+msgstr "Удалить \"%s\" из сохранённых запросов?"
 
 #: ../dtop/aqt/browser.py:1723
 msgid "Remove Tags"
@@ -3148,7 +3161,7 @@ msgstr "Удалить форматирование (Ctrl+R)"
 
 #: ../dtop/aqt/browser.py:1840
 msgid "Remove search"
-msgstr ""
+msgstr "Удалить запрос"
 
 #: ../dtop/aqt/clayout.py:145
 msgid ""
@@ -3218,7 +3231,7 @@ msgstr "Направление текста справа-налево"
 msgid "Reverted to state prior to '%s'."
 msgstr "Возврат к состоянию до '%s'."
 
-#: ../dtop/anki/collection.py:610 ../dtop/aqt/browser.py:805
+#: ../dtop/anki/collection.py:611 ../dtop/aqt/browser.py:805
 #: ../dtop/aqt/browser.py:911
 msgid "Review"
 msgstr "Повторение"
@@ -3271,7 +3284,7 @@ msgstr "Сохранить картинку"
 
 #: ../dtop/aqt/browser.py:1828
 msgid "Save search"
-msgstr ""
+msgstr "Сохранить запрос"
 
 #: ../dtop/anki/stats.py:781
 #, python-format
@@ -3547,7 +3560,7 @@ msgstr "Исключённые"
 
 #: ../dtop/anki/stats.py:717
 msgid "Suspended+Buried"
-msgstr ""
+msgstr "Подвесные + Похоронение"
 
 #: ../dtop/aqt/forms/preferences.py:231
 msgid "Synchronize audio and images too"
@@ -3611,7 +3624,7 @@ msgstr "Целевая колода (Ctrl+D)"
 msgid "Target field:"
 msgstr "Целевое поле:"
 
-#: ../dtop/anki/stdmodels.py:69
+#: ../dtop/anki/stdmodels.py:70
 msgid "Text"
 msgstr "Текст"
 
@@ -3644,6 +3657,9 @@ msgid ""
 "The current search terms will be added as a new item in the sidebar.\n"
 "Search name:"
 msgstr ""
+"Текущие условия поиска будут добавлены в качестве нового пункта в боковой "
+"панели.\n"
+"Поиск по имени:"
 
 #: ../dtop/aqt/deckconf.py:124
 msgid "The default configuration can't be removed."
@@ -3692,7 +3708,7 @@ msgstr ""
 
 #: ../dtop/anki/stats.py:286
 msgid "The number of new cards you have added."
-msgstr ""
+msgstr "Количество новых карт, которые вы добавили."
 
 #: ../dtop/anki/stats.py:333
 msgid "The number of questions you have answered."
@@ -3732,9 +3748,9 @@ msgid ""
 "waiting on another device that haven't been synchronized here yet, they will "
 "be lost. Continue?"
 msgstr ""
-"Запрощеннок действие произведет полную загрузку данных следующий раз вы "
-"синхронизируете вашу коллекцию. Просмотры и другие изменения на ваших "
-"устройствах, которые не были синхронизированны, будут потерянны. Продолжить?"
+"Запрошенное действие потребует полной выгрузки данных при следующей "
+"синхронизации коллекции. Просмотры и другие изменения на ваших устройствах, "
+"которые не были синхронизированны, будут потеряны. Продолжить?"
 
 #: ../dtop/anki/stats.py:352
 msgid "The time taken to answer the questions."
@@ -3897,8 +3913,8 @@ msgid ""
 "waiting to be reviewed. For optimum memory, consider increasing\n"
 "the daily limit in the options."
 msgstr ""
-"Сегодняшний лимит просмотров был достигнет, но некоторые\n"
-"карточки еще не были просмотрены. Для оптимального запоминаня,\n"
+"Сегодняшний лимит просмотров был достигнут, но некоторые\n"
+"карточки ещё не были просмотрены.  Для оптимального запоминания\n"
 "подумайте об увеличении дневного лимита просмотров в опциях."
 
 #: ../dtop/anki/stats.py:231 ../dtop/anki/stats.py:295
@@ -4155,6 +4171,10 @@ msgid ""
 "\n"
 "Debug info:\n"
 msgstr ""
+"Ваша коллекция повреждена. Пожалуйста, создайте новый профиль и ознакомьтесь "
+"с руководством, о восстановлении из автоматической резервной копии.\n"
+"\n"
+"Отладочная информация:\n"
 
 #: ../dtop/aqt/sync.py:266
 msgid ""
@@ -4199,21 +4219,20 @@ msgid ""
 "After all devices are in sync, future reviews and added cards can be merged "
 "automatically."
 msgstr ""
-"Ваши колоды на AnkiWeb отличаются от локальной копии, и не могут быть "
-"автомотически совмещенны. Необходимо перезаписать онлайн колоды поверх "
-"локальных, или наоборот. \n"
+"Ваши колоды на AnkiWeb отличаются от локальной копии и не могут быть "
+"автоматически совмещены. Необходимо записать онлайн колоды поверх локальных, "
+"или наоборот.\n"
 "\n"
-"Если вы выберите загрузить с AnkiWeb, то Anki скачает колоды с AnkiWeb, и "
-"все изменение произведенные на этом компьютере с момента последней "
-"синхронизации будут утерены.\n"
+"Если вы выберете загрузку с AnkiWeb, то Anki скачает колоды с AnkiWeb, и все "
+"изменения, произведённые на этом компьютере с момента последней "
+"синхронизации, будут утеряны.\n"
 "\n"
-"Если вы выберите загрузить на AnkiWeb, то Anki загрузит колоды на AnkiWeb, и "
-"все изменения произведенные на AnkiWeb или ваших устройствах с момента "
-"последней синхронизации будут утерены.\n"
+"Если вы выберете выгрузку на AnkiWeb, то Anki выгрузит колоды на AnkiWeb, и "
+"все изменения, произведённые на AnkiWeb или ваших устройствах с момента "
+"последней синхронизации, будут утеряны.\n"
 "\n"
-"В будущем, после того как все устройства будут синхронизированны, просмотры "
-"и добавленные карты на локальных и онлайн копиях будут совмещенны "
-"автоматически."
+"После того как все устройства будут синхронизированы, просмотры и "
+"добавленные карты на локальных и онлайн копиях будут совмещены автоматически."
 
 #: ../dtop/anki/decks.py:386
 msgid "[no deck]"
@@ -4262,7 +4281,7 @@ msgstr "всё время"
 msgid "duplicate"
 msgstr "дубликат"
 
-#: ../dtop/anki/collection.py:530
+#: ../dtop/anki/collection.py:531
 msgid "help"
 msgstr "справка"
 
@@ -4284,7 +4303,7 @@ msgstr "забываний"
 
 #: ../dtop/anki/stats.py:392
 msgid "less than 0.1 cards/minute"
-msgstr ""
+msgstr "меньше, чем 0,1-карты / минуту"
 
 #: ../dtop/aqt/importing.py:221
 #, python-format
