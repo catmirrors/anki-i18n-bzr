@@ -7,16 +7,16 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Anki 0.9.7.7\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2015-03-25 01:20+1100\n"
-"PO-Revision-Date: 2014-10-25 18:54+0000\n"
+"POT-Creation-Date: 2015-06-28 12:09+1000\n"
+"PO-Revision-Date: 2015-08-06 11:08+0000\n"
 "Last-Translator: Noelia <Unknown>\n"
 "Language-Team: Spanish <pcsl88@gmail.com>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Launchpad-Export-Date: 2015-03-25 05:46+0000\n"
-"X-Generator: Launchpad (build 17413)\n"
+"X-Launchpad-Export-Date: 2015-08-07 05:47+0000\n"
+"X-Generator: Launchpad (build 17656)\n"
 "X-Poedit-Country: SPAIN\n"
 "Language: es\n"
 "X-Poedit-Language: Spanish\n"
@@ -108,7 +108,7 @@ msgid_plural "%d cards exported."
 msgstr[0] "%d tarjeta exportada."
 msgstr[1] "%d tarjetas exportadas."
 
-#: ../dtop/anki/importing/anki2.py:325
+#: ../dtop/anki/importing/anki2.py:332
 #: ../dtop/anki/importing/supermemo_xml.py:182
 #, python-format
 msgid "%d card imported."
@@ -218,7 +218,7 @@ msgstr[1] "%d seleccionadas"
 #: ../dtop/aqt/exporting.py:77
 #, python-format
 msgid "%s already exists in your home directory. Overwrite it?"
-msgstr "% s ya existe en tu directorio personal. ¿Deseas sobrescribirlo?"
+msgstr "% s ya existe en tu directorio raíz. ¿Deseas sobrescribirlo?"
 
 #: ../dtop/aqt/exporting.py:79
 #, python-format
@@ -622,7 +622,7 @@ msgstr "<b>Reemplazar Con</b>:"
 msgid "<b>Synchronisation</b>"
 msgstr "<b>Sincronización</b>"
 
-#: ../dtop/aqt/preferences.py:95
+#: ../dtop/aqt/preferences.py:98
 msgid ""
 "<b>Synchronization</b><br>\n"
 "Not currently enabled; click the sync button in the main window to enable."
@@ -679,16 +679,16 @@ msgstr ""
 #: ../dtop/aqt/exporting.py:111
 #, python-format
 msgid "A file called %s was saved in your home directory."
-msgstr ""
+msgstr "Un archivo llamado %s se ha guardado en tu directorio raíz."
 
 #: ../dtop/aqt/exporting.py:113
 #, python-format
 msgid "A file called %s was saved on your desktop."
-msgstr ""
+msgstr "Un archivo llamado %s se ha guardado en tu escritorio."
 
 #: ../dtop/anki/decks.py:240
 msgid "A filtered deck cannot have subdecks."
-msgstr ""
+msgstr "Un mazo filtrado no puede tener submazos."
 
 #: ../dtop/aqt/sync.py:131
 msgid ""
@@ -833,6 +833,21 @@ msgid ""
 "It's a good idea to run Tools>Check Database to ensure your collection is "
 "not corrupt.\n"
 msgstr ""
+"Ha ocurrido un error accediendo a la base de datos.\n"
+"\n"
+"Posibles causas:\n"
+"\n"
+"-  Un antivirus, cortafuegos o software para sincronizar archivos puede "
+"estar interfiriendo con Anki. Prueba a desactivarlos y mira si el problema "
+"desaparece.\n"
+"- Tu disco duro puede estar lleno.\n"
+"-  La carpeta Documentos/Anki puede estar compartida en red.\n"
+"- Los archivos en la carpeta Documentos/Anki pueden no tener permiso de "
+"escritura.\n"
+"-  Tu disco duro puede tener errores.\n"
+"\n"
+"Es una buena idea ejecutar Herramientas>Comprobar base de datos para "
+"asegurar que tu colección no está corrupta.\n"
 
 #: ../dtop/aqt/editor.py:844
 #, python-format
@@ -905,12 +920,18 @@ msgid ""
 "folder on disk. Please ensure you have permission to write to Documents/Anki "
 "and no other programs are accessing your profile folders, then try again."
 msgstr ""
+"Anki no pudo renombrar tu perfil porque no podía renombrar la carpeta de "
+"perfil en el disco. Por favor asegúrate de que tienes permiso para escribir "
+"en Documentos/Anki y que no hay otros programas accediendo a tu carpeta de "
+"perfil. Entonces, vuelve a intentarlo."
 
 #: ../dtop/aqt/stats.py:68
 msgid ""
 "Anki could not save the image. Please check that you have permission to "
 "write to your desktop."
 msgstr ""
+"Anki no pudo guardar la imagen. Por favor comprueba que tengas permiso para "
+"escribir en tu escritorio."
 
 #: ../dtop/aqt/clayout.py:327
 msgid ""
@@ -1366,7 +1387,7 @@ msgstr "Comprimir copias de seguridad (lento)"
 msgid "Configure interface language and options"
 msgstr "Configurar idioma de la interfaz y las opciones"
 
-#: ../dtop/aqt/preferences.py:150
+#: ../dtop/aqt/preferences.py:153
 msgid "Confirm password:"
 msgstr "Confirme contraseña:"
 
@@ -1520,7 +1541,7 @@ msgstr "Ctrl+Shift+M"
 
 #: ../dtop/aqt/forms/main.py:171
 msgid "Ctrl+Shift+N"
-msgstr ""
+msgstr "Ctrl+Shift+N"
 
 #: ../dtop/aqt/browser.py:396 ../dtop/aqt/forms/browser.py:272
 #: ../dtop/aqt/forms/main.py:160
@@ -1936,6 +1957,9 @@ msgid ""
 "Error establishing a secure connection. This is usually caused by antivirus, "
 "firewall or VPN software, or problems with your ISP."
 msgstr ""
+"Se ha producido un error mientras se establecía una conexión segura. Esto "
+"está normalmente causado por un antivirus, cortafuegos, VPN o problemas con "
+"tu ISP."
 
 #: ../dtop/anki/latex.py:110
 #, python-format
@@ -2092,7 +2116,7 @@ msgstr[1] "Corregidas %d tarjetas con propiedades erróneas."
 
 #: ../dtop/anki/collection.py:702
 msgid "Fixed AnkiDroid deck override bug."
-msgstr ""
+msgstr "Corregido el error de ignorar de mazos de AnkiDroid."
 
 #: ../dtop/anki/collection.py:708
 #, python-format
@@ -2245,7 +2269,7 @@ msgstr "Ignorar mayúsculas"
 
 #: ../dtop/aqt/importing.py:37
 msgid "Ignore field"
-msgstr ""
+msgstr "Ignorar campo"
 
 #: ../dtop/aqt/forms/importing.py:110
 msgid "Ignore lines where first field matches existing note"
@@ -2503,7 +2527,7 @@ msgstr "Limitar a"
 msgid "Loading..."
 msgstr "Cargando..."
 
-#: ../dtop/aqt/preferences.py:143
+#: ../dtop/aqt/preferences.py:146
 msgid "Lock account with password, or leave blank:"
 msgstr "Bloquea la cuenta con una contraseña, o deja el campo en blanco:"
 
@@ -2864,7 +2888,7 @@ msgstr "Mazo de Anki Comprimido (*.apkg *.zip)"
 msgid "Password:"
 msgstr "Contraseña:"
 
-#: ../dtop/aqt/preferences.py:154
+#: ../dtop/aqt/preferences.py:157
 msgid "Passwords didn't match"
 msgstr "Las contraseñas no coinciden"
 
@@ -2940,7 +2964,7 @@ msgstr "Por favor, primero abre un perfil."
 #: ../dtop/aqt/profiles.py:155
 #, python-format
 msgid "Please remove the folder %s and try again."
-msgstr ""
+msgstr "Por favor elimina la carpeta %s y vuelve a intentarlo."
 
 #: ../dtop/aqt/reviewer.py:387
 msgid "Please run Tools>Empty Cards"
@@ -3372,7 +3396,7 @@ msgstr ""
 msgid "Some settings will take effect after you restart Anki."
 msgstr "Algunos ajustes tendrán efecto después de reiniciar Anki."
 
-#: ../dtop/anki/importing/anki2.py:116
+#: ../dtop/anki/importing/anki2.py:121
 msgid "Some updates were ignored because note type has changed:"
 msgstr ""
 "Algunas actualizaciones fueron ignoradas porque el tipo de nota ha cambiado:"
@@ -3494,7 +3518,7 @@ msgstr "Suspendidas"
 
 #: ../dtop/anki/stats.py:717
 msgid "Suspended+Buried"
-msgstr ""
+msgstr "Suspendida+Ocultada"
 
 #: ../dtop/aqt/forms/preferences.py:231
 msgid "Synchronize audio and images too"
@@ -3591,6 +3615,8 @@ msgid ""
 "The current search terms will be added as a new item in the sidebar.\n"
 "Search name:"
 msgstr ""
+"Los términos de búsqueda actuales se añadirán como un nuevo ítem en la barra "
+"lateral."
 
 #: ../dtop/aqt/deckconf.py:124
 msgid "The default configuration can't be removed."
@@ -3645,7 +3671,7 @@ msgstr ""
 
 #: ../dtop/anki/stats.py:286
 msgid "The number of new cards you have added."
-msgstr ""
+msgstr "El número de cartas nuevas que has añadido."
 
 #: ../dtop/anki/stats.py:333
 msgid "The number of questions you have answered."
@@ -3925,7 +3951,7 @@ msgstr "No vistas"
 msgid "Update existing notes when first field matches"
 msgstr "Actualizar las tarjetas existentes cuando el primer campo coincida"
 
-#: ../dtop/anki/importing/anki2.py:113
+#: ../dtop/anki/importing/anki2.py:118
 #, python-format
 msgid "Updated %(a)d of %(b)d existing notes."
 msgstr "Actualizadas %(a)d de %(b)d notas existentes."
@@ -4125,6 +4151,8 @@ msgid ""
 "\n"
 "Debug info:\n"
 msgstr ""
+"Tu colección está dañada. Por favor crea un nuevo perfil y mira el manual "
+"sobre como restaurar con un backup automático.\n"
 
 #: ../dtop/aqt/sync.py:266
 msgid ""
@@ -4255,7 +4283,7 @@ msgstr "olvidos"
 
 #: ../dtop/anki/stats.py:392
 msgid "less than 0.1 cards/minute"
-msgstr ""
+msgstr "menos de 0.1 cartas/minuto"
 
 #: ../dtop/aqt/importing.py:221
 #, python-format
