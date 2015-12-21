@@ -17,15 +17,15 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2015-09-29 13:32+1000\n"
-"PO-Revision-Date: 2014-08-29 13:08+0000\n"
-"Last-Translator: Jason Chen <jasonchen917@gmail.com>\n"
+"PO-Revision-Date: 2015-12-20 11:19+0000\n"
+"Last-Translator: Coiby Xu <Unknown>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Launchpad-Export-Date: 2015-09-30 05:16+0000\n"
-"X-Generator: Launchpad (build 17768)\n"
+"X-Launchpad-Export-Date: 2015-12-21 05:11+0000\n"
+"X-Generator: Launchpad (build 17865)\n"
 "Language: \n"
 
 #: ../dtop/aqt/sound.py:18
@@ -89,7 +89,7 @@ msgstr "%(tot)s %(unit)s"
 #: ../dtop/anki/stats.py:394
 #, python-format
 msgid "%.01f cards/minute"
-msgstr ""
+msgstr "%.01f 卡片/分钟"
 
 #: ../dtop/anki/stats.py:237 ../dtop/anki/stats.py:295
 #: ../dtop/aqt/clayout.py:139 ../dtop/aqt/main.py:1000
@@ -139,15 +139,13 @@ msgstr[0] "%d种组合"
 #, python-format
 msgid "%d media change to upload"
 msgid_plural "%d media changes to upload"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d 多媒体文件更改需要上传"
 
 #: ../dtop/anki/sync.py:847
 #, python-format
 msgid "%d media file downloaded"
 msgid_plural "%d media files downloaded"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "已下载 %d 多媒体文件"
 
 #: ../dtop/aqt/browser.py:1417 ../dtop/aqt/browser.py:1423
 #: ../dtop/aqt/fields.py:97 ../dtop/aqt/models.py:72
@@ -166,15 +164,13 @@ msgstr[0] "添加了%d条笔记"
 #, python-format
 msgid "%d note deleted."
 msgid_plural "%d notes deleted."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "删除 %d 处附注"
 
 #: ../dtop/aqt/exporting.py:119
 #, python-format
 msgid "%d note exported."
 msgid_plural "%d notes exported."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d 处附注已导出"
 
 #: ../dtop/anki/importing/mnemo.py:91
 #, python-format
@@ -186,8 +182,7 @@ msgstr[0] "导入了%d条笔记"
 #, python-format
 msgid "%d note unchanged"
 msgid_plural "%d notes unchanged"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d 处附注不变"
 
 #: ../dtop/anki/importing/noteimp.py:199
 #, python-format
@@ -210,7 +205,7 @@ msgstr[0] "选中 %d 个"
 #: ../dtop/aqt/exporting.py:77
 #, python-format
 msgid "%s already exists in your home directory. Overwrite it?"
-msgstr ""
+msgstr "%s 已经在你的主目录中。覆盖它？"
 
 #: ../dtop/aqt/exporting.py:79
 #, python-format
@@ -643,16 +638,16 @@ msgstr "卡片的难易程度衡量了你再次回答“犹豫/想起”的时�
 #: ../dtop/aqt/exporting.py:111
 #, python-format
 msgid "A file called %s was saved in your home directory."
-msgstr ""
+msgstr "一个名为 %s 的文件已经保存到你的主目录里。"
 
 #: ../dtop/aqt/exporting.py:113
 #, python-format
 msgid "A file called %s was saved on your desktop."
-msgstr ""
+msgstr "一个名为 %s 的文件已经保存到你的桌面上。"
 
 #: ../dtop/anki/decks.py:240
 msgid "A filtered deck cannot have subdecks."
-msgstr ""
+msgstr "经过过滤的牌组不能有子牌组。"
 
 #: ../dtop/aqt/sync.py:131
 msgid ""
@@ -792,6 +787,12 @@ msgid ""
 "It's a good idea to run Tools>Check Database to ensure your collection is "
 "not corrupt.\n"
 msgstr ""
+"访问数据库时出现错误，可能的原因是：\n"
+"- 反病毒、防火墙、备份或数据同步软件可能干扰了Anki。试着禁用这些软件，看看问题是否消失。\n"
+"- 磁盘容量满了。\n"
+"- 文档/Anki 文件夹可能是网络硬盘。\n"
+"- 文档/Anki 文件夹不可写.\n"
+"- 硬盘出错了。\n"
 
 #: ../dtop/aqt/editor.py:844
 #, python-format
@@ -860,12 +861,14 @@ msgid ""
 "folder on disk. Please ensure you have permission to write to Documents/Anki "
 "and no other programs are accessing your profile folders, then try again."
 msgstr ""
+"因为Anki不能重命名你的配置文件夹，所以不能重命名你的配置文件。请确定你有文档/Anki文件夹的写权限，同时没有其它程序正在访问你的配置文件目录后，再重"
+"试。"
 
 #: ../dtop/aqt/stats.py:68
 msgid ""
 "Anki could not save the image. Please check that you have permission to "
 "write to your desktop."
-msgstr ""
+msgstr "Anki不能保存图片。请检查你是否有写到桌面的权限。"
 
 #: ../dtop/aqt/clayout.py:327
 msgid ""
@@ -1313,7 +1316,7 @@ msgstr "正在连接..."
 msgid ""
 "Connection timed out. Either your internet connection is experiencing "
 "problems, or you have a very large file in your media folder."
-msgstr ""
+msgstr "连接超时。可能是网络连接有问题，或者在媒体目录里有很大的文件。"
 
 #: ../dtop/aqt/reviewer.py:79
 msgid "Continue"
@@ -1446,7 +1449,7 @@ msgstr "Ctrl+Shift+M"
 
 #: ../dtop/aqt/forms/main.py:171
 msgid "Ctrl+Shift+N"
-msgstr ""
+msgstr "Ctrl+Shift+N"
 
 #: ../dtop/aqt/browser.py:396 ../dtop/aqt/forms/browser.py:272
 #: ../dtop/aqt/forms/main.py:160
@@ -1849,7 +1852,7 @@ msgstr ""
 msgid ""
 "Error establishing a secure connection. This is usually caused by antivirus, "
 "firewall or VPN software, or problems with your ISP."
-msgstr ""
+msgstr "建立安全连接出错。这可能是反病毒、防火墙或VPN软件导致的，或者是你的网络服务提供商的问题。"
 
 #: ../dtop/anki/latex.py:113
 #, python-format
@@ -2004,7 +2007,7 @@ msgstr[0] "修正了%d 张无效属性的卡片"
 
 #: ../dtop/anki/collection.py:702
 msgid "Fixed AnkiDroid deck override bug."
-msgstr ""
+msgstr "修正AnkDroid牌组覆盖问题。"
 
 #: ../dtop/anki/collection.py:708
 #, python-format
@@ -2154,7 +2157,7 @@ msgstr "忽略大小写"
 
 #: ../dtop/aqt/importing.py:37
 msgid "Ignore field"
-msgstr ""
+msgstr "忽略字段"
 
 #: ../dtop/aqt/forms/importing.py:110
 msgid "Ignore lines where first field matches existing note"
@@ -2826,7 +2829,7 @@ msgstr "请先打开一个个人配置文件."
 #: ../dtop/aqt/profiles.py:155
 #, python-format
 msgid "Please remove the folder %s and try again."
-msgstr ""
+msgstr "请删除目录 %s 后再重试。"
 
 #: ../dtop/aqt/reviewer.py:388
 msgid "Please run Tools>Empty Cards"
@@ -2968,7 +2971,7 @@ msgstr "当添加时记住上一次输入"
 #: ../dtop/aqt/browser.py:1839
 #, python-format
 msgid "Remove \"%s\" from your saved searches?"
-msgstr ""
+msgstr "从保存的搜索结果中删除 \"%s\" ?"
 
 #: ../dtop/aqt/browser.py:1723
 msgid "Remove Tags"
@@ -2980,7 +2983,7 @@ msgstr "移除格式 (Ctrl+R)"
 
 #: ../dtop/aqt/browser.py:1840
 msgid "Remove search"
-msgstr ""
+msgstr "删除搜索"
 
 #: ../dtop/aqt/clayout.py:145
 msgid ""
