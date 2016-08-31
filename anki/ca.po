@@ -8,15 +8,15 @@ msgstr ""
 "Project-Id-Version: anki\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2016-06-29 16:27+1000\n"
-"PO-Revision-Date: 2016-06-30 19:04+0000\n"
-"Last-Translator: Adolfo Jayme <fitoschido@gmail.com>\n"
+"PO-Revision-Date: 2016-08-30 08:00+0000\n"
+"Last-Translator: Guillem Palau Salvà <guillempalausalva@gmail.com>\n"
 "Language-Team: Catalan <ca@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Launchpad-Export-Date: 2016-07-01 05:18+0000\n"
-"X-Generator: Launchpad (build 18115)\n"
+"X-Launchpad-Export-Date: 2016-08-31 05:52+0000\n"
+"X-Generator: Launchpad (build 18179)\n"
 "Language: ca\n"
 
 #: ../dtop/aqt/sound.py:18
@@ -82,7 +82,7 @@ msgstr "%(tot)s %(unit)s"
 #: ../dtop/anki/stats.py:393
 #, python-format
 msgid "%.01f cards/minute"
-msgstr ""
+msgstr "%.01f targetes/segon"
 
 #: ../dtop/anki/stats.py:236 ../dtop/anki/stats.py:294
 #: ../dtop/aqt/clayout.py:134 ../dtop/aqt/main.py:989
@@ -139,15 +139,15 @@ msgstr[1] "%d grups"
 #, python-format
 msgid "%d media change to upload"
 msgid_plural "%d media changes to upload"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d canvi multimèdia per pujar"
+msgstr[1] "%d canvis multimèdia per pujar"
 
 #: ../dtop/anki/sync.py:849
 #, python-format
 msgid "%d media file downloaded"
 msgid_plural "%d media files downloaded"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d arxiu multimèdia descarregat"
+msgstr[1] "%d arxius multimèdia descarregats"
 
 #: ../dtop/aqt/browser.py:1408 ../dtop/aqt/browser.py:1414
 #: ../dtop/aqt/fields.py:95 ../dtop/aqt/models.py:70
@@ -168,15 +168,15 @@ msgstr[1] "%d notes afegides"
 #, python-format
 msgid "%d note deleted."
 msgid_plural "%d notes deleted."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d nota eliminada."
+msgstr[1] "%d notes eliminades."
 
 #: ../dtop/aqt/exporting.py:127
 #, python-format
 msgid "%d note exported."
 msgid_plural "%d notes exported."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d nota exportada."
+msgstr[1] "%d notes exportades."
 
 #: ../dtop/anki/importing/mnemo.py:91
 #, python-format
@@ -189,8 +189,8 @@ msgstr[1] "%d notes importedes."
 #, python-format
 msgid "%d note unchanged"
 msgid_plural "%d notes unchanged"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d nota inalterada"
+msgstr[1] "%d notes inalterades"
 
 #: ../dtop/anki/importing/noteimp.py:199
 #, python-format
@@ -216,7 +216,7 @@ msgstr[1] "%d seleccionades"
 #: ../dtop/aqt/exporting.py:79
 #, python-format
 msgid "%s already exists in your home directory. Overwrite it?"
-msgstr ""
+msgstr "%s ja existeix en el drectori principal. Vols sobreescriure'l?"
 
 #: ../dtop/aqt/exporting.py:81
 #, python-format
@@ -479,7 +479,7 @@ msgstr "(parent limit: %d)"
 
 #: ../dtop/aqt/browser.py:1073
 msgid "(please select 1 card)"
-msgstr ""
+msgstr "Sisplau, selecciona una targeta"
 
 #: ../dtop/aqt/forms/customstudy.py:99 ../dtop/aqt/forms/customstudy.py:100
 #: ../dtop/aqt/forms/customstudy.py:101
@@ -540,6 +540,8 @@ msgid ""
 "504 gateway timeout error received. Please try temporarily disabling your "
 "antivirus."
 msgstr ""
+"S'ha rebut un error 504, temps d'espara esgotat per l aporta d'enllaç. "
+"Sisplau, intenta desactivar temporalment el teu antivirus."
 
 #: ../dtop/anki/stats.py:743
 msgid ":"
@@ -549,8 +551,8 @@ msgstr ":"
 #, python-format
 msgid "<!--studied-->%d card"
 msgid_plural "<!--studied-->%d cards"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "<!--estudiada-->%d tarjeta"
+msgstr[1] "<!--estudiada-->%d tarjetes"
 
 #: ../dtop/aqt/forms/preferences.py:247
 msgid "<a href=\"backups\">Open backup folder</a>"
@@ -645,7 +647,7 @@ msgstr "<ignorat>"
 
 #: ../dtop/aqt/main.py:1067
 msgid "<non-unicode text>"
-msgstr ""
+msgstr "<text no unicode>"
 
 #: ../dtop/aqt/browser.py:517 ../dtop/aqt/browser.py:776
 msgid "<type here to search; hit enter to show current deck>"
@@ -665,26 +667,31 @@ msgid ""
 "A card's <i>ease</i> is the size of the next interval when you answer "
 "\"good\" on a review."
 msgstr ""
+"La <i>facilitat</i> d'una targeta és la mida del següent interval quan "
+"respons \"bé\" en un repàs."
 
 #: ../dtop/aqt/exporting.py:119
 #, python-format
 msgid "A file called %s was saved in your home directory."
-msgstr ""
+msgstr "Un arxiu anomenat %s s'ha guardat al teu directori principal."
 
 #: ../dtop/aqt/exporting.py:121
 #, python-format
 msgid "A file called %s was saved on your desktop."
-msgstr ""
+msgstr "Un arxiu anomenat %s s'ha guardat a l'escriptori."
 
 #: ../dtop/anki/decks.py:250
 msgid "A filtered deck cannot have subdecks."
-msgstr ""
+msgstr "Un mall filtrat no pot contenir submalls"
 
 #: ../dtop/aqt/sync.py:130
 msgid ""
 "A problem occurred while syncing media. Please use Tools>Check Media, then "
 "sync again to correct the issue."
 msgstr ""
+"S'ha produït un error al sincronitzar els arxius multimèdia. Sisplau, "
+"utilitza eines->comprovar multimèdia, i aleshores sincronitza de nou per a "
+"corregir el problema."
 
 #: ../dtop/anki/importing/csvfile.py:52
 #, python-format
@@ -721,7 +728,7 @@ msgstr "Afegeix pila (Ctrl+N)"
 
 #: ../dtop/aqt/browser.py:1703
 msgid "Add Note (Ctrl+E)"
-msgstr ""
+msgstr "Afegir nota (Ctrl+E)"
 
 #: ../dtop/aqt/forms/addmodel.py:41
 msgid "Add Note Type"
@@ -760,7 +767,7 @@ msgstr "Afegides avui"
 #: ../dtop/anki/importing/noteimp.py:115
 #, python-format
 msgid "Added duplicate with first field: %s"
-msgstr ""
+msgstr "Afegueix duplicada amb el primer camp: %s"
 
 #: ../dtop/aqt/reviewer.py:636
 msgid "Again"
@@ -785,7 +792,7 @@ msgstr "Tots els camps"
 
 #: ../dtop/aqt/forms/customstudy.py:109
 msgid "All cards in random order (cram mode)"
-msgstr ""
+msgstr "Totes les targuetes en ordre aleatori (mode d'estudi intensiu)"
 
 #: ../dtop/aqt/main.py:197
 msgid ""
@@ -804,6 +811,8 @@ msgid ""
 "An error occurred in an add-on.<br>\n"
 "Please post on the add-on forum:<br>%s<br>"
 msgstr ""
+"S'ha produït un error en el complement.<br>\n"
+"Reporta'l en el forum de complements:<br>%s<br>"
 
 #: ../dtop/aqt/errors.py:74
 msgid ""
@@ -822,11 +831,26 @@ msgid ""
 "It's a good idea to run Tools>Check Database to ensure your collection is "
 "not corrupt.\n"
 msgstr ""
+"S'ha produït un error al accedir a la base de dades.\n"
+"\n"
+"Possibles causes:\n"
+"\n"
+"- Un antivirus, talla-focs, o programari per sincronitzar arxius pot estar "
+"interferint amb Anki. Prova de desactivar-los i mira si el problema "
+"desapareix.\n"
+"- El teu disc dur està ple.\n"
+"- La carpeta Documents/Anki pot estar compartida a la xarxa.\n"
+"- Els arxius de la carpeta Documents/Anki poden no tenir permisos "
+"d'escriptura.\n"
+"- El teu disc dur pot tenir errors.\n"
+"\n"
+"És una bona idea executar Eines->comprovar la base de dades per tal "
+"d'assegurar que la teva col·lecció no està corrupta.\n"
 
 #: ../dtop/aqt/editor.py:857
 #, python-format
 msgid "An error occurred while opening %s"
-msgstr ""
+msgstr "S'ha produït un error al obrir %s"
 
 #: ../dtop/aqt/errors.py:90
 msgid ""
@@ -837,6 +861,12 @@ msgid ""
 "<p>If that doesn't fix the problem, please copy the following<br>\n"
 "into a bug report:"
 msgstr ""
+"S'ha produït un error. Pot haver estat causat per un error inofensiu,<br>\n"
+"o bé pot ser que el teu mall tingui un problema.\n"
+"<p>Per confirmar que no es tracta d'un problema amb el teu mall, executa\n"
+"<b>Eines &gt; comprovar base de dades</b>\n"
+"<p>Si això no soluciona el problema, sisplau, copia el següent text<br>\n"
+"en un informe d'errors:"
 
 #: ../dtop/aqt/stats.py:64
 msgid "An image was saved to your desktop."
@@ -861,12 +891,18 @@ msgid ""
 "folder on disk. Please ensure you have permission to write to Documents/Anki "
 "and no other programs are accessing your profile folders, then try again."
 msgstr ""
+"Anki no ha pogut renombrar el teu perfil, atès que no ha pogut renombrar la "
+"carpeta del perfil en el disc. Assegura't de que tens permís d'escriptura a "
+"Documents/Anki i que no hi ha altre sprogrames accedint-hi i torna-ho a "
+"intantar."
 
 #: ../dtop/aqt/stats.py:66
 msgid ""
 "Anki could not save the image. Please check that you have permission to "
 "write to your desktop."
 msgstr ""
+"Anki no ha pogut guardar la imatge. Sisplau, comprova que tinguis permís "
+"d'escriptura en el teu escriptori."
 
 #: ../dtop/aqt/clayout.py:321
 msgid ""
@@ -889,6 +925,8 @@ msgid ""
 "Anki is licensed under the AGPL3 license. Please see the license file in the "
 "source distribution for more information."
 msgstr ""
+"Anki està llicenciat sota la lliçència AGPL3. Consulta l'arxiu de la "
+"lliçència en la distribució font per a més informació."
 
 #: ../dtop/aqt/sync.py:84
 msgid "AnkiWeb ID or password was incorrect; please try again."
@@ -915,6 +953,7 @@ msgstr ""
 #: ../dtop/aqt/sync.py:164
 msgid "AnkiWeb is under maintenance. Please try again in a few minutes."
 msgstr ""
+"AnkiWeb està en menteniment. Sisplau, torna-ho a intentar en uns minuts."
 
 #: ../dtop/aqt/browser.py:486
 msgid "Answer"
@@ -947,7 +986,7 @@ msgstr ""
 #: ../dtop/anki/importing/noteimp.py:139
 #, python-format
 msgid "Appeared twice in file: %s"
-msgstr ""
+msgstr "Ha aparegut per segona vegada: %s"
 
 #: ../dtop/aqt/deckbrowser.py:329
 #, python-format
@@ -956,7 +995,7 @@ msgstr "Segur que voleu eliminar %s?"
 
 #: ../dtop/aqt/clayout.py:132
 msgid "At least one card type is required."
-msgstr ""
+msgstr "Es requereix com a mínim un tipus de tarjeta."
 
 #: ../dtop/aqt/deckconf.py:243 ../dtop/aqt/dyndeckconf.py:111
 msgid "At least one step is required."
@@ -984,11 +1023,11 @@ msgstr "Temps de resposta mig"
 
 #: ../dtop/anki/stats.py:728
 msgid "Average ease"
-msgstr ""
+msgstr "Facilitat mitjana"
 
 #: ../dtop/anki/stats.py:380
 msgid "Average for days studied"
-msgstr ""
+msgstr "Mitjana dels dies estudiats"
 
 #: ../dtop/anki/stats.py:535
 msgid "Average interval"
@@ -1019,11 +1058,11 @@ msgstr "Bàsica"
 
 #: ../dtop/anki/stdmodels.py:35 ../dtop/anki/stdmodels.py:42
 msgid "Basic (and reversed card)"
-msgstr ""
+msgstr "Bàsic (i targeta invertida)"
 
 #: ../dtop/anki/stdmodels.py:50 ../dtop/anki/stdmodels.py:60
 msgid "Basic (optional reversed card)"
-msgstr ""
+msgstr "Bàsic (targeta invertida opcional)"
 
 #: ../dtop/aqt/addons.py:144 ../dtop/aqt/toolbar.py:53
 msgid "Browse"
@@ -1070,7 +1109,7 @@ msgstr "Posa sota la pila"
 
 #: ../dtop/aqt/reviewer.py:688
 msgid "Bury Card"
-msgstr ""
+msgstr "Enterrar tarjeta"
 
 #: ../dtop/aqt/reviewer.py:689
 msgid "Bury Note"
@@ -1078,11 +1117,11 @@ msgstr "Posa la nota sota la pila"
 
 #: ../dtop/aqt/forms/dconf.py:345
 msgid "Bury related new cards until the next day"
-msgstr ""
+msgstr "Enterrar targuetes noves relacionades fins a l'endemà"
 
 #: ../dtop/aqt/forms/dconf.py:356
 msgid "Bury related reviews until the next day"
-msgstr ""
+msgstr "Enterrar repasos relacionats fins a l'endemà"
 
 #: ../dtop/aqt/importing.py:108
 msgid ""
@@ -1117,7 +1156,7 @@ msgstr "Targeta 2"
 
 #: ../dtop/anki/stats.py:63
 msgid "Card ID"
-msgstr ""
+msgstr "ID de la targeta"
 
 #: ../dtop/aqt/browser.py:1705
 msgid "Card Info (Ctrl+Shift+I)"
@@ -1142,7 +1181,7 @@ msgstr "Tipus de targetes per %s"
 
 #: ../dtop/aqt/reviewer.py:755
 msgid "Card buried."
-msgstr ""
+msgstr "Targeta enterrada."
 
 #: ../dtop/aqt/reviewer.py:734
 msgid "Card suspended."
@@ -1221,7 +1260,7 @@ msgstr "Canviat"
 
 #: ../dtop/aqt/forms/main.py:137
 msgid "Check &Media..."
-msgstr ""
+msgstr "Comprovar &multimèdia..."
 
 #: ../dtop/aqt/forms/main.py:138
 msgid "Check the files in the media directory"
@@ -1264,7 +1303,7 @@ msgstr "Tancar i perdre l'entrada actual?"
 #: ../dtop/anki/stdmodels.py:68 ../dtop/anki/stdmodels.py:75
 #: ../dtop/anki/stdmodels.py:88 ../dtop/anki/storage.py:190
 msgid "Cloze"
-msgstr ""
+msgstr "Blanc per omplir"
 
 #: ../dtop/aqt/forms/getaddons.py:47
 msgid "Code:"
@@ -1310,7 +1349,7 @@ msgstr ""
 
 #: ../dtop/aqt/reviewer.py:74
 msgid "Continue"
-msgstr ""
+msgstr "Contínua"
 
 #: ../dtop/aqt/editor.py:1188 ../dtop/aqt/webview.py:121
 msgid "Copy"
@@ -1426,7 +1465,7 @@ msgstr "Ctrl+Majús+R"
 
 #: ../dtop/aqt/forms/browser.py:290
 msgid "Ctrl+Shift+S"
-msgstr ""
+msgstr "Ctrl+Shift+S"
 
 #: ../dtop/aqt/forms/browser.py:296
 msgid "Ctrl+W"
@@ -1527,7 +1566,7 @@ msgstr "Per defecte"
 
 #: ../dtop/anki/stats.py:526
 msgid "Delays until reviews are shown again."
-msgstr ""
+msgstr "Retard fins que els repassos es mostren de nou."
 
 #: ../dtop/aqt/browser.py:1717 ../dtop/aqt/deckbrowser.py:275
 #: ../dtop/aqt/deckconf.py:73 ../dtop/aqt/models.py:39
@@ -1577,7 +1616,7 @@ msgstr "Voleu eliminar el camp de %s?"
 #: ../dtop/aqt/clayout.py:135
 #, python-format
 msgid "Delete the '%(a)s' card type, and its %(b)s?"
-msgstr ""
+msgstr "Eliminar el tipus de targeta %(a)s' i els seus %(b)s?"
 
 #: ../dtop/aqt/models.py:97
 msgid "Delete this note type and all its cards?"
@@ -1590,7 +1629,7 @@ msgstr "Voleu eliminar aquest tipus de nota que no es fa servir?"
 
 #: ../dtop/aqt/main.py:962
 msgid "Delete unused media?"
-msgstr ""
+msgstr "Eliminar el arxius multimèdia no utilitzats?"
 
 #: ../dtop/aqt/addons.py:65
 msgid "Delete..."
@@ -1614,15 +1653,15 @@ msgstr[1] ""
 #, python-format
 msgid "Deleted %d note with missing note type."
 msgid_plural "Deleted %d notes with missing note type."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d nota sense tipus de nota eliminada."
+msgstr[1] "%d notes sense tipus de nota eliminades."
 
 #: ../dtop/anki/collection.py:746
 #, python-format
 msgid "Deleted %d note with no cards."
 msgid_plural "Deleted %d notes with no cards."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d nota sense targuetes eliminada."
+msgstr[1] "%d notes sense targuetes eliminada."
 
 #: ../dtop/anki/collection.py:736
 #, python-format
@@ -1684,7 +1723,7 @@ msgstr "Venciment"
 
 #: ../dtop/aqt/forms/customstudy.py:107
 msgid "Due cards only"
-msgstr ""
+msgstr "Només targuetes programades."
 
 #: ../dtop/anki/stats.py:237
 msgid "Due tomorrow"
