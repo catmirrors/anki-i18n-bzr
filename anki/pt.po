@@ -15,15 +15,15 @@ msgstr ""
 "Project-Id-Version: Anki 0.9.7.7\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2016-06-29 16:27+1000\n"
-"PO-Revision-Date: 2016-07-09 18:49+0000\n"
-"Last-Translator: mapache <Unknown>\n"
+"PO-Revision-Date: 2016-09-08 11:52+0000\n"
+"Last-Translator: Alberto Almeida <albertocalmeida@sapo.pt>\n"
 "Language-Team: LANGUAGE <>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Launchpad-Export-Date: 2016-07-10 05:19+0000\n"
-"X-Generator: Launchpad (build 18115)\n"
+"X-Launchpad-Export-Date: 2016-09-09 05:56+0000\n"
+"X-Generator: Launchpad (build 18184)\n"
 "X-Poedit-Country: Portugal\n"
 "Language: \n"
 "X-Poedit-Language: Português\n"
@@ -198,8 +198,8 @@ msgstr[1] "%d notas importadas."
 #, python-format
 msgid "%d note unchanged"
 msgid_plural "%d notes unchanged"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d nota inalterada"
+msgstr[1] "%d notas inalteradas"
 
 #: ../dtop/anki/importing/noteimp.py:199
 #, python-format
@@ -225,7 +225,7 @@ msgstr[1] "%d selecionados"
 #: ../dtop/aqt/exporting.py:79
 #, python-format
 msgid "%s already exists in your home directory. Overwrite it?"
-msgstr ""
+msgstr "%s já existe na sua pasta inicial. Deseja substituí-lo?"
 
 #: ../dtop/aqt/exporting.py:81
 #, python-format
@@ -682,7 +682,7 @@ msgstr ""
 #: ../dtop/aqt/exporting.py:119
 #, python-format
 msgid "A file called %s was saved in your home directory."
-msgstr ""
+msgstr "Um ficheiro chamado %s foi guardado na sua pasta inicial."
 
 #: ../dtop/aqt/exporting.py:121
 #, python-format
@@ -839,6 +839,20 @@ msgid ""
 "It's a good idea to run Tools>Check Database to ensure your collection is "
 "not corrupt.\n"
 msgstr ""
+"Um erro ocorreu ao aceder à base de dados.\n"
+"\n"
+"Causas possíveis:\n"
+"\n"
+"- Software de antivírus, firewall, cópias de segurança ou sincronização pode "
+"estar a interferir com o Anki. Experimente desativar este software e veja se "
+"o problema desaparece.\n"
+"- O seu disco pode estar cheio.\n"
+"- A pasta Documentos/Anki pode estar numa unidade de rede.\n"
+"- Pode não ser permitida a escrita de ficheiros na pasta Documentos/Anki.\n"
+"- O seu disco rígido pode conter erros.\n"
+"\n"
+"É uma boa ideia executar Ferramentas>Verificar Base de Dados para se "
+"assegurar que a sua coleção não foi corrompida.\n"
 
 #: ../dtop/aqt/editor.py:857
 #, python-format
@@ -884,12 +898,18 @@ msgid ""
 "folder on disk. Please ensure you have permission to write to Documents/Anki "
 "and no other programs are accessing your profile folders, then try again."
 msgstr ""
+"O Anki não pôde renomear o seu perfil porque não foi capaz de renomear a "
+"pasta de perfil no disco. Por favor assegure-se que possui permissões para "
+"escrever em Documentos/Anki e que mais nenhum programa acede as suas pastas "
+"de perfil e volte a tentar."
 
 #: ../dtop/aqt/stats.py:66
 msgid ""
 "Anki could not save the image. Please check that you have permission to "
 "write to your desktop."
 msgstr ""
+"O Anki não foi capaz de guardar a imagem. Por favor verifique se possui "
+"permissões para escrever no seu ambiente de trabalho."
 
 #: ../dtop/aqt/clayout.py:321
 msgid ""
@@ -1851,6 +1871,9 @@ msgid ""
 "Error establishing a secure connection. This is usually caused by antivirus, "
 "firewall or VPN software, or problems with your ISP."
 msgstr ""
+"Erro na tentativa de estabelecer um ligação segura. Normalmente, isto é "
+"causado por software de antivírus, firewall ou VPN ou problemas com o seu "
+"ISP."
 
 #: ../dtop/anki/latex.py:112
 #, python-format
@@ -2834,7 +2857,7 @@ msgstr "Por favor, remova a pasta %s e tente novamente."
 
 #: ../dtop/aqt/preferences.py:66
 msgid "Please restart Anki to complete language change."
-msgstr ""
+msgstr "Por favor reinicie o Anki para completar a alteração de idioma."
 
 #: ../dtop/aqt/reviewer.py:369
 msgid "Please run Tools>Empty Cards"
@@ -3193,11 +3216,11 @@ msgstr "Tecla de Atalho: %s"
 
 #: ../dtop/aqt/browser.py:1010
 msgid "Shortcut key: Left arrow"
-msgstr ""
+msgstr "Tecla de atalho: seta para a esquerda"
 
 #: ../dtop/aqt/browser.py:1015
 msgid "Shortcut key: Right arrow or Enter"
-msgstr ""
+msgstr "Tecla de atalho: seta para a direita ou Enter"
 
 #: ../dtop/aqt/addcards.py:76
 #, python-format
@@ -3475,6 +3498,9 @@ msgid ""
 "The current search terms will be added as a new item in the sidebar.\n"
 "Search name:"
 msgstr ""
+"Os termos de pesquisa atuais serão adicionados como um novo item à barra "
+"lateral.\n"
+"Nome da pesquisa:"
 
 #: ../dtop/aqt/deckconf.py:119
 msgid "The default configuration can't be removed."
@@ -3490,7 +3516,7 @@ msgstr "Como as fichas se dividem no(s) seu(s) baralho(s)."
 
 #: ../dtop/aqt/addons.py:126
 msgid "The download was corrupt. Please try again."
-msgstr ""
+msgstr "A transferência foi corrompida. Por favor, tente outra vez."
 
 #: ../dtop/aqt/addcards.py:160
 msgid "The first field is empty."
@@ -3897,6 +3923,9 @@ msgid ""
 "\n"
 "Debug info:\n"
 msgstr ""
+"A sua coleção está danificada. Por favor crie um novo perfil e consulte o "
+"manual para como recuperar de uma cópia de segurança automática.\n"
+"Informação de depuração:\n"
 
 #: ../dtop/aqt/sync.py:265
 msgid ""
