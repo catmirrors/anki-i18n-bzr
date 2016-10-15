@@ -8,15 +8,15 @@ msgstr ""
 "Project-Id-Version: anki\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2016-06-29 16:27+1000\n"
-"PO-Revision-Date: 2016-06-30 19:02+0000\n"
+"PO-Revision-Date: 2016-10-14 21:35+0000\n"
 "Last-Translator: Hugo van den Berg <hugo@tbdwebdesign.nl>\n"
 "Language-Team: Dutch <nl@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Launchpad-Export-Date: 2016-07-01 05:18+0000\n"
-"X-Generator: Launchpad (build 18115)\n"
+"X-Launchpad-Export-Date: 2016-10-15 05:53+0000\n"
+"X-Generator: Launchpad (build 18232)\n"
 "Language: nl\n"
 
 #: ../dtop/aqt/sound.py:18
@@ -118,8 +118,8 @@ msgstr[1] "%d kaarten geïmporteerd."
 #, python-format
 msgid "%d card studied in"
 msgid_plural "%d cards studied in"
-msgstr[0] "%d kaart gestudeerd in"
-msgstr[1] "%d kaarten gestudeerd in"
+msgstr[0] "%d kaart geleerd in"
+msgstr[1] "%d kaarten geleerd in"
 
 #: ../dtop/aqt/deckconf.py:144
 #, python-format
@@ -139,15 +139,15 @@ msgstr[1] "%d groepen"
 #, python-format
 msgid "%d media change to upload"
 msgid_plural "%d media changes to upload"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Nog %d media wijziging uploaden"
+msgstr[1] "Nog %d media wijzigingen uploaden"
 
 #: ../dtop/anki/sync.py:849
 #, python-format
 msgid "%d media file downloaded"
 msgid_plural "%d media files downloaded"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d mediabestand gedownload"
+msgstr[1] "%d mediabestanden gedownload"
 
 #: ../dtop/aqt/browser.py:1408 ../dtop/aqt/browser.py:1414
 #: ../dtop/aqt/fields.py:95 ../dtop/aqt/models.py:70
@@ -168,15 +168,15 @@ msgstr[1] "%d aantekeningen toegevoegd"
 #, python-format
 msgid "%d note deleted."
 msgid_plural "%d notes deleted."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d aantekening verwijderd."
+msgstr[1] "%d aantekeningen verwijderd."
 
 #: ../dtop/aqt/exporting.py:127
 #, python-format
 msgid "%d note exported."
 msgid_plural "%d notes exported."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d aantekening geëxporteerd."
+msgstr[1] "%d aantekeningen geëxporteerd."
 
 #: ../dtop/anki/importing/mnemo.py:91
 #, python-format
@@ -189,8 +189,8 @@ msgstr[1] "%d aantekeningen geïmporteerd."
 #, python-format
 msgid "%d note unchanged"
 msgid_plural "%d notes unchanged"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d aantekening ongewijzigd"
+msgstr[1] "%d aantekeningen ongewijzigd"
 
 #: ../dtop/anki/importing/noteimp.py:199
 #, python-format
@@ -216,7 +216,7 @@ msgstr[1] "%d geselecteerd"
 #: ../dtop/aqt/exporting.py:79
 #, python-format
 msgid "%s already exists in your home directory. Overwrite it?"
-msgstr ""
+msgstr "%s bestaat al in uw home directory. Overschrijven?"
 
 #: ../dtop/aqt/exporting.py:81
 #, python-format
@@ -551,8 +551,8 @@ msgstr ":"
 #, python-format
 msgid "<!--studied-->%d card"
 msgid_plural "<!--studied-->%d cards"
-msgstr[0] "<!--geleerd-->%d kaart"
-msgstr[1] "<!--geleerd-->%d kaarten"
+msgstr[0] "%d kaart<!--geleerd-->"
+msgstr[1] "%d kaarten<!--geleerd-->"
 
 #: ../dtop/aqt/forms/preferences.py:247
 msgid "<a href=\"backups\">Open backup folder</a>"
@@ -673,7 +673,7 @@ msgstr ""
 #: ../dtop/aqt/exporting.py:119
 #, python-format
 msgid "A file called %s was saved in your home directory."
-msgstr ""
+msgstr "Bestand %s is opgeslagen in uw home directory."
 
 #: ../dtop/aqt/exporting.py:121
 #, python-format
@@ -682,7 +682,7 @@ msgstr "Bestand %s is opgeslagen op uw bureaublad."
 
 #: ../dtop/anki/decks.py:250
 msgid "A filtered deck cannot have subdecks."
-msgstr ""
+msgstr "Een gefilterde set kan geen subsets bevatten."
 
 #: ../dtop/aqt/sync.py:130
 msgid ""
@@ -832,6 +832,20 @@ msgid ""
 "It's a good idea to run Tools>Check Database to ensure your collection is "
 "not corrupt.\n"
 msgstr ""
+"Er is een fout opgetreden bij het benaderen van de database.\n"
+"\n"
+"Mogelijke oorzaken:\n"
+"\n"
+"- Antivirus, firewall, back-up, of synchronisatie software kan Anki "
+"blokkeren. Probeer of het uitschakelen van deze software het probleem "
+"verhelpt.\n"
+"- Uw harde schijf kan vol zijn.\n"
+"- De Documenten/Anki map staat op een netwerkschijf.\n"
+"- Bestanden in de Documenten/Anki map zijn alleen lezen.\n"
+"- Uw harde schijf kan fouten vertonen.\n"
+"\n"
+"Om te controleren of uw collectie niet corrupt is kunt u het beste via het "
+"menu Hulpmiddelen>Database Controleren... selecteren.\n"
 
 #: ../dtop/aqt/editor.py:857
 #, python-format
@@ -878,6 +892,9 @@ msgid ""
 "folder on disk. Please ensure you have permission to write to Documents/Anki "
 "and no other programs are accessing your profile folders, then try again."
 msgstr ""
+"Anki kon uw profiel niet hernoemen omdat het de profielmap niet kon "
+"hernoemen. Controleer of u schrijfrechten heeft op de map Documenten/Anki en "
+"of deze map niet in gebruik is, en probeer het opnieuw."
 
 #: ../dtop/aqt/stats.py:66
 msgid ""
@@ -1012,7 +1029,7 @@ msgstr "Gemiddelde gemak"
 
 #: ../dtop/anki/stats.py:380
 msgid "Average for days studied"
-msgstr "Gemiddelde voor dagen waarop u studeerde"
+msgstr "Gemiddelde voor dagen waarop je geleerd hebt"
 
 #: ../dtop/anki/stats.py:535
 msgid "Average interval"
@@ -1346,7 +1363,7 @@ msgstr "Kopiëren"
 #: ../dtop/anki/stats.py:181
 #, python-format
 msgid "Correct answers on mature cards: %(a)d/%(b)d (%(c).1f%%)"
-msgstr "Juiste antwoorden voor rijpe kaarten: %(a)d/%(b)d (%(c).1f%%)"
+msgstr "Juiste antwoorden voor volwassen kaarten: %(a)d/%(b)d (%(c).1f%%)"
 
 #: ../dtop/anki/stats.py:603
 #, python-format
@@ -1514,7 +1531,7 @@ msgstr "Datum"
 
 #: ../dtop/anki/stats.py:367
 msgid "Days studied"
-msgstr "Dagen gestudeerd"
+msgstr "Dagen geleerd"
 
 #: ../dtop/aqt/forms/preferences.py:241
 msgid "Deauthorize"
@@ -1988,7 +2005,7 @@ msgstr[1] "%d kaarten met ongeldige eigenschappen hersteld."
 
 #: ../dtop/anki/collection.py:709
 msgid "Fixed AnkiDroid deck override bug."
-msgstr ""
+msgstr "AnkiDroid deck overschrijving bug gecorrigeerd."
 
 #: ../dtop/anki/collection.py:715
 #, python-format
@@ -2129,7 +2146,7 @@ msgstr ""
 
 #: ../dtop/anki/stats.py:384
 msgid "If you studied every day"
-msgstr "Als u elke dag had gestudeerd"
+msgstr "Als je elke dag had geleerd"
 
 #: ../dtop/aqt/forms/dconf.py:369
 msgid "Ignore answer times longer than"
@@ -2450,7 +2467,7 @@ msgstr "Gemarkeerd"
 #: ../dtop/anki/stats.py:340 ../dtop/anki/stats.py:580
 #: ../dtop/anki/stats.py:713
 msgid "Mature"
-msgstr "Rijp"
+msgstr "Volwassen"
 
 #: ../dtop/aqt/forms/dconf.py:354
 msgid "Maximum interval"
@@ -2590,7 +2607,7 @@ msgstr "Geen lege kaarten."
 
 #: ../dtop/anki/stats.py:184
 msgid "No mature cards were studied today."
-msgstr "Er werden vandaag geen rijpe kaarten geleerd."
+msgstr "Er zijn vandaag geen volwassen kaarten geleerd."
 
 #: ../dtop/aqt/main.py:935
 msgid "No unused or missing files found."
@@ -2890,7 +2907,7 @@ msgstr "Nieuwe kaarten op voorhand herhalen"
 
 #: ../dtop/aqt/customstudy.py:74
 msgid "Preview new cards added in the last"
-msgstr "Nieuwe kaarten vooraf bekijken die werden toegevoegd in de laatste"
+msgstr "Vooraf nieuwe kaarten bekijken die zijn toegevoegd in de laatste"
 
 #: ../dtop/aqt/importing.py:395
 #, python-format
@@ -3322,11 +3339,11 @@ msgstr "Verwijder HTML in geplakte tekst"
 #: ../dtop/anki/stats.py:164 ../dtop/aqt/deckbrowser.py:165
 #, python-format
 msgid "Studied %(a)s in %(b)s today."
-msgstr "Vandaag %(a)s gestudeerd in %(b)s."
+msgstr "Vandaag %(a)s geleerd in %(b)s."
 
 #: ../dtop/aqt/browser.py:790
 msgid "Studied Today"
-msgstr "Vandaag gestudeerd"
+msgstr "Vandaag geleerd"
 
 #: ../dtop/aqt/studydeck.py:46
 msgid "Study"
