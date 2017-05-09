@@ -8,15 +8,15 @@ msgstr ""
 "Project-Id-Version: anki\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2016-06-29 16:27+1000\n"
-"PO-Revision-Date: 2016-09-02 18:48+0000\n"
+"PO-Revision-Date: 2017-05-09 01:19+0000\n"
 "Last-Translator: Guillem Palau Salvà <guillempalausalva@gmail.com>\n"
 "Language-Team: Catalan <ca@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Launchpad-Export-Date: 2016-09-03 05:56+0000\n"
-"X-Generator: Launchpad (build 18179)\n"
+"X-Launchpad-Export-Date: 2017-05-09 05:57+0000\n"
+"X-Generator: Launchpad (build 18366)\n"
 "Language: ca\n"
 
 #: ../dtop/aqt/sound.py:18
@@ -1346,6 +1346,8 @@ msgid ""
 "Connection timed out. Either your internet connection is experiencing "
 "problems, or you have a very large file in your media folder."
 msgstr ""
+"La connexió ha expirat. Pot ser que hi hagi problemes amb la connexió a "
+"Internet o que tinguis un arxiu molt gran a la teva carpeta multimèdia."
 
 #: ../dtop/aqt/reviewer.py:74
 msgid "Continue"
@@ -1358,7 +1360,7 @@ msgstr "Copia"
 #: ../dtop/anki/stats.py:181
 #, python-format
 msgid "Correct answers on mature cards: %(a)d/%(b)d (%(c).1f%%)"
-msgstr ""
+msgstr "Respostes correctes en les targetes madures: %(a)d/%(b)d (%(c).1f%%)"
 
 #: ../dtop/anki/stats.py:603
 #, python-format
@@ -1639,8 +1641,8 @@ msgstr "Elimina..."
 #, python-format
 msgid "Deleted %d card with missing note."
 msgid_plural "Deleted %d cards with missing note."
-msgstr[0] ""
-msgstr[1] "%d targuetes sense notes eliminades."
+msgstr[0] "%d targeta sense nota eliminada."
+msgstr[1] "%d targetes sense notes eliminades."
 
 #: ../dtop/anki/collection.py:724
 #, python-format
@@ -1667,8 +1669,8 @@ msgstr[1] "%d notes sense targuetes eliminada."
 #, python-format
 msgid "Deleted %d note with wrong field count."
 msgid_plural "Deleted %d notes with wrong field count."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d nota amb un compte de camps errònia eliminada."
+msgstr[1] "%d notes amb un compte de camps errònia eliminades."
 
 #: ../dtop/aqt/main.py:969
 msgid "Deleted."
@@ -1693,6 +1695,7 @@ msgstr "Descripció"
 #: ../dtop/aqt/forms/dconf.py:375
 msgid "Description to show on study screen (current deck only):"
 msgstr ""
+"Descripció a mostrar a la pantalla d'estudi (només per a la baralla actual):"
 
 #: ../dtop/aqt/forms/dyndconf.py:81 ../dtop/aqt/forms/editaddon.py:37
 #: ../dtop/aqt/forms/editcurrent.py:35
@@ -1727,7 +1730,7 @@ msgstr "Només targuetes programades."
 
 #: ../dtop/anki/stats.py:237
 msgid "Due tomorrow"
-msgstr ""
+msgstr "Programades per demà"
 
 #: ../dtop/aqt/forms/main.py:129
 msgid "E&xit"
@@ -1802,15 +1805,19 @@ msgid ""
 "Fields: %(f)s\n"
 "\n"
 msgstr ""
+"Números de targetes buides: %(c)s\n"
+"Camps: %(f)s\n"
+"\n"
 
 #: ../dtop/anki/importing/noteimp.py:185
 msgid "Empty cards found. Please run Tools>Empty Cards."
 msgstr ""
+"S'han trobar targetes buides. Sisplau, executa Eines->Buida Targuetes"
 
 #: ../dtop/anki/importing/noteimp.py:133
 #, python-format
 msgid "Empty first field: %s"
-msgstr ""
+msgstr "Primer camp està buit: %s"
 
 #: ../dtop/aqt/forms/browser.py:294
 msgid "End"
@@ -1826,7 +1833,7 @@ msgstr ""
 #: ../dtop/aqt/clayout.py:277
 #, python-format
 msgid "Enter new card position (1...%s):"
-msgstr ""
+msgstr "Entra la nova posició de la targeta (1...%s):"
 
 #: ../dtop/aqt/browser.py:1169
 msgid "Enter tags to add:"
@@ -1853,6 +1860,9 @@ msgid ""
 "Error establishing a secure connection. This is usually caused by antivirus, "
 "firewall or VPN software, or problems with your ISP."
 msgstr ""
+"S'ha produït un error mentre s'establia una connexió segura. Això està "
+"normalment causat per un antivirus, tallafocs, VPN o problemes amb el teu "
+"ISP."
 
 #: ../dtop/anki/latex.py:112
 #, python-format
@@ -1877,8 +1887,8 @@ msgstr "Exporta..."
 #, python-format
 msgid "Exported %d media file"
 msgid_plural "Exported %d media files"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d Arxiu multimèdia  exportat."
+msgstr[1] "%d Arxius multimèdia exportats."
 
 #: ../dtop/anki/stdmodels.py:73 ../dtop/anki/stdmodels.py:83
 msgid "Extra"
@@ -1991,7 +2001,7 @@ msgstr[1] "%d targuetes amb propietats no vàlides corregides."
 
 #: ../dtop/anki/collection.py:709
 msgid "Fixed AnkiDroid deck override bug."
-msgstr ""
+msgstr "S'ha corregit un error de sobreescriure la baralla de AnkiDroid."
 
 #: ../dtop/anki/collection.py:715
 #, python-format
@@ -2021,6 +2031,9 @@ msgid ""
 "placing the command in a different package, and importing that package in "
 "the LaTeX header instead."
 msgstr ""
+"Per raons de seguretat, no es permet '%s' a les targetes. Pots seguir usant-"
+"ho inserint la comanda en un paquet diferent, i important aquest paquet a la "
+"capçalera LaTeX."
 
 #: ../dtop/anki/stats.py:216
 msgid "Forecast"
@@ -2203,10 +2216,25 @@ msgid ""
 "\n"
 "Difference to correct time: %s."
 msgstr ""
+"Per assegurar que la teva col·lecció funcioni correctament en ser "
+"transferida entre dispositius, Anki necessita que el rellotge intern del teu "
+"ordinador estigui ajustat correctament. El rellotge intern pot estar "
+"malament ajustat tot i que el teu sistema mostri correctament l'hora local.\n"
+"\n"
+"Si us plau, accedeix als ajustos horaris al teu ordinador i comprova el "
+"següent:\n"
+"\n"
+"- AM / PM\n"
+"- Desviació del rellotge\n"
+"- Dia, mes i any\n"
+"- Zona horària\n"
+"- Horari d'estiu\n"
+"\n"
+"Diferència amb el temps correcte: %s."
 
 #: ../dtop/aqt/forms/exporting.py:72
 msgid "Include media"
-msgstr ""
+msgstr "Incloure multimèdia"
 
 #: ../dtop/aqt/forms/exporting.py:71
 msgid "Include scheduling information"
@@ -2218,11 +2246,11 @@ msgstr "Inclou les etiquetes"
 
 #: ../dtop/aqt/forms/customstudy.py:95
 msgid "Increase today's new card limit"
-msgstr ""
+msgstr "Incrementa el límit per cartes noves d'avui"
 
 #: ../dtop/aqt/customstudy.py:58
 msgid "Increase today's new card limit by"
-msgstr ""
+msgstr "Incrementa el límit per cartes noves d'avui per"
 
 #: ../dtop/aqt/forms/customstudy.py:96
 msgid "Increase today's review card limit"
@@ -2282,6 +2310,9 @@ msgid ""
 "Invalid property found on card. Please use Tools>Check Database, and if the "
 "problem comes up again, please ask on the support site."
 msgstr ""
+"S'ha trobat alguna propietat incorrecta en les targetes. Si us plau, fes "
+"servir Eines-> Comprovar base de dades, i si el problema persisteix contacta "
+"amb el servei d'assistència a la web."
 
 #: ../dtop/aqt/browser.py:1355
 msgid "Invalid regular expression."
@@ -2465,39 +2496,39 @@ msgstr "Més"
 
 #: ../dtop/anki/consts.py:86
 msgid "Most lapses"
-msgstr ""
+msgstr "Més lapses"
 
 #: ../dtop/aqt/browser.py:1140
 msgid "Move Cards"
-msgstr ""
+msgstr "Moure cartes"
 
 #: ../dtop/aqt/browser.py:1711
 msgid "Move To Deck (Ctrl+D)"
-msgstr ""
+msgstr "Moure la baralla (Ctrl+D)"
 
 #: ../dtop/aqt/forms/setgroup.py:36
 msgid "Move cards to deck:"
-msgstr ""
+msgstr "Moure les cartes a la baralla:"
 
 #: ../dtop/aqt/browser.py:810
 msgid "My Searches"
-msgstr ""
+msgstr "Les meves cerques"
 
 #: ../dtop/aqt/forms/browser.py:269
 msgid "N&ote"
-msgstr ""
+msgstr "N&ota"
 
 #: ../dtop/aqt/main.py:167 ../dtop/aqt/main.py:183
 msgid "Name exists."
-msgstr ""
+msgstr "El nom ja existeix"
 
 #: ../dtop/aqt/deckbrowser.py:54
 msgid "Name for deck:"
-msgstr ""
+msgstr "Nom de l abaralla"
 
 #: ../dtop/aqt/main.py:163 ../dtop/aqt/models.py:84
 msgid "Name:"
-msgstr ""
+msgstr "Nom:"
 
 #: ../dtop/aqt/forms/preferences.py:242
 msgid "Network"
@@ -2506,7 +2537,7 @@ msgstr "Xarxa"
 #: ../dtop/aqt/browser.py:792 ../dtop/aqt/deckbrowser.py:188
 #: ../dtop/aqt/overview.py:144
 msgid "New"
-msgstr ""
+msgstr "Nou"
 
 #: ../dtop/aqt/forms/dconf.py:348
 msgid "New Cards"
@@ -2515,61 +2546,61 @@ msgstr "Noves fitxes"
 #: ../dtop/aqt/customstudy.py:57
 #, python-format
 msgid "New cards in deck: %s"
-msgstr ""
+msgstr "Noves cartes a la baralla: %s"
 
 #: ../dtop/aqt/forms/customstudy.py:105
 msgid "New cards only"
-msgstr ""
+msgstr "Només noves cartes"
 
 #: ../dtop/aqt/forms/dconf.py:343
 msgid "New cards/day"
-msgstr ""
+msgstr "Noves cartes/dia"
 
 #: ../dtop/aqt/deckbrowser.py:286 ../dtop/aqt/studydeck.py:127
 msgid "New deck name:"
-msgstr ""
+msgstr "Nou nom de la baralla"
 
 #: ../dtop/aqt/forms/dconf.py:359
 msgid "New interval"
-msgstr ""
+msgstr "Nou interval"
 
 #: ../dtop/aqt/clayout.py:263 ../dtop/aqt/deckconf.py:127
 #: ../dtop/aqt/fields.py:71 ../dtop/aqt/main.py:175 ../dtop/aqt/models.py:55
 msgid "New name:"
-msgstr ""
+msgstr "Nou nom:"
 
 #: ../dtop/aqt/forms/changemodel.py:108
 msgid "New note type:"
-msgstr ""
+msgstr "Nou tipus de nota"
 
 #: ../dtop/aqt/deckconf.py:105
 msgid "New options group name:"
-msgstr ""
+msgstr "Nou nom de grup d'opcions"
 
 #: ../dtop/aqt/fields.py:108
 #, python-format
 msgid "New position (1...%d):"
-msgstr ""
+msgstr "Nova posició (1...%d):"
 
 #: ../dtop/aqt/forms/preferences.py:229
 msgid "Next day starts at"
-msgstr ""
+msgstr "El  següent dia comença en"
 
 #: ../dtop/aqt/overview.py:39
 msgid "No cards are due yet."
-msgstr ""
+msgstr "Encara no hi ha cartes pendents de revisar."
 
 #: ../dtop/aqt/customstudy.py:160
 msgid "No cards matched the criteria you provided."
-msgstr ""
+msgstr "No hi ha cap carta que sadisfaci el criteri que has proporcionat."
 
 #: ../dtop/aqt/main.py:985
 msgid "No empty cards."
-msgstr ""
+msgstr "No hi ha cartes buides."
 
 #: ../dtop/anki/stats.py:184
 msgid "No mature cards were studied today."
-msgstr ""
+msgstr "Avui no has estudiat cartes madures."
 
 #: ../dtop/aqt/main.py:935
 msgid "No unused or missing files found."
@@ -2577,58 +2608,63 @@ msgstr "No s'ha trobat cap fitxer inútil o que falti."
 
 #: ../dtop/aqt/browser.py:499
 msgid "Note"
-msgstr ""
+msgstr "Nota"
 
 #: ../dtop/anki/stats.py:62
 msgid "Note ID"
-msgstr ""
+msgstr "ID de la Nota"
 
 #: ../dtop/anki/stats.py:60
 msgid "Note Type"
-msgstr ""
+msgstr "Tipus de Nota"
 
 #: ../dtop/aqt/models.py:20 ../dtop/aqt/forms/models.py:51
 msgid "Note Types"
-msgstr ""
+msgstr "Tipus de notes"
 
 #: ../dtop/aqt/reviewer.py:747
 #, python-format
 msgid "Note and its %d card deleted."
 msgid_plural "Note and its %d cards deleted."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Nota i les seves %d cartes esborrades."
+msgstr[1] "Notes i les seves %d cartes esborrades."
 
 #: ../dtop/aqt/reviewer.py:761
 msgid "Note buried."
-msgstr ""
+msgstr "Nota enterrada."
 
 #: ../dtop/aqt/reviewer.py:728
 msgid "Note suspended."
-msgstr ""
+msgstr "Nota suspesa."
 
 #: ../dtop/aqt/forms/preferences.py:248
 msgid ""
 "Note: Media is not backed up. Please create a periodic backup of your Anki "
 "folder to be safe."
 msgstr ""
+"Nota: no es fan còpies de seguretat dels arxius multimèdia. Si us plau, fes "
+"còpies de seguretat de la teva carpeta de Anki periòdicament per assegurar-"
+"la."
 
 #: ../dtop/aqt/browser.py:929
 msgid ""
 "Note: Some of the history is missing. For more information, please see the "
 "browser documentation."
 msgstr ""
+"Nota: falta part de la història. Per a més informació, consulta la "
+"documentació sobre l'explorador de targetes."
 
 #: ../dtop/anki/exporting.py:72
 msgid "Notes in Plain Text"
-msgstr ""
+msgstr "Notes en Text Plà"
 
 #: ../dtop/aqt/fields.py:93
 msgid "Notes require at least one field."
-msgstr ""
+msgstr "Les Notes requereixen almenys un camp."
 
 #: ../dtop/aqt/browser.py:1433
 msgid "Notes tagged."
-msgstr ""
+msgstr "Notes etiquetades."
 
 #: ../dtop/aqt/browser.py:1579
 msgid "Nothing"
@@ -2636,15 +2672,15 @@ msgstr "Res"
 
 #: ../dtop/aqt/customstudy.py:49
 msgid "OK"
-msgstr ""
+msgstr "D'acord"
 
 #: ../dtop/anki/consts.py:82
 msgid "Oldest seen first"
-msgstr ""
+msgstr "Veure primer les més antigues"
 
 #: ../dtop/aqt/forms/preferences.py:240
 msgid "On next sync, force changes in one direction"
-msgstr ""
+msgstr "En la propera sincronització, força els canvis en una direcció"
 
 #: ../dtop/anki/importing/noteimp.py:212
 msgid ""
@@ -2652,16 +2688,21 @@ msgid ""
 "This can happen when you have empty fields or when you have not mapped the "
 "content in the text file to the correct fields."
 msgstr ""
+"Una o més notes no s'han importat, perquè no generaven cap targeta. Això pot "
+"passar quan tens camps buits, o quan no has associat el contingut de l'arxiu "
+"de text als camps correctes."
 
 #: ../dtop/aqt/browser.py:1231
 msgid "Only new cards can be repositioned."
-msgstr ""
+msgstr "Només les cartes noves poden ser reposicionades."
 
 #: ../dtop/aqt/sync.py:171
 msgid ""
 "Only one client can access AnkiWeb at a time. If a previous sync failed, "
 "please try again in a few minutes."
 msgstr ""
+"Només un client pot accedir a AnkiWeb alhora. Si una sincronització anterior "
+"va fallar, torna a intentar-passats uns minuts."
 
 #: ../dtop/aqt/forms/profiles.py:74
 msgid "Open"
@@ -2669,11 +2710,11 @@ msgstr "Obre"
 
 #: ../dtop/aqt/main.py:362
 msgid "Optimizing..."
-msgstr ""
+msgstr "Optimitzant...."
 
 #: ../dtop/aqt/forms/finddupes.py:60
 msgid "Optional limit:"
-msgstr ""
+msgstr "Límit opcional:"
 
 #: ../dtop/aqt/deckbrowser.py:271 ../dtop/aqt/deckconf.py:23
 #: ../dtop/aqt/dyndeckconf.py:23 ../dtop/aqt/overview.py:187
@@ -2686,43 +2727,43 @@ msgstr "Opcions"
 #: ../dtop/aqt/models.py:112
 #, python-format
 msgid "Options for %s"
-msgstr ""
+msgstr "Opcions per %s."
 
 #: ../dtop/aqt/forms/dconf.py:337
 msgid "Options group:"
-msgstr ""
+msgstr "Opcions del grup:"
 
 #: ../dtop/aqt/models.py:46
 msgid "Options..."
-msgstr ""
+msgstr "Opcions..."
 
 #: ../dtop/aqt/forms/dconf.py:340
 msgid "Order"
-msgstr ""
+msgstr "Ordre"
 
 #: ../dtop/anki/consts.py:87
 msgid "Order added"
-msgstr ""
+msgstr "Ordre afegit"
 
 #: ../dtop/anki/consts.py:88
 msgid "Order due"
-msgstr ""
+msgstr "Ordre de programades"
 
 #: ../dtop/aqt/forms/browserdisp.py:68
 msgid "Override back template:"
-msgstr ""
+msgstr "Substitueix plantilla del revers:"
 
 #: ../dtop/aqt/forms/browserdisp.py:69
 msgid "Override font:"
-msgstr ""
+msgstr "Substitueix font:"
 
 #: ../dtop/aqt/forms/browserdisp.py:67
 msgid "Override front template:"
-msgstr ""
+msgstr "SObreescriute la plantilla del anvers."
 
 #: ../dtop/anki/importing/__init__.py:15
 msgid "Packaged Anki Deck (*.apkg *.zip)"
-msgstr ""
+msgstr "Baralla d'Anki comprimida  (*.apkg *.zip)"
 
 #: ../dtop/aqt/sync.py:211 ../dtop/aqt/forms/profiles.py:73
 msgid "Password:"
@@ -2730,108 +2771,113 @@ msgstr "Contrasenya:"
 
 #: ../dtop/aqt/preferences.py:174
 msgid "Passwords didn't match"
-msgstr ""
+msgstr "Les contrasenyes no coincideixen"
 
 #: ../dtop/aqt/editor.py:1190
 msgid "Paste"
-msgstr ""
+msgstr "Enganxa"
 
 #: ../dtop/aqt/forms/preferences.py:226
 msgid "Paste clipboard images as PNG"
-msgstr ""
+msgstr "ENganxa les imatges del portapapers com a PNG"
 
 #: ../dtop/anki/importing/__init__.py:18
 msgid "Pauker 1.8 Lesson (*.pau.gz)"
-msgstr ""
+msgstr "Llicó de Pauker (*.pau.gz)"
 
 #: ../dtop/anki/stats.py:527
 msgid "Percentage"
-msgstr ""
+msgstr "Percentatge"
 
 #: ../dtop/anki/stats.py:782
 #, python-format
 msgid "Period: %s"
-msgstr ""
+msgstr "Període: %s"
 
 #: ../dtop/aqt/forms/reschedule.py:71
 msgid "Place at end of new card queue"
-msgstr ""
+msgstr "Col·locar al final de la cua de targuetes noves"
 
 #: ../dtop/aqt/forms/reschedule.py:72
 msgid "Place in review queue with interval between:"
-msgstr ""
+msgstr "Col·locar en la cua de repàs amb intervals entre:"
 
 #: ../dtop/aqt/models.py:93
 msgid "Please add another note type first."
-msgstr ""
+msgstr "Sisplau, afegeuix primer un altre tipus de nota."
 
 #: ../dtop/aqt/errors.py:69
 msgid ""
 "Please connect a microphone, and ensure other programs are not using the "
 "audio device."
 msgstr ""
+"Sisplau, conecta el micròfon, i assegura't que altres programes no estiguin "
+"utilitzant el dispositiu de só."
 
 #: ../dtop/anki/collection.py:537
 #, python-format
 msgid "Please edit this note and add some cloze deletions. (%s)"
-msgstr ""
+msgstr "Sisplau, edita aquesta nota i afegueix alguns espais. (%s)"
 
 #: ../dtop/aqt/main.py:1124
 msgid "Please ensure a profile is open and Anki is not busy, then try again."
 msgstr ""
+"Sisplau, assegura't que hi ha un perfil obert i que Anki no està ocupat, i "
+"torna a intentar-ho."
 
 #: ../dtop/aqt/errors.py:65
 msgid "Please install PyAudio"
-msgstr ""
+msgstr "Sisplau intala PyAudio"
 
 #: ../dtop/aqt/errors.py:67
 msgid "Please install mplayer"
-msgstr ""
+msgstr "Sisplau intala mplayer"
 
 #: ../dtop/aqt/preferences.py:15
 msgid "Please open a profile first."
-msgstr ""
+msgstr "Sisplau, obre primer un perfil."
 
 #: ../dtop/aqt/profiles.py:154
 #, python-format
 msgid "Please remove the folder %s and try again."
-msgstr ""
+msgstr "Sisplau, elimina la carpeta %s i intenti de nou."
 
 #: ../dtop/aqt/preferences.py:66
 msgid "Please restart Anki to complete language change."
-msgstr ""
+msgstr "SIsplau, reinicia l'Anki per a completar el canvi d'idioma."
 
 #: ../dtop/aqt/reviewer.py:369
 msgid "Please run Tools>Empty Cards"
-msgstr ""
+msgstr "Sisplau, executa Eines->Targuetes buides"
 
 #: ../dtop/aqt/main.py:396
 msgid "Please select a deck."
-msgstr ""
+msgstr "Sisplau selecciona la baralla."
 
 #: ../dtop/aqt/browser.py:961
 msgid "Please select cards from only one note type."
-msgstr ""
+msgstr "Sisplau, selecicona targuetes d'un sol tipus de nota."
 
 #: ../dtop/aqt/studydeck.py:109
 msgid "Please select something."
-msgstr ""
+msgstr "Sisplau, selecciona alguna cosa."
 
 #: ../dtop/aqt/sync.py:159
 msgid "Please upgrade to the latest version of Anki."
-msgstr ""
+msgstr "Sisplau, actualitza a l'última versió de l'Anki."
 
 #: ../dtop/aqt/main.py:749
 msgid "Please use File>Import to import this file."
-msgstr ""
+msgstr "Utilitza Arxiu->Importar per importar aquest arxiu."
 
 #: ../dtop/aqt/sync.py:113
 msgid "Please visit AnkiWeb, upgrade your deck, then try again."
 msgstr ""
+"Per favor, visita AnkiWeb, actualitza la teva baralla y torna a intentar-ho."
 
 #: ../dtop/anki/stats.py:58
 msgid "Position"
-msgstr ""
+msgstr "Posició"
 
 #: ../dtop/aqt/forms/preferences.py:221
 msgid "Preferences"
@@ -2839,27 +2885,27 @@ msgstr "Preferències"
 
 #: ../dtop/aqt/browser.py:993 ../dtop/aqt/forms/browser.py:256
 msgid "Preview"
-msgstr ""
+msgstr "Previsualització"
 
 #: ../dtop/aqt/browser.py:394
 #, python-format
 msgid "Preview Selected Card (%s)"
-msgstr ""
+msgstr "Previsualitzar la targueta seleccionada (%s)"
 
 #: ../dtop/aqt/forms/customstudy.py:98
 msgid "Preview new cards"
-msgstr ""
+msgstr "Previsualitzar targuetes noves."
 
 #: ../dtop/aqt/customstudy.py:74
 msgid "Preview new cards added in the last"
-msgstr ""
+msgstr "Previsualitzar les targuetes noces afeguides en els últims"
 
 #: ../dtop/aqt/importing.py:395
 #, python-format
 msgid "Processed %d media file"
 msgid_plural "Processed %d media files"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Processat %d axriu multimèdia"
+msgstr[1] "Processats %d axrius multimèdia"
 
 #: ../dtop/aqt/progress.py:93
 msgid "Processing..."
@@ -2867,57 +2913,57 @@ msgstr "S'està processant..."
 
 #: ../dtop/aqt/forms/preferences.py:235
 msgid "Profile Password..."
-msgstr ""
+msgstr "Contrasenya del perfil..."
 
 #: ../dtop/aqt/forms/profiles.py:72
 msgid "Profile:"
-msgstr ""
+msgstr "Perfil:"
 
 #: ../dtop/aqt/forms/profiles.py:71
 msgid "Profiles"
-msgstr ""
+msgstr "Perfils"
 
 #: ../dtop/aqt/sync.py:182
 msgid "Proxy authentication required."
-msgstr ""
+msgstr "Es requereix autentificació del servidor intermediari"
 
 #: ../dtop/aqt/browser.py:485
 msgid "Question"
-msgstr ""
+msgstr "Pregunta"
 
 #: ../dtop/aqt/browser.py:1241
 #, python-format
 msgid "Queue bottom: %d"
-msgstr ""
+msgstr "Últim de la cua: %d"
 
 #: ../dtop/aqt/browser.py:1240
 #, python-format
 msgid "Queue top: %d"
-msgstr ""
+msgstr "Primer de la cua: %d"
 
 #: ../dtop/aqt/forms/profiles.py:78
 msgid "Quit"
-msgstr ""
+msgstr "Surt"
 
 #: ../dtop/anki/consts.py:83
 msgid "Random"
-msgstr ""
+msgstr "Aleatori"
 
 #: ../dtop/aqt/forms/reposition.py:70
 msgid "Randomize order"
-msgstr ""
+msgstr "Ordre aleatòri"
 
 #: ../dtop/aqt/browser.py:894
 msgid "Rating"
-msgstr ""
+msgstr "Puntuació"
 
 #: ../dtop/aqt/dyndeckconf.py:20 ../dtop/aqt/overview.py:190
 msgid "Rebuild"
-msgstr ""
+msgstr "Reconstrueix"
 
 #: ../dtop/aqt/reviewer.py:696
 msgid "Record Own Voice"
-msgstr ""
+msgstr "Grabar la meva veu"
 
 #: ../dtop/aqt/sound.py:26
 #, python-format
@@ -2926,74 +2972,76 @@ msgstr "S'està enregistrant...<br>Temps: %0.1f"
 
 #: ../dtop/anki/consts.py:90
 msgid "Relative overdueness"
-msgstr ""
+msgstr "Endarreriment relatiu"
 
 #: ../dtop/anki/stats.py:328 ../dtop/anki/stats.py:342
 #: ../dtop/aqt/browser.py:900
 msgid "Relearn"
-msgstr ""
+msgstr "Reaprendre"
 
 #: ../dtop/aqt/forms/fields.py:104
 msgid "Remember last input when adding"
-msgstr ""
+msgstr "Recordar l'última entrada al afegir"
 
 #: ../dtop/aqt/browser.py:1830
 #, python-format
 msgid "Remove \"%s\" from your saved searches?"
-msgstr ""
+msgstr "Vols eliminar \"%s\" de les cerques guardades?"
 
 #: ../dtop/aqt/browser.py:1715
 msgid "Remove Tags"
-msgstr ""
+msgstr "Eliminar etiquetes"
 
 #: ../dtop/aqt/browser.py:1831
 msgid "Remove search"
-msgstr ""
+msgstr "Eliminar búsqueda"
 
 #: ../dtop/aqt/clayout.py:140
 msgid ""
 "Removing this card type would cause one or more notes to be deleted. Please "
 "create a new card type first."
 msgstr ""
+"Eliminar aquest tipus de targueta suposaria la eliminació d'una o més notes. "
+"Sisplau, cra primer un nou tipus de targueta."
 
 #: ../dtop/aqt/clayout.py:331 ../dtop/aqt/deckbrowser.py:269
 #: ../dtop/aqt/deckconf.py:75 ../dtop/aqt/models.py:37
 #: ../dtop/aqt/forms/fields.py:100 ../dtop/aqt/forms/profiles.py:76
 msgid "Rename"
-msgstr ""
+msgstr "Reanomena"
 
 #: ../dtop/aqt/deckbrowser.py:283
 msgid "Rename Deck"
-msgstr ""
+msgstr "Canvia el nom de la baralla"
 
 #: ../dtop/aqt/browser.py:1002 ../dtop/aqt/reviewer.py:695
 msgid "Replay Audio"
-msgstr ""
+msgstr "Reprodueix só"
 
 #: ../dtop/aqt/reviewer.py:697
 msgid "Replay Own Voice"
-msgstr ""
+msgstr "Reproduir la meva veu"
 
 #: ../dtop/aqt/browser.py:1246 ../dtop/aqt/clayout.py:334
 #: ../dtop/aqt/forms/fields.py:101
 msgid "Reposition"
-msgstr ""
+msgstr "Reposició"
 
 #: ../dtop/aqt/forms/reposition.py:67
 msgid "Reposition New Cards"
-msgstr ""
+msgstr "Reposicionar noves targuetes"
 
 #: ../dtop/aqt/forms/browser.py:289
 msgid "Reposition..."
-msgstr ""
+msgstr "Reposicionar..."
 
 #: ../dtop/aqt/forms/taglimit.py:58
 msgid "Require one or more of these tags:"
-msgstr ""
+msgstr "Es requereix una o més d'aquestes etiquetes"
 
 #: ../dtop/aqt/browser.py:901
 msgid "Resched"
-msgstr ""
+msgstr "Reprogramar"
 
 #: ../dtop/aqt/browser.py:1265 ../dtop/aqt/forms/reschedule.py:70
 msgid "Reschedule"
@@ -3002,10 +3050,11 @@ msgstr "Torna a planificar"
 #: ../dtop/aqt/forms/dyndconf.py:87
 msgid "Reschedule cards based on my answers in this deck"
 msgstr ""
+"Reprogramar targeutes en funció de les meves respostes en aquesta baralla"
 
 #: ../dtop/aqt/main.py:460
 msgid "Resume Now"
-msgstr ""
+msgstr "Continua ara"
 
 #: ../dtop/aqt/forms/fields.py:103
 msgid "Reverse text direction (RTL)"
@@ -3014,50 +3063,50 @@ msgstr "Text de dreta a esquerra (RTL)"
 #: ../dtop/aqt/main.py:670
 #, python-format
 msgid "Reverted to state prior to '%s'."
-msgstr ""
+msgstr "Reverteix al estat prèvi a '%s'."
 
 #: ../dtop/anki/collection.py:618 ../dtop/aqt/browser.py:794
 #: ../dtop/aqt/browser.py:900
 msgid "Review"
-msgstr ""
+msgstr "Revisa"
 
 #: ../dtop/anki/stats.py:309
 msgid "Review Count"
-msgstr ""
+msgstr "Número de revisions"
 
 #: ../dtop/anki/stats.py:310
 msgid "Review Time"
-msgstr ""
+msgstr "Temps de repàs"
 
 #: ../dtop/aqt/forms/customstudy.py:93
 msgid "Review ahead"
-msgstr ""
+msgstr "Repasar per adelantat"
 
 #: ../dtop/aqt/customstudy.py:71
 msgid "Review ahead by"
-msgstr ""
+msgstr "Repasar per adelantat per"
 
 #: ../dtop/aqt/customstudy.py:67
 msgid "Review cards forgotten in last"
-msgstr ""
+msgstr "Repasar cartes oblidades en el últims"
 
 #: ../dtop/aqt/forms/customstudy.py:94
 msgid "Review forgotten cards"
-msgstr ""
+msgstr "Repassar targuetes oblidades"
 
 #: ../dtop/anki/stats.py:674
 msgid "Review success rate for each hour of the day."
-msgstr ""
+msgstr "Percentatge de repassos correctes al llarg del dia."
 
 #: ../dtop/anki/stats.py:49 ../dtop/anki/stats.py:683
 #: ../dtop/aqt/browser.py:496 ../dtop/aqt/forms/dconf.py:357
 msgid "Reviews"
-msgstr ""
+msgstr "Repasos"
 
 #: ../dtop/aqt/customstudy.py:63
 #, python-format
 msgid "Reviews due in deck: %s"
-msgstr ""
+msgstr "Repassos programats en la baralla: %s"
 
 #: ../dtop/anki/consts.py:77
 msgid "Right"
@@ -3065,29 +3114,29 @@ msgstr "A la dreta"
 
 #: ../dtop/aqt/stats.py:27
 msgid "Save Image"
-msgstr ""
+msgstr "Desa la imatge"
 
 #: ../dtop/aqt/browser.py:1819
 msgid "Save search"
-msgstr ""
+msgstr "Desa la cerca"
 
 #: ../dtop/anki/stats.py:780
 #, python-format
 msgid "Scope: %s"
-msgstr ""
+msgstr "Àmbit: %s"
 
 #: ../dtop/aqt/browser.py:1393 ../dtop/aqt/forms/browser.py:255
 #: ../dtop/aqt/forms/dyndconf.py:84
 msgid "Search"
-msgstr ""
+msgstr "Cercar"
 
 #: ../dtop/aqt/forms/browseropts.py:70
 msgid "Search within formatting (slow)"
-msgstr ""
+msgstr "Buscar en elements de format (lent)"
 
 #: ../dtop/aqt/customstudy.py:78
 msgid "Select"
-msgstr ""
+msgstr "Selecciona"
 
 #: ../dtop/aqt/forms/browser.py:262
 msgid "Select &All"
@@ -3095,49 +3144,55 @@ msgstr "Selecciona-ho &tot"
 
 #: ../dtop/aqt/forms/browser.py:279
 msgid "Select &Notes"
-msgstr ""
+msgstr "Seleccionar &Notes"
 
 #: ../dtop/aqt/forms/taglimit.py:59
 msgid "Select tags to exclude:"
-msgstr ""
+msgstr "Selecciona les etiquetes a excluir:"
 
 #: ../dtop/aqt/importing.py:259
 msgid ""
 "Selected file was not in UTF-8 format. Please see the importing section of "
 "the manual."
 msgstr ""
+"L'arxiu seleccionat no estava en format UTF-8. Si us plau, llegeix la secció "
+"\"importació\" del manual."
 
 #: ../dtop/aqt/forms/taglimit.py:57
 msgid "Selective Study"
-msgstr ""
+msgstr "Estudi selectiu"
 
 #: ../dtop/aqt/importing.py:136
 msgid "Semicolon"
-msgstr ""
+msgstr "Punt i coma"
 
 #: ../dtop/aqt/sync.py:179
 msgid ""
 "Server not found. Either your connection is down, or antivirus/firewall "
 "software is blocking Anki from connecting to the internet."
 msgstr ""
+"Servidor no trobat. O bé la teva connexió està caiguda, o bé el teu "
+"antivirus/firewall està impedint que Anki es connecti a Internet."
 
 #: ../dtop/aqt/deckconf.py:135
 #, python-format
 msgid "Set all decks below %s to this option group?"
-msgstr ""
+msgstr "¿Assignar aquest grup d'opcions a tots els malls sota de %s?"
 
 #: ../dtop/aqt/deckconf.py:77
 msgid "Set for all subdecks"
-msgstr ""
+msgstr "Assignar a totes les subbaralles"
 
 #: ../dtop/aqt/main.py:55
 msgid ""
 "Shift key was held down. Skipping automatic syncing and add-on loading."
 msgstr ""
+"La tecla Majúscula estava pressionada. Saltant sincronització automàtica i "
+"càrrega de complements."
 
 #: ../dtop/aqt/forms/reposition.py:71
 msgid "Shift position of existing cards"
-msgstr ""
+msgstr "Canviar la posició de les targuetes existents"
 
 #: ../dtop/aqt/browser.py:1005 ../dtop/aqt/deckbrowser.py:348
 #: ../dtop/aqt/main.py:485 ../dtop/aqt/overview.py:200
@@ -3146,25 +3201,25 @@ msgstr ""
 #: ../dtop/aqt/toolbar.py:52 ../dtop/aqt/toolbar.py:53
 #, python-format
 msgid "Shortcut key: %s"
-msgstr ""
+msgstr "Tecla de drecera: %s"
 
 #: ../dtop/aqt/browser.py:1010
 msgid "Shortcut key: Left arrow"
-msgstr ""
+msgstr "Tecla d'accés directe: fletxa esquerra"
 
 #: ../dtop/aqt/browser.py:1015
 msgid "Shortcut key: Right arrow or Enter"
-msgstr ""
+msgstr "Tecla d'accés directe: fletxa dreta"
 
 #: ../dtop/aqt/addcards.py:76
 #, python-format
 msgid "Shortcut: %s"
-msgstr ""
+msgstr "Drecera: %s"
 
 #: ../dtop/anki/template/hint.py:17
 #, python-format
 msgid "Show %s"
-msgstr ""
+msgstr "Mostra %s"
 
 #: ../dtop/aqt/reviewer.py:597
 msgid "Show Answer"
@@ -3172,15 +3227,15 @@ msgstr "Mostra la resposta"
 
 #: ../dtop/aqt/editor.py:375
 msgid "Show Duplicates"
-msgstr ""
+msgstr "Mostra duplicats"
 
 #: ../dtop/aqt/forms/dconf.py:371
 msgid "Show answer timer"
-msgstr ""
+msgstr "Mostrar temporitzador de resposta"
 
 #: ../dtop/anki/consts.py:69
 msgid "Show new cards after reviews"
-msgstr ""
+msgstr "Mostra targetes noves després dels repassos"
 
 #: ../dtop/anki/consts.py:70
 msgid "Show new cards before reviews"
@@ -3196,24 +3251,26 @@ msgstr "Mostra les targetes noves desendreçades"
 
 #: ../dtop/aqt/forms/preferences.py:223
 msgid "Show next review time above answer buttons"
-msgstr ""
+msgstr "Mostra interval de proper repàs sobre dels botons de resposta"
 
 #: ../dtop/aqt/forms/preferences.py:224
 msgid "Show remaining card count during review"
-msgstr ""
+msgstr "Mostra el nombre de targetes restants durant el repàs"
 
 #: ../dtop/aqt/toolbar.py:44
 #, python-format
 msgid "Show statistics. Shortcut key: %s"
-msgstr ""
+msgstr "Mostrar estadístiques. Tecla de drecera:% s"
 
 #: ../dtop/aqt/forms/addfield.py:74
 msgid "Size:"
-msgstr ""
+msgstr "Mida:"
 
 #: ../dtop/anki/sched.py:1185
 msgid "Some related or buried cards were delayed until a later session."
 msgstr ""
+"Algunes targetes relacionades o enterrades van ser ajornades a una sessió "
+"posterior."
 
 #: ../dtop/aqt/forms/preferences.py:249
 msgid "Some settings will take effect after you restart Anki."
@@ -3222,46 +3279,49 @@ msgstr "Alguna configuració no tindrà efecte fins a reengegar Anki."
 #: ../dtop/anki/importing/anki2.py:121
 msgid "Some updates were ignored because note type has changed:"
 msgstr ""
+"Algunes actualitzacions van ser ignorades perquè el tipus de nota ha canviat:"
 
 #: ../dtop/aqt/browser.py:489
 msgid "Sort Field"
-msgstr ""
+msgstr "Camp ordenat"
 
 #: ../dtop/aqt/forms/fields.py:106
 msgid "Sort by this field in the browser"
-msgstr ""
+msgstr "Ordenar segons aquest camp al navegador"
 
 #: ../dtop/aqt/browser.py:646
 msgid "Sorting on this column is not supported. Please choose another."
 msgstr ""
+"No és possible canviar l'ordre en aquesta columna. Si us plau, tria una "
+"altra."
 
 #: ../dtop/aqt/importing.py:134 ../dtop/aqt/reviewer.py:597
 msgid "Space"
-msgstr ""
+msgstr "Espai"
 
 #: ../dtop/aqt/forms/reposition.py:68
 msgid "Start position:"
-msgstr ""
+msgstr "Posició inicial:"
 
 #: ../dtop/aqt/forms/dconf.py:339
 msgid "Starting ease"
-msgstr ""
+msgstr "Facilitat inicial"
 
 #: ../dtop/aqt/forms/stats.py:72
 msgid "Statistics"
-msgstr ""
+msgstr "Estadístiques"
 
 #: ../dtop/aqt/forms/reposition.py:69
 msgid "Step:"
-msgstr ""
+msgstr "Pas:"
 
 #: ../dtop/aqt/forms/dconf.py:344 ../dtop/aqt/forms/dconf.py:358
 msgid "Steps (in minutes)"
-msgstr ""
+msgstr "Pasos (en minuts)"
 
 #: ../dtop/aqt/deckconf.py:240 ../dtop/aqt/dyndeckconf.py:108
 msgid "Steps must be numbers."
-msgstr ""
+msgstr "Els pasos han de ser números."
 
 #: ../dtop/aqt/forms/preferences.py:225
 msgid "Strip HTML when pasting text"
@@ -3270,39 +3330,39 @@ msgstr "Suprimeix l'HTML en enganxar text"
 #: ../dtop/anki/stats.py:164 ../dtop/aqt/deckbrowser.py:165
 #, python-format
 msgid "Studied %(a)s in %(b)s today."
-msgstr ""
+msgstr "Avui  has estudiat %(a)s en %(b)s."
 
 #: ../dtop/aqt/browser.py:790
 msgid "Studied Today"
-msgstr ""
+msgstr "Estudiades avui."
 
 #: ../dtop/aqt/studydeck.py:46
 msgid "Study"
-msgstr ""
+msgstr "Estudiar"
 
 #: ../dtop/aqt/forms/studydeck.py:42
 msgid "Study Deck"
-msgstr ""
+msgstr "Estudiar baralla"
 
 #: ../dtop/aqt/forms/main.py:151
 msgid "Study Deck..."
-msgstr ""
+msgstr "Estudiar baralla..."
 
 #: ../dtop/aqt/overview.py:147
 msgid "Study Now"
-msgstr ""
+msgstr "Estudiar ara"
 
 #: ../dtop/aqt/forms/customstudy.py:97
 msgid "Study by card state or tag"
-msgstr ""
+msgstr "Estudiar segons estat o etiqueta de la targeta"
 
 #: ../dtop/aqt/forms/template.py:105
 msgid "Styling"
-msgstr ""
+msgstr "Estil"
 
 #: ../dtop/aqt/clayout.py:102
 msgid "Styling (shared between cards)"
-msgstr ""
+msgstr "Estil (compartit entre les targetes)"
 
 #: ../dtop/anki/importing/__init__.py:17
 msgid "Supermemo XML export (*.xml)"
@@ -3315,15 +3375,15 @@ msgstr "Suspèn"
 
 #: ../dtop/aqt/reviewer.py:690 ../dtop/aqt/forms/dconf.py:365
 msgid "Suspend Card"
-msgstr ""
+msgstr "Suspendre targueta"
 
 #: ../dtop/aqt/browser.py:1709
 msgid "Suspend Card (Ctrl+J)"
-msgstr ""
+msgstr "Suspendre targueta (Ctrl+J)"
 
 #: ../dtop/aqt/reviewer.py:691
 msgid "Suspend Note"
-msgstr ""
+msgstr "Suspendre nota"
 
 #: ../dtop/aqt/browser.py:797
 msgid "Suspended"
@@ -3331,16 +3391,16 @@ msgstr "Suspès"
 
 #: ../dtop/anki/stats.py:716
 msgid "Suspended+Buried"
-msgstr ""
+msgstr "Suspesa+Enterrada"
 
 #: ../dtop/aqt/forms/preferences.py:238
 msgid "Synchronize audio and images too"
-msgstr ""
+msgstr "Sincronitzar també els sons i les imatges"
 
 #: ../dtop/aqt/toolbar.py:46
 #, python-format
 msgid "Synchronize with AnkiWeb. Shortcut key: %s"
-msgstr ""
+msgstr "Sincronitzar amb AnkiWeb. Tecla de drecera: %s"
 
 #: ../dtop/aqt/sync.py:111
 msgid "Syncing Media..."
@@ -3352,32 +3412,36 @@ msgid ""
 "Syncing failed:\n"
 "%s"
 msgstr ""
+"La sincronizació ha fallat:\n"
+"%s"
 
 #: ../dtop/aqt/sync.py:95
 msgid "Syncing failed; internet offline."
-msgstr ""
+msgstr "La sincronització ha fallat; no hi ha connexió a Internet."
 
 #: ../dtop/aqt/sync.py:260
 msgid ""
 "Syncing requires the clock on your computer to be set correctly. Please fix "
 "the clock and try again."
 msgstr ""
+"La sincronització requereix que el rellotge del teu ordinador estigui "
+"correctament ajustat. Si us plau, ajusta el rellotge i torna-ho de nou."
 
 #: ../dtop/aqt/sync.py:102
 msgid "Syncing..."
-msgstr ""
+msgstr "S'està sincronitzant..."
 
 #: ../dtop/aqt/importing.py:130
 msgid "Tab"
-msgstr ""
+msgstr "Tabulació"
 
 #: ../dtop/aqt/browser.py:1402 ../dtop/aqt/browser.py:1425
 msgid "Tag Duplicates"
-msgstr ""
+msgstr "Etiquetar duplicats"
 
 #: ../dtop/aqt/forms/dconf.py:366
 msgid "Tag Only"
-msgstr ""
+msgstr "Només etiquetar"
 
 #: ../dtop/aqt/browser.py:498 ../dtop/aqt/editor.py:656
 msgid "Tags"
@@ -3385,103 +3449,113 @@ msgstr "Etiquetes"
 
 #: ../dtop/aqt/deckchooser.py:29
 msgid "Target Deck (Ctrl+D)"
-msgstr ""
+msgstr "Baralla destí (Ctrl+D)"
 
 #: ../dtop/aqt/forms/changemap.py:39
 msgid "Target field:"
-msgstr ""
+msgstr "Camp destí:"
 
 #: ../dtop/anki/stdmodels.py:70
 msgid "Text"
-msgstr ""
+msgstr "Text"
 
 #: ../dtop/anki/importing/__init__.py:14
 msgid "Text separated by tabs or semicolons (*)"
-msgstr ""
+msgstr "Text separat per tabulacions o punt i coma (*)"
 
 #: ../dtop/anki/decks.py:243
 msgid "That deck already exists."
-msgstr ""
+msgstr "Aquest abaralla ja existeix."
 
 #: ../dtop/aqt/fields.py:64
 msgid "That field name is already used."
-msgstr ""
+msgstr "Aquest nom de camp ja està en ús."
 
 #: ../dtop/aqt/clayout.py:269
 msgid "That name is already used."
-msgstr ""
+msgstr "Aquest nom ja està en ús."
 
 #: ../dtop/aqt/sync.py:151
 msgid ""
 "The connection to AnkiWeb timed out. Please check your network connection "
 "and try again."
 msgstr ""
+"La connexió a AnkiWeb ha expirat. Si us plau, comprova la teva connexió de "
+"xarxa i torna-ho de nou."
 
 #: ../dtop/aqt/browser.py:1816
 msgid ""
 "The current search terms will be added as a new item in the sidebar.\n"
 "Search name:"
 msgstr ""
+"Els termes de cerca actuals s'afegiran com un nou ítem en la barra lateral.\n"
+"Nom de cerca:"
 
 #: ../dtop/aqt/deckconf.py:119
 msgid "The default configuration can't be removed."
-msgstr ""
+msgstr "La configuració per defecte no pot ser eliminada."
 
 #: ../dtop/aqt/deckbrowser.py:316
 msgid "The default deck can't be deleted."
-msgstr ""
+msgstr "El mall per defecte no pot ser eliminat."
 
 #: ../dtop/anki/stats.py:735
 msgid "The division of cards in your deck(s)."
-msgstr ""
+msgstr "El desglossament de les targetes en el teves baralles."
 
 #: ../dtop/aqt/addons.py:126
 msgid "The download was corrupt. Please try again."
-msgstr ""
+msgstr "La descàrrega estava corrupta. Si us plau-ho a provar."
 
 #: ../dtop/aqt/addcards.py:160
 msgid "The first field is empty."
-msgstr ""
+msgstr "El primer camp està buit."
 
 #: ../dtop/aqt/importing.py:148
 msgid "The first field of the note type must be mapped."
-msgstr ""
+msgstr "El primer camp del tipus de nota ha de ser assignat a alguna cosa."
 
 #: ../dtop/aqt/utils.py:433
 #, python-format
 msgid "The following character can not be used: %s"
-msgstr ""
+msgstr "No es pot fer servir el següent caràcter: %s"
 
 #: ../dtop/aqt/reviewer.py:198
 msgid "The front of this card is empty. Please run Tools>Empty Cards."
 msgstr ""
+"L'anvers d'aquesta targeta està buit. Si us plau, executa Eines>Targetes "
+"buides."
 
 #: ../dtop/aqt/about.py:38
 msgid ""
 "The icons were obtained from various sources; please see the Anki source\n"
 "for credits."
 msgstr ""
+"Les icones es van obtenir de diferents fonts; miri el codi font de Anki per "
+"als crèdits."
 
 #: ../dtop/aqt/addcards.py:171
 msgid ""
 "The input you have provided would make an empty question on all cards."
 msgstr ""
+"L'entrada que has realitzat produiria una pregunta buida en totes les "
+"targetes."
 
 #: ../dtop/anki/stats.py:285
 msgid "The number of new cards you have added."
-msgstr ""
+msgstr "El nombre de targetes noves que has afegit."
 
 #: ../dtop/anki/stats.py:332
 msgid "The number of questions you have answered."
-msgstr ""
+msgstr "El nombre de preguntes que has respost."
 
 #: ../dtop/anki/stats.py:217
 msgid "The number of reviews due in the future."
-msgstr ""
+msgstr "El nombre de repassos programats en el futur."
 
 #: ../dtop/anki/stats.py:576
 msgid "The number of times you have pressed each button."
-msgstr ""
+msgstr "El nombre de vegades que has pressionat cada botó."
 
 #: ../dtop/aqt/errors.py:53
 msgid ""
@@ -3489,15 +3563,18 @@ msgid ""
 "not able to correct them automatically. Please search for 'temp folder' in "
 "the Anki manual for more information."
 msgstr ""
+"Els permisos a la carpeta d'arxius temporals del sistema són incorrectes i "
+"Anki no pot corregir-automàticament. Si us plau, busca \"temp folder\" (en "
+"anglès) en el manual d'Anki per a més informació."
 
 #: ../dtop/aqt/importing.py:387
 msgid "The provided file is not a valid .apkg file."
-msgstr ""
+msgstr "L'arxiu proporcionat no és un arxiu .apkg valgut."
 
 #: ../dtop/aqt/dyndeckconf.py:81
 msgid ""
 "The provided search did not match any cards. Would you like to revise it?"
-msgstr ""
+msgstr "La cerca sol·licitada no retorna cap targeta. Voleu revisar-la?"
 
 #: ../dtop/aqt/main.py:892
 msgid ""
@@ -3506,10 +3583,14 @@ msgid ""
 "waiting on another device that haven't been synchronized here yet, they will "
 "be lost. Continue?"
 msgstr ""
+"El canvi sol·licitat farà necessària una pujada completa de la base de dades "
+"la propera vegada que sincronices la teva col·lecció. Si tens repassos o "
+"altres canvis pendents en un altre dispositiu que no hagin estat "
+"sincronitzats encara, es perdran. Voleu continuar?"
 
 #: ../dtop/anki/stats.py:351
 msgid "The time taken to answer the questions."
-msgstr ""
+msgstr "El temps que has trigat a respondre a les preguntes."
 
 #: ../dtop/anki/sched.py:1175
 msgid ""
@@ -3518,22 +3599,30 @@ msgid ""
 "bear in mind that the more new cards you introduce, the higher\n"
 "your short-term review workload will become."
 msgstr ""
+"Hi ha més targetes noves disponibles, però has arribat al límit\n"
+"diari. Pots augmentar el límit en les opcions, però vés\n"
+"en compte que com més targetes noves introdueixis, més\n"
+"augmentarà la teva càrrega de treball a curt termini."
 
 #: ../dtop/aqt/main.py:192
 msgid "There must be at least one profile."
-msgstr ""
+msgstr "Deu haver-hi almenys un perfil."
 
 #: ../dtop/aqt/browser.py:638
 msgid ""
 "This column can't be sorted on, but you can search for individual card "
 "types, such as 'card:Card 1'."
 msgstr ""
+"Aquesta columna no es pot ordenar, però pots buscar tipus de targetes "
+"individuals, com 'card: Targeta 1'."
 
 #: ../dtop/aqt/browser.py:642
 msgid ""
 "This column can't be sorted on, but you can search for specific decks by "
 "clicking on one on the left."
 msgstr ""
+"Aquesta columna no pot ser ordenada, però pots buscar malls específics fent "
+"clic a un a l'esquerra."
 
 #: ../dtop/aqt/importing.py:356
 msgid ""
@@ -3542,6 +3631,10 @@ msgid ""
 "failed. Please try again, and if the problem persists, please try again with "
 "a different browser."
 msgstr ""
+"Aquest fitxer no sembla ser un arxiu .apkg vàlid. Si estàs obtenint aquest "
+"error amb un arxiu descarregat des AnkiWeb, és possible que els vostres "
+"recursos en qüestió. Si us plau, torna a intentar-ho, i si el problema "
+"continua, torna a intentar-ho amb un altre navegador."
 
 #: ../dtop/aqt/utils.py:276
 msgid "This file exists. Are you sure you want to overwrite it?"
@@ -3556,63 +3649,79 @@ msgid ""
 "\n"
 "%s\n"
 msgstr ""
+"Aquesta carpeta emmagatzema totes les dades de Anki en una ubicació única\n"
+"per facilitar les còpies de seguretat. Per indicar a Anki que usi\n"
+"una ubicació diferent, si us plau, consulta:\n"
+"\n"
+"%s\n"
 
 #: ../dtop/aqt/overview.py:104
 msgid "This is a special deck for studying outside of the normal schedule."
-msgstr ""
+msgstr "Aquest és un mall especial per estudiar fora de l'horari normal."
 
 #: ../dtop/aqt/models.py:130
 msgid "This is a {{c1::sample}} cloze deletion."
-msgstr ""
+msgstr "Aquest és un {{c1 ::exemple}} de buit."
 
 #: ../dtop/aqt/importing.py:369
 msgid ""
 "This will delete your existing collection and replace it with the data in "
 "the file you're importing. Are you sure?"
 msgstr ""
+"Això eliminarà la teva col·lecció actual i la reemplaçarà amb les dades de "
+"l'arxiu que estàs important. Estàs segur?"
 
 #: ../dtop/aqt/browser.py:894
 msgid "Time"
-msgstr ""
+msgstr "Temps"
 
 #: ../dtop/aqt/forms/preferences.py:232
 msgid "Timebox time limit"
-msgstr ""
+msgstr "Límit de sessió d'estudi"
 
 #: ../dtop/aqt/overview.py:146
 msgid "To Review"
-msgstr ""
+msgstr "Per repasar"
 
 #: ../dtop/aqt/forms/getaddons.py:46
 msgid ""
 "To browse add-ons, please click the browse button below.<br><br>When you've "
 "found an add-on you like, please paste its code below."
 msgstr ""
+"Per explorar complements, fes clic al botó següent de Explorar.<br><br> Qual "
+"Quan hagis trobat un complement que t'interessi, si us plau, enganxa el codi "
+"aquí sota."
 
 #: ../dtop/aqt/main.py:229
 msgid ""
 "To import into a password protected profile, please open the profile before "
 "attempting to import."
 msgstr ""
+"Per importar a un perfil protegit per contrasenya, obre el perfil abans "
+"d'intentar la importació."
 
 #: ../dtop/aqt/editor.py:719
 msgid ""
 "To make a cloze deletion on an existing note, you need to change it to a "
 "cloze type first, via Edit>Change Note Type."
 msgstr ""
+"Per crear buits en una nota existent, primer has de canviar a un tipus de "
+"nota de buits, mitjançant Edita> Canvia el tipus de nota."
 
 #: ../dtop/anki/sched.py:1182
 msgid "To see them now, click the Unbury button below."
-msgstr ""
+msgstr "Per veure-les ara, prem el botó Desenterrar abaix."
 
 #: ../dtop/anki/sched.py:1188
 msgid ""
 "To study outside of the normal schedule, click the Custom Study button below."
 msgstr ""
+"Per estudiar fora de l'horari normal, fes clic al botó inferior d'Estudi "
+"personalitzat"
 
 #: ../dtop/anki/stats.py:140
 msgid "Today"
-msgstr ""
+msgstr "Avui"
 
 #: ../dtop/anki/sched.py:1170
 msgid ""
@@ -3620,11 +3729,14 @@ msgid ""
 "waiting to be reviewed. For optimum memory, consider increasing\n"
 "the daily limit in the options."
 msgstr ""
+"Has arribat al límit actual de repassos, però encara hi ha targetes\n"
+"a l'espera de ser repassades. Per a una memorització òptima, considera\n"
+"augmentar el límit diari en les opcions."
 
 #: ../dtop/anki/stats.py:230 ../dtop/anki/stats.py:294
 #: ../dtop/anki/stats.py:375
 msgid "Total"
-msgstr ""
+msgstr "Total"
 
 #: ../dtop/anki/stats.py:56
 msgid "Total Time"
@@ -3632,11 +3744,11 @@ msgstr "Temps total"
 
 #: ../dtop/anki/stats.py:723
 msgid "Total cards"
-msgstr ""
+msgstr "Targuetes totals"
 
 #: ../dtop/anki/stats.py:724
 msgid "Total notes"
-msgstr ""
+msgstr "Notes totals"
 
 #: ../dtop/aqt/forms/findreplace.py:69
 msgid "Treat input as regular expression"
@@ -3645,24 +3757,24 @@ msgstr "Tracta l'entrada com una expressió regular"
 #: ../dtop/aqt/browser.py:894 ../dtop/aqt/modelchooser.py:26
 #: ../dtop/aqt/forms/importing.py:93
 msgid "Type"
-msgstr ""
+msgstr "Tipus"
 
 #: ../dtop/aqt/reviewer.py:372
 #, python-format
 msgid "Type answer: unknown field %s"
-msgstr ""
+msgstr "Escriure resposta: camp desconegut %s"
 
 #: ../dtop/aqt/importing.py:339
 msgid "Unable to import from a read-only file."
-msgstr ""
+msgstr "No és possible importar des d'un fitxer de només lectura."
 
 #: ../dtop/aqt/overview.py:196
 msgid "Unbury"
-msgstr ""
+msgstr "Desenterrar"
 
 #: ../dtop/aqt/main.py:681
 msgid "Undo"
-msgstr ""
+msgstr "Desfer"
 
 #: ../dtop/aqt/main.py:676
 #, python-format
@@ -3671,28 +3783,28 @@ msgstr "Desfés %s"
 
 #: ../dtop/aqt/importing.py:304
 msgid "Unknown file format."
-msgstr ""
+msgstr "Format de fitxer desconegut."
 
 #: ../dtop/anki/stats.py:715
 msgid "Unseen"
-msgstr ""
+msgstr "No vistes"
 
 #: ../dtop/aqt/forms/importing.py:95
 msgid "Update existing notes when first field matches"
-msgstr ""
+msgstr "Actualitzar les targetes existents quan el primer camp coincideixi"
 
 #: ../dtop/anki/importing/anki2.py:118
 #, python-format
 msgid "Updated %(a)d of %(b)d existing notes."
-msgstr ""
+msgstr "Actualitzades %(a)d de %(b)d notes existents."
 
 #: ../dtop/aqt/sync.py:247 ../dtop/aqt/sync.py:252
 msgid "Upload to AnkiWeb"
-msgstr ""
+msgstr "Pujar a AnkiWeb"
 
 #: ../dtop/aqt/sync.py:105
 msgid "Uploading to AnkiWeb..."
-msgstr ""
+msgstr "Pujant a AnkiWeb..."
 
 #: ../dtop/aqt/main.py:932
 msgid "Used on cards but missing from media folder:"
@@ -3700,7 +3812,7 @@ msgstr "Targetes usades, però perdudes a la carpeta de mèdia."
 
 #: ../dtop/aqt/profiles.py:279
 msgid "User 1"
-msgstr ""
+msgstr "Usuari 1"
 
 #: ../dtop/aqt/about.py:19
 #, python-format
@@ -3709,25 +3821,27 @@ msgstr "Versió %s"
 
 #: ../dtop/aqt/main.py:459
 msgid "Waiting for editing to finish."
-msgstr ""
+msgstr "Esperant que finalitzis l'edició."
 
 #: ../dtop/aqt/editor.py:716
 msgid ""
 "Warning, cloze deletions will not work until you switch the type at the top "
 "to Cloze."
 msgstr ""
+"Compte, els buits no funcionaran tret que canviïs el tipus de nota a Buits."
 
 #: ../dtop/aqt/forms/preferences.py:227
 msgid "When adding, default to current deck"
-msgstr ""
+msgstr "En afegir, fer-ho al mall actual per defecte"
 
 #: ../dtop/aqt/forms/dconf.py:373
 msgid "When answer shown, replay both question and answer audio"
 msgstr ""
+"Quan es mostri la resposta, reproduir el so de la pregunta i la resposta"
 
 #: ../dtop/aqt/browser.py:787
 msgid "Whole Collection"
-msgstr ""
+msgstr "Col·lecció sencera"
 
 #: ../dtop/aqt/update.py:66
 msgid "Would you like to download it now?"
@@ -3747,34 +3861,37 @@ msgid ""
 "You have a cloze deletion note type but have not made any cloze deletions. "
 "Proceed?"
 msgstr ""
+"Tens un tipus de nota de buits però no has inserit cap buit. Vols continuar?"
 
 #: ../dtop/aqt/deckbrowser.py:174
 #, python-format
 msgid "You have a lot of decks. Please see %(a)s. %(b)s"
-msgstr ""
+msgstr "Tens molts malls. Si us plau, llegeix %(a)s. %(b)s"
 
 #: ../dtop/aqt/reviewer.py:769
 msgid "You haven't recorded your voice yet."
-msgstr ""
+msgstr "Encara no has gravat la teva veu."
 
 #: ../dtop/aqt/browser.py:692
 msgid "You must have at least one column."
-msgstr ""
+msgstr "Hi ha d'haver almenys una columna."
 
 #: ../dtop/anki/stats.py:209 ../dtop/anki/stats.py:327
 #: ../dtop/anki/stats.py:341 ../dtop/anki/stats.py:579
 msgid "Young"
-msgstr ""
+msgstr "Jove"
 
 #: ../dtop/anki/stats.py:714
 msgid "Young+Learn"
-msgstr ""
+msgstr "Joves+Aprenent"
 
 #: ../dtop/aqt/deckconf.py:98
 msgid ""
 "Your changes will affect multiple decks. If you wish to change only the "
 "current deck, please add a new options group first."
 msgstr ""
+"Els teus canvis afectaran a diverses baralles. Si vols canviar únicament la "
+"baralla actual, afegeix primer un nou grup d'opcions."
 
 #: ../dtop/aqt/main.py:306
 msgid ""
@@ -3783,6 +3900,11 @@ msgid ""
 "network or cloud drive. Please see the manual for information on how to "
 "restore from an automatic backup."
 msgstr ""
+"El fitxer de col·lecció sembla que està corrupte. Això pot passar quan "
+"l'arxiu és copiat o mogut mentre Anki està obert, o quan la col·lecció és "
+"emmagatzemada en una unitat de xarxa o en el núvol. Si us plau, llegeix el "
+"manual per trobar informació sobre com restaurar des d'una còpia de "
+"seguretat automàtica."
 
 #: ../dtop/aqt/main.py:263
 msgid ""
@@ -3791,16 +3913,24 @@ msgid ""
 "\n"
 "Debug info:\n"
 msgstr ""
+"La teva col·lecció està danyada. Si us plau crea un nou perfil i mira el "
+"manual sobre com restaurar amb una còpia de seguretat automàtica.\n"
+"\n"
+"Informació de depuració:\n"
 
 #: ../dtop/aqt/sync.py:265
 msgid ""
 "Your collection is in an inconsistent state. Please run Tools>Check "
 "Database, then sync again."
 msgstr ""
+"La teva col·lecció està en un estat inconsistent. Si us plau, executa Eines> "
+"Comprovar base de dades i sincronitza de nou."
 
 #: ../dtop/aqt/sync.py:184
 msgid "Your collection or a media file is too large to sync."
 msgstr ""
+"La teu col·lecció, o un dels teus arxius multimèdia, és massa gran per ser "
+"sincronitzada."
 
 #: ../dtop/aqt/sync.py:64
 msgid ""
@@ -3810,6 +3940,11 @@ msgid ""
 "the collection you have just uploaded from this computer. After doing so, "
 "future reviews and added cards will be merged automatically."
 msgstr ""
+"La teva col·lecció s'ha pujat correctament a AnkiWeb.\n"
+"\n"
+"Si utilitzes altres dispositius, sincronízalos ara i tria descarregar la "
+"col·lecció que acabes de pujar des d'aquest ordinador. Després d'això, els "
+"repassos futurs i targetes afegides es combinaran automàticament."
 
 #: ../dtop/aqt/sync.py:232
 msgid ""
@@ -3828,34 +3963,48 @@ msgid ""
 "After all devices are in sync, future reviews and added cards can be merged "
 "automatically."
 msgstr ""
+"Les teves baralles aquí ia AnkiWeb difereixen de manera que no poden ser "
+"combinades, pel que és necessari sobreescriure les baralles d'un costat amb "
+"els de l'altre.\n"
+"\n"
+"Si tries descarregar, Anki descarregarà la col·lecció des AnkiWeb, i es "
+"perdrà qualsevol canvi que hagis fet al teu ordinador des de l'última "
+"sincronització.\n"
+"\n"
+"Si tries pujar, Anki pujarà la teva col·lecció a AnkiWeb, i es perdrà "
+"qualsevol canvi que hagis fet en AnkiWeb o en els teus altres dispositius "
+"des de l'última sincronització.\n"
+"\n"
+"Després que tots els dispositius s'hagin sincronitzat, els futurs repassos i "
+"les targetes afegides podran ser combinats automàticament."
 
 #: ../dtop/anki/decks.py:396
 msgid "[no deck]"
-msgstr ""
+msgstr "[sense baralla]"
 
 #: ../dtop/aqt/forms/preferences.py:245
 msgid "backups"
-msgstr ""
+msgstr "còpies de seguretat"
 
 #: ../dtop/anki/stats.py:295 ../dtop/aqt/customstudy.py:45
 msgid "cards"
-msgstr ""
+msgstr "targetes"
 
 #: ../dtop/aqt/customstudy.py:79
 msgid "cards from the deck"
-msgstr ""
+msgstr "tarquetes de la baralla"
 
 #: ../dtop/aqt/forms/dyndconf.py:85
 msgid "cards selected by"
-msgstr ""
+msgstr "targuetes seleccionades per"
 
 #: ../dtop/aqt/forms/stats.py:74
 msgid "collection"
-msgstr ""
+msgstr "col·lecció"
 
 #: ../dtop/anki/stats.py:806
 msgid "d"
-msgstr ""
+msgstr "d"
 
 #: ../dtop/aqt/customstudy.py:68 ../dtop/aqt/customstudy.py:72
 #: ../dtop/aqt/customstudy.py:75 ../dtop/aqt/forms/dconf.py:346
@@ -3866,39 +4015,39 @@ msgstr "dies"
 
 #: ../dtop/aqt/forms/stats.py:73
 msgid "deck"
-msgstr ""
+msgstr "baralla"
 
 #: ../dtop/anki/stats.py:785 ../dtop/aqt/forms/stats.py:77
 msgid "deck life"
-msgstr ""
+msgstr "vida de la baralla"
 
 #: ../dtop/aqt/browser.py:1429
 msgid "duplicate"
-msgstr ""
+msgstr "duplicat"
 
 #: ../dtop/anki/collection.py:538
 msgid "help"
-msgstr ""
+msgstr "ajuda"
 
 #: ../dtop/aqt/deckbrowser.py:178
 msgid "hide"
-msgstr ""
+msgstr "amaga"
 
 #: ../dtop/anki/stats.py:372
 msgid "hours"
-msgstr ""
+msgstr "hores"
 
 #: ../dtop/aqt/forms/preferences.py:234
 msgid "hours past midnight"
-msgstr ""
+msgstr "hores passada la mitjanit"
 
 #: ../dtop/aqt/forms/dconf.py:361
 msgid "lapses"
-msgstr ""
+msgstr "oblits"
 
 #: ../dtop/anki/stats.py:391
 msgid "less than 0.1 cards/minute"
-msgstr ""
+msgstr "menys de 0,1 targetes/minut"
 
 #: ../dtop/aqt/importing.py:222
 #, python-format
@@ -3911,39 +4060,39 @@ msgstr "mapejat a <b>Etiquetes</b>"
 
 #: ../dtop/aqt/forms/preferences.py:231 ../dtop/aqt/forms/preferences.py:233
 msgid "mins"
-msgstr ""
+msgstr "mins."
 
 #: ../dtop/anki/stats.py:354
 msgid "minutes"
-msgstr ""
+msgstr "minuts"
 
 #: ../dtop/anki/stats.py:806
 msgid "mo"
-msgstr ""
+msgstr "mes"
 
 #: ../dtop/anki/stats.py:232 ../dtop/anki/stats.py:336
 msgid "reviews"
-msgstr ""
+msgstr "repassos"
 
 #: ../dtop/aqt/forms/dconf.py:370
 msgid "seconds"
-msgstr ""
+msgstr "segons"
 
 #: ../dtop/aqt/stats.py:50
 msgid "stats"
-msgstr ""
+msgstr "estadístiques"
 
 #: ../dtop/aqt/deckbrowser.py:176
 msgid "this page"
-msgstr ""
+msgstr "aquesta pàguina"
 
 #: ../dtop/anki/stats.py:806
 msgid "w"
-msgstr ""
+msgstr "an."
 
 #: ../dtop/anki/stats.py:777
 msgid "whole collection"
-msgstr ""
+msgstr "tota la col·lecció"
 
 #: ../dtop/aqt/forms/reschedule.py:73
 msgid "~"
