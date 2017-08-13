@@ -16,7 +16,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2017-08-10 21:52+1000\n"
+"POT-Creation-Date: 2017-08-12 17:05+1000\n"
 "PO-Revision-Date: 2017-02-17 16:29+0000\n"
 "Last-Translator: Jason Chen <jasonchen917@gmail.com>\n"
 "Language-Team: \n"
@@ -24,7 +24,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Launchpad-Export-Date: 2017-08-11 05:13+0000\n"
+"X-Launchpad-Export-Date: 2017-08-13 05:35+0000\n"
 "X-Generator: Launchpad (build 18446)\n"
 "Language: zh_CN\n"
 
@@ -41,7 +41,7 @@ msgstr " (关)"
 msgid " (on)"
 msgstr " (开)"
 
-#: ../dtop/aqt/deckbrowser.py:270
+#: ../dtop/aqt/deckbrowser.py:261
 #, python-format
 msgid " It has %d card."
 msgid_plural " It has %d cards."
@@ -59,8 +59,8 @@ msgstr ""
 msgid " ↘"
 msgstr ""
 
-#: ../dtop/aqt/forms/dconf.py:338 ../dtop/aqt/forms/dconf.py:350
-#: ../dtop/aqt/forms/dconf.py:351 ../dtop/aqt/forms/dconf.py:367
+#: ../dtop/aqt/forms/dconf.py:335 ../dtop/aqt/forms/dconf.py:347
+#: ../dtop/aqt/forms/dconf.py:348 ../dtop/aqt/forms/dconf.py:364
 msgid "%"
 msgstr "%"
 
@@ -83,11 +83,16 @@ msgstr ""
 msgid "%(a)0.1fs (%(b)s)"
 msgstr "%(a)0.1f 秒 (%(b)s)"
 
-#: ../dtop/aqt/browser.py:1466
+#: ../dtop/aqt/browser.py:1531
 #, python-format
 msgid "%(a)d of %(b)d note updated"
 msgid_plural "%(a)d of %(b)d notes updated"
 msgstr[0] "更新了%(b)d条笔记中的%(a)d条"
+
+#: ../dtop/aqt/browser.py:909
+#, python-format
+msgid "%(n)d: %(name)s"
+msgstr ""
 
 #: ../dtop/anki/stats.py:380
 #, python-format
@@ -131,13 +136,13 @@ msgid "%d card studied in"
 msgid_plural "%d cards studied in"
 msgstr[0] "学习了%d张卡片，用时"
 
-#: ../dtop/aqt/deckconf.py:144
+#: ../dtop/aqt/deckconf.py:143
 #, python-format
 msgid "%d deck updated."
 msgid_plural "%d decks updated."
 msgstr[0] "上传了%d个牌组"
 
-#: ../dtop/aqt/browser.py:1513
+#: ../dtop/aqt/browser.py:1578
 #, python-format
 msgid "%d group"
 msgid_plural "%d groups"
@@ -155,7 +160,7 @@ msgid "%d media file downloaded"
 msgid_plural "%d media files downloaded"
 msgstr[0] "已下载 %d 多媒体文件"
 
-#: ../dtop/aqt/browser.py:1514 ../dtop/aqt/browser.py:1520
+#: ../dtop/aqt/browser.py:1579 ../dtop/aqt/browser.py:1585
 #: ../dtop/aqt/fields.py:95 ../dtop/aqt/models.py:70
 #, python-format
 msgid "%d note"
@@ -168,7 +173,7 @@ msgid "%d note added"
 msgid_plural "%d notes added"
 msgstr[0] "添加了%d条笔记"
 
-#: ../dtop/aqt/browser.py:1208
+#: ../dtop/aqt/browser.py:1275
 #, python-format
 msgid "%d note deleted."
 msgid_plural "%d notes deleted."
@@ -204,7 +209,7 @@ msgid "%d review"
 msgid_plural "%d reviews"
 msgstr[0] "%d 次复习"
 
-#: ../dtop/aqt/browser.py:596
+#: ../dtop/aqt/browser.py:579
 #, python-format
 msgid "%d selected"
 msgid_plural "%d selected"
@@ -338,99 +343,111 @@ msgstr "%s秒"
 msgid "%sy"
 msgstr "%s年"
 
-#: ../dtop/aqt/forms/main.py:134
+#: ../dtop/aqt/forms/main.py:131
 msgid "&About..."
 msgstr "关于(&A)..."
 
-#: ../dtop/aqt/forms/main.py:128
+#: ../dtop/aqt/forms/main.py:125
 msgid "&Add-ons"
 msgstr "插件(&A)"
 
-#: ../dtop/aqt/forms/main.py:141
+#: ../dtop/aqt/forms/main.py:138
 msgid "&Browse and Install..."
 msgstr ""
 
-#: ../dtop/aqt/forms/main.py:142
+#: ../dtop/aqt/forms/browser.py:253
+msgid "&Cards"
+msgstr ""
+
+#: ../dtop/aqt/forms/main.py:139
 msgid "&Check Database..."
 msgstr "检查数据库(&C)"
 
-#: ../dtop/aqt/forms/browser.py:283
+#: ../dtop/aqt/forms/browser.py:277
 msgid "&Cram..."
 msgstr "强记所选卡片(&C)"
 
-#: ../dtop/aqt/forms/browser.py:258 ../dtop/aqt/forms/main.py:125
+#: ../dtop/aqt/forms/browser.py:250 ../dtop/aqt/forms/main.py:122
 msgid "&Edit"
 msgstr "编辑(&E)"
 
-#: ../dtop/aqt/forms/main.py:147
+#: ../dtop/aqt/forms/main.py:144
 msgid "&Export..."
 msgstr "导出(&E)..."
 
-#: ../dtop/aqt/forms/main.py:126
+#: ../dtop/aqt/forms/main.py:123
 msgid "&File"
 msgstr "文件(&F)"
 
-#: ../dtop/aqt/forms/browser.py:267
+#: ../dtop/aqt/forms/browser.py:262
 msgid "&Find"
 msgstr "查找(&F)"
 
-#: ../dtop/aqt/forms/browser.py:259
+#: ../dtop/aqt/forms/browser.py:251
 msgid "&Go"
 msgstr "选择(&G)"
 
-#: ../dtop/aqt/forms/browser.py:275
+#: ../dtop/aqt/forms/browser.py:270
 msgid "&Guide"
 msgstr "用户手册(&G)"
 
-#: ../dtop/aqt/forms/main.py:143
+#: ../dtop/aqt/forms/main.py:140
 msgid "&Guide..."
 msgstr "用户手册(&G)..."
 
-#: ../dtop/aqt/forms/browser.py:260 ../dtop/aqt/forms/main.py:124
+#: ../dtop/aqt/forms/browser.py:252 ../dtop/aqt/forms/main.py:121
 msgid "&Help"
 msgstr "帮助(&H)"
 
-#: ../dtop/aqt/forms/main.py:149
+#: ../dtop/aqt/forms/main.py:146
 msgid "&Import..."
 msgstr "导入(&I)..."
 
-#: ../dtop/aqt/forms/browser.py:266
+#: ../dtop/aqt/forms/browser.py:291
+msgid "&Info..."
+msgstr ""
+
+#: ../dtop/aqt/forms/browser.py:261
 msgid "&Invert Selection"
 msgstr "反向选择(&I)"
 
-#: ../dtop/aqt/forms/browser.py:271
+#: ../dtop/aqt/forms/browser.py:266
 msgid "&Next Card"
 msgstr "下一张卡片(&N)"
 
-#: ../dtop/aqt/forms/main.py:139
+#: ../dtop/aqt/forms/browser.py:255
+msgid "&Notes"
+msgstr ""
+
+#: ../dtop/aqt/forms/main.py:136
 msgid "&Open Add-ons Folder..."
 msgstr "打开插件文件夹(&O)"
 
-#: ../dtop/aqt/forms/main.py:131
+#: ../dtop/aqt/forms/main.py:128
 msgid "&Preferences..."
 msgstr "首选项(&P)..."
 
-#: ../dtop/aqt/forms/browser.py:273
+#: ../dtop/aqt/forms/browser.py:268
 msgid "&Previous Card"
 msgstr "前一张卡片(&P)"
 
-#: ../dtop/aqt/forms/browser.py:261
+#: ../dtop/aqt/forms/browser.py:256
 msgid "&Reschedule..."
 msgstr "重设学习进度(&R)"
 
-#: ../dtop/aqt/forms/main.py:140
+#: ../dtop/aqt/forms/main.py:137
 msgid "&Support Anki..."
 msgstr "支持Anki(&S)"
 
-#: ../dtop/aqt/forms/main.py:145
+#: ../dtop/aqt/forms/main.py:142
 msgid "&Switch Profile..."
 msgstr "切换本地帐户(&S)"
 
-#: ../dtop/aqt/forms/main.py:127
+#: ../dtop/aqt/forms/main.py:124
 msgid "&Tools"
 msgstr "工具(&T)"
 
-#: ../dtop/aqt/forms/browser.py:264 ../dtop/aqt/forms/main.py:135
+#: ../dtop/aqt/forms/browser.py:259 ../dtop/aqt/forms/main.py:132
 msgid "&Undo"
 msgstr "撤销(&U)"
 
@@ -452,24 +469,24 @@ msgstr ""
 msgid "(end)"
 msgstr "(完成)"
 
-#: ../dtop/aqt/browser.py:307
+#: ../dtop/aqt/browser.py:302
 msgid "(filtered)"
 msgstr "已过滤"
 
-#: ../dtop/aqt/browser.py:275
+#: ../dtop/aqt/browser.py:270
 msgid "(learning)"
 msgstr "正在进行的课程"
 
-#: ../dtop/aqt/browser.py:273 ../dtop/aqt/browser.py:279
+#: ../dtop/aqt/browser.py:268 ../dtop/aqt/browser.py:274
 msgid "(new)"
 msgstr "(新)"
 
-#: ../dtop/aqt/deckconf.py:165
+#: ../dtop/aqt/deckconf.py:164
 #, python-format
 msgid "(parent limit: %d)"
 msgstr "(父牌组限制: %d)"
 
-#: ../dtop/aqt/browser.py:1151
+#: ../dtop/aqt/browser.py:1218
 msgid "(please select 1 card)"
 msgstr "(请选择一张卡片)"
 
@@ -484,11 +501,11 @@ msgid ""
 "from a backup, please see the 'Backups' section of the user manual."
 msgstr ".anki2文件不能用来导入，如果你想恢复备份，请查看用户手册的备份部分"
 
-#: ../dtop/aqt/forms/main.py:152
+#: ../dtop/aqt/forms/main.py:149
 msgid "/"
 msgstr "/"
 
-#: ../dtop/aqt/browser.py:961
+#: ../dtop/aqt/browser.py:1029
 msgid "0d"
 msgstr "0天"
 
@@ -554,7 +571,7 @@ msgstr "<a href='%s'>访问网页</a>"
 msgid "<b>%(pct)d%%</b> (%(x)s of %(y)s)"
 msgstr "<b>%(pct)d%%</b> (%(x)s 源于 %(y)s)"
 
-#: ../dtop/aqt/browser.py:942
+#: ../dtop/aqt/browser.py:1010
 msgid "<b>%Y-%m-%d</b> @ %H:%M"
 msgstr "<b>%Y-%m-%d</b> @ %H:%M"
 
@@ -631,7 +648,7 @@ msgstr "<忽略>"
 msgid "<non-unicode text>"
 msgstr "<非unicode文本>"
 
-#: ../dtop/aqt/browser.py:541
+#: ../dtop/aqt/browser.py:524
 msgid "<type here to search; hit enter to show current deck>"
 msgstr "<在这里输入进行搜索，点击回车键显示牌组>"
 
@@ -639,7 +656,7 @@ msgstr "<在这里输入进行搜索，点击回车键显示牌组>"
 msgid "A PDF file was saved to your desktop."
 msgstr ""
 
-#: ../dtop/aqt/about.py:127
+#: ../dtop/aqt/about.py:124
 msgid ""
 "A big thanks to all the people who have provided suggestions, bug reports "
 "and donations."
@@ -681,10 +698,10 @@ msgid "About Anki"
 msgstr "关于Anki"
 
 #: ../dtop/aqt/addcards.py:23 ../dtop/aqt/addcards.py:57
-#: ../dtop/aqt/browser.py:1828 ../dtop/aqt/deckconf.py:71
-#: ../dtop/aqt/models.py:35 ../dtop/aqt/studydeck.py:30
-#: ../dtop/aqt/toolbar.py:34 ../dtop/aqt/forms/addcards.py:60
-#: ../dtop/aqt/forms/fields.py:98 ../dtop/aqt/forms/profiles.py:75
+#: ../dtop/aqt/deckconf.py:70 ../dtop/aqt/models.py:35
+#: ../dtop/aqt/studydeck.py:30 ../dtop/aqt/toolbar.py:34
+#: ../dtop/aqt/forms/addcards.py:57 ../dtop/aqt/forms/fields.py:98
+#: ../dtop/aqt/forms/profiles.py:75
 msgid "Add"
 msgstr "添加"
 
@@ -708,10 +725,6 @@ msgstr "添加多媒体文件"
 msgid "Add New Deck (Ctrl+N)"
 msgstr "添加新的牌组"
 
-#: ../dtop/aqt/browser.py:1829
-msgid "Add Note (Ctrl+E)"
-msgstr "添加笔记 (Ctrl+E)"
-
 #: ../dtop/aqt/forms/addmodel.py:41
 msgid "Add Note Type"
 msgstr "添加笔记类型"
@@ -720,13 +733,21 @@ msgstr "添加笔记类型"
 msgid "Add Reverse"
 msgstr "反向添加"
 
-#: ../dtop/aqt/browser.py:1267 ../dtop/aqt/browser.py:1838
+#: ../dtop/aqt/browser.py:1334
 msgid "Add Tags"
 msgstr "添加标签"
+
+#: ../dtop/aqt/forms/browser.py:293
+msgid "Add Tags..."
+msgstr ""
 
 #: ../dtop/aqt/forms/addfield.py:76
 msgid "Add to:"
 msgstr "添加到："
+
+#: ../dtop/aqt/forms/browser.py:301
+msgid "Add..."
+msgstr ""
 
 #: ../dtop/aqt/models.py:176
 #, python-format
@@ -738,7 +759,7 @@ msgstr "添加：%s"
 msgid "Added"
 msgstr "已添加"
 
-#: ../dtop/aqt/browser.py:834
+#: ../dtop/aqt/browser.py:812
 msgid "Added Today"
 msgstr "今天添加的"
 
@@ -747,11 +768,11 @@ msgstr "今天添加的"
 msgid "Added duplicate with first field: %s"
 msgstr "添加首字段%s的副本"
 
-#: ../dtop/aqt/reviewer.py:518
+#: ../dtop/aqt/reviewer.py:519
 msgid "Again"
 msgstr "生疏/错误"
 
-#: ../dtop/aqt/browser.py:836
+#: ../dtop/aqt/browser.py:814
 msgid "Again Today"
 msgstr "今天再来一次"
 
@@ -760,11 +781,15 @@ msgstr "今天再来一次"
 msgid "Again count: %s"
 msgstr "重复计数: %s"
 
+#: ../dtop/aqt/browser.py:903
+msgid "All Card Types"
+msgstr ""
+
 #: ../dtop/aqt/exporting.py:32
 msgid "All Decks"
 msgstr "所有的牌组"
 
-#: ../dtop/aqt/browser.py:1435
+#: ../dtop/aqt/browser.py:1500
 msgid "All Fields"
 msgstr "所有字段"
 
@@ -838,7 +863,7 @@ msgstr ""
 "<p>如果这不能修复这个错误，请把下列信息复制到<br>\n"
 "漏洞报告窗口:"
 
-#: ../dtop/aqt/forms/main.py:123 ../dtop/aqt/forms/setgroup.py:35
+#: ../dtop/aqt/forms/main.py:120 ../dtop/aqt/forms/setgroup.py:35
 #: ../dtop/aqt/forms/setlang.py:36
 msgid "Anki"
 msgstr "Anki"
@@ -847,7 +872,7 @@ msgstr "Anki"
 msgid "Anki 2.0 Deck"
 msgstr "Anki 2.0 版牌组"
 
-#: ../dtop/anki/exporting.py:249
+#: ../dtop/anki/exporting.py:252
 msgid "Anki Deck Package"
 msgstr "Anki 牌组包"
 
@@ -900,7 +925,7 @@ msgstr "Anki服务器目前十分繁忙，请稍后重试。"
 msgid "AnkiWeb is under maintenance. Please try again in a few minutes."
 msgstr "AnkiWeb在维护中，请几分钟后再试一遍"
 
-#: ../dtop/aqt/browser.py:516
+#: ../dtop/aqt/browser.py:500
 msgid "Answer"
 msgstr "答案"
 
@@ -927,7 +952,11 @@ msgid ""
 "internet."
 msgstr "杀毒软件或防火墙正在阻止Anki连接到因特网"
 
-#: ../dtop/aqt/browser.py:1770
+#: ../dtop/aqt/browser.py:833
+msgid "Any Flag"
+msgstr ""
+
+#: ../dtop/aqt/browser.py:1832
 msgid ""
 "Any cards mapped to nothing will be deleted. If a note has no remaining "
 "cards, it will be lost. Are you sure you want to continue?"
@@ -938,7 +967,7 @@ msgstr "所有孤立的卡片都会被删除，没有保存到卡片中的笔记
 msgid "Appeared twice in file: %s"
 msgstr "在文件%s中出现了两次"
 
-#: ../dtop/aqt/deckbrowser.py:274
+#: ../dtop/aqt/deckbrowser.py:265
 #, python-format
 msgid "Are you sure you wish to delete %s?"
 msgstr "您确定要删除%s？"
@@ -947,11 +976,11 @@ msgstr "您确定要删除%s？"
 msgid "At least one card type is required."
 msgstr "至少需要一个卡片类型"
 
-#: ../dtop/aqt/deckconf.py:243 ../dtop/aqt/dyndeckconf.py:111
+#: ../dtop/aqt/deckconf.py:242 ../dtop/aqt/dyndeckconf.py:111
 msgid "At least one step is required."
 msgstr "请至少选择一个难易度"
 
-#: ../dtop/aqt/forms/dconf.py:372
+#: ../dtop/aqt/forms/dconf.py:369
 msgid "Automatically play audio"
 msgstr "自动播放音频"
 
@@ -1014,19 +1043,21 @@ msgstr "基础的（和相反的卡片）"
 msgid "Basic (optional reversed card)"
 msgstr "基础（任意相反的卡片）"
 
+#: ../dtop/aqt/browser.py:831 ../dtop/aqt/reviewer.py:574
+#: ../dtop/aqt/forms/browser.py:313
+msgid "Blue Flag"
+msgstr ""
+
 #: ../dtop/aqt/addons.py:156 ../dtop/aqt/toolbar.py:35
 msgid "Browse"
 msgstr "浏览"
 
-#: ../dtop/aqt/forms/browser.py:254
-msgid "Browser"
-msgstr "浏览器"
-
-#: ../dtop/aqt/browser.py:592
+#: ../dtop/aqt/browser.py:575
 #, python-format
-msgid "Browser (%(cur)d card shown; %(sel)s)"
-msgid_plural "Browser (%(cur)d cards shown; %(sel)s)"
-msgstr[0] "浏览器 (显示 %(cur)d 卡片; %(sel)s)"
+msgid "Browse (%(cur)d card shown; %(sel)s)"
+msgid_plural "Browse (%(cur)d cards shown; %(sel)s)"
+msgstr[0] ""
+msgstr[1] ""
 
 #: ../dtop/aqt/forms/browserdisp.py:66
 msgid "Browser Appearance"
@@ -1044,31 +1075,27 @@ msgstr "浏览器选项"
 msgid "Build"
 msgstr "Build"
 
-#: ../dtop/aqt/browser.py:1839
-msgid "Bulk Add Tags (Ctrl+Shift+A)"
+#: ../dtop/aqt/browser.py:826
+msgid "Buried"
 msgstr ""
 
-#: ../dtop/aqt/browser.py:1841
-msgid "Bulk Remove Tags (Ctrl+Shift+D)"
-msgstr ""
-
-#: ../dtop/aqt/reviewer.py:635 ../dtop/aqt/reviewer.py:641
+#: ../dtop/aqt/reviewer.py:647 ../dtop/aqt/reviewer.py:653
 msgid "Bury"
 msgstr "本次不复习"
 
-#: ../dtop/aqt/reviewer.py:570
+#: ../dtop/aqt/reviewer.py:577
 msgid "Bury Card"
 msgstr "搁置卡片"
 
-#: ../dtop/aqt/reviewer.py:571
+#: ../dtop/aqt/reviewer.py:578
 msgid "Bury Note"
 msgstr "搁置笔记"
 
-#: ../dtop/aqt/forms/dconf.py:345
+#: ../dtop/aqt/forms/dconf.py:342
 msgid "Bury related new cards until the next day"
 msgstr "搁置相关新卡片到隔日"
 
-#: ../dtop/aqt/forms/dconf.py:356
+#: ../dtop/aqt/forms/dconf.py:353
 msgid "Bury related reviews until the next day"
 msgstr "搁置相关复习到隔日"
 
@@ -1082,11 +1109,11 @@ msgstr ""
 "制表符，逗号等等。如果Anki未能正确检测字符，你\n"
 "可以在这里输入字符。用“\\t“代表制表符。"
 
-#: ../dtop/aqt/sound.py:20 ../dtop/aqt/sync.py:240 ../dtop/aqt/sync.py:260
+#: ../dtop/aqt/sound.py:19 ../dtop/aqt/sync.py:240 ../dtop/aqt/sync.py:260
 msgid "Cancel"
 msgstr "取消"
 
-#: ../dtop/aqt/browser.py:517
+#: ../dtop/aqt/browser.py:501
 msgid "Card"
 msgstr "卡片"
 
@@ -1115,21 +1142,20 @@ msgstr ""
 msgid "Card ID"
 msgstr "卡片 ID"
 
-#: ../dtop/aqt/browser.py:1831
-msgid "Card Info (Ctrl+Shift+I)"
-msgstr "卡片信息"
-
-#: ../dtop/aqt/forms/browser.py:286
+#: ../dtop/aqt/forms/browser.py:280
 msgid "Card List"
 msgstr "卡片列表窗口"
+
+#: ../dtop/aqt/browser.py:818
+msgid "Card State"
+msgstr ""
 
 #: ../dtop/anki/stats.py:58
 msgid "Card Type"
 msgstr "卡片类型"
 
-#: ../dtop/aqt/clayout.py:98
-#, python-format
-msgid "Card Type %(n)d of %(total)d: %(name)s"
+#: ../dtop/aqt/forms/clayout_top.py:54
+msgid "Card Type:"
 msgstr ""
 
 #: ../dtop/aqt/clayout.py:31
@@ -1141,15 +1167,15 @@ msgstr "卡片类型"
 msgid "Card Types for %s"
 msgstr "%s的卡片类型"
 
-#: ../dtop/aqt/reviewer.py:638
+#: ../dtop/aqt/reviewer.py:650
 msgid "Card buried."
 msgstr "已搁置的卡片"
 
-#: ../dtop/aqt/reviewer.py:617
+#: ../dtop/aqt/reviewer.py:629
 msgid "Card suspended."
 msgstr "暂停的卡片"
 
-#: ../dtop/aqt/reviewer.py:558
+#: ../dtop/aqt/reviewer.py:559
 msgid "Card was a leech."
 msgstr "子卡片为记忆难点"
 
@@ -1162,7 +1188,7 @@ msgstr "卡片"
 msgid "Cards Types"
 msgstr "卡片类型"
 
-#: ../dtop/aqt/browser.py:1232
+#: ../dtop/aqt/browser.py:1299
 msgid "Cards can't be manually moved into a filtered deck."
 msgstr "不能手动移动卡片到过滤牌组"
 
@@ -1188,17 +1214,20 @@ msgstr "居中"
 msgid "Change"
 msgstr "更改"
 
-#: ../dtop/aqt/browser.py:1693
+#: ../dtop/aqt/browser.py:1755
 #, python-format
 msgid "Change %s to:"
 msgstr "将%s改为："
 
-#: ../dtop/aqt/browser.py:1226 ../dtop/aqt/browser.py:1235
-#: ../dtop/aqt/browser.py:1836
+#: ../dtop/aqt/browser.py:1293 ../dtop/aqt/browser.py:1302
 msgid "Change Deck"
 msgstr "改变记忆库"
 
-#: ../dtop/aqt/browser.py:1776 ../dtop/aqt/forms/changemodel.py:106
+#: ../dtop/aqt/forms/browser.py:303
+msgid "Change Deck..."
+msgstr ""
+
+#: ../dtop/aqt/browser.py:1838 ../dtop/aqt/forms/changemodel.py:106
 msgid "Change Note Type"
 msgstr "改变笔记类型"
 
@@ -1206,7 +1235,7 @@ msgstr "改变笔记类型"
 msgid "Change Note Type (Ctrl+N)"
 msgstr "改变笔记类型(Ctrl+N)"
 
-#: ../dtop/aqt/forms/browser.py:277
+#: ../dtop/aqt/forms/browser.py:272
 msgid "Change Note Type..."
 msgstr "改变笔记类型…"
 
@@ -1214,7 +1243,7 @@ msgstr "改变笔记类型…"
 msgid "Change deck depending on note type"
 msgstr "根据笔记类型改变牌组"
 
-#: ../dtop/aqt/browser.py:522
+#: ../dtop/aqt/browser.py:506
 msgid "Changed"
 msgstr "已更改"
 
@@ -1226,11 +1255,11 @@ msgid_plural ""
 msgstr[0] ""
 msgstr[1] ""
 
-#: ../dtop/aqt/forms/main.py:137
+#: ../dtop/aqt/forms/main.py:134
 msgid "Check &Media..."
 msgstr "检查媒体(&M)..."
 
-#: ../dtop/aqt/forms/main.py:138
+#: ../dtop/aqt/forms/main.py:135
 msgid "Check the files in the media directory"
 msgstr "检查媒体文件目录中的文件"
 
@@ -1254,13 +1283,21 @@ msgstr "选择笔记类型"
 msgid "Choose Tags"
 msgstr "选择标签"
 
+#: ../dtop/aqt/forms/browser.py:305
+msgid "Clear Flag"
+msgstr ""
+
+#: ../dtop/aqt/browser.py:842
+msgid "Clear Unused"
+msgstr ""
+
 #: ../dtop/aqt/models.py:181
 #, python-format
 msgid "Clone: %s"
 msgstr "克隆：%s"
 
 #: ../dtop/aqt/addcards.py:62 ../dtop/aqt/clayout.py:227
-#: ../dtop/aqt/forms/browser.py:295
+#: ../dtop/aqt/forms/browser.py:289
 msgid "Close"
 msgstr "关闭"
 
@@ -1289,7 +1326,7 @@ msgstr "冒号"
 msgid "Comma"
 msgstr "逗号"
 
-#: ../dtop/aqt/forms/main.py:132
+#: ../dtop/aqt/forms/main.py:129
 msgid "Configure interface language and options"
 msgstr "设置界面语言和选项"
 
@@ -1315,7 +1352,7 @@ msgstr "连接超时。可能是网络连接有问题，或者在媒体目录里
 msgid "Continue"
 msgstr "继续"
 
-#: ../dtop/aqt/editor.py:795 ../dtop/aqt/webview.py:134
+#: ../dtop/aqt/editor.py:795 ../dtop/aqt/webview.py:138
 msgid "Copy"
 msgstr "复制"
 
@@ -1348,11 +1385,11 @@ msgstr "不能保存文件: %s"
 msgid "Cram"
 msgstr "强记模式"
 
-#: ../dtop/aqt/deckbrowser.py:286
+#: ../dtop/aqt/deckbrowser.py:277
 msgid "Create Deck"
 msgstr "创建记忆库"
 
-#: ../dtop/aqt/forms/main.py:154
+#: ../dtop/aqt/forms/main.py:151
 msgid "Create Filtered Deck..."
 msgstr "创建筛选的牌组…"
 
@@ -1360,88 +1397,120 @@ msgstr "创建筛选的牌组…"
 msgid "Create scalable images with dvisvgm"
 msgstr ""
 
-#: ../dtop/aqt/browser.py:520
+#: ../dtop/aqt/browser.py:504
 msgid "Created"
 msgstr "创建时间"
 
-#: ../dtop/aqt/forms/browser.py:263
-msgid "Ctrl+A"
-msgstr "Ctrl+A"
+#: ../dtop/aqt/forms/browser.py:306
+msgid "Ctrl+0"
+msgstr ""
 
-#: ../dtop/aqt/forms/browser.py:282
+#: ../dtop/aqt/forms/browser.py:308
+msgid "Ctrl+1"
+msgstr ""
+
+#: ../dtop/aqt/forms/browser.py:310
+msgid "Ctrl+2"
+msgstr ""
+
+#: ../dtop/aqt/forms/browser.py:312
+msgid "Ctrl+3"
+msgstr ""
+
+#: ../dtop/aqt/forms/browser.py:314
+msgid "Ctrl+4"
+msgstr ""
+
+#: ../dtop/aqt/forms/browser.py:258
+msgid "Ctrl+Alt+A"
+msgstr ""
+
+#: ../dtop/aqt/forms/browser.py:276
 msgid "Ctrl+Alt+F"
 msgstr "Ctrl+Alt+F"
 
-#: ../dtop/aqt/forms/main.py:136
+#: ../dtop/aqt/forms/main.py:133
 msgid "Ctrl+Alt+Z"
 msgstr ""
 
-#: ../dtop/aqt/deckchooser.py:30
+#: ../dtop/aqt/deckchooser.py:30 ../dtop/aqt/forms/browser.py:304
 msgid "Ctrl+D"
 msgstr "Ctrl+D"
 
-#: ../dtop/aqt/browser.py:1842
-msgid "Ctrl+Delete"
+#: ../dtop/aqt/forms/browser.py:300
+msgid "Ctrl+Del"
 msgstr ""
 
-#: ../dtop/aqt/forms/main.py:148
+#: ../dtop/aqt/forms/browser.py:302 ../dtop/aqt/forms/main.py:145
 msgid "Ctrl+E"
 msgstr "Ctrl+E"
 
-#: ../dtop/aqt/forms/browser.py:268
+#: ../dtop/aqt/forms/browser.py:263
 msgid "Ctrl+F"
 msgstr "Ctrl+F"
 
-#: ../dtop/aqt/forms/main.py:150
+#: ../dtop/aqt/forms/main.py:147
 msgid "Ctrl+I"
 msgstr "Ctrl+I"
 
-#: ../dtop/aqt/modelchooser.py:32 ../dtop/aqt/forms/browser.py:272
+#: ../dtop/aqt/forms/browser.py:298
+msgid "Ctrl+J"
+msgstr ""
+
+#: ../dtop/aqt/modelchooser.py:32 ../dtop/aqt/forms/browser.py:267
 msgid "Ctrl+N"
 msgstr "Ctrl+N"
 
-#: ../dtop/aqt/forms/browser.py:274 ../dtop/aqt/forms/main.py:133
+#: ../dtop/aqt/forms/browser.py:269 ../dtop/aqt/forms/main.py:130
 msgid "Ctrl+P"
 msgstr "Ctrl+P"
 
-#: ../dtop/aqt/forms/main.py:130
+#: ../dtop/aqt/forms/main.py:127
 msgid "Ctrl+Q"
 msgstr "Ctrl+Q"
 
-#: ../dtop/aqt/forms/browser.py:270
+#: ../dtop/aqt/forms/browser.py:294
+msgid "Ctrl+Shift+A"
+msgstr ""
+
+#: ../dtop/aqt/forms/browser.py:296
+msgid "Ctrl+Shift+D"
+msgstr ""
+
+#: ../dtop/aqt/forms/browser.py:279
 msgid "Ctrl+Shift+F"
 msgstr "Ctrl+Shift+F"
 
-#: ../dtop/aqt/forms/browser.py:287
+#: ../dtop/aqt/forms/browser.py:292
+msgid "Ctrl+Shift+I"
+msgstr ""
+
+#: ../dtop/aqt/forms/browser.py:281
 msgid "Ctrl+Shift+L"
 msgstr "Ctrl+Shift+L"
 
-#: ../dtop/aqt/forms/browser.py:278
+#: ../dtop/aqt/forms/browser.py:273
 msgid "Ctrl+Shift+M"
 msgstr "Ctrl+Shift+M"
 
-#: ../dtop/aqt/forms/browser.py:280 ../dtop/aqt/forms/main.py:157
+#: ../dtop/aqt/forms/browser.py:265 ../dtop/aqt/forms/main.py:154
 msgid "Ctrl+Shift+N"
 msgstr "Ctrl+Shift+N"
 
-#: ../dtop/aqt/browser.py:408 ../dtop/aqt/forms/browser.py:257
-#: ../dtop/aqt/forms/main.py:146
+#: ../dtop/aqt/browser.py:397 ../dtop/aqt/forms/browser.py:248
+#: ../dtop/aqt/forms/main.py:143
 msgid "Ctrl+Shift+P"
 msgstr "Ctrl+Shift+P"
 
-#: ../dtop/aqt/forms/browser.py:285
-msgid "Ctrl+Shift+R"
-msgstr "Ctrl+Shift+R"
-
-#: ../dtop/aqt/forms/browser.py:290
+#: ../dtop/aqt/forms/browser.py:284
 msgid "Ctrl+Shift+S"
 msgstr "Ctrl+Shift+S"
 
-#: ../dtop/aqt/forms/browser.py:296
+#: ../dtop/aqt/forms/browser.py:290
 msgid "Ctrl+W"
 msgstr "Ctrl+W"
 
-#: ../dtop/aqt/forms/browser.py:265
+#: ../dtop/aqt/forms/browser.py:260
 msgid "Ctrl+Z"
 msgstr "Ctrl+Z"
 
@@ -1462,7 +1531,7 @@ msgstr "累计回答"
 msgid "Cumulative Cards"
 msgstr "累计卡片"
 
-#: ../dtop/aqt/browser.py:833
+#: ../dtop/aqt/browser.py:806
 msgid "Current Deck"
 msgstr "当前记忆库"
 
@@ -1490,7 +1559,7 @@ msgstr "剪切"
 msgid "Database rebuilt and optimized."
 msgstr "数据库已重建并且被优化。"
 
-#: ../dtop/aqt/browser.py:936
+#: ../dtop/aqt/browser.py:1004
 msgid "Date"
 msgstr "日期"
 
@@ -1506,7 +1575,7 @@ msgstr "解除授权"
 msgid "Debug Console"
 msgstr "调试控制台："
 
-#: ../dtop/anki/stats.py:60 ../dtop/aqt/browser.py:518
+#: ../dtop/anki/stats.py:60 ../dtop/aqt/browser.py:502
 #: ../dtop/aqt/deckbrowser.py:132 ../dtop/aqt/deckchooser.py:25
 #: ../dtop/aqt/forms/importing.py:94
 msgid "Deck"
@@ -1520,7 +1589,7 @@ msgstr ""
 msgid "Deck will be imported when a profile is opened."
 msgstr "当一个配置文件打开时记忆库将会被导入。"
 
-#: ../dtop/aqt/toolbar.py:33
+#: ../dtop/aqt/browser.py:887 ../dtop/aqt/toolbar.py:33
 msgid "Decks"
 msgstr "记忆库"
 
@@ -1538,9 +1607,9 @@ msgstr "默认"
 msgid "Delays until reviews are shown again."
 msgstr "延迟直到复习再次出现。"
 
-#: ../dtop/aqt/browser.py:1842 ../dtop/aqt/deckbrowser.py:219
-#: ../dtop/aqt/deckconf.py:73 ../dtop/aqt/models.py:39
-#: ../dtop/aqt/reviewer.py:625 ../dtop/aqt/forms/fields.py:99
+#: ../dtop/aqt/deckbrowser.py:210 ../dtop/aqt/deckconf.py:72
+#: ../dtop/aqt/models.py:39 ../dtop/aqt/reviewer.py:637
+#: ../dtop/aqt/forms/browser.py:299 ../dtop/aqt/forms/fields.py:99
 #: ../dtop/aqt/forms/profiles.py:77
 msgid "Delete"
 msgstr "删除"
@@ -1554,7 +1623,7 @@ msgstr "删除 %s ？"
 msgid "Delete Cards"
 msgstr "删除卡片"
 
-#: ../dtop/aqt/deckbrowser.py:262
+#: ../dtop/aqt/deckbrowser.py:253
 msgid "Delete Deck"
 msgstr "删除牌组"
 
@@ -1562,15 +1631,15 @@ msgstr "删除牌组"
 msgid "Delete Empty"
 msgstr "删除空白"
 
-#: ../dtop/aqt/reviewer.py:574
+#: ../dtop/aqt/reviewer.py:581
 msgid "Delete Note"
 msgstr "删除笔记"
 
-#: ../dtop/aqt/browser.py:1184
+#: ../dtop/aqt/browser.py:1251
 msgid "Delete Notes"
 msgstr "删除笔记"
 
-#: ../dtop/aqt/browser.py:1277
+#: ../dtop/aqt/browser.py:1344
 msgid "Delete Tags"
 msgstr "删除标签"
 
@@ -1648,11 +1717,11 @@ msgid ""
 "their original deck."
 msgstr "从牌组列表删除这个牌组将会把所有剩余卡片移动回原始牌组中去。"
 
-#: ../dtop/aqt/forms/dconf.py:376
+#: ../dtop/aqt/forms/dconf.py:373
 msgid "Description"
 msgstr "描述"
 
-#: ../dtop/aqt/forms/dconf.py:375
+#: ../dtop/aqt/forms/dconf.py:372
 msgid "Description to show on study screen (current deck only):"
 msgstr "用以显示在学习屏幕上的描述(仅限当前牌组)"
 
@@ -1673,8 +1742,8 @@ msgstr "下载成功. 请重启 Anki."
 msgid "Downloading from AnkiWeb..."
 msgstr "从 AnkiWeb 下载..."
 
-#: ../dtop/anki/stats.py:44 ../dtop/aqt/browser.py:523
-#: ../dtop/aqt/browser.py:840 ../dtop/aqt/deckbrowser.py:132
+#: ../dtop/anki/stats.py:44 ../dtop/aqt/browser.py:507
+#: ../dtop/aqt/browser.py:823 ../dtop/aqt/deckbrowser.py:132
 msgid "Due"
 msgstr "到期"
 
@@ -1686,28 +1755,28 @@ msgstr "仅到期卡片"
 msgid "Due tomorrow"
 msgstr "明天到期"
 
-#: ../dtop/aqt/forms/main.py:129
+#: ../dtop/aqt/forms/main.py:126
 msgid "E&xit"
 msgstr "退出(&X)"
 
-#: ../dtop/anki/stats.py:47 ../dtop/aqt/browser.py:525
-#: ../dtop/aqt/browser.py:938
+#: ../dtop/anki/stats.py:47 ../dtop/aqt/browser.py:509
+#: ../dtop/aqt/browser.py:1006
 msgid "Ease"
 msgstr "难度系数"
 
-#: ../dtop/aqt/reviewer.py:523 ../dtop/aqt/reviewer.py:525
+#: ../dtop/aqt/reviewer.py:524 ../dtop/aqt/reviewer.py:526
 msgid "Easy"
 msgstr "顺利/正确"
 
-#: ../dtop/aqt/forms/dconf.py:349
+#: ../dtop/aqt/forms/dconf.py:346
 msgid "Easy bonus"
 msgstr "简单奖励"
 
-#: ../dtop/aqt/forms/dconf.py:341
+#: ../dtop/aqt/forms/dconf.py:338
 msgid "Easy interval"
 msgstr "简单间隔"
 
-#: ../dtop/aqt/reviewer.py:467
+#: ../dtop/aqt/reviewer.py:468
 msgid "Edit"
 msgstr "编辑"
 
@@ -1716,7 +1785,7 @@ msgstr "编辑"
 msgid "Edit \"%s\""
 msgstr ""
 
-#: ../dtop/aqt/editcurrent.py:22
+#: ../dtop/aqt/editcurrent.py:18
 msgid "Edit Current"
 msgstr "编辑当前"
 
@@ -1728,7 +1797,7 @@ msgstr "编辑HTML"
 msgid "Edit..."
 msgstr "编辑..."
 
-#: ../dtop/aqt/browser.py:521
+#: ../dtop/aqt/browser.py:505
 msgid "Edited"
 msgstr "已编辑"
 
@@ -1744,7 +1813,7 @@ msgstr "编辑已保存. 请重启 Anki."
 msgid "Empty"
 msgstr "空"
 
-#: ../dtop/aqt/forms/main.py:153
+#: ../dtop/aqt/forms/main.py:150
 msgid "Empty Cards..."
 msgstr "空卡片..."
 
@@ -1768,7 +1837,7 @@ msgstr "发现了空卡片。请运行工具>空卡片。"
 msgid "Empty first field: %s"
 msgstr "首字段: %s 为空"
 
-#: ../dtop/aqt/forms/browser.py:294
+#: ../dtop/aqt/forms/browser.py:288
 msgid "End"
 msgstr "结束"
 
@@ -1782,11 +1851,11 @@ msgstr "打开牌组以放入 %s 张新卡片, 或者留空:"
 msgid "Enter new card position (1...%s):"
 msgstr "键入新卡片位置 (1...%s):"
 
-#: ../dtop/aqt/browser.py:1257
+#: ../dtop/aqt/browser.py:1324
 msgid "Enter tags to add:"
 msgstr "输入要添加的标签："
 
-#: ../dtop/aqt/browser.py:1278
+#: ../dtop/aqt/browser.py:1345
 msgid "Enter tags to delete:"
 msgstr "输入要删除的标签："
 
@@ -1825,7 +1894,7 @@ msgstr "执行 %s 错误。"
 msgid "Error running %s"
 msgstr "运行 %s 出错"
 
-#: ../dtop/aqt/deckbrowser.py:217 ../dtop/aqt/exporting.py:92
+#: ../dtop/aqt/deckbrowser.py:208 ../dtop/aqt/exporting.py:92
 #: ../dtop/aqt/forms/exporting.py:68
 msgid "Export"
 msgstr "导出"
@@ -1844,11 +1913,11 @@ msgstr[0] "导出了%d个媒体文件"
 msgid "Extra"
 msgstr "额外的"
 
-#: ../dtop/aqt/forms/main.py:155
+#: ../dtop/aqt/forms/main.py:152
 msgid "F"
 msgstr "F"
 
-#: ../dtop/aqt/forms/browser.py:276 ../dtop/aqt/forms/main.py:144
+#: ../dtop/aqt/forms/browser.py:271 ../dtop/aqt/forms/main.py:141
 msgid "F1"
 msgstr "F1"
 
@@ -1888,19 +1957,23 @@ msgstr "字段由%s分割"
 msgid "Fields..."
 msgstr "字段..."
 
-#: ../dtop/aqt/forms/browser.py:284
-msgid "Fil&ters"
-msgstr "过滤(&T)"
+#: ../dtop/aqt/forms/browser.py:278
+msgid "Fil&ter"
+msgstr ""
 
-#: ../dtop/aqt/forms/dyndconf.py:82
+#: ../dtop/aqt/browser.py:875 ../dtop/aqt/forms/dyndconf.py:82
 msgid "Filter"
 msgstr "过滤器"
+
+#: ../dtop/aqt/forms/browser.py:249
+msgid "Filter..."
+msgstr ""
 
 #: ../dtop/aqt/forms/studydeck.py:43
 msgid "Filter:"
 msgstr "过滤器:"
 
-#: ../dtop/aqt/browser.py:944
+#: ../dtop/aqt/browser.py:1012
 msgid "Filtered"
 msgstr "已过滤"
 
@@ -1909,7 +1982,7 @@ msgstr "已过滤"
 msgid "Filtered Deck %d"
 msgstr "筛选牌组%d"
 
-#: ../dtop/aqt/forms/browser.py:288
+#: ../dtop/aqt/forms/browser.py:282
 msgid "Find &Duplicates..."
 msgstr "查找重复(&D)"
 
@@ -1917,11 +1990,11 @@ msgstr "查找重复(&D)"
 msgid "Find Duplicates"
 msgstr "查找重复"
 
-#: ../dtop/aqt/forms/browser.py:281
+#: ../dtop/aqt/forms/browser.py:275
 msgid "Find and Re&place..."
 msgstr "查找替换(&P)"
 
-#: ../dtop/aqt/browser.py:1446 ../dtop/aqt/forms/findreplace.py:65
+#: ../dtop/aqt/browser.py:1511 ../dtop/aqt/forms/findreplace.py:65
 msgid "Find and Replace"
 msgstr "查找替换"
 
@@ -1929,7 +2002,7 @@ msgstr "查找替换"
 msgid "Finish"
 msgstr "结束"
 
-#: ../dtop/aqt/forms/browser.py:291
+#: ../dtop/aqt/forms/browser.py:285
 msgid "First Card"
 msgstr "第一张卡片"
 
@@ -1956,6 +2029,14 @@ msgstr "修正AnkDroid牌组覆盖问题"
 #, python-format
 msgid "Fixed note type: %s"
 msgstr "固定的笔记种类: %s"
+
+#: ../dtop/aqt/forms/browser.py:254
+msgid "Flag"
+msgstr ""
+
+#: ../dtop/aqt/reviewer.py:570
+msgid "Flag Card"
+msgstr ""
 
 #: ../dtop/aqt/clayout.py:222
 msgid "Flip"
@@ -1986,12 +2067,12 @@ msgstr ""
 msgid "Forecast"
 msgstr "预测"
 
-#: ../dtop/aqt/forms/clayout_top.py:49 ../dtop/aqt/forms/preview.py:36
+#: ../dtop/aqt/forms/clayout_top.py:53 ../dtop/aqt/forms/preview.py:36
 #: ../dtop/aqt/forms/template.py:103
 msgid "Form"
 msgstr "表格"
 
-#: ../dtop/aqt/browser.py:1515
+#: ../dtop/aqt/browser.py:1580
 #, python-format
 msgid "Found %(a)s across %(b)s."
 msgstr "在 %(b)s 中找到 %(a)s 。"
@@ -2010,7 +2091,7 @@ msgstr "正面预览"
 msgid "Front Template"
 msgstr "正面模版"
 
-#: ../dtop/aqt/forms/dconf.py:374 ../dtop/aqt/forms/modelopts.py:78
+#: ../dtop/aqt/forms/dconf.py:371 ../dtop/aqt/forms/modelopts.py:78
 msgid "General"
 msgstr "总体"
 
@@ -2024,24 +2105,29 @@ msgstr "生成文件: %s"
 msgid "Generated on %s"
 msgstr "已在 %s 上生成"
 
-#: ../dtop/aqt/deckbrowser.py:285
+#: ../dtop/aqt/deckbrowser.py:276
 msgid "Get Shared"
 msgstr "获取牌组"
 
-#: ../dtop/aqt/reviewer.py:521 ../dtop/aqt/reviewer.py:523
-#: ../dtop/aqt/reviewer.py:525
+#: ../dtop/aqt/reviewer.py:522 ../dtop/aqt/reviewer.py:524
+#: ../dtop/aqt/reviewer.py:526
 msgid "Good"
 msgstr "犹豫/想起"
 
-#: ../dtop/aqt/forms/dconf.py:342
+#: ../dtop/aqt/forms/dconf.py:339
 msgid "Graduating interval"
 msgstr "毕业间隔"
+
+#: ../dtop/aqt/browser.py:830 ../dtop/aqt/reviewer.py:573
+#: ../dtop/aqt/forms/browser.py:311
+msgid "Green Flag"
+msgstr ""
 
 #: ../dtop/aqt/forms/edithtml.py:34
 msgid "HTML Editor"
 msgstr "HTML编辑器"
 
-#: ../dtop/aqt/reviewer.py:525
+#: ../dtop/aqt/reviewer.py:526
 msgid "Hard"
 msgstr "困难/模糊"
 
@@ -2066,7 +2152,7 @@ msgstr "最高减轻"
 msgid "History"
 msgstr "历史"
 
-#: ../dtop/aqt/forms/browser.py:292
+#: ../dtop/aqt/forms/browser.py:286
 msgid "Home"
 msgstr "首页"
 
@@ -2082,7 +2168,7 @@ msgstr "小时"
 msgid "Hours with less than 30 reviews are not shown."
 msgstr "少于 30 次/h 复习的小时数将不会显示."
 
-#: ../dtop/aqt/about.py:125
+#: ../dtop/aqt/about.py:122
 msgid ""
 "If you have contributed and are not on this list, please get in touch."
 msgstr "如果你做出了贡献而你的名字却没有出现在这个列表里，请联系我们。"
@@ -2091,7 +2177,7 @@ msgstr "如果你做出了贡献而你的名字却没有出现在这个列表里
 msgid "If you studied every day"
 msgstr "如果你每天学习"
 
-#: ../dtop/aqt/forms/dconf.py:369
+#: ../dtop/aqt/forms/dconf.py:366
 msgid "Ignore answer times longer than"
 msgstr "忽略回答时间长于"
 
@@ -2117,7 +2203,7 @@ msgstr "忽略这次更新"
 msgid "Import"
 msgstr "导入"
 
-#: ../dtop/aqt/deckbrowser.py:287
+#: ../dtop/aqt/deckbrowser.py:278
 msgid "Import File"
 msgstr "导入文件"
 
@@ -2207,10 +2293,6 @@ msgstr "增加了今天的复习卡片上限"
 msgid "Increasing intervals"
 msgstr "增加间隔"
 
-#: ../dtop/aqt/browser.py:1830
-msgid "Info"
-msgstr "信息"
-
 #: ../dtop/aqt/forms/getaddons.py:45
 msgid "Install Add-on"
 msgstr "安装插件"
@@ -2219,12 +2301,12 @@ msgstr "安装插件"
 msgid "Interface language:"
 msgstr "界面语言:"
 
-#: ../dtop/anki/stats.py:46 ../dtop/aqt/browser.py:524
-#: ../dtop/aqt/browser.py:938
+#: ../dtop/anki/stats.py:46 ../dtop/aqt/browser.py:508
+#: ../dtop/aqt/browser.py:1006
 msgid "Interval"
 msgstr "间隔"
 
-#: ../dtop/aqt/forms/dconf.py:352
+#: ../dtop/aqt/forms/dconf.py:349
 msgid "Interval modifier"
 msgstr "间隔修饰符"
 
@@ -2258,15 +2340,15 @@ msgid ""
 "problem comes up again, please ask on the support site."
 msgstr "在卡片中发现无效属性。请使用 工具>检查数据库，如果该问题仍存在，请到网站寻求帮助。"
 
-#: ../dtop/aqt/browser.py:1457
+#: ../dtop/aqt/browser.py:1522
 msgid "Invalid regular expression."
 msgstr "无效的正则表达式"
 
-#: ../dtop/aqt/browser.py:146
+#: ../dtop/aqt/browser.py:141
 msgid "Invalid search - please check for typing mistakes."
 msgstr ""
 
-#: ../dtop/aqt/reviewer.py:560
+#: ../dtop/aqt/reviewer.py:561
 msgid "It has been suspended."
 msgstr "已经被暂停."
 
@@ -2290,12 +2372,12 @@ msgstr "LaTeX 公式"
 msgid "LaTeX math env."
 msgstr "LaTeX数学环境"
 
-#: ../dtop/anki/stats.py:49 ../dtop/aqt/browser.py:527
-#: ../dtop/aqt/forms/dconf.py:368
+#: ../dtop/anki/stats.py:49 ../dtop/aqt/browser.py:511
+#: ../dtop/aqt/forms/dconf.py:365
 msgid "Lapses"
 msgstr "失误次数"
 
-#: ../dtop/aqt/forms/browser.py:293
+#: ../dtop/aqt/forms/browser.py:287
 msgid "Last Card"
 msgstr "最后一张卡片"
 
@@ -2308,7 +2390,7 @@ msgid "Latest added first"
 msgstr "最后添加的先复习"
 
 #: ../dtop/anki/stats.py:334 ../dtop/anki/stats.py:348
-#: ../dtop/aqt/browser.py:944
+#: ../dtop/aqt/browser.py:1012
 msgid "Learn"
 msgstr "学习"
 
@@ -2321,20 +2403,16 @@ msgstr "先学习的上限"
 msgid "Learn: %(a)s, Review: %(b)s, Relearn: %(c)s, Filtered: %(d)s"
 msgstr "学习: %(a)s, 复习: %(b)s, 重新学习: %(c)s, 已过滤: %(d)s"
 
-#: ../dtop/anki/stats.py:583 ../dtop/aqt/browser.py:838
+#: ../dtop/anki/stats.py:583 ../dtop/aqt/browser.py:821
 #: ../dtop/aqt/overview.py:160
 msgid "Learning"
 msgstr "正在进行的课程"
 
-#: ../dtop/aqt/browser.py:843
-msgid "Leech"
-msgstr "记忆难点"
-
-#: ../dtop/aqt/forms/dconf.py:362
+#: ../dtop/aqt/forms/dconf.py:359
 msgid "Leech action"
 msgstr "记忆难点动作"
 
-#: ../dtop/aqt/forms/dconf.py:360
+#: ../dtop/aqt/forms/dconf.py:357
 msgid "Leech threshold"
 msgstr "难点阈值"
 
@@ -2374,9 +2452,13 @@ msgstr "最低简化"
 msgid "Manage"
 msgstr "管理"
 
-#: ../dtop/aqt/forms/main.py:156
+#: ../dtop/aqt/forms/main.py:153
 msgid "Manage Note Types..."
 msgstr "管理笔记类型…"
+
+#: ../dtop/aqt/browser.py:893 ../dtop/aqt/forms/dconf.py:334
+msgid "Manage..."
+msgstr ""
 
 #: ../dtop/aqt/importing.py:32
 #, python-format
@@ -2387,33 +2469,17 @@ msgstr "对应到 %s"
 msgid "Map to Tags"
 msgstr "对应到标签"
 
-#: ../dtop/aqt/browser.py:1832
-msgid "Mark"
-msgstr "标记"
-
-#: ../dtop/aqt/reviewer.py:569
-msgid "Mark Note"
-msgstr "标记笔记"
-
-#: ../dtop/aqt/browser.py:1833
-msgid "Mark Note (Ctrl+K)"
-msgstr "标记笔记 (Ctrl+K)"
-
-#: ../dtop/aqt/browser.py:841
-msgid "Marked"
-msgstr "已标记"
-
 #: ../dtop/anki/stats.py:213 ../dtop/anki/stats.py:331
 #: ../dtop/anki/stats.py:345 ../dtop/anki/stats.py:585
 #: ../dtop/anki/stats.py:718
 msgid "Mature"
 msgstr "熟练"
 
-#: ../dtop/aqt/forms/dconf.py:354
+#: ../dtop/aqt/forms/dconf.py:351
 msgid "Maximum interval"
 msgstr "最大间隔"
 
-#: ../dtop/aqt/forms/dconf.py:353
+#: ../dtop/aqt/forms/dconf.py:350
 msgid "Maximum reviews/day"
 msgstr "最大复习数/天"
 
@@ -2421,7 +2487,7 @@ msgstr "最大复习数/天"
 msgid "Media"
 msgstr "媒体"
 
-#: ../dtop/aqt/forms/dconf.py:363
+#: ../dtop/aqt/forms/dconf.py:360
 msgid "Minimum interval"
 msgstr "最小间隔"
 
@@ -2437,7 +2503,7 @@ msgstr "混合新卡片和复习"
 msgid "Mnemosyne 2.0 Deck (*.db)"
 msgstr "Mnemosyne 2.0 牌组 (*.db)"
 
-#: ../dtop/aqt/reviewer.py:469
+#: ../dtop/aqt/reviewer.py:470
 msgid "More"
 msgstr "更多"
 
@@ -2445,13 +2511,9 @@ msgstr "更多"
 msgid "Most lapses"
 msgstr "最多失误数"
 
-#: ../dtop/aqt/browser.py:1225
+#: ../dtop/aqt/browser.py:1292
 msgid "Move Cards"
 msgstr "移动卡片"
-
-#: ../dtop/aqt/browser.py:1837
-msgid "Move To Deck (Ctrl+D)"
-msgstr "移动到牌组 (Ctrl+D)"
 
 #: ../dtop/aqt/forms/setgroup.py:36
 msgid "Move cards to deck:"
@@ -2463,11 +2525,7 @@ msgid ""
 "only."
 msgstr ""
 
-#: ../dtop/aqt/browser.py:855
-msgid "My Searches"
-msgstr "我的搜索"
-
-#: ../dtop/aqt/forms/browser.py:269
+#: ../dtop/aqt/forms/browser.py:264
 msgid "N&ote"
 msgstr "笔记(N&)"
 
@@ -2487,12 +2545,12 @@ msgstr "名称:"
 msgid "Network"
 msgstr "网络"
 
-#: ../dtop/aqt/browser.py:837 ../dtop/aqt/deckbrowser.py:132
+#: ../dtop/aqt/browser.py:820 ../dtop/aqt/deckbrowser.py:132
 #: ../dtop/aqt/overview.py:159
 msgid "New"
 msgstr "新建"
 
-#: ../dtop/aqt/forms/dconf.py:348
+#: ../dtop/aqt/forms/dconf.py:345
 msgid "New Cards"
 msgstr "新卡片"
 
@@ -2505,19 +2563,19 @@ msgstr ""
 msgid "New cards only"
 msgstr "仅新卡片"
 
-#: ../dtop/aqt/forms/dconf.py:343
+#: ../dtop/aqt/forms/dconf.py:340
 msgid "New cards/day"
 msgstr "新卡片/天"
 
-#: ../dtop/aqt/deckbrowser.py:231 ../dtop/aqt/studydeck.py:127
+#: ../dtop/aqt/deckbrowser.py:222 ../dtop/aqt/studydeck.py:127
 msgid "New deck name:"
 msgstr "新牌组名称:"
 
-#: ../dtop/aqt/forms/dconf.py:359
+#: ../dtop/aqt/forms/dconf.py:356
 msgid "New interval"
 msgstr "新间隔"
 
-#: ../dtop/aqt/clayout.py:327 ../dtop/aqt/deckconf.py:127
+#: ../dtop/aqt/clayout.py:327 ../dtop/aqt/deckconf.py:126
 #: ../dtop/aqt/fields.py:71 ../dtop/aqt/main.py:177 ../dtop/aqt/models.py:55
 msgid "New name:"
 msgstr "新名称："
@@ -2526,7 +2584,7 @@ msgstr "新名称："
 msgid "New note type:"
 msgstr "新笔记类型:"
 
-#: ../dtop/aqt/deckconf.py:105
+#: ../dtop/aqt/deckconf.py:104
 msgid "New options group name:"
 msgstr "新选项组名称:"
 
@@ -2542,6 +2600,10 @@ msgstr ""
 #: ../dtop/aqt/forms/preferences.py:220
 msgid "Next day starts at"
 msgstr "下一天开始"
+
+#: ../dtop/aqt/browser.py:832 ../dtop/aqt/reviewer.py:575
+msgid "No Flag"
+msgstr ""
 
 #: ../dtop/aqt/overview.py:39
 msgid "No cards are due yet."
@@ -2563,7 +2625,7 @@ msgstr "今天没有到期卡片被学习"
 msgid "No unused or missing files found."
 msgstr "没有找到未使用或缺失的文件"
 
-#: ../dtop/aqt/browser.py:529
+#: ../dtop/aqt/browser.py:513
 msgid "Note"
 msgstr "笔记"
 
@@ -2575,21 +2637,22 @@ msgstr "笔记 ID"
 msgid "Note Type"
 msgstr "笔记类型"
 
-#: ../dtop/aqt/models.py:20 ../dtop/aqt/forms/models.py:51
+#: ../dtop/aqt/browser.py:892 ../dtop/aqt/models.py:20
+#: ../dtop/aqt/forms/models.py:51
 msgid "Note Types"
 msgstr "笔记类型"
 
-#: ../dtop/aqt/reviewer.py:630
+#: ../dtop/aqt/reviewer.py:642
 #, python-format
 msgid "Note and its %d card deleted."
 msgid_plural "Note and its %d cards deleted."
 msgstr[0] "笔记及它的%d张卡片被删除."
 
-#: ../dtop/aqt/reviewer.py:644
+#: ../dtop/aqt/reviewer.py:656
 msgid "Note buried."
 msgstr "已搁置的笔记"
 
-#: ../dtop/aqt/reviewer.py:611
+#: ../dtop/aqt/reviewer.py:623
 msgid "Note suspended."
 msgstr "暂停的笔记"
 
@@ -2599,7 +2662,7 @@ msgid ""
 "folder to be safe."
 msgstr "注意: 媒体文件没有被备份. 为了安全请定期备份你的Anki文件夹."
 
-#: ../dtop/aqt/browser.py:973
+#: ../dtop/aqt/browser.py:1041
 msgid ""
 "Note: Some of the history is missing. For more information, please see the "
 "browser documentation."
@@ -2613,11 +2676,11 @@ msgstr "纯文本格式的笔记"
 msgid "Notes require at least one field."
 msgstr "笔记需要至少一个字段."
 
-#: ../dtop/aqt/browser.py:1539
+#: ../dtop/aqt/browser.py:1604
 msgid "Notes tagged."
 msgstr "已标注的笔记"
 
-#: ../dtop/aqt/browser.py:1690
+#: ../dtop/aqt/browser.py:1752
 msgid "Nothing"
 msgstr "无"
 
@@ -2640,7 +2703,7 @@ msgid ""
 "content in the text file to the correct fields."
 msgstr "因其无法生成卡片，一个或多个笔记没有导入。这种情况通常是因为您把卡片的一栏空了出来或相应的文字无法映射到对应的卡片的栏目中。"
 
-#: ../dtop/aqt/browser.py:1322
+#: ../dtop/aqt/browser.py:1391
 msgid "Only new cards can be repositioned."
 msgstr "只有新卡片可以被重新定位."
 
@@ -2662,20 +2725,20 @@ msgstr "优化中..."
 msgid "Optional limit:"
 msgstr "可选限制:"
 
-#: ../dtop/aqt/clayout.py:76 ../dtop/aqt/deckbrowser.py:215
+#: ../dtop/aqt/clayout.py:76 ../dtop/aqt/deckbrowser.py:206
 #: ../dtop/aqt/deckconf.py:23 ../dtop/aqt/dyndeckconf.py:23
-#: ../dtop/aqt/overview.py:179 ../dtop/aqt/reviewer.py:575
+#: ../dtop/aqt/overview.py:179 ../dtop/aqt/reviewer.py:582
 #: ../dtop/aqt/forms/dyndconf.py:86 ../dtop/aqt/forms/fields.py:105
 msgid "Options"
 msgstr "选项"
 
-#: ../dtop/aqt/deckconf.py:31 ../dtop/aqt/dyndeckconf.py:26
+#: ../dtop/aqt/deckconf.py:30 ../dtop/aqt/dyndeckconf.py:26
 #: ../dtop/aqt/models.py:114
 #, python-format
 msgid "Options for %s"
 msgstr "%s 选项"
 
-#: ../dtop/aqt/forms/dconf.py:337
+#: ../dtop/aqt/forms/dconf.py:333
 msgid "Options group:"
 msgstr "选项组:"
 
@@ -2683,7 +2746,7 @@ msgstr "选项组:"
 msgid "Options..."
 msgstr "选项..."
 
-#: ../dtop/aqt/forms/dconf.py:340
+#: ../dtop/aqt/forms/dconf.py:337
 msgid "Order"
 msgstr "顺序"
 
@@ -2767,6 +2830,10 @@ msgstr "请编辑这个笔记并且添加一些填空的留白。(%s)"
 msgid "Please ensure a profile is open and Anki is not busy, then try again."
 msgstr "请确保打开了一个配置文件并且Anki没有处于繁忙中，然后再试一次。"
 
+#: ../dtop/aqt/browser.py:942
+msgid "Please give your filter a name:"
+msgstr ""
+
 #: ../dtop/aqt/errors.py:73
 msgid "Please install PyAudio"
 msgstr "请安装PyAudio"
@@ -2788,7 +2855,7 @@ msgstr "请删除目录 %s 后再重试。"
 msgid "Please restart Anki to complete language change."
 msgstr "请重启 Anki 以完成语言切换"
 
-#: ../dtop/aqt/reviewer.py:314
+#: ../dtop/aqt/reviewer.py:315
 msgid "Please run Tools>Empty Cards"
 msgstr "请运行 工具>空卡片"
 
@@ -2796,7 +2863,7 @@ msgstr "请运行 工具>空卡片"
 msgid "Please select a deck."
 msgstr "请选择一个牌组."
 
-#: ../dtop/aqt/browser.py:1005
+#: ../dtop/aqt/browser.py:1073
 msgid "Please select cards from only one note type."
 msgstr "请选择同一种笔记类型的卡片."
 
@@ -2824,11 +2891,11 @@ msgstr "位置"
 msgid "Preferences"
 msgstr "偏好设置"
 
-#: ../dtop/aqt/browser.py:1038 ../dtop/aqt/forms/browser.py:256
+#: ../dtop/aqt/browser.py:1106 ../dtop/aqt/forms/browser.py:247
 msgid "Preview"
 msgstr "预览"
 
-#: ../dtop/aqt/browser.py:407
+#: ../dtop/aqt/browser.py:396
 #, python-format
 msgid "Preview Selected Card (%s)"
 msgstr "预览选择的卡片 (%s)"
@@ -2867,7 +2934,12 @@ msgstr "个人配置文件"
 msgid "Proxy authentication required."
 msgstr "需要代理授权."
 
-#: ../dtop/aqt/browser.py:515
+#: ../dtop/aqt/browser.py:829 ../dtop/aqt/reviewer.py:572
+#: ../dtop/aqt/forms/browser.py:309
+msgid "Purple Flag"
+msgstr ""
+
+#: ../dtop/aqt/browser.py:499
 msgid "Question"
 msgstr "问题"
 
@@ -2879,12 +2951,12 @@ msgstr ""
 msgid "Question Template"
 msgstr ""
 
-#: ../dtop/aqt/browser.py:1332
+#: ../dtop/aqt/browser.py:1401
 #, python-format
 msgid "Queue bottom: %d"
 msgstr "队尾: %d"
 
-#: ../dtop/aqt/browser.py:1331
+#: ../dtop/aqt/browser.py:1400
 #, python-format
 msgid "Queue top: %d"
 msgstr "队首: %d"
@@ -2901,7 +2973,7 @@ msgstr "随机"
 msgid "Randomize order"
 msgstr "随机顺序"
 
-#: ../dtop/aqt/browser.py:938
+#: ../dtop/aqt/browser.py:1006
 msgid "Rating"
 msgstr "评分"
 
@@ -2909,21 +2981,26 @@ msgstr "评分"
 msgid "Rebuild"
 msgstr "重建"
 
-#: ../dtop/aqt/reviewer.py:578
+#: ../dtop/aqt/reviewer.py:585
 msgid "Record Own Voice"
 msgstr "录制自己的声音"
 
-#: ../dtop/aqt/sound.py:27
+#: ../dtop/aqt/sound.py:26
 #, python-format
 msgid "Recording...<br>Time: %0.1f"
 msgstr "录音中...<br>时间: %0.1f"
+
+#: ../dtop/aqt/browser.py:828 ../dtop/aqt/reviewer.py:571
+#: ../dtop/aqt/forms/browser.py:307
+msgid "Red Flag"
+msgstr ""
 
 #: ../dtop/anki/consts.py:92
 msgid "Relative overdueness"
 msgstr "按照相对过期程度"
 
 #: ../dtop/anki/stats.py:333 ../dtop/anki/stats.py:347
-#: ../dtop/aqt/browser.py:944
+#: ../dtop/aqt/browser.py:1012
 msgid "Relearn"
 msgstr "重新学习"
 
@@ -2931,22 +3008,22 @@ msgstr "重新学习"
 msgid "Remember last input when adding"
 msgstr "当添加时记住上一次输入"
 
-#: ../dtop/aqt/browser.py:1947
+#: ../dtop/aqt/browser.py:951
 #, python-format
-msgid "Remove \"%s\" from your saved searches?"
-msgstr "从保存的搜索结果中删除 \"%s\" ?"
+msgid "Remove %s from your saved searches?"
+msgstr ""
 
 #: ../dtop/aqt/clayout.py:405
 msgid "Remove Card Type..."
 msgstr ""
 
-#: ../dtop/aqt/browser.py:1840
-msgid "Remove Tags"
-msgstr "移除标签"
+#: ../dtop/aqt/browser.py:926
+msgid "Remove Current Filter..."
+msgstr ""
 
-#: ../dtop/aqt/browser.py:1948
-msgid "Remove search"
-msgstr "删除搜索"
+#: ../dtop/aqt/forms/browser.py:295
+msgid "Remove Tags..."
+msgstr ""
 
 #: ../dtop/aqt/clayout.py:202
 msgid ""
@@ -2954,7 +3031,7 @@ msgid ""
 "create a new card type first."
 msgstr "移除这个卡片类型将会导致一个或多个卡片被删除。请先建立一个新的卡片类型。"
 
-#: ../dtop/aqt/deckbrowser.py:213 ../dtop/aqt/deckconf.py:75
+#: ../dtop/aqt/deckbrowser.py:204 ../dtop/aqt/deckconf.py:74
 #: ../dtop/aqt/models.py:37 ../dtop/aqt/forms/fields.py:100
 #: ../dtop/aqt/forms/profiles.py:76
 msgid "Rename"
@@ -2964,19 +3041,19 @@ msgstr "重命名"
 msgid "Rename Card Type..."
 msgstr ""
 
-#: ../dtop/aqt/deckbrowser.py:228
+#: ../dtop/aqt/deckbrowser.py:219
 msgid "Rename Deck"
 msgstr "重命名牌组"
 
-#: ../dtop/aqt/browser.py:1047 ../dtop/aqt/reviewer.py:577
+#: ../dtop/aqt/browser.py:1115 ../dtop/aqt/reviewer.py:584
 msgid "Replay Audio"
 msgstr "重新播放音频"
 
-#: ../dtop/aqt/reviewer.py:579
+#: ../dtop/aqt/reviewer.py:586
 msgid "Replay Own Voice"
 msgstr "重新播放自己的声音"
 
-#: ../dtop/aqt/browser.py:1337 ../dtop/aqt/forms/fields.py:101
+#: ../dtop/aqt/browser.py:1406 ../dtop/aqt/forms/fields.py:101
 msgid "Reposition"
 msgstr "重新定位"
 
@@ -2988,7 +3065,7 @@ msgstr ""
 msgid "Reposition New Cards"
 msgstr "重新定位新卡片"
 
-#: ../dtop/aqt/forms/browser.py:289
+#: ../dtop/aqt/forms/browser.py:283
 msgid "Reposition..."
 msgstr "重新定位..."
 
@@ -2996,11 +3073,11 @@ msgstr "重新定位..."
 msgid "Require one or more of these tags:"
 msgstr "需要这些标签中的一个或者多个:"
 
-#: ../dtop/aqt/browser.py:945
+#: ../dtop/aqt/browser.py:1013
 msgid "Resched"
 msgstr "重新计划"
 
-#: ../dtop/aqt/browser.py:1359 ../dtop/aqt/forms/reschedule.py:70
+#: ../dtop/aqt/browser.py:1428 ../dtop/aqt/forms/reschedule.py:70
 msgid "Reschedule"
 msgstr "重新安排进度"
 
@@ -3021,8 +3098,8 @@ msgstr "文字反向(RTL)"
 msgid "Reverted to state prior to '%s'."
 msgstr "返回到\"%s\"之前的状态。"
 
-#: ../dtop/anki/collection.py:622 ../dtop/aqt/browser.py:839
-#: ../dtop/aqt/browser.py:944
+#: ../dtop/anki/collection.py:622 ../dtop/aqt/browser.py:822
+#: ../dtop/aqt/browser.py:1012
 msgid "Review"
 msgstr "复习"
 
@@ -3055,7 +3132,7 @@ msgid "Review success rate for each hour of the day."
 msgstr "当天每小时的复习成功率"
 
 #: ../dtop/anki/stats.py:48 ../dtop/anki/stats.py:688
-#: ../dtop/aqt/browser.py:526 ../dtop/aqt/forms/dconf.py:357
+#: ../dtop/aqt/browser.py:510 ../dtop/aqt/forms/dconf.py:354
 msgid "Reviews"
 msgstr "复习"
 
@@ -3068,24 +3145,24 @@ msgstr ""
 msgid "Right"
 msgstr "右对齐"
 
-#: ../dtop/aqt/sound.py:18
+#: ../dtop/aqt/sound.py:17
 msgid "Save"
+msgstr ""
+
+#: ../dtop/aqt/browser.py:929
+msgid "Save Current Filter..."
 msgstr ""
 
 #: ../dtop/aqt/stats.py:29
 msgid "Save PDF"
 msgstr ""
 
-#: ../dtop/aqt/browser.py:1936
-msgid "Save search"
-msgstr "保存搜索"
-
 #: ../dtop/anki/stats.py:785
 #, python-format
 msgid "Scope: %s"
 msgstr "范围: %s"
 
-#: ../dtop/aqt/browser.py:1499 ../dtop/aqt/forms/browser.py:255
+#: ../dtop/aqt/browser.py:1564 ../dtop/aqt/forms/browser.py:246
 #: ../dtop/aqt/forms/dyndconf.py:84
 msgid "Search"
 msgstr "搜索"
@@ -3098,11 +3175,11 @@ msgstr "用格式搜索（耗时长）"
 msgid "Select"
 msgstr "选择"
 
-#: ../dtop/aqt/forms/browser.py:262
+#: ../dtop/aqt/forms/browser.py:257
 msgid "Select &All"
 msgstr "全选(&A)"
 
-#: ../dtop/aqt/forms/browser.py:279
+#: ../dtop/aqt/forms/browser.py:274
 msgid "Select &Notes"
 msgstr "选择笔记(&N)"
 
@@ -3130,12 +3207,12 @@ msgid ""
 "software is blocking Anki from connecting to the internet."
 msgstr "服务器没有找到。或者你的链接是中断的，或者杀毒软件/防火墙软件正在阻止Anki链接Internet。"
 
-#: ../dtop/aqt/deckconf.py:135
+#: ../dtop/aqt/deckconf.py:134
 #, python-format
 msgid "Set all decks below %s to this option group?"
 msgstr "将所有%s下的子牌组设置到这个选项组?"
 
-#: ../dtop/aqt/deckconf.py:77
+#: ../dtop/aqt/deckconf.py:76
 msgid "Set for all subdecks"
 msgstr "对所有子牌组设置"
 
@@ -3148,21 +3225,21 @@ msgstr "Shift键被按住。跳过自动同步以及插件加载。"
 msgid "Shift position of existing cards"
 msgstr "改变已存在卡片状态"
 
-#: ../dtop/aqt/browser.py:1050 ../dtop/aqt/deckbrowser.py:295
+#: ../dtop/aqt/browser.py:1118 ../dtop/aqt/deckbrowser.py:286
 #: ../dtop/aqt/main.py:495 ../dtop/aqt/overview.py:192
-#: ../dtop/aqt/reviewer.py:468 ../dtop/aqt/reviewer.py:479
-#: ../dtop/aqt/reviewer.py:538 ../dtop/aqt/toolbar.py:33
+#: ../dtop/aqt/reviewer.py:469 ../dtop/aqt/reviewer.py:480
+#: ../dtop/aqt/reviewer.py:539 ../dtop/aqt/toolbar.py:33
 #: ../dtop/aqt/toolbar.py:34 ../dtop/aqt/toolbar.py:35
 #: ../dtop/aqt/toolbar.py:36 ../dtop/aqt/toolbar.py:37
 #, python-format
 msgid "Shortcut key: %s"
 msgstr "快捷键: %s"
 
-#: ../dtop/aqt/browser.py:1055
+#: ../dtop/aqt/browser.py:1123
 msgid "Shortcut key: Left arrow"
 msgstr "快捷键：左方向键"
 
-#: ../dtop/aqt/browser.py:1060
+#: ../dtop/aqt/browser.py:1128
 msgid "Shortcut key: Right arrow or Enter"
 msgstr "快捷键：右方向键或回车键"
 
@@ -3176,7 +3253,7 @@ msgstr "快捷键: %s"
 msgid "Show %s"
 msgstr "显示 %s"
 
-#: ../dtop/aqt/reviewer.py:479
+#: ../dtop/aqt/reviewer.py:480
 msgid "Show Answer"
 msgstr "显示答案"
 
@@ -3184,7 +3261,7 @@ msgstr "显示答案"
 msgid "Show Duplicates"
 msgstr "显示重复"
 
-#: ../dtop/aqt/forms/dconf.py:371
+#: ../dtop/aqt/forms/dconf.py:368
 msgid "Show answer timer"
 msgstr "显示回答计时器"
 
@@ -3228,7 +3305,7 @@ msgstr "某些设置将在Anki重新启动后生效"
 msgid "Some updates were ignored because note type has changed:"
 msgstr "某些更新因笔记类型更改已被忽略："
 
-#: ../dtop/aqt/browser.py:519
+#: ../dtop/aqt/browser.py:503
 msgid "Sort Field"
 msgstr "排序字段"
 
@@ -3236,11 +3313,11 @@ msgstr "排序字段"
 msgid "Sort by this field in the browser"
 msgstr "在浏览器中按照此字段排序"
 
-#: ../dtop/aqt/browser.py:688
+#: ../dtop/aqt/browser.py:670
 msgid "Sorting on this column is not supported. Please choose another."
 msgstr "不支持该列排序, 请选择另一列."
 
-#: ../dtop/aqt/importing.py:138 ../dtop/aqt/reviewer.py:479
+#: ../dtop/aqt/importing.py:138 ../dtop/aqt/reviewer.py:480
 msgid "Space"
 msgstr "间隔"
 
@@ -3248,7 +3325,7 @@ msgstr "间隔"
 msgid "Start position:"
 msgstr "开始位置："
 
-#: ../dtop/aqt/forms/dconf.py:339
+#: ../dtop/aqt/forms/dconf.py:336
 msgid "Starting ease"
 msgstr "开始简化"
 
@@ -3264,11 +3341,11 @@ msgstr ""
 msgid "Step:"
 msgstr "步幅:"
 
-#: ../dtop/aqt/forms/dconf.py:344 ../dtop/aqt/forms/dconf.py:358
+#: ../dtop/aqt/forms/dconf.py:341 ../dtop/aqt/forms/dconf.py:355
 msgid "Steps (in minutes)"
 msgstr "步伐 (以分钟计)"
 
-#: ../dtop/aqt/deckconf.py:240 ../dtop/aqt/dyndeckconf.py:108
+#: ../dtop/aqt/deckconf.py:239 ../dtop/aqt/dyndeckconf.py:108
 msgid "Steps must be numbers."
 msgstr "步伐必须是数字."
 
@@ -3281,7 +3358,7 @@ msgstr ""
 msgid "Studied %(a)s in %(b)s today."
 msgstr "今天学习在%(b)s内学习了%(a)s."
 
-#: ../dtop/aqt/browser.py:835
+#: ../dtop/aqt/browser.py:813
 msgid "Studied Today"
 msgstr "今天学习的"
 
@@ -3293,7 +3370,7 @@ msgstr "学习"
 msgid "Study Deck"
 msgstr "学习牌组"
 
-#: ../dtop/aqt/forms/main.py:151
+#: ../dtop/aqt/forms/main.py:148
 msgid "Study Deck..."
 msgstr "学习牌组..."
 
@@ -3309,7 +3386,7 @@ msgstr "按照卡片状态或者标签学习"
 msgid "Styling"
 msgstr "样式"
 
-#: ../dtop/aqt/clayout.py:148
+#: ../dtop/aqt/clayout.py:149
 msgid "Styling (shared between cards)"
 msgstr "格式刷（卡片格式共享）"
 
@@ -3317,24 +3394,19 @@ msgstr "格式刷（卡片格式共享）"
 msgid "Supermemo XML export (*.xml)"
 msgstr "Supermemo XML (*.xml)"
 
-#: ../dtop/aqt/browser.py:1834 ../dtop/aqt/reviewer.py:608
-#: ../dtop/aqt/reviewer.py:615
+#: ../dtop/aqt/reviewer.py:620 ../dtop/aqt/reviewer.py:627
 msgid "Suspend"
 msgstr "暂停"
 
-#: ../dtop/aqt/reviewer.py:572 ../dtop/aqt/forms/dconf.py:365
+#: ../dtop/aqt/reviewer.py:579 ../dtop/aqt/forms/dconf.py:362
 msgid "Suspend Card"
 msgstr "暂停卡片"
 
-#: ../dtop/aqt/browser.py:1835
-msgid "Suspend Card (Ctrl+J)"
-msgstr "暂停卡片 (Ctrl+J)"
-
-#: ../dtop/aqt/reviewer.py:573
+#: ../dtop/aqt/reviewer.py:580
 msgid "Suspend Note"
 msgstr "暂停笔记"
 
-#: ../dtop/aqt/browser.py:842
+#: ../dtop/aqt/browser.py:825
 msgid "Suspended"
 msgstr "已暂停"
 
@@ -3381,15 +3453,16 @@ msgstr "正在同步..."
 msgid "Tab"
 msgstr "制表符"
 
-#: ../dtop/aqt/browser.py:1508 ../dtop/aqt/browser.py:1531
+#: ../dtop/aqt/browser.py:1573 ../dtop/aqt/browser.py:1596
 msgid "Tag Duplicates"
 msgstr "复制标签"
 
-#: ../dtop/aqt/forms/dconf.py:366
+#: ../dtop/aqt/forms/dconf.py:363
 msgid "Tag Only"
 msgstr "仅标记"
 
-#: ../dtop/aqt/browser.py:528 ../dtop/aqt/editor.py:357
+#: ../dtop/aqt/browser.py:512 ../dtop/aqt/browser.py:840
+#: ../dtop/aqt/editor.py:357
 msgid "Tags"
 msgstr "标签"
 
@@ -3431,17 +3504,11 @@ msgid ""
 "and try again."
 msgstr "链接到AnkiWeb 超时。 请检查你的网络连接，再试一次。"
 
-#: ../dtop/aqt/browser.py:1933
-msgid ""
-"The current search terms will be added as a new item in the sidebar.\n"
-"Search name:"
-msgstr "当前检索的条目为作为新的条目加到侧边栏里。"
-
-#: ../dtop/aqt/deckconf.py:119
+#: ../dtop/aqt/deckconf.py:118
 msgid "The default configuration can't be removed."
 msgstr "默认配置不能被删除."
 
-#: ../dtop/aqt/deckbrowser.py:261
+#: ../dtop/aqt/deckbrowser.py:252
 msgid "The default deck can't be deleted."
 msgstr "默认牌组不能被删除."
 
@@ -3461,22 +3528,14 @@ msgstr "首字段为空."
 msgid "The first field of the note type must be mapped."
 msgstr "笔记类型的首字段必须被映射."
 
-#: ../dtop/aqt/utils.py:443
+#: ../dtop/aqt/utils.py:437
 #, python-format
 msgid "The following character can not be used: %s"
 msgstr "下列字符不能被使用: %s"
 
-#: ../dtop/aqt/reviewer.py:161
+#: ../dtop/aqt/reviewer.py:159
 msgid "The front of this card is empty. Please run Tools>Empty Cards."
 msgstr "卡片正面为空, 请运行 工具>空卡片."
-
-#: ../dtop/aqt/about.py:122
-msgid ""
-"The icons were obtained from various sources; please see the Anki source\n"
-"for credits."
-msgstr ""
-"这些图标是来自于不同的来源；请查阅Anki 源代码\n"
-"以了解具体情况。"
 
 #: ../dtop/aqt/addcards.py:176
 msgid ""
@@ -3543,13 +3602,13 @@ msgstr ""
 msgid "There must be at least one profile."
 msgstr "必须有至少一个个人配置文件."
 
-#: ../dtop/aqt/browser.py:680
+#: ../dtop/aqt/browser.py:662
 msgid ""
 "This column can't be sorted on, but you can search for individual card "
 "types, such as 'card:1'."
 msgstr ""
 
-#: ../dtop/aqt/browser.py:684
+#: ../dtop/aqt/browser.py:666
 msgid ""
 "This column can't be sorted on, but you can search for specific decks by "
 "clicking on one on the left."
@@ -3608,7 +3667,7 @@ msgid ""
 "the file you're importing. Are you sure?"
 msgstr "这将会删除你现有的集合并将它替换为你导入的文件中的集合. 是否确认?"
 
-#: ../dtop/aqt/browser.py:938
+#: ../dtop/aqt/browser.py:1006
 msgid "Time"
 msgstr "时间"
 
@@ -3648,7 +3707,7 @@ msgid ""
 "To study outside of the normal schedule, click the Custom Study button below."
 msgstr "在正常计划外学习, 请单击下面的自定义学习按钮."
 
-#: ../dtop/anki/stats.py:145
+#: ../dtop/anki/stats.py:145 ../dtop/aqt/browser.py:810
 msgid "Today"
 msgstr "今天"
 
@@ -3660,6 +3719,10 @@ msgid ""
 msgstr ""
 "达到了今天的复习限制, 但是仍有卡片等待被复习.\n"
 "为了最佳化记忆, 可以考虑在设置中增大每日限制."
+
+#: ../dtop/aqt/forms/browser.py:297
+msgid "Toggle Suspend"
+msgstr ""
 
 #: ../dtop/anki/stats.py:235 ../dtop/anki/stats.py:299
 #: ../dtop/anki/stats.py:380
@@ -3682,12 +3745,12 @@ msgstr "所有笔记"
 msgid "Treat input as regular expression"
 msgstr "以正则表达式输入"
 
-#: ../dtop/aqt/browser.py:938 ../dtop/aqt/modelchooser.py:26
+#: ../dtop/aqt/browser.py:1006 ../dtop/aqt/modelchooser.py:26
 #: ../dtop/aqt/forms/importing.py:93
 msgid "Type"
 msgstr "类型"
 
-#: ../dtop/aqt/reviewer.py:317
+#: ../dtop/aqt/reviewer.py:318
 #, python-format
 msgid "Type answer: unknown field %s"
 msgstr "键入答案：未知域 %s"
@@ -3761,11 +3824,11 @@ msgstr "警告，在你把上方的笔记类型改成\"完型填空\"之前，�
 msgid "When adding, default to current deck"
 msgstr "当添加时，默认是当前牌组"
 
-#: ../dtop/aqt/forms/dconf.py:373
+#: ../dtop/aqt/forms/dconf.py:370
 msgid "When answer shown, replay both question and answer audio"
 msgstr "当答案显示后, 重新播放问题和答案的音频"
 
-#: ../dtop/aqt/browser.py:832
+#: ../dtop/aqt/browser.py:805
 msgid "Whole Collection"
 msgstr "全部集合"
 
@@ -3791,11 +3854,11 @@ msgstr "你有一个完形填空的笔记但是还没有制作任何填空内容
 msgid "You have a lot of decks. Please see %(a)s. %(b)s"
 msgstr "您有许多牌组尚未学习，请看%(a)s. %(b)s"
 
-#: ../dtop/aqt/reviewer.py:652
+#: ../dtop/aqt/reviewer.py:664
 msgid "You haven't recorded your voice yet."
 msgstr "你还没有录制你的声音."
 
-#: ../dtop/aqt/browser.py:737
+#: ../dtop/aqt/browser.py:719
 msgid "You must have at least one column."
 msgstr "必须至少有一列."
 
@@ -3808,7 +3871,7 @@ msgstr "年轻"
 msgid "Young+Learn"
 msgstr "新的+学习中的"
 
-#: ../dtop/aqt/deckconf.py:98
+#: ../dtop/aqt/deckconf.py:97
 msgid ""
 "Your changes will affect multiple decks. If you wish to change only the "
 "current deck, please add a new options group first."
@@ -3913,9 +3976,9 @@ msgid "d"
 msgstr "天"
 
 #: ../dtop/aqt/customstudy.py:75 ../dtop/aqt/customstudy.py:79
-#: ../dtop/aqt/customstudy.py:82 ../dtop/aqt/forms/dconf.py:346
-#: ../dtop/aqt/forms/dconf.py:347 ../dtop/aqt/forms/dconf.py:355
-#: ../dtop/aqt/forms/dconf.py:364 ../dtop/aqt/forms/reschedule.py:74
+#: ../dtop/aqt/customstudy.py:82 ../dtop/aqt/forms/dconf.py:343
+#: ../dtop/aqt/forms/dconf.py:344 ../dtop/aqt/forms/dconf.py:352
+#: ../dtop/aqt/forms/dconf.py:361 ../dtop/aqt/forms/reschedule.py:74
 msgid "days"
 msgstr "天"
 
@@ -3927,7 +3990,7 @@ msgstr "牌组"
 msgid "deck life"
 msgstr "牌组使用期"
 
-#: ../dtop/aqt/browser.py:1535
+#: ../dtop/aqt/browser.py:1600
 msgid "duplicate"
 msgstr "复制"
 
@@ -3947,7 +4010,7 @@ msgstr "小时"
 msgid "hours past midnight"
 msgstr "点 (凌晨)"
 
-#: ../dtop/aqt/forms/dconf.py:361
+#: ../dtop/aqt/forms/dconf.py:358
 msgid "lapses"
 msgstr "失误次数"
 
@@ -3980,7 +4043,7 @@ msgstr "月"
 msgid "reviews"
 msgstr "复习"
 
-#: ../dtop/aqt/forms/dconf.py:370
+#: ../dtop/aqt/forms/dconf.py:367
 msgid "seconds"
 msgstr "秒"
 

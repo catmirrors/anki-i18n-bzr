@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: anki\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2017-08-10 21:52+1000\n"
+"POT-Creation-Date: 2017-08-12 17:05+1000\n"
 "PO-Revision-Date: 2017-07-05 16:58+0000\n"
 "Last-Translator: Uygar Demir Koç <Unknown>\n"
 "Language-Team: Turkish <tr@li.org>\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Launchpad-Export-Date: 2017-08-11 05:13+0000\n"
+"X-Launchpad-Export-Date: 2017-08-13 05:35+0000\n"
 "X-Generator: Launchpad (build 18446)\n"
 "Language: tr\n"
 
@@ -32,7 +32,7 @@ msgstr " (kapalı)"
 msgid " (on)"
 msgstr " (açık)"
 
-#: ../dtop/aqt/deckbrowser.py:270
+#: ../dtop/aqt/deckbrowser.py:261
 #, python-format
 msgid " It has %d card."
 msgid_plural " It has %d cards."
@@ -51,8 +51,8 @@ msgstr ""
 msgid " ↘"
 msgstr ""
 
-#: ../dtop/aqt/forms/dconf.py:338 ../dtop/aqt/forms/dconf.py:350
-#: ../dtop/aqt/forms/dconf.py:351 ../dtop/aqt/forms/dconf.py:367
+#: ../dtop/aqt/forms/dconf.py:335 ../dtop/aqt/forms/dconf.py:347
+#: ../dtop/aqt/forms/dconf.py:348 ../dtop/aqt/forms/dconf.py:364
 msgid "%"
 msgstr "%"
 
@@ -75,12 +75,17 @@ msgstr ""
 msgid "%(a)0.1fs (%(b)s)"
 msgstr "%(a)0.1fs (%(b)s)"
 
-#: ../dtop/aqt/browser.py:1466
+#: ../dtop/aqt/browser.py:1531
 #, python-format
 msgid "%(a)d of %(b)d note updated"
 msgid_plural "%(a)d of %(b)d notes updated"
 msgstr[0] "Toplam %(a)d içinden %(b)d not güncellendi."
 msgstr[1] "Toplam %(a)d içinden %(b)d not güncellendi."
+
+#: ../dtop/aqt/browser.py:909
+#, python-format
+msgid "%(n)d: %(name)s"
+msgstr ""
 
 #: ../dtop/anki/stats.py:380
 #, python-format
@@ -129,14 +134,14 @@ msgid_plural "%d cards studied in"
 msgstr[0] "%d kartın çalışılma süresi:"
 msgstr[1] "%d kartın çalışılma süresi:"
 
-#: ../dtop/aqt/deckconf.py:144
+#: ../dtop/aqt/deckconf.py:143
 #, python-format
 msgid "%d deck updated."
 msgid_plural "%d decks updated."
 msgstr[0] "%d deste güncellendi."
 msgstr[1] "%d deste güncellendi."
 
-#: ../dtop/aqt/browser.py:1513
+#: ../dtop/aqt/browser.py:1578
 #, python-format
 msgid "%d group"
 msgid_plural "%d groups"
@@ -157,7 +162,7 @@ msgid_plural "%d media files downloaded"
 msgstr[0] "%d medya dosyası indirildi"
 msgstr[1] "%d medya dosyaları indirildi"
 
-#: ../dtop/aqt/browser.py:1514 ../dtop/aqt/browser.py:1520
+#: ../dtop/aqt/browser.py:1579 ../dtop/aqt/browser.py:1585
 #: ../dtop/aqt/fields.py:95 ../dtop/aqt/models.py:70
 #, python-format
 msgid "%d note"
@@ -172,7 +177,7 @@ msgid_plural "%d notes added"
 msgstr[0] "%d not eklendi"
 msgstr[1] "%d not eklendi"
 
-#: ../dtop/aqt/browser.py:1208
+#: ../dtop/aqt/browser.py:1275
 #, python-format
 msgid "%d note deleted."
 msgid_plural "%d notes deleted."
@@ -214,7 +219,7 @@ msgid_plural "%d reviews"
 msgstr[0] "%d inceleme"
 msgstr[1] "%d inceleme"
 
-#: ../dtop/aqt/browser.py:596
+#: ../dtop/aqt/browser.py:579
 #, python-format
 msgid "%d selected"
 msgid_plural "%d selected"
@@ -362,99 +367,111 @@ msgstr "%ss"
 msgid "%sy"
 msgstr "%sy"
 
-#: ../dtop/aqt/forms/main.py:134
+#: ../dtop/aqt/forms/main.py:131
 msgid "&About..."
 msgstr "&Hakkında..."
 
-#: ../dtop/aqt/forms/main.py:128
+#: ../dtop/aqt/forms/main.py:125
 msgid "&Add-ons"
 msgstr "&Eklentiler"
 
-#: ../dtop/aqt/forms/main.py:141
+#: ../dtop/aqt/forms/main.py:138
 msgid "&Browse and Install..."
 msgstr "&Göz at ve Yükle"
 
-#: ../dtop/aqt/forms/main.py:142
+#: ../dtop/aqt/forms/browser.py:253
+msgid "&Cards"
+msgstr ""
+
+#: ../dtop/aqt/forms/main.py:139
 msgid "&Check Database..."
 msgstr "&Veritabanını Kontol Et..."
 
-#: ../dtop/aqt/forms/browser.py:283
+#: ../dtop/aqt/forms/browser.py:277
 msgid "&Cram..."
 msgstr "&Ezber..."
 
-#: ../dtop/aqt/forms/browser.py:258 ../dtop/aqt/forms/main.py:125
+#: ../dtop/aqt/forms/browser.py:250 ../dtop/aqt/forms/main.py:122
 msgid "&Edit"
 msgstr "Dü&zenle"
 
-#: ../dtop/aqt/forms/main.py:147
+#: ../dtop/aqt/forms/main.py:144
 msgid "&Export..."
 msgstr "&Dışa Aktar..."
 
-#: ../dtop/aqt/forms/main.py:126
+#: ../dtop/aqt/forms/main.py:123
 msgid "&File"
 msgstr "&Dosya"
 
-#: ../dtop/aqt/forms/browser.py:267
+#: ../dtop/aqt/forms/browser.py:262
 msgid "&Find"
 msgstr "&Bul"
 
-#: ../dtop/aqt/forms/browser.py:259
+#: ../dtop/aqt/forms/browser.py:251
 msgid "&Go"
 msgstr "&Git"
 
-#: ../dtop/aqt/forms/browser.py:275
+#: ../dtop/aqt/forms/browser.py:270
 msgid "&Guide"
 msgstr "&Kılavuz"
 
-#: ../dtop/aqt/forms/main.py:143
+#: ../dtop/aqt/forms/main.py:140
 msgid "&Guide..."
 msgstr "&Kılavuz"
 
-#: ../dtop/aqt/forms/browser.py:260 ../dtop/aqt/forms/main.py:124
+#: ../dtop/aqt/forms/browser.py:252 ../dtop/aqt/forms/main.py:121
 msgid "&Help"
 msgstr "&Yardım"
 
-#: ../dtop/aqt/forms/main.py:149
+#: ../dtop/aqt/forms/main.py:146
 msgid "&Import..."
 msgstr "&İçe Aktar..."
 
-#: ../dtop/aqt/forms/browser.py:266
+#: ../dtop/aqt/forms/browser.py:291
+msgid "&Info..."
+msgstr ""
+
+#: ../dtop/aqt/forms/browser.py:261
 msgid "&Invert Selection"
 msgstr "S&eçimi Tersine Çevir"
 
-#: ../dtop/aqt/forms/browser.py:271
+#: ../dtop/aqt/forms/browser.py:266
 msgid "&Next Card"
 msgstr "Sonraki &Kart"
 
-#: ../dtop/aqt/forms/main.py:139
+#: ../dtop/aqt/forms/browser.py:255
+msgid "&Notes"
+msgstr ""
+
+#: ../dtop/aqt/forms/main.py:136
 msgid "&Open Add-ons Folder..."
 msgstr "&Eklentiler Klasörünü Aç..."
 
-#: ../dtop/aqt/forms/main.py:131
+#: ../dtop/aqt/forms/main.py:128
 msgid "&Preferences..."
 msgstr "&Seçenekler..."
 
-#: ../dtop/aqt/forms/browser.py:273
+#: ../dtop/aqt/forms/browser.py:268
 msgid "&Previous Card"
 msgstr "&Önceki Kart"
 
-#: ../dtop/aqt/forms/browser.py:261
+#: ../dtop/aqt/forms/browser.py:256
 msgid "&Reschedule..."
 msgstr "&Yeniden Planlamak..."
 
-#: ../dtop/aqt/forms/main.py:140
+#: ../dtop/aqt/forms/main.py:137
 msgid "&Support Anki..."
 msgstr "&Anki'ye Destek Ol..."
 
-#: ../dtop/aqt/forms/main.py:145
+#: ../dtop/aqt/forms/main.py:142
 msgid "&Switch Profile..."
 msgstr "&Profil Değiştir..."
 
-#: ../dtop/aqt/forms/main.py:127
+#: ../dtop/aqt/forms/main.py:124
 msgid "&Tools"
 msgstr "&Araçlar"
 
-#: ../dtop/aqt/forms/browser.py:264 ../dtop/aqt/forms/main.py:135
+#: ../dtop/aqt/forms/browser.py:259 ../dtop/aqt/forms/main.py:132
 msgid "&Undo"
 msgstr "&Geri Al"
 
@@ -476,24 +493,24 @@ msgstr "(Not silindi)"
 msgid "(end)"
 msgstr "(son)"
 
-#: ../dtop/aqt/browser.py:307
+#: ../dtop/aqt/browser.py:302
 msgid "(filtered)"
 msgstr "(süzgeçli)"
 
-#: ../dtop/aqt/browser.py:275
+#: ../dtop/aqt/browser.py:270
 msgid "(learning)"
 msgstr "(öğreniyor)"
 
-#: ../dtop/aqt/browser.py:273 ../dtop/aqt/browser.py:279
+#: ../dtop/aqt/browser.py:268 ../dtop/aqt/browser.py:274
 msgid "(new)"
 msgstr "(yeni)"
 
-#: ../dtop/aqt/deckconf.py:165
+#: ../dtop/aqt/deckconf.py:164
 #, python-format
 msgid "(parent limit: %d)"
 msgstr "(ana kaynak limiti: %d)"
 
-#: ../dtop/aqt/browser.py:1151
+#: ../dtop/aqt/browser.py:1218
 msgid "(please select 1 card)"
 msgstr "(lütfen 1 kart seçin)"
 
@@ -510,11 +527,11 @@ msgstr ""
 ".anki2 dosyaları içe aktarılacak şekilde oluşturulmamıştır. Bir yedeklemeyi "
 "geri yüklemeye çalışıyorsanız, kılavuzun \"Yedekleme\" bölümüne bakın."
 
-#: ../dtop/aqt/forms/main.py:152
+#: ../dtop/aqt/forms/main.py:149
 msgid "/"
 msgstr "/"
 
-#: ../dtop/aqt/browser.py:961
+#: ../dtop/aqt/browser.py:1029
 msgid "0d"
 msgstr "0d"
 
@@ -583,7 +600,7 @@ msgstr "<a href='%s'>Siteye git</a>"
 msgid "<b>%(pct)d%%</b> (%(x)s of %(y)s)"
 msgstr "<b>%(pct)d%%</b> (%(y)s içinden %(x)s )"
 
-#: ../dtop/aqt/browser.py:942
+#: ../dtop/aqt/browser.py:1010
 msgid "<b>%Y-%m-%d</b> @ %H:%M"
 msgstr "<b>%Y-%m-%d</b> @ %H:%M"
 
@@ -663,7 +680,7 @@ msgstr "<yoksay>"
 msgid "<non-unicode text>"
 msgstr "<unicode olmayan yazı>"
 
-#: ../dtop/aqt/browser.py:541
+#: ../dtop/aqt/browser.py:524
 msgid "<type here to search; hit enter to show current deck>"
 msgstr ""
 "<aramak için buraya basın; açık destede görmek için giriş tuşuna basın>"
@@ -672,7 +689,7 @@ msgstr ""
 msgid "A PDF file was saved to your desktop."
 msgstr "Bir PDF dosyası masaüstünüze kayıt edildi."
 
-#: ../dtop/aqt/about.py:127
+#: ../dtop/aqt/about.py:124
 msgid ""
 "A big thanks to all the people who have provided suggestions, bug reports "
 "and donations."
@@ -720,10 +737,10 @@ msgid "About Anki"
 msgstr "Anki Hakkında"
 
 #: ../dtop/aqt/addcards.py:23 ../dtop/aqt/addcards.py:57
-#: ../dtop/aqt/browser.py:1828 ../dtop/aqt/deckconf.py:71
-#: ../dtop/aqt/models.py:35 ../dtop/aqt/studydeck.py:30
-#: ../dtop/aqt/toolbar.py:34 ../dtop/aqt/forms/addcards.py:60
-#: ../dtop/aqt/forms/fields.py:98 ../dtop/aqt/forms/profiles.py:75
+#: ../dtop/aqt/deckconf.py:70 ../dtop/aqt/models.py:35
+#: ../dtop/aqt/studydeck.py:30 ../dtop/aqt/toolbar.py:34
+#: ../dtop/aqt/forms/addcards.py:57 ../dtop/aqt/forms/fields.py:98
+#: ../dtop/aqt/forms/profiles.py:75
 msgid "Add"
 msgstr "Ekle"
 
@@ -747,10 +764,6 @@ msgstr "Medya Ekle"
 msgid "Add New Deck (Ctrl+N)"
 msgstr "Yeni Deste Ekle (Ctrl+N)"
 
-#: ../dtop/aqt/browser.py:1829
-msgid "Add Note (Ctrl+E)"
-msgstr "Not Ekle (Ctrl+E)"
-
 #: ../dtop/aqt/forms/addmodel.py:41
 msgid "Add Note Type"
 msgstr "Not Türü Ekle"
@@ -759,13 +772,21 @@ msgstr "Not Türü Ekle"
 msgid "Add Reverse"
 msgstr "Tersini Ekle"
 
-#: ../dtop/aqt/browser.py:1267 ../dtop/aqt/browser.py:1838
+#: ../dtop/aqt/browser.py:1334
 msgid "Add Tags"
 msgstr "Etiketleri ekle"
+
+#: ../dtop/aqt/forms/browser.py:293
+msgid "Add Tags..."
+msgstr ""
 
 #: ../dtop/aqt/forms/addfield.py:76
 msgid "Add to:"
 msgstr "Şuna ekle:"
+
+#: ../dtop/aqt/forms/browser.py:301
+msgid "Add..."
+msgstr ""
 
 #: ../dtop/aqt/models.py:176
 #, python-format
@@ -777,7 +798,7 @@ msgstr "Ekle: %s"
 msgid "Added"
 msgstr "Eklendi"
 
-#: ../dtop/aqt/browser.py:834
+#: ../dtop/aqt/browser.py:812
 msgid "Added Today"
 msgstr "Bugün Eklenenler"
 
@@ -786,11 +807,11 @@ msgstr "Bugün Eklenenler"
 msgid "Added duplicate with first field: %s"
 msgstr "İlk alanın aynısı eklendi: %s"
 
-#: ../dtop/aqt/reviewer.py:518
+#: ../dtop/aqt/reviewer.py:519
 msgid "Again"
 msgstr "Tekrar"
 
-#: ../dtop/aqt/browser.py:836
+#: ../dtop/aqt/browser.py:814
 msgid "Again Today"
 msgstr "Bugün tekrar edilenler"
 
@@ -799,11 +820,15 @@ msgstr "Bugün tekrar edilenler"
 msgid "Again count: %s"
 msgstr "Tekrar sayısı: %s"
 
+#: ../dtop/aqt/browser.py:903
+msgid "All Card Types"
+msgstr ""
+
 #: ../dtop/aqt/exporting.py:32
 msgid "All Decks"
 msgstr "Bütün Desteler"
 
-#: ../dtop/aqt/browser.py:1435
+#: ../dtop/aqt/browser.py:1500
 msgid "All Fields"
 msgstr "Tüm Alanlar"
 
@@ -887,7 +912,7 @@ msgstr ""
 "<p>Eğer bu problemi çözmez ise, lütfen aşağıdaki<br>\n"
 "yazıyı hata raporuna kopyalayın:"
 
-#: ../dtop/aqt/forms/main.py:123 ../dtop/aqt/forms/setgroup.py:35
+#: ../dtop/aqt/forms/main.py:120 ../dtop/aqt/forms/setgroup.py:35
 #: ../dtop/aqt/forms/setlang.py:36
 msgid "Anki"
 msgstr "Anki"
@@ -896,7 +921,7 @@ msgstr "Anki"
 msgid "Anki 2.0 Deck"
 msgstr "Anki 2.0 Destesi"
 
-#: ../dtop/anki/exporting.py:249
+#: ../dtop/anki/exporting.py:252
 msgid "Anki Deck Package"
 msgstr "Anki deste paketi"
 
@@ -959,7 +984,7 @@ msgstr "AnkiWeb sunucusu şu anda meşgul. Birkaç dakika sonra tekrar deneyin."
 msgid "AnkiWeb is under maintenance. Please try again in a few minutes."
 msgstr "AnkiWeb bakımda. Lütfen birkaç dakika sonra tekrar deneyin."
 
-#: ../dtop/aqt/browser.py:516
+#: ../dtop/aqt/browser.py:500
 msgid "Answer"
 msgstr "Cevap"
 
@@ -988,7 +1013,11 @@ msgstr ""
 "Bir Antivirus ya da Firewall programı, Anki'nin internete bağlanmasına engel "
 "oluyor."
 
-#: ../dtop/aqt/browser.py:1770
+#: ../dtop/aqt/browser.py:833
+msgid "Any Flag"
+msgstr ""
+
+#: ../dtop/aqt/browser.py:1832
 msgid ""
 "Any cards mapped to nothing will be deleted. If a note has no remaining "
 "cards, it will be lost. Are you sure you want to continue?"
@@ -1001,7 +1030,7 @@ msgstr ""
 msgid "Appeared twice in file: %s"
 msgstr "Dosya %s içinde çifte giriş var."
 
-#: ../dtop/aqt/deckbrowser.py:274
+#: ../dtop/aqt/deckbrowser.py:265
 #, python-format
 msgid "Are you sure you wish to delete %s?"
 msgstr "%s girdisini silmek istediğinizden emin misiniz?"
@@ -1010,11 +1039,11 @@ msgstr "%s girdisini silmek istediğinizden emin misiniz?"
 msgid "At least one card type is required."
 msgstr "En az bir kart tipi gereklidir."
 
-#: ../dtop/aqt/deckconf.py:243 ../dtop/aqt/dyndeckconf.py:111
+#: ../dtop/aqt/deckconf.py:242 ../dtop/aqt/dyndeckconf.py:111
 msgid "At least one step is required."
 msgstr "En az bir adım gereklidir."
 
-#: ../dtop/aqt/forms/dconf.py:372
+#: ../dtop/aqt/forms/dconf.py:369
 msgid "Automatically play audio"
 msgstr "Sesi otomatik olarak çal"
 
@@ -1077,20 +1106,21 @@ msgstr "Temel (ve ters kart)"
 msgid "Basic (optional reversed card)"
 msgstr "Temel (seçimli ters kart)"
 
+#: ../dtop/aqt/browser.py:831 ../dtop/aqt/reviewer.py:574
+#: ../dtop/aqt/forms/browser.py:313
+msgid "Blue Flag"
+msgstr ""
+
 #: ../dtop/aqt/addons.py:156 ../dtop/aqt/toolbar.py:35
 msgid "Browse"
 msgstr "Aç"
 
-#: ../dtop/aqt/forms/browser.py:254
-msgid "Browser"
-msgstr "Tarayıcı"
-
-#: ../dtop/aqt/browser.py:592
+#: ../dtop/aqt/browser.py:575
 #, python-format
-msgid "Browser (%(cur)d card shown; %(sel)s)"
-msgid_plural "Browser (%(cur)d cards shown; %(sel)s)"
-msgstr[0] "Tarayıcıda (%(cur)d kart gösterilmekte; %(sel)s)"
-msgstr[1] "Tarayıcıda (%(cur)d kart gösterilmekte; %(sel)s)"
+msgid "Browse (%(cur)d card shown; %(sel)s)"
+msgid_plural "Browse (%(cur)d cards shown; %(sel)s)"
+msgstr[0] ""
+msgstr[1] ""
 
 #: ../dtop/aqt/forms/browserdisp.py:66
 msgid "Browser Appearance"
@@ -1108,31 +1138,27 @@ msgstr "Tarayıcı Seçenekleri"
 msgid "Build"
 msgstr "Yapılandır"
 
-#: ../dtop/aqt/browser.py:1839
-msgid "Bulk Add Tags (Ctrl+Shift+A)"
+#: ../dtop/aqt/browser.py:826
+msgid "Buried"
 msgstr ""
 
-#: ../dtop/aqt/browser.py:1841
-msgid "Bulk Remove Tags (Ctrl+Shift+D)"
-msgstr ""
-
-#: ../dtop/aqt/reviewer.py:635 ../dtop/aqt/reviewer.py:641
+#: ../dtop/aqt/reviewer.py:647 ../dtop/aqt/reviewer.py:653
 msgid "Bury"
 msgstr "Bury"
 
-#: ../dtop/aqt/reviewer.py:570
+#: ../dtop/aqt/reviewer.py:577
 msgid "Bury Card"
 msgstr "Gizli Kart"
 
-#: ../dtop/aqt/reviewer.py:571
+#: ../dtop/aqt/reviewer.py:578
 msgid "Bury Note"
 msgstr "Notu Gizle"
 
-#: ../dtop/aqt/forms/dconf.py:345
+#: ../dtop/aqt/forms/dconf.py:342
 msgid "Bury related new cards until the next day"
 msgstr "Bir sonraki güne kadar ilgili kartları gizle"
 
-#: ../dtop/aqt/forms/dconf.py:356
+#: ../dtop/aqt/forms/dconf.py:353
 msgid "Bury related reviews until the next day"
 msgstr "Ertesi güne kadar gizli kartlar gözden geçirilir"
 
@@ -1146,11 +1172,11 @@ msgstr ""
 "virgül vb. Eğerr Anki yanlış karakter tespit ettiyse\n"
 "buraya girebilirsiniz. tab tuşunu \\t ile kullanın."
 
-#: ../dtop/aqt/sound.py:20 ../dtop/aqt/sync.py:240 ../dtop/aqt/sync.py:260
+#: ../dtop/aqt/sound.py:19 ../dtop/aqt/sync.py:240 ../dtop/aqt/sync.py:260
 msgid "Cancel"
 msgstr "İptal"
 
-#: ../dtop/aqt/browser.py:517
+#: ../dtop/aqt/browser.py:501
 msgid "Card"
 msgstr "Kart"
 
@@ -1179,21 +1205,20 @@ msgstr ""
 msgid "Card ID"
 msgstr "Kart ID"
 
-#: ../dtop/aqt/browser.py:1831
-msgid "Card Info (Ctrl+Shift+I)"
-msgstr "Kart Bilgisi (Ctrl+Shift+I)"
-
-#: ../dtop/aqt/forms/browser.py:286
+#: ../dtop/aqt/forms/browser.py:280
 msgid "Card List"
 msgstr "Kart Listesi"
+
+#: ../dtop/aqt/browser.py:818
+msgid "Card State"
+msgstr ""
 
 #: ../dtop/anki/stats.py:58
 msgid "Card Type"
 msgstr "Kart tipi"
 
-#: ../dtop/aqt/clayout.py:98
-#, python-format
-msgid "Card Type %(n)d of %(total)d: %(name)s"
+#: ../dtop/aqt/forms/clayout_top.py:54
+msgid "Card Type:"
 msgstr ""
 
 #: ../dtop/aqt/clayout.py:31
@@ -1205,15 +1230,15 @@ msgstr "Kart Tipleri"
 msgid "Card Types for %s"
 msgstr "%s için Kart Tipleri"
 
-#: ../dtop/aqt/reviewer.py:638
+#: ../dtop/aqt/reviewer.py:650
 msgid "Card buried."
 msgstr "Kart Gizlendi."
 
-#: ../dtop/aqt/reviewer.py:617
+#: ../dtop/aqt/reviewer.py:629
 msgid "Card suspended."
 msgstr "Kart askıya alındı."
 
-#: ../dtop/aqt/reviewer.py:558
+#: ../dtop/aqt/reviewer.py:559
 msgid "Card was a leech."
 msgstr "Kart bir sömürücüydü."
 
@@ -1226,7 +1251,7 @@ msgstr "Kartlar"
 msgid "Cards Types"
 msgstr "Kart Tipleri"
 
-#: ../dtop/aqt/browser.py:1232
+#: ../dtop/aqt/browser.py:1299
 msgid "Cards can't be manually moved into a filtered deck."
 msgstr "Kartlar filtrelenmiş bir desteye manuel olarak taşınamaz."
 
@@ -1254,17 +1279,20 @@ msgstr "Ortala"
 msgid "Change"
 msgstr "Değiştir"
 
-#: ../dtop/aqt/browser.py:1693
+#: ../dtop/aqt/browser.py:1755
 #, python-format
 msgid "Change %s to:"
 msgstr "%s değişti :"
 
-#: ../dtop/aqt/browser.py:1226 ../dtop/aqt/browser.py:1235
-#: ../dtop/aqt/browser.py:1836
+#: ../dtop/aqt/browser.py:1293 ../dtop/aqt/browser.py:1302
 msgid "Change Deck"
 msgstr "Desteyi Değiştir"
 
-#: ../dtop/aqt/browser.py:1776 ../dtop/aqt/forms/changemodel.py:106
+#: ../dtop/aqt/forms/browser.py:303
+msgid "Change Deck..."
+msgstr ""
+
+#: ../dtop/aqt/browser.py:1838 ../dtop/aqt/forms/changemodel.py:106
 msgid "Change Note Type"
 msgstr "Not Tipi Değiştir"
 
@@ -1272,7 +1300,7 @@ msgstr "Not Tipi Değiştir"
 msgid "Change Note Type (Ctrl+N)"
 msgstr "Not Tipi Değiştir"
 
-#: ../dtop/aqt/forms/browser.py:277
+#: ../dtop/aqt/forms/browser.py:272
 msgid "Change Note Type..."
 msgstr "Not Tipi Değiştir..."
 
@@ -1280,7 +1308,7 @@ msgstr "Not Tipi Değiştir..."
 msgid "Change deck depending on note type"
 msgstr "Not tipine göre desteyi değiştir"
 
-#: ../dtop/aqt/browser.py:522
+#: ../dtop/aqt/browser.py:506
 msgid "Changed"
 msgstr "Değiştirildi"
 
@@ -1292,11 +1320,11 @@ msgid_plural ""
 msgstr[0] ""
 msgstr[1] ""
 
-#: ../dtop/aqt/forms/main.py:137
+#: ../dtop/aqt/forms/main.py:134
 msgid "Check &Media..."
 msgstr "Kontrol & Veritabanı"
 
-#: ../dtop/aqt/forms/main.py:138
+#: ../dtop/aqt/forms/main.py:135
 msgid "Check the files in the media directory"
 msgstr "Medya dizinindeki dosyaları kontrol edin"
 
@@ -1320,13 +1348,21 @@ msgstr "Not Tipi Seçin"
 msgid "Choose Tags"
 msgstr "Etiketleri Seçin"
 
+#: ../dtop/aqt/forms/browser.py:305
+msgid "Clear Flag"
+msgstr ""
+
+#: ../dtop/aqt/browser.py:842
+msgid "Clear Unused"
+msgstr ""
+
 #: ../dtop/aqt/models.py:181
 #, python-format
 msgid "Clone: %s"
 msgstr "Klon: %s"
 
 #: ../dtop/aqt/addcards.py:62 ../dtop/aqt/clayout.py:227
-#: ../dtop/aqt/forms/browser.py:295
+#: ../dtop/aqt/forms/browser.py:289
 msgid "Close"
 msgstr "Kapat"
 
@@ -1355,7 +1391,7 @@ msgstr "İki nokta üst üste"
 msgid "Comma"
 msgstr "Virgül"
 
-#: ../dtop/aqt/forms/main.py:132
+#: ../dtop/aqt/forms/main.py:129
 msgid "Configure interface language and options"
 msgstr "Dil ve seçenekler arayüzünü yapılandır"
 
@@ -1383,7 +1419,7 @@ msgstr ""
 msgid "Continue"
 msgstr "Devam Et"
 
-#: ../dtop/aqt/editor.py:795 ../dtop/aqt/webview.py:134
+#: ../dtop/aqt/editor.py:795 ../dtop/aqt/webview.py:138
 msgid "Copy"
 msgstr "Kopyala"
 
@@ -1418,11 +1454,11 @@ msgstr "Dosya kaydedilemedi: %s"
 msgid "Cram"
 msgstr "Yoğun Çalışma"
 
-#: ../dtop/aqt/deckbrowser.py:286
+#: ../dtop/aqt/deckbrowser.py:277
 msgid "Create Deck"
 msgstr "Deste Oluştur"
 
-#: ../dtop/aqt/forms/main.py:154
+#: ../dtop/aqt/forms/main.py:151
 msgid "Create Filtered Deck..."
 msgstr "Filtreli Deste Yaratın..."
 
@@ -1430,88 +1466,120 @@ msgstr "Filtreli Deste Yaratın..."
 msgid "Create scalable images with dvisvgm"
 msgstr ""
 
-#: ../dtop/aqt/browser.py:520
+#: ../dtop/aqt/browser.py:504
 msgid "Created"
 msgstr "Oluşturuldu"
 
-#: ../dtop/aqt/forms/browser.py:263
-msgid "Ctrl+A"
-msgstr "Ctrl+A"
+#: ../dtop/aqt/forms/browser.py:306
+msgid "Ctrl+0"
+msgstr ""
 
-#: ../dtop/aqt/forms/browser.py:282
+#: ../dtop/aqt/forms/browser.py:308
+msgid "Ctrl+1"
+msgstr ""
+
+#: ../dtop/aqt/forms/browser.py:310
+msgid "Ctrl+2"
+msgstr ""
+
+#: ../dtop/aqt/forms/browser.py:312
+msgid "Ctrl+3"
+msgstr ""
+
+#: ../dtop/aqt/forms/browser.py:314
+msgid "Ctrl+4"
+msgstr ""
+
+#: ../dtop/aqt/forms/browser.py:258
+msgid "Ctrl+Alt+A"
+msgstr ""
+
+#: ../dtop/aqt/forms/browser.py:276
 msgid "Ctrl+Alt+F"
 msgstr "Ctrl+Alt+F"
 
-#: ../dtop/aqt/forms/main.py:136
+#: ../dtop/aqt/forms/main.py:133
 msgid "Ctrl+Alt+Z"
 msgstr "Ctrl+Alt+Z"
 
-#: ../dtop/aqt/deckchooser.py:30
+#: ../dtop/aqt/deckchooser.py:30 ../dtop/aqt/forms/browser.py:304
 msgid "Ctrl+D"
 msgstr "Ctrl+D"
 
-#: ../dtop/aqt/browser.py:1842
-msgid "Ctrl+Delete"
+#: ../dtop/aqt/forms/browser.py:300
+msgid "Ctrl+Del"
 msgstr ""
 
-#: ../dtop/aqt/forms/main.py:148
+#: ../dtop/aqt/forms/browser.py:302 ../dtop/aqt/forms/main.py:145
 msgid "Ctrl+E"
 msgstr "Ctrl+E"
 
-#: ../dtop/aqt/forms/browser.py:268
+#: ../dtop/aqt/forms/browser.py:263
 msgid "Ctrl+F"
 msgstr "Ctrl+F"
 
-#: ../dtop/aqt/forms/main.py:150
+#: ../dtop/aqt/forms/main.py:147
 msgid "Ctrl+I"
 msgstr "Ctrl+I"
 
-#: ../dtop/aqt/modelchooser.py:32 ../dtop/aqt/forms/browser.py:272
+#: ../dtop/aqt/forms/browser.py:298
+msgid "Ctrl+J"
+msgstr ""
+
+#: ../dtop/aqt/modelchooser.py:32 ../dtop/aqt/forms/browser.py:267
 msgid "Ctrl+N"
 msgstr "Ctrl+N"
 
-#: ../dtop/aqt/forms/browser.py:274 ../dtop/aqt/forms/main.py:133
+#: ../dtop/aqt/forms/browser.py:269 ../dtop/aqt/forms/main.py:130
 msgid "Ctrl+P"
 msgstr "Ctrl+P"
 
-#: ../dtop/aqt/forms/main.py:130
+#: ../dtop/aqt/forms/main.py:127
 msgid "Ctrl+Q"
 msgstr "Ctrl+Q"
 
-#: ../dtop/aqt/forms/browser.py:270
+#: ../dtop/aqt/forms/browser.py:294
+msgid "Ctrl+Shift+A"
+msgstr ""
+
+#: ../dtop/aqt/forms/browser.py:296
+msgid "Ctrl+Shift+D"
+msgstr ""
+
+#: ../dtop/aqt/forms/browser.py:279
 msgid "Ctrl+Shift+F"
 msgstr "Ctrl+Shift+F"
 
-#: ../dtop/aqt/forms/browser.py:287
+#: ../dtop/aqt/forms/browser.py:292
+msgid "Ctrl+Shift+I"
+msgstr ""
+
+#: ../dtop/aqt/forms/browser.py:281
 msgid "Ctrl+Shift+L"
 msgstr "Ctrl+Shift+L"
 
-#: ../dtop/aqt/forms/browser.py:278
+#: ../dtop/aqt/forms/browser.py:273
 msgid "Ctrl+Shift+M"
 msgstr "Ctrl+Shift+M"
 
-#: ../dtop/aqt/forms/browser.py:280 ../dtop/aqt/forms/main.py:157
+#: ../dtop/aqt/forms/browser.py:265 ../dtop/aqt/forms/main.py:154
 msgid "Ctrl+Shift+N"
 msgstr "Ctrl+Shift+N"
 
-#: ../dtop/aqt/browser.py:408 ../dtop/aqt/forms/browser.py:257
-#: ../dtop/aqt/forms/main.py:146
+#: ../dtop/aqt/browser.py:397 ../dtop/aqt/forms/browser.py:248
+#: ../dtop/aqt/forms/main.py:143
 msgid "Ctrl+Shift+P"
 msgstr "Ctrl+Shift+P"
 
-#: ../dtop/aqt/forms/browser.py:285
-msgid "Ctrl+Shift+R"
-msgstr "Ctrl+Shift+R"
-
-#: ../dtop/aqt/forms/browser.py:290
+#: ../dtop/aqt/forms/browser.py:284
 msgid "Ctrl+Shift+S"
 msgstr "Ctrl+Shift+S"
 
-#: ../dtop/aqt/forms/browser.py:296
+#: ../dtop/aqt/forms/browser.py:290
 msgid "Ctrl+W"
 msgstr "Ctrl+W"
 
-#: ../dtop/aqt/forms/browser.py:265
+#: ../dtop/aqt/forms/browser.py:260
 msgid "Ctrl+Z"
 msgstr "Ctrl+Z"
 
@@ -1532,7 +1600,7 @@ msgstr "Toplam Cevaplar"
 msgid "Cumulative Cards"
 msgstr "Toplam Kartlar"
 
-#: ../dtop/aqt/browser.py:833
+#: ../dtop/aqt/browser.py:806
 msgid "Current Deck"
 msgstr "Mevcut Deste"
 
@@ -1560,7 +1628,7 @@ msgstr "Kes"
 msgid "Database rebuilt and optimized."
 msgstr "Veritabanı yapılandırıldı ve optimize edildi."
 
-#: ../dtop/aqt/browser.py:936
+#: ../dtop/aqt/browser.py:1004
 msgid "Date"
 msgstr "Tarih"
 
@@ -1576,7 +1644,7 @@ msgstr "Yetkiyi Kaldır"
 msgid "Debug Console"
 msgstr "Hata Ayıklama Konsolu"
 
-#: ../dtop/anki/stats.py:60 ../dtop/aqt/browser.py:518
+#: ../dtop/anki/stats.py:60 ../dtop/aqt/browser.py:502
 #: ../dtop/aqt/deckbrowser.py:132 ../dtop/aqt/deckchooser.py:25
 #: ../dtop/aqt/forms/importing.py:94
 msgid "Deck"
@@ -1590,7 +1658,7 @@ msgstr ""
 msgid "Deck will be imported when a profile is opened."
 msgstr "Bir oturum açıldığında deste içe aktarılacaktır."
 
-#: ../dtop/aqt/toolbar.py:33
+#: ../dtop/aqt/browser.py:887 ../dtop/aqt/toolbar.py:33
 msgid "Decks"
 msgstr "Desteler"
 
@@ -1608,9 +1676,9 @@ msgstr "Öntanımlı"
 msgid "Delays until reviews are shown again."
 msgstr "Gözden geçirme tekrar gösterilene kadar erteler."
 
-#: ../dtop/aqt/browser.py:1842 ../dtop/aqt/deckbrowser.py:219
-#: ../dtop/aqt/deckconf.py:73 ../dtop/aqt/models.py:39
-#: ../dtop/aqt/reviewer.py:625 ../dtop/aqt/forms/fields.py:99
+#: ../dtop/aqt/deckbrowser.py:210 ../dtop/aqt/deckconf.py:72
+#: ../dtop/aqt/models.py:39 ../dtop/aqt/reviewer.py:637
+#: ../dtop/aqt/forms/browser.py:299 ../dtop/aqt/forms/fields.py:99
 #: ../dtop/aqt/forms/profiles.py:77
 msgid "Delete"
 msgstr "Sil"
@@ -1624,7 +1692,7 @@ msgstr "Sil %s?"
 msgid "Delete Cards"
 msgstr "Kartları Sil"
 
-#: ../dtop/aqt/deckbrowser.py:262
+#: ../dtop/aqt/deckbrowser.py:253
 msgid "Delete Deck"
 msgstr "Desteyi kaldır"
 
@@ -1632,15 +1700,15 @@ msgstr "Desteyi kaldır"
 msgid "Delete Empty"
 msgstr "İçeriksizi sil"
 
-#: ../dtop/aqt/reviewer.py:574
+#: ../dtop/aqt/reviewer.py:581
 msgid "Delete Note"
 msgstr "Notu Sil"
 
-#: ../dtop/aqt/browser.py:1184
+#: ../dtop/aqt/browser.py:1251
 msgid "Delete Notes"
 msgstr "Notu Sil"
 
-#: ../dtop/aqt/browser.py:1277
+#: ../dtop/aqt/browser.py:1344
 msgid "Delete Tags"
 msgstr "Etiketleri sil"
 
@@ -1725,11 +1793,11 @@ msgstr ""
 "Bu desteyi deste listesinden sildiğinizde geri kalan tüm kartlar orijinal "
 "desteye geri dönecektir."
 
-#: ../dtop/aqt/forms/dconf.py:376
+#: ../dtop/aqt/forms/dconf.py:373
 msgid "Description"
 msgstr "Açıklama"
 
-#: ../dtop/aqt/forms/dconf.py:375
+#: ../dtop/aqt/forms/dconf.py:372
 msgid "Description to show on study screen (current deck only):"
 msgstr ""
 "Çalışma ekranı üzerinde gösterilecek açıklama(sadece mevcut deste için) :"
@@ -1752,8 +1820,8 @@ msgstr ""
 msgid "Downloading from AnkiWeb..."
 msgstr "AnkiWeb'den indiriyor..."
 
-#: ../dtop/anki/stats.py:44 ../dtop/aqt/browser.py:523
-#: ../dtop/aqt/browser.py:840 ../dtop/aqt/deckbrowser.py:132
+#: ../dtop/anki/stats.py:44 ../dtop/aqt/browser.py:507
+#: ../dtop/aqt/browser.py:823 ../dtop/aqt/deckbrowser.py:132
 msgid "Due"
 msgstr "Vade"
 
@@ -1765,28 +1833,28 @@ msgstr "Sadece geçmiş kartlar"
 msgid "Due tomorrow"
 msgstr "Yarına kadar"
 
-#: ../dtop/aqt/forms/main.py:129
+#: ../dtop/aqt/forms/main.py:126
 msgid "E&xit"
 msgstr "Kapat"
 
-#: ../dtop/anki/stats.py:47 ../dtop/aqt/browser.py:525
-#: ../dtop/aqt/browser.py:938
+#: ../dtop/anki/stats.py:47 ../dtop/aqt/browser.py:509
+#: ../dtop/aqt/browser.py:1006
 msgid "Ease"
 msgstr "Kolaylık"
 
-#: ../dtop/aqt/reviewer.py:523 ../dtop/aqt/reviewer.py:525
+#: ../dtop/aqt/reviewer.py:524 ../dtop/aqt/reviewer.py:526
 msgid "Easy"
 msgstr "Kolay"
 
-#: ../dtop/aqt/forms/dconf.py:349
+#: ../dtop/aqt/forms/dconf.py:346
 msgid "Easy bonus"
 msgstr "Kolay ikramiye"
 
-#: ../dtop/aqt/forms/dconf.py:341
+#: ../dtop/aqt/forms/dconf.py:338
 msgid "Easy interval"
 msgstr "Kolay süre"
 
-#: ../dtop/aqt/reviewer.py:467
+#: ../dtop/aqt/reviewer.py:468
 msgid "Edit"
 msgstr "Düzenle"
 
@@ -1795,7 +1863,7 @@ msgstr "Düzenle"
 msgid "Edit \"%s\""
 msgstr "\"%s\" ögesini düzenle"
 
-#: ../dtop/aqt/editcurrent.py:22
+#: ../dtop/aqt/editcurrent.py:18
 msgid "Edit Current"
 msgstr "Mevcut olanı düzenle"
 
@@ -1807,7 +1875,7 @@ msgstr "HTML'yi düzenle"
 msgid "Edit..."
 msgstr "Düzenle..."
 
-#: ../dtop/aqt/browser.py:521
+#: ../dtop/aqt/browser.py:505
 msgid "Edited"
 msgstr "Düzenlendi"
 
@@ -1823,7 +1891,7 @@ msgstr "Düzenleme kaydedildi.Anki'yi yeniden başlatın."
 msgid "Empty"
 msgstr "Boşalt"
 
-#: ../dtop/aqt/forms/main.py:153
+#: ../dtop/aqt/forms/main.py:150
 msgid "Empty Cards..."
 msgstr "Kartları kaldır"
 
@@ -1847,7 +1915,7 @@ msgstr "Boş kartlar bulundu. Lütfen Araçlar>Boş Kartlar'ı çalıştırın."
 msgid "Empty first field: %s"
 msgstr "İlk alanı boşalt  :% s"
 
-#: ../dtop/aqt/forms/browser.py:294
+#: ../dtop/aqt/forms/browser.py:288
 msgid "End"
 msgstr "Sonlandır"
 
@@ -1861,11 +1929,11 @@ msgstr "Desteye yeni % s kartları yerleştirin, ya da boş bırakın:"
 msgid "Enter new card position (1...%s):"
 msgstr "Yeni kart sırasını girin (1...%s):"
 
-#: ../dtop/aqt/browser.py:1257
+#: ../dtop/aqt/browser.py:1324
 msgid "Enter tags to add:"
 msgstr "Eklenecek etiketleri girin :"
 
-#: ../dtop/aqt/browser.py:1278
+#: ../dtop/aqt/browser.py:1345
 msgid "Enter tags to delete:"
 msgstr "Silinen etiketleri girin :"
 
@@ -1906,7 +1974,7 @@ msgstr "%s çalıştırırken bir hata oldu."
 msgid "Error running %s"
 msgstr "%s çalıştırma hatası"
 
-#: ../dtop/aqt/deckbrowser.py:217 ../dtop/aqt/exporting.py:92
+#: ../dtop/aqt/deckbrowser.py:208 ../dtop/aqt/exporting.py:92
 #: ../dtop/aqt/forms/exporting.py:68
 msgid "Export"
 msgstr "Dışarıya Aktar"
@@ -1926,11 +1994,11 @@ msgstr[1] "%d medya dosyaları dışa aktarıldı"
 msgid "Extra"
 msgstr "Ek"
 
-#: ../dtop/aqt/forms/main.py:155
+#: ../dtop/aqt/forms/main.py:152
 msgid "F"
 msgstr "F"
 
-#: ../dtop/aqt/forms/browser.py:276 ../dtop/aqt/forms/main.py:144
+#: ../dtop/aqt/forms/browser.py:271 ../dtop/aqt/forms/main.py:141
 msgid "F1"
 msgstr "F1"
 
@@ -1970,19 +2038,23 @@ msgstr "İle ayrılmış alanlar: %s"
 msgid "Fields..."
 msgstr "Alanlar..."
 
-#: ../dtop/aqt/forms/browser.py:284
-msgid "Fil&ters"
-msgstr "Süz&geç"
+#: ../dtop/aqt/forms/browser.py:278
+msgid "Fil&ter"
+msgstr ""
 
-#: ../dtop/aqt/forms/dyndconf.py:82
+#: ../dtop/aqt/browser.py:875 ../dtop/aqt/forms/dyndconf.py:82
 msgid "Filter"
 msgstr "Filtre"
+
+#: ../dtop/aqt/forms/browser.py:249
+msgid "Filter..."
+msgstr ""
 
 #: ../dtop/aqt/forms/studydeck.py:43
 msgid "Filter:"
 msgstr "Filtre:"
 
-#: ../dtop/aqt/browser.py:944
+#: ../dtop/aqt/browser.py:1012
 msgid "Filtered"
 msgstr "Filtrelenmiş"
 
@@ -1991,7 +2063,7 @@ msgstr "Filtrelenmiş"
 msgid "Filtered Deck %d"
 msgstr "Filtrelenmiş Deste %d"
 
-#: ../dtop/aqt/forms/browser.py:288
+#: ../dtop/aqt/forms/browser.py:282
 msgid "Find &Duplicates..."
 msgstr "&Kopyaları Bul..."
 
@@ -1999,11 +2071,11 @@ msgstr "&Kopyaları Bul..."
 msgid "Find Duplicates"
 msgstr "Kopyaları Bul"
 
-#: ../dtop/aqt/forms/browser.py:281
+#: ../dtop/aqt/forms/browser.py:275
 msgid "Find and Re&place..."
 msgstr "Bul ve Değ&iştir..."
 
-#: ../dtop/aqt/browser.py:1446 ../dtop/aqt/forms/findreplace.py:65
+#: ../dtop/aqt/browser.py:1511 ../dtop/aqt/forms/findreplace.py:65
 msgid "Find and Replace"
 msgstr "Bul ve Değiştir"
 
@@ -2011,7 +2083,7 @@ msgstr "Bul ve Değiştir"
 msgid "Finish"
 msgstr "Bitir"
 
-#: ../dtop/aqt/forms/browser.py:291
+#: ../dtop/aqt/forms/browser.py:285
 msgid "First Card"
 msgstr "İlk Kart"
 
@@ -2039,6 +2111,14 @@ msgstr ""
 #, python-format
 msgid "Fixed note type: %s"
 msgstr "Onarılan not türü: %s"
+
+#: ../dtop/aqt/forms/browser.py:254
+msgid "Flag"
+msgstr ""
+
+#: ../dtop/aqt/reviewer.py:570
+msgid "Flag Card"
+msgstr ""
 
 #: ../dtop/aqt/clayout.py:222
 msgid "Flip"
@@ -2071,12 +2151,12 @@ msgstr ""
 msgid "Forecast"
 msgstr "Tahmin"
 
-#: ../dtop/aqt/forms/clayout_top.py:49 ../dtop/aqt/forms/preview.py:36
+#: ../dtop/aqt/forms/clayout_top.py:53 ../dtop/aqt/forms/preview.py:36
 #: ../dtop/aqt/forms/template.py:103
 msgid "Form"
 msgstr "Form"
 
-#: ../dtop/aqt/browser.py:1515
+#: ../dtop/aqt/browser.py:1580
 #, python-format
 msgid "Found %(a)s across %(b)s."
 msgstr "%(b)s içinde %(a)s bulundu."
@@ -2095,7 +2175,7 @@ msgstr "Ön Görünüm"
 msgid "Front Template"
 msgstr "Ön Şablon"
 
-#: ../dtop/aqt/forms/dconf.py:374 ../dtop/aqt/forms/modelopts.py:78
+#: ../dtop/aqt/forms/dconf.py:371 ../dtop/aqt/forms/modelopts.py:78
 msgid "General"
 msgstr "Genel"
 
@@ -2109,24 +2189,29 @@ msgstr "Üretilmiş dosya: %s"
 msgid "Generated on %s"
 msgstr "Üretildiği yer %s"
 
-#: ../dtop/aqt/deckbrowser.py:285
+#: ../dtop/aqt/deckbrowser.py:276
 msgid "Get Shared"
 msgstr "Deste Bul"
 
-#: ../dtop/aqt/reviewer.py:521 ../dtop/aqt/reviewer.py:523
-#: ../dtop/aqt/reviewer.py:525
+#: ../dtop/aqt/reviewer.py:522 ../dtop/aqt/reviewer.py:524
+#: ../dtop/aqt/reviewer.py:526
 msgid "Good"
 msgstr "İyiydi"
 
-#: ../dtop/aqt/forms/dconf.py:342
+#: ../dtop/aqt/forms/dconf.py:339
 msgid "Graduating interval"
 msgstr "Süreyi bitirme"
+
+#: ../dtop/aqt/browser.py:830 ../dtop/aqt/reviewer.py:573
+#: ../dtop/aqt/forms/browser.py:311
+msgid "Green Flag"
+msgstr ""
 
 #: ../dtop/aqt/forms/edithtml.py:34
 msgid "HTML Editor"
 msgstr "HTML Düzenleyici"
 
-#: ../dtop/aqt/reviewer.py:525
+#: ../dtop/aqt/reviewer.py:526
 msgid "Hard"
 msgstr "Zordu"
 
@@ -2151,7 +2236,7 @@ msgstr "En kolay"
 msgid "History"
 msgstr "Geçmiş"
 
-#: ../dtop/aqt/forms/browser.py:292
+#: ../dtop/aqt/forms/browser.py:286
 msgid "Home"
 msgstr "Ana Sayfa"
 
@@ -2167,7 +2252,7 @@ msgstr "Saatler"
 msgid "Hours with less than 30 reviews are not shown."
 msgstr "30 gözden geçirmeden daha az gösterilen saatler."
 
-#: ../dtop/aqt/about.py:125
+#: ../dtop/aqt/about.py:122
 msgid ""
 "If you have contributed and are not on this list, please get in touch."
 msgstr ""
@@ -2177,7 +2262,7 @@ msgstr ""
 msgid "If you studied every day"
 msgstr "Eğer her gün çalıştıysanız"
 
-#: ../dtop/aqt/forms/dconf.py:369
+#: ../dtop/aqt/forms/dconf.py:366
 msgid "Ignore answer times longer than"
 msgstr "Cevap süresinden uzun olanları yok say"
 
@@ -2203,7 +2288,7 @@ msgstr "Bu güncelemeyi yoksay"
 msgid "Import"
 msgstr "İçeri Aktar"
 
-#: ../dtop/aqt/deckbrowser.py:287
+#: ../dtop/aqt/deckbrowser.py:278
 msgid "Import File"
 msgstr "Dosyayı İçeriye Aktar"
 
@@ -2282,10 +2367,6 @@ msgstr "Bugünün gözden geçirilmiş kart limitini artırın"
 msgid "Increasing intervals"
 msgstr "Süreyi artırma"
 
-#: ../dtop/aqt/browser.py:1830
-msgid "Info"
-msgstr "Bilgi"
-
 #: ../dtop/aqt/forms/getaddons.py:45
 msgid "Install Add-on"
 msgstr "Eklenti yükleyin"
@@ -2294,12 +2375,12 @@ msgstr "Eklenti yükleyin"
 msgid "Interface language:"
 msgstr "Arayüz dili:"
 
-#: ../dtop/anki/stats.py:46 ../dtop/aqt/browser.py:524
-#: ../dtop/aqt/browser.py:938
+#: ../dtop/anki/stats.py:46 ../dtop/aqt/browser.py:508
+#: ../dtop/aqt/browser.py:1006
 msgid "Interval"
 msgstr "Aralık"
 
-#: ../dtop/aqt/forms/dconf.py:352
+#: ../dtop/aqt/forms/dconf.py:349
 msgid "Interval modifier"
 msgstr "Süre ayarlayıcı"
 
@@ -2335,15 +2416,15 @@ msgstr ""
 "Kartınızda geçersiz özellik bulundu. Lütfen Araçlar>Veritabanını Kontrol "
 "Et'i kullanın, ve problem tekrarlanırsa, lütfen destek sitesine sorun."
 
-#: ../dtop/aqt/browser.py:1457
+#: ../dtop/aqt/browser.py:1522
 msgid "Invalid regular expression."
 msgstr "Geçersiz düzenli ifade."
 
-#: ../dtop/aqt/browser.py:146
+#: ../dtop/aqt/browser.py:141
 msgid "Invalid search - please check for typing mistakes."
 msgstr "Geçersiz arama - lütfen yazım hatalarını kontrol edin."
 
-#: ../dtop/aqt/reviewer.py:560
+#: ../dtop/aqt/reviewer.py:561
 msgid "It has been suspended."
 msgstr "Durdurulmuştur."
 
@@ -2367,12 +2448,12 @@ msgstr "LaTeX eşitliği"
 msgid "LaTeX math env."
 msgstr "LaTeX matematik ort."
 
-#: ../dtop/anki/stats.py:49 ../dtop/aqt/browser.py:527
-#: ../dtop/aqt/forms/dconf.py:368
+#: ../dtop/anki/stats.py:49 ../dtop/aqt/browser.py:511
+#: ../dtop/aqt/forms/dconf.py:365
 msgid "Lapses"
 msgstr "Sapmalar"
 
-#: ../dtop/aqt/forms/browser.py:293
+#: ../dtop/aqt/forms/browser.py:287
 msgid "Last Card"
 msgstr "Son Kart"
 
@@ -2385,7 +2466,7 @@ msgid "Latest added first"
 msgstr "Son eklenen ilk"
 
 #: ../dtop/anki/stats.py:334 ../dtop/anki/stats.py:348
-#: ../dtop/aqt/browser.py:944
+#: ../dtop/aqt/browser.py:1012
 msgid "Learn"
 msgstr "Öğrenme"
 
@@ -2400,20 +2481,16 @@ msgstr ""
 "Öğrenme: %(a)s, Gözden Geçirme: %(b)s, Tekrar Öğrenme: %(c)s, Filtrelenmiş: "
 "%(d)s"
 
-#: ../dtop/anki/stats.py:583 ../dtop/aqt/browser.py:838
+#: ../dtop/anki/stats.py:583 ../dtop/aqt/browser.py:821
 #: ../dtop/aqt/overview.py:160
 msgid "Learning"
 msgstr "Öğrenme"
 
-#: ../dtop/aqt/browser.py:843
-msgid "Leech"
-msgstr "Yaka"
-
-#: ../dtop/aqt/forms/dconf.py:362
+#: ../dtop/aqt/forms/dconf.py:359
 msgid "Leech action"
 msgstr "Sömürü hareketi"
 
-#: ../dtop/aqt/forms/dconf.py:360
+#: ../dtop/aqt/forms/dconf.py:357
 msgid "Leech threshold"
 msgstr "Sömürü eşiği"
 
@@ -2453,9 +2530,13 @@ msgstr "En düşük kolaylık"
 msgid "Manage"
 msgstr "Yönet"
 
-#: ../dtop/aqt/forms/main.py:156
+#: ../dtop/aqt/forms/main.py:153
 msgid "Manage Note Types..."
 msgstr "Not Tiplerini Yönet..."
+
+#: ../dtop/aqt/browser.py:893 ../dtop/aqt/forms/dconf.py:334
+msgid "Manage..."
+msgstr ""
 
 #: ../dtop/aqt/importing.py:32
 #, python-format
@@ -2466,33 +2547,17 @@ msgstr "Eşle %s"
 msgid "Map to Tags"
 msgstr "Etiketleri Eşle"
 
-#: ../dtop/aqt/browser.py:1832
-msgid "Mark"
-msgstr "İşaretle"
-
-#: ../dtop/aqt/reviewer.py:569
-msgid "Mark Note"
-msgstr "Notu İşaretle"
-
-#: ../dtop/aqt/browser.py:1833
-msgid "Mark Note (Ctrl+K)"
-msgstr "Notu İşaretle (Ctrl+K)"
-
-#: ../dtop/aqt/browser.py:841
-msgid "Marked"
-msgstr "İşaretlendi"
-
 #: ../dtop/anki/stats.py:213 ../dtop/anki/stats.py:331
 #: ../dtop/anki/stats.py:345 ../dtop/anki/stats.py:585
 #: ../dtop/anki/stats.py:718
 msgid "Mature"
 msgstr "Geçmiş"
 
-#: ../dtop/aqt/forms/dconf.py:354
+#: ../dtop/aqt/forms/dconf.py:351
 msgid "Maximum interval"
 msgstr "En fazla süre"
 
-#: ../dtop/aqt/forms/dconf.py:353
+#: ../dtop/aqt/forms/dconf.py:350
 msgid "Maximum reviews/day"
 msgstr "En fazla gözden geçirme/gün"
 
@@ -2500,7 +2565,7 @@ msgstr "En fazla gözden geçirme/gün"
 msgid "Media"
 msgstr "İçerik"
 
-#: ../dtop/aqt/forms/dconf.py:363
+#: ../dtop/aqt/forms/dconf.py:360
 msgid "Minimum interval"
 msgstr "En düşük süre"
 
@@ -2516,7 +2581,7 @@ msgstr "Yeni kartları ve gözden geçirmeleri karıştır"
 msgid "Mnemosyne 2.0 Deck (*.db)"
 msgstr "Mnemosyne 2.0 Deste (*.db)"
 
-#: ../dtop/aqt/reviewer.py:469
+#: ../dtop/aqt/reviewer.py:470
 msgid "More"
 msgstr "Diğer"
 
@@ -2524,13 +2589,9 @@ msgstr "Diğer"
 msgid "Most lapses"
 msgstr "En yüksek sapmalar"
 
-#: ../dtop/aqt/browser.py:1225
+#: ../dtop/aqt/browser.py:1292
 msgid "Move Cards"
 msgstr "Kartları Taşı"
-
-#: ../dtop/aqt/browser.py:1837
-msgid "Move To Deck (Ctrl+D)"
-msgstr "Desteye Taşı (Ctrl+D)"
 
 #: ../dtop/aqt/forms/setgroup.py:36
 msgid "Move cards to deck:"
@@ -2543,11 +2604,7 @@ msgid ""
 msgstr ""
 "Çok karakterli ayırıcılar desteklenmiyor. Lütfen yalnızca bir karakter girin."
 
-#: ../dtop/aqt/browser.py:855
-msgid "My Searches"
-msgstr "Aramalarım"
-
-#: ../dtop/aqt/forms/browser.py:269
+#: ../dtop/aqt/forms/browser.py:264
 msgid "N&ote"
 msgstr "N&ote"
 
@@ -2567,12 +2624,12 @@ msgstr "Ad:"
 msgid "Network"
 msgstr "Ağ"
 
-#: ../dtop/aqt/browser.py:837 ../dtop/aqt/deckbrowser.py:132
+#: ../dtop/aqt/browser.py:820 ../dtop/aqt/deckbrowser.py:132
 #: ../dtop/aqt/overview.py:159
 msgid "New"
 msgstr "Yeni"
 
-#: ../dtop/aqt/forms/dconf.py:348
+#: ../dtop/aqt/forms/dconf.py:345
 msgid "New Cards"
 msgstr "Yeni Kartlar"
 
@@ -2585,19 +2642,19 @@ msgstr ""
 msgid "New cards only"
 msgstr "Sadece yeni kartlar"
 
-#: ../dtop/aqt/forms/dconf.py:343
+#: ../dtop/aqt/forms/dconf.py:340
 msgid "New cards/day"
 msgstr "Yeni kartlar/gün"
 
-#: ../dtop/aqt/deckbrowser.py:231 ../dtop/aqt/studydeck.py:127
+#: ../dtop/aqt/deckbrowser.py:222 ../dtop/aqt/studydeck.py:127
 msgid "New deck name:"
 msgstr "Yeni deste adı:"
 
-#: ../dtop/aqt/forms/dconf.py:359
+#: ../dtop/aqt/forms/dconf.py:356
 msgid "New interval"
 msgstr "Yeni süre"
 
-#: ../dtop/aqt/clayout.py:327 ../dtop/aqt/deckconf.py:127
+#: ../dtop/aqt/clayout.py:327 ../dtop/aqt/deckconf.py:126
 #: ../dtop/aqt/fields.py:71 ../dtop/aqt/main.py:177 ../dtop/aqt/models.py:55
 msgid "New name:"
 msgstr "Yeni ad:"
@@ -2606,7 +2663,7 @@ msgstr "Yeni ad:"
 msgid "New note type:"
 msgstr "Yeni not tipi:"
 
-#: ../dtop/aqt/deckconf.py:105
+#: ../dtop/aqt/deckconf.py:104
 msgid "New options group name:"
 msgstr "Yeni seçenekler grubu adı:"
 
@@ -2622,6 +2679,10 @@ msgstr ""
 #: ../dtop/aqt/forms/preferences.py:220
 msgid "Next day starts at"
 msgstr "Bir sonraki gün başlar"
+
+#: ../dtop/aqt/browser.py:832 ../dtop/aqt/reviewer.py:575
+msgid "No Flag"
+msgstr ""
 
 #: ../dtop/aqt/overview.py:39
 msgid "No cards are due yet."
@@ -2643,7 +2704,7 @@ msgstr "Bugün çalışılan geçmiş kart yok."
 msgid "No unused or missing files found."
 msgstr "Kullanılmayan ya da eksi belge bulunmadı."
 
-#: ../dtop/aqt/browser.py:529
+#: ../dtop/aqt/browser.py:513
 msgid "Note"
 msgstr "Not"
 
@@ -2655,22 +2716,23 @@ msgstr "Not Kimliği"
 msgid "Note Type"
 msgstr "Not Tipi"
 
-#: ../dtop/aqt/models.py:20 ../dtop/aqt/forms/models.py:51
+#: ../dtop/aqt/browser.py:892 ../dtop/aqt/models.py:20
+#: ../dtop/aqt/forms/models.py:51
 msgid "Note Types"
 msgstr "Not Tipleri"
 
-#: ../dtop/aqt/reviewer.py:630
+#: ../dtop/aqt/reviewer.py:642
 #, python-format
 msgid "Note and its %d card deleted."
 msgid_plural "Note and its %d cards deleted."
 msgstr[0] "Not ve ona ait %d kart silindi."
 msgstr[1] "Not ve ona ait %d kart silindi."
 
-#: ../dtop/aqt/reviewer.py:644
+#: ../dtop/aqt/reviewer.py:656
 msgid "Note buried."
 msgstr "Not saklandı."
 
-#: ../dtop/aqt/reviewer.py:611
+#: ../dtop/aqt/reviewer.py:623
 msgid "Note suspended."
 msgstr "Not askıya alındı."
 
@@ -2682,7 +2744,7 @@ msgstr ""
 "Not: İçerik yedeklenmedi. Güvenlik için lütfen Anki klasörünüzün periyodik "
 "yedeklemesini oluşturun."
 
-#: ../dtop/aqt/browser.py:973
+#: ../dtop/aqt/browser.py:1041
 msgid ""
 "Note: Some of the history is missing. For more information, please see the "
 "browser documentation."
@@ -2698,11 +2760,11 @@ msgstr "Düz Metinli Notlar"
 msgid "Notes require at least one field."
 msgstr "En az bir alan gereken notlar."
 
-#: ../dtop/aqt/browser.py:1539
+#: ../dtop/aqt/browser.py:1604
 msgid "Notes tagged."
 msgstr "Notlar etiketlndi."
 
-#: ../dtop/aqt/browser.py:1690
+#: ../dtop/aqt/browser.py:1752
 msgid "Nothing"
 msgstr "Hiçbirşey"
 
@@ -2728,7 +2790,7 @@ msgstr ""
 "alanlar olduğundan ya da metin dosyasındaki içeriğin doğru alanlarla "
 "eşleştirilmediğinden kaynaklanabilir."
 
-#: ../dtop/aqt/browser.py:1322
+#: ../dtop/aqt/browser.py:1391
 msgid "Only new cards can be repositioned."
 msgstr "Sadece yeni kartlar tekrar sıralanabilir."
 
@@ -2752,20 +2814,20 @@ msgstr "Optimize ediliyor..."
 msgid "Optional limit:"
 msgstr "İsteğe bağlı limit:"
 
-#: ../dtop/aqt/clayout.py:76 ../dtop/aqt/deckbrowser.py:215
+#: ../dtop/aqt/clayout.py:76 ../dtop/aqt/deckbrowser.py:206
 #: ../dtop/aqt/deckconf.py:23 ../dtop/aqt/dyndeckconf.py:23
-#: ../dtop/aqt/overview.py:179 ../dtop/aqt/reviewer.py:575
+#: ../dtop/aqt/overview.py:179 ../dtop/aqt/reviewer.py:582
 #: ../dtop/aqt/forms/dyndconf.py:86 ../dtop/aqt/forms/fields.py:105
 msgid "Options"
 msgstr "Seçenekler"
 
-#: ../dtop/aqt/deckconf.py:31 ../dtop/aqt/dyndeckconf.py:26
+#: ../dtop/aqt/deckconf.py:30 ../dtop/aqt/dyndeckconf.py:26
 #: ../dtop/aqt/models.py:114
 #, python-format
 msgid "Options for %s"
 msgstr "%s için seçenekler"
 
-#: ../dtop/aqt/forms/dconf.py:337
+#: ../dtop/aqt/forms/dconf.py:333
 msgid "Options group:"
 msgstr "Seçenekler grubu:"
 
@@ -2773,7 +2835,7 @@ msgstr "Seçenekler grubu:"
 msgid "Options..."
 msgstr "Seçenekler..."
 
-#: ../dtop/aqt/forms/dconf.py:340
+#: ../dtop/aqt/forms/dconf.py:337
 msgid "Order"
 msgstr "Sıralama"
 
@@ -2861,6 +2923,10 @@ msgstr ""
 "Lütfen bir profil açıkken ve Anki meşgul değilken sağlayın, sonra tekrar "
 "deneyin."
 
+#: ../dtop/aqt/browser.py:942
+msgid "Please give your filter a name:"
+msgstr ""
+
 #: ../dtop/aqt/errors.py:73
 msgid "Please install PyAudio"
 msgstr "Lütfen PyAudio yükleyin"
@@ -2882,7 +2948,7 @@ msgstr "Lütfen %s klasörünü kaldır ve yeniden dene."
 msgid "Please restart Anki to complete language change."
 msgstr "Dil değişimin tamamlamak için lütfen Anki'yi yeniden başlat."
 
-#: ../dtop/aqt/reviewer.py:314
+#: ../dtop/aqt/reviewer.py:315
 msgid "Please run Tools>Empty Cards"
 msgstr "Lütfen Araçlar>Boş Kartlar çalıştırın"
 
@@ -2890,7 +2956,7 @@ msgstr "Lütfen Araçlar>Boş Kartlar çalıştırın"
 msgid "Please select a deck."
 msgstr "Lütfen bir deste seçin"
 
-#: ../dtop/aqt/browser.py:1005
+#: ../dtop/aqt/browser.py:1073
 msgid "Please select cards from only one note type."
 msgstr "Lütfen sadece bir not türünden kartlar seçin."
 
@@ -2919,11 +2985,11 @@ msgstr "Konum"
 msgid "Preferences"
 msgstr "Seçenekler"
 
-#: ../dtop/aqt/browser.py:1038 ../dtop/aqt/forms/browser.py:256
+#: ../dtop/aqt/browser.py:1106 ../dtop/aqt/forms/browser.py:247
 msgid "Preview"
 msgstr "Önizleme"
 
-#: ../dtop/aqt/browser.py:407
+#: ../dtop/aqt/browser.py:396
 #, python-format
 msgid "Preview Selected Card (%s)"
 msgstr "Seçilen Kartı Önizle (%s)"
@@ -2963,7 +3029,12 @@ msgstr "Profiller"
 msgid "Proxy authentication required."
 msgstr "Vekil sunucu kimlik doğrulaması gerekli."
 
-#: ../dtop/aqt/browser.py:515
+#: ../dtop/aqt/browser.py:829 ../dtop/aqt/reviewer.py:572
+#: ../dtop/aqt/forms/browser.py:309
+msgid "Purple Flag"
+msgstr ""
+
+#: ../dtop/aqt/browser.py:499
 msgid "Question"
 msgstr "Soru"
 
@@ -2975,12 +3046,12 @@ msgstr ""
 msgid "Question Template"
 msgstr ""
 
-#: ../dtop/aqt/browser.py:1332
+#: ../dtop/aqt/browser.py:1401
 #, python-format
 msgid "Queue bottom: %d"
 msgstr "Aşağı sırala: %d"
 
-#: ../dtop/aqt/browser.py:1331
+#: ../dtop/aqt/browser.py:1400
 #, python-format
 msgid "Queue top: %d"
 msgstr "Yukarı sırala: %d"
@@ -2997,7 +3068,7 @@ msgstr "Rastgele"
 msgid "Randomize order"
 msgstr "Karışık Sıra"
 
-#: ../dtop/aqt/browser.py:938
+#: ../dtop/aqt/browser.py:1006
 msgid "Rating"
 msgstr "Değerlendirme"
 
@@ -3005,21 +3076,26 @@ msgstr "Değerlendirme"
 msgid "Rebuild"
 msgstr "Yeniden oluştur"
 
-#: ../dtop/aqt/reviewer.py:578
+#: ../dtop/aqt/reviewer.py:585
 msgid "Record Own Voice"
 msgstr "Kendi Sesiniz Kaydedin"
 
-#: ../dtop/aqt/sound.py:27
+#: ../dtop/aqt/sound.py:26
 #, python-format
 msgid "Recording...<br>Time: %0.1f"
 msgstr "Kayıtediliyor...<br>Zaman:%0.1f"
+
+#: ../dtop/aqt/browser.py:828 ../dtop/aqt/reviewer.py:571
+#: ../dtop/aqt/forms/browser.py:307
+msgid "Red Flag"
+msgstr ""
 
 #: ../dtop/anki/consts.py:92
 msgid "Relative overdueness"
 msgstr ""
 
 #: ../dtop/anki/stats.py:333 ../dtop/anki/stats.py:347
-#: ../dtop/aqt/browser.py:944
+#: ../dtop/aqt/browser.py:1012
 msgid "Relearn"
 msgstr "Tekrar Öğren"
 
@@ -3027,22 +3103,22 @@ msgstr "Tekrar Öğren"
 msgid "Remember last input when adding"
 msgstr "Eklerken son girişi hatırla"
 
-#: ../dtop/aqt/browser.py:1947
+#: ../dtop/aqt/browser.py:951
 #, python-format
-msgid "Remove \"%s\" from your saved searches?"
-msgstr "\"%s\" kaydedilen aramalarınızdan kaldırılsın mı?"
+msgid "Remove %s from your saved searches?"
+msgstr ""
 
 #: ../dtop/aqt/clayout.py:405
 msgid "Remove Card Type..."
 msgstr ""
 
-#: ../dtop/aqt/browser.py:1840
-msgid "Remove Tags"
-msgstr "Etiketleri Kaldır"
+#: ../dtop/aqt/browser.py:926
+msgid "Remove Current Filter..."
+msgstr ""
 
-#: ../dtop/aqt/browser.py:1948
-msgid "Remove search"
-msgstr "Aramayı kaldır"
+#: ../dtop/aqt/forms/browser.py:295
+msgid "Remove Tags..."
+msgstr ""
 
 #: ../dtop/aqt/clayout.py:202
 msgid ""
@@ -3052,7 +3128,7 @@ msgstr ""
 "Bu kart türünü kaldırmak bir veya daha fazla notun silinmesine neden "
 "olabilir. Lütfen önce yeni bir kart türü oluşturun."
 
-#: ../dtop/aqt/deckbrowser.py:213 ../dtop/aqt/deckconf.py:75
+#: ../dtop/aqt/deckbrowser.py:204 ../dtop/aqt/deckconf.py:74
 #: ../dtop/aqt/models.py:37 ../dtop/aqt/forms/fields.py:100
 #: ../dtop/aqt/forms/profiles.py:76
 msgid "Rename"
@@ -3062,19 +3138,19 @@ msgstr "Yeniden Adlandır"
 msgid "Rename Card Type..."
 msgstr ""
 
-#: ../dtop/aqt/deckbrowser.py:228
+#: ../dtop/aqt/deckbrowser.py:219
 msgid "Rename Deck"
 msgstr "Desteyi Yeniden Adlandır"
 
-#: ../dtop/aqt/browser.py:1047 ../dtop/aqt/reviewer.py:577
+#: ../dtop/aqt/browser.py:1115 ../dtop/aqt/reviewer.py:584
 msgid "Replay Audio"
 msgstr "Sesi Tekrarla"
 
-#: ../dtop/aqt/reviewer.py:579
+#: ../dtop/aqt/reviewer.py:586
 msgid "Replay Own Voice"
 msgstr "Kendi Sesinizi Tekrarlayın"
 
-#: ../dtop/aqt/browser.py:1337 ../dtop/aqt/forms/fields.py:101
+#: ../dtop/aqt/browser.py:1406 ../dtop/aqt/forms/fields.py:101
 msgid "Reposition"
 msgstr "Yeniden Konumlandır"
 
@@ -3086,7 +3162,7 @@ msgstr ""
 msgid "Reposition New Cards"
 msgstr "Yeni kartları yerleştir"
 
-#: ../dtop/aqt/forms/browser.py:289
+#: ../dtop/aqt/forms/browser.py:283
 msgid "Reposition..."
 msgstr "Yeniden konumlandır..."
 
@@ -3094,11 +3170,11 @@ msgstr "Yeniden konumlandır..."
 msgid "Require one or more of these tags:"
 msgstr "Bu etiketlerden bir veya daha fazlası gerekli:"
 
-#: ../dtop/aqt/browser.py:945
+#: ../dtop/aqt/browser.py:1013
 msgid "Resched"
 msgstr ""
 
-#: ../dtop/aqt/browser.py:1359 ../dtop/aqt/forms/reschedule.py:70
+#: ../dtop/aqt/browser.py:1428 ../dtop/aqt/forms/reschedule.py:70
 msgid "Reschedule"
 msgstr "Yeniden Planlama"
 
@@ -3119,8 +3195,8 @@ msgstr "Yazı yönünü değiştir (RTL)"
 msgid "Reverted to state prior to '%s'."
 msgstr "'%s' öncesi duruma geri çevrildi."
 
-#: ../dtop/anki/collection.py:622 ../dtop/aqt/browser.py:839
-#: ../dtop/aqt/browser.py:944
+#: ../dtop/anki/collection.py:622 ../dtop/aqt/browser.py:822
+#: ../dtop/aqt/browser.py:1012
 msgid "Review"
 msgstr "Gözden Geçir"
 
@@ -3153,7 +3229,7 @@ msgid "Review success rate for each hour of the day."
 msgstr "Günün her saati için başarı oranını inceleyin."
 
 #: ../dtop/anki/stats.py:48 ../dtop/anki/stats.py:688
-#: ../dtop/aqt/browser.py:526 ../dtop/aqt/forms/dconf.py:357
+#: ../dtop/aqt/browser.py:510 ../dtop/aqt/forms/dconf.py:354
 msgid "Reviews"
 msgstr "Tekrarlar"
 
@@ -3166,24 +3242,24 @@ msgstr ""
 msgid "Right"
 msgstr "Sağ"
 
-#: ../dtop/aqt/sound.py:18
+#: ../dtop/aqt/sound.py:17
 msgid "Save"
 msgstr "Kaydet"
+
+#: ../dtop/aqt/browser.py:929
+msgid "Save Current Filter..."
+msgstr ""
 
 #: ../dtop/aqt/stats.py:29
 msgid "Save PDF"
 msgstr "PDF Kaydet"
-
-#: ../dtop/aqt/browser.py:1936
-msgid "Save search"
-msgstr "Aramayı kaydet"
 
 #: ../dtop/anki/stats.py:785
 #, python-format
 msgid "Scope: %s"
 msgstr "Kapsam: %s"
 
-#: ../dtop/aqt/browser.py:1499 ../dtop/aqt/forms/browser.py:255
+#: ../dtop/aqt/browser.py:1564 ../dtop/aqt/forms/browser.py:246
 #: ../dtop/aqt/forms/dyndconf.py:84
 msgid "Search"
 msgstr "Ara"
@@ -3196,11 +3272,11 @@ msgstr "Biçimlemeyi içererek ara (yavaş)"
 msgid "Select"
 msgstr "Seç"
 
-#: ../dtop/aqt/forms/browser.py:262
+#: ../dtop/aqt/forms/browser.py:257
 msgid "Select &All"
 msgstr "&Tümünü Seç"
 
-#: ../dtop/aqt/forms/browser.py:279
+#: ../dtop/aqt/forms/browser.py:274
 msgid "Select &Notes"
 msgstr "Seçim & Notlar"
 
@@ -3232,12 +3308,12 @@ msgstr ""
 "Sunucu bulunamadı. Bağlantınız kapalı veya virüs korucucu/güvenlik duvarı "
 "yazılımı Anki'nin internete bağlanmasına engel oluyor olabilir."
 
-#: ../dtop/aqt/deckconf.py:135
+#: ../dtop/aqt/deckconf.py:134
 #, python-format
 msgid "Set all decks below %s to this option group?"
 msgstr ""
 
-#: ../dtop/aqt/deckconf.py:77
+#: ../dtop/aqt/deckconf.py:76
 msgid "Set for all subdecks"
 msgstr "Bütün alt destler için uygula"
 
@@ -3251,21 +3327,21 @@ msgstr ""
 msgid "Shift position of existing cards"
 msgstr "Varolan kartların yerini değiştir"
 
-#: ../dtop/aqt/browser.py:1050 ../dtop/aqt/deckbrowser.py:295
+#: ../dtop/aqt/browser.py:1118 ../dtop/aqt/deckbrowser.py:286
 #: ../dtop/aqt/main.py:495 ../dtop/aqt/overview.py:192
-#: ../dtop/aqt/reviewer.py:468 ../dtop/aqt/reviewer.py:479
-#: ../dtop/aqt/reviewer.py:538 ../dtop/aqt/toolbar.py:33
+#: ../dtop/aqt/reviewer.py:469 ../dtop/aqt/reviewer.py:480
+#: ../dtop/aqt/reviewer.py:539 ../dtop/aqt/toolbar.py:33
 #: ../dtop/aqt/toolbar.py:34 ../dtop/aqt/toolbar.py:35
 #: ../dtop/aqt/toolbar.py:36 ../dtop/aqt/toolbar.py:37
 #, python-format
 msgid "Shortcut key: %s"
 msgstr "Kısayol tuşu: %s"
 
-#: ../dtop/aqt/browser.py:1055
+#: ../dtop/aqt/browser.py:1123
 msgid "Shortcut key: Left arrow"
 msgstr "Kısayol tuşu: Sol ok"
 
-#: ../dtop/aqt/browser.py:1060
+#: ../dtop/aqt/browser.py:1128
 msgid "Shortcut key: Right arrow or Enter"
 msgstr "Kısayol tuşu: Sağ ok yada Enter"
 
@@ -3279,7 +3355,7 @@ msgstr "Kısayol: %s"
 msgid "Show %s"
 msgstr "%s'i Göster"
 
-#: ../dtop/aqt/reviewer.py:479
+#: ../dtop/aqt/reviewer.py:480
 msgid "Show Answer"
 msgstr "Cevabı Göster"
 
@@ -3287,7 +3363,7 @@ msgstr "Cevabı Göster"
 msgid "Show Duplicates"
 msgstr "Yinelenenleri Göster"
 
-#: ../dtop/aqt/forms/dconf.py:371
+#: ../dtop/aqt/forms/dconf.py:368
 msgid "Show answer timer"
 msgstr "Cevap zamanını göster"
 
@@ -3331,7 +3407,7 @@ msgstr "Bazı ayarlar Anki yeniden başlatıktan sonra geçerli olacaktır."
 msgid "Some updates were ignored because note type has changed:"
 msgstr "Not türü değiştiğinden bazı güncellemeler yok sayıldı:"
 
-#: ../dtop/aqt/browser.py:519
+#: ../dtop/aqt/browser.py:503
 msgid "Sort Field"
 msgstr "Sıralama Alanı"
 
@@ -3339,11 +3415,11 @@ msgstr "Sıralama Alanı"
 msgid "Sort by this field in the browser"
 msgstr "Tarayıcıda bu alana göre sırala"
 
-#: ../dtop/aqt/browser.py:688
+#: ../dtop/aqt/browser.py:670
 msgid "Sorting on this column is not supported. Please choose another."
 msgstr "Bu sütunda sıralama desteklenmiyor. Lütfen başka birini seçin."
 
-#: ../dtop/aqt/importing.py:138 ../dtop/aqt/reviewer.py:479
+#: ../dtop/aqt/importing.py:138 ../dtop/aqt/reviewer.py:480
 msgid "Space"
 msgstr "Boşluk"
 
@@ -3351,7 +3427,7 @@ msgstr "Boşluk"
 msgid "Start position:"
 msgstr "Başlangıç konumu"
 
-#: ../dtop/aqt/forms/dconf.py:339
+#: ../dtop/aqt/forms/dconf.py:336
 msgid "Starting ease"
 msgstr ""
 
@@ -3367,11 +3443,11 @@ msgstr "İstatistikler"
 msgid "Step:"
 msgstr "Adım:"
 
-#: ../dtop/aqt/forms/dconf.py:344 ../dtop/aqt/forms/dconf.py:358
+#: ../dtop/aqt/forms/dconf.py:341 ../dtop/aqt/forms/dconf.py:355
 msgid "Steps (in minutes)"
 msgstr "Adımlar (dakikada)"
 
-#: ../dtop/aqt/deckconf.py:240 ../dtop/aqt/dyndeckconf.py:108
+#: ../dtop/aqt/deckconf.py:239 ../dtop/aqt/dyndeckconf.py:108
 msgid "Steps must be numbers."
 msgstr "Adımlar sayı olmalıdır."
 
@@ -3384,7 +3460,7 @@ msgstr "Durduruluyor..."
 msgid "Studied %(a)s in %(b)s today."
 msgstr ""
 
-#: ../dtop/aqt/browser.py:835
+#: ../dtop/aqt/browser.py:813
 msgid "Studied Today"
 msgstr ""
 
@@ -3396,7 +3472,7 @@ msgstr "Çalış"
 msgid "Study Deck"
 msgstr ""
 
-#: ../dtop/aqt/forms/main.py:151
+#: ../dtop/aqt/forms/main.py:148
 msgid "Study Deck..."
 msgstr ""
 
@@ -3412,7 +3488,7 @@ msgstr "Kart durumuna veya etikete göre çalış"
 msgid "Styling"
 msgstr ""
 
-#: ../dtop/aqt/clayout.py:148
+#: ../dtop/aqt/clayout.py:149
 msgid "Styling (shared between cards)"
 msgstr "Şekillendirme (kartlar arasında paylaşılan)"
 
@@ -3420,24 +3496,19 @@ msgstr "Şekillendirme (kartlar arasında paylaşılan)"
 msgid "Supermemo XML export (*.xml)"
 msgstr "Supermemo XML dışa aktarma (*.xml)"
 
-#: ../dtop/aqt/browser.py:1834 ../dtop/aqt/reviewer.py:608
-#: ../dtop/aqt/reviewer.py:615
+#: ../dtop/aqt/reviewer.py:620 ../dtop/aqt/reviewer.py:627
 msgid "Suspend"
 msgstr "Askıya Al"
 
-#: ../dtop/aqt/reviewer.py:572 ../dtop/aqt/forms/dconf.py:365
+#: ../dtop/aqt/reviewer.py:579 ../dtop/aqt/forms/dconf.py:362
 msgid "Suspend Card"
 msgstr "Kartı Askıya Al"
 
-#: ../dtop/aqt/browser.py:1835
-msgid "Suspend Card (Ctrl+J)"
-msgstr "Kartı Askıya Al (Ctrl+J)"
-
-#: ../dtop/aqt/reviewer.py:573
+#: ../dtop/aqt/reviewer.py:580
 msgid "Suspend Note"
 msgstr "Notu Askıya Al"
 
-#: ../dtop/aqt/browser.py:842
+#: ../dtop/aqt/browser.py:825
 msgid "Suspended"
 msgstr "Askıya Alındı"
 
@@ -3486,15 +3557,16 @@ msgstr "Eşitleniyor..."
 msgid "Tab"
 msgstr "Sekme"
 
-#: ../dtop/aqt/browser.py:1508 ../dtop/aqt/browser.py:1531
+#: ../dtop/aqt/browser.py:1573 ../dtop/aqt/browser.py:1596
 msgid "Tag Duplicates"
 msgstr ""
 
-#: ../dtop/aqt/forms/dconf.py:366
+#: ../dtop/aqt/forms/dconf.py:363
 msgid "Tag Only"
 msgstr "Sadece Etiket"
 
-#: ../dtop/aqt/browser.py:528 ../dtop/aqt/editor.py:357
+#: ../dtop/aqt/browser.py:512 ../dtop/aqt/browser.py:840
+#: ../dtop/aqt/editor.py:357
 msgid "Tags"
 msgstr "Etiketler"
 
@@ -3538,19 +3610,11 @@ msgstr ""
 "AnkiWeb ile bağlantı zaman aşımına uğradı. Lütfen ağ bağlantınızı kontrol "
 "edin ve tekrar deneyin."
 
-#: ../dtop/aqt/browser.py:1933
-msgid ""
-"The current search terms will be added as a new item in the sidebar.\n"
-"Search name:"
-msgstr ""
-"Geçerli arama terimleri, kenar çubuğunda yeni bir öğe olarak eklenecektir.\n"
-"Arama adı:"
-
-#: ../dtop/aqt/deckconf.py:119
+#: ../dtop/aqt/deckconf.py:118
 msgid "The default configuration can't be removed."
 msgstr "Varsayılan yapılandırma kaldırılamaz."
 
-#: ../dtop/aqt/deckbrowser.py:261
+#: ../dtop/aqt/deckbrowser.py:252
 msgid "The default deck can't be deleted."
 msgstr "Varsayılan deste silinemez."
 
@@ -3570,22 +3634,14 @@ msgstr "İlk alan boş."
 msgid "The first field of the note type must be mapped."
 msgstr "Not türünün ilk alanı eşleştirilmelidir."
 
-#: ../dtop/aqt/utils.py:443
+#: ../dtop/aqt/utils.py:437
 #, python-format
 msgid "The following character can not be used: %s"
 msgstr "Aşağıdaki karakter kullanılamıyor: %s"
 
-#: ../dtop/aqt/reviewer.py:161
+#: ../dtop/aqt/reviewer.py:159
 msgid "The front of this card is empty. Please run Tools>Empty Cards."
 msgstr ""
-
-#: ../dtop/aqt/about.py:122
-msgid ""
-"The icons were obtained from various sources; please see the Anki source\n"
-"for credits."
-msgstr ""
-"Simgeler çeşitli kaynaklardan elde edilmiştir; Lütfen destekleyenler için \n"
-"Anki kaynağına bakın."
 
 #: ../dtop/aqt/addcards.py:176
 msgid ""
@@ -3656,13 +3712,13 @@ msgstr ""
 msgid "There must be at least one profile."
 msgstr "En az bir profil olmalı."
 
-#: ../dtop/aqt/browser.py:680
+#: ../dtop/aqt/browser.py:662
 msgid ""
 "This column can't be sorted on, but you can search for individual card "
 "types, such as 'card:1'."
 msgstr ""
 
-#: ../dtop/aqt/browser.py:684
+#: ../dtop/aqt/browser.py:666
 msgid ""
 "This column can't be sorted on, but you can search for specific decks by "
 "clicking on one on the left."
@@ -3727,7 +3783,7 @@ msgstr ""
 "Bu, mevcut koleksiyonunuzu silecer ve içe aktardığınız dosyadaki verilerle "
 "değiştirir. Emin misiniz?"
 
-#: ../dtop/aqt/browser.py:938
+#: ../dtop/aqt/browser.py:1006
 msgid "Time"
 msgstr "Zaman"
 
@@ -3770,7 +3826,7 @@ msgid ""
 msgstr ""
 "Normal programın dışında çalışmak için aşağıdaki Özel Eğitim'i tıklayın."
 
-#: ../dtop/anki/stats.py:145
+#: ../dtop/anki/stats.py:145 ../dtop/aqt/browser.py:810
 msgid "Today"
 msgstr "Bugün"
 
@@ -3783,6 +3839,10 @@ msgstr ""
 "Bugünün inceleme sınırına ulaşıldı, ancak gözden geçirilmek \n"
 "için bekleyen kartlar var. Optimum hafıza için, seçeneklerdeki \n"
 "günlük limiti arttırmayı düşünün."
+
+#: ../dtop/aqt/forms/browser.py:297
+msgid "Toggle Suspend"
+msgstr ""
 
 #: ../dtop/anki/stats.py:235 ../dtop/anki/stats.py:299
 #: ../dtop/anki/stats.py:380
@@ -3805,12 +3865,12 @@ msgstr "Toplam not"
 msgid "Treat input as regular expression"
 msgstr ""
 
-#: ../dtop/aqt/browser.py:938 ../dtop/aqt/modelchooser.py:26
+#: ../dtop/aqt/browser.py:1006 ../dtop/aqt/modelchooser.py:26
 #: ../dtop/aqt/forms/importing.py:93
 msgid "Type"
 msgstr "Tip"
 
-#: ../dtop/aqt/reviewer.py:317
+#: ../dtop/aqt/reviewer.py:318
 #, python-format
 msgid "Type answer: unknown field %s"
 msgstr "Cevap yazın: bilinmeyen alan %s"
@@ -3884,11 +3944,11 @@ msgstr ""
 msgid "When adding, default to current deck"
 msgstr ""
 
-#: ../dtop/aqt/forms/dconf.py:373
+#: ../dtop/aqt/forms/dconf.py:370
 msgid "When answer shown, replay both question and answer audio"
 msgstr ""
 
-#: ../dtop/aqt/browser.py:832
+#: ../dtop/aqt/browser.py:805
 msgid "Whole Collection"
 msgstr ""
 
@@ -3914,11 +3974,11 @@ msgstr ""
 msgid "You have a lot of decks. Please see %(a)s. %(b)s"
 msgstr ""
 
-#: ../dtop/aqt/reviewer.py:652
+#: ../dtop/aqt/reviewer.py:664
 msgid "You haven't recorded your voice yet."
 msgstr "Sesinizi henüz kaydetmediniz."
 
-#: ../dtop/aqt/browser.py:737
+#: ../dtop/aqt/browser.py:719
 msgid "You must have at least one column."
 msgstr "En az bir sütun olmalıdır."
 
@@ -3931,7 +3991,7 @@ msgstr "Genç"
 msgid "Young+Learn"
 msgstr ""
 
-#: ../dtop/aqt/deckconf.py:98
+#: ../dtop/aqt/deckconf.py:97
 msgid ""
 "Your changes will affect multiple decks. If you wish to change only the "
 "current deck, please add a new options group first."
@@ -4025,9 +4085,9 @@ msgid "d"
 msgstr ""
 
 #: ../dtop/aqt/customstudy.py:75 ../dtop/aqt/customstudy.py:79
-#: ../dtop/aqt/customstudy.py:82 ../dtop/aqt/forms/dconf.py:346
-#: ../dtop/aqt/forms/dconf.py:347 ../dtop/aqt/forms/dconf.py:355
-#: ../dtop/aqt/forms/dconf.py:364 ../dtop/aqt/forms/reschedule.py:74
+#: ../dtop/aqt/customstudy.py:82 ../dtop/aqt/forms/dconf.py:343
+#: ../dtop/aqt/forms/dconf.py:344 ../dtop/aqt/forms/dconf.py:352
+#: ../dtop/aqt/forms/dconf.py:361 ../dtop/aqt/forms/reschedule.py:74
 msgid "days"
 msgstr "günler"
 
@@ -4039,7 +4099,7 @@ msgstr "deste"
 msgid "deck life"
 msgstr ""
 
-#: ../dtop/aqt/browser.py:1535
+#: ../dtop/aqt/browser.py:1600
 msgid "duplicate"
 msgstr ""
 
@@ -4059,7 +4119,7 @@ msgstr "saat"
 msgid "hours past midnight"
 msgstr ""
 
-#: ../dtop/aqt/forms/dconf.py:361
+#: ../dtop/aqt/forms/dconf.py:358
 msgid "lapses"
 msgstr ""
 
@@ -4092,7 +4152,7 @@ msgstr ""
 msgid "reviews"
 msgstr "İncelemeler"
 
-#: ../dtop/aqt/forms/dconf.py:370
+#: ../dtop/aqt/forms/dconf.py:367
 msgid "seconds"
 msgstr "saniye"
 
