@@ -2,15 +2,15 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ankiqt_de_DE\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2017-08-10 21:52+1000\n"
-"PO-Revision-Date: 2017-08-08 11:18+0000\n"
+"POT-Creation-Date: 2017-08-12 17:05+1000\n"
+"PO-Revision-Date: 2017-08-12 14:05+0000\n"
 "Last-Translator: Tobias Predel <tobias.predel@gmail.com>\n"
 "Language-Team: oygau <oygau1010-lia@yahoo.com>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Launchpad-Export-Date: 2017-08-11 05:12+0000\n"
+"X-Launchpad-Export-Date: 2017-08-13 05:34+0000\n"
 "X-Generator: Launchpad (build 18446)\n"
 "Language: de\n"
 
@@ -27,7 +27,7 @@ msgstr " (aus)"
 msgid " (on)"
 msgstr " (ein)"
 
-#: ../dtop/aqt/deckbrowser.py:270
+#: ../dtop/aqt/deckbrowser.py:261
 #, python-format
 msgid " It has %d card."
 msgid_plural " It has %d cards."
@@ -46,8 +46,8 @@ msgstr " ↗"
 msgid " ↘"
 msgstr " ↘"
 
-#: ../dtop/aqt/forms/dconf.py:338 ../dtop/aqt/forms/dconf.py:350
-#: ../dtop/aqt/forms/dconf.py:351 ../dtop/aqt/forms/dconf.py:367
+#: ../dtop/aqt/forms/dconf.py:335 ../dtop/aqt/forms/dconf.py:347
+#: ../dtop/aqt/forms/dconf.py:348 ../dtop/aqt/forms/dconf.py:364
 msgid "%"
 msgstr "%"
 
@@ -70,12 +70,17 @@ msgstr "%(a)0.1fkB hochgeladen, %(b)0.1fkB heruntergeladen"
 msgid "%(a)0.1fs (%(b)s)"
 msgstr "%(a)0.1fs (%(b)s)"
 
-#: ../dtop/aqt/browser.py:1466
+#: ../dtop/aqt/browser.py:1531
 #, python-format
 msgid "%(a)d of %(b)d note updated"
 msgid_plural "%(a)d of %(b)d notes updated"
 msgstr[0] "%(a)d von %(b)d Notiz aktualisiert"
 msgstr[1] "%(a)d von %(b)d Notizen aktualisiert"
+
+#: ../dtop/aqt/browser.py:909
+#, python-format
+msgid "%(n)d: %(name)s"
+msgstr "%(n)d: %(name)s"
 
 #: ../dtop/anki/stats.py:380
 #, python-format
@@ -124,14 +129,14 @@ msgid_plural "%d cards studied in"
 msgstr[0] "%d Karte in"
 msgstr[1] "%d Karten in"
 
-#: ../dtop/aqt/deckconf.py:144
+#: ../dtop/aqt/deckconf.py:143
 #, python-format
 msgid "%d deck updated."
 msgid_plural "%d decks updated."
 msgstr[0] "%d Stapel wurde aktualisiert."
 msgstr[1] "%d Stapel wurden aktualisiert."
 
-#: ../dtop/aqt/browser.py:1513
+#: ../dtop/aqt/browser.py:1578
 #, python-format
 msgid "%d group"
 msgid_plural "%d groups"
@@ -152,7 +157,7 @@ msgid_plural "%d media files downloaded"
 msgstr[0] "%d veränderte Mediendatei wird heruntergeladen"
 msgstr[1] "%d veränderte Mediendateien werden heruntergeladen"
 
-#: ../dtop/aqt/browser.py:1514 ../dtop/aqt/browser.py:1520
+#: ../dtop/aqt/browser.py:1579 ../dtop/aqt/browser.py:1585
 #: ../dtop/aqt/fields.py:95 ../dtop/aqt/models.py:70
 #, python-format
 msgid "%d note"
@@ -167,7 +172,7 @@ msgid_plural "%d notes added"
 msgstr[0] "%d Notiz wurde hinzugefügt"
 msgstr[1] "%d Notizen wurden hinzugefügt"
 
-#: ../dtop/aqt/browser.py:1208
+#: ../dtop/aqt/browser.py:1275
 #, python-format
 msgid "%d note deleted."
 msgid_plural "%d notes deleted."
@@ -209,7 +214,7 @@ msgid_plural "%d reviews"
 msgstr[0] "%d Wiederholung"
 msgstr[1] "%d Wiederholungen"
 
-#: ../dtop/aqt/browser.py:596
+#: ../dtop/aqt/browser.py:579
 #, python-format
 msgid "%d selected"
 msgid_plural "%d selected"
@@ -358,99 +363,111 @@ msgstr "%ss"
 msgid "%sy"
 msgstr "%s J."
 
-#: ../dtop/aqt/forms/main.py:134
+#: ../dtop/aqt/forms/main.py:131
 msgid "&About..."
 msgstr "&Über …"
 
-#: ../dtop/aqt/forms/main.py:128
+#: ../dtop/aqt/forms/main.py:125
 msgid "&Add-ons"
 msgstr "Er&weiterungen"
 
-#: ../dtop/aqt/forms/main.py:141
+#: ../dtop/aqt/forms/main.py:138
 msgid "&Browse and Install..."
 msgstr "Erweiterungen durchstöbern und installieren"
 
-#: ../dtop/aqt/forms/main.py:142
+#: ../dtop/aqt/forms/browser.py:253
+msgid "&Cards"
+msgstr "&Karten"
+
+#: ../dtop/aqt/forms/main.py:139
 msgid "&Check Database..."
 msgstr "Datenbank  &überprüfen …"
 
-#: ../dtop/aqt/forms/browser.py:283
+#: ../dtop/aqt/forms/browser.py:277
 msgid "&Cram..."
 msgstr "&Pauken …"
 
-#: ../dtop/aqt/forms/browser.py:258 ../dtop/aqt/forms/main.py:125
+#: ../dtop/aqt/forms/browser.py:250 ../dtop/aqt/forms/main.py:122
 msgid "&Edit"
 msgstr "&Bearbeiten"
 
-#: ../dtop/aqt/forms/main.py:147
+#: ../dtop/aqt/forms/main.py:144
 msgid "&Export..."
 msgstr "&Export …"
 
-#: ../dtop/aqt/forms/main.py:126
+#: ../dtop/aqt/forms/main.py:123
 msgid "&File"
 msgstr "&Datei"
 
-#: ../dtop/aqt/forms/browser.py:267
+#: ../dtop/aqt/forms/browser.py:262
 msgid "&Find"
 msgstr "S&uchen"
 
-#: ../dtop/aqt/forms/browser.py:259
+#: ../dtop/aqt/forms/browser.py:251
 msgid "&Go"
 msgstr "&Gehe zu"
 
-#: ../dtop/aqt/forms/browser.py:275
+#: ../dtop/aqt/forms/browser.py:270
 msgid "&Guide"
 msgstr "&Anleitung"
 
-#: ../dtop/aqt/forms/main.py:143
+#: ../dtop/aqt/forms/main.py:140
 msgid "&Guide..."
 msgstr "&Anleitung …"
 
-#: ../dtop/aqt/forms/browser.py:260 ../dtop/aqt/forms/main.py:124
+#: ../dtop/aqt/forms/browser.py:252 ../dtop/aqt/forms/main.py:121
 msgid "&Help"
 msgstr "&Hilfe"
 
-#: ../dtop/aqt/forms/main.py:149
+#: ../dtop/aqt/forms/main.py:146
 msgid "&Import..."
 msgstr "&Import …"
 
-#: ../dtop/aqt/forms/browser.py:266
+#: ../dtop/aqt/forms/browser.py:291
+msgid "&Info..."
+msgstr "&Info"
+
+#: ../dtop/aqt/forms/browser.py:261
 msgid "&Invert Selection"
 msgstr "Auswahl &umkehren"
 
-#: ../dtop/aqt/forms/browser.py:271
+#: ../dtop/aqt/forms/browser.py:266
 msgid "&Next Card"
 msgstr "&Nächste Karte"
 
-#: ../dtop/aqt/forms/main.py:139
+#: ../dtop/aqt/forms/browser.py:255
+msgid "&Notes"
+msgstr "&Notizen"
+
+#: ../dtop/aqt/forms/main.py:136
 msgid "&Open Add-ons Folder..."
 msgstr "Erweiterungsordner &öffnen …"
 
-#: ../dtop/aqt/forms/main.py:131
+#: ../dtop/aqt/forms/main.py:128
 msgid "&Preferences..."
 msgstr "&Einstellungen …"
 
-#: ../dtop/aqt/forms/browser.py:273
+#: ../dtop/aqt/forms/browser.py:268
 msgid "&Previous Card"
 msgstr "&Vorherige Karte"
 
-#: ../dtop/aqt/forms/browser.py:261
+#: ../dtop/aqt/forms/browser.py:256
 msgid "&Reschedule..."
 msgstr "&Neu planen …"
 
-#: ../dtop/aqt/forms/main.py:140
+#: ../dtop/aqt/forms/main.py:137
 msgid "&Support Anki..."
 msgstr "Anki unter&stützen …"
 
-#: ../dtop/aqt/forms/main.py:145
+#: ../dtop/aqt/forms/main.py:142
 msgid "&Switch Profile..."
 msgstr "Profil &wechseln …"
 
-#: ../dtop/aqt/forms/main.py:127
+#: ../dtop/aqt/forms/main.py:124
 msgid "&Tools"
 msgstr "&Werkzeuge"
 
-#: ../dtop/aqt/forms/browser.py:264 ../dtop/aqt/forms/main.py:135
+#: ../dtop/aqt/forms/browser.py:259 ../dtop/aqt/forms/main.py:132
 msgid "&Undo"
 msgstr "&Rückgängig"
 
@@ -472,24 +489,24 @@ msgstr "(Notiz gelöscht)"
 msgid "(end)"
 msgstr "(Ende)"
 
-#: ../dtop/aqt/browser.py:307
+#: ../dtop/aqt/browser.py:302
 msgid "(filtered)"
 msgstr "(in Auswahlstapel)"
 
-#: ../dtop/aqt/browser.py:275
+#: ../dtop/aqt/browser.py:270
 msgid "(learning)"
 msgstr "(lernen)"
 
-#: ../dtop/aqt/browser.py:273 ../dtop/aqt/browser.py:279
+#: ../dtop/aqt/browser.py:268 ../dtop/aqt/browser.py:274
 msgid "(new)"
 msgstr "(neu)"
 
-#: ../dtop/aqt/deckconf.py:165
+#: ../dtop/aqt/deckconf.py:164
 #, python-format
 msgid "(parent limit: %d)"
 msgstr "(Grenzwert des übergeordneten Stapels: %d)"
 
-#: ../dtop/aqt/browser.py:1151
+#: ../dtop/aqt/browser.py:1218
 msgid "(please select 1 card)"
 msgstr "(bitte 1 Karte auswählen)"
 
@@ -507,11 +524,11 @@ msgstr ""
 "Sicherungskopie wiederhergestellt werden sollen, dazu bitte den Abschnitt "
 "»Sicherungskopien« im Benutzerhandbuch lesen."
 
-#: ../dtop/aqt/forms/main.py:152
+#: ../dtop/aqt/forms/main.py:149
 msgid "/"
 msgstr "."
 
-#: ../dtop/aqt/browser.py:961
+#: ../dtop/aqt/browser.py:1029
 msgid "0d"
 msgstr "0d"
 
@@ -580,7 +597,7 @@ msgstr "<a href='%s'>Internetseite besuchen</a>"
 msgid "<b>%(pct)d%%</b> (%(x)s of %(y)s)"
 msgstr "<b>%(pct)d%%</b> (%(x)s von %(y)s)"
 
-#: ../dtop/aqt/browser.py:942
+#: ../dtop/aqt/browser.py:1010
 msgid "<b>%Y-%m-%d</b> @ %H:%M"
 msgstr "<b>%d.%m.%Y</b> @ %H:%M"
 
@@ -663,7 +680,7 @@ msgstr "<ignoriert>"
 msgid "<non-unicode text>"
 msgstr "<kein Unicode>"
 
-#: ../dtop/aqt/browser.py:541
+#: ../dtop/aqt/browser.py:524
 msgid "<type here to search; hit enter to show current deck>"
 msgstr ""
 "<hier Suchbegriff einfügen; Eingabetaste zeigt alle Karten des aktiven "
@@ -673,7 +690,7 @@ msgstr ""
 msgid "A PDF file was saved to your desktop."
 msgstr "Eine PDF-Datei wurde auf Ihrem Desktop gespeichert."
 
-#: ../dtop/aqt/about.py:127
+#: ../dtop/aqt/about.py:124
 msgid ""
 "A big thanks to all the people who have provided suggestions, bug reports "
 "and donations."
@@ -722,10 +739,10 @@ msgid "About Anki"
 msgstr "Über Anki"
 
 #: ../dtop/aqt/addcards.py:23 ../dtop/aqt/addcards.py:57
-#: ../dtop/aqt/browser.py:1828 ../dtop/aqt/deckconf.py:71
-#: ../dtop/aqt/models.py:35 ../dtop/aqt/studydeck.py:30
-#: ../dtop/aqt/toolbar.py:34 ../dtop/aqt/forms/addcards.py:60
-#: ../dtop/aqt/forms/fields.py:98 ../dtop/aqt/forms/profiles.py:75
+#: ../dtop/aqt/deckconf.py:70 ../dtop/aqt/models.py:35
+#: ../dtop/aqt/studydeck.py:30 ../dtop/aqt/toolbar.py:34
+#: ../dtop/aqt/forms/addcards.py:57 ../dtop/aqt/forms/fields.py:98
+#: ../dtop/aqt/forms/profiles.py:75
 msgid "Add"
 msgstr "Hinzufügen"
 
@@ -749,10 +766,6 @@ msgstr "Medien hinzufügen"
 msgid "Add New Deck (Ctrl+N)"
 msgstr "Neuen Stapel hinzufügen (Strg+N)"
 
-#: ../dtop/aqt/browser.py:1829
-msgid "Add Note (Ctrl+E)"
-msgstr "Notiz hinzufügen (Strg+E)"
-
 #: ../dtop/aqt/forms/addmodel.py:41
 msgid "Add Note Type"
 msgstr "Notiztyp hinzufügen"
@@ -761,13 +774,21 @@ msgstr "Notiztyp hinzufügen"
 msgid "Add Reverse"
 msgstr "Gegenrichtung hinzufügen"
 
-#: ../dtop/aqt/browser.py:1267 ../dtop/aqt/browser.py:1838
+#: ../dtop/aqt/browser.py:1334
 msgid "Add Tags"
 msgstr "Schlagworte hinzufügen"
+
+#: ../dtop/aqt/forms/browser.py:293
+msgid "Add Tags..."
+msgstr "Schlagwörter hinzufügen..."
 
 #: ../dtop/aqt/forms/addfield.py:76
 msgid "Add to:"
 msgstr "Hinzufügen zu:"
+
+#: ../dtop/aqt/forms/browser.py:301
+msgid "Add..."
+msgstr "&Hinzufügen..."
 
 #: ../dtop/aqt/models.py:176
 #, python-format
@@ -779,7 +800,7 @@ msgstr "Hinzufügen: %s"
 msgid "Added"
 msgstr "Hinzugefügt"
 
-#: ../dtop/aqt/browser.py:834
+#: ../dtop/aqt/browser.py:812
 msgid "Added Today"
 msgstr "Heute hinzugefügt"
 
@@ -788,11 +809,11 @@ msgstr "Heute hinzugefügt"
 msgid "Added duplicate with first field: %s"
 msgstr "Doppeltes zu %s hinzugefügt"
 
-#: ../dtop/aqt/reviewer.py:518
+#: ../dtop/aqt/reviewer.py:519
 msgid "Again"
 msgstr "Nochmal"
 
-#: ../dtop/aqt/browser.py:836
+#: ../dtop/aqt/browser.py:814
 msgid "Again Today"
 msgstr "Heute fehlgeschlagen"
 
@@ -801,11 +822,15 @@ msgstr "Heute fehlgeschlagen"
 msgid "Again count: %s"
 msgstr "Falsch: %s"
 
+#: ../dtop/aqt/browser.py:903
+msgid "All Card Types"
+msgstr "Alle Kartentypen"
+
 #: ../dtop/aqt/exporting.py:32
 msgid "All Decks"
 msgstr "Alle Stapel"
 
-#: ../dtop/aqt/browser.py:1435
+#: ../dtop/aqt/browser.py:1500
 msgid "All Fields"
 msgstr "Alle Felder"
 
@@ -900,7 +925,7 @@ msgstr ""
 "melden<br>\n"
 "unter Angabe der folgenden Informationen:"
 
-#: ../dtop/aqt/forms/main.py:123 ../dtop/aqt/forms/setgroup.py:35
+#: ../dtop/aqt/forms/main.py:120 ../dtop/aqt/forms/setgroup.py:35
 #: ../dtop/aqt/forms/setlang.py:36
 msgid "Anki"
 msgstr "Anki"
@@ -909,7 +934,7 @@ msgstr "Anki"
 msgid "Anki 2.0 Deck"
 msgstr "Anki 2.0-Stapel"
 
-#: ../dtop/anki/exporting.py:249
+#: ../dtop/anki/exporting.py:252
 msgid "Anki Deck Package"
 msgstr "Anki-Kartenpaket"
 
@@ -976,7 +1001,7 @@ msgstr ""
 msgid "AnkiWeb is under maintenance. Please try again in a few minutes."
 msgstr "AnkiWeb wird gerade gewartet. Bitte später erneut versuchen."
 
-#: ../dtop/aqt/browser.py:516
+#: ../dtop/aqt/browser.py:500
 msgid "Answer"
 msgstr "Antwort"
 
@@ -1005,7 +1030,11 @@ msgstr ""
 "Ein Antiviren- oder Firewall-Programm verhindert, dass Anki auf das Internet "
 "zugreifen kann."
 
-#: ../dtop/aqt/browser.py:1770
+#: ../dtop/aqt/browser.py:833
+msgid "Any Flag"
+msgstr "Alle Flaggenkennzeichnungen"
+
+#: ../dtop/aqt/browser.py:1832
 msgid ""
 "Any cards mapped to nothing will be deleted. If a note has no remaining "
 "cards, it will be lost. Are you sure you want to continue?"
@@ -1018,7 +1047,7 @@ msgstr ""
 msgid "Appeared twice in file: %s"
 msgstr "Doppelt vorhanden in Datei: %s"
 
-#: ../dtop/aqt/deckbrowser.py:274
+#: ../dtop/aqt/deckbrowser.py:265
 #, python-format
 msgid "Are you sure you wish to delete %s?"
 msgstr "%s wirklich löschen?"
@@ -1027,11 +1056,11 @@ msgstr "%s wirklich löschen?"
 msgid "At least one card type is required."
 msgstr "Mindestens ein Kartentyp muss vorhanden sein."
 
-#: ../dtop/aqt/deckconf.py:243 ../dtop/aqt/dyndeckconf.py:111
+#: ../dtop/aqt/deckconf.py:242 ../dtop/aqt/dyndeckconf.py:111
 msgid "At least one step is required."
 msgstr "Mindestens ein Schritt ist erforderlich."
 
-#: ../dtop/aqt/forms/dconf.py:372
+#: ../dtop/aqt/forms/dconf.py:369
 msgid "Automatically play audio"
 msgstr "Audiodateien automatisch abspielen"
 
@@ -1094,20 +1123,21 @@ msgstr "Einfach (beide Richtungen)"
 msgid "Basic (optional reversed card)"
 msgstr "Einfach (eine oder zwei Richtungen)"
 
+#: ../dtop/aqt/browser.py:831 ../dtop/aqt/reviewer.py:574
+#: ../dtop/aqt/forms/browser.py:313
+msgid "Blue Flag"
+msgstr "Blaue Flagge"
+
 #: ../dtop/aqt/addons.py:156 ../dtop/aqt/toolbar.py:35
 msgid "Browse"
 msgstr "Durchsuchen"
 
-#: ../dtop/aqt/forms/browser.py:254
-msgid "Browser"
-msgstr "Browser"
-
-#: ../dtop/aqt/browser.py:592
+#: ../dtop/aqt/browser.py:575
 #, python-format
-msgid "Browser (%(cur)d card shown; %(sel)s)"
-msgid_plural "Browser (%(cur)d cards shown; %(sel)s)"
-msgstr[0] "Browser (%(cur)d Karte gezeigt; %(sel)s)"
-msgstr[1] "Browser (%(cur)d Karten gezeigt; %(sel)s)"
+msgid "Browse (%(cur)d card shown; %(sel)s)"
+msgid_plural "Browse (%(cur)d cards shown; %(sel)s)"
+msgstr[0] "Durchstöbern (%(cur)d Karte angezeigt; %(sel)s)"
+msgstr[1] "Durchstöbern (%(cur)d Karten angezeigt; %(sel)s)"
 
 #: ../dtop/aqt/forms/browserdisp.py:66
 msgid "Browser Appearance"
@@ -1125,33 +1155,29 @@ msgstr "Browsereinstellungen"
 msgid "Build"
 msgstr "Erstellen"
 
-#: ../dtop/aqt/browser.py:1839
-msgid "Bulk Add Tags (Ctrl+Shift+A)"
-msgstr "Schlagworte stapelweise hinzufügen (Strg+Umschalt+A)"
+#: ../dtop/aqt/browser.py:826
+msgid "Buried"
+msgstr "Begraben"
 
-#: ../dtop/aqt/browser.py:1841
-msgid "Bulk Remove Tags (Ctrl+Shift+D)"
-msgstr "Schlagworte stapelweise löschen (Strg+Umschalt+D)"
-
-#: ../dtop/aqt/reviewer.py:635 ../dtop/aqt/reviewer.py:641
+#: ../dtop/aqt/reviewer.py:647 ../dtop/aqt/reviewer.py:653
 msgid "Bury"
 msgstr "Zurückstellen"
 
-#: ../dtop/aqt/reviewer.py:570
+#: ../dtop/aqt/reviewer.py:577
 msgid "Bury Card"
 msgstr "Karte zurückstellen"
 
-#: ../dtop/aqt/reviewer.py:571
+#: ../dtop/aqt/reviewer.py:578
 msgid "Bury Note"
 msgstr "Notiz zurückstellen"
 
-#: ../dtop/aqt/forms/dconf.py:345
+#: ../dtop/aqt/forms/dconf.py:342
 msgid "Bury related new cards until the next day"
 msgstr ""
 "Verwandte neue Karten nicht am selben Tag lernen, sondern bis zum Folgetag "
 "zurückstellen"
 
-#: ../dtop/aqt/forms/dconf.py:356
+#: ../dtop/aqt/forms/dconf.py:353
 msgid "Bury related reviews until the next day"
 msgstr ""
 "Verwandte Karten nicht am selben Tag wiederholen, sondern bis zum Folgetag "
@@ -1168,11 +1194,11 @@ msgstr ""
 " das Trennzeichen nicht korrekt erkennen, bitte hier eingeben.\n"
 "Für ein Tabulatorzeichen bitte folgendes verwenden: \\t."
 
-#: ../dtop/aqt/sound.py:20 ../dtop/aqt/sync.py:240 ../dtop/aqt/sync.py:260
+#: ../dtop/aqt/sound.py:19 ../dtop/aqt/sync.py:240 ../dtop/aqt/sync.py:260
 msgid "Cancel"
 msgstr "Abbrechen"
 
-#: ../dtop/aqt/browser.py:517
+#: ../dtop/aqt/browser.py:501
 msgid "Card"
 msgstr "Karte"
 
@@ -1201,22 +1227,21 @@ msgstr "Karte 2: Rückwärts"
 msgid "Card ID"
 msgstr "Kartenkennung"
 
-#: ../dtop/aqt/browser.py:1831
-msgid "Card Info (Ctrl+Shift+I)"
-msgstr "Kartendetails (Strg+Umschalt+I)"
-
-#: ../dtop/aqt/forms/browser.py:286
+#: ../dtop/aqt/forms/browser.py:280
 msgid "Card List"
 msgstr "Kartenübersicht"
+
+#: ../dtop/aqt/browser.py:818
+msgid "Card State"
+msgstr "Kartenstatus"
 
 #: ../dtop/anki/stats.py:58
 msgid "Card Type"
 msgstr "Kartentyp"
 
-#: ../dtop/aqt/clayout.py:98
-#, python-format
-msgid "Card Type %(n)d of %(total)d: %(name)s"
-msgstr "Kartentyp %(n)d von %(total)d: %(name)s"
+#: ../dtop/aqt/forms/clayout_top.py:54
+msgid "Card Type:"
+msgstr "Kartentyp:"
 
 #: ../dtop/aqt/clayout.py:31
 msgid "Card Types"
@@ -1227,15 +1252,15 @@ msgstr "Kartentypen"
 msgid "Card Types for %s"
 msgstr "Kartentypen für %s"
 
-#: ../dtop/aqt/reviewer.py:638
+#: ../dtop/aqt/reviewer.py:650
 msgid "Card buried."
 msgstr "Karte zurückgestellt."
 
-#: ../dtop/aqt/reviewer.py:617
+#: ../dtop/aqt/reviewer.py:629
 msgid "Card suspended."
 msgstr "Karte wurde ausgesetzt."
 
-#: ../dtop/aqt/reviewer.py:558
+#: ../dtop/aqt/reviewer.py:559
 msgid "Card was a leech."
 msgstr "Karte war eine Lernbremse."
 
@@ -1248,7 +1273,7 @@ msgstr "Karten"
 msgid "Cards Types"
 msgstr "Kartenstatus"
 
-#: ../dtop/aqt/browser.py:1232
+#: ../dtop/aqt/browser.py:1299
 msgid "Cards can't be manually moved into a filtered deck."
 msgstr ""
 "Karten können nicht manuell in einen Auswahlstapel verschoben werden."
@@ -1275,17 +1300,20 @@ msgstr "Zentriert"
 msgid "Change"
 msgstr "Ändern"
 
-#: ../dtop/aqt/browser.py:1693
+#: ../dtop/aqt/browser.py:1755
 #, python-format
 msgid "Change %s to:"
 msgstr "Ändere %s in:"
 
-#: ../dtop/aqt/browser.py:1226 ../dtop/aqt/browser.py:1235
-#: ../dtop/aqt/browser.py:1836
+#: ../dtop/aqt/browser.py:1293 ../dtop/aqt/browser.py:1302
 msgid "Change Deck"
 msgstr "Verschieben"
 
-#: ../dtop/aqt/browser.py:1776 ../dtop/aqt/forms/changemodel.py:106
+#: ../dtop/aqt/forms/browser.py:303
+msgid "Change Deck..."
+msgstr "Stapel wechseln..."
+
+#: ../dtop/aqt/browser.py:1838 ../dtop/aqt/forms/changemodel.py:106
 msgid "Change Note Type"
 msgstr "Notiztyp ändern"
 
@@ -1293,7 +1321,7 @@ msgstr "Notiztyp ändern"
 msgid "Change Note Type (Ctrl+N)"
 msgstr "Notiztyp ändern (Strg+N)"
 
-#: ../dtop/aqt/forms/browser.py:277
+#: ../dtop/aqt/forms/browser.py:272
 msgid "Change Note Type..."
 msgstr "Notiztyp ändern …"
 
@@ -1301,7 +1329,7 @@ msgstr "Notiztyp ändern …"
 msgid "Change deck depending on note type"
 msgstr "Stapel abhängig vom Notiztyp zuweisen"
 
-#: ../dtop/aqt/browser.py:522
+#: ../dtop/aqt/browser.py:506
 msgid "Changed"
 msgstr "Karteninfo geändert"
 
@@ -1317,11 +1345,11 @@ msgstr[1] ""
 "Die nachstehenden Änderungen werden %(cnt)d Notizen betreffen, die diesen "
 "Kartentyp verwenden."
 
-#: ../dtop/aqt/forms/main.py:137
+#: ../dtop/aqt/forms/main.py:134
 msgid "Check &Media..."
 msgstr "&Medien überprüfen …"
 
-#: ../dtop/aqt/forms/main.py:138
+#: ../dtop/aqt/forms/main.py:135
 msgid "Check the files in the media directory"
 msgstr "Überprüfe die Dateien im Medienordner"
 
@@ -1345,13 +1373,21 @@ msgstr "Notiztyp wählen"
 msgid "Choose Tags"
 msgstr "Schlagworte auswählen"
 
+#: ../dtop/aqt/forms/browser.py:305
+msgid "Clear Flag"
+msgstr "Flaggenkennzeichnung entfernen"
+
+#: ../dtop/aqt/browser.py:842
+msgid "Clear Unused"
+msgstr "Unbenutzte entfernen"
+
 #: ../dtop/aqt/models.py:181
 #, python-format
 msgid "Clone: %s"
 msgstr "Klone: %s"
 
 #: ../dtop/aqt/addcards.py:62 ../dtop/aqt/clayout.py:227
-#: ../dtop/aqt/forms/browser.py:295
+#: ../dtop/aqt/forms/browser.py:289
 msgid "Close"
 msgstr "Schließen"
 
@@ -1381,7 +1417,7 @@ msgstr "Doppelpunkt"
 msgid "Comma"
 msgstr "Komma"
 
-#: ../dtop/aqt/forms/main.py:132
+#: ../dtop/aqt/forms/main.py:129
 msgid "Configure interface language and options"
 msgstr "Menüsprache und Optionen anpassen"
 
@@ -1410,7 +1446,7 @@ msgstr ""
 msgid "Continue"
 msgstr "Fortsetzen"
 
-#: ../dtop/aqt/editor.py:795 ../dtop/aqt/webview.py:134
+#: ../dtop/aqt/editor.py:795 ../dtop/aqt/webview.py:138
 msgid "Copy"
 msgstr "Kopieren"
 
@@ -1445,11 +1481,11 @@ msgstr "Konnte Datei nicht speichern: %s"
 msgid "Cram"
 msgstr "Pauken"
 
-#: ../dtop/aqt/deckbrowser.py:286
+#: ../dtop/aqt/deckbrowser.py:277
 msgid "Create Deck"
 msgstr "Stapel erstellen"
 
-#: ../dtop/aqt/forms/main.py:154
+#: ../dtop/aqt/forms/main.py:151
 msgid "Create Filtered Deck..."
 msgstr "Auswahlstapel erstellen …"
 
@@ -1457,88 +1493,120 @@ msgstr "Auswahlstapel erstellen …"
 msgid "Create scalable images with dvisvgm"
 msgstr "Skalierbare Vektorgrafiken mit dvisvgm erzeugen"
 
-#: ../dtop/aqt/browser.py:520
+#: ../dtop/aqt/browser.py:504
 msgid "Created"
 msgstr "Erstellt"
 
-#: ../dtop/aqt/forms/browser.py:263
-msgid "Ctrl+A"
-msgstr "Strg+A"
+#: ../dtop/aqt/forms/browser.py:306
+msgid "Ctrl+0"
+msgstr "Strg+0"
 
-#: ../dtop/aqt/forms/browser.py:282
+#: ../dtop/aqt/forms/browser.py:308
+msgid "Ctrl+1"
+msgstr "Strg+1"
+
+#: ../dtop/aqt/forms/browser.py:310
+msgid "Ctrl+2"
+msgstr "Strg+2"
+
+#: ../dtop/aqt/forms/browser.py:312
+msgid "Ctrl+3"
+msgstr "Strg+3"
+
+#: ../dtop/aqt/forms/browser.py:314
+msgid "Ctrl+4"
+msgstr "Strg+4"
+
+#: ../dtop/aqt/forms/browser.py:258
+msgid "Ctrl+Alt+A"
+msgstr "Strg+Alt+A"
+
+#: ../dtop/aqt/forms/browser.py:276
 msgid "Ctrl+Alt+F"
 msgstr "Strg+Alt+F"
 
-#: ../dtop/aqt/forms/main.py:136
+#: ../dtop/aqt/forms/main.py:133
 msgid "Ctrl+Alt+Z"
 msgstr "Strg+Alt+Z"
 
-#: ../dtop/aqt/deckchooser.py:30
+#: ../dtop/aqt/deckchooser.py:30 ../dtop/aqt/forms/browser.py:304
 msgid "Ctrl+D"
 msgstr "Strg+D"
 
-#: ../dtop/aqt/browser.py:1842
-msgid "Ctrl+Delete"
+#: ../dtop/aqt/forms/browser.py:300
+msgid "Ctrl+Del"
 msgstr "Strg+Entf"
 
-#: ../dtop/aqt/forms/main.py:148
+#: ../dtop/aqt/forms/browser.py:302 ../dtop/aqt/forms/main.py:145
 msgid "Ctrl+E"
 msgstr "Strg+E"
 
-#: ../dtop/aqt/forms/browser.py:268
+#: ../dtop/aqt/forms/browser.py:263
 msgid "Ctrl+F"
 msgstr "Strg+F"
 
-#: ../dtop/aqt/forms/main.py:150
+#: ../dtop/aqt/forms/main.py:147
 msgid "Ctrl+I"
 msgstr "Strg+I"
 
-#: ../dtop/aqt/modelchooser.py:32 ../dtop/aqt/forms/browser.py:272
+#: ../dtop/aqt/forms/browser.py:298
+msgid "Ctrl+J"
+msgstr "Strg+J"
+
+#: ../dtop/aqt/modelchooser.py:32 ../dtop/aqt/forms/browser.py:267
 msgid "Ctrl+N"
 msgstr "Strg+N"
 
-#: ../dtop/aqt/forms/browser.py:274 ../dtop/aqt/forms/main.py:133
+#: ../dtop/aqt/forms/browser.py:269 ../dtop/aqt/forms/main.py:130
 msgid "Ctrl+P"
 msgstr "Strg+P"
 
-#: ../dtop/aqt/forms/main.py:130
+#: ../dtop/aqt/forms/main.py:127
 msgid "Ctrl+Q"
 msgstr "Strg+Q"
 
-#: ../dtop/aqt/forms/browser.py:270
+#: ../dtop/aqt/forms/browser.py:294
+msgid "Ctrl+Shift+A"
+msgstr "Strg+Umschalt+A"
+
+#: ../dtop/aqt/forms/browser.py:296
+msgid "Ctrl+Shift+D"
+msgstr "Strg+Umschalt+D"
+
+#: ../dtop/aqt/forms/browser.py:279
 msgid "Ctrl+Shift+F"
 msgstr "Strg+Umschalt+F"
 
-#: ../dtop/aqt/forms/browser.py:287
+#: ../dtop/aqt/forms/browser.py:292
+msgid "Ctrl+Shift+I"
+msgstr "Strg+Umschalt+I"
+
+#: ../dtop/aqt/forms/browser.py:281
 msgid "Ctrl+Shift+L"
 msgstr "Strg+Umschalt+L"
 
-#: ../dtop/aqt/forms/browser.py:278
+#: ../dtop/aqt/forms/browser.py:273
 msgid "Ctrl+Shift+M"
 msgstr "Strg+Umschalt+M"
 
-#: ../dtop/aqt/forms/browser.py:280 ../dtop/aqt/forms/main.py:157
+#: ../dtop/aqt/forms/browser.py:265 ../dtop/aqt/forms/main.py:154
 msgid "Ctrl+Shift+N"
 msgstr "Strg+Umschalt+N"
 
-#: ../dtop/aqt/browser.py:408 ../dtop/aqt/forms/browser.py:257
-#: ../dtop/aqt/forms/main.py:146
+#: ../dtop/aqt/browser.py:397 ../dtop/aqt/forms/browser.py:248
+#: ../dtop/aqt/forms/main.py:143
 msgid "Ctrl+Shift+P"
 msgstr "Strg+Umschalt+P"
 
-#: ../dtop/aqt/forms/browser.py:285
-msgid "Ctrl+Shift+R"
-msgstr "Strg+Umschalt+R"
-
-#: ../dtop/aqt/forms/browser.py:290
+#: ../dtop/aqt/forms/browser.py:284
 msgid "Ctrl+Shift+S"
 msgstr "Strg+Umschalt+S"
 
-#: ../dtop/aqt/forms/browser.py:296
+#: ../dtop/aqt/forms/browser.py:290
 msgid "Ctrl+W"
 msgstr "Strg+W"
 
-#: ../dtop/aqt/forms/browser.py:265
+#: ../dtop/aqt/forms/browser.py:260
 msgid "Ctrl+Z"
 msgstr "Strg+Z"
 
@@ -1559,7 +1627,7 @@ msgstr "Antworten insgesamt"
 msgid "Cumulative Cards"
 msgstr "Wiederholungen insgesamt"
 
-#: ../dtop/aqt/browser.py:833
+#: ../dtop/aqt/browser.py:806
 msgid "Current Deck"
 msgstr "Aktueller Stapel"
 
@@ -1587,7 +1655,7 @@ msgstr "Ausschneiden"
 msgid "Database rebuilt and optimized."
 msgstr "Datenbank neu generiert und optimiert."
 
-#: ../dtop/aqt/browser.py:936
+#: ../dtop/aqt/browser.py:1004
 msgid "Date"
 msgstr "Datum"
 
@@ -1603,7 +1671,7 @@ msgstr "Legitimation aufheben"
 msgid "Debug Console"
 msgstr "Fehlerkonsole"
 
-#: ../dtop/anki/stats.py:60 ../dtop/aqt/browser.py:518
+#: ../dtop/anki/stats.py:60 ../dtop/aqt/browser.py:502
 #: ../dtop/aqt/deckbrowser.py:132 ../dtop/aqt/deckchooser.py:25
 #: ../dtop/aqt/forms/importing.py:94
 msgid "Deck"
@@ -1617,7 +1685,7 @@ msgstr "Stapel mit gewähltem Kartentyp überschreiben..."
 msgid "Deck will be imported when a profile is opened."
 msgstr "Der Stapel wird importiert, sobald ein Profil geöffnet wird."
 
-#: ../dtop/aqt/toolbar.py:33
+#: ../dtop/aqt/browser.py:887 ../dtop/aqt/toolbar.py:33
 msgid "Decks"
 msgstr "Stapel"
 
@@ -1635,9 +1703,9 @@ msgstr "Standard"
 msgid "Delays until reviews are shown again."
 msgstr "Zeit, bis Karten erneut angezeigt werden."
 
-#: ../dtop/aqt/browser.py:1842 ../dtop/aqt/deckbrowser.py:219
-#: ../dtop/aqt/deckconf.py:73 ../dtop/aqt/models.py:39
-#: ../dtop/aqt/reviewer.py:625 ../dtop/aqt/forms/fields.py:99
+#: ../dtop/aqt/deckbrowser.py:210 ../dtop/aqt/deckconf.py:72
+#: ../dtop/aqt/models.py:39 ../dtop/aqt/reviewer.py:637
+#: ../dtop/aqt/forms/browser.py:299 ../dtop/aqt/forms/fields.py:99
 #: ../dtop/aqt/forms/profiles.py:77
 msgid "Delete"
 msgstr "Löschen"
@@ -1651,7 +1719,7 @@ msgstr "%s löschen?"
 msgid "Delete Cards"
 msgstr "Karten löschen"
 
-#: ../dtop/aqt/deckbrowser.py:262
+#: ../dtop/aqt/deckbrowser.py:253
 msgid "Delete Deck"
 msgstr "Stapel löschen"
 
@@ -1659,15 +1727,15 @@ msgstr "Stapel löschen"
 msgid "Delete Empty"
 msgstr "Leere Karten entfernen"
 
-#: ../dtop/aqt/reviewer.py:574
+#: ../dtop/aqt/reviewer.py:581
 msgid "Delete Note"
 msgstr "Notiz löschen"
 
-#: ../dtop/aqt/browser.py:1184
+#: ../dtop/aqt/browser.py:1251
 msgid "Delete Notes"
 msgstr "Notizen löschen"
 
-#: ../dtop/aqt/browser.py:1277
+#: ../dtop/aqt/browser.py:1344
 msgid "Delete Tags"
 msgstr "Schlagworte löschen"
 
@@ -1752,11 +1820,11 @@ msgstr ""
 "Wenn dieser Stapel entfernt wird, werden alle verbleibenden Karten wieder "
 "ihrem Heimatstapel zugeführt."
 
-#: ../dtop/aqt/forms/dconf.py:376
+#: ../dtop/aqt/forms/dconf.py:373
 msgid "Description"
 msgstr "Beschreibung"
 
-#: ../dtop/aqt/forms/dconf.py:375
+#: ../dtop/aqt/forms/dconf.py:372
 msgid "Description to show on study screen (current deck only):"
 msgstr "Beschreibung auf dem Lernbildschirm (nur für ausgewählten Stapel):"
 
@@ -1777,8 +1845,8 @@ msgstr "Herunterladen erfolgreich. Bitte Anki neu starten."
 msgid "Downloading from AnkiWeb..."
 msgstr "Von AnkiWeb herunterladen  …"
 
-#: ../dtop/anki/stats.py:44 ../dtop/aqt/browser.py:523
-#: ../dtop/aqt/browser.py:840 ../dtop/aqt/deckbrowser.py:132
+#: ../dtop/anki/stats.py:44 ../dtop/aqt/browser.py:507
+#: ../dtop/aqt/browser.py:823 ../dtop/aqt/deckbrowser.py:132
 msgid "Due"
 msgstr "Fällig"
 
@@ -1790,28 +1858,28 @@ msgstr "Nur fällige Karten"
 msgid "Due tomorrow"
 msgstr "Morgen fällig"
 
-#: ../dtop/aqt/forms/main.py:129
+#: ../dtop/aqt/forms/main.py:126
 msgid "E&xit"
 msgstr "&Beenden"
 
-#: ../dtop/anki/stats.py:47 ../dtop/aqt/browser.py:525
-#: ../dtop/aqt/browser.py:938
+#: ../dtop/anki/stats.py:47 ../dtop/aqt/browser.py:509
+#: ../dtop/aqt/browser.py:1006
 msgid "Ease"
 msgstr "Leichtigkeit"
 
-#: ../dtop/aqt/reviewer.py:523 ../dtop/aqt/reviewer.py:525
+#: ../dtop/aqt/reviewer.py:524 ../dtop/aqt/reviewer.py:526
 msgid "Easy"
 msgstr "Einfach"
 
-#: ../dtop/aqt/forms/dconf.py:349
+#: ../dtop/aqt/forms/dconf.py:346
 msgid "Easy bonus"
 msgstr "Leichtigkeitsbonus"
 
-#: ../dtop/aqt/forms/dconf.py:341
+#: ../dtop/aqt/forms/dconf.py:338
 msgid "Easy interval"
 msgstr "Intervall für einfache Karten"
 
-#: ../dtop/aqt/reviewer.py:467
+#: ../dtop/aqt/reviewer.py:468
 msgid "Edit"
 msgstr "Bearbeiten"
 
@@ -1820,7 +1888,7 @@ msgstr "Bearbeiten"
 msgid "Edit \"%s\""
 msgstr "\"%s\" bearbeiten"
 
-#: ../dtop/aqt/editcurrent.py:22
+#: ../dtop/aqt/editcurrent.py:18
 msgid "Edit Current"
 msgstr "Angezeigte Karte bearbeiten"
 
@@ -1832,7 +1900,7 @@ msgstr "HTML eingeben"
 msgid "Edit..."
 msgstr "Bearbeiten …"
 
-#: ../dtop/aqt/browser.py:521
+#: ../dtop/aqt/browser.py:505
 msgid "Edited"
 msgstr "Notiz verändert"
 
@@ -1848,7 +1916,7 @@ msgstr "Änderungen gespeichert. Bitte Anki neu starten."
 msgid "Empty"
 msgstr "Leeren"
 
-#: ../dtop/aqt/forms/main.py:153
+#: ../dtop/aqt/forms/main.py:150
 msgid "Empty Cards..."
 msgstr "Leere Karten …"
 
@@ -1872,7 +1940,7 @@ msgstr "Leere Karten gefunden. Bitte »Werkzeuge>Leere Karten« ausführen."
 msgid "Empty first field: %s"
 msgstr "Erstes Feld ist leer: %s"
 
-#: ../dtop/aqt/forms/browser.py:294
+#: ../dtop/aqt/forms/browser.py:288
 msgid "End"
 msgstr "Ende"
 
@@ -1888,11 +1956,11 @@ msgstr ""
 msgid "Enter new card position (1...%s):"
 msgstr "Neue Kartenposition eingeben (1 … %s):"
 
-#: ../dtop/aqt/browser.py:1257
+#: ../dtop/aqt/browser.py:1324
 msgid "Enter tags to add:"
 msgstr "Folgende Schlagworte hinzufügen:"
 
-#: ../dtop/aqt/browser.py:1278
+#: ../dtop/aqt/browser.py:1345
 msgid "Enter tags to delete:"
 msgstr "Folgende Schlagworte löschen:"
 
@@ -1934,7 +2002,7 @@ msgstr "Fehler beim Ausführen von %s."
 msgid "Error running %s"
 msgstr "Fehler beim Ausführen von %s"
 
-#: ../dtop/aqt/deckbrowser.py:217 ../dtop/aqt/exporting.py:92
+#: ../dtop/aqt/deckbrowser.py:208 ../dtop/aqt/exporting.py:92
 #: ../dtop/aqt/forms/exporting.py:68
 msgid "Export"
 msgstr "Exportieren"
@@ -1954,11 +2022,11 @@ msgstr[1] "%d exportierte Mediendateien"
 msgid "Extra"
 msgstr "Extra"
 
-#: ../dtop/aqt/forms/main.py:155
+#: ../dtop/aqt/forms/main.py:152
 msgid "F"
 msgstr "F"
 
-#: ../dtop/aqt/forms/browser.py:276 ../dtop/aqt/forms/main.py:144
+#: ../dtop/aqt/forms/browser.py:271 ../dtop/aqt/forms/main.py:141
 msgid "F1"
 msgstr "F1"
 
@@ -1998,19 +2066,23 @@ msgstr "Feldtrenner: %s"
 msgid "Fields..."
 msgstr "Felder …"
 
-#: ../dtop/aqt/forms/browser.py:284
-msgid "Fil&ters"
+#: ../dtop/aqt/forms/browser.py:278
+msgid "Fil&ter"
 msgstr "Fil&ter"
 
-#: ../dtop/aqt/forms/dyndconf.py:82
+#: ../dtop/aqt/browser.py:875 ../dtop/aqt/forms/dyndconf.py:82
 msgid "Filter"
 msgstr "Filter"
+
+#: ../dtop/aqt/forms/browser.py:249
+msgid "Filter..."
+msgstr "Filter..."
 
 #: ../dtop/aqt/forms/studydeck.py:43
 msgid "Filter:"
 msgstr "Filter:"
 
-#: ../dtop/aqt/browser.py:944
+#: ../dtop/aqt/browser.py:1012
 msgid "Filtered"
 msgstr "Auswahlstapel"
 
@@ -2019,7 +2091,7 @@ msgstr "Auswahlstapel"
 msgid "Filtered Deck %d"
 msgstr "Auswahlstapel %d"
 
-#: ../dtop/aqt/forms/browser.py:288
+#: ../dtop/aqt/forms/browser.py:282
 msgid "Find &Duplicates..."
 msgstr "&Doppelte suchen …"
 
@@ -2027,11 +2099,11 @@ msgstr "&Doppelte suchen …"
 msgid "Find Duplicates"
 msgstr "Doppelte suchen"
 
-#: ../dtop/aqt/forms/browser.py:281
+#: ../dtop/aqt/forms/browser.py:275
 msgid "Find and Re&place..."
 msgstr "Suchen und &Ersetzen …"
 
-#: ../dtop/aqt/browser.py:1446 ../dtop/aqt/forms/findreplace.py:65
+#: ../dtop/aqt/browser.py:1511 ../dtop/aqt/forms/findreplace.py:65
 msgid "Find and Replace"
 msgstr "Suchen und Ersetzen"
 
@@ -2039,7 +2111,7 @@ msgstr "Suchen und Ersetzen"
 msgid "Finish"
 msgstr "Fertig"
 
-#: ../dtop/aqt/forms/browser.py:291
+#: ../dtop/aqt/forms/browser.py:285
 msgid "First Card"
 msgstr "Erste Karte"
 
@@ -2067,6 +2139,14 @@ msgstr "Der AnkiDroid-deck-override-Fehler wurde behoben."
 #, python-format
 msgid "Fixed note type: %s"
 msgstr "Notiztyp korrigiert: %s"
+
+#: ../dtop/aqt/forms/browser.py:254
+msgid "Flag"
+msgstr "Flaggenkennzeichnung"
+
+#: ../dtop/aqt/reviewer.py:570
+msgid "Flag Card"
+msgstr "Karte mit Flagge kennzeichnen"
 
 #: ../dtop/aqt/clayout.py:222
 msgid "Flip"
@@ -2099,12 +2179,12 @@ msgstr ""
 msgid "Forecast"
 msgstr "Prognose"
 
-#: ../dtop/aqt/forms/clayout_top.py:49 ../dtop/aqt/forms/preview.py:36
+#: ../dtop/aqt/forms/clayout_top.py:53 ../dtop/aqt/forms/preview.py:36
 #: ../dtop/aqt/forms/template.py:103
 msgid "Form"
 msgstr "Formular"
 
-#: ../dtop/aqt/browser.py:1515
+#: ../dtop/aqt/browser.py:1580
 #, python-format
 msgid "Found %(a)s across %(b)s."
 msgstr "%(a)s in %(b)s gefunden."
@@ -2123,7 +2203,7 @@ msgstr "Vorschau für Vorderseite"
 msgid "Front Template"
 msgstr "Vorlage für Vorderseite"
 
-#: ../dtop/aqt/forms/dconf.py:374 ../dtop/aqt/forms/modelopts.py:78
+#: ../dtop/aqt/forms/dconf.py:371 ../dtop/aqt/forms/modelopts.py:78
 msgid "General"
 msgstr "Allgemein"
 
@@ -2137,24 +2217,29 @@ msgstr "Erzeugte Datei: %s"
 msgid "Generated on %s"
 msgstr "Zeit: %s"
 
-#: ../dtop/aqt/deckbrowser.py:285
+#: ../dtop/aqt/deckbrowser.py:276
 msgid "Get Shared"
 msgstr "Stapel herunterladen"
 
-#: ../dtop/aqt/reviewer.py:521 ../dtop/aqt/reviewer.py:523
-#: ../dtop/aqt/reviewer.py:525
+#: ../dtop/aqt/reviewer.py:522 ../dtop/aqt/reviewer.py:524
+#: ../dtop/aqt/reviewer.py:526
 msgid "Good"
 msgstr "Gut"
 
-#: ../dtop/aqt/forms/dconf.py:342
+#: ../dtop/aqt/forms/dconf.py:339
 msgid "Graduating interval"
 msgstr "Intervall für Aufstieg"
+
+#: ../dtop/aqt/browser.py:830 ../dtop/aqt/reviewer.py:573
+#: ../dtop/aqt/forms/browser.py:311
+msgid "Green Flag"
+msgstr "Grüne Flaggenkennzeichnung"
 
 #: ../dtop/aqt/forms/edithtml.py:34
 msgid "HTML Editor"
 msgstr "HTML-Editor"
 
-#: ../dtop/aqt/reviewer.py:525
+#: ../dtop/aqt/reviewer.py:526
 msgid "Hard"
 msgstr "Schwer"
 
@@ -2179,7 +2264,7 @@ msgstr "Größte Leichtigkeit"
 msgid "History"
 msgstr "Verlauf"
 
-#: ../dtop/aqt/forms/browser.py:292
+#: ../dtop/aqt/forms/browser.py:286
 msgid "Home"
 msgstr "Pos1"
 
@@ -2195,7 +2280,7 @@ msgstr "Stunden"
 msgid "Hours with less than 30 reviews are not shown."
 msgstr "Uhrzeiten mit weniger als 30 Wiederholungen werden nicht angezeigt."
 
-#: ../dtop/aqt/about.py:125
+#: ../dtop/aqt/about.py:122
 msgid ""
 "If you have contributed and are not on this list, please get in touch."
 msgstr ""
@@ -2206,7 +2291,7 @@ msgstr ""
 msgid "If you studied every day"
 msgstr "Wenn jeden Tag gelernt würde"
 
-#: ../dtop/aqt/forms/dconf.py:369
+#: ../dtop/aqt/forms/dconf.py:366
 msgid "Ignore answer times longer than"
 msgstr "Ignoriere Antwortzeiten über"
 
@@ -2234,7 +2319,7 @@ msgstr "Dieses Update ignorieren"
 msgid "Import"
 msgstr "Importieren"
 
-#: ../dtop/aqt/deckbrowser.py:287
+#: ../dtop/aqt/deckbrowser.py:278
 msgid "Import File"
 msgstr "Datei importieren"
 
@@ -2326,10 +2411,6 @@ msgstr "Heutigen Grenzwert für Wiederholungen erhöhen um"
 msgid "Increasing intervals"
 msgstr "Intervall (ansteigend)"
 
-#: ../dtop/aqt/browser.py:1830
-msgid "Info"
-msgstr "Details"
-
 #: ../dtop/aqt/forms/getaddons.py:45
 msgid "Install Add-on"
 msgstr "Erweiterung installieren"
@@ -2338,12 +2419,12 @@ msgstr "Erweiterung installieren"
 msgid "Interface language:"
 msgstr "Sprache der Benutzeroberfläche:"
 
-#: ../dtop/anki/stats.py:46 ../dtop/aqt/browser.py:524
-#: ../dtop/aqt/browser.py:938
+#: ../dtop/anki/stats.py:46 ../dtop/aqt/browser.py:508
+#: ../dtop/aqt/browser.py:1006
 msgid "Interval"
 msgstr "Intervall"
 
-#: ../dtop/aqt/forms/dconf.py:352
+#: ../dtop/aqt/forms/dconf.py:349
 msgid "Interval modifier"
 msgstr "Intervallfaktor"
 
@@ -2380,15 +2461,15 @@ msgstr ""
 "prüfen ausführen. Sollte das Problem weiterhin bestehen, bitte den "
 "Entwicklern melden."
 
-#: ../dtop/aqt/browser.py:1457
+#: ../dtop/aqt/browser.py:1522
 msgid "Invalid regular expression."
 msgstr "Ungültiger regulärer Ausdruck."
 
-#: ../dtop/aqt/browser.py:146
+#: ../dtop/aqt/browser.py:141
 msgid "Invalid search - please check for typing mistakes."
 msgstr "Ungültiger Suchbegriff - bitte überprüfen Sie ihn nach Tippfehlern."
 
-#: ../dtop/aqt/reviewer.py:560
+#: ../dtop/aqt/reviewer.py:561
 msgid "It has been suspended."
 msgstr "Karte wurde ausgesetzt."
 
@@ -2412,12 +2493,12 @@ msgstr "LaTeX-Formel"
 msgid "LaTeX math env."
 msgstr "LaTeX-Mathematikumgebung"
 
-#: ../dtop/anki/stats.py:49 ../dtop/aqt/browser.py:527
-#: ../dtop/aqt/forms/dconf.py:368
+#: ../dtop/anki/stats.py:49 ../dtop/aqt/browser.py:511
+#: ../dtop/aqt/forms/dconf.py:365
 msgid "Lapses"
 msgstr "Fehlschläge"
 
-#: ../dtop/aqt/forms/browser.py:293
+#: ../dtop/aqt/forms/browser.py:287
 msgid "Last Card"
 msgstr "Letzte Karte"
 
@@ -2430,7 +2511,7 @@ msgid "Latest added first"
 msgstr "Erstelldatum (neuste zuerst)"
 
 #: ../dtop/anki/stats.py:334 ../dtop/anki/stats.py:348
-#: ../dtop/aqt/browser.py:944
+#: ../dtop/aqt/browser.py:1012
 msgid "Learn"
 msgstr "Lernen"
 
@@ -2445,20 +2526,16 @@ msgstr ""
 "Neu: %(a)s, wiederholt: %(b)s, erneut gelernt: %(c)s, ausgewählte Karten: "
 "%(d)s"
 
-#: ../dtop/anki/stats.py:583 ../dtop/aqt/browser.py:838
+#: ../dtop/anki/stats.py:583 ../dtop/aqt/browser.py:821
 #: ../dtop/aqt/overview.py:160
 msgid "Learning"
 msgstr "Lernen"
 
-#: ../dtop/aqt/browser.py:843
-msgid "Leech"
-msgstr "Lernbremse"
-
-#: ../dtop/aqt/forms/dconf.py:362
+#: ../dtop/aqt/forms/dconf.py:359
 msgid "Leech action"
 msgstr "Aktion für Lernbremsen"
 
-#: ../dtop/aqt/forms/dconf.py:360
+#: ../dtop/aqt/forms/dconf.py:357
 msgid "Leech threshold"
 msgstr "Grenzwert für Lernbremsen"
 
@@ -2500,9 +2577,13 @@ msgstr "Niedrigste Leichtigkeit"
 msgid "Manage"
 msgstr "Verwalten"
 
-#: ../dtop/aqt/forms/main.py:156
+#: ../dtop/aqt/forms/main.py:153
 msgid "Manage Note Types..."
 msgstr "Notiztypen verwalten …"
+
+#: ../dtop/aqt/browser.py:893 ../dtop/aqt/forms/dconf.py:334
+msgid "Manage..."
+msgstr "Verwalten..."
 
 #: ../dtop/aqt/importing.py:32
 #, python-format
@@ -2513,33 +2594,17 @@ msgstr "%s zuordnen"
 msgid "Map to Tags"
 msgstr "Schlagworte zuordnen"
 
-#: ../dtop/aqt/browser.py:1832
-msgid "Mark"
-msgstr "Markieren"
-
-#: ../dtop/aqt/reviewer.py:569
-msgid "Mark Note"
-msgstr "Notiz markieren"
-
-#: ../dtop/aqt/browser.py:1833
-msgid "Mark Note (Ctrl+K)"
-msgstr "Notiz markiered (Strg+K)"
-
-#: ../dtop/aqt/browser.py:841
-msgid "Marked"
-msgstr "Markiert"
-
 #: ../dtop/anki/stats.py:213 ../dtop/anki/stats.py:331
 #: ../dtop/anki/stats.py:345 ../dtop/anki/stats.py:585
 #: ../dtop/anki/stats.py:718
 msgid "Mature"
 msgstr "Alte Karten"
 
-#: ../dtop/aqt/forms/dconf.py:354
+#: ../dtop/aqt/forms/dconf.py:351
 msgid "Maximum interval"
 msgstr "Höchstintervall"
 
-#: ../dtop/aqt/forms/dconf.py:353
+#: ../dtop/aqt/forms/dconf.py:350
 msgid "Maximum reviews/day"
 msgstr "Max. Wiederholungen/Tag"
 
@@ -2547,7 +2612,7 @@ msgstr "Max. Wiederholungen/Tag"
 msgid "Media"
 msgstr "Medien"
 
-#: ../dtop/aqt/forms/dconf.py:363
+#: ../dtop/aqt/forms/dconf.py:360
 msgid "Minimum interval"
 msgstr "Mindestintervall"
 
@@ -2563,7 +2628,7 @@ msgstr "Neue Karten und Wiederholungen mischen"
 msgid "Mnemosyne 2.0 Deck (*.db)"
 msgstr "Mnemosyne 2.0-Stapel (*.db)"
 
-#: ../dtop/aqt/reviewer.py:469
+#: ../dtop/aqt/reviewer.py:470
 msgid "More"
 msgstr "Mehr"
 
@@ -2571,13 +2636,9 @@ msgstr "Mehr"
 msgid "Most lapses"
 msgstr "Fehlerzahl (häufigste zuerst)"
 
-#: ../dtop/aqt/browser.py:1225
+#: ../dtop/aqt/browser.py:1292
 msgid "Move Cards"
 msgstr "Karten verschieben"
-
-#: ../dtop/aqt/browser.py:1837
-msgid "Move To Deck (Ctrl+D)"
-msgstr "Verschiebe nach Stapel (Strg+D)"
 
 #: ../dtop/aqt/forms/setgroup.py:36
 msgid "Move cards to deck:"
@@ -2592,11 +2653,7 @@ msgstr ""
 "Datenfeldern wird nicht unterstützt. Bitte geben Sie nur ein Zeichen als "
 "Separator ein."
 
-#: ../dtop/aqt/browser.py:855
-msgid "My Searches"
-msgstr "Meine Suchen"
-
-#: ../dtop/aqt/forms/browser.py:269
+#: ../dtop/aqt/forms/browser.py:264
 msgid "N&ote"
 msgstr "N&otiz"
 
@@ -2616,12 +2673,12 @@ msgstr "Name:"
 msgid "Network"
 msgstr "Netzwerk"
 
-#: ../dtop/aqt/browser.py:837 ../dtop/aqt/deckbrowser.py:132
+#: ../dtop/aqt/browser.py:820 ../dtop/aqt/deckbrowser.py:132
 #: ../dtop/aqt/overview.py:159
 msgid "New"
 msgstr "Neu"
 
-#: ../dtop/aqt/forms/dconf.py:348
+#: ../dtop/aqt/forms/dconf.py:345
 msgid "New Cards"
 msgstr "Neue Karten"
 
@@ -2634,19 +2691,19 @@ msgstr "Über heutigen Grenzwert hinaus neu zu lernende Karten im Stapel: %s"
 msgid "New cards only"
 msgstr "Nur neue Karten"
 
-#: ../dtop/aqt/forms/dconf.py:343
+#: ../dtop/aqt/forms/dconf.py:340
 msgid "New cards/day"
 msgstr "Neue Karten/Tag"
 
-#: ../dtop/aqt/deckbrowser.py:231 ../dtop/aqt/studydeck.py:127
+#: ../dtop/aqt/deckbrowser.py:222 ../dtop/aqt/studydeck.py:127
 msgid "New deck name:"
 msgstr "Neuer Stapelname:"
 
-#: ../dtop/aqt/forms/dconf.py:359
+#: ../dtop/aqt/forms/dconf.py:356
 msgid "New interval"
 msgstr "Neues Intervall"
 
-#: ../dtop/aqt/clayout.py:327 ../dtop/aqt/deckconf.py:127
+#: ../dtop/aqt/clayout.py:327 ../dtop/aqt/deckconf.py:126
 #: ../dtop/aqt/fields.py:71 ../dtop/aqt/main.py:177 ../dtop/aqt/models.py:55
 msgid "New name:"
 msgstr "Neuer Name:"
@@ -2655,7 +2712,7 @@ msgstr "Neuer Name:"
 msgid "New note type:"
 msgstr "Neuer Notiztyp:"
 
-#: ../dtop/aqt/deckconf.py:105
+#: ../dtop/aqt/deckconf.py:104
 msgid "New options group name:"
 msgstr "Name der neuen Optionengruppe:"
 
@@ -2672,6 +2729,10 @@ msgstr ""
 #: ../dtop/aqt/forms/preferences.py:220
 msgid "Next day starts at"
 msgstr "Neuer Tag beginnt"
+
+#: ../dtop/aqt/browser.py:832 ../dtop/aqt/reviewer.py:575
+msgid "No Flag"
+msgstr "Keine Flaggenkennzeichnung"
 
 #: ../dtop/aqt/overview.py:39
 msgid "No cards are due yet."
@@ -2693,7 +2754,7 @@ msgstr "Heute wurden keine alten Karten wiederholt."
 msgid "No unused or missing files found."
 msgstr "Keine unbenutzten oder fehlenden Dateien gefunden."
 
-#: ../dtop/aqt/browser.py:529
+#: ../dtop/aqt/browser.py:513
 msgid "Note"
 msgstr "Notiz"
 
@@ -2705,22 +2766,23 @@ msgstr "Notizkennung"
 msgid "Note Type"
 msgstr "Notiztyp"
 
-#: ../dtop/aqt/models.py:20 ../dtop/aqt/forms/models.py:51
+#: ../dtop/aqt/browser.py:892 ../dtop/aqt/models.py:20
+#: ../dtop/aqt/forms/models.py:51
 msgid "Note Types"
 msgstr "Notiztypen:"
 
-#: ../dtop/aqt/reviewer.py:630
+#: ../dtop/aqt/reviewer.py:642
 #, python-format
 msgid "Note and its %d card deleted."
 msgid_plural "Note and its %d cards deleted."
 msgstr[0] "Notiz und %d zugehörige Karte gelöscht."
 msgstr[1] "Notiz und %d zugehörige Karten gelöscht."
 
-#: ../dtop/aqt/reviewer.py:644
+#: ../dtop/aqt/reviewer.py:656
 msgid "Note buried."
 msgstr "Notiz zurückgestellt."
 
-#: ../dtop/aqt/reviewer.py:611
+#: ../dtop/aqt/reviewer.py:623
 msgid "Note suspended."
 msgstr "Notiz ausgesetzt."
 
@@ -2732,7 +2794,7 @@ msgstr ""
 "Achtung: Von Medien wird keine Sicherungskopie erstellt. Bitte "
 "sicherheitshalber regelmäßig Kopien des Anki-Ordners erstellen."
 
-#: ../dtop/aqt/browser.py:973
+#: ../dtop/aqt/browser.py:1041
 msgid ""
 "Note: Some of the history is missing. For more information, please see the "
 "browser documentation."
@@ -2748,11 +2810,11 @@ msgstr "Notizen mit unformatiertem Text"
 msgid "Notes require at least one field."
 msgstr "Notizen benötigen mindestens ein Feld."
 
-#: ../dtop/aqt/browser.py:1539
+#: ../dtop/aqt/browser.py:1604
 msgid "Notes tagged."
 msgstr "Schlagworte hinzugefügt."
 
-#: ../dtop/aqt/browser.py:1690
+#: ../dtop/aqt/browser.py:1752
 msgid "Nothing"
 msgstr "Keine"
 
@@ -2780,7 +2842,7 @@ msgstr ""
 "oder der Inhalt der Textdatei nicht korrekt den Feldern zugeordnet worden "
 "ist."
 
-#: ../dtop/aqt/browser.py:1322
+#: ../dtop/aqt/browser.py:1391
 msgid "Only new cards can be repositioned."
 msgstr "Die Position kann nur für neue Karten geändert werden."
 
@@ -2805,20 +2867,20 @@ msgstr "Optimierung wird durchgeführt …"
 msgid "Optional limit:"
 msgstr "Grenzwert (optional):"
 
-#: ../dtop/aqt/clayout.py:76 ../dtop/aqt/deckbrowser.py:215
+#: ../dtop/aqt/clayout.py:76 ../dtop/aqt/deckbrowser.py:206
 #: ../dtop/aqt/deckconf.py:23 ../dtop/aqt/dyndeckconf.py:23
-#: ../dtop/aqt/overview.py:179 ../dtop/aqt/reviewer.py:575
+#: ../dtop/aqt/overview.py:179 ../dtop/aqt/reviewer.py:582
 #: ../dtop/aqt/forms/dyndconf.py:86 ../dtop/aqt/forms/fields.py:105
 msgid "Options"
 msgstr "Optionen"
 
-#: ../dtop/aqt/deckconf.py:31 ../dtop/aqt/dyndeckconf.py:26
+#: ../dtop/aqt/deckconf.py:30 ../dtop/aqt/dyndeckconf.py:26
 #: ../dtop/aqt/models.py:114
 #, python-format
 msgid "Options for %s"
 msgstr "Optionen für %s"
 
-#: ../dtop/aqt/forms/dconf.py:337
+#: ../dtop/aqt/forms/dconf.py:333
 msgid "Options group:"
 msgstr "Optionengruppe:"
 
@@ -2826,7 +2888,7 @@ msgstr "Optionengruppe:"
 msgid "Options..."
 msgstr "Einstellungen …"
 
-#: ../dtop/aqt/forms/dconf.py:340
+#: ../dtop/aqt/forms/dconf.py:337
 msgid "Order"
 msgstr "Reihenfolge"
 
@@ -2915,6 +2977,10 @@ msgstr ""
 "Bitte vergewissern, dass ein Profil geöffnet und Anki nicht beschäftigt ist, "
 "und noch einmal versuchen."
 
+#: ../dtop/aqt/browser.py:942
+msgid "Please give your filter a name:"
+msgstr "Bitte geben Sie Ihrem Filter einen Namen:"
+
 #: ../dtop/aqt/errors.py:73
 msgid "Please install PyAudio"
 msgstr "Bitte PyAudio installieren."
@@ -2937,7 +3003,7 @@ msgid "Please restart Anki to complete language change."
 msgstr ""
 "Bitte starten sie Anki neu um die Änderung der Sprache abzuschließen."
 
-#: ../dtop/aqt/reviewer.py:314
+#: ../dtop/aqt/reviewer.py:315
 msgid "Please run Tools>Empty Cards"
 msgstr "Bitte »Werkzeuge → Leere Karten« ausführen."
 
@@ -2945,7 +3011,7 @@ msgstr "Bitte »Werkzeuge → Leere Karten« ausführen."
 msgid "Please select a deck."
 msgstr "Bitte einen Stapel wählen."
 
-#: ../dtop/aqt/browser.py:1005
+#: ../dtop/aqt/browser.py:1073
 msgid "Please select cards from only one note type."
 msgstr "Bitte nur Karten desselben Notiztyps auswählen."
 
@@ -2975,11 +3041,11 @@ msgstr "Position"
 msgid "Preferences"
 msgstr "Einstellungen"
 
-#: ../dtop/aqt/browser.py:1038 ../dtop/aqt/forms/browser.py:256
+#: ../dtop/aqt/browser.py:1106 ../dtop/aqt/forms/browser.py:247
 msgid "Preview"
 msgstr "Vorschau"
 
-#: ../dtop/aqt/browser.py:407
+#: ../dtop/aqt/browser.py:396
 #, python-format
 msgid "Preview Selected Card (%s)"
 msgstr "Vorschau für ausgewählte Karte (%s)"
@@ -3019,7 +3085,12 @@ msgstr "Profile"
 msgid "Proxy authentication required."
 msgstr "Vermittlungsserverlegitimation benötigt."
 
-#: ../dtop/aqt/browser.py:515
+#: ../dtop/aqt/browser.py:829 ../dtop/aqt/reviewer.py:572
+#: ../dtop/aqt/forms/browser.py:309
+msgid "Purple Flag"
+msgstr "Violette Flaggenkennzeichnung"
+
+#: ../dtop/aqt/browser.py:499
 msgid "Question"
 msgstr "Frage"
 
@@ -3031,12 +3102,12 @@ msgstr "Fragevorschau"
 msgid "Question Template"
 msgstr "Fragevorlage"
 
-#: ../dtop/aqt/browser.py:1332
+#: ../dtop/aqt/browser.py:1401
 #, python-format
 msgid "Queue bottom: %d"
 msgstr "Ende der Warteschlange: %d"
 
-#: ../dtop/aqt/browser.py:1331
+#: ../dtop/aqt/browser.py:1400
 #, python-format
 msgid "Queue top: %d"
 msgstr "Anfang der Warteschlange: %d"
@@ -3053,7 +3124,7 @@ msgstr "Zufall"
 msgid "Randomize order"
 msgstr "Zufällige Reihenfolge"
 
-#: ../dtop/aqt/browser.py:938
+#: ../dtop/aqt/browser.py:1006
 msgid "Rating"
 msgstr "Wertung"
 
@@ -3061,21 +3132,26 @@ msgstr "Wertung"
 msgid "Rebuild"
 msgstr "Neu erstellen"
 
-#: ../dtop/aqt/reviewer.py:578
+#: ../dtop/aqt/reviewer.py:585
 msgid "Record Own Voice"
 msgstr "Eigene Stimme aufzeichnen"
 
-#: ../dtop/aqt/sound.py:27
+#: ../dtop/aqt/sound.py:26
 #, python-format
 msgid "Recording...<br>Time: %0.1f"
 msgstr "Aufnahme läuft …<br>Zeit: %0.1f"
+
+#: ../dtop/aqt/browser.py:828 ../dtop/aqt/reviewer.py:571
+#: ../dtop/aqt/forms/browser.py:307
+msgid "Red Flag"
+msgstr "Rote Flaggenkennzeichnung"
 
 #: ../dtop/anki/consts.py:92
 msgid "Relative overdueness"
 msgstr "Überfällig relativ zum Intervall"
 
 #: ../dtop/anki/stats.py:333 ../dtop/anki/stats.py:347
-#: ../dtop/aqt/browser.py:944
+#: ../dtop/aqt/browser.py:1012
 msgid "Relearn"
 msgstr "Erneut lernen"
 
@@ -3083,22 +3159,22 @@ msgstr "Erneut lernen"
 msgid "Remember last input when adding"
 msgstr "Beim Hinzufügen zuletzt eingegebenen Text behalten"
 
-#: ../dtop/aqt/browser.py:1947
+#: ../dtop/aqt/browser.py:951
 #, python-format
-msgid "Remove \"%s\" from your saved searches?"
-msgstr "»%s« aus der gespeicherten Suche entfernen?"
+msgid "Remove %s from your saved searches?"
+msgstr "Möchten Sie %s von Ihren gespeicherten Suchmustern entfernen?"
 
 #: ../dtop/aqt/clayout.py:405
 msgid "Remove Card Type..."
 msgstr "Kartentyp entfernen..."
 
-#: ../dtop/aqt/browser.py:1840
-msgid "Remove Tags"
-msgstr "Schlagworte entfernen"
+#: ../dtop/aqt/browser.py:926
+msgid "Remove Current Filter..."
+msgstr "Aktuellen Filter entfernen..."
 
-#: ../dtop/aqt/browser.py:1948
-msgid "Remove search"
-msgstr "Suche entfernen"
+#: ../dtop/aqt/forms/browser.py:295
+msgid "Remove Tags..."
+msgstr "Schlagwörter entfernen..."
 
 #: ../dtop/aqt/clayout.py:202
 msgid ""
@@ -3108,7 +3184,7 @@ msgstr ""
 "Wenn dieser Kartentyp entfernt wird, würden dadurch eine oder mehrere "
 "Notizen gelöscht. Bitte zunächst einen neuen Kartentyp erstellen."
 
-#: ../dtop/aqt/deckbrowser.py:213 ../dtop/aqt/deckconf.py:75
+#: ../dtop/aqt/deckbrowser.py:204 ../dtop/aqt/deckconf.py:74
 #: ../dtop/aqt/models.py:37 ../dtop/aqt/forms/fields.py:100
 #: ../dtop/aqt/forms/profiles.py:76
 msgid "Rename"
@@ -3118,19 +3194,19 @@ msgstr "Umbenennen"
 msgid "Rename Card Type..."
 msgstr "Kartentyp umbenennen..."
 
-#: ../dtop/aqt/deckbrowser.py:228
+#: ../dtop/aqt/deckbrowser.py:219
 msgid "Rename Deck"
 msgstr "Stapel umbenennen"
 
-#: ../dtop/aqt/browser.py:1047 ../dtop/aqt/reviewer.py:577
+#: ../dtop/aqt/browser.py:1115 ../dtop/aqt/reviewer.py:584
 msgid "Replay Audio"
 msgstr "Erneut abspielen"
 
-#: ../dtop/aqt/reviewer.py:579
+#: ../dtop/aqt/reviewer.py:586
 msgid "Replay Own Voice"
 msgstr "Aufnahme abspielen"
 
-#: ../dtop/aqt/browser.py:1337 ../dtop/aqt/forms/fields.py:101
+#: ../dtop/aqt/browser.py:1406 ../dtop/aqt/forms/fields.py:101
 msgid "Reposition"
 msgstr "Position ändern"
 
@@ -3142,7 +3218,7 @@ msgstr "Rang des Kartentyps neu festlegen..."
 msgid "Reposition New Cards"
 msgstr "Position neuer Karten ändern"
 
-#: ../dtop/aqt/forms/browser.py:289
+#: ../dtop/aqt/forms/browser.py:283
 msgid "Reposition..."
 msgstr "Position ändern …"
 
@@ -3150,11 +3226,11 @@ msgstr "Position ändern …"
 msgid "Require one or more of these tags:"
 msgstr "Nur Karten mit einem oder mehreren dieser Schlagworte:"
 
-#: ../dtop/aqt/browser.py:945
+#: ../dtop/aqt/browser.py:1013
 msgid "Resched"
 msgstr "Neu planen"
 
-#: ../dtop/aqt/browser.py:1359 ../dtop/aqt/forms/reschedule.py:70
+#: ../dtop/aqt/browser.py:1428 ../dtop/aqt/forms/reschedule.py:70
 msgid "Reschedule"
 msgstr "Neu planen"
 
@@ -3175,8 +3251,8 @@ msgstr "Textrichtung umkehren"
 msgid "Reverted to state prior to '%s'."
 msgstr "»%s« rückgängig gemacht."
 
-#: ../dtop/anki/collection.py:622 ../dtop/aqt/browser.py:839
-#: ../dtop/aqt/browser.py:944
+#: ../dtop/anki/collection.py:622 ../dtop/aqt/browser.py:822
+#: ../dtop/aqt/browser.py:1012
 msgid "Review"
 msgstr "Wiederholen"
 
@@ -3209,7 +3285,7 @@ msgid "Review success rate for each hour of the day."
 msgstr "Erfolgsrate für Wiederholungen nach Uhrzeit"
 
 #: ../dtop/anki/stats.py:48 ../dtop/anki/stats.py:688
-#: ../dtop/aqt/browser.py:526 ../dtop/aqt/forms/dconf.py:357
+#: ../dtop/aqt/browser.py:510 ../dtop/aqt/forms/dconf.py:354
 msgid "Reviews"
 msgstr "Wiederholungen"
 
@@ -3222,24 +3298,24 @@ msgstr "Über heutigen Grenzwert hinaus zu wiederholende Karten im Stapel: %s"
 msgid "Right"
 msgstr "Rechts"
 
-#: ../dtop/aqt/sound.py:18
+#: ../dtop/aqt/sound.py:17
 msgid "Save"
 msgstr "Speichern"
+
+#: ../dtop/aqt/browser.py:929
+msgid "Save Current Filter..."
+msgstr "Aktuellen Filtern speichern...."
 
 #: ../dtop/aqt/stats.py:29
 msgid "Save PDF"
 msgstr "Als PDF speichern"
-
-#: ../dtop/aqt/browser.py:1936
-msgid "Save search"
-msgstr "Suche speichern"
 
 #: ../dtop/anki/stats.py:785
 #, python-format
 msgid "Scope: %s"
 msgstr "Stapel: %s"
 
-#: ../dtop/aqt/browser.py:1499 ../dtop/aqt/forms/browser.py:255
+#: ../dtop/aqt/browser.py:1564 ../dtop/aqt/forms/browser.py:246
 #: ../dtop/aqt/forms/dyndconf.py:84
 msgid "Search"
 msgstr "Suche"
@@ -3252,11 +3328,11 @@ msgstr "Mit Formatierung suchen (langsam)"
 msgid "Select"
 msgstr "Zeige"
 
-#: ../dtop/aqt/forms/browser.py:262
+#: ../dtop/aqt/forms/browser.py:257
 msgid "Select &All"
 msgstr "&Alles auswählen"
 
-#: ../dtop/aqt/forms/browser.py:279
+#: ../dtop/aqt/forms/browser.py:274
 msgid "Select &Notes"
 msgstr "&Notizen auswählen"
 
@@ -3288,12 +3364,12 @@ msgstr ""
 "Server nicht gefunden. Entweder ist die Verbindung unterbrochen oder ein "
 "Antivirus-/Firewall-Programm blockiert Ankis Verbindung zum Internet."
 
-#: ../dtop/aqt/deckconf.py:135
+#: ../dtop/aqt/deckconf.py:134
 #, python-format
 msgid "Set all decks below %s to this option group?"
 msgstr "Allen Teilstapeln von %s diese Optionengruppe zuweisen?"
 
-#: ../dtop/aqt/deckconf.py:77
+#: ../dtop/aqt/deckconf.py:76
 msgid "Set for all subdecks"
 msgstr "Allen Teilstapeln zuweisen"
 
@@ -3308,21 +3384,21 @@ msgstr ""
 msgid "Shift position of existing cards"
 msgstr "Position existierender Karten verändern"
 
-#: ../dtop/aqt/browser.py:1050 ../dtop/aqt/deckbrowser.py:295
+#: ../dtop/aqt/browser.py:1118 ../dtop/aqt/deckbrowser.py:286
 #: ../dtop/aqt/main.py:495 ../dtop/aqt/overview.py:192
-#: ../dtop/aqt/reviewer.py:468 ../dtop/aqt/reviewer.py:479
-#: ../dtop/aqt/reviewer.py:538 ../dtop/aqt/toolbar.py:33
+#: ../dtop/aqt/reviewer.py:469 ../dtop/aqt/reviewer.py:480
+#: ../dtop/aqt/reviewer.py:539 ../dtop/aqt/toolbar.py:33
 #: ../dtop/aqt/toolbar.py:34 ../dtop/aqt/toolbar.py:35
 #: ../dtop/aqt/toolbar.py:36 ../dtop/aqt/toolbar.py:37
 #, python-format
 msgid "Shortcut key: %s"
 msgstr "Tastenkürzel: %s"
 
-#: ../dtop/aqt/browser.py:1055
+#: ../dtop/aqt/browser.py:1123
 msgid "Shortcut key: Left arrow"
 msgstr "Tastenkürzel: Linkspfeil"
 
-#: ../dtop/aqt/browser.py:1060
+#: ../dtop/aqt/browser.py:1128
 msgid "Shortcut key: Right arrow or Enter"
 msgstr "Tastenkürzel: Rechtspfeil oder Eingabetaste"
 
@@ -3336,7 +3412,7 @@ msgstr "Tastenkürzel: %s"
 msgid "Show %s"
 msgstr "%s zeigen"
 
-#: ../dtop/aqt/reviewer.py:479
+#: ../dtop/aqt/reviewer.py:480
 msgid "Show Answer"
 msgstr "Antwort zeigen"
 
@@ -3344,7 +3420,7 @@ msgstr "Antwort zeigen"
 msgid "Show Duplicates"
 msgstr "Doppelte anzeigen"
 
-#: ../dtop/aqt/forms/dconf.py:371
+#: ../dtop/aqt/forms/dconf.py:368
 msgid "Show answer timer"
 msgstr "Antwortzeit anzeigen"
 
@@ -3392,7 +3468,7 @@ msgid "Some updates were ignored because note type has changed:"
 msgstr ""
 "Einige Notizen wurden nicht aktualisiert, da ihr Notiztyp geändert wurde:"
 
-#: ../dtop/aqt/browser.py:519
+#: ../dtop/aqt/browser.py:503
 msgid "Sort Field"
 msgstr "Sortierfeld"
 
@@ -3400,13 +3476,13 @@ msgstr "Sortierfeld"
 msgid "Sort by this field in the browser"
 msgstr "In der Kartenübersicht nach diesem Feld sortieren"
 
-#: ../dtop/aqt/browser.py:688
+#: ../dtop/aqt/browser.py:670
 msgid "Sorting on this column is not supported. Please choose another."
 msgstr ""
 "Nach dieser Spalte kann nicht sortiert werden. Bitte eine andere Spalte "
 "auswählen."
 
-#: ../dtop/aqt/importing.py:138 ../dtop/aqt/reviewer.py:479
+#: ../dtop/aqt/importing.py:138 ../dtop/aqt/reviewer.py:480
 msgid "Space"
 msgstr "Leerzeichen"
 
@@ -3414,7 +3490,7 @@ msgstr "Leerzeichen"
 msgid "Start position:"
 msgstr "Anfangsposition:"
 
-#: ../dtop/aqt/forms/dconf.py:339
+#: ../dtop/aqt/forms/dconf.py:336
 msgid "Starting ease"
 msgstr "Anfängliche Leichtigkeit"
 
@@ -3430,11 +3506,11 @@ msgstr "Statistiken"
 msgid "Step:"
 msgstr "Schrittweite:"
 
-#: ../dtop/aqt/forms/dconf.py:344 ../dtop/aqt/forms/dconf.py:358
+#: ../dtop/aqt/forms/dconf.py:341 ../dtop/aqt/forms/dconf.py:355
 msgid "Steps (in minutes)"
 msgstr "Lernstufen (in Minuten)"
 
-#: ../dtop/aqt/deckconf.py:240 ../dtop/aqt/dyndeckconf.py:108
+#: ../dtop/aqt/deckconf.py:239 ../dtop/aqt/dyndeckconf.py:108
 msgid "Steps must be numbers."
 msgstr "Bitte Zahlen eingeben."
 
@@ -3447,7 +3523,7 @@ msgstr "Synchronisation wird abgebrochen..."
 msgid "Studied %(a)s in %(b)s today."
 msgstr "Heute wurden %(a)s in %(b)s gelernt."
 
-#: ../dtop/aqt/browser.py:835
+#: ../dtop/aqt/browser.py:813
 msgid "Studied Today"
 msgstr "Heute gesehen"
 
@@ -3459,7 +3535,7 @@ msgstr "Lernen"
 msgid "Study Deck"
 msgstr "Stapel lernen"
 
-#: ../dtop/aqt/forms/main.py:151
+#: ../dtop/aqt/forms/main.py:148
 msgid "Study Deck..."
 msgstr "Stapel lernen …"
 
@@ -3475,7 +3551,7 @@ msgstr "Karten mit bestimmtem Status oder Schlagworte"
 msgid "Styling"
 msgstr "Stil"
 
-#: ../dtop/aqt/clayout.py:148
+#: ../dtop/aqt/clayout.py:149
 msgid "Styling (shared between cards)"
 msgstr "Stil (für alle Karten dieses Notiztyps)"
 
@@ -3483,24 +3559,19 @@ msgstr "Stil (für alle Karten dieses Notiztyps)"
 msgid "Supermemo XML export (*.xml)"
 msgstr "Supermemo XML-Export (*.xml)"
 
-#: ../dtop/aqt/browser.py:1834 ../dtop/aqt/reviewer.py:608
-#: ../dtop/aqt/reviewer.py:615
+#: ../dtop/aqt/reviewer.py:620 ../dtop/aqt/reviewer.py:627
 msgid "Suspend"
 msgstr "Aussetzen"
 
-#: ../dtop/aqt/reviewer.py:572 ../dtop/aqt/forms/dconf.py:365
+#: ../dtop/aqt/reviewer.py:579 ../dtop/aqt/forms/dconf.py:362
 msgid "Suspend Card"
 msgstr "Karte aussetzen"
 
-#: ../dtop/aqt/browser.py:1835
-msgid "Suspend Card (Ctrl+J)"
-msgstr "Karte ausschliessen (Strg+J)"
-
-#: ../dtop/aqt/reviewer.py:573
+#: ../dtop/aqt/reviewer.py:580
 msgid "Suspend Note"
 msgstr "Notiz aussetzen"
 
-#: ../dtop/aqt/browser.py:842
+#: ../dtop/aqt/browser.py:825
 msgid "Suspended"
 msgstr "Ausgesetzt"
 
@@ -3550,15 +3621,16 @@ msgstr "Synchronisation wird durchgeführt …"
 msgid "Tab"
 msgstr "Tabulator"
 
-#: ../dtop/aqt/browser.py:1508 ../dtop/aqt/browser.py:1531
+#: ../dtop/aqt/browser.py:1573 ../dtop/aqt/browser.py:1596
 msgid "Tag Duplicates"
 msgstr "Doppelte verschlagworten"
 
-#: ../dtop/aqt/forms/dconf.py:366
+#: ../dtop/aqt/forms/dconf.py:363
 msgid "Tag Only"
 msgstr "Nur verschlagworten"
 
-#: ../dtop/aqt/browser.py:528 ../dtop/aqt/editor.py:357
+#: ../dtop/aqt/browser.py:512 ../dtop/aqt/browser.py:840
+#: ../dtop/aqt/editor.py:357
 msgid "Tags"
 msgstr "Schlagworte"
 
@@ -3602,19 +3674,11 @@ msgstr ""
 "Zeitüberschreitung bei der Verbindung mit AnkiWeb. Bitte die "
 "Netzwerkverbindung überprüfen und erneut versuchen."
 
-#: ../dtop/aqt/browser.py:1933
-msgid ""
-"The current search terms will be added as a new item in the sidebar.\n"
-"Search name:"
-msgstr ""
-"Die aktuelle Suchanfrage wird als neuer EIntrag in der Sidebar erscheinen.\n"
-"Name der Suche:"
-
-#: ../dtop/aqt/deckconf.py:119
+#: ../dtop/aqt/deckconf.py:118
 msgid "The default configuration can't be removed."
 msgstr "Die Standardeinstellungen können nicht gelöscht werden."
 
-#: ../dtop/aqt/deckbrowser.py:261
+#: ../dtop/aqt/deckbrowser.py:252
 msgid "The default deck can't be deleted."
 msgstr "Das Standarddeck kann nicht gelöscht werden."
 
@@ -3636,24 +3700,16 @@ msgstr "Das erste Feld ist leer."
 msgid "The first field of the note type must be mapped."
 msgstr "Das erste Feld des Notiztyps muss auf Karten erscheinen."
 
-#: ../dtop/aqt/utils.py:443
+#: ../dtop/aqt/utils.py:437
 #, python-format
 msgid "The following character can not be used: %s"
 msgstr "Das folgende Zeichen kann nicht verwendet werden: %s"
 
-#: ../dtop/aqt/reviewer.py:161
+#: ../dtop/aqt/reviewer.py:159
 msgid "The front of this card is empty. Please run Tools>Empty Cards."
 msgstr ""
 "Die Vorderseite dieser Karte ist leer. Bitte Werkzeuge>Leere Karten "
 "ausführen."
-
-#: ../dtop/aqt/about.py:122
-msgid ""
-"The icons were obtained from various sources; please see the Anki source\n"
-"for credits."
-msgstr ""
-"Die Icons stammen aus verschiedenen Quellen; Herkunftsangaben befinden sich\n"
-"im Anki-Quelltext."
 
 #: ../dtop/aqt/addcards.py:176
 msgid ""
@@ -3730,7 +3786,7 @@ msgstr ""
 msgid "There must be at least one profile."
 msgstr "Mindestens ein Profil muss erstellt werden."
 
-#: ../dtop/aqt/browser.py:680
+#: ../dtop/aqt/browser.py:662
 msgid ""
 "This column can't be sorted on, but you can search for individual card "
 "types, such as 'card:1'."
@@ -3739,7 +3795,7 @@ msgstr ""
 "aber Sie können beispielsweise mit 'card:1' nach jenem individuellen "
 "Kartentyp suchen."
 
-#: ../dtop/aqt/browser.py:684
+#: ../dtop/aqt/browser.py:666
 msgid ""
 "This column can't be sorted on, but you can search for specific decks by "
 "clicking on one on the left."
@@ -3809,7 +3865,7 @@ msgstr ""
 "Hierdurch wird die gesamte derzeitige Sammlung gelöscht und durch die "
 "importierte Datei ersetzt. Trotzdem fortfahren?"
 
-#: ../dtop/aqt/browser.py:938
+#: ../dtop/aqt/browser.py:1006
 msgid "Time"
 msgstr "Zeit"
 
@@ -3862,7 +3918,7 @@ msgstr ""
 "Um außerhalb des regulären Lehrplans zu lernen, bitte unten "
 "Benutzerdefiniertes Lernen anklicken."
 
-#: ../dtop/anki/stats.py:145
+#: ../dtop/anki/stats.py:145 ../dtop/aqt/browser.py:810
 msgid "Today"
 msgstr "Heute"
 
@@ -3877,6 +3933,10 @@ msgstr ""
 "noch darauf, wiederholt zu werden. Um die Gedächtnisleistung optimal zu "
 "nutzen,\n"
 "bitte die Erhöhung des Grenzwertes in den Einstellungen erwägen."
+
+#: ../dtop/aqt/forms/browser.py:297
+msgid "Toggle Suspend"
+msgstr "Karte(n) ein-/aussetzen"
 
 #: ../dtop/anki/stats.py:235 ../dtop/anki/stats.py:299
 #: ../dtop/anki/stats.py:380
@@ -3899,12 +3959,12 @@ msgstr "Notizen insgesamt"
 msgid "Treat input as regular expression"
 msgstr "Eingabe als regulären Ausdruck behandeln"
 
-#: ../dtop/aqt/browser.py:938 ../dtop/aqt/modelchooser.py:26
+#: ../dtop/aqt/browser.py:1006 ../dtop/aqt/modelchooser.py:26
 #: ../dtop/aqt/forms/importing.py:93
 msgid "Type"
 msgstr "Typ"
 
-#: ../dtop/aqt/reviewer.py:317
+#: ../dtop/aqt/reviewer.py:318
 #, python-format
 msgid "Type answer: unknown field %s"
 msgstr "Antwort eingeben: Unbekanntes Feld %s"
@@ -3980,11 +4040,11 @@ msgstr ""
 msgid "When adding, default to current deck"
 msgstr "Beim Hinzufügen aktuellen Stapel als Standard festlegen"
 
-#: ../dtop/aqt/forms/dconf.py:373
+#: ../dtop/aqt/forms/dconf.py:370
 msgid "When answer shown, replay both question and answer audio"
 msgstr "Bei aufgedeckter Antwort Audio beider Seiten abspielen"
 
-#: ../dtop/aqt/browser.py:832
+#: ../dtop/aqt/browser.py:805
 msgid "Whole Collection"
 msgstr "Gesamte Sammlung"
 
@@ -4014,11 +4074,11 @@ msgstr ""
 msgid "You have a lot of decks. Please see %(a)s. %(b)s"
 msgstr "Es wurden sehr viele Stapel angelegt. Bitte lesen: %(a)s. %(b)s"
 
-#: ../dtop/aqt/reviewer.py:652
+#: ../dtop/aqt/reviewer.py:664
 msgid "You haven't recorded your voice yet."
 msgstr "Stimme noch nicht aufgezeichnet"
 
-#: ../dtop/aqt/browser.py:737
+#: ../dtop/aqt/browser.py:719
 msgid "You must have at least one column."
 msgstr "Mindestens eine Spalte muss angezeigt werden."
 
@@ -4031,7 +4091,7 @@ msgstr "Junge Karten"
 msgid "Young+Learn"
 msgstr "Junge Karten"
 
-#: ../dtop/aqt/deckconf.py:98
+#: ../dtop/aqt/deckconf.py:97
 msgid ""
 "Your changes will affect multiple decks. If you wish to change only the "
 "current deck, please add a new options group first."
@@ -4164,9 +4224,9 @@ msgid "d"
 msgstr "d"
 
 #: ../dtop/aqt/customstudy.py:75 ../dtop/aqt/customstudy.py:79
-#: ../dtop/aqt/customstudy.py:82 ../dtop/aqt/forms/dconf.py:346
-#: ../dtop/aqt/forms/dconf.py:347 ../dtop/aqt/forms/dconf.py:355
-#: ../dtop/aqt/forms/dconf.py:364 ../dtop/aqt/forms/reschedule.py:74
+#: ../dtop/aqt/customstudy.py:82 ../dtop/aqt/forms/dconf.py:343
+#: ../dtop/aqt/forms/dconf.py:344 ../dtop/aqt/forms/dconf.py:352
+#: ../dtop/aqt/forms/dconf.py:361 ../dtop/aqt/forms/reschedule.py:74
 msgid "days"
 msgstr "Tage"
 
@@ -4178,7 +4238,7 @@ msgstr "Stapel"
 msgid "deck life"
 msgstr "Lebensdauer des Stapels"
 
-#: ../dtop/aqt/browser.py:1535
+#: ../dtop/aqt/browser.py:1600
 msgid "duplicate"
 msgstr "doppelt"
 
@@ -4198,7 +4258,7 @@ msgstr "Stunden"
 msgid "hours past midnight"
 msgstr "Stunden nach Mitternacht"
 
-#: ../dtop/aqt/forms/dconf.py:361
+#: ../dtop/aqt/forms/dconf.py:358
 msgid "lapses"
 msgstr "Fehlschläge"
 
@@ -4231,7 +4291,7 @@ msgstr "Mo"
 msgid "reviews"
 msgstr "Wiederholungen"
 
-#: ../dtop/aqt/forms/dconf.py:370
+#: ../dtop/aqt/forms/dconf.py:367
 msgid "seconds"
 msgstr "Sekunden"
 

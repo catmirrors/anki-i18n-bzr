@@ -14,7 +14,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: anki\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2017-08-10 21:52+1000\n"
+"POT-Creation-Date: 2017-08-12 17:05+1000\n"
 "PO-Revision-Date: 2017-06-18 18:40+0000\n"
 "Last-Translator: Kostenlos <Unknown>\n"
 "Language-Team: Bulgarian <bg@li.org>\n"
@@ -22,7 +22,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Launchpad-Export-Date: 2017-08-11 05:11+0000\n"
+"X-Launchpad-Export-Date: 2017-08-13 05:34+0000\n"
 "X-Generator: Launchpad (build 18446)\n"
 "Language: bg\n"
 
@@ -39,7 +39,7 @@ msgstr " (изключено)"
 msgid " (on)"
 msgstr " (включено)"
 
-#: ../dtop/aqt/deckbrowser.py:270
+#: ../dtop/aqt/deckbrowser.py:261
 #, python-format
 msgid " It has %d card."
 msgid_plural " It has %d cards."
@@ -58,8 +58,8 @@ msgstr ""
 msgid " ↘"
 msgstr ""
 
-#: ../dtop/aqt/forms/dconf.py:338 ../dtop/aqt/forms/dconf.py:350
-#: ../dtop/aqt/forms/dconf.py:351 ../dtop/aqt/forms/dconf.py:367
+#: ../dtop/aqt/forms/dconf.py:335 ../dtop/aqt/forms/dconf.py:347
+#: ../dtop/aqt/forms/dconf.py:348 ../dtop/aqt/forms/dconf.py:364
 msgid "%"
 msgstr "%"
 
@@ -82,12 +82,17 @@ msgstr ""
 msgid "%(a)0.1fs (%(b)s)"
 msgstr "%(a)0.1fсек. (%(b)s)"
 
-#: ../dtop/aqt/browser.py:1466
+#: ../dtop/aqt/browser.py:1531
 #, python-format
 msgid "%(a)d of %(b)d note updated"
 msgid_plural "%(a)d of %(b)d notes updated"
 msgstr[0] "%(a)d от %(b)d бележка обновена"
 msgstr[1] "%(a)d от %(b)d бележки обновени"
+
+#: ../dtop/aqt/browser.py:909
+#, python-format
+msgid "%(n)d: %(name)s"
+msgstr ""
 
 #: ../dtop/anki/stats.py:380
 #, python-format
@@ -136,14 +141,14 @@ msgid_plural "%d cards studied in"
 msgstr[0] "%d карта научена за"
 msgstr[1] "%d карти научени за"
 
-#: ../dtop/aqt/deckconf.py:144
+#: ../dtop/aqt/deckconf.py:143
 #, python-format
 msgid "%d deck updated."
 msgid_plural "%d decks updated."
 msgstr[0] "%d тесте беше обновено"
 msgstr[1] "%d тестета бяха обновени"
 
-#: ../dtop/aqt/browser.py:1513
+#: ../dtop/aqt/browser.py:1578
 #, python-format
 msgid "%d group"
 msgid_plural "%d groups"
@@ -164,7 +169,7 @@ msgid_plural "%d media files downloaded"
 msgstr[0] "%d медиен файл беше изтеглен"
 msgstr[1] "%d медийни файла бяха изтеглени"
 
-#: ../dtop/aqt/browser.py:1514 ../dtop/aqt/browser.py:1520
+#: ../dtop/aqt/browser.py:1579 ../dtop/aqt/browser.py:1585
 #: ../dtop/aqt/fields.py:95 ../dtop/aqt/models.py:70
 #, python-format
 msgid "%d note"
@@ -179,7 +184,7 @@ msgid_plural "%d notes added"
 msgstr[0] "%d бележка беше добавена"
 msgstr[1] "%d бележки бяха добавени"
 
-#: ../dtop/aqt/browser.py:1208
+#: ../dtop/aqt/browser.py:1275
 #, python-format
 msgid "%d note deleted."
 msgid_plural "%d notes deleted."
@@ -221,7 +226,7 @@ msgid_plural "%d reviews"
 msgstr[0] "%d преговор"
 msgstr[1] "%d преговора"
 
-#: ../dtop/aqt/browser.py:596
+#: ../dtop/aqt/browser.py:579
 #, python-format
 msgid "%d selected"
 msgid_plural "%d selected"
@@ -369,99 +374,111 @@ msgstr "%ss"
 msgid "%sy"
 msgstr "%sy"
 
-#: ../dtop/aqt/forms/main.py:134
+#: ../dtop/aqt/forms/main.py:131
 msgid "&About..."
 msgstr "&За програмата..."
 
-#: ../dtop/aqt/forms/main.py:128
+#: ../dtop/aqt/forms/main.py:125
 msgid "&Add-ons"
 msgstr "&Добавки"
 
-#: ../dtop/aqt/forms/main.py:141
+#: ../dtop/aqt/forms/main.py:138
 msgid "&Browse and Install..."
 msgstr ""
 
-#: ../dtop/aqt/forms/main.py:142
+#: ../dtop/aqt/forms/browser.py:253
+msgid "&Cards"
+msgstr ""
+
+#: ../dtop/aqt/forms/main.py:139
 msgid "&Check Database..."
 msgstr "&Проверка на базата данни..."
 
-#: ../dtop/aqt/forms/browser.py:283
+#: ../dtop/aqt/forms/browser.py:277
 msgid "&Cram..."
 msgstr "&Зубрене"
 
-#: ../dtop/aqt/forms/browser.py:258 ../dtop/aqt/forms/main.py:125
+#: ../dtop/aqt/forms/browser.py:250 ../dtop/aqt/forms/main.py:122
 msgid "&Edit"
 msgstr "&Редактиране"
 
-#: ../dtop/aqt/forms/main.py:147
+#: ../dtop/aqt/forms/main.py:144
 msgid "&Export..."
 msgstr "&Експортиране..."
 
-#: ../dtop/aqt/forms/main.py:126
+#: ../dtop/aqt/forms/main.py:123
 msgid "&File"
 msgstr "&Файл"
 
-#: ../dtop/aqt/forms/browser.py:267
+#: ../dtop/aqt/forms/browser.py:262
 msgid "&Find"
 msgstr "&Търсене"
 
-#: ../dtop/aqt/forms/browser.py:259
+#: ../dtop/aqt/forms/browser.py:251
 msgid "&Go"
 msgstr "&Действия"
 
-#: ../dtop/aqt/forms/browser.py:275
+#: ../dtop/aqt/forms/browser.py:270
 msgid "&Guide"
 msgstr "&Ръководство"
 
-#: ../dtop/aqt/forms/main.py:143
+#: ../dtop/aqt/forms/main.py:140
 msgid "&Guide..."
 msgstr "&Ръководство..."
 
-#: ../dtop/aqt/forms/browser.py:260 ../dtop/aqt/forms/main.py:124
+#: ../dtop/aqt/forms/browser.py:252 ../dtop/aqt/forms/main.py:121
 msgid "&Help"
 msgstr "&Помощ"
 
-#: ../dtop/aqt/forms/main.py:149
+#: ../dtop/aqt/forms/main.py:146
 msgid "&Import..."
 msgstr "&Импортиране..."
 
-#: ../dtop/aqt/forms/browser.py:266
+#: ../dtop/aqt/forms/browser.py:291
+msgid "&Info..."
+msgstr ""
+
+#: ../dtop/aqt/forms/browser.py:261
 msgid "&Invert Selection"
 msgstr "&Обръщане на избора"
 
-#: ../dtop/aqt/forms/browser.py:271
+#: ../dtop/aqt/forms/browser.py:266
 msgid "&Next Card"
 msgstr "&Следваща карта"
 
-#: ../dtop/aqt/forms/main.py:139
+#: ../dtop/aqt/forms/browser.py:255
+msgid "&Notes"
+msgstr ""
+
+#: ../dtop/aqt/forms/main.py:136
 msgid "&Open Add-ons Folder..."
 msgstr "&Отваряне на папката с добавки"
 
-#: ../dtop/aqt/forms/main.py:131
+#: ../dtop/aqt/forms/main.py:128
 msgid "&Preferences..."
 msgstr "&Настройки"
 
-#: ../dtop/aqt/forms/browser.py:273
+#: ../dtop/aqt/forms/browser.py:268
 msgid "&Previous Card"
 msgstr "&Предишна карта"
 
-#: ../dtop/aqt/forms/browser.py:261
+#: ../dtop/aqt/forms/browser.py:256
 msgid "&Reschedule..."
 msgstr "Промяна на &разписанието"
 
-#: ../dtop/aqt/forms/main.py:140
+#: ../dtop/aqt/forms/main.py:137
 msgid "&Support Anki..."
 msgstr "Подпомагане на Anki"
 
-#: ../dtop/aqt/forms/main.py:145
+#: ../dtop/aqt/forms/main.py:142
 msgid "&Switch Profile..."
 msgstr "&Превключване между профилите"
 
-#: ../dtop/aqt/forms/main.py:127
+#: ../dtop/aqt/forms/main.py:124
 msgid "&Tools"
 msgstr "&Инструменти"
 
-#: ../dtop/aqt/forms/browser.py:264 ../dtop/aqt/forms/main.py:135
+#: ../dtop/aqt/forms/browser.py:259 ../dtop/aqt/forms/main.py:132
 msgid "&Undo"
 msgstr "&Отмяна"
 
@@ -483,24 +500,24 @@ msgstr ""
 msgid "(end)"
 msgstr "(край)"
 
-#: ../dtop/aqt/browser.py:307
+#: ../dtop/aqt/browser.py:302
 msgid "(filtered)"
 msgstr "(филтрирани)"
 
-#: ../dtop/aqt/browser.py:275
+#: ../dtop/aqt/browser.py:270
 msgid "(learning)"
 msgstr "(в процес на научаване)"
 
-#: ../dtop/aqt/browser.py:273 ../dtop/aqt/browser.py:279
+#: ../dtop/aqt/browser.py:268 ../dtop/aqt/browser.py:274
 msgid "(new)"
 msgstr "(нов)"
 
-#: ../dtop/aqt/deckconf.py:165
+#: ../dtop/aqt/deckconf.py:164
 #, python-format
 msgid "(parent limit: %d)"
 msgstr ""
 
-#: ../dtop/aqt/browser.py:1151
+#: ../dtop/aqt/browser.py:1218
 msgid "(please select 1 card)"
 msgstr "(моля, изберете една карта)"
 
@@ -518,11 +535,11 @@ msgstr ""
 "опитвате да направите възстановяване от резервно копие, моля проверете "
 "секцията \"Резервни копия\" в ръководството."
 
-#: ../dtop/aqt/forms/main.py:152
+#: ../dtop/aqt/forms/main.py:149
 msgid "/"
 msgstr "/"
 
-#: ../dtop/aqt/browser.py:961
+#: ../dtop/aqt/browser.py:1029
 msgid "0d"
 msgstr "0 д"
 
@@ -591,7 +608,7 @@ msgstr "<a href='%s'>Посетете уебсайта</a>"
 msgid "<b>%(pct)d%%</b> (%(x)s of %(y)s)"
 msgstr "<b>%(pct)d%%</b> (%(x)s от %(y)s)"
 
-#: ../dtop/aqt/browser.py:942
+#: ../dtop/aqt/browser.py:1010
 msgid "<b>%Y-%m-%d</b> @ %H:%M"
 msgstr "<b>%Y-%m-%d</b> @ %H:%M"
 
@@ -669,7 +686,7 @@ msgstr "<игнорирано>"
 msgid "<non-unicode text>"
 msgstr ""
 
-#: ../dtop/aqt/browser.py:541
+#: ../dtop/aqt/browser.py:524
 msgid "<type here to search; hit enter to show current deck>"
 msgstr "<текст за търсене, натиснете Enter за отваряне на текущото тесте>"
 
@@ -677,7 +694,7 @@ msgstr "<текст за търсене, натиснете Enter за отва�
 msgid "A PDF file was saved to your desktop."
 msgstr ""
 
-#: ../dtop/aqt/about.py:127
+#: ../dtop/aqt/about.py:124
 msgid ""
 "A big thanks to all the people who have provided suggestions, bug reports "
 "and donations."
@@ -726,10 +743,10 @@ msgid "About Anki"
 msgstr "Относно Anki"
 
 #: ../dtop/aqt/addcards.py:23 ../dtop/aqt/addcards.py:57
-#: ../dtop/aqt/browser.py:1828 ../dtop/aqt/deckconf.py:71
-#: ../dtop/aqt/models.py:35 ../dtop/aqt/studydeck.py:30
-#: ../dtop/aqt/toolbar.py:34 ../dtop/aqt/forms/addcards.py:60
-#: ../dtop/aqt/forms/fields.py:98 ../dtop/aqt/forms/profiles.py:75
+#: ../dtop/aqt/deckconf.py:70 ../dtop/aqt/models.py:35
+#: ../dtop/aqt/studydeck.py:30 ../dtop/aqt/toolbar.py:34
+#: ../dtop/aqt/forms/addcards.py:57 ../dtop/aqt/forms/fields.py:98
+#: ../dtop/aqt/forms/profiles.py:75
 msgid "Add"
 msgstr "Добавяне"
 
@@ -753,10 +770,6 @@ msgstr "Добавяне на медийни файлове"
 msgid "Add New Deck (Ctrl+N)"
 msgstr "Добавяне на тесте (Ctrl + N)"
 
-#: ../dtop/aqt/browser.py:1829
-msgid "Add Note (Ctrl+E)"
-msgstr "Добавяне на бележка (Ctrl + E)"
-
 #: ../dtop/aqt/forms/addmodel.py:41
 msgid "Add Note Type"
 msgstr "Добавяне на тип на бележка"
@@ -765,13 +778,21 @@ msgstr "Добавяне на тип на бележка"
 msgid "Add Reverse"
 msgstr "Добавяне на обратната карта"
 
-#: ../dtop/aqt/browser.py:1267 ../dtop/aqt/browser.py:1838
+#: ../dtop/aqt/browser.py:1334
 msgid "Add Tags"
 msgstr "Добавяне на етикети"
+
+#: ../dtop/aqt/forms/browser.py:293
+msgid "Add Tags..."
+msgstr ""
 
 #: ../dtop/aqt/forms/addfield.py:76
 msgid "Add to:"
 msgstr "Добавяне към:"
+
+#: ../dtop/aqt/forms/browser.py:301
+msgid "Add..."
+msgstr ""
 
 #: ../dtop/aqt/models.py:176
 #, python-format
@@ -783,7 +804,7 @@ msgstr "Добавяне: %s"
 msgid "Added"
 msgstr "Добавени"
 
-#: ../dtop/aqt/browser.py:834
+#: ../dtop/aqt/browser.py:812
 msgid "Added Today"
 msgstr "Добавени днес"
 
@@ -792,11 +813,11 @@ msgstr "Добавени днес"
 msgid "Added duplicate with first field: %s"
 msgstr "Добавен дубликат с първо поле: %s"
 
-#: ../dtop/aqt/reviewer.py:518
+#: ../dtop/aqt/reviewer.py:519
 msgid "Again"
 msgstr "Отново"
 
-#: ../dtop/aqt/browser.py:836
+#: ../dtop/aqt/browser.py:814
 msgid "Again Today"
 msgstr "Отново днес"
 
@@ -805,11 +826,15 @@ msgstr "Отново днес"
 msgid "Again count: %s"
 msgstr "Брой отговори \"Отново\": %s"
 
+#: ../dtop/aqt/browser.py:903
+msgid "All Card Types"
+msgstr ""
+
 #: ../dtop/aqt/exporting.py:32
 msgid "All Decks"
 msgstr "Всички тестета"
 
-#: ../dtop/aqt/browser.py:1435
+#: ../dtop/aqt/browser.py:1500
 msgid "All Fields"
 msgstr "Всички полета"
 
@@ -873,7 +898,7 @@ msgid ""
 "into a bug report:"
 msgstr ""
 
-#: ../dtop/aqt/forms/main.py:123 ../dtop/aqt/forms/setgroup.py:35
+#: ../dtop/aqt/forms/main.py:120 ../dtop/aqt/forms/setgroup.py:35
 #: ../dtop/aqt/forms/setlang.py:36
 msgid "Anki"
 msgstr "Anki"
@@ -882,7 +907,7 @@ msgstr "Anki"
 msgid "Anki 2.0 Deck"
 msgstr "Anki 2.0 тесте"
 
-#: ../dtop/anki/exporting.py:249
+#: ../dtop/anki/exporting.py:252
 msgid "Anki Deck Package"
 msgstr "Anki Deck пакет"
 
@@ -946,7 +971,7 @@ msgstr ""
 msgid "AnkiWeb is under maintenance. Please try again in a few minutes."
 msgstr "AnkiWeb е в процес на поддръжка. Моля, опитайте след няколко минути."
 
-#: ../dtop/aqt/browser.py:516
+#: ../dtop/aqt/browser.py:500
 msgid "Answer"
 msgstr "Отговор"
 
@@ -974,7 +999,11 @@ msgid ""
 msgstr ""
 "Антивирусна програма или защитна стена забранява на anki достъпа до интернет."
 
-#: ../dtop/aqt/browser.py:1770
+#: ../dtop/aqt/browser.py:833
+msgid "Any Flag"
+msgstr ""
+
+#: ../dtop/aqt/browser.py:1832
 msgid ""
 "Any cards mapped to nothing will be deleted. If a note has no remaining "
 "cards, it will be lost. Are you sure you want to continue?"
@@ -988,7 +1017,7 @@ msgstr ""
 msgid "Appeared twice in file: %s"
 msgstr "Появяващи се два пъти във файла: %s"
 
-#: ../dtop/aqt/deckbrowser.py:274
+#: ../dtop/aqt/deckbrowser.py:265
 #, python-format
 msgid "Are you sure you wish to delete %s?"
 msgstr "Сигурни ли сте, че искате да изтриете %s?"
@@ -997,11 +1026,11 @@ msgstr "Сигурни ли сте, че искате да изтриете %s?"
 msgid "At least one card type is required."
 msgstr "Необходим е поне един тип карта."
 
-#: ../dtop/aqt/deckconf.py:243 ../dtop/aqt/dyndeckconf.py:111
+#: ../dtop/aqt/deckconf.py:242 ../dtop/aqt/dyndeckconf.py:111
 msgid "At least one step is required."
 msgstr "Необходима е поне една стъпка."
 
-#: ../dtop/aqt/forms/dconf.py:372
+#: ../dtop/aqt/forms/dconf.py:369
 msgid "Automatically play audio"
 msgstr "Автоматично възпроизвеждане на звукови файлове"
 
@@ -1064,20 +1093,21 @@ msgstr "Основна (и обърната карта)"
 msgid "Basic (optional reversed card)"
 msgstr "Основна (+ обърната карта по избор)"
 
+#: ../dtop/aqt/browser.py:831 ../dtop/aqt/reviewer.py:574
+#: ../dtop/aqt/forms/browser.py:313
+msgid "Blue Flag"
+msgstr ""
+
 #: ../dtop/aqt/addons.py:156 ../dtop/aqt/toolbar.py:35
 msgid "Browse"
 msgstr "Преглед"
 
-#: ../dtop/aqt/forms/browser.py:254
-msgid "Browser"
-msgstr "Четец"
-
-#: ../dtop/aqt/browser.py:592
+#: ../dtop/aqt/browser.py:575
 #, python-format
-msgid "Browser (%(cur)d card shown; %(sel)s)"
-msgid_plural "Browser (%(cur)d cards shown; %(sel)s)"
-msgstr[0] "Браузър ( (%(cur)d показана карта; %(sel)s)"
-msgstr[1] "Браузър ( (%(cur)d показани карти; %(sel)s)"
+msgid "Browse (%(cur)d card shown; %(sel)s)"
+msgid_plural "Browse (%(cur)d cards shown; %(sel)s)"
+msgstr[0] ""
+msgstr[1] ""
 
 #: ../dtop/aqt/forms/browserdisp.py:66
 msgid "Browser Appearance"
@@ -1095,31 +1125,27 @@ msgstr "Настройки на четеца"
 msgid "Build"
 msgstr "Построяване"
 
-#: ../dtop/aqt/browser.py:1839
-msgid "Bulk Add Tags (Ctrl+Shift+A)"
+#: ../dtop/aqt/browser.py:826
+msgid "Buried"
 msgstr ""
 
-#: ../dtop/aqt/browser.py:1841
-msgid "Bulk Remove Tags (Ctrl+Shift+D)"
-msgstr ""
-
-#: ../dtop/aqt/reviewer.py:635 ../dtop/aqt/reviewer.py:641
+#: ../dtop/aqt/reviewer.py:647 ../dtop/aqt/reviewer.py:653
 msgid "Bury"
 msgstr "Скриване за по-късно"
 
-#: ../dtop/aqt/reviewer.py:570
+#: ../dtop/aqt/reviewer.py:577
 msgid "Bury Card"
 msgstr ""
 
-#: ../dtop/aqt/reviewer.py:571
+#: ../dtop/aqt/reviewer.py:578
 msgid "Bury Note"
 msgstr "Скриване на бележката за по-късно"
 
-#: ../dtop/aqt/forms/dconf.py:345
+#: ../dtop/aqt/forms/dconf.py:342
 msgid "Bury related new cards until the next day"
 msgstr "Заравяне на свързаните нови карти до следващия ден."
 
-#: ../dtop/aqt/forms/dconf.py:356
+#: ../dtop/aqt/forms/dconf.py:353
 msgid "Bury related reviews until the next day"
 msgstr "Заравяне на свързаните карти за преглед до следващия ден."
 
@@ -1133,11 +1159,11 @@ msgstr ""
 "табулация и т.н. Ако Anki разпознава символа погрешно,\n"
 "въведете го тук. Използвайте \\t за да изобразите табулация."
 
-#: ../dtop/aqt/sound.py:20 ../dtop/aqt/sync.py:240 ../dtop/aqt/sync.py:260
+#: ../dtop/aqt/sound.py:19 ../dtop/aqt/sync.py:240 ../dtop/aqt/sync.py:260
 msgid "Cancel"
 msgstr "Отказ"
 
-#: ../dtop/aqt/browser.py:517
+#: ../dtop/aqt/browser.py:501
 msgid "Card"
 msgstr "Карта"
 
@@ -1166,21 +1192,20 @@ msgstr ""
 msgid "Card ID"
 msgstr "Идентификатор на картата"
 
-#: ../dtop/aqt/browser.py:1831
-msgid "Card Info (Ctrl+Shift+I)"
-msgstr "Информация за картата (Ctrl+Shift+I)"
-
-#: ../dtop/aqt/forms/browser.py:286
+#: ../dtop/aqt/forms/browser.py:280
 msgid "Card List"
 msgstr "Списък с карти"
+
+#: ../dtop/aqt/browser.py:818
+msgid "Card State"
+msgstr ""
 
 #: ../dtop/anki/stats.py:58
 msgid "Card Type"
 msgstr "Тип карта"
 
-#: ../dtop/aqt/clayout.py:98
-#, python-format
-msgid "Card Type %(n)d of %(total)d: %(name)s"
+#: ../dtop/aqt/forms/clayout_top.py:54
+msgid "Card Type:"
 msgstr ""
 
 #: ../dtop/aqt/clayout.py:31
@@ -1192,15 +1217,15 @@ msgstr "Видове карти"
 msgid "Card Types for %s"
 msgstr "Типове карти за %s"
 
-#: ../dtop/aqt/reviewer.py:638
+#: ../dtop/aqt/reviewer.py:650
 msgid "Card buried."
 msgstr "Картата беше заровена."
 
-#: ../dtop/aqt/reviewer.py:617
+#: ../dtop/aqt/reviewer.py:629
 msgid "Card suspended."
 msgstr ""
 
-#: ../dtop/aqt/reviewer.py:558
+#: ../dtop/aqt/reviewer.py:559
 msgid "Card was a leech."
 msgstr ""
 
@@ -1213,7 +1238,7 @@ msgstr "Карти"
 msgid "Cards Types"
 msgstr "Видове карти"
 
-#: ../dtop/aqt/browser.py:1232
+#: ../dtop/aqt/browser.py:1299
 msgid "Cards can't be manually moved into a filtered deck."
 msgstr "Картите не можаха да бъдат ръчно преместени във филтрирано тесте."
 
@@ -1241,17 +1266,20 @@ msgstr "Център"
 msgid "Change"
 msgstr "Промяна"
 
-#: ../dtop/aqt/browser.py:1693
+#: ../dtop/aqt/browser.py:1755
 #, python-format
 msgid "Change %s to:"
 msgstr "Променете %s на:"
 
-#: ../dtop/aqt/browser.py:1226 ../dtop/aqt/browser.py:1235
-#: ../dtop/aqt/browser.py:1836
+#: ../dtop/aqt/browser.py:1293 ../dtop/aqt/browser.py:1302
 msgid "Change Deck"
 msgstr "Промяна на тесте"
 
-#: ../dtop/aqt/browser.py:1776 ../dtop/aqt/forms/changemodel.py:106
+#: ../dtop/aqt/forms/browser.py:303
+msgid "Change Deck..."
+msgstr ""
+
+#: ../dtop/aqt/browser.py:1838 ../dtop/aqt/forms/changemodel.py:106
 msgid "Change Note Type"
 msgstr "Промяна на типа на бележката"
 
@@ -1259,7 +1287,7 @@ msgstr "Промяна на типа на бележката"
 msgid "Change Note Type (Ctrl+N)"
 msgstr "Промяна на типа на бележката (Ctrl + N)"
 
-#: ../dtop/aqt/forms/browser.py:277
+#: ../dtop/aqt/forms/browser.py:272
 msgid "Change Note Type..."
 msgstr "Промяна на типа на бележката..."
 
@@ -1267,7 +1295,7 @@ msgstr "Промяна на типа на бележката..."
 msgid "Change deck depending on note type"
 msgstr "Промяна на тестето в зависимост от типа на бележката."
 
-#: ../dtop/aqt/browser.py:522
+#: ../dtop/aqt/browser.py:506
 msgid "Changed"
 msgstr "Променено"
 
@@ -1279,11 +1307,11 @@ msgid_plural ""
 msgstr[0] ""
 msgstr[1] ""
 
-#: ../dtop/aqt/forms/main.py:137
+#: ../dtop/aqt/forms/main.py:134
 msgid "Check &Media..."
 msgstr "Проверка на медийните файлове"
 
-#: ../dtop/aqt/forms/main.py:138
+#: ../dtop/aqt/forms/main.py:135
 msgid "Check the files in the media directory"
 msgstr "Проверка на директорията с медийните файлове."
 
@@ -1307,13 +1335,21 @@ msgstr "Избор на тип за бележката"
 msgid "Choose Tags"
 msgstr "Избор на етикети"
 
+#: ../dtop/aqt/forms/browser.py:305
+msgid "Clear Flag"
+msgstr ""
+
+#: ../dtop/aqt/browser.py:842
+msgid "Clear Unused"
+msgstr ""
+
 #: ../dtop/aqt/models.py:181
 #, python-format
 msgid "Clone: %s"
 msgstr "Клониране: %s"
 
 #: ../dtop/aqt/addcards.py:62 ../dtop/aqt/clayout.py:227
-#: ../dtop/aqt/forms/browser.py:295
+#: ../dtop/aqt/forms/browser.py:289
 msgid "Close"
 msgstr "Затвори"
 
@@ -1342,7 +1378,7 @@ msgstr "Двоеточие"
 msgid "Comma"
 msgstr "Запетайка"
 
-#: ../dtop/aqt/forms/main.py:132
+#: ../dtop/aqt/forms/main.py:129
 msgid "Configure interface language and options"
 msgstr "Конфигурирация на езика на интерфейса и опциите"
 
@@ -1370,7 +1406,7 @@ msgstr ""
 msgid "Continue"
 msgstr "Продължаване"
 
-#: ../dtop/aqt/editor.py:795 ../dtop/aqt/webview.py:134
+#: ../dtop/aqt/editor.py:795 ../dtop/aqt/webview.py:138
 msgid "Copy"
 msgstr "Копиране"
 
@@ -1405,11 +1441,11 @@ msgstr "Файлът %s не можа да бъде запазен"
 msgid "Cram"
 msgstr ""
 
-#: ../dtop/aqt/deckbrowser.py:286
+#: ../dtop/aqt/deckbrowser.py:277
 msgid "Create Deck"
 msgstr "Създаване на тесте"
 
-#: ../dtop/aqt/forms/main.py:154
+#: ../dtop/aqt/forms/main.py:151
 msgid "Create Filtered Deck..."
 msgstr "Създаване на филтрирано тесте"
 
@@ -1417,88 +1453,120 @@ msgstr "Създаване на филтрирано тесте"
 msgid "Create scalable images with dvisvgm"
 msgstr ""
 
-#: ../dtop/aqt/browser.py:520
+#: ../dtop/aqt/browser.py:504
 msgid "Created"
 msgstr "Създадена"
 
-#: ../dtop/aqt/forms/browser.py:263
-msgid "Ctrl+A"
-msgstr "Ctrl+A"
+#: ../dtop/aqt/forms/browser.py:306
+msgid "Ctrl+0"
+msgstr ""
 
-#: ../dtop/aqt/forms/browser.py:282
+#: ../dtop/aqt/forms/browser.py:308
+msgid "Ctrl+1"
+msgstr ""
+
+#: ../dtop/aqt/forms/browser.py:310
+msgid "Ctrl+2"
+msgstr ""
+
+#: ../dtop/aqt/forms/browser.py:312
+msgid "Ctrl+3"
+msgstr ""
+
+#: ../dtop/aqt/forms/browser.py:314
+msgid "Ctrl+4"
+msgstr ""
+
+#: ../dtop/aqt/forms/browser.py:258
+msgid "Ctrl+Alt+A"
+msgstr ""
+
+#: ../dtop/aqt/forms/browser.py:276
 msgid "Ctrl+Alt+F"
 msgstr "Ctrl + Alt + F"
 
-#: ../dtop/aqt/forms/main.py:136
+#: ../dtop/aqt/forms/main.py:133
 msgid "Ctrl+Alt+Z"
 msgstr ""
 
-#: ../dtop/aqt/deckchooser.py:30
+#: ../dtop/aqt/deckchooser.py:30 ../dtop/aqt/forms/browser.py:304
 msgid "Ctrl+D"
 msgstr "Ctrl+D"
 
-#: ../dtop/aqt/browser.py:1842
-msgid "Ctrl+Delete"
+#: ../dtop/aqt/forms/browser.py:300
+msgid "Ctrl+Del"
 msgstr ""
 
-#: ../dtop/aqt/forms/main.py:148
+#: ../dtop/aqt/forms/browser.py:302 ../dtop/aqt/forms/main.py:145
 msgid "Ctrl+E"
 msgstr "Ctrl+E"
 
-#: ../dtop/aqt/forms/browser.py:268
+#: ../dtop/aqt/forms/browser.py:263
 msgid "Ctrl+F"
 msgstr "Ctrl+F"
 
-#: ../dtop/aqt/forms/main.py:150
+#: ../dtop/aqt/forms/main.py:147
 msgid "Ctrl+I"
 msgstr "Ctrl + I"
 
-#: ../dtop/aqt/modelchooser.py:32 ../dtop/aqt/forms/browser.py:272
+#: ../dtop/aqt/forms/browser.py:298
+msgid "Ctrl+J"
+msgstr ""
+
+#: ../dtop/aqt/modelchooser.py:32 ../dtop/aqt/forms/browser.py:267
 msgid "Ctrl+N"
 msgstr "Ctrl+N"
 
-#: ../dtop/aqt/forms/browser.py:274 ../dtop/aqt/forms/main.py:133
+#: ../dtop/aqt/forms/browser.py:269 ../dtop/aqt/forms/main.py:130
 msgid "Ctrl+P"
 msgstr "Ctrl+P"
 
-#: ../dtop/aqt/forms/main.py:130
+#: ../dtop/aqt/forms/main.py:127
 msgid "Ctrl+Q"
 msgstr "Ctrl+Q"
 
-#: ../dtop/aqt/forms/browser.py:270
+#: ../dtop/aqt/forms/browser.py:294
+msgid "Ctrl+Shift+A"
+msgstr ""
+
+#: ../dtop/aqt/forms/browser.py:296
+msgid "Ctrl+Shift+D"
+msgstr ""
+
+#: ../dtop/aqt/forms/browser.py:279
 msgid "Ctrl+Shift+F"
 msgstr "Ctrl+Shift+F"
 
-#: ../dtop/aqt/forms/browser.py:287
+#: ../dtop/aqt/forms/browser.py:292
+msgid "Ctrl+Shift+I"
+msgstr ""
+
+#: ../dtop/aqt/forms/browser.py:281
 msgid "Ctrl+Shift+L"
 msgstr "Ctrl + Shift + L"
 
-#: ../dtop/aqt/forms/browser.py:278
+#: ../dtop/aqt/forms/browser.py:273
 msgid "Ctrl+Shift+M"
 msgstr "Ctrl + Shift + M"
 
-#: ../dtop/aqt/forms/browser.py:280 ../dtop/aqt/forms/main.py:157
+#: ../dtop/aqt/forms/browser.py:265 ../dtop/aqt/forms/main.py:154
 msgid "Ctrl+Shift+N"
 msgstr "Ctrl + Shift + N"
 
-#: ../dtop/aqt/browser.py:408 ../dtop/aqt/forms/browser.py:257
-#: ../dtop/aqt/forms/main.py:146
+#: ../dtop/aqt/browser.py:397 ../dtop/aqt/forms/browser.py:248
+#: ../dtop/aqt/forms/main.py:143
 msgid "Ctrl+Shift+P"
 msgstr "Ctrl+Shift+P"
 
-#: ../dtop/aqt/forms/browser.py:285
-msgid "Ctrl+Shift+R"
-msgstr "Ctrl+Shift+R"
-
-#: ../dtop/aqt/forms/browser.py:290
+#: ../dtop/aqt/forms/browser.py:284
 msgid "Ctrl+Shift+S"
 msgstr "Ctrl+Shift+S"
 
-#: ../dtop/aqt/forms/browser.py:296
+#: ../dtop/aqt/forms/browser.py:290
 msgid "Ctrl+W"
 msgstr "Ctrl + W"
 
-#: ../dtop/aqt/forms/browser.py:265
+#: ../dtop/aqt/forms/browser.py:260
 msgid "Ctrl+Z"
 msgstr "Ctrl+Z"
 
@@ -1519,7 +1587,7 @@ msgstr "Нарастващи отговори"
 msgid "Cumulative Cards"
 msgstr "Нарастващи карти"
 
-#: ../dtop/aqt/browser.py:833
+#: ../dtop/aqt/browser.py:806
 msgid "Current Deck"
 msgstr "Текущо тесте"
 
@@ -1547,7 +1615,7 @@ msgstr "Изрязване"
 msgid "Database rebuilt and optimized."
 msgstr "Базата данни беше създадена наново и оптимизирана."
 
-#: ../dtop/aqt/browser.py:936
+#: ../dtop/aqt/browser.py:1004
 msgid "Date"
 msgstr "Дата"
 
@@ -1563,7 +1631,7 @@ msgstr "Премахване на упълномощаването"
 msgid "Debug Console"
 msgstr ""
 
-#: ../dtop/anki/stats.py:60 ../dtop/aqt/browser.py:518
+#: ../dtop/anki/stats.py:60 ../dtop/aqt/browser.py:502
 #: ../dtop/aqt/deckbrowser.py:132 ../dtop/aqt/deckchooser.py:25
 #: ../dtop/aqt/forms/importing.py:94
 msgid "Deck"
@@ -1577,7 +1645,7 @@ msgstr ""
 msgid "Deck will be imported when a profile is opened."
 msgstr "Тестето ще бъде импортирано при отваряне на нов профил."
 
-#: ../dtop/aqt/toolbar.py:33
+#: ../dtop/aqt/browser.py:887 ../dtop/aqt/toolbar.py:33
 msgid "Decks"
 msgstr "Тестета"
 
@@ -1595,9 +1663,9 @@ msgstr "По подразбиране"
 msgid "Delays until reviews are shown again."
 msgstr "Време до следващия преговор"
 
-#: ../dtop/aqt/browser.py:1842 ../dtop/aqt/deckbrowser.py:219
-#: ../dtop/aqt/deckconf.py:73 ../dtop/aqt/models.py:39
-#: ../dtop/aqt/reviewer.py:625 ../dtop/aqt/forms/fields.py:99
+#: ../dtop/aqt/deckbrowser.py:210 ../dtop/aqt/deckconf.py:72
+#: ../dtop/aqt/models.py:39 ../dtop/aqt/reviewer.py:637
+#: ../dtop/aqt/forms/browser.py:299 ../dtop/aqt/forms/fields.py:99
 #: ../dtop/aqt/forms/profiles.py:77
 msgid "Delete"
 msgstr "Изтриване"
@@ -1611,7 +1679,7 @@ msgstr "Изтриване на %s?"
 msgid "Delete Cards"
 msgstr "Изтриване на картите"
 
-#: ../dtop/aqt/deckbrowser.py:262
+#: ../dtop/aqt/deckbrowser.py:253
 msgid "Delete Deck"
 msgstr "Изтриване на тестето"
 
@@ -1619,15 +1687,15 @@ msgstr "Изтриване на тестето"
 msgid "Delete Empty"
 msgstr "Изтриване на празните"
 
-#: ../dtop/aqt/reviewer.py:574
+#: ../dtop/aqt/reviewer.py:581
 msgid "Delete Note"
 msgstr "Изтриване на бележката"
 
-#: ../dtop/aqt/browser.py:1184
+#: ../dtop/aqt/browser.py:1251
 msgid "Delete Notes"
 msgstr "Изтриване на бележките"
 
-#: ../dtop/aqt/browser.py:1277
+#: ../dtop/aqt/browser.py:1344
 msgid "Delete Tags"
 msgstr "Изтриване на етикети"
 
@@ -1712,11 +1780,11 @@ msgstr ""
 "Изтриването на това тесте от списъка с тестета ще върне всички останали "
 "карти в първоначалното им тесте."
 
-#: ../dtop/aqt/forms/dconf.py:376
+#: ../dtop/aqt/forms/dconf.py:373
 msgid "Description"
 msgstr "Описание:"
 
-#: ../dtop/aqt/forms/dconf.py:375
+#: ../dtop/aqt/forms/dconf.py:372
 msgid "Description to show on study screen (current deck only):"
 msgstr "Описание, което се показазва на екрана за учене"
 
@@ -1737,8 +1805,8 @@ msgstr "Изтеглянето беше успешно. Моля, рестарт
 msgid "Downloading from AnkiWeb..."
 msgstr "Изтегля се от AnkiWeb..."
 
-#: ../dtop/anki/stats.py:44 ../dtop/aqt/browser.py:523
-#: ../dtop/aqt/browser.py:840 ../dtop/aqt/deckbrowser.py:132
+#: ../dtop/anki/stats.py:44 ../dtop/aqt/browser.py:507
+#: ../dtop/aqt/browser.py:823 ../dtop/aqt/deckbrowser.py:132
 msgid "Due"
 msgstr "Насрочено"
 
@@ -1750,28 +1818,28 @@ msgstr "O"
 msgid "Due tomorrow"
 msgstr "За преглед утре"
 
-#: ../dtop/aqt/forms/main.py:129
+#: ../dtop/aqt/forms/main.py:126
 msgid "E&xit"
 msgstr "&Изход"
 
-#: ../dtop/anki/stats.py:47 ../dtop/aqt/browser.py:525
-#: ../dtop/aqt/browser.py:938
+#: ../dtop/anki/stats.py:47 ../dtop/aqt/browser.py:509
+#: ../dtop/aqt/browser.py:1006
 msgid "Ease"
 msgstr "Лекота"
 
-#: ../dtop/aqt/reviewer.py:523 ../dtop/aqt/reviewer.py:525
+#: ../dtop/aqt/reviewer.py:524 ../dtop/aqt/reviewer.py:526
 msgid "Easy"
 msgstr "Лесно"
 
-#: ../dtop/aqt/forms/dconf.py:349
+#: ../dtop/aqt/forms/dconf.py:346
 msgid "Easy bonus"
 msgstr "Бонус при отговор \"Лесно\""
 
-#: ../dtop/aqt/forms/dconf.py:341
+#: ../dtop/aqt/forms/dconf.py:338
 msgid "Easy interval"
 msgstr "Интервал при отговор \"Лесно\""
 
-#: ../dtop/aqt/reviewer.py:467
+#: ../dtop/aqt/reviewer.py:468
 msgid "Edit"
 msgstr "Редактиране"
 
@@ -1780,7 +1848,7 @@ msgstr "Редактиране"
 msgid "Edit \"%s\""
 msgstr ""
 
-#: ../dtop/aqt/editcurrent.py:22
+#: ../dtop/aqt/editcurrent.py:18
 msgid "Edit Current"
 msgstr "Редактиране на текущата"
 
@@ -1792,7 +1860,7 @@ msgstr "Редактиране на HTML"
 msgid "Edit..."
 msgstr "Редактиране..."
 
-#: ../dtop/aqt/browser.py:521
+#: ../dtop/aqt/browser.py:505
 msgid "Edited"
 msgstr "Редактирано"
 
@@ -1808,7 +1876,7 @@ msgstr "Промените бяха запазени. Моля, рестарти
 msgid "Empty"
 msgstr "Изпразване"
 
-#: ../dtop/aqt/forms/main.py:153
+#: ../dtop/aqt/forms/main.py:150
 msgid "Empty Cards..."
 msgstr ""
 
@@ -1833,7 +1901,7 @@ msgstr ""
 msgid "Empty first field: %s"
 msgstr ""
 
-#: ../dtop/aqt/forms/browser.py:294
+#: ../dtop/aqt/forms/browser.py:288
 msgid "End"
 msgstr "Край"
 
@@ -1847,11 +1915,11 @@ msgstr "Изберете тесте за %sте нови карти, или ос
 msgid "Enter new card position (1...%s):"
 msgstr "Въведете нова позиция за картата (1..%s)"
 
-#: ../dtop/aqt/browser.py:1257
+#: ../dtop/aqt/browser.py:1324
 msgid "Enter tags to add:"
 msgstr "Въведете етикети за добавяне:"
 
-#: ../dtop/aqt/browser.py:1278
+#: ../dtop/aqt/browser.py:1345
 msgid "Enter tags to delete:"
 msgstr "Въведете етикети за изтриване:"
 
@@ -1893,7 +1961,7 @@ msgstr "Грешка при изпълнението на %s."
 msgid "Error running %s"
 msgstr "Грешка при изпълнението на %s"
 
-#: ../dtop/aqt/deckbrowser.py:217 ../dtop/aqt/exporting.py:92
+#: ../dtop/aqt/deckbrowser.py:208 ../dtop/aqt/exporting.py:92
 #: ../dtop/aqt/forms/exporting.py:68
 msgid "Export"
 msgstr "Експортиране"
@@ -1913,11 +1981,11 @@ msgstr[1] "Бяха експортирани %d медийни файла."
 msgid "Extra"
 msgstr "Допълнителни"
 
-#: ../dtop/aqt/forms/main.py:155
+#: ../dtop/aqt/forms/main.py:152
 msgid "F"
 msgstr "F"
 
-#: ../dtop/aqt/forms/browser.py:276 ../dtop/aqt/forms/main.py:144
+#: ../dtop/aqt/forms/browser.py:271 ../dtop/aqt/forms/main.py:141
 msgid "F1"
 msgstr "F1"
 
@@ -1957,19 +2025,23 @@ msgstr "Полетата се разделят от: %s"
 msgid "Fields..."
 msgstr "Полета"
 
-#: ../dtop/aqt/forms/browser.py:284
-msgid "Fil&ters"
-msgstr "&Филтри"
+#: ../dtop/aqt/forms/browser.py:278
+msgid "Fil&ter"
+msgstr ""
 
-#: ../dtop/aqt/forms/dyndconf.py:82
+#: ../dtop/aqt/browser.py:875 ../dtop/aqt/forms/dyndconf.py:82
 msgid "Filter"
 msgstr "Филтър"
+
+#: ../dtop/aqt/forms/browser.py:249
+msgid "Filter..."
+msgstr ""
 
 #: ../dtop/aqt/forms/studydeck.py:43
 msgid "Filter:"
 msgstr "Филтър:"
 
-#: ../dtop/aqt/browser.py:944
+#: ../dtop/aqt/browser.py:1012
 msgid "Filtered"
 msgstr ""
 
@@ -1978,7 +2050,7 @@ msgstr ""
 msgid "Filtered Deck %d"
 msgstr "Филтрирано тесте %d"
 
-#: ../dtop/aqt/forms/browser.py:288
+#: ../dtop/aqt/forms/browser.py:282
 msgid "Find &Duplicates..."
 msgstr "&Търсене на дубликати"
 
@@ -1986,11 +2058,11 @@ msgstr "&Търсене на дубликати"
 msgid "Find Duplicates"
 msgstr "Търсене на дубликати"
 
-#: ../dtop/aqt/forms/browser.py:281
+#: ../dtop/aqt/forms/browser.py:275
 msgid "Find and Re&place..."
 msgstr "Търсене и заместване"
 
-#: ../dtop/aqt/browser.py:1446 ../dtop/aqt/forms/findreplace.py:65
+#: ../dtop/aqt/browser.py:1511 ../dtop/aqt/forms/findreplace.py:65
 msgid "Find and Replace"
 msgstr "Търсене и заместване"
 
@@ -1998,7 +2070,7 @@ msgstr "Търсене и заместване"
 msgid "Finish"
 msgstr "Завършване"
 
-#: ../dtop/aqt/forms/browser.py:291
+#: ../dtop/aqt/forms/browser.py:285
 msgid "First Card"
 msgstr "Първа карта"
 
@@ -2025,6 +2097,14 @@ msgstr ""
 #: ../dtop/anki/collection.py:719
 #, python-format
 msgid "Fixed note type: %s"
+msgstr ""
+
+#: ../dtop/aqt/forms/browser.py:254
+msgid "Flag"
+msgstr ""
+
+#: ../dtop/aqt/reviewer.py:570
+msgid "Flag Card"
 msgstr ""
 
 #: ../dtop/aqt/clayout.py:222
@@ -2058,12 +2138,12 @@ msgstr ""
 msgid "Forecast"
 msgstr "Прогноза"
 
-#: ../dtop/aqt/forms/clayout_top.py:49 ../dtop/aqt/forms/preview.py:36
+#: ../dtop/aqt/forms/clayout_top.py:53 ../dtop/aqt/forms/preview.py:36
 #: ../dtop/aqt/forms/template.py:103
 msgid "Form"
 msgstr ""
 
-#: ../dtop/aqt/browser.py:1515
+#: ../dtop/aqt/browser.py:1580
 #, python-format
 msgid "Found %(a)s across %(b)s."
 msgstr "Бяха намерени %(a)s сред %(b)s"
@@ -2082,7 +2162,7 @@ msgstr "Преглед на лицевата част"
 msgid "Front Template"
 msgstr "Шаблон на лицевата част"
 
-#: ../dtop/aqt/forms/dconf.py:374 ../dtop/aqt/forms/modelopts.py:78
+#: ../dtop/aqt/forms/dconf.py:371 ../dtop/aqt/forms/modelopts.py:78
 msgid "General"
 msgstr "Общи"
 
@@ -2096,24 +2176,29 @@ msgstr "Генериран файл: %s"
 msgid "Generated on %s"
 msgstr "Генерирано на %s"
 
-#: ../dtop/aqt/deckbrowser.py:285
+#: ../dtop/aqt/deckbrowser.py:276
 msgid "Get Shared"
 msgstr "Изтегляне на споделени тестета"
 
-#: ../dtop/aqt/reviewer.py:521 ../dtop/aqt/reviewer.py:523
-#: ../dtop/aqt/reviewer.py:525
+#: ../dtop/aqt/reviewer.py:522 ../dtop/aqt/reviewer.py:524
+#: ../dtop/aqt/reviewer.py:526
 msgid "Good"
 msgstr "Добре"
 
-#: ../dtop/aqt/forms/dconf.py:342
+#: ../dtop/aqt/forms/dconf.py:339
 msgid "Graduating interval"
+msgstr ""
+
+#: ../dtop/aqt/browser.py:830 ../dtop/aqt/reviewer.py:573
+#: ../dtop/aqt/forms/browser.py:311
+msgid "Green Flag"
 msgstr ""
 
 #: ../dtop/aqt/forms/edithtml.py:34
 msgid "HTML Editor"
 msgstr "HTML редактор"
 
-#: ../dtop/aqt/reviewer.py:525
+#: ../dtop/aqt/reviewer.py:526
 msgid "Hard"
 msgstr "Трудно"
 
@@ -2138,7 +2223,7 @@ msgstr "Най-голяма лекота"
 msgid "History"
 msgstr "Хронология"
 
-#: ../dtop/aqt/forms/browser.py:292
+#: ../dtop/aqt/forms/browser.py:286
 msgid "Home"
 msgstr "Начало"
 
@@ -2154,7 +2239,7 @@ msgstr "Часове"
 msgid "Hours with less than 30 reviews are not shown."
 msgstr "Часове с по-малко от 30 преговора не са показани."
 
-#: ../dtop/aqt/about.py:125
+#: ../dtop/aqt/about.py:122
 msgid ""
 "If you have contributed and are not on this list, please get in touch."
 msgstr ""
@@ -2163,7 +2248,7 @@ msgstr ""
 msgid "If you studied every day"
 msgstr "Ако учехте всеки ден"
 
-#: ../dtop/aqt/forms/dconf.py:369
+#: ../dtop/aqt/forms/dconf.py:366
 msgid "Ignore answer times longer than"
 msgstr "Игнориране на отговори, по-дълги от"
 
@@ -2191,7 +2276,7 @@ msgstr "Игнориране на това обновяване"
 msgid "Import"
 msgstr "Импортиране"
 
-#: ../dtop/aqt/deckbrowser.py:287
+#: ../dtop/aqt/deckbrowser.py:278
 msgid "Import File"
 msgstr "Импортиране на файл"
 
@@ -2270,10 +2355,6 @@ msgstr "Увеличаване на днешния лимит за карти з
 msgid "Increasing intervals"
 msgstr ""
 
-#: ../dtop/aqt/browser.py:1830
-msgid "Info"
-msgstr "Информация"
-
 #: ../dtop/aqt/forms/getaddons.py:45
 msgid "Install Add-on"
 msgstr "Инсталиране на приставката"
@@ -2282,12 +2363,12 @@ msgstr "Инсталиране на приставката"
 msgid "Interface language:"
 msgstr "Език на програмата:"
 
-#: ../dtop/anki/stats.py:46 ../dtop/aqt/browser.py:524
-#: ../dtop/aqt/browser.py:938
+#: ../dtop/anki/stats.py:46 ../dtop/aqt/browser.py:508
+#: ../dtop/aqt/browser.py:1006
 msgid "Interval"
 msgstr "Интервал"
 
-#: ../dtop/aqt/forms/dconf.py:352
+#: ../dtop/aqt/forms/dconf.py:349
 msgid "Interval modifier"
 msgstr ""
 
@@ -2321,15 +2402,15 @@ msgid ""
 "problem comes up again, please ask on the support site."
 msgstr ""
 
-#: ../dtop/aqt/browser.py:1457
+#: ../dtop/aqt/browser.py:1522
 msgid "Invalid regular expression."
 msgstr "Грешен регулярен израз."
 
-#: ../dtop/aqt/browser.py:146
+#: ../dtop/aqt/browser.py:141
 msgid "Invalid search - please check for typing mistakes."
 msgstr ""
 
-#: ../dtop/aqt/reviewer.py:560
+#: ../dtop/aqt/reviewer.py:561
 msgid "It has been suspended."
 msgstr ""
 
@@ -2353,12 +2434,12 @@ msgstr "LaTeX уравнение"
 msgid "LaTeX math env."
 msgstr ""
 
-#: ../dtop/anki/stats.py:49 ../dtop/aqt/browser.py:527
-#: ../dtop/aqt/forms/dconf.py:368
+#: ../dtop/anki/stats.py:49 ../dtop/aqt/browser.py:511
+#: ../dtop/aqt/forms/dconf.py:365
 msgid "Lapses"
 msgstr ""
 
-#: ../dtop/aqt/forms/browser.py:293
+#: ../dtop/aqt/forms/browser.py:287
 msgid "Last Card"
 msgstr "Последна карта"
 
@@ -2371,7 +2452,7 @@ msgid "Latest added first"
 msgstr ""
 
 #: ../dtop/anki/stats.py:334 ../dtop/anki/stats.py:348
-#: ../dtop/aqt/browser.py:944
+#: ../dtop/aqt/browser.py:1012
 msgid "Learn"
 msgstr "Учене"
 
@@ -2386,20 +2467,16 @@ msgstr ""
 "Научение (нови): %(a)s, Преговорени: %(b)s, Научени отново: %(c)s, "
 "Филтрирани: %(d)s"
 
-#: ../dtop/anki/stats.py:583 ../dtop/aqt/browser.py:838
+#: ../dtop/anki/stats.py:583 ../dtop/aqt/browser.py:821
 #: ../dtop/aqt/overview.py:160
 msgid "Learning"
 msgstr "В процес на научаване"
 
-#: ../dtop/aqt/browser.py:843
-msgid "Leech"
-msgstr ""
-
-#: ../dtop/aqt/forms/dconf.py:362
+#: ../dtop/aqt/forms/dconf.py:359
 msgid "Leech action"
 msgstr ""
 
-#: ../dtop/aqt/forms/dconf.py:360
+#: ../dtop/aqt/forms/dconf.py:357
 msgid "Leech threshold"
 msgstr ""
 
@@ -2439,9 +2516,13 @@ msgstr "Най-ниска лекота"
 msgid "Manage"
 msgstr "Управление"
 
-#: ../dtop/aqt/forms/main.py:156
+#: ../dtop/aqt/forms/main.py:153
 msgid "Manage Note Types..."
 msgstr "Управление на типовете бележки"
+
+#: ../dtop/aqt/browser.py:893 ../dtop/aqt/forms/dconf.py:334
+msgid "Manage..."
+msgstr ""
 
 #: ../dtop/aqt/importing.py:32
 #, python-format
@@ -2452,33 +2533,17 @@ msgstr "Превръщане в %s"
 msgid "Map to Tags"
 msgstr ""
 
-#: ../dtop/aqt/browser.py:1832
-msgid "Mark"
-msgstr "Маркиране"
-
-#: ../dtop/aqt/reviewer.py:569
-msgid "Mark Note"
-msgstr "Маркиране на бележката"
-
-#: ../dtop/aqt/browser.py:1833
-msgid "Mark Note (Ctrl+K)"
-msgstr "Маркиране на бележката (Ctrl+K)"
-
-#: ../dtop/aqt/browser.py:841
-msgid "Marked"
-msgstr "Маркирани"
-
 #: ../dtop/anki/stats.py:213 ../dtop/anki/stats.py:331
 #: ../dtop/anki/stats.py:345 ../dtop/anki/stats.py:585
 #: ../dtop/anki/stats.py:718
 msgid "Mature"
 msgstr "Зрели"
 
-#: ../dtop/aqt/forms/dconf.py:354
+#: ../dtop/aqt/forms/dconf.py:351
 msgid "Maximum interval"
 msgstr "Максимално дълъг интервал"
 
-#: ../dtop/aqt/forms/dconf.py:353
+#: ../dtop/aqt/forms/dconf.py:350
 msgid "Maximum reviews/day"
 msgstr "Максимум преговаряния на ден"
 
@@ -2486,7 +2551,7 @@ msgstr "Максимум преговаряния на ден"
 msgid "Media"
 msgstr "Медийни файлове"
 
-#: ../dtop/aqt/forms/dconf.py:363
+#: ../dtop/aqt/forms/dconf.py:360
 msgid "Minimum interval"
 msgstr "Минимален интервал"
 
@@ -2502,7 +2567,7 @@ msgstr "Разбъркване на новите карти и картите з
 msgid "Mnemosyne 2.0 Deck (*.db)"
 msgstr "Mnemosyne 2.0 Тесте (*.db)"
 
-#: ../dtop/aqt/reviewer.py:469
+#: ../dtop/aqt/reviewer.py:470
 msgid "More"
 msgstr "Още"
 
@@ -2510,13 +2575,9 @@ msgstr "Още"
 msgid "Most lapses"
 msgstr ""
 
-#: ../dtop/aqt/browser.py:1225
+#: ../dtop/aqt/browser.py:1292
 msgid "Move Cards"
 msgstr "Преместване на картите"
-
-#: ../dtop/aqt/browser.py:1837
-msgid "Move To Deck (Ctrl+D)"
-msgstr "Преместване в тесте (Ctrl+D)"
 
 #: ../dtop/aqt/forms/setgroup.py:36
 msgid "Move cards to deck:"
@@ -2528,11 +2589,7 @@ msgid ""
 "only."
 msgstr ""
 
-#: ../dtop/aqt/browser.py:855
-msgid "My Searches"
-msgstr "Моите търсения"
-
-#: ../dtop/aqt/forms/browser.py:269
+#: ../dtop/aqt/forms/browser.py:264
 msgid "N&ote"
 msgstr "Бележка"
 
@@ -2552,12 +2609,12 @@ msgstr "Име:"
 msgid "Network"
 msgstr "Мрежа"
 
-#: ../dtop/aqt/browser.py:837 ../dtop/aqt/deckbrowser.py:132
+#: ../dtop/aqt/browser.py:820 ../dtop/aqt/deckbrowser.py:132
 #: ../dtop/aqt/overview.py:159
 msgid "New"
 msgstr "Нови"
 
-#: ../dtop/aqt/forms/dconf.py:348
+#: ../dtop/aqt/forms/dconf.py:345
 msgid "New Cards"
 msgstr "Нови карти"
 
@@ -2570,19 +2627,19 @@ msgstr ""
 msgid "New cards only"
 msgstr "Само нови карти"
 
-#: ../dtop/aqt/forms/dconf.py:343
+#: ../dtop/aqt/forms/dconf.py:340
 msgid "New cards/day"
 msgstr "Нови карти за ден"
 
-#: ../dtop/aqt/deckbrowser.py:231 ../dtop/aqt/studydeck.py:127
+#: ../dtop/aqt/deckbrowser.py:222 ../dtop/aqt/studydeck.py:127
 msgid "New deck name:"
 msgstr "Име на новото тесте:"
 
-#: ../dtop/aqt/forms/dconf.py:359
+#: ../dtop/aqt/forms/dconf.py:356
 msgid "New interval"
 msgstr "Нов интервал"
 
-#: ../dtop/aqt/clayout.py:327 ../dtop/aqt/deckconf.py:127
+#: ../dtop/aqt/clayout.py:327 ../dtop/aqt/deckconf.py:126
 #: ../dtop/aqt/fields.py:71 ../dtop/aqt/main.py:177 ../dtop/aqt/models.py:55
 msgid "New name:"
 msgstr "Ново име:"
@@ -2591,7 +2648,7 @@ msgstr "Ново име:"
 msgid "New note type:"
 msgstr "Нов тип за бележката:"
 
-#: ../dtop/aqt/deckconf.py:105
+#: ../dtop/aqt/deckconf.py:104
 msgid "New options group name:"
 msgstr "Име за новата група от опции:"
 
@@ -2607,6 +2664,10 @@ msgstr ""
 #: ../dtop/aqt/forms/preferences.py:220
 msgid "Next day starts at"
 msgstr "Следващият ден започва"
+
+#: ../dtop/aqt/browser.py:832 ../dtop/aqt/reviewer.py:575
+msgid "No Flag"
+msgstr ""
 
 #: ../dtop/aqt/overview.py:39
 msgid "No cards are due yet."
@@ -2628,7 +2689,7 @@ msgstr "Зрели карти не бяха учени днес."
 msgid "No unused or missing files found."
 msgstr "Не бяха намерени неизползвани или липсващи файлове."
 
-#: ../dtop/aqt/browser.py:529
+#: ../dtop/aqt/browser.py:513
 msgid "Note"
 msgstr "Бележка"
 
@@ -2640,22 +2701,23 @@ msgstr "Идентификатор на бележката"
 msgid "Note Type"
 msgstr "Тип бележка"
 
-#: ../dtop/aqt/models.py:20 ../dtop/aqt/forms/models.py:51
+#: ../dtop/aqt/browser.py:892 ../dtop/aqt/models.py:20
+#: ../dtop/aqt/forms/models.py:51
 msgid "Note Types"
 msgstr "Типове бележки"
 
-#: ../dtop/aqt/reviewer.py:630
+#: ../dtop/aqt/reviewer.py:642
 #, python-format
 msgid "Note and its %d card deleted."
 msgid_plural "Note and its %d cards deleted."
 msgstr[0] "Бележката и неийната %d карта бяха изтрити."
 msgstr[1] "Бележката и неийните %d карти бяха изтрити."
 
-#: ../dtop/aqt/reviewer.py:644
+#: ../dtop/aqt/reviewer.py:656
 msgid "Note buried."
 msgstr "Бележката беше заровена."
 
-#: ../dtop/aqt/reviewer.py:611
+#: ../dtop/aqt/reviewer.py:623
 msgid "Note suspended."
 msgstr ""
 
@@ -2667,7 +2729,7 @@ msgstr ""
 "Внимание: медийните файлове нямат резервни копия. Създавайте периодично "
 "резерни копия на директорията на Anki за по-сигурно."
 
-#: ../dtop/aqt/browser.py:973
+#: ../dtop/aqt/browser.py:1041
 msgid ""
 "Note: Some of the history is missing. For more information, please see the "
 "browser documentation."
@@ -2683,11 +2745,11 @@ msgstr "Бележки в чист текст"
 msgid "Notes require at least one field."
 msgstr "Бележките изискват поне едно поле"
 
-#: ../dtop/aqt/browser.py:1539
+#: ../dtop/aqt/browser.py:1604
 msgid "Notes tagged."
 msgstr ""
 
-#: ../dtop/aqt/browser.py:1690
+#: ../dtop/aqt/browser.py:1752
 msgid "Nothing"
 msgstr "Нищо"
 
@@ -2713,7 +2775,7 @@ msgstr ""
 "може да се случи, когато имате празни полета или когато не сте свързали "
 "съдържанието на текстовия файл с правилните полета."
 
-#: ../dtop/aqt/browser.py:1322
+#: ../dtop/aqt/browser.py:1391
 msgid "Only new cards can be repositioned."
 msgstr "Само нови карти могат да се разместват."
 
@@ -2738,20 +2800,20 @@ msgstr "Оптимизиране..."
 msgid "Optional limit:"
 msgstr "Опционален лимит:"
 
-#: ../dtop/aqt/clayout.py:76 ../dtop/aqt/deckbrowser.py:215
+#: ../dtop/aqt/clayout.py:76 ../dtop/aqt/deckbrowser.py:206
 #: ../dtop/aqt/deckconf.py:23 ../dtop/aqt/dyndeckconf.py:23
-#: ../dtop/aqt/overview.py:179 ../dtop/aqt/reviewer.py:575
+#: ../dtop/aqt/overview.py:179 ../dtop/aqt/reviewer.py:582
 #: ../dtop/aqt/forms/dyndconf.py:86 ../dtop/aqt/forms/fields.py:105
 msgid "Options"
 msgstr "Опции"
 
-#: ../dtop/aqt/deckconf.py:31 ../dtop/aqt/dyndeckconf.py:26
+#: ../dtop/aqt/deckconf.py:30 ../dtop/aqt/dyndeckconf.py:26
 #: ../dtop/aqt/models.py:114
 #, python-format
 msgid "Options for %s"
 msgstr "Опции за %s"
 
-#: ../dtop/aqt/forms/dconf.py:337
+#: ../dtop/aqt/forms/dconf.py:333
 msgid "Options group:"
 msgstr "Група опции:"
 
@@ -2759,7 +2821,7 @@ msgstr "Група опции:"
 msgid "Options..."
 msgstr "Опции..."
 
-#: ../dtop/aqt/forms/dconf.py:340
+#: ../dtop/aqt/forms/dconf.py:337
 msgid "Order"
 msgstr "Ред"
 
@@ -2846,6 +2908,10 @@ msgid "Please ensure a profile is open and Anki is not busy, then try again."
 msgstr ""
 "Убедете се, че има отворен профил и че Anki не е зает, и опитайте отново."
 
+#: ../dtop/aqt/browser.py:942
+msgid "Please give your filter a name:"
+msgstr ""
+
 #: ../dtop/aqt/errors.py:73
 msgid "Please install PyAudio"
 msgstr "Моля, инсталирайте PyAudio"
@@ -2867,7 +2933,7 @@ msgstr "Моля, премахнете папката %s и опитайте о�
 msgid "Please restart Anki to complete language change."
 msgstr "Рестартирайте Anki за завършване на избора на език."
 
-#: ../dtop/aqt/reviewer.py:314
+#: ../dtop/aqt/reviewer.py:315
 msgid "Please run Tools>Empty Cards"
 msgstr "Моля, отворете Инструменти->Празни карти"
 
@@ -2875,7 +2941,7 @@ msgstr "Моля, отворете Инструменти->Празни карт
 msgid "Please select a deck."
 msgstr "Моля, изберете тесте."
 
-#: ../dtop/aqt/browser.py:1005
+#: ../dtop/aqt/browser.py:1073
 msgid "Please select cards from only one note type."
 msgstr "Моля, избирайте карти само от един тип."
 
@@ -2903,11 +2969,11 @@ msgstr "Позиция"
 msgid "Preferences"
 msgstr "Предпочитания"
 
-#: ../dtop/aqt/browser.py:1038 ../dtop/aqt/forms/browser.py:256
+#: ../dtop/aqt/browser.py:1106 ../dtop/aqt/forms/browser.py:247
 msgid "Preview"
 msgstr "Предварителен преглед"
 
-#: ../dtop/aqt/browser.py:407
+#: ../dtop/aqt/browser.py:396
 #, python-format
 msgid "Preview Selected Card (%s)"
 msgstr "Предварителен преглед на избраната карта (%s)"
@@ -2947,7 +3013,12 @@ msgstr "Профили"
 msgid "Proxy authentication required."
 msgstr "Необходима е идентификация за прокси"
 
-#: ../dtop/aqt/browser.py:515
+#: ../dtop/aqt/browser.py:829 ../dtop/aqt/reviewer.py:572
+#: ../dtop/aqt/forms/browser.py:309
+msgid "Purple Flag"
+msgstr ""
+
+#: ../dtop/aqt/browser.py:499
 msgid "Question"
 msgstr "Въпрос"
 
@@ -2959,12 +3030,12 @@ msgstr ""
 msgid "Question Template"
 msgstr ""
 
-#: ../dtop/aqt/browser.py:1332
+#: ../dtop/aqt/browser.py:1401
 #, python-format
 msgid "Queue bottom: %d"
 msgstr "На дъното на опашката: %d"
 
-#: ../dtop/aqt/browser.py:1331
+#: ../dtop/aqt/browser.py:1400
 #, python-format
 msgid "Queue top: %d"
 msgstr "В началото на опашката: %d"
@@ -2981,7 +3052,7 @@ msgstr "Произволен"
 msgid "Randomize order"
 msgstr "Разбъркване на реда"
 
-#: ../dtop/aqt/browser.py:938
+#: ../dtop/aqt/browser.py:1006
 msgid "Rating"
 msgstr "Рейтинг"
 
@@ -2989,21 +3060,26 @@ msgstr "Рейтинг"
 msgid "Rebuild"
 msgstr "Прегенериране"
 
-#: ../dtop/aqt/reviewer.py:578
+#: ../dtop/aqt/reviewer.py:585
 msgid "Record Own Voice"
 msgstr "Записване на собствения Ви глас"
 
-#: ../dtop/aqt/sound.py:27
+#: ../dtop/aqt/sound.py:26
 #, python-format
 msgid "Recording...<br>Time: %0.1f"
 msgstr "Записване... <br>Време: %0.1f"
+
+#: ../dtop/aqt/browser.py:828 ../dtop/aqt/reviewer.py:571
+#: ../dtop/aqt/forms/browser.py:307
+msgid "Red Flag"
+msgstr ""
 
 #: ../dtop/anki/consts.py:92
 msgid "Relative overdueness"
 msgstr ""
 
 #: ../dtop/anki/stats.py:333 ../dtop/anki/stats.py:347
-#: ../dtop/aqt/browser.py:944
+#: ../dtop/aqt/browser.py:1012
 msgid "Relearn"
 msgstr "Повторно научени"
 
@@ -3011,21 +3087,21 @@ msgstr "Повторно научени"
 msgid "Remember last input when adding"
 msgstr "Запомняне на последния текст при добавяне"
 
-#: ../dtop/aqt/browser.py:1947
+#: ../dtop/aqt/browser.py:951
 #, python-format
-msgid "Remove \"%s\" from your saved searches?"
-msgstr "Премахване на \"%s\" от запазените Ви търсения?"
+msgid "Remove %s from your saved searches?"
+msgstr ""
 
 #: ../dtop/aqt/clayout.py:405
 msgid "Remove Card Type..."
 msgstr ""
 
-#: ../dtop/aqt/browser.py:1840
-msgid "Remove Tags"
-msgstr "Изтриване на етикети"
+#: ../dtop/aqt/browser.py:926
+msgid "Remove Current Filter..."
+msgstr ""
 
-#: ../dtop/aqt/browser.py:1948
-msgid "Remove search"
+#: ../dtop/aqt/forms/browser.py:295
+msgid "Remove Tags..."
 msgstr ""
 
 #: ../dtop/aqt/clayout.py:202
@@ -3036,7 +3112,7 @@ msgstr ""
 "Изтриването на този тип карти ще изтрие една или повече бележки. Моля, "
 "създайте първо нов тип карти."
 
-#: ../dtop/aqt/deckbrowser.py:213 ../dtop/aqt/deckconf.py:75
+#: ../dtop/aqt/deckbrowser.py:204 ../dtop/aqt/deckconf.py:74
 #: ../dtop/aqt/models.py:37 ../dtop/aqt/forms/fields.py:100
 #: ../dtop/aqt/forms/profiles.py:76
 msgid "Rename"
@@ -3046,19 +3122,19 @@ msgstr "Преименуване"
 msgid "Rename Card Type..."
 msgstr ""
 
-#: ../dtop/aqt/deckbrowser.py:228
+#: ../dtop/aqt/deckbrowser.py:219
 msgid "Rename Deck"
 msgstr "Преименуване на тестето"
 
-#: ../dtop/aqt/browser.py:1047 ../dtop/aqt/reviewer.py:577
+#: ../dtop/aqt/browser.py:1115 ../dtop/aqt/reviewer.py:584
 msgid "Replay Audio"
 msgstr "Повторно стартиране на аудиото"
 
-#: ../dtop/aqt/reviewer.py:579
+#: ../dtop/aqt/reviewer.py:586
 msgid "Replay Own Voice"
 msgstr "Повторно стартиране на собствения глас"
 
-#: ../dtop/aqt/browser.py:1337 ../dtop/aqt/forms/fields.py:101
+#: ../dtop/aqt/browser.py:1406 ../dtop/aqt/forms/fields.py:101
 msgid "Reposition"
 msgstr "Разместване"
 
@@ -3070,7 +3146,7 @@ msgstr ""
 msgid "Reposition New Cards"
 msgstr "Разместване на нови карти"
 
-#: ../dtop/aqt/forms/browser.py:289
+#: ../dtop/aqt/forms/browser.py:283
 msgid "Reposition..."
 msgstr "Разместване..."
 
@@ -3078,11 +3154,11 @@ msgstr "Разместване..."
 msgid "Require one or more of these tags:"
 msgstr "Включване на един или повече етикети сред тези:"
 
-#: ../dtop/aqt/browser.py:945
+#: ../dtop/aqt/browser.py:1013
 msgid "Resched"
 msgstr ""
 
-#: ../dtop/aqt/browser.py:1359 ../dtop/aqt/forms/reschedule.py:70
+#: ../dtop/aqt/browser.py:1428 ../dtop/aqt/forms/reschedule.py:70
 msgid "Reschedule"
 msgstr ""
 
@@ -3103,8 +3179,8 @@ msgstr "Обърната посока на текста (RTL, отдясно н�
 msgid "Reverted to state prior to '%s'."
 msgstr "Възстановено до състояние преди/към '%s'"
 
-#: ../dtop/anki/collection.py:622 ../dtop/aqt/browser.py:839
-#: ../dtop/aqt/browser.py:944
+#: ../dtop/anki/collection.py:622 ../dtop/aqt/browser.py:822
+#: ../dtop/aqt/browser.py:1012
 msgid "Review"
 msgstr ""
 
@@ -3137,7 +3213,7 @@ msgid "Review success rate for each hour of the day."
 msgstr "Успешен"
 
 #: ../dtop/anki/stats.py:48 ../dtop/anki/stats.py:688
-#: ../dtop/aqt/browser.py:526 ../dtop/aqt/forms/dconf.py:357
+#: ../dtop/aqt/browser.py:510 ../dtop/aqt/forms/dconf.py:354
 msgid "Reviews"
 msgstr "Прегледи"
 
@@ -3150,24 +3226,24 @@ msgstr ""
 msgid "Right"
 msgstr "Отдясно"
 
-#: ../dtop/aqt/sound.py:18
+#: ../dtop/aqt/sound.py:17
 msgid "Save"
+msgstr ""
+
+#: ../dtop/aqt/browser.py:929
+msgid "Save Current Filter..."
 msgstr ""
 
 #: ../dtop/aqt/stats.py:29
 msgid "Save PDF"
 msgstr ""
 
-#: ../dtop/aqt/browser.py:1936
-msgid "Save search"
-msgstr "Запазване на търсенето"
-
 #: ../dtop/anki/stats.py:785
 #, python-format
 msgid "Scope: %s"
 msgstr "Обхват: %s"
 
-#: ../dtop/aqt/browser.py:1499 ../dtop/aqt/forms/browser.py:255
+#: ../dtop/aqt/browser.py:1564 ../dtop/aqt/forms/browser.py:246
 #: ../dtop/aqt/forms/dyndconf.py:84
 msgid "Search"
 msgstr "Търсене"
@@ -3180,11 +3256,11 @@ msgstr "Търсене във форматирането (бавно)"
 msgid "Select"
 msgstr "Избиране"
 
-#: ../dtop/aqt/forms/browser.py:262
+#: ../dtop/aqt/forms/browser.py:257
 msgid "Select &All"
 msgstr "Избери всички"
 
-#: ../dtop/aqt/forms/browser.py:279
+#: ../dtop/aqt/forms/browser.py:274
 msgid "Select &Notes"
 msgstr "Избор на бележки"
 
@@ -3216,12 +3292,12 @@ msgstr ""
 "Сървърът не е намерен. Или няма интернет връзка, или антивирусна "
 "програмa/firewall блокира връзката на Anki с интернет."
 
-#: ../dtop/aqt/deckconf.py:135
+#: ../dtop/aqt/deckconf.py:134
 #, python-format
 msgid "Set all decks below %s to this option group?"
 msgstr "Задаване на тази група опции за всички тестета под %s?"
 
-#: ../dtop/aqt/deckconf.py:77
+#: ../dtop/aqt/deckconf.py:76
 msgid "Set for all subdecks"
 msgstr "Задаване за всички под-тестета."
 
@@ -3236,21 +3312,21 @@ msgstr ""
 msgid "Shift position of existing cards"
 msgstr "Изместване на позицията на съществуващите карти"
 
-#: ../dtop/aqt/browser.py:1050 ../dtop/aqt/deckbrowser.py:295
+#: ../dtop/aqt/browser.py:1118 ../dtop/aqt/deckbrowser.py:286
 #: ../dtop/aqt/main.py:495 ../dtop/aqt/overview.py:192
-#: ../dtop/aqt/reviewer.py:468 ../dtop/aqt/reviewer.py:479
-#: ../dtop/aqt/reviewer.py:538 ../dtop/aqt/toolbar.py:33
+#: ../dtop/aqt/reviewer.py:469 ../dtop/aqt/reviewer.py:480
+#: ../dtop/aqt/reviewer.py:539 ../dtop/aqt/toolbar.py:33
 #: ../dtop/aqt/toolbar.py:34 ../dtop/aqt/toolbar.py:35
 #: ../dtop/aqt/toolbar.py:36 ../dtop/aqt/toolbar.py:37
 #, python-format
 msgid "Shortcut key: %s"
 msgstr "Бутон за бърз достъп: %s"
 
-#: ../dtop/aqt/browser.py:1055
+#: ../dtop/aqt/browser.py:1123
 msgid "Shortcut key: Left arrow"
 msgstr "Бутон за бърз достъп: стрелка наляво"
 
-#: ../dtop/aqt/browser.py:1060
+#: ../dtop/aqt/browser.py:1128
 msgid "Shortcut key: Right arrow or Enter"
 msgstr "Бутон за бърз достъп: стрелка надясно или Enter"
 
@@ -3264,7 +3340,7 @@ msgstr "Пряк път: %s"
 msgid "Show %s"
 msgstr "Показване на %s"
 
-#: ../dtop/aqt/reviewer.py:479
+#: ../dtop/aqt/reviewer.py:480
 msgid "Show Answer"
 msgstr "Разкриване на отговора"
 
@@ -3272,7 +3348,7 @@ msgstr "Разкриване на отговора"
 msgid "Show Duplicates"
 msgstr "Показване на повторенията"
 
-#: ../dtop/aqt/forms/dconf.py:371
+#: ../dtop/aqt/forms/dconf.py:368
 msgid "Show answer timer"
 msgstr "Показване на хронометър при отговаряне"
 
@@ -3317,7 +3393,7 @@ msgid "Some updates were ignored because note type has changed:"
 msgstr ""
 "Някои обновявания бяха игнорирани поради промяна на типа на бележката:"
 
-#: ../dtop/aqt/browser.py:519
+#: ../dtop/aqt/browser.py:503
 msgid "Sort Field"
 msgstr "Поле за сортиране"
 
@@ -3325,11 +3401,11 @@ msgstr "Поле за сортиране"
 msgid "Sort by this field in the browser"
 msgstr "Сортиране по това поле в браузъра"
 
-#: ../dtop/aqt/browser.py:688
+#: ../dtop/aqt/browser.py:670
 msgid "Sorting on this column is not supported. Please choose another."
 msgstr "Не се поддържа сортиране по тази колона. Моля, изберете друга."
 
-#: ../dtop/aqt/importing.py:138 ../dtop/aqt/reviewer.py:479
+#: ../dtop/aqt/importing.py:138 ../dtop/aqt/reviewer.py:480
 msgid "Space"
 msgstr ""
 
@@ -3337,7 +3413,7 @@ msgstr ""
 msgid "Start position:"
 msgstr "Начална позиция:"
 
-#: ../dtop/aqt/forms/dconf.py:339
+#: ../dtop/aqt/forms/dconf.py:336
 msgid "Starting ease"
 msgstr "Начална лекота"
 
@@ -3353,11 +3429,11 @@ msgstr ""
 msgid "Step:"
 msgstr "Стъпка:"
 
-#: ../dtop/aqt/forms/dconf.py:344 ../dtop/aqt/forms/dconf.py:358
+#: ../dtop/aqt/forms/dconf.py:341 ../dtop/aqt/forms/dconf.py:355
 msgid "Steps (in minutes)"
 msgstr ""
 
-#: ../dtop/aqt/deckconf.py:240 ../dtop/aqt/dyndeckconf.py:108
+#: ../dtop/aqt/deckconf.py:239 ../dtop/aqt/dyndeckconf.py:108
 msgid "Steps must be numbers."
 msgstr ""
 
@@ -3370,7 +3446,7 @@ msgstr ""
 msgid "Studied %(a)s in %(b)s today."
 msgstr "Днес научихте %(a)s за %(b)s."
 
-#: ../dtop/aqt/browser.py:835
+#: ../dtop/aqt/browser.py:813
 msgid "Studied Today"
 msgstr "Научено днес"
 
@@ -3382,7 +3458,7 @@ msgstr "Учене"
 msgid "Study Deck"
 msgstr "Научаване на тестето"
 
-#: ../dtop/aqt/forms/main.py:151
+#: ../dtop/aqt/forms/main.py:148
 msgid "Study Deck..."
 msgstr "Научаване на тесте"
 
@@ -3398,7 +3474,7 @@ msgstr "Учене според състоянието или етикетите
 msgid "Styling"
 msgstr "Стилове"
 
-#: ../dtop/aqt/clayout.py:148
+#: ../dtop/aqt/clayout.py:149
 msgid "Styling (shared between cards)"
 msgstr "Стилове (споделени между картите)"
 
@@ -3406,24 +3482,19 @@ msgstr "Стилове (споделени между картите)"
 msgid "Supermemo XML export (*.xml)"
 msgstr "Supermemo XML export (*.xml)"
 
-#: ../dtop/aqt/browser.py:1834 ../dtop/aqt/reviewer.py:608
-#: ../dtop/aqt/reviewer.py:615
+#: ../dtop/aqt/reviewer.py:620 ../dtop/aqt/reviewer.py:627
 msgid "Suspend"
 msgstr ""
 
-#: ../dtop/aqt/reviewer.py:572 ../dtop/aqt/forms/dconf.py:365
+#: ../dtop/aqt/reviewer.py:579 ../dtop/aqt/forms/dconf.py:362
 msgid "Suspend Card"
 msgstr ""
 
-#: ../dtop/aqt/browser.py:1835
-msgid "Suspend Card (Ctrl+J)"
-msgstr ""
-
-#: ../dtop/aqt/reviewer.py:573
+#: ../dtop/aqt/reviewer.py:580
 msgid "Suspend Note"
 msgstr ""
 
-#: ../dtop/aqt/browser.py:842
+#: ../dtop/aqt/browser.py:825
 msgid "Suspended"
 msgstr ""
 
@@ -3472,15 +3543,16 @@ msgstr "Синхронизиране..."
 msgid "Tab"
 msgstr "Табулация"
 
-#: ../dtop/aqt/browser.py:1508 ../dtop/aqt/browser.py:1531
+#: ../dtop/aqt/browser.py:1573 ../dtop/aqt/browser.py:1596
 msgid "Tag Duplicates"
 msgstr "Дублиращи се етикети"
 
-#: ../dtop/aqt/forms/dconf.py:366
+#: ../dtop/aqt/forms/dconf.py:363
 msgid "Tag Only"
 msgstr ""
 
-#: ../dtop/aqt/browser.py:528 ../dtop/aqt/editor.py:357
+#: ../dtop/aqt/browser.py:512 ../dtop/aqt/browser.py:840
+#: ../dtop/aqt/editor.py:357
 msgid "Tags"
 msgstr "Етикети"
 
@@ -3523,20 +3595,11 @@ msgid ""
 msgstr ""
 "Връзката с AnkiWeb изтече. Моля проверете връзката си и опитайте отново."
 
-#: ../dtop/aqt/browser.py:1933
-msgid ""
-"The current search terms will be added as a new item in the sidebar.\n"
-"Search name:"
-msgstr ""
-"Елементите на текущото търсене ще се добавят като нов елемент в страничния "
-"панел.\n"
-"Име на търсенето:"
-
-#: ../dtop/aqt/deckconf.py:119
+#: ../dtop/aqt/deckconf.py:118
 msgid "The default configuration can't be removed."
 msgstr "Конфигурацията по подразбиране не може да бъде изтрита."
 
-#: ../dtop/aqt/deckbrowser.py:261
+#: ../dtop/aqt/deckbrowser.py:252
 msgid "The default deck can't be deleted."
 msgstr "Стандартното тесте не може да бъде изтрито."
 
@@ -3556,24 +3619,16 @@ msgstr "Първото поле е празно."
 msgid "The first field of the note type must be mapped."
 msgstr ""
 
-#: ../dtop/aqt/utils.py:443
+#: ../dtop/aqt/utils.py:437
 #, python-format
 msgid "The following character can not be used: %s"
 msgstr "Този символ не може да се използва: %s"
 
-#: ../dtop/aqt/reviewer.py:161
+#: ../dtop/aqt/reviewer.py:159
 msgid "The front of this card is empty. Please run Tools>Empty Cards."
 msgstr ""
 "Предната част на тази карта е празна. Моля, отворете Инструменти > Празни "
 "карти"
-
-#: ../dtop/aqt/about.py:122
-msgid ""
-"The icons were obtained from various sources; please see the Anki source\n"
-"for credits."
-msgstr ""
-"Иконите са извлечени от различни източници, погледнете изходния код на Anki\n"
-"за връзки към авторите."
 
 #: ../dtop/aqt/addcards.py:176
 msgid ""
@@ -3646,13 +3701,13 @@ msgstr ""
 msgid "There must be at least one profile."
 msgstr "Трябва да има поне един профил."
 
-#: ../dtop/aqt/browser.py:680
+#: ../dtop/aqt/browser.py:662
 msgid ""
 "This column can't be sorted on, but you can search for individual card "
 "types, such as 'card:1'."
 msgstr ""
 
-#: ../dtop/aqt/browser.py:684
+#: ../dtop/aqt/browser.py:666
 msgid ""
 "This column can't be sorted on, but you can search for specific decks by "
 "clicking on one on the left."
@@ -3717,7 +3772,7 @@ msgstr ""
 "Това ще изтрие сегашната колекция и ще я замени с данните от импортирания "
 "файл. Сигурни ли сте?"
 
-#: ../dtop/aqt/browser.py:938
+#: ../dtop/aqt/browser.py:1006
 msgid "Time"
 msgstr "Време"
 
@@ -3761,7 +3816,7 @@ msgstr ""
 "За да учите извън нормалната програма, изберете \"Учене извън програмата\" "
 "по-долу."
 
-#: ../dtop/anki/stats.py:145
+#: ../dtop/anki/stats.py:145 ../dtop/aqt/browser.py:810
 msgid "Today"
 msgstr "Днес"
 
@@ -3773,6 +3828,10 @@ msgid ""
 msgstr ""
 "Достигнахте дневното ограничение за преговори, но има още карти за преглед.\n"
 "За най-добра памет обмислете увеличаване на дневния лимит в опциите."
+
+#: ../dtop/aqt/forms/browser.py:297
+msgid "Toggle Suspend"
+msgstr ""
 
 #: ../dtop/anki/stats.py:235 ../dtop/anki/stats.py:299
 #: ../dtop/anki/stats.py:380
@@ -3795,12 +3854,12 @@ msgstr "Общо бележки"
 msgid "Treat input as regular expression"
 msgstr "Възприемане на входните данни като регулярен израз"
 
-#: ../dtop/aqt/browser.py:938 ../dtop/aqt/modelchooser.py:26
+#: ../dtop/aqt/browser.py:1006 ../dtop/aqt/modelchooser.py:26
 #: ../dtop/aqt/forms/importing.py:93
 msgid "Type"
 msgstr ""
 
-#: ../dtop/aqt/reviewer.py:317
+#: ../dtop/aqt/reviewer.py:318
 #, python-format
 msgid "Type answer: unknown field %s"
 msgstr ""
@@ -3874,12 +3933,12 @@ msgstr ""
 msgid "When adding, default to current deck"
 msgstr "При добавяне, по подразбиране на се използва текущото тесте."
 
-#: ../dtop/aqt/forms/dconf.py:373
+#: ../dtop/aqt/forms/dconf.py:370
 msgid "When answer shown, replay both question and answer audio"
 msgstr ""
 "При показване на отговор да се стартира изговарянето на въпроса и отговора."
 
-#: ../dtop/aqt/browser.py:832
+#: ../dtop/aqt/browser.py:805
 msgid "Whole Collection"
 msgstr "Цялата колекция"
 
@@ -3905,11 +3964,11 @@ msgstr ""
 msgid "You have a lot of decks. Please see %(a)s. %(b)s"
 msgstr "Имате много тестета. Погледнете %(a)s. %(b)s"
 
-#: ../dtop/aqt/reviewer.py:652
+#: ../dtop/aqt/reviewer.py:664
 msgid "You haven't recorded your voice yet."
 msgstr "Не сте записали все още своя глас."
 
-#: ../dtop/aqt/browser.py:737
+#: ../dtop/aqt/browser.py:719
 msgid "You must have at least one column."
 msgstr "Трябва да имате поне една колона."
 
@@ -3922,7 +3981,7 @@ msgstr ""
 msgid "Young+Learn"
 msgstr ""
 
-#: ../dtop/aqt/deckconf.py:98
+#: ../dtop/aqt/deckconf.py:97
 msgid ""
 "Your changes will affect multiple decks. If you wish to change only the "
 "current deck, please add a new options group first."
@@ -4031,9 +4090,9 @@ msgid "d"
 msgstr "д"
 
 #: ../dtop/aqt/customstudy.py:75 ../dtop/aqt/customstudy.py:79
-#: ../dtop/aqt/customstudy.py:82 ../dtop/aqt/forms/dconf.py:346
-#: ../dtop/aqt/forms/dconf.py:347 ../dtop/aqt/forms/dconf.py:355
-#: ../dtop/aqt/forms/dconf.py:364 ../dtop/aqt/forms/reschedule.py:74
+#: ../dtop/aqt/customstudy.py:82 ../dtop/aqt/forms/dconf.py:343
+#: ../dtop/aqt/forms/dconf.py:344 ../dtop/aqt/forms/dconf.py:352
+#: ../dtop/aqt/forms/dconf.py:361 ../dtop/aqt/forms/reschedule.py:74
 msgid "days"
 msgstr "дни"
 
@@ -4045,7 +4104,7 @@ msgstr "тесте"
 msgid "deck life"
 msgstr "целия живот на тестето"
 
-#: ../dtop/aqt/browser.py:1535
+#: ../dtop/aqt/browser.py:1600
 msgid "duplicate"
 msgstr "дубликат"
 
@@ -4065,7 +4124,7 @@ msgstr "часа"
 msgid "hours past midnight"
 msgstr "часа след полунощ"
 
-#: ../dtop/aqt/forms/dconf.py:361
+#: ../dtop/aqt/forms/dconf.py:358
 msgid "lapses"
 msgstr ""
 
@@ -4098,7 +4157,7 @@ msgstr "м"
 msgid "reviews"
 msgstr "прегледи"
 
-#: ../dtop/aqt/forms/dconf.py:370
+#: ../dtop/aqt/forms/dconf.py:367
 msgid "seconds"
 msgstr "секунди"
 
