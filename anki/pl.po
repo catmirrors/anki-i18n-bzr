@@ -13,7 +13,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ankiqt_pl_PL\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2017-08-16 21:53+1000\n"
+"POT-Creation-Date: 2017-08-26 22:40+1000\n"
 "PO-Revision-Date: 2017-08-20 08:49+0000\n"
 "Last-Translator: Piotr Kubowicz <derbeth@interia.pl>\n"
 "Language-Team: s120801-translate\n"
@@ -22,7 +22,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=n==1 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 "
 "|| n%100>=20) ? 1 : 2;\n"
-"X-Launchpad-Export-Date: 2017-08-21 05:13+0000\n"
+"X-Launchpad-Export-Date: 2017-08-27 05:13+0000\n"
 "X-Generator: Launchpad (build 18446)\n"
 "Language: pl\n"
 
@@ -30,6 +30,10 @@ msgstr ""
 #, python-format
 msgid " (1 of %d)"
 msgstr " (1 z %d)"
+
+#: ../dtop/aqt/addons.py:224
+msgid " (disabled)"
+msgstr ""
 
 #: ../dtop/aqt/clayout.py:429
 msgid " (off)"
@@ -107,7 +111,7 @@ msgid "%.01f cards/minute"
 msgstr "%0.1f kart/minutę"
 
 #: ../dtop/anki/stats.py:241 ../dtop/anki/stats.py:299
-#: ../dtop/aqt/clayout.py:205 ../dtop/aqt/main.py:1047
+#: ../dtop/aqt/clayout.py:205 ../dtop/aqt/main.py:1050
 #, python-format
 msgid "%d card"
 msgid_plural "%d cards"
@@ -115,7 +119,7 @@ msgstr[0] "%d karta"
 msgstr[1] "%d karty"
 msgstr[2] "%d kart"
 
-#: ../dtop/aqt/main.py:1058
+#: ../dtop/aqt/main.py:1061
 #, python-format
 msgid "%d card deleted."
 msgid_plural "%d cards deleted."
@@ -123,7 +127,7 @@ msgstr[0] "Usunięto %d kartę."
 msgstr[1] "Usunięto %d karty."
 msgstr[2] "Usunięto %d kart."
 
-#: ../dtop/aqt/exporting.py:130
+#: ../dtop/aqt/exporting.py:129
 #, python-format
 msgid "%d card exported."
 msgid_plural "%d cards exported."
@@ -131,7 +135,7 @@ msgstr[0] "Wyeksportowano %d kartę."
 msgstr[1] "Wyeksportowano %d karty."
 msgstr[2] "Wyeksportowano %d kart."
 
-#: ../dtop/anki/importing/anki2.py:335
+#: ../dtop/anki/importing/anki2.py:322
 #: ../dtop/anki/importing/supermemo_xml.py:181
 #, python-format
 msgid "%d card imported."
@@ -164,7 +168,7 @@ msgstr[0] "%d grupa"
 msgstr[1] "%d grupy"
 msgstr[2] "%d grup"
 
-#: ../dtop/anki/sync.py:772
+#: ../dtop/anki/sync.py:775
 #, python-format
 msgid "%d media change to upload"
 msgid_plural "%d media changes to upload"
@@ -172,7 +176,7 @@ msgstr[0] "do wysłania %d zmiana w plikach"
 msgstr[1] "do wysłania %d zmiany w plikach"
 msgstr[2] "do wysłania %d zmian w plikach"
 
-#: ../dtop/anki/sync.py:819
+#: ../dtop/anki/sync.py:822
 #, python-format
 msgid "%d media file downloaded"
 msgid_plural "%d media files downloaded"
@@ -205,7 +209,7 @@ msgstr[0] "Usunięto %d notatkę."
 msgstr[1] "Usunięto %d notatki."
 msgstr[2] "Usunięto %d notatek."
 
-#: ../dtop/aqt/exporting.py:127
+#: ../dtop/aqt/exporting.py:126
 #, python-format
 msgid "%d note exported."
 msgid_plural "%d notes exported."
@@ -340,7 +344,7 @@ msgstr[0] "%s miesiąc"
 msgstr[1] "%s miesiące"
 msgstr[2] "%s miesiący"
 
-#: ../dtop/anki/utils.py:37 ../dtop/aqt/main.py:885
+#: ../dtop/anki/utils.py:37 ../dtop/aqt/main.py:888
 #, python-format
 msgid "%s second"
 msgid_plural "%s seconds"
@@ -356,7 +360,7 @@ msgstr[0] "%s sekundę"
 msgstr[1] "%s sekundy"
 msgstr[2] "%s sekund"
 
-#: ../dtop/aqt/main.py:1048
+#: ../dtop/aqt/main.py:1051
 #, python-format
 msgid "%s to delete:"
 msgstr "%s do usunięcia:"
@@ -407,15 +411,11 @@ msgstr "%ss"
 msgid "%sy"
 msgstr "%sy"
 
-#: ../dtop/aqt/forms/main.py:131
+#: ../dtop/aqt/forms/main.py:127
 msgid "&About..."
 msgstr "&O programie..."
 
-#: ../dtop/aqt/forms/main.py:125
-msgid "&Add-ons"
-msgstr "&Dodatki"
-
-#: ../dtop/aqt/forms/main.py:138
+#: ../dtop/aqt/forms/main.py:134
 msgid "&Browse and Install..."
 msgstr ""
 
@@ -423,7 +423,7 @@ msgstr ""
 msgid "&Cards"
 msgstr "&Karty"
 
-#: ../dtop/aqt/forms/main.py:139
+#: ../dtop/aqt/forms/main.py:135
 msgid "&Check Database..."
 msgstr "&Sprawdź bazę danych..."
 
@@ -431,15 +431,15 @@ msgstr "&Sprawdź bazę danych..."
 msgid "&Cram..."
 msgstr "&Zakuwaj..."
 
-#: ../dtop/aqt/forms/browser.py:261 ../dtop/aqt/forms/main.py:122
+#: ../dtop/aqt/forms/browser.py:261 ../dtop/aqt/forms/main.py:119
 msgid "&Edit"
 msgstr "&Edytuj"
 
-#: ../dtop/aqt/forms/main.py:144
+#: ../dtop/aqt/forms/main.py:140
 msgid "&Export..."
 msgstr "&Eksportuj..."
 
-#: ../dtop/aqt/forms/main.py:123
+#: ../dtop/aqt/forms/main.py:120
 msgid "&File"
 msgstr "&Plik"
 
@@ -455,15 +455,15 @@ msgstr "&Idź"
 msgid "&Guide"
 msgstr "&Poradnik"
 
-#: ../dtop/aqt/forms/main.py:140
+#: ../dtop/aqt/forms/main.py:136
 msgid "&Guide..."
 msgstr "&Poradnik..."
 
-#: ../dtop/aqt/forms/browser.py:263 ../dtop/aqt/forms/main.py:121
+#: ../dtop/aqt/forms/browser.py:263 ../dtop/aqt/forms/main.py:118
 msgid "&Help"
 msgstr "&Pomoc"
 
-#: ../dtop/aqt/forms/main.py:146
+#: ../dtop/aqt/forms/main.py:142
 msgid "&Import..."
 msgstr "&Importuj..."
 
@@ -483,11 +483,11 @@ msgstr "&Następna karta"
 msgid "&Notes"
 msgstr "&Notatki"
 
-#: ../dtop/aqt/forms/main.py:136
+#: ../dtop/aqt/forms/main.py:132
 msgid "&Open Add-ons Folder..."
 msgstr "&Otwórz folder z dodatkami..."
 
-#: ../dtop/aqt/forms/main.py:128
+#: ../dtop/aqt/forms/main.py:124
 msgid "&Preferences..."
 msgstr "&Preferencje..."
 
@@ -499,19 +499,19 @@ msgstr "&Poprzednia karta"
 msgid "&Reschedule..."
 msgstr "&Zmień plan..."
 
-#: ../dtop/aqt/forms/main.py:137
+#: ../dtop/aqt/forms/main.py:133
 msgid "&Support Anki..."
 msgstr "&Wesprzyj Anki..."
 
-#: ../dtop/aqt/forms/main.py:142
+#: ../dtop/aqt/forms/main.py:138
 msgid "&Switch Profile..."
 msgstr "&Zmień profil..."
 
-#: ../dtop/aqt/forms/main.py:124
+#: ../dtop/aqt/forms/main.py:121
 msgid "&Tools"
 msgstr "&Narzędzia"
 
-#: ../dtop/aqt/forms/browser.py:270 ../dtop/aqt/forms/main.py:132
+#: ../dtop/aqt/forms/browser.py:270 ../dtop/aqt/forms/main.py:128
 msgid "&Undo"
 msgstr "&Cofnij"
 
@@ -567,7 +567,7 @@ msgstr ""
 "Pliki .anki2 nie zą przeznaczone do importowania. Jeśli próbujesz odtworzyć "
 "talię z kopii zapasowej, zobacz sekcję 'Backups' w podręczniku użytkownika."
 
-#: ../dtop/aqt/forms/main.py:149
+#: ../dtop/aqt/forms/main.py:145
 msgid "/"
 msgstr "/"
 
@@ -720,9 +720,22 @@ msgstr ""
 msgid "<ignored>"
 msgstr "<zignorowane>"
 
-#: ../dtop/aqt/main.py:1125
+#: ../dtop/aqt/main.py:1129
 msgid "<non-unicode text>"
 msgstr "<tekst nie w unicode>"
+
+#: ../dtop/aqt/errors.py:107
+msgid ""
+"<p>An error occurred. Please start Anki while holding down the shift key, "
+"which will temporarily disable the add-ons you have installed.</p>\n"
+"\n"
+"<p>If the problem occurs even with add-ons disabled, please report the issue "
+"on our support site.</p>\n"
+"\n"
+"<p>If the issue only occurs when add-ons are enabled, plesae use the "
+"Tools&gt;Add-ons menu item to disable one add-on and restart Anki, repeating "
+"until you discover the add-on that is causing the problem.</p>\n"
+msgstr ""
 
 #: ../dtop/aqt/browser.py:525
 msgid "<type here to search; hit enter to show current deck>"
@@ -748,12 +761,12 @@ msgstr ""
 "<i>Trudność</i> karty oznacza przerwę, jaką otrzyma karta po wybraniu "
 "\"dobrze\" przy powtórce."
 
-#: ../dtop/aqt/exporting.py:119
+#: ../dtop/aqt/exporting.py:118
 #, python-format
 msgid "A file called %s was saved in your home directory."
 msgstr "Plik %s został zapisany w Twoim katalogu domowym."
 
-#: ../dtop/aqt/exporting.py:121
+#: ../dtop/aqt/exporting.py:120
 #, python-format
 msgid "A file called %s was saved on your desktop."
 msgstr "Plik %s został zapisany na Twoim pulpicie."
@@ -799,7 +812,7 @@ msgstr "Dodaj typ karty..."
 msgid "Add Field"
 msgstr "Dodaj pole"
 
-#: ../dtop/aqt/editor.py:487
+#: ../dtop/aqt/editor.py:515
 msgid "Add Media"
 msgstr "Dodaj pliki"
 
@@ -826,6 +839,18 @@ msgstr "Dodaj etykiety..."
 #: ../dtop/aqt/forms/addfield.py:76
 msgid "Add to:"
 msgstr "Dodaj do:"
+
+#: ../dtop/aqt/addons.py:250
+msgid "Add-on was not downloaded from AnkiWeb."
+msgstr ""
+
+#: ../dtop/aqt/forms/addons.py:58
+msgid "Add-ons"
+msgstr ""
+
+#: ../dtop/aqt/forms/main.py:151
+msgid "Add-ons..."
+msgstr ""
 
 #: ../dtop/aqt/forms/browser.py:312
 msgid "Add..."
@@ -890,16 +915,14 @@ msgstr ""
 msgid "Allow HTML in fields"
 msgstr "Zezwól na HTML w polach"
 
-#: ../dtop/aqt/errors.py:107
+#: ../dtop/aqt/addons.py:60
 #, python-format
 msgid ""
-"An error occurred in an add-on.<br><br>\n"
-"Please start Anki while holding down the shift key, and see if<br>\n"
-"the error goes away.<br><br>\n"
-"If the error goes away, please report the issue on the add-on<br>\n"
-"forum: %s\n"
-"<br><br>If the error occurs even with add-ons disabled, please<br>\n"
-"report the issue on our support site.\n"
+"An add-on you installed failed to load. If problems persist, please go to "
+"the Tools>Add-ons menu, and disable or delete the add-on.\n"
+"\n"
+"When loading '%(name)s':\n"
+"%(traceback)s\n"
 msgstr ""
 
 #: ../dtop/aqt/errors.py:84
@@ -934,7 +957,7 @@ msgstr ""
 "Warto w tym momencie uruchomić Narzędzia>Sprawdź bazę danych, by upewnić "
 "się, że kolekcja nie jest uszkodzona.\n"
 
-#: ../dtop/aqt/editor.py:568
+#: ../dtop/aqt/editor.py:596
 #, python-format
 msgid "An error occurred while opening %s"
 msgstr "Wystąpił błąd przy otwieraniu %s"
@@ -955,7 +978,7 @@ msgstr ""
 "<p>Jeśli nie rozwiąże to sprawy, skopiuj poniższy tekst<br>\n"
 "do raportu o błędzie:"
 
-#: ../dtop/aqt/forms/main.py:120 ../dtop/aqt/forms/setgroup.py:35
+#: ../dtop/aqt/forms/main.py:117 ../dtop/aqt/forms/setgroup.py:35
 #: ../dtop/aqt/forms/setlang.py:36
 msgid "Anki"
 msgstr "Anki"
@@ -1003,7 +1026,7 @@ msgstr ""
 "Anki jest udostępnione na licencji AGPL3. Aby dowiedzieć się więcej, "
 "przeczytaj plik licencji w dystrybucji z kodem źródłowym."
 
-#: ../dtop/aqt/main.py:304
+#: ../dtop/aqt/main.py:307
 msgid ""
 "Anki was unable to open your collection file. If problems persist after "
 "restarting your computer, please use the Open Backup button in the profile "
@@ -1099,6 +1122,10 @@ msgstr "Co najmniej jedna karta typu jest wymagana."
 msgid "At least one step is required."
 msgstr "Przynajmniej jeden krok jest wymagany."
 
+#: ../dtop/aqt/editor.py:93
+msgid "Attach pictures/audio/video (F3)"
+msgstr ""
+
 #: ../dtop/aqt/main.py:227
 msgid ""
 "Automatic syncing and backups have been disabled while restoring. To enable "
@@ -1152,7 +1179,7 @@ msgstr "Podgląd tyłu"
 msgid "Back Template"
 msgstr "Szablon tyłu"
 
-#: ../dtop/aqt/main.py:332
+#: ../dtop/aqt/main.py:335
 msgid "Backing Up..."
 msgstr "Tworzenie kopii zapasowej..."
 
@@ -1182,7 +1209,11 @@ msgstr ""
 msgid "Blue Flag"
 msgstr "Niebieska flaga"
 
-#: ../dtop/aqt/addons.py:156 ../dtop/aqt/toolbar.py:35
+#: ../dtop/aqt/editor.py:75
+msgid "Bold text (Ctrl+B)"
+msgstr ""
+
+#: ../dtop/aqt/addons.py:309 ../dtop/aqt/toolbar.py:35
 msgid "Browse"
 msgstr "Przeglądaj"
 
@@ -1292,7 +1323,7 @@ msgstr "Typ karty"
 msgid "Card Type:"
 msgstr "Typ karty:"
 
-#: ../dtop/aqt/clayout.py:31
+#: ../dtop/anki/stats.py:739 ../dtop/aqt/clayout.py:31
 msgid "Card Types"
 msgstr "Typy kart"
 
@@ -1314,13 +1345,9 @@ msgid "Card was a leech."
 msgstr "Karta okazała się pijawką."
 
 #: ../dtop/anki/stats.py:291 ../dtop/anki/stats.py:798
-#: ../dtop/aqt/editor.py:103 ../dtop/aqt/forms/changemodel.py:109
+#: ../dtop/aqt/editor.py:105 ../dtop/aqt/forms/changemodel.py:109
 msgid "Cards"
 msgstr "Karty"
-
-#: ../dtop/anki/stats.py:739
-msgid "Cards Types"
-msgstr "Typy kart"
 
 #: ../dtop/aqt/browser.py:1396
 msgid "Cards can't be manually moved into a filtered deck."
@@ -1374,6 +1401,10 @@ msgstr "Zmień typ notatki (Ctrl+N)"
 msgid "Change Note Type..."
 msgstr "Zmień typ notatki..."
 
+#: ../dtop/aqt/editor.py:87
+msgid "Change colour (F8)"
+msgstr ""
+
 #: ../dtop/aqt/forms/preferences.py:214
 msgid "Change deck depending on note type"
 msgstr "Zmień talię na podstawie typu notatki"
@@ -1390,11 +1421,19 @@ msgid_plural ""
 msgstr[0] ""
 msgstr[1] ""
 
-#: ../dtop/aqt/forms/main.py:134
+#: ../dtop/aqt/forms/addons.py:59
+msgid "Changes will take effect when Anki is restarted."
+msgstr ""
+
+#: ../dtop/aqt/forms/main.py:130
 msgid "Check &Media..."
 msgstr "Sprawdź &pliki..."
 
-#: ../dtop/aqt/forms/main.py:135
+#: ../dtop/aqt/forms/addons.py:61
+msgid "Check for Updates"
+msgstr ""
+
+#: ../dtop/aqt/forms/main.py:131
 msgid "Check the files in the media directory"
 msgstr "Sprawdź pliki w katalogu mediów"
 
@@ -1444,7 +1483,7 @@ msgstr "Zamknij"
 msgid "Close and lose current input?"
 msgstr "Zamknąć i porzucić aktualne dane?"
 
-#: ../dtop/aqt/main.py:330
+#: ../dtop/aqt/main.py:333
 msgid "Closing..."
 msgstr "Zamykanie..."
 
@@ -1452,6 +1491,10 @@ msgstr "Zamykanie..."
 #: ../dtop/anki/stdmodels.py:107 ../dtop/anki/storage.py:191
 msgid "Cloze"
 msgstr "Luka"
+
+#: ../dtop/aqt/editor.py:92
+msgid "Cloze deletion (Ctrl+Shift+C)"
+msgstr ""
 
 #: ../dtop/aqt/forms/getaddons.py:47
 msgid "Code:"
@@ -1469,7 +1512,7 @@ msgstr "Dwukropek"
 msgid "Comma"
 msgstr "Przecinek"
 
-#: ../dtop/aqt/forms/main.py:129
+#: ../dtop/aqt/forms/main.py:125
 msgid "Configure interface language and options"
 msgstr "Konfiguracja języka interfejsu i opcji"
 
@@ -1493,7 +1536,7 @@ msgstr ""
 msgid "Continue"
 msgstr "Kontynuuj"
 
-#: ../dtop/aqt/editor.py:800 ../dtop/aqt/webview.py:138
+#: ../dtop/aqt/editor.py:828 ../dtop/aqt/webview.py:138
 msgid "Copy"
 msgstr "Kopiuj"
 
@@ -1515,11 +1558,11 @@ msgstr ""
 "Nieudane połączenie z AnkiWeb. Sprawdź połączenie twojej sieci i spróbuj "
 "ponownie."
 
-#: ../dtop/aqt/editor.py:513
+#: ../dtop/aqt/editor.py:541
 msgid "Couldn't record audio. Have you installed lame and sox?"
 msgstr "Nie udało się nagrać twojego audio. Czy zainstalowałeś lame lub sox?"
 
-#: ../dtop/aqt/exporting.py:107
+#: ../dtop/aqt/exporting.py:106
 #, python-format
 msgid "Couldn't save file: %s"
 msgstr "Nie można zapisać pliku: %s"
@@ -1532,7 +1575,7 @@ msgstr "Zakuwaj"
 msgid "Create Deck"
 msgstr "Stwórz talię"
 
-#: ../dtop/aqt/forms/main.py:151
+#: ../dtop/aqt/forms/main.py:147
 msgid "Create Filtered Deck..."
 msgstr "Stwórz filtrowaną talię..."
 
@@ -1572,6 +1615,10 @@ msgstr "Ctrl+Alt+A"
 msgid "Ctrl+Alt+F"
 msgstr "Ctrl+Alt+F"
 
+#: ../dtop/aqt/forms/main.py:129
+msgid "Ctrl+Alt+Z"
+msgstr ""
+
 #: ../dtop/aqt/deckchooser.py:30 ../dtop/aqt/forms/browser.py:315
 msgid "Ctrl+D"
 msgstr "Ctrl+D"
@@ -1580,7 +1627,7 @@ msgstr "Ctrl+D"
 msgid "Ctrl+Del"
 msgstr "Ctrl+Del"
 
-#: ../dtop/aqt/forms/browser.py:313 ../dtop/aqt/forms/main.py:145
+#: ../dtop/aqt/forms/browser.py:313 ../dtop/aqt/forms/main.py:141
 msgid "Ctrl+E"
 msgstr "Ctrl+E"
 
@@ -1600,11 +1647,11 @@ msgstr "Ctrl+K"
 msgid "Ctrl+N"
 msgstr "Ctrl+N"
 
-#: ../dtop/aqt/forms/browser.py:280 ../dtop/aqt/forms/main.py:130
+#: ../dtop/aqt/forms/browser.py:280 ../dtop/aqt/forms/main.py:126
 msgid "Ctrl+P"
 msgstr "Ctrl+P"
 
-#: ../dtop/aqt/forms/main.py:127
+#: ../dtop/aqt/forms/main.py:123
 msgid "Ctrl+Q"
 msgstr "Ctrl+Q"
 
@@ -1620,7 +1667,7 @@ msgstr "Ctrl+Shift+D"
 msgid "Ctrl+Shift+F"
 msgstr "Ctrl+Shift+F"
 
-#: ../dtop/aqt/forms/browser.py:303 ../dtop/aqt/forms/main.py:147
+#: ../dtop/aqt/forms/browser.py:303 ../dtop/aqt/forms/main.py:143
 msgid "Ctrl+Shift+I"
 msgstr "Ctrl+Shift+I"
 
@@ -1632,12 +1679,12 @@ msgstr "Ctrl+Shift+L"
 msgid "Ctrl+Shift+M"
 msgstr "Ctrl+Shift+M"
 
-#: ../dtop/aqt/forms/browser.py:276 ../dtop/aqt/forms/main.py:154
+#: ../dtop/aqt/forms/browser.py:276 ../dtop/aqt/forms/main.py:150
 msgid "Ctrl+Shift+N"
 msgstr "Ctrl+Shift+N"
 
 #: ../dtop/aqt/browser.py:399 ../dtop/aqt/forms/browser.py:259
-#: ../dtop/aqt/forms/main.py:143
+#: ../dtop/aqt/forms/main.py:139
 msgid "Ctrl+Shift+P"
 msgstr "Ctrl+Shift+P"
 
@@ -1648,10 +1695,6 @@ msgstr "Ctrl+Shift+R"
 #: ../dtop/aqt/forms/browser.py:295
 msgid "Ctrl+Shift+S"
 msgstr "Ctrl+Shift+S"
-
-#: ../dtop/aqt/forms/main.py:133
-msgid "Ctrl+Shift+Z"
-msgstr "Ctrl+Shift+Z"
 
 #: ../dtop/aqt/forms/browser.py:301
 msgid "Ctrl+W"
@@ -1698,7 +1741,7 @@ msgstr "Sesja nauki niestandardowej"
 msgid "Custom steps (in minutes)"
 msgstr "Niestandardowe kroki (w minutach)"
 
-#: ../dtop/aqt/editor.py:798
+#: ../dtop/aqt/editor.py:826
 msgid "Cut"
 msgstr "Wytnij"
 
@@ -1732,7 +1775,7 @@ msgstr "Talia"
 msgid "Deck Override..."
 msgstr ""
 
-#: ../dtop/aqt/main.py:1178
+#: ../dtop/aqt/main.py:1182
 msgid "Deck will be imported when a profile is opened."
 msgstr "Talia zostanie zaimportowana przy otwarciu profilu."
 
@@ -1756,17 +1799,13 @@ msgstr "Czas do kolejnego wyświetlenia."
 
 #: ../dtop/aqt/deckbrowser.py:210 ../dtop/aqt/deckconf.py:72
 #: ../dtop/aqt/models.py:39 ../dtop/aqt/reviewer.py:654
-#: ../dtop/aqt/forms/browser.py:310 ../dtop/aqt/forms/fields.py:99
-#: ../dtop/aqt/forms/profiles.py:72 ../dtop/aqt/forms/profilesold.py:77
+#: ../dtop/aqt/forms/addons.py:65 ../dtop/aqt/forms/browser.py:310
+#: ../dtop/aqt/forms/fields.py:99 ../dtop/aqt/forms/profiles.py:72
+#: ../dtop/aqt/forms/profilesold.py:77
 msgid "Delete"
 msgstr "Usuń"
 
-#: ../dtop/aqt/addons.py:92
-#, python-format
-msgid "Delete %s?"
-msgstr "Usunąć %s?"
-
-#: ../dtop/aqt/main.py:1051
+#: ../dtop/aqt/main.py:1054
 msgid "Delete Cards"
 msgstr "Usuń karty"
 
@@ -1774,7 +1813,7 @@ msgstr "Usuń karty"
 msgid "Delete Deck"
 msgstr "Usuń talię"
 
-#: ../dtop/aqt/main.py:1056
+#: ../dtop/aqt/main.py:1059
 msgid "Delete Empty"
 msgstr "Usuń puste"
 
@@ -1790,7 +1829,7 @@ msgstr "Usuń notatki"
 msgid "Delete Tags"
 msgstr "Usuń etykiety"
 
-#: ../dtop/aqt/main.py:1006
+#: ../dtop/aqt/main.py:1009
 msgid "Delete Unused"
 msgstr "Usuń nieużywane"
 
@@ -1798,6 +1837,11 @@ msgstr "Usuń nieużywane"
 #, python-format
 msgid "Delete field from %s?"
 msgstr "Usunąć pole z %s?"
+
+#: ../dtop/aqt/addons.py:270
+#, python-format
+msgid "Delete the %(num)d selected add-ons?"
+msgstr ""
 
 #: ../dtop/aqt/clayout.py:206
 #, python-format
@@ -1812,13 +1856,9 @@ msgstr "Usunąć ten typ notatki i wszystkie jego karty?"
 msgid "Delete this unused note type?"
 msgstr "Usunąć ten nieużywany typ notatki?"
 
-#: ../dtop/aqt/main.py:1020
+#: ../dtop/aqt/main.py:1023
 msgid "Delete unused media?"
 msgstr "Usunąć nieużywane pliki?"
-
-#: ../dtop/aqt/addons.py:75
-msgid "Delete..."
-msgstr "Usuń..."
 
 #: ../dtop/anki/collection.py:759
 #, python-format
@@ -1860,13 +1900,9 @@ msgstr[0] "Usunięto %d notatkę ze złą liczbą pól."
 msgstr[1] "Usunięto %d notatki ze złą liczbą pól."
 msgstr[2] "Usunięto %d notatek ze złą liczbą pól."
 
-#: ../dtop/aqt/main.py:1027
+#: ../dtop/aqt/main.py:1030
 msgid "Deleted."
 msgstr "Usunięto."
-
-#: ../dtop/aqt/addons.py:96
-msgid "Deleted. Please restart Anki."
-msgstr "Usunięto. Proszę uruchomić ponownie Anki."
 
 #: ../dtop/aqt/overview.py:124
 msgid ""
@@ -1893,9 +1929,10 @@ msgstr "Okno dialogowe"
 msgid "Download from AnkiWeb"
 msgstr "Pobierz z AnkiWeb"
 
-#: ../dtop/aqt/addons.py:187
-msgid "Download successful. Please restart Anki."
-msgstr "Pobieranie zakończone sukcesem. Proszę uruchomić ponownie Anki."
+#: ../dtop/aqt/addons.py:145
+#, python-format
+msgid "Downloaded %(fname)s"
+msgstr ""
 
 #: ../dtop/aqt/sync.py:112
 msgid "Downloading from AnkiWeb..."
@@ -1914,7 +1951,7 @@ msgstr "Tylko oczekujące karty"
 msgid "Due tomorrow"
 msgstr "Przychodzące jutro"
 
-#: ../dtop/aqt/forms/main.py:126
+#: ../dtop/aqt/forms/main.py:122
 msgid "E&xit"
 msgstr "Zakoń&cz"
 
@@ -1948,13 +1985,9 @@ msgstr "Edytuj \"%s\""
 msgid "Edit Current"
 msgstr "Edytuj aktualną"
 
-#: ../dtop/aqt/editor.py:632
+#: ../dtop/aqt/editor.py:660
 msgid "Edit HTML"
 msgstr "Edytuj HTML"
-
-#: ../dtop/aqt/addons.py:73
-msgid "Edit..."
-msgstr "Edytuj..."
 
 #: ../dtop/aqt/browser.py:506
 msgid "Edited"
@@ -1964,15 +1997,11 @@ msgstr "Zmodyfikowano"
 msgid "Editing Font"
 msgstr "Czcionka edycji"
 
-#: ../dtop/aqt/addons.py:89
-msgid "Edits saved. Please restart Anki."
-msgstr "Modyfikacje zapisane. Proszę uruchomić Anki ponownie."
-
 #: ../dtop/aqt/overview.py:183
 msgid "Empty"
 msgstr "Pusty"
 
-#: ../dtop/aqt/forms/main.py:150
+#: ../dtop/aqt/forms/main.py:146
 msgid "Empty Cards..."
 msgstr "Puste karty..."
 
@@ -2018,7 +2047,7 @@ msgstr "Wpisz etykiety do dodania:"
 msgid "Enter tags to delete:"
 msgstr "Wpisz etykiety do usunięcia:"
 
-#: ../dtop/aqt/addons.py:181
+#: ../dtop/aqt/addons.py:140
 #, python-format
 msgid "Error downloading %(id)s: %(error)s"
 msgstr ""
@@ -2056,7 +2085,7 @@ msgstr "Błąd podczas wykonywania% s."
 msgid "Error running %s"
 msgstr "Błąd uruchamiania %s"
 
-#: ../dtop/aqt/deckbrowser.py:208 ../dtop/aqt/exporting.py:92
+#: ../dtop/aqt/deckbrowser.py:208 ../dtop/aqt/exporting.py:91
 #: ../dtop/aqt/forms/exporting.py:68
 msgid "Export"
 msgstr "Eksportuj"
@@ -2065,7 +2094,7 @@ msgstr "Eksportuj"
 msgid "Export..."
 msgstr "Eksportuj..."
 
-#: ../dtop/aqt/exporting.py:111
+#: ../dtop/aqt/exporting.py:110
 #, python-format
 msgid "Exported %d media file"
 msgid_plural "Exported %d media files"
@@ -2077,11 +2106,11 @@ msgstr[2] "Wyeksportowano %d plików"
 msgid "Extra"
 msgstr "Dodatkowe"
 
-#: ../dtop/aqt/forms/main.py:152
+#: ../dtop/aqt/forms/main.py:148
 msgid "F"
 msgstr "F"
 
-#: ../dtop/aqt/forms/browser.py:282 ../dtop/aqt/forms/main.py:141
+#: ../dtop/aqt/forms/browser.py:282 ../dtop/aqt/forms/main.py:137
 msgid "F1"
 msgstr "F1"
 
@@ -2102,7 +2131,7 @@ msgstr "Nazwa pola:"
 msgid "Field:"
 msgstr "Pole:"
 
-#: ../dtop/aqt/editor.py:103 ../dtop/aqt/fields.py:19
+#: ../dtop/aqt/editor.py:105 ../dtop/aqt/fields.py:19
 #: ../dtop/aqt/forms/changemodel.py:110 ../dtop/aqt/forms/fields.py:97
 msgid "Fields"
 msgstr "Pola"
@@ -2141,7 +2170,7 @@ msgstr "Filtr:"
 msgid "Filtered"
 msgstr "Przefiltrowane"
 
-#: ../dtop/aqt/main.py:829 ../dtop/aqt/main.py:831
+#: ../dtop/aqt/main.py:832 ../dtop/aqt/main.py:834
 #, python-format
 msgid "Filtered Deck %d"
 msgstr "Filtrowana talia %d"
@@ -2274,6 +2303,10 @@ msgstr "Wygenerowany plik: %s"
 msgid "Generated on %s"
 msgstr "Wygenerowane %s"
 
+#: ../dtop/aqt/forms/addons.py:60
+msgid "Get Add-ons..."
+msgstr ""
+
 #: ../dtop/aqt/deckbrowser.py:276
 msgid "Get Shared"
 msgstr "Pobierz gotową"
@@ -2396,11 +2429,11 @@ msgstr "Opcje importowania"
 msgid "Importing complete."
 msgstr "Import zakończony powodzeniem."
 
-#: ../dtop/aqt/main.py:984
+#: ../dtop/aqt/main.py:987
 msgid "In media folder but not used by any cards:"
 msgstr "W katalogu z mediami, ale nieużywane przez żadne karty:"
 
-#: ../dtop/aqt/main.py:886
+#: ../dtop/aqt/main.py:889
 #, python-format
 msgid ""
 "In order to ensure your collection works correctly when moved between "
@@ -2486,14 +2519,14 @@ msgid "Intervals"
 msgstr "Przerwy"
 
 #: ../dtop/aqt/downloader.py:60
-msgid "Invalid code"
+msgid "Invalid code, or add-on not available for your version of Anki."
 msgstr ""
 
-#: ../dtop/aqt/addons.py:172
+#: ../dtop/aqt/addons.py:323
 msgid "Invalid code."
 msgstr "Nieprawidłowy kod."
 
-#: ../dtop/aqt/main.py:978
+#: ../dtop/aqt/main.py:981
 msgid "Invalid encoding; please rename:"
 msgstr "Złe kodowanie znaków; proszę zmienić nazwę:"
 
@@ -2501,7 +2534,7 @@ msgstr "Złe kodowanie znaków; proszę zmienić nazwę:"
 msgid "Invalid file. Please restore from backup."
 msgstr "Nieprawidłowy plik. Proszę przywrócić dane z kopii zapasowej."
 
-#: ../dtop/aqt/main.py:926
+#: ../dtop/aqt/main.py:929
 msgid ""
 "Invalid property found on card. Please use Tools>Check Database, and if the "
 "problem comes up again, please ask on the support site."
@@ -2521,7 +2554,11 @@ msgstr ""
 msgid "It has been suspended."
 msgstr "Została zawieszona."
 
-#: ../dtop/aqt/editor.py:366
+#: ../dtop/aqt/editor.py:76
+msgid "Italic text (Ctrl+I)"
+msgstr ""
+
+#: ../dtop/aqt/editor.py:394
 msgid "Jump to tags with Ctrl+Shift+T"
 msgstr "Przeskocz do etykiet z Ctrl+Shift+T"
 
@@ -2529,15 +2566,15 @@ msgstr "Przeskocz do etykiet z Ctrl+Shift+T"
 msgid "Keep"
 msgstr "Zachowaj"
 
-#: ../dtop/aqt/editor.py:626 ../dtop/aqt/forms/modelopts.py:76
+#: ../dtop/aqt/editor.py:654 ../dtop/aqt/forms/modelopts.py:76
 msgid "LaTeX"
 msgstr "LaTeX"
 
-#: ../dtop/aqt/editor.py:628
+#: ../dtop/aqt/editor.py:656
 msgid "LaTeX equation"
 msgstr "Równanie LaTeX"
 
-#: ../dtop/aqt/editor.py:630
+#: ../dtop/aqt/editor.py:658
 msgid "LaTeX math env."
 msgstr "Środowisko matematyczne LaTeX"
 
@@ -2619,7 +2656,7 @@ msgstr "Największa trudność"
 msgid "Manage"
 msgstr "Zarządzaj"
 
-#: ../dtop/aqt/forms/browser.py:329 ../dtop/aqt/forms/main.py:153
+#: ../dtop/aqt/forms/browser.py:329 ../dtop/aqt/forms/main.py:149
 msgid "Manage Note Types..."
 msgstr "Zarządzaj typami notatek"
 
@@ -2654,7 +2691,7 @@ msgstr "Maksymalna przerwa"
 msgid "Maximum reviews/day"
 msgstr "Maksymalnie powtórek/dzień"
 
-#: ../dtop/aqt/editor.py:481
+#: ../dtop/aqt/editor.py:509
 msgid "Media"
 msgstr "Pliki"
 
@@ -2784,7 +2821,7 @@ msgstr "Nie oczekują jeszcze żadne karty."
 msgid "No cards matched the criteria you provided."
 msgstr "Żadne karty nie odpowiadają podanym kryteriom."
 
-#: ../dtop/aqt/main.py:1043
+#: ../dtop/aqt/main.py:1046
 msgid "No empty cards."
 msgstr "Brak pustych kart."
 
@@ -2792,9 +2829,13 @@ msgstr "Brak pustych kart."
 msgid "No mature cards were studied today."
 msgstr "Nie przejrzano dzisiaj żadnych dojrzałych kart."
 
-#: ../dtop/aqt/main.py:993
+#: ../dtop/aqt/main.py:996
 msgid "No unused or missing files found."
 msgstr "Nie znaleziono nieużywanych lub brakujących plików."
+
+#: ../dtop/aqt/addons.py:283
+msgid "No updates available."
+msgstr ""
 
 #: ../dtop/aqt/browser.py:514
 msgid "Note"
@@ -2904,7 +2945,7 @@ msgstr "Otwórz"
 msgid "Open Backup..."
 msgstr "Otwórz kopię zapasową..."
 
-#: ../dtop/aqt/main.py:412
+#: ../dtop/aqt/main.py:415
 msgid "Optimizing..."
 msgstr "Optymalizacja..."
 
@@ -2965,7 +3006,7 @@ msgstr "Spakowana talia Anki (*.apkg *.zip)"
 msgid "Password:"
 msgstr "Hasło:"
 
-#: ../dtop/aqt/editor.py:802
+#: ../dtop/aqt/editor.py:830
 msgid "Paste"
 msgstr "Wklej"
 
@@ -3011,7 +3052,7 @@ msgstr ""
 msgid "Please edit this note and add some cloze deletions. (%s)"
 msgstr "Należy edytować tę notatkę i usunąć luki. (%s)"
 
-#: ../dtop/aqt/main.py:1182
+#: ../dtop/aqt/main.py:1186
 msgid "Please ensure a profile is open and Anki is not busy, then try again."
 msgstr ""
 "Proszę upewnić się, że profil jest otwarty i program Anki nie jest zajęty, a "
@@ -3046,7 +3087,7 @@ msgstr "Prosimy ponownie uruchomić Anki, aby ukończyć zmienę języka."
 msgid "Please run Tools>Empty Cards"
 msgstr "Uruchom Narzędzia>Puste karty"
 
-#: ../dtop/aqt/main.py:449
+#: ../dtop/aqt/main.py:452
 msgid "Please select a deck."
 msgstr "Proszę wybrać talię."
 
@@ -3062,7 +3103,7 @@ msgstr "Należy wybrać co najmniej jeden element."
 msgid "Please upgrade to the latest version of Anki."
 msgstr "Proszę zaktualizować Anki do najnowszej wersji."
 
-#: ../dtop/aqt/main.py:806
+#: ../dtop/aqt/main.py:809
 msgid "Please use File>Import to import this file."
 msgstr "Użyj Plik>Import, by zaimportować ten plik."
 
@@ -3171,6 +3212,10 @@ msgstr "Przebuduj"
 msgid "Record Own Voice"
 msgstr "Nagraj swój głos"
 
+#: ../dtop/aqt/editor.py:94
+msgid "Record audio (F5)"
+msgstr ""
+
 #: ../dtop/aqt/sound.py:26
 #, python-format
 msgid "Recording...<br>Time: %0.1f"
@@ -3210,6 +3255,10 @@ msgstr "Usuń aktualny filtr..."
 #: ../dtop/aqt/forms/browser.py:306
 msgid "Remove Tags..."
 msgstr "Usuń etykiety..."
+
+#: ../dtop/aqt/editor.py:80
+msgid "Remove formatting (Ctrl+R)"
+msgstr ""
 
 #: ../dtop/aqt/clayout.py:211
 msgid ""
@@ -3277,7 +3326,7 @@ msgstr "Zmień plan"
 msgid "Reschedule cards based on my answers in this deck"
 msgstr "Zmień plan na podstawie odpowiedzi w tej talii"
 
-#: ../dtop/aqt/main.py:513
+#: ../dtop/aqt/main.py:516
 msgid "Resume Now"
 msgstr "Wznów teraz"
 
@@ -3289,7 +3338,7 @@ msgstr "Odwrotny kierunek tekstu (RTL)"
 msgid "Revert to backup"
 msgstr "Przywróć kopię zapasową"
 
-#: ../dtop/aqt/main.py:726
+#: ../dtop/aqt/main.py:729
 #, python-format
 msgid "Reverted to state prior to '%s'."
 msgstr "Przywrócono do stanu sprzed '%s'."
@@ -3416,6 +3465,10 @@ msgstr "Ustawić tę opcję grup dla wszystkich poniższych %s talii?"
 msgid "Set for all subdecks"
 msgstr "Ustaw dla wszystkich podtalii"
 
+#: ../dtop/aqt/editor.py:82
+msgid "Set foreground colour (F7)"
+msgstr ""
+
 #: ../dtop/aqt/main.py:53
 msgid ""
 "Shift key was held down. Skipping automatic syncing and add-on loading."
@@ -3428,7 +3481,7 @@ msgid "Shift position of existing cards"
 msgstr "Zmień pozycję istniejących kart"
 
 #: ../dtop/aqt/browser.py:1215 ../dtop/aqt/deckbrowser.py:286
-#: ../dtop/aqt/main.py:530 ../dtop/aqt/overview.py:192
+#: ../dtop/aqt/main.py:533 ../dtop/aqt/overview.py:192
 #: ../dtop/aqt/reviewer.py:476 ../dtop/aqt/reviewer.py:487
 #: ../dtop/aqt/reviewer.py:546 ../dtop/aqt/toolbar.py:33
 #: ../dtop/aqt/toolbar.py:34 ../dtop/aqt/toolbar.py:35
@@ -3459,7 +3512,7 @@ msgstr "Wyświetl %s"
 msgid "Show Answer"
 msgstr "Pokaż odpowiedź"
 
-#: ../dtop/aqt/editor.py:109
+#: ../dtop/aqt/editor.py:111
 msgid "Show Duplicates"
 msgstr "Pokaż duplikaty"
 
@@ -3510,7 +3563,7 @@ msgid "Some settings will take effect after you restart Anki."
 msgstr ""
 "Niektóre ustawienia zadziałają dopiero po ponownym uruchomieniu Anki."
 
-#: ../dtop/anki/importing/anki2.py:123
+#: ../dtop/anki/importing/anki2.py:121
 msgid "Some updates were ignored because note type has changed:"
 msgstr ""
 "Niektóre zmiany zostały zignorowane, ponieważ zmienił się typ notatki:"
@@ -3581,7 +3634,7 @@ msgstr "Nauka"
 msgid "Study Deck"
 msgstr "Nauka talii"
 
-#: ../dtop/aqt/forms/main.py:148
+#: ../dtop/aqt/forms/main.py:144
 msgid "Study Deck..."
 msgstr "Nauka talii..."
 
@@ -3601,9 +3654,17 @@ msgstr "Styl"
 msgid "Styling (shared between cards)"
 msgstr "Styl (wspólny dla wszystkich kart)"
 
+#: ../dtop/aqt/editor.py:79
+msgid "Subscript (Ctrl+=)"
+msgstr ""
+
 #: ../dtop/anki/importing/__init__.py:17
 msgid "Supermemo XML export (*.xml)"
 msgstr "Eksport XML Supermemo (*.xml)"
+
+#: ../dtop/aqt/editor.py:78
+msgid "Superscript (Ctrl++)"
+msgstr ""
 
 #: ../dtop/aqt/reviewer.py:637 ../dtop/aqt/reviewer.py:644
 msgid "Suspend"
@@ -3675,7 +3736,7 @@ msgid "Tag Only"
 msgstr "Tylko etykieta"
 
 #: ../dtop/aqt/browser.py:513 ../dtop/aqt/browser.py:951
-#: ../dtop/aqt/editor.py:362
+#: ../dtop/aqt/editor.py:390
 msgid "Tags"
 msgstr "Etykiety"
 
@@ -3731,7 +3792,7 @@ msgstr "Domyślna talia nie może zostać usunięta."
 msgid "The division of cards in your deck(s)."
 msgstr "Podział kart w Twojej talii (taliach)."
 
-#: ../dtop/aqt/addons.py:138
+#: ../dtop/aqt/addons.py:103
 msgid "The download was corrupt. Please try again."
 msgstr "Pobrano uszkodzoną zawartość. Spróbuj ponownie."
 
@@ -3743,7 +3804,7 @@ msgstr "Pierwsze pole jest puste."
 msgid "The first field of the note type must be mapped."
 msgstr "Pierwsze pole typu notatki musi być przypisane."
 
-#: ../dtop/aqt/utils.py:437
+#: ../dtop/aqt/utils.py:438
 #, python-format
 msgid "The following character can not be used: %s"
 msgstr "Ten znak nie może być użyty: %s"
@@ -3796,7 +3857,7 @@ msgstr ""
 "Nie znaleziono kart odpowiadającym kryteriom wyszukiwania. Chcesz spróbować "
 "z innym hasłem?"
 
-#: ../dtop/aqt/main.py:950
+#: ../dtop/aqt/main.py:953
 msgid ""
 "The requested change will require a full upload of the database when you "
 "next synchronize your collection. If you have reviews or other changes "
@@ -3918,7 +3979,7 @@ msgid ""
 "multiple codes, separated by spaces."
 msgstr ""
 
-#: ../dtop/aqt/editor.py:429
+#: ../dtop/aqt/editor.py:457
 msgid ""
 "To make a cloze deletion on an existing note, you need to change it to a "
 "cloze type first, via Edit>Change Note Type."
@@ -3950,6 +4011,10 @@ msgstr ""
 "Dzisiejszy limit powtórki został osiągnięty, ale są jeszcze karty\n"
 "czekające na powtórkę. Dla najlepszego zapamiętywania,\n"
 "rozważ zwiększenie dziennego limitu w opcjach."
+
+#: ../dtop/aqt/forms/addons.py:64
+msgid "Toggle Enabled"
+msgstr ""
 
 #: ../dtop/aqt/forms/browser.py:330
 msgid "Toggle Mark"
@@ -4004,11 +4069,15 @@ msgstr ""
 msgid "Unbury"
 msgstr "Odkop"
 
-#: ../dtop/aqt/main.py:737
+#: ../dtop/aqt/editor.py:77
+msgid "Underline text (Ctrl+U)"
+msgstr ""
+
+#: ../dtop/aqt/main.py:740
 msgid "Undo"
 msgstr "Cofnij"
 
-#: ../dtop/aqt/main.py:732
+#: ../dtop/aqt/main.py:735
 #, python-format
 msgid "Undo %s"
 msgstr "Cofnij %s"
@@ -4025,7 +4094,11 @@ msgstr "Niewidziane"
 msgid "Update existing notes when first field matches"
 msgstr "Aktualizuj istniejące notatki jeżeli zgadzają się pierwsze pola"
 
-#: ../dtop/anki/importing/anki2.py:120
+#: ../dtop/aqt/addons.py:286
+msgid "Update the following add-ons?"
+msgstr ""
+
+#: ../dtop/anki/importing/anki2.py:118
 #, python-format
 msgid "Updated %(a)d of %(b)d existing notes."
 msgstr "Zaktualizowano %(a)d z %(b)d istniejących notatek."
@@ -4038,7 +4111,7 @@ msgstr "Wyślij do AnkiWeb"
 msgid "Uploading to AnkiWeb..."
 msgstr "Wysyłanie do AnkiWeb..."
 
-#: ../dtop/aqt/main.py:990
+#: ../dtop/aqt/main.py:993
 msgid "Used on cards but missing from media folder:"
 msgstr "Użyte w kartach, ale brakujące w folderze z plikami:"
 
@@ -4051,11 +4124,19 @@ msgstr "Użytkownik 1"
 msgid "Version %s"
 msgstr "Wersja %s"
 
-#: ../dtop/aqt/main.py:512
+#: ../dtop/aqt/forms/addons.py:62
+msgid "View Add-on Page"
+msgstr ""
+
+#: ../dtop/aqt/forms/addons.py:63
+msgid "View Files"
+msgstr ""
+
+#: ../dtop/aqt/main.py:515
 msgid "Waiting for editing to finish."
 msgstr "Oczekiwanie na zakończenie edycji."
 
-#: ../dtop/aqt/editor.py:426
+#: ../dtop/aqt/editor.py:454
 msgid ""
 "Warning, cloze deletions will not work until you switch the type at the top "
 "to Cloze."
@@ -4123,7 +4204,7 @@ msgstr ""
 "Twoje zmiany dotkną wiele talii. Jeśli chcesz zmienić tylko aktualną talię, "
 "dodaj najpierw nową grupę opcji."
 
-#: ../dtop/aqt/main.py:348
+#: ../dtop/aqt/main.py:351
 msgid ""
 "Your collection file appears to be corrupt. This can happen when the file is "
 "copied or moved while Anki is open, or when the collection is stored on a "
