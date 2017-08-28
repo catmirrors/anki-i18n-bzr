@@ -16,7 +16,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ankiqt_fi_FI\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2017-08-16 21:53+1000\n"
+"POT-Creation-Date: 2017-08-26 22:40+1000\n"
 "PO-Revision-Date: 2016-08-04 07:49+0000\n"
 "Last-Translator: Silja Ijas <silja.ijas@gmail.com>\n"
 "Language-Team: Finnish <>\n"
@@ -24,7 +24,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Launchpad-Export-Date: 2017-08-17 05:12+0000\n"
+"X-Launchpad-Export-Date: 2017-08-27 05:12+0000\n"
 "X-Generator: Launchpad (build 18446)\n"
 "Language: fi\n"
 
@@ -32,6 +32,10 @@ msgstr ""
 #, python-format
 msgid " (1 of %d)"
 msgstr " (1/%d)"
+
+#: ../dtop/aqt/addons.py:224
+msgid " (disabled)"
+msgstr ""
 
 #: ../dtop/aqt/clayout.py:429
 msgid " (off)"
@@ -107,28 +111,28 @@ msgid "%.01f cards/minute"
 msgstr "%.01f korttia/minuutissa"
 
 #: ../dtop/anki/stats.py:241 ../dtop/anki/stats.py:299
-#: ../dtop/aqt/clayout.py:205 ../dtop/aqt/main.py:1047
+#: ../dtop/aqt/clayout.py:205 ../dtop/aqt/main.py:1050
 #, python-format
 msgid "%d card"
 msgid_plural "%d cards"
 msgstr[0] "%d kortti"
 msgstr[1] "%d korttia"
 
-#: ../dtop/aqt/main.py:1058
+#: ../dtop/aqt/main.py:1061
 #, python-format
 msgid "%d card deleted."
 msgid_plural "%d cards deleted."
 msgstr[0] "%d kortti poistettu."
 msgstr[1] "%d korttia poistettu."
 
-#: ../dtop/aqt/exporting.py:130
+#: ../dtop/aqt/exporting.py:129
 #, python-format
 msgid "%d card exported."
 msgid_plural "%d cards exported."
 msgstr[0] "%d kortti tuotu."
 msgstr[1] "%d korttia tuotu."
 
-#: ../dtop/anki/importing/anki2.py:335
+#: ../dtop/anki/importing/anki2.py:322
 #: ../dtop/anki/importing/supermemo_xml.py:181
 #, python-format
 msgid "%d card imported."
@@ -157,14 +161,14 @@ msgid_plural "%d groups"
 msgstr[0] "%d ryhmä"
 msgstr[1] "%d ryhmää"
 
-#: ../dtop/anki/sync.py:772
+#: ../dtop/anki/sync.py:775
 #, python-format
 msgid "%d media change to upload"
 msgid_plural "%d media changes to upload"
 msgstr[0] "%d mediamuutos lähetettävissä palvelimeen"
 msgstr[1] "%d mediamuutosta lähetettävissä palvelimeen"
 
-#: ../dtop/anki/sync.py:819
+#: ../dtop/anki/sync.py:822
 #, python-format
 msgid "%d media file downloaded"
 msgid_plural "%d media files downloaded"
@@ -193,7 +197,7 @@ msgid_plural "%d notes deleted."
 msgstr[0] "%d muistiinpano poistettu."
 msgstr[1] "%d muistiinpanoa poistettu."
 
-#: ../dtop/aqt/exporting.py:127
+#: ../dtop/aqt/exporting.py:126
 #, python-format
 msgid "%d note exported."
 msgid_plural "%d notes exported."
@@ -314,7 +318,7 @@ msgid_plural "%s months<!--after-->"
 msgstr[0] "%s kuukausi<!--after-->"
 msgstr[1] "%s kuukautta<!--after-->"
 
-#: ../dtop/anki/utils.py:37 ../dtop/aqt/main.py:885
+#: ../dtop/anki/utils.py:37 ../dtop/aqt/main.py:888
 #, python-format
 msgid "%s second"
 msgid_plural "%s seconds"
@@ -328,7 +332,7 @@ msgid_plural "%s seconds<!--after-->"
 msgstr[0] "%s sekunti<!--after-->"
 msgstr[1] "%s sekuntia<!--after-->"
 
-#: ../dtop/aqt/main.py:1048
+#: ../dtop/aqt/main.py:1051
 #, python-format
 msgid "%s to delete:"
 msgstr "%s poistettava:"
@@ -377,15 +381,11 @@ msgstr "%s s"
 msgid "%sy"
 msgstr "%s v"
 
-#: ../dtop/aqt/forms/main.py:131
+#: ../dtop/aqt/forms/main.py:127
 msgid "&About..."
 msgstr "&Tietoja..."
 
-#: ../dtop/aqt/forms/main.py:125
-msgid "&Add-ons"
-msgstr "Liitännäiset"
-
-#: ../dtop/aqt/forms/main.py:138
+#: ../dtop/aqt/forms/main.py:134
 msgid "&Browse and Install..."
 msgstr ""
 
@@ -393,7 +393,7 @@ msgstr ""
 msgid "&Cards"
 msgstr ""
 
-#: ../dtop/aqt/forms/main.py:139
+#: ../dtop/aqt/forms/main.py:135
 msgid "&Check Database..."
 msgstr "&Tarkista tietokanta..."
 
@@ -401,15 +401,15 @@ msgstr "&Tarkista tietokanta..."
 msgid "&Cram..."
 msgstr "Op&iskele..."
 
-#: ../dtop/aqt/forms/browser.py:261 ../dtop/aqt/forms/main.py:122
+#: ../dtop/aqt/forms/browser.py:261 ../dtop/aqt/forms/main.py:119
 msgid "&Edit"
 msgstr "&Muokkaa"
 
-#: ../dtop/aqt/forms/main.py:144
+#: ../dtop/aqt/forms/main.py:140
 msgid "&Export..."
 msgstr "&Vie..."
 
-#: ../dtop/aqt/forms/main.py:123
+#: ../dtop/aqt/forms/main.py:120
 msgid "&File"
 msgstr "&Tiedosto"
 
@@ -425,15 +425,15 @@ msgstr "&Siirry"
 msgid "&Guide"
 msgstr "&Käyttöohje"
 
-#: ../dtop/aqt/forms/main.py:140
+#: ../dtop/aqt/forms/main.py:136
 msgid "&Guide..."
 msgstr "&Käyttöohje..."
 
-#: ../dtop/aqt/forms/browser.py:263 ../dtop/aqt/forms/main.py:121
+#: ../dtop/aqt/forms/browser.py:263 ../dtop/aqt/forms/main.py:118
 msgid "&Help"
 msgstr "&Ohje"
 
-#: ../dtop/aqt/forms/main.py:146
+#: ../dtop/aqt/forms/main.py:142
 msgid "&Import..."
 msgstr "&Tuo..."
 
@@ -453,11 +453,11 @@ msgstr "&Seuraava kortti"
 msgid "&Notes"
 msgstr ""
 
-#: ../dtop/aqt/forms/main.py:136
+#: ../dtop/aqt/forms/main.py:132
 msgid "&Open Add-ons Folder..."
 msgstr "&Avaa liitännäiskansio"
 
-#: ../dtop/aqt/forms/main.py:128
+#: ../dtop/aqt/forms/main.py:124
 msgid "&Preferences..."
 msgstr "&Asetukset..."
 
@@ -469,19 +469,19 @@ msgstr "&Edellinen kortti"
 msgid "&Reschedule..."
 msgstr "&Ajasta uudelleen..."
 
-#: ../dtop/aqt/forms/main.py:137
+#: ../dtop/aqt/forms/main.py:133
 msgid "&Support Anki..."
 msgstr "&Tue Ankia..."
 
-#: ../dtop/aqt/forms/main.py:142
+#: ../dtop/aqt/forms/main.py:138
 msgid "&Switch Profile..."
 msgstr "&Vaihda käyttäjätiliä..."
 
-#: ../dtop/aqt/forms/main.py:124
+#: ../dtop/aqt/forms/main.py:121
 msgid "&Tools"
 msgstr "T&yökalut"
 
-#: ../dtop/aqt/forms/browser.py:270 ../dtop/aqt/forms/main.py:132
+#: ../dtop/aqt/forms/browser.py:270 ../dtop/aqt/forms/main.py:128
 msgid "&Undo"
 msgstr "&Kumoa"
 
@@ -537,7 +537,7 @@ msgstr ""
 ".anki2-tiedostoja ei ole suunniteltu tuontiin. Jos yrität palauttaa "
 "varmuuskopiota, katso käyttöohjeesta kohta \"Backups\"."
 
-#: ../dtop/aqt/forms/main.py:149
+#: ../dtop/aqt/forms/main.py:145
 msgid "/"
 msgstr "/"
 
@@ -687,9 +687,22 @@ msgstr "<h1>Anki on päivitetty</h1>Anki %s on julkaistu.<br><br>"
 msgid "<ignored>"
 msgstr "<hylätty>"
 
-#: ../dtop/aqt/main.py:1125
+#: ../dtop/aqt/main.py:1129
 msgid "<non-unicode text>"
 msgstr "<ei-unicode tekstiä>"
+
+#: ../dtop/aqt/errors.py:107
+msgid ""
+"<p>An error occurred. Please start Anki while holding down the shift key, "
+"which will temporarily disable the add-ons you have installed.</p>\n"
+"\n"
+"<p>If the problem occurs even with add-ons disabled, please report the issue "
+"on our support site.</p>\n"
+"\n"
+"<p>If the issue only occurs when add-ons are enabled, plesae use the "
+"Tools&gt;Add-ons menu item to disable one add-on and restart Anki, repeating "
+"until you discover the add-on that is causing the problem.</p>\n"
+msgstr ""
 
 #: ../dtop/aqt/browser.py:525
 msgid "<type here to search; hit enter to show current deck>"
@@ -716,12 +729,12 @@ msgstr ""
 "Kortin <i>helppous</i> on seuraavan kertausvälin pituus kun vastaat \"Hyvä\" "
 "kertauksessa."
 
-#: ../dtop/aqt/exporting.py:119
+#: ../dtop/aqt/exporting.py:118
 #, python-format
 msgid "A file called %s was saved in your home directory."
 msgstr "Tiedosto nimeltä ”%s” tallennettiin kotihakemistoosi."
 
-#: ../dtop/aqt/exporting.py:121
+#: ../dtop/aqt/exporting.py:120
 #, python-format
 msgid "A file called %s was saved on your desktop."
 msgstr "Tiedosto nimeltä ”%s” tallennettiin työpöydällesi."
@@ -767,7 +780,7 @@ msgstr ""
 msgid "Add Field"
 msgstr "Lisää kenttä"
 
-#: ../dtop/aqt/editor.py:487
+#: ../dtop/aqt/editor.py:515
 msgid "Add Media"
 msgstr "Lisää mediatiedosto"
 
@@ -794,6 +807,18 @@ msgstr ""
 #: ../dtop/aqt/forms/addfield.py:76
 msgid "Add to:"
 msgstr "Lisää kohteeseen:"
+
+#: ../dtop/aqt/addons.py:250
+msgid "Add-on was not downloaded from AnkiWeb."
+msgstr ""
+
+#: ../dtop/aqt/forms/addons.py:58
+msgid "Add-ons"
+msgstr ""
+
+#: ../dtop/aqt/forms/main.py:151
+msgid "Add-ons..."
+msgstr ""
 
 #: ../dtop/aqt/forms/browser.py:312
 msgid "Add..."
@@ -858,16 +883,14 @@ msgstr ""
 msgid "Allow HTML in fields"
 msgstr "Salli HTML kentissä"
 
-#: ../dtop/aqt/errors.py:107
+#: ../dtop/aqt/addons.py:60
 #, python-format
 msgid ""
-"An error occurred in an add-on.<br><br>\n"
-"Please start Anki while holding down the shift key, and see if<br>\n"
-"the error goes away.<br><br>\n"
-"If the error goes away, please report the issue on the add-on<br>\n"
-"forum: %s\n"
-"<br><br>If the error occurs even with add-ons disabled, please<br>\n"
-"report the issue on our support site.\n"
+"An add-on you installed failed to load. If problems persist, please go to "
+"the Tools>Add-ons menu, and disable or delete the add-on.\n"
+"\n"
+"When loading '%(name)s':\n"
+"%(traceback)s\n"
 msgstr ""
 
 #: ../dtop/aqt/errors.py:84
@@ -903,7 +926,7 @@ msgstr ""
 "Hyvä ajatus on käynnistää ”Työkalut” > ”Tarkista tietokanta” sen "
 "varmistamiseksi, ettei kokoelmasi ole vioittunut.\n"
 
-#: ../dtop/aqt/editor.py:568
+#: ../dtop/aqt/editor.py:596
 #, python-format
 msgid "An error occurred while opening %s"
 msgstr "Kohdetta %s avattaessa tapahtui virhe"
@@ -924,7 +947,7 @@ msgstr ""
 "<p>Jos ongelma ei korjaannu, kopioi seuraava teksti<br>\n"
 "virheilmoitukseen:"
 
-#: ../dtop/aqt/forms/main.py:120 ../dtop/aqt/forms/setgroup.py:35
+#: ../dtop/aqt/forms/main.py:117 ../dtop/aqt/forms/setgroup.py:35
 #: ../dtop/aqt/forms/setlang.py:36
 msgid "Anki"
 msgstr "Anki"
@@ -972,7 +995,7 @@ msgstr ""
 "Anki on lisenssoitu AGPL3-lisenssillä. Katso lisätietoja lähdejakelun "
 "lisenssitiedostosta."
 
-#: ../dtop/aqt/main.py:304
+#: ../dtop/aqt/main.py:307
 msgid ""
 "Anki was unable to open your collection file. If problems persist after "
 "restarting your computer, please use the Open Backup button in the profile "
@@ -1066,6 +1089,10 @@ msgstr "Vähintään yksi korttityyppi on annettava."
 msgid "At least one step is required."
 msgstr "Vaaditaan vähintään yksi vaihe."
 
+#: ../dtop/aqt/editor.py:93
+msgid "Attach pictures/audio/video (F3)"
+msgstr ""
+
 #: ../dtop/aqt/main.py:227
 msgid ""
 "Automatic syncing and backups have been disabled while restoring. To enable "
@@ -1119,7 +1146,7 @@ msgstr "Kääntöpuolen esikatselu"
 msgid "Back Template"
 msgstr "Kääntöpuolen malline"
 
-#: ../dtop/aqt/main.py:332
+#: ../dtop/aqt/main.py:335
 msgid "Backing Up..."
 msgstr ""
 
@@ -1149,7 +1176,11 @@ msgstr ""
 msgid "Blue Flag"
 msgstr ""
 
-#: ../dtop/aqt/addons.py:156 ../dtop/aqt/toolbar.py:35
+#: ../dtop/aqt/editor.py:75
+msgid "Bold text (Ctrl+B)"
+msgstr ""
+
+#: ../dtop/aqt/addons.py:309 ../dtop/aqt/toolbar.py:35
 msgid "Browse"
 msgstr "Selaa"
 
@@ -1259,7 +1290,7 @@ msgstr "Kortin tyyppi"
 msgid "Card Type:"
 msgstr ""
 
-#: ../dtop/aqt/clayout.py:31
+#: ../dtop/anki/stats.py:739 ../dtop/aqt/clayout.py:31
 msgid "Card Types"
 msgstr "Korttityypit"
 
@@ -1281,13 +1312,9 @@ msgid "Card was a leech."
 msgstr "Kortti oli resurssisyöppö."
 
 #: ../dtop/anki/stats.py:291 ../dtop/anki/stats.py:798
-#: ../dtop/aqt/editor.py:103 ../dtop/aqt/forms/changemodel.py:109
+#: ../dtop/aqt/editor.py:105 ../dtop/aqt/forms/changemodel.py:109
 msgid "Cards"
 msgstr "Kortit"
-
-#: ../dtop/anki/stats.py:739
-msgid "Cards Types"
-msgstr "Korttityypit"
 
 #: ../dtop/aqt/browser.py:1396
 msgid "Cards can't be manually moved into a filtered deck."
@@ -1342,6 +1369,10 @@ msgstr "Vaihda muistiinpanotyyppiä (Ctrl + N)"
 msgid "Change Note Type..."
 msgstr "Vaihda muistiinpanotyyppiä..."
 
+#: ../dtop/aqt/editor.py:87
+msgid "Change colour (F8)"
+msgstr ""
+
 #: ../dtop/aqt/forms/preferences.py:214
 msgid "Change deck depending on note type"
 msgstr "Vaihda pakkaa muistiinpanotyypistä riippuen"
@@ -1358,11 +1389,19 @@ msgid_plural ""
 msgstr[0] ""
 msgstr[1] ""
 
-#: ../dtop/aqt/forms/main.py:134
+#: ../dtop/aqt/forms/addons.py:59
+msgid "Changes will take effect when Anki is restarted."
+msgstr ""
+
+#: ../dtop/aqt/forms/main.py:130
 msgid "Check &Media..."
 msgstr "Tarkista &media..."
 
-#: ../dtop/aqt/forms/main.py:135
+#: ../dtop/aqt/forms/addons.py:61
+msgid "Check for Updates"
+msgstr ""
+
+#: ../dtop/aqt/forms/main.py:131
 msgid "Check the files in the media directory"
 msgstr "Tarkasta tiedostot mediakansiossa"
 
@@ -1412,7 +1451,7 @@ msgstr "Sulje"
 msgid "Close and lose current input?"
 msgstr "Avoinna olevan kortin tiedot katoavat. Haluatko sulkea ikkunan?"
 
-#: ../dtop/aqt/main.py:330
+#: ../dtop/aqt/main.py:333
 msgid "Closing..."
 msgstr ""
 
@@ -1420,6 +1459,10 @@ msgstr ""
 #: ../dtop/anki/stdmodels.py:107 ../dtop/anki/storage.py:191
 msgid "Cloze"
 msgstr "Aukkotehtävä"
+
+#: ../dtop/aqt/editor.py:92
+msgid "Cloze deletion (Ctrl+Shift+C)"
+msgstr ""
 
 #: ../dtop/aqt/forms/getaddons.py:47
 msgid "Code:"
@@ -1437,7 +1480,7 @@ msgstr "Kaksoispiste"
 msgid "Comma"
 msgstr "Pilkku"
 
-#: ../dtop/aqt/forms/main.py:129
+#: ../dtop/aqt/forms/main.py:125
 msgid "Configure interface language and options"
 msgstr "Käyttöliittymän kieli ja asetukset"
 
@@ -1462,7 +1505,7 @@ msgstr ""
 msgid "Continue"
 msgstr "Jatka"
 
-#: ../dtop/aqt/editor.py:800 ../dtop/aqt/webview.py:138
+#: ../dtop/aqt/editor.py:828 ../dtop/aqt/webview.py:138
 msgid "Copy"
 msgstr "Kopioi"
 
@@ -1482,11 +1525,11 @@ msgid ""
 "again."
 msgstr "Ei yhteyttä AnkiWebiin. Tarkista verkkoyhteytesi ja yritä uudestaan."
 
-#: ../dtop/aqt/editor.py:513
+#: ../dtop/aqt/editor.py:541
 msgid "Couldn't record audio. Have you installed lame and sox?"
 msgstr "Äänitys ei onnistunut. Oletko asentanut lamen ja soxin?"
 
-#: ../dtop/aqt/exporting.py:107
+#: ../dtop/aqt/exporting.py:106
 #, python-format
 msgid "Couldn't save file: %s"
 msgstr "Ei voitu tallentaa tiedostoa: %s"
@@ -1499,7 +1542,7 @@ msgstr "Opiskellut"
 msgid "Create Deck"
 msgstr "Luo pakka"
 
-#: ../dtop/aqt/forms/main.py:151
+#: ../dtop/aqt/forms/main.py:147
 msgid "Create Filtered Deck..."
 msgstr "Luo suodatettu pakka..."
 
@@ -1539,6 +1582,10 @@ msgstr ""
 msgid "Ctrl+Alt+F"
 msgstr "Ctrl + Alt + F"
 
+#: ../dtop/aqt/forms/main.py:129
+msgid "Ctrl+Alt+Z"
+msgstr ""
+
 #: ../dtop/aqt/deckchooser.py:30 ../dtop/aqt/forms/browser.py:315
 msgid "Ctrl+D"
 msgstr "Ctrl + D"
@@ -1547,7 +1594,7 @@ msgstr "Ctrl + D"
 msgid "Ctrl+Del"
 msgstr ""
 
-#: ../dtop/aqt/forms/browser.py:313 ../dtop/aqt/forms/main.py:145
+#: ../dtop/aqt/forms/browser.py:313 ../dtop/aqt/forms/main.py:141
 msgid "Ctrl+E"
 msgstr "Ctrl + E"
 
@@ -1567,11 +1614,11 @@ msgstr ""
 msgid "Ctrl+N"
 msgstr "Ctrl+N"
 
-#: ../dtop/aqt/forms/browser.py:280 ../dtop/aqt/forms/main.py:130
+#: ../dtop/aqt/forms/browser.py:280 ../dtop/aqt/forms/main.py:126
 msgid "Ctrl+P"
 msgstr "Ctrl+P"
 
-#: ../dtop/aqt/forms/main.py:127
+#: ../dtop/aqt/forms/main.py:123
 msgid "Ctrl+Q"
 msgstr "Ctrl+Q"
 
@@ -1587,7 +1634,7 @@ msgstr ""
 msgid "Ctrl+Shift+F"
 msgstr "Ctrl+Shift+F"
 
-#: ../dtop/aqt/forms/browser.py:303 ../dtop/aqt/forms/main.py:147
+#: ../dtop/aqt/forms/browser.py:303 ../dtop/aqt/forms/main.py:143
 msgid "Ctrl+Shift+I"
 msgstr ""
 
@@ -1599,12 +1646,12 @@ msgstr "Ctrl + Shift + L"
 msgid "Ctrl+Shift+M"
 msgstr "Ctrl + Shift + M"
 
-#: ../dtop/aqt/forms/browser.py:276 ../dtop/aqt/forms/main.py:154
+#: ../dtop/aqt/forms/browser.py:276 ../dtop/aqt/forms/main.py:150
 msgid "Ctrl+Shift+N"
 msgstr "Ctrl + Shift + N"
 
 #: ../dtop/aqt/browser.py:399 ../dtop/aqt/forms/browser.py:259
-#: ../dtop/aqt/forms/main.py:143
+#: ../dtop/aqt/forms/main.py:139
 msgid "Ctrl+Shift+P"
 msgstr "Ctrl + Shift + P"
 
@@ -1615,10 +1662,6 @@ msgstr ""
 #: ../dtop/aqt/forms/browser.py:295
 msgid "Ctrl+Shift+S"
 msgstr "Ctrl+Shift+S"
-
-#: ../dtop/aqt/forms/main.py:133
-msgid "Ctrl+Shift+Z"
-msgstr ""
 
 #: ../dtop/aqt/forms/browser.py:301
 msgid "Ctrl+W"
@@ -1665,7 +1708,7 @@ msgstr "Mukautettu opiskeluistonto"
 msgid "Custom steps (in minutes)"
 msgstr "Mukautettuja vaiheita (minuuteissa)"
 
-#: ../dtop/aqt/editor.py:798
+#: ../dtop/aqt/editor.py:826
 msgid "Cut"
 msgstr "Leikkaa"
 
@@ -1699,7 +1742,7 @@ msgstr "Pakka"
 msgid "Deck Override..."
 msgstr ""
 
-#: ../dtop/aqt/main.py:1178
+#: ../dtop/aqt/main.py:1182
 msgid "Deck will be imported when a profile is opened."
 msgstr "Pakka tuodaan kun käyttäjätili avataan"
 
@@ -1723,17 +1766,13 @@ msgstr "Viivästykset, joiden jälkeen kerrattavat kortit näytetään uudestaan
 
 #: ../dtop/aqt/deckbrowser.py:210 ../dtop/aqt/deckconf.py:72
 #: ../dtop/aqt/models.py:39 ../dtop/aqt/reviewer.py:654
-#: ../dtop/aqt/forms/browser.py:310 ../dtop/aqt/forms/fields.py:99
-#: ../dtop/aqt/forms/profiles.py:72 ../dtop/aqt/forms/profilesold.py:77
+#: ../dtop/aqt/forms/addons.py:65 ../dtop/aqt/forms/browser.py:310
+#: ../dtop/aqt/forms/fields.py:99 ../dtop/aqt/forms/profiles.py:72
+#: ../dtop/aqt/forms/profilesold.py:77
 msgid "Delete"
 msgstr "Poista"
 
-#: ../dtop/aqt/addons.py:92
-#, python-format
-msgid "Delete %s?"
-msgstr "Poista %s?"
-
-#: ../dtop/aqt/main.py:1051
+#: ../dtop/aqt/main.py:1054
 msgid "Delete Cards"
 msgstr "Poista kortit"
 
@@ -1741,7 +1780,7 @@ msgstr "Poista kortit"
 msgid "Delete Deck"
 msgstr "Poista pakka"
 
-#: ../dtop/aqt/main.py:1056
+#: ../dtop/aqt/main.py:1059
 msgid "Delete Empty"
 msgstr "Poista tyhjät"
 
@@ -1757,7 +1796,7 @@ msgstr "Poista muistiinpanot"
 msgid "Delete Tags"
 msgstr "Poista tunnisteet"
 
-#: ../dtop/aqt/main.py:1006
+#: ../dtop/aqt/main.py:1009
 msgid "Delete Unused"
 msgstr "Poista käyttämättömät"
 
@@ -1765,6 +1804,11 @@ msgstr "Poista käyttämättömät"
 #, python-format
 msgid "Delete field from %s?"
 msgstr "Haluatko varmasti poistaa tämän kentän kohteesta %s?"
+
+#: ../dtop/aqt/addons.py:270
+#, python-format
+msgid "Delete the %(num)d selected add-ons?"
+msgstr ""
 
 #: ../dtop/aqt/clayout.py:206
 #, python-format
@@ -1779,13 +1823,9 @@ msgstr "Poistetaanko tämä muistiinpano ja kaikki sen kortit?"
 msgid "Delete this unused note type?"
 msgstr "Poistetaanko tämä käyttämätön muistiinpanotyyppi?"
 
-#: ../dtop/aqt/main.py:1020
+#: ../dtop/aqt/main.py:1023
 msgid "Delete unused media?"
 msgstr "Poistetaanko käyttämätön media?"
-
-#: ../dtop/aqt/addons.py:75
-msgid "Delete..."
-msgstr "Poista..."
 
 #: ../dtop/anki/collection.py:759
 #, python-format
@@ -1822,13 +1862,9 @@ msgid_plural "Deleted %d notes with wrong field count."
 msgstr[0] "Poistettu %d muistiinpano, jossa on väärä kenttien määrä."
 msgstr[1] "Poistettu %d muistiinpanoa, joissa on väärä kenttien määrä."
 
-#: ../dtop/aqt/main.py:1027
+#: ../dtop/aqt/main.py:1030
 msgid "Deleted."
 msgstr "Poistettu."
-
-#: ../dtop/aqt/addons.py:96
-msgid "Deleted. Please restart Anki."
-msgstr "Poistettu. Käynnistä Anki uudelleen."
 
 #: ../dtop/aqt/overview.py:124
 msgid ""
@@ -1856,9 +1892,10 @@ msgstr "Valintaikkuna"
 msgid "Download from AnkiWeb"
 msgstr "Lataa AnkiWebistä"
 
-#: ../dtop/aqt/addons.py:187
-msgid "Download successful. Please restart Anki."
-msgstr "Lataus onnistui. Käynnistä Anki uudelleen."
+#: ../dtop/aqt/addons.py:145
+#, python-format
+msgid "Downloaded %(fname)s"
+msgstr ""
 
 #: ../dtop/aqt/sync.py:112
 msgid "Downloading from AnkiWeb..."
@@ -1877,7 +1914,7 @@ msgstr "Vain erääntyneet kortit"
 msgid "Due tomorrow"
 msgstr "Erääntyy huomenna"
 
-#: ../dtop/aqt/forms/main.py:126
+#: ../dtop/aqt/forms/main.py:122
 msgid "E&xit"
 msgstr "&Lopeta"
 
@@ -1911,13 +1948,9 @@ msgstr ""
 msgid "Edit Current"
 msgstr "Muokkaa nykyistä"
 
-#: ../dtop/aqt/editor.py:632
+#: ../dtop/aqt/editor.py:660
 msgid "Edit HTML"
 msgstr "Muokkaa HTML:ää"
-
-#: ../dtop/aqt/addons.py:73
-msgid "Edit..."
-msgstr "Muokkaa..."
 
 #: ../dtop/aqt/browser.py:506
 msgid "Edited"
@@ -1927,15 +1960,11 @@ msgstr "Muokattu"
 msgid "Editing Font"
 msgstr "Muokkausfontti"
 
-#: ../dtop/aqt/addons.py:89
-msgid "Edits saved. Please restart Anki."
-msgstr "Muokkaukset tallennettu. Käynnistä Anki uudelleen."
-
 #: ../dtop/aqt/overview.py:183
 msgid "Empty"
 msgstr "Tyhjä"
 
-#: ../dtop/aqt/forms/main.py:150
+#: ../dtop/aqt/forms/main.py:146
 msgid "Empty Cards..."
 msgstr "Tyhjät kortit..."
 
@@ -1981,7 +2010,7 @@ msgstr "Lisättävät tunnisteet:"
 msgid "Enter tags to delete:"
 msgstr "Poistettavat tunnisteet:"
 
-#: ../dtop/aqt/addons.py:181
+#: ../dtop/aqt/addons.py:140
 #, python-format
 msgid "Error downloading %(id)s: %(error)s"
 msgstr ""
@@ -2019,7 +2048,7 @@ msgstr "Virhe suoritettaessa %s."
 msgid "Error running %s"
 msgstr "Virhe ajettaessa %s"
 
-#: ../dtop/aqt/deckbrowser.py:208 ../dtop/aqt/exporting.py:92
+#: ../dtop/aqt/deckbrowser.py:208 ../dtop/aqt/exporting.py:91
 #: ../dtop/aqt/forms/exporting.py:68
 msgid "Export"
 msgstr "Vie"
@@ -2028,7 +2057,7 @@ msgstr "Vie"
 msgid "Export..."
 msgstr "Vie..."
 
-#: ../dtop/aqt/exporting.py:111
+#: ../dtop/aqt/exporting.py:110
 #, python-format
 msgid "Exported %d media file"
 msgid_plural "Exported %d media files"
@@ -2039,11 +2068,11 @@ msgstr[1] "Tuotiin %d mediatiedostoa"
 msgid "Extra"
 msgstr "Extra"
 
-#: ../dtop/aqt/forms/main.py:152
+#: ../dtop/aqt/forms/main.py:148
 msgid "F"
 msgstr "F"
 
-#: ../dtop/aqt/forms/browser.py:282 ../dtop/aqt/forms/main.py:141
+#: ../dtop/aqt/forms/browser.py:282 ../dtop/aqt/forms/main.py:137
 msgid "F1"
 msgstr "F1"
 
@@ -2064,7 +2093,7 @@ msgstr "Kentän nimi:"
 msgid "Field:"
 msgstr "Kenttä:"
 
-#: ../dtop/aqt/editor.py:103 ../dtop/aqt/fields.py:19
+#: ../dtop/aqt/editor.py:105 ../dtop/aqt/fields.py:19
 #: ../dtop/aqt/forms/changemodel.py:110 ../dtop/aqt/forms/fields.py:97
 msgid "Fields"
 msgstr "Kentät"
@@ -2103,7 +2132,7 @@ msgstr "Suodatin:"
 msgid "Filtered"
 msgstr "Suodatettu"
 
-#: ../dtop/aqt/main.py:829 ../dtop/aqt/main.py:831
+#: ../dtop/aqt/main.py:832 ../dtop/aqt/main.py:834
 #, python-format
 msgid "Filtered Deck %d"
 msgstr "Suodatettu pakka %d"
@@ -2235,6 +2264,10 @@ msgstr "Luotu tiedosto: %s"
 msgid "Generated on %s"
 msgstr "Luotu kohteeseen %s"
 
+#: ../dtop/aqt/forms/addons.py:60
+msgid "Get Add-ons..."
+msgstr ""
+
 #: ../dtop/aqt/deckbrowser.py:276
 msgid "Get Shared"
 msgstr "Hanki jaettu pakka"
@@ -2362,11 +2395,11 @@ msgstr "Tuontiasetukset"
 msgid "Importing complete."
 msgstr "Tuonti valmis."
 
-#: ../dtop/aqt/main.py:984
+#: ../dtop/aqt/main.py:987
 msgid "In media folder but not used by any cards:"
 msgstr "Mediakansiossa mutta ei käytössä yhdessäkään kortissa:"
 
-#: ../dtop/aqt/main.py:886
+#: ../dtop/aqt/main.py:889
 #, python-format
 msgid ""
 "In order to ensure your collection works correctly when moved between "
@@ -2454,14 +2487,14 @@ msgid "Intervals"
 msgstr "Kertausvälit"
 
 #: ../dtop/aqt/downloader.py:60
-msgid "Invalid code"
+msgid "Invalid code, or add-on not available for your version of Anki."
 msgstr ""
 
-#: ../dtop/aqt/addons.py:172
+#: ../dtop/aqt/addons.py:323
 msgid "Invalid code."
 msgstr "Virheellinen koodi"
 
-#: ../dtop/aqt/main.py:978
+#: ../dtop/aqt/main.py:981
 msgid "Invalid encoding; please rename:"
 msgstr "Virheellinen koodaus. Nimeä uudelleen:"
 
@@ -2469,7 +2502,7 @@ msgstr "Virheellinen koodaus. Nimeä uudelleen:"
 msgid "Invalid file. Please restore from backup."
 msgstr "Viallinen tiedosto. Palauta aikaisempi versio varmuuskopiosta."
 
-#: ../dtop/aqt/main.py:926
+#: ../dtop/aqt/main.py:929
 msgid ""
 "Invalid property found on card. Please use Tools>Check Database, and if the "
 "problem comes up again, please ask on the support site."
@@ -2490,7 +2523,11 @@ msgstr ""
 msgid "It has been suspended."
 msgstr "Se on hyllytetty."
 
-#: ../dtop/aqt/editor.py:366
+#: ../dtop/aqt/editor.py:76
+msgid "Italic text (Ctrl+I)"
+msgstr ""
+
+#: ../dtop/aqt/editor.py:394
 msgid "Jump to tags with Ctrl+Shift+T"
 msgstr "Siirry tunnisteisiin painamalla Ctrl+Shift+T"
 
@@ -2498,15 +2535,15 @@ msgstr "Siirry tunnisteisiin painamalla Ctrl+Shift+T"
 msgid "Keep"
 msgstr "Pidä"
 
-#: ../dtop/aqt/editor.py:626 ../dtop/aqt/forms/modelopts.py:76
+#: ../dtop/aqt/editor.py:654 ../dtop/aqt/forms/modelopts.py:76
 msgid "LaTeX"
 msgstr "LaTeX"
 
-#: ../dtop/aqt/editor.py:628
+#: ../dtop/aqt/editor.py:656
 msgid "LaTeX equation"
 msgstr "LaTeX-yhtälö"
 
-#: ../dtop/aqt/editor.py:630
+#: ../dtop/aqt/editor.py:658
 msgid "LaTeX math env."
 msgstr "LaTeX matem. ympär."
 
@@ -2587,7 +2624,7 @@ msgstr "Matalin helppous"
 msgid "Manage"
 msgstr "Hallinta"
 
-#: ../dtop/aqt/forms/browser.py:329 ../dtop/aqt/forms/main.py:153
+#: ../dtop/aqt/forms/browser.py:329 ../dtop/aqt/forms/main.py:149
 msgid "Manage Note Types..."
 msgstr "Hallinnoi muistiinpanotyyppejä..."
 
@@ -2622,7 +2659,7 @@ msgstr "Enimmäiskertausväli"
 msgid "Maximum reviews/day"
 msgstr "Kertausten enimmäismäärä/päivä"
 
-#: ../dtop/aqt/editor.py:481
+#: ../dtop/aqt/editor.py:509
 msgid "Media"
 msgstr "Mediatiedostot"
 
@@ -2752,7 +2789,7 @@ msgstr "Ei vielä erääntyneitä kortteja."
 msgid "No cards matched the criteria you provided."
 msgstr "Yksikään kortti ei vastaa annettuja ehtoja"
 
-#: ../dtop/aqt/main.py:1043
+#: ../dtop/aqt/main.py:1046
 msgid "No empty cards."
 msgstr "Ei tyhjiä kortteja."
 
@@ -2760,9 +2797,13 @@ msgstr "Ei tyhjiä kortteja."
 msgid "No mature cards were studied today."
 msgstr "Yhtään varmaa korttia ei opiskeltu tänään."
 
-#: ../dtop/aqt/main.py:993
+#: ../dtop/aqt/main.py:996
 msgid "No unused or missing files found."
 msgstr "Käyttämättömiä tai puuttuvia tiedostoja ei löytynyt"
+
+#: ../dtop/aqt/addons.py:283
+msgid "No updates available."
+msgstr ""
 
 #: ../dtop/aqt/browser.py:514
 msgid "Note"
@@ -2871,7 +2912,7 @@ msgstr "Avaa"
 msgid "Open Backup..."
 msgstr ""
 
-#: ../dtop/aqt/main.py:412
+#: ../dtop/aqt/main.py:415
 msgid "Optimizing..."
 msgstr "Optimoidaan..."
 
@@ -2932,7 +2973,7 @@ msgstr "Pakattu Anki-pakka (*.apkg *.zip)"
 msgid "Password:"
 msgstr "Salasana:"
 
-#: ../dtop/aqt/editor.py:802
+#: ../dtop/aqt/editor.py:830
 msgid "Paste"
 msgstr "Liitä"
 
@@ -2977,7 +3018,7 @@ msgstr ""
 msgid "Please edit this note and add some cloze deletions. (%s)"
 msgstr "Muokkaa tätä muistiinpanoa ja lisää aukkotehtäviä. (%s)"
 
-#: ../dtop/aqt/main.py:1182
+#: ../dtop/aqt/main.py:1186
 msgid "Please ensure a profile is open and Anki is not busy, then try again."
 msgstr ""
 "Varmista, että käyttäjätili on auki eikä Anki ei käsittele muuta tietoa ja "
@@ -3013,7 +3054,7 @@ msgstr ""
 msgid "Please run Tools>Empty Cards"
 msgstr "Valitse Työkalut > Tyhjät kortit"
 
-#: ../dtop/aqt/main.py:449
+#: ../dtop/aqt/main.py:452
 msgid "Please select a deck."
 msgstr "Valitse pakka"
 
@@ -3029,7 +3070,7 @@ msgstr "Valitse jotain."
 msgid "Please upgrade to the latest version of Anki."
 msgstr "Päivitä Ankin uusimpaan versioon."
 
-#: ../dtop/aqt/main.py:806
+#: ../dtop/aqt/main.py:809
 msgid "Please use File>Import to import this file."
 msgstr "Käytä toimintoa Tiedosto>Tuo tämän tiedoston tuontiin."
 
@@ -3136,6 +3177,10 @@ msgstr "Koosta uudelleen"
 msgid "Record Own Voice"
 msgstr "Nauhoita oma äänite"
 
+#: ../dtop/aqt/editor.py:94
+msgid "Record audio (F5)"
+msgstr ""
+
 #: ../dtop/aqt/sound.py:26
 #, python-format
 msgid "Recording...<br>Time: %0.1f"
@@ -3174,6 +3219,10 @@ msgstr ""
 
 #: ../dtop/aqt/forms/browser.py:306
 msgid "Remove Tags..."
+msgstr ""
+
+#: ../dtop/aqt/editor.py:80
+msgid "Remove formatting (Ctrl+R)"
 msgstr ""
 
 #: ../dtop/aqt/clayout.py:211
@@ -3242,7 +3291,7 @@ msgstr "Ajasta uudelleen"
 msgid "Reschedule cards based on my answers in this deck"
 msgstr "Ajasta kortit uudestaan perustuen vastauksiini tässä pakassa"
 
-#: ../dtop/aqt/main.py:513
+#: ../dtop/aqt/main.py:516
 msgid "Resume Now"
 msgstr "Jatka nyt"
 
@@ -3254,7 +3303,7 @@ msgstr "Päinvastainen tekstinsuunta (RTL)"
 msgid "Revert to backup"
 msgstr ""
 
-#: ../dtop/aqt/main.py:726
+#: ../dtop/aqt/main.py:729
 #, python-format
 msgid "Reverted to state prior to '%s'."
 msgstr "Palautettu \"%s\" edeltävään tilaan."
@@ -3380,6 +3429,10 @@ msgstr "Asetetaanko kaikki %s alapuoliset pakat tähän valintaryhmään?"
 msgid "Set for all subdecks"
 msgstr "Aseta kaikille alipakoille"
 
+#: ../dtop/aqt/editor.py:82
+msgid "Set foreground colour (F7)"
+msgstr ""
+
 #: ../dtop/aqt/main.py:53
 msgid ""
 "Shift key was held down. Skipping automatic syncing and add-on loading."
@@ -3392,7 +3445,7 @@ msgid "Shift position of existing cards"
 msgstr "Vaihda olemassa olevien korttien sijaintia"
 
 #: ../dtop/aqt/browser.py:1215 ../dtop/aqt/deckbrowser.py:286
-#: ../dtop/aqt/main.py:530 ../dtop/aqt/overview.py:192
+#: ../dtop/aqt/main.py:533 ../dtop/aqt/overview.py:192
 #: ../dtop/aqt/reviewer.py:476 ../dtop/aqt/reviewer.py:487
 #: ../dtop/aqt/reviewer.py:546 ../dtop/aqt/toolbar.py:33
 #: ../dtop/aqt/toolbar.py:34 ../dtop/aqt/toolbar.py:35
@@ -3423,7 +3476,7 @@ msgstr "Näytä %s"
 msgid "Show Answer"
 msgstr "Näytä vastaus"
 
-#: ../dtop/aqt/editor.py:109
+#: ../dtop/aqt/editor.py:111
 msgid "Show Duplicates"
 msgstr "Näytä kaksoiskappaleet"
 
@@ -3475,7 +3528,7 @@ msgstr ""
 "Osa asetuksista tulee voimaan vasta\r\n"
 "Ankin uudelleenkäynnistyksen jälkeen."
 
-#: ../dtop/anki/importing/anki2.py:123
+#: ../dtop/anki/importing/anki2.py:121
 msgid "Some updates were ignored because note type has changed:"
 msgstr ""
 "Jotkin päivityksistä jätettiin huomiotta, koska muistiinpanotyyppi on "
@@ -3547,7 +3600,7 @@ msgstr "Opiskele"
 msgid "Study Deck"
 msgstr "Opiskele pakkaa"
 
-#: ../dtop/aqt/forms/main.py:148
+#: ../dtop/aqt/forms/main.py:144
 msgid "Study Deck..."
 msgstr "Opiskele pakkaa..."
 
@@ -3567,9 +3620,17 @@ msgstr "Muotoilu"
 msgid "Styling (shared between cards)"
 msgstr "Muotoilu (jaetaan korttien välillä)"
 
+#: ../dtop/aqt/editor.py:79
+msgid "Subscript (Ctrl+=)"
+msgstr ""
+
 #: ../dtop/anki/importing/__init__.py:17
 msgid "Supermemo XML export (*.xml)"
 msgstr "Supermemo XML -vienti (*.xml)"
+
+#: ../dtop/aqt/editor.py:78
+msgid "Superscript (Ctrl++)"
+msgstr ""
 
 #: ../dtop/aqt/reviewer.py:637 ../dtop/aqt/reviewer.py:644
 msgid "Suspend"
@@ -3641,7 +3702,7 @@ msgid "Tag Only"
 msgstr "Liitä vain tunniste"
 
 #: ../dtop/aqt/browser.py:513 ../dtop/aqt/browser.py:951
-#: ../dtop/aqt/editor.py:362
+#: ../dtop/aqt/editor.py:390
 msgid "Tags"
 msgstr "Tunnisteet"
 
@@ -3696,7 +3757,7 @@ msgstr "Oletuspakkaa ei voi poistaa."
 msgid "The division of cards in your deck(s)."
 msgstr "Korttien jakautuminen pakkaasi/pakkoihisi."
 
-#: ../dtop/aqt/addons.py:138
+#: ../dtop/aqt/addons.py:103
 msgid "The download was corrupt. Please try again."
 msgstr "Ladattu tiedosto oli viallinen. Yritä uudelleen."
 
@@ -3708,7 +3769,7 @@ msgstr "Ensimmäinen kenttä on tyhjä."
 msgid "The first field of the note type must be mapped."
 msgstr "Muistiinpanotyypin ensimmäinen kenttä on liitettävä."
 
-#: ../dtop/aqt/utils.py:437
+#: ../dtop/aqt/utils.py:438
 #, python-format
 msgid "The following character can not be used: %s"
 msgstr "Seuraavaa merkkiä ei voida käyttää: %s"
@@ -3759,7 +3820,7 @@ msgstr ""
 "Annetut hakuehdot eivät vastanneet yhtään korttia. Haluatko korjata "
 "hakuehtojasi?"
 
-#: ../dtop/aqt/main.py:950
+#: ../dtop/aqt/main.py:953
 msgid ""
 "The requested change will require a full upload of the database when you "
 "next synchronize your collection. If you have reviews or other changes "
@@ -3884,7 +3945,7 @@ msgid ""
 "multiple codes, separated by spaces."
 msgstr ""
 
-#: ../dtop/aqt/editor.py:429
+#: ../dtop/aqt/editor.py:457
 msgid ""
 "To make a cloze deletion on an existing note, you need to change it to a "
 "cloze type first, via Edit>Change Note Type."
@@ -3917,6 +3978,10 @@ msgstr ""
 "Tämän päivän kertausyläraja on tullut vastaan, mutta jonossa on</ br>\n"
 "vielä kerrattavia kortteja. Harkitse päivittäisen ylärajan nostamista</ br>\n"
 "valinnoissa muistamisen optimoimiseksi."
+
+#: ../dtop/aqt/forms/addons.py:64
+msgid "Toggle Enabled"
+msgstr ""
 
 #: ../dtop/aqt/forms/browser.py:330
 msgid "Toggle Mark"
@@ -3970,11 +4035,15 @@ msgstr ""
 msgid "Unbury"
 msgstr "Poista piilotus"
 
-#: ../dtop/aqt/main.py:737
+#: ../dtop/aqt/editor.py:77
+msgid "Underline text (Ctrl+U)"
+msgstr ""
+
+#: ../dtop/aqt/main.py:740
 msgid "Undo"
 msgstr "Kumoa"
 
-#: ../dtop/aqt/main.py:732
+#: ../dtop/aqt/main.py:735
 #, python-format
 msgid "Undo %s"
 msgstr "Kumoa %s"
@@ -3991,7 +4060,11 @@ msgstr "Ei vielä nähdyt"
 msgid "Update existing notes when first field matches"
 msgstr "Päivitä olemassa olevat muistiinpanot kun ensimmäinen kenttä täsmää"
 
-#: ../dtop/anki/importing/anki2.py:120
+#: ../dtop/aqt/addons.py:286
+msgid "Update the following add-ons?"
+msgstr ""
+
+#: ../dtop/anki/importing/anki2.py:118
 #, python-format
 msgid "Updated %(a)d of %(b)d existing notes."
 msgstr "Päivitettiin %(a)d/%(b)d olemassa olevista muistiinpanoista."
@@ -4004,7 +4077,7 @@ msgstr "Lähetä AnkiWebiin"
 msgid "Uploading to AnkiWeb..."
 msgstr "Lähetetään AnkiWebiin..."
 
-#: ../dtop/aqt/main.py:990
+#: ../dtop/aqt/main.py:993
 msgid "Used on cards but missing from media folder:"
 msgstr "Käytetty korteissa mutta puuttuu mediakansiosta:"
 
@@ -4017,11 +4090,19 @@ msgstr "Käyttäjä 1"
 msgid "Version %s"
 msgstr "Versio %s"
 
-#: ../dtop/aqt/main.py:512
+#: ../dtop/aqt/forms/addons.py:62
+msgid "View Add-on Page"
+msgstr ""
+
+#: ../dtop/aqt/forms/addons.py:63
+msgid "View Files"
+msgstr ""
+
+#: ../dtop/aqt/main.py:515
 msgid "Waiting for editing to finish."
 msgstr "Odotetaan että muokkaus valmistuu."
 
-#: ../dtop/aqt/editor.py:426
+#: ../dtop/aqt/editor.py:454
 msgid ""
 "Warning, cloze deletions will not work until you switch the type at the top "
 "to Cloze."
@@ -4090,7 +4171,7 @@ msgstr ""
 "Muutoksesi vaikuttavat useisiin pakkoihin. Jos haluat muuttaa vain nykyistä "
 "pakkaa, lisää ensin uusi valintaryhmä."
 
-#: ../dtop/aqt/main.py:348
+#: ../dtop/aqt/main.py:351
 msgid ""
 "Your collection file appears to be corrupt. This can happen when the file is "
 "copied or moved while Anki is open, or when the collection is stored on a "
