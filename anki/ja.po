@@ -15,14 +15,14 @@ msgstr ""
 "Project-Id-Version: Anki Japanese Translation v0.2\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2017-08-31 22:01+1000\n"
-"PO-Revision-Date: 2017-08-20 06:03+0000\n"
+"PO-Revision-Date: 2017-09-03 03:06+0000\n"
 "Last-Translator: snowtimeglass <snowtimeglass@gmail.com>\n"
 "Language-Team: Jarvik7 <jarvik7@gmail.com>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Launchpad-Export-Date: 2017-09-01 05:16+0000\n"
+"X-Launchpad-Export-Date: 2017-09-03 05:34+0000\n"
 "X-Generator: Launchpad (build 18446)\n"
 "Language: ja_JP\n"
 
@@ -33,7 +33,7 @@ msgstr " (1 / %d)"
 
 #: ../dtop/aqt/addons.py:275
 msgid " (disabled)"
-msgstr ""
+msgstr " (無効)"
 
 #: ../dtop/aqt/clayout.py:429
 msgid " (off)"
@@ -661,6 +661,12 @@ msgid ""
 "Tools&gt;Add-ons menu item to disable one add-on and restart Anki, repeating "
 "until you discover the add-on that is causing the problem.</p>\n"
 msgstr ""
+"<p>エラーが発生しました。Shiftキーを押しながらAnkiを起動してください。インストールしたアドオンが一時的に無効になります。</p>\n"
+"\n"
+"<p>アドオンを無効にしても問題が続く場合は、サポートページにご報告ください。</p>\n"
+"\n"
+"<p>アドオンが有効な時だけ問題が生じる場合は、メニューの[ツール]→[アドオン...]→[有効/無効 の切り替え]でアドオンを1つ無効にして Anki "
+"を再起動してみてください。エラーが発生しなくなるまでその作業を繰り返すことで、問題を引き起こすアドオンを特定できます。</p>\n"
 
 #: ../dtop/aqt/browser.py:525
 msgid "<type here to search; hit enter to show current deck>"
@@ -762,19 +768,19 @@ msgstr "追加先:"
 
 #: ../dtop/aqt/addons.py:360
 msgid "Add-on has no configuration."
-msgstr ""
+msgstr "このアドオンの設定は変更できません。"
 
 #: ../dtop/aqt/addons.py:301
 msgid "Add-on was not downloaded from AnkiWeb."
-msgstr ""
+msgstr "アドオンがAnkiWebからダウンロードされませんでした。"
 
 #: ../dtop/aqt/forms/addons.py:61
 msgid "Add-ons"
-msgstr ""
+msgstr "アドオン"
 
 #: ../dtop/aqt/forms/main.py:151
 msgid "Add-ons..."
-msgstr ""
+msgstr "アドオン..."
 
 #: ../dtop/aqt/forms/browser.py:312
 msgid "Add..."
@@ -846,6 +852,11 @@ msgid ""
 "When loading '%(name)s':\n"
 "%(traceback)s\n"
 msgstr ""
+"インストールしたアドオンの読み込みに失敗しました。問題が続く場合は、メニューバーの[ツール]→[アドオン...]で表示されるアドオン管理画面で、そのアドオ"
+"ンを無効化するか削除してください。\n"
+"\n"
+"'%(name)s' 読み込みの際:\n"
+"%(traceback)s\n"
 
 #: ../dtop/aqt/errors.py:84
 msgid ""
@@ -929,7 +940,7 @@ msgstr "Anki は質問と答えの間に罫線を見つけられませんでし�
 #: ../dtop/anki/media.py:305
 msgid ""
 "Anki does not support files in subfolders of the collection.media folder."
-msgstr ""
+msgstr "Anki はメディアファイル用フォルダ（collection.media）のサブフォルダ内のファイルをサポートしていません。"
 
 #: ../dtop/aqt/about.py:28
 msgid ""
@@ -953,6 +964,10 @@ msgid ""
 "\n"
 "Debug info:\n"
 msgstr ""
+"コレクションファイルを開けませんでした。コンピューターを再起動しても問題が続く場合は、メニューの[ファイル]→[プロファイルを切り替える]→[バックアップ"
+"を開く...] で最近バックアップしたコレクションを復元してください。\n"
+"\n"
+"Debug info:\n"
 
 #: ../dtop/aqt/sync.py:89
 msgid "AnkiWeb ID or password was incorrect; please try again."
@@ -1033,7 +1048,7 @@ msgstr "最低でも一つのステップが必要です。"
 
 #: ../dtop/aqt/editor.py:93
 msgid "Attach pictures/audio/video (F3)"
-msgstr ""
+msgstr "メディア(画像/音声/動画)を追加 (F3)"
 
 #: ../dtop/aqt/main.py:227
 msgid ""
@@ -1090,7 +1105,7 @@ msgstr "裏面のテンプレート"
 
 #: ../dtop/aqt/main.py:335
 msgid "Backing Up..."
-msgstr ""
+msgstr "バックアップ中..."
 
 #: ../dtop/aqt/forms/preferences.py:235
 msgid "Backups"
@@ -1120,7 +1135,7 @@ msgstr "青フラグ"
 
 #: ../dtop/aqt/editor.py:75
 msgid "Bold text (Ctrl+B)"
-msgstr ""
+msgstr "太字 (Ctrl+B)"
 
 #: ../dtop/aqt/addons.py:379 ../dtop/aqt/toolbar.py:35
 msgid "Browse"
@@ -1310,7 +1325,7 @@ msgstr "ノートタイプを変更..."
 
 #: ../dtop/aqt/editor.py:87
 msgid "Change colour (F8)"
-msgstr ""
+msgstr "色を変更 (F8)"
 
 #: ../dtop/aqt/forms/preferences.py:215
 msgid "Change deck depending on note type"
@@ -1330,7 +1345,7 @@ msgstr[1] ""
 
 #: ../dtop/aqt/forms/addons.py:62
 msgid "Changes will take effect when Anki is restarted."
-msgstr ""
+msgstr "変更を反映させるにはAnkiを再起動してください。"
 
 #: ../dtop/aqt/forms/main.py:130
 msgid "Check &Media..."
@@ -1338,7 +1353,7 @@ msgstr "メディアをチェック"
 
 #: ../dtop/aqt/forms/addons.py:64
 msgid "Check for Updates"
-msgstr ""
+msgstr "アップデートを確認"
 
 #: ../dtop/aqt/forms/main.py:131
 msgid "Check the files in the media directory"
@@ -1401,7 +1416,7 @@ msgstr "穴埋め"
 
 #: ../dtop/aqt/editor.py:92
 msgid "Cloze deletion (Ctrl+Shift+C)"
-msgstr ""
+msgstr "穴埋め (Ctrl+Shift+C)"
 
 #: ../dtop/aqt/forms/getaddons.py:47
 msgid "Code:"
@@ -1529,7 +1544,7 @@ msgstr "Ctrl+Alt+F"
 
 #: ../dtop/aqt/forms/main.py:129
 msgid "Ctrl+Alt+Z"
-msgstr ""
+msgstr "Ctrl+Alt+Z"
 
 #: ../dtop/aqt/deckchooser.py:30 ../dtop/aqt/forms/browser.py:315
 msgid "Ctrl+D"
@@ -1553,7 +1568,7 @@ msgstr "Ctrl+J"
 
 #: ../dtop/aqt/forms/browser.py:331
 msgid "Ctrl+K"
-msgstr ""
+msgstr "Ctrl+K"
 
 #: ../dtop/aqt/modelchooser.py:32 ../dtop/aqt/forms/browser.py:278
 msgid "Ctrl+N"
@@ -1602,7 +1617,7 @@ msgstr "Ctrl+Shift+P"
 
 #: ../dtop/aqt/forms/browser.py:327
 msgid "Ctrl+Shift+R"
-msgstr ""
+msgstr "Ctrl+Shift+R"
 
 #: ../dtop/aqt/forms/browser.py:295
 msgid "Ctrl+Shift+S"
@@ -1693,7 +1708,7 @@ msgstr "プロファイルを開いた時にデッキを読み込みます。"
 
 #: ../dtop/aqt/browser.py:991 ../dtop/aqt/toolbar.py:33
 msgid "Decks"
-msgstr "デッキリスト"
+msgstr "デッキ"
 
 #: ../dtop/anki/consts.py:87
 msgid "Decreasing intervals"
@@ -1753,7 +1768,7 @@ msgstr "%s からフィールドを削除しますか。"
 #: ../dtop/aqt/addons.py:321
 #, python-format
 msgid "Delete the %(num)d selected add-ons?"
-msgstr ""
+msgstr "選択された%(num)d個のアドオンを削除しますか？"
 
 #: ../dtop/aqt/clayout.py:206
 #, python-format
@@ -2050,7 +2065,7 @@ msgstr "フィールド..."
 
 #: ../dtop/aqt/forms/browser.py:289
 msgid "Fil&ter"
-msgstr ""
+msgstr "フィルター (&T)"
 
 #: ../dtop/aqt/browser.py:980 ../dtop/aqt/forms/dyndconf.py:82
 msgid "Filter"
@@ -2200,7 +2215,7 @@ msgstr "作成日時:  %s"
 
 #: ../dtop/aqt/forms/addons.py:63
 msgid "Get Add-ons..."
-msgstr ""
+msgstr "アドオンを取得..."
 
 #: ../dtop/aqt/deckbrowser.py:276
 msgid "Get Shared"
@@ -2455,7 +2470,7 @@ msgstr "保留しました。"
 
 #: ../dtop/aqt/editor.py:76
 msgid "Italic text (Ctrl+I)"
-msgstr ""
+msgstr "斜体 (Ctrl+I)"
 
 #: ../dtop/aqt/editor.py:394
 msgid "Jump to tags with Ctrl+Shift+T"
@@ -2732,7 +2747,7 @@ msgstr "使用されていないファイル、行方不明のファイルはあ
 
 #: ../dtop/aqt/addons.py:334
 msgid "No updates available."
-msgstr ""
+msgstr "利用可能なアップデートはありません。"
 
 #: ../dtop/aqt/browser.py:514
 msgid "Note"
@@ -2769,7 +2784,8 @@ msgstr "ノートを保留しました。"
 msgid ""
 "Note: Media is not backed up. Please create a periodic backup of your Anki "
 "folder to be safe."
-msgstr "注意: メディア（画像／音声／ビデオ）はバックアップしてません。安全のために Anki フォルダーを定期的にバックアップしてください。"
+msgstr ""
+"注意: メディアファイル（画像／音声／動画）はバックアップされていません。安全のために Anki のフォルダを定期的にバックアップしてください。"
 
 #: ../dtop/aqt/browser.py:1150
 msgid ""
@@ -2831,7 +2847,7 @@ msgstr "開く"
 
 #: ../dtop/aqt/forms/profiles.py:74
 msgid "Open Backup..."
-msgstr ""
+msgstr "バックアップを開く..."
 
 #: ../dtop/aqt/main.py:415
 msgid "Optimizing..."
@@ -2965,7 +2981,7 @@ msgstr "フォルダー %s を削除してから、もう一度実行してく�
 
 #: ../dtop/aqt/preferences.py:66
 msgid "Please restart Anki to complete language change."
-msgstr ""
+msgstr "Ankiを再起動した後、言語が変更されます。"
 
 #: ../dtop/aqt/reviewer.py:324
 msgid "Please run Tools>Empty Cards"
@@ -3096,7 +3112,7 @@ msgstr "自分の声を録音"
 
 #: ../dtop/aqt/editor.py:94
 msgid "Record audio (F5)"
-msgstr ""
+msgstr "音声を録音 (F5)"
 
 #: ../dtop/aqt/sound.py:27
 #, python-format
@@ -3867,7 +3883,7 @@ msgstr ""
 
 #: ../dtop/aqt/forms/addons.py:68
 msgid "Toggle Enabled"
-msgstr ""
+msgstr "有効/無効 の切り替え"
 
 #: ../dtop/aqt/forms/browser.py:330
 msgid "Toggle Mark"
