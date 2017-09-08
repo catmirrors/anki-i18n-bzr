@@ -4,4 +4,4 @@ all:
 	./update-mos.sh
 	bzr commit -m update
 	bzr push
-	cp -av qt48/* ../dtop/locale/
+	cp -av qt59/* ../dtop/locale/
