@@ -8,14 +8,14 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2017-09-08 16:37+1000\n"
-"PO-Revision-Date: 2017-08-20 14:07+0000\n"
+"PO-Revision-Date: 2017-09-09 08:53+0000\n"
 "Last-Translator: pipep <Unknown>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Launchpad-Export-Date: 2017-09-09 05:13+0000\n"
+"X-Launchpad-Export-Date: 2017-09-10 05:34+0000\n"
 "X-Generator: Launchpad (build 18449)\n"
 "Language: \n"
 
@@ -26,7 +26,7 @@ msgstr " (1 su %d)"
 
 #: ../dtop/aqt/addons.py:275
 msgid " (disabled)"
-msgstr ""
+msgstr " (disabilitato)"
 
 #: ../dtop/aqt/clayout.py:435
 msgid " (off)"
@@ -385,7 +385,7 @@ msgstr "&Carte"
 
 #: ../dtop/aqt/forms/main.py:135
 msgid "&Check Database"
-msgstr ""
+msgstr "&Controlla il database"
 
 #: ../dtop/aqt/forms/browser.py:288
 msgid "&Cram..."
@@ -465,7 +465,7 @@ msgstr "&Supporta Anki..."
 
 #: ../dtop/aqt/forms/main.py:138
 msgid "&Switch Profile"
-msgstr ""
+msgstr "&Cambia profilo"
 
 #: ../dtop/aqt/forms/main.py:121
 msgid "&Tools"
@@ -691,6 +691,20 @@ msgid ""
 "\n"
 "<p>Debug info:</p>\n"
 msgstr ""
+"<h1>Errore</h1>\n"
+"\n"
+"<p>Si è verificato un errore. Avvia Anki tenendo premuto il tasto Maiusc, "
+"disabilitando così temporaneamente gli add-on installati.</p>\n"
+"\n"
+"<p>Se il problema si verifica unicamente con gli add-on abilitati, vai nel "
+"menu Strumenti>Add-on per disabilitare progressivamente gli add-on e riavvia "
+"Anki, fino a capire qual è l'add-on che crea il problema.</p>\n"
+"\n"
+"<p>Quando hai scoperto qual è l'add-on che crea il problema, segnalalo nella "
+"<a href=\"https://help.ankiweb.net/discussions/add-ons/\">sezione add-on</a> "
+"del nostro sito di supporto.\n"
+"\n"
+"<p>Informazioni di debug:</p>\n"
 
 #: ../dtop/aqt/errors.py:101
 msgid ""
@@ -703,6 +717,14 @@ msgid ""
 "href=\"https://help.ankiweb.net\">support site</a>. Please copy and paste  "
 "the information below into your report.</p>"
 msgstr ""
+"<h1>Errore</h1>\n"
+"\n"
+"<p>Si è verificato un errore. Utilizza <b>Strumenti>Controlla il "
+"database...</b> per verificare se risolve il problema.</p>\n"
+"\n"
+"<p>Se il problema permane, segnalalo sul nostro <a "
+"href=\"https://help.ankiweb.net\">sito di supporto</a>. Copia e incolla le "
+"informazioni sottostanti nella tua segnalazione.</p>"
 
 #: ../dtop/aqt/importing.py:228
 msgid "<ignored>"
@@ -819,15 +841,15 @@ msgstr "Aggiungi a:"
 
 #: ../dtop/aqt/addons.py:360
 msgid "Add-on has no configuration."
-msgstr ""
+msgstr "L'add-on non ha configurazioni."
 
 #: ../dtop/aqt/addons.py:301
 msgid "Add-on was not downloaded from AnkiWeb."
-msgstr ""
+msgstr "L'add-on non è stato scaricato da AnkiWeb."
 
 #: ../dtop/aqt/forms/addons.py:61 ../dtop/aqt/forms/main.py:151
 msgid "Add-ons"
-msgstr ""
+msgstr "Add-on"
 
 #: ../dtop/aqt/forms/browser.py:312
 msgid "Add..."
@@ -901,6 +923,11 @@ msgid ""
 "When loading '%(name)s':\n"
 "%(traceback)s\n"
 msgstr ""
+"Un add-on che hai installato non ha potuto essere caricato. Se il problema "
+"permane, vai nel menu Strumenti>Add-on, e disabilita o elimina l'add-on.\n"
+"\n"
+"Caricando '%(name)s':\n"
+"%(traceback)s\n"
 
 #: ../dtop/aqt/errors.py:84
 msgid ""
@@ -975,6 +1002,7 @@ msgstr ""
 msgid ""
 "Anki does not support files in subfolders of the collection.media folder."
 msgstr ""
+"Anki non supporta file in sottocartelle della cartella collection.media."
 
 #: ../dtop/aqt/about.py:28
 msgid ""
