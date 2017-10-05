@@ -8,14 +8,14 @@ msgstr ""
 "Project-Id-Version: anki\n"
 "Report-Msgid-Bugs-To: FULL NAME <EMAIL@ADDRESS>\n"
 "POT-Creation-Date: 2017-10-02 17:21+1000\n"
-"PO-Revision-Date: 2017-10-03 22:15+0000\n"
+"PO-Revision-Date: 2017-10-04 19:42+0000\n"
 "Last-Translator: Arman High <Unknown>\n"
-"Language-Team: Armenian <hy@li.org>\n"
+"Language-Team: Armenian <mrarmanhigh@gmail.com>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Launchpad-Export-Date: 2017-10-04 04:39+0000\n"
+"X-Launchpad-Export-Date: 2017-10-05 04:37+0000\n"
 "X-Generator: Launchpad (build 18471)\n"
 "Language: hy\n"
 
@@ -549,64 +549,69 @@ msgstr "<a href=\"backups\">Բացել պահոցների պանակը</a>"
 #: ../dtop/aqt/about.py:34
 #, python-format
 msgid "<a href='%s'>Visit website</a>"
-msgstr ""
+msgstr "<a href='%s'>Կայքէջ</a>"
 
 #: ../dtop/anki/stats.py:373
 #, python-format
 msgid "<b>%(pct)d%%</b> (%(x)s of %(y)s)"
-msgstr ""
+msgstr "<b>%(pct)d %%</b> (%(y)s-ից %(x)s-ը)"
 
 #: ../dtop/aqt/browser.py:1121
 msgid "<b>%Y-%m-%d</b> @ %H:%M"
-msgstr ""
+msgstr "<b>%Y-%m-%d</b> @ %H:%M"
 
 #: ../dtop/aqt/forms/preferences.py:230
 msgid ""
 "<b>Backups</b><br>Anki will create a backup of your collection each time it "
 "is closed or synchronized."
 msgstr ""
+"<b>Պահուստներ</b><br>Յուրաքանչյուր անգամ Anki-ն փակելիս կամ համաժամեցնելիս "
+"ծրագիրը կստեղծի հավաքածուի պահուստ:"
 
 #: ../dtop/aqt/forms/exporting.py:69
 msgid "<b>Export format</b>:"
-msgstr ""
+msgstr "<b>Արտահանման ձևաչափը</b>:"
 
 #: ../dtop/aqt/forms/findreplace.py:66
 msgid "<b>Find</b>:"
-msgstr ""
+msgstr "<b>Գտնել</b>՝"
 
 #: ../dtop/aqt/forms/browseropts.py:68
 msgid "<b>Font Size</b>:"
-msgstr ""
+msgstr "<b>Տառաչափ</b>՝"
 
 #: ../dtop/aqt/forms/browseropts.py:67
 msgid "<b>Font</b>:"
-msgstr ""
+msgstr "<b>Տառատեսակ</b>՝"
 
 #: ../dtop/aqt/forms/findreplace.py:68
 msgid "<b>In</b>:"
-msgstr ""
+msgstr "<b>Որոնել այստեղ</b>՝"
 
 #: ../dtop/aqt/forms/exporting.py:70
 msgid "<b>Include</b>:"
-msgstr ""
+msgstr "<b>Պարունակում է</b>՝"
 
 #: ../dtop/aqt/forms/browseropts.py:69
 msgid "<b>Line Size</b>:"
-msgstr ""
+msgstr "<b>Գծերի չափը</b>՝"
 
 #: ../dtop/aqt/forms/findreplace.py:67
 msgid "<b>Replace With</b>:"
-msgstr ""
+msgstr "<b>Փոխարինել հետևյալով</b>՝"
 
 #: ../dtop/aqt/forms/preferences.py:224
 msgid "<b>Synchronisation</b>"
-msgstr ""
+msgstr "<b>Համաժամեցում</b>"
 
 #: ../dtop/aqt/preferences.py:121
 msgid ""
 "<b>Synchronization</b><br>\n"
 "Not currently enabled; click the sync button in the main window to enable."
 msgstr ""
+"<b>Համաժամեցում</b><br>\n"
+"Այժմ անջատված է. միացնելու համար կտտացրեք գլխավոր պատուհանի համաժամեցման "
+"կոճակի վրա:"
 
 #: ../dtop/aqt/sync.py:201
 #, python-format
@@ -615,11 +620,14 @@ msgid ""
 "A free account is required to keep your collection synchronized. Please <a "
 "href=\"%s\">sign up</a> for an account, then enter your details below."
 msgstr ""
+"<h1>Հաշիվ է հարկավոր</h1>\n"
+"Համաժամեցման համար հաշիվ է հարկավոր: <a href=\"%s\">գրանցեք</a> հաշիվը, "
+"այնուհետև մուտքագրեք նրա տվյալները ներգևում:"
 
 #: ../dtop/aqt/update.py:57
 #, python-format
 msgid "<h1>Anki Updated</h1>Anki %s has been released.<br><br>"
-msgstr ""
+msgstr "<h1>Anki-ն արդիացվեց</h1>Թողարկվել է Anki %s:<br><br>"
 
 #: ../dtop/aqt/errors.py:111
 msgid ""
@@ -638,6 +646,21 @@ msgid ""
 "\n"
 "<p>Debug info:</p>\n"
 msgstr ""
+"<h1>Սխալ</h1>\n"
+"\n"
+"<p>Տեղի ունեցավ սխալ: Մեկնարկեք Anki-ն սեղմած պահելով Shift ստեղնը: Դա "
+"ժամանակավոր կանջատի տեղադրված հավելումները:</p>\n"
+"\n"
+"<p>Եթե սխալը տեղի է ունենում միայն երբ հավելումները միացված են, ապա "
+"օգտագործեք Գործիքներ&gt;Հավելումներ ընտրացուցակը հավելումները մեկ առ մեկ "
+"անջատելու և Anki-ն վերամեկնարկելու համար: Կրկնեք մինչև որ հայտնաբերեք խնդիր "
+"առաջացնող հավելումը:</p>\n"
+"\n"
+"<p>Երբ հայտնաբերեք խնդիր առաջացնող հավելումը, զեկուցեք այդ մասին մեր կայքի "
+"<a href=\"https://help.ankiweb.net/discussions/add-ons/\">հավելումների "
+"բաժնում</a>:\n"
+"\n"
+"<p>Վրիպազերծման տեղեկություններ՝</p>\n"
 
 #: ../dtop/aqt/errors.py:101
 msgid ""
@@ -650,49 +673,66 @@ msgid ""
 "href=\"https://help.ankiweb.net\">support site</a>. Please copy and paste  "
 "the information below into your report.</p>"
 msgstr ""
+"<h1>Սխալ</h1>\n"
+"\n"
+"<p>Տեղի ունեցավ սխալ: Օգտագործեք <b>Գործիքներ &gt; Ստուգել շտեմարանը</b> "
+"տեսնելու արդյոք դա կլուծի խնդիրը:</p>\n"
+"\n"
+"<p>Եթե խնդիրը մնում է, ապա զեկուցեք այդ մասին մեր <a "
+"href=\"https://help.ankiweb.net\">կայքէջում</a>. Պատճենեք և փակցրեք  ներգևի "
+"տեղեկությունները զեկույցի մեջ:</p>"
 
 #: ../dtop/aqt/importing.py:229
 msgid "<ignored>"
-msgstr ""
+msgstr "<անտեսված>"
 
 #: ../dtop/aqt/main.py:1132
 msgid "<non-unicode text>"
-msgstr ""
+msgstr "<ոչ-unicode տեքստ>"
 
 #: ../dtop/aqt/browser.py:525
 msgid "<type here to search; hit enter to show current deck>"
 msgstr ""
+"<այստեղ մուտքագրեք որոնման պայմանները, սեղմեք Enter ընթացիկ կապուկի "
+"պարունակությունը ցուցադրելու համար>"
 
 #: ../dtop/aqt/about.py:125
 msgid ""
 "A big thanks to all the people who have provided suggestions, bug reports "
 "and donations."
 msgstr ""
+"Շատ շնորհակալ ենք բոլոր նրանց, ովքեր օգնել են նախագծին գաղափարներով, "
+"սխալների զեկույցներով ու նվիրատվություններով:"
 
 #: ../dtop/anki/stats.py:736
 msgid ""
 "A card's <i>ease</i> is the size of the next interval when you answer "
 "\"good\" on a review."
 msgstr ""
+"Քարտի <i>հեշտությունը</i> հաջորդ ժամանակամիջոցի չափն է, երբ դուք կրկնելիս "
+"պատասխանում եք «Լավ է»:"
 
 #: ../dtop/anki/decks.py:250
 msgid "A filtered deck cannot have subdecks."
-msgstr ""
+msgstr "Զտված կապուկը չի կարող ենթակապուկներ ունենալ:"
 
 #: ../dtop/aqt/sync.py:135
 msgid ""
 "A problem occurred while syncing media. Please use Tools>Check Media, then "
 "sync again to correct the issue."
 msgstr ""
+"Մեդիանիշքերը համաժամեցնելիս սխալ տեղի ունեցավ: Օգտագործեք "
+"Գործիքներ>Մեդիանիշքերի ստուգում, հետո նորից համաժամեցրեք խնդիրը լուխելու "
+"համար:"
 
 #: ../dtop/anki/importing/csvfile.py:52
 #, python-format
 msgid "Aborted: %s"
-msgstr ""
+msgstr "Ընդհատված՝ %s"
 
 #: ../dtop/aqt/forms/about.py:40
 msgid "About Anki"
-msgstr ""
+msgstr "Anki-ի մասին"
 
 #: ../dtop/aqt/addcards.py:23 ../dtop/aqt/addcards.py:56
 #: ../dtop/aqt/deckconf.py:70 ../dtop/aqt/models.py:35
@@ -700,124 +740,126 @@ msgstr ""
 #: ../dtop/aqt/forms/addcards.py:57 ../dtop/aqt/forms/fields.py:98
 #: ../dtop/aqt/forms/profiles.py:70 ../dtop/aqt/forms/profilesold.py:75
 msgid "Add"
-msgstr ""
+msgstr "Ավելացնել"
 
 #: ../dtop/aqt/addcards.py:59
 msgid "Add (shortcut: ctrl+enter)"
-msgstr ""
+msgstr "Ավելացնել (կարճատ՝ ctrl+enter)"
 
 #: ../dtop/aqt/clayout.py:417
 msgid "Add Card Type..."
-msgstr ""
+msgstr "Ավելացնել քարտի տեսակ..."
 
 #: ../dtop/aqt/clayout.py:228 ../dtop/aqt/forms/addfield.py:70
 msgid "Add Field"
-msgstr ""
+msgstr "Ավելացնել դաշտ"
 
 #: ../dtop/aqt/editor.py:516
 msgid "Add Media"
-msgstr ""
+msgstr "Ավելացնել մեդիա"
 
 #: ../dtop/aqt/studydeck.py:32
 msgid "Add New Deck (Ctrl+N)"
-msgstr ""
+msgstr "Ավելացնել նոր կապուկ (Ctrl+N)"
 
 #: ../dtop/aqt/forms/addmodel.py:41
 msgid "Add Note Type"
-msgstr ""
+msgstr "Ավելացնել գրառման տեսակ"
 
 #: ../dtop/anki/stdmodels.py:70
 msgid "Add Reverse"
-msgstr ""
+msgstr "Ավելացնել հետադարձում"
 
 #: ../dtop/aqt/browser.py:1465
 msgid "Add Tags"
-msgstr ""
+msgstr "Ավելացնել պիտակներ"
 
 #: ../dtop/aqt/forms/browser.py:304
 msgid "Add Tags..."
-msgstr ""
+msgstr "Ավելացնել պիտակներ..."
 
 #: ../dtop/aqt/forms/addfield.py:76
 msgid "Add to:"
-msgstr ""
+msgstr "Ավելացնել այստեղ՝"
 
 #: ../dtop/aqt/addons.py:390
 msgid "Add-on has no configuration."
-msgstr ""
+msgstr "Հավելումը կազմաձև չունի:"
 
 #: ../dtop/aqt/addons.py:331
 msgid "Add-on was not downloaded from AnkiWeb."
-msgstr ""
+msgstr "Հավելումը չի ներբեռնվել AnkiWeb-ից:"
 
 #: ../dtop/aqt/forms/addons.py:61 ../dtop/aqt/forms/main.py:151
 msgid "Add-ons"
-msgstr ""
+msgstr "Հավելումներ"
 
 #: ../dtop/aqt/forms/browser.py:312
 msgid "Add..."
-msgstr ""
+msgstr "Ավելացնել..."
 
 #: ../dtop/aqt/models.py:176
 #, python-format
 msgid "Add: %s"
-msgstr ""
+msgstr "Ավելացնել՝ %s"
 
 #: ../dtop/anki/stats.py:26 ../dtop/anki/stats.py:273
 #: ../dtop/aqt/addcards.py:192
 msgid "Added"
-msgstr ""
+msgstr "Ավելացված"
 
 #: ../dtop/aqt/browser.py:937
 msgid "Added Today"
-msgstr ""
+msgstr "Այսօր ավելացվածները"
 
 #: ../dtop/anki/importing/noteimp.py:118
 #, python-format
 msgid "Added duplicate with first field: %s"
-msgstr ""
+msgstr "Ավելացվեց առաջին դաշտով կրկնորինակ՝ %s"
 
 #: ../dtop/aqt/reviewer.py:528
 msgid "Again"
-msgstr ""
+msgstr "Չեմ հիշում"
 
 #: ../dtop/aqt/browser.py:939
 msgid "Again Today"
-msgstr ""
+msgstr "Չհիշվողները այսօր"
 
 #: ../dtop/anki/stats.py:172
 #, python-format
 msgid "Again count: %s"
-msgstr ""
+msgstr "Չհիշվողների քանակը՝ %s"
 
 #: ../dtop/aqt/browser.py:1012
 msgid "All Card Types"
-msgstr ""
+msgstr "Քարտերի բոլոր տեսակները"
 
 #: ../dtop/aqt/exporting.py:42
 msgid "All Decks"
-msgstr ""
+msgstr "Բոլոր կապուկները"
 
 #: ../dtop/aqt/browser.py:1646
 msgid "All Fields"
-msgstr ""
+msgstr "Բոլոր դաշտերը"
 
 #: ../dtop/aqt/forms/customstudy.py:109
 msgid "All cards in random order (cram mode)"
-msgstr ""
+msgstr "Բոլոր քարտերը պատահական կարգով (սովորելու գործելաձև)"
 
 #: ../dtop/aqt/main.py:202
 msgid ""
 "All cards, notes, and media for this profile will be deleted. Are you sure?"
 msgstr ""
+"Այս հատկագրի բոլոր քարտերը, գրառումները և մեդիանիշքերը ջնջվելու են: Վստա՞հ "
+"եք:"
 
 #: ../dtop/aqt/forms/importing.py:98
 msgid "Allow HTML in fields"
-msgstr ""
+msgstr "Թույալատրել HTML դաշտերում"
 
 #: ../dtop/aqt/forms/dconf.py:375
 msgid "Always include question side when replaying audio"
-msgstr ""
+msgstr "Միշտ ներառել հարցի կողմը ձայնը վերարտադրելիս"
 
 #: ../dtop/aqt/addons.py:59
 #, python-format
@@ -828,6 +870,11 @@ msgid ""
 "When loading '%(name)s':\n"
 "%(traceback)s\n"
 msgstr ""
+"Ձեր տեղադրած հավելումը չհաջողվեց բեռնել: Եթե խնդիրը կրկնվում է, ապա բացեք "
+"Գործիքներ>Հավելումներ ընտրացուցակը և անջատեք կամ ջնջեք հավելումը:\n"
+"\n"
+"'%(name)s' բեռնվելիս՝\n"
+"%(traceback)s\n"
 
 #: ../dtop/aqt/errors.py:84
 msgid ""
@@ -850,24 +897,24 @@ msgstr ""
 #: ../dtop/aqt/editor.py:598
 #, python-format
 msgid "An error occurred while opening %s"
-msgstr ""
+msgstr "Սխալ տեղի ունեցավ %s բացելիս"
 
 #: ../dtop/aqt/forms/main.py:117 ../dtop/aqt/forms/setgroup.py:35
 #: ../dtop/aqt/forms/setlang.py:36
 msgid "Anki"
-msgstr ""
+msgstr "Anki"
 
 #: ../dtop/anki/exporting.py:107
 msgid "Anki 2.0 Deck"
-msgstr ""
+msgstr "Anki 2.0 կապուկ"
 
 #: ../dtop/anki/exporting.py:309
 msgid "Anki Collection Package"
-msgstr ""
+msgstr "Anki հավաքածուների փաթեթ"
 
 #: ../dtop/anki/exporting.py:251
 msgid "Anki Deck Package"
-msgstr ""
+msgstr "Anki կապուկների փաթեթ"
 
 #: ../dtop/aqt/profiles.py:223
 msgid ""
@@ -875,29 +922,40 @@ msgid ""
 "folder on disk. Please ensure you have permission to write to Documents/Anki "
 "and no other programs are accessing your profile folders, then try again."
 msgstr ""
+"Anki-ն չի կարող անվանափոխել ձեր հատկագիրը, քանի որ չի հաջողվում անվանափոխել "
+"սկավառակի վրայի պանակը: Համոզվեք, որ թույլտվություն ունեք Documents/Anki "
+"պանակի մեջ գրելու համար և ոչ մի այլ ծրագիր այն չի օգտագործում, դրանից հետո "
+"նորից փորձեք:"
 
 #: ../dtop/aqt/clayout.py:405
 msgid ""
 "Anki couldn't find the line between the question and answer. Please adjust "
 "the template manually to switch the question and answer."
 msgstr ""
+"Anki-ն չգտավ հարցի և պատասխանի միջև գիծը: Նրանք տեղերով փոխելու համար ձեռքով "
+"կարգաբերեք կաղապարը:"
 
 #: ../dtop/anki/media.py:305
 msgid ""
 "Anki does not support files in subfolders of the collection.media folder."
-msgstr ""
+msgstr "Anki-ն չի օժանդակում հավաքածուներ.մեդիա ենթապանակի նիշքերը:"
 
 #: ../dtop/aqt/about.py:28
 msgid ""
 "Anki is a friendly, intelligent spaced learning system. It's free and open "
 "source."
 msgstr ""
+"Anki-ն բարյացակամ, բանական ուսուցողական համակարգ է, հիմնված "
+"«ժամանակամիջոցային կրկնությունների» մեթոդի վրա: Այն ամբողջությամբ անվճար է, "
+"բաց ելակետային կոդով:"
 
 #: ../dtop/aqt/about.py:30
 msgid ""
 "Anki is licensed under the AGPL3 license. Please see the license file in the "
 "source distribution for more information."
 msgstr ""
+"Anki-ն տարածվում է AGPL3 արտոնագրով: Լրացուցիչ տեղեկությունների համար "
+"կարդացեք արտոնագրի նիշքը:"
 
 #: ../dtop/aqt/main.py:312
 msgid ""
@@ -907,174 +965,187 @@ msgid ""
 "\n"
 "Debug info:\n"
 msgstr ""
+"Anki-ն չկարողացավ բացել ձեր հավաքածուի նիշքը: Եթե համակարգիչը "
+"վերագործարկելուց հետո խնդիրները մնան, օգտագործեք Բացել Պահուստը կոճակը "
+"հատկագրի կառավարչում:\n"
+"\n"
+"Վրիպազերծման տեղեկություններ՝\n"
 
 #: ../dtop/aqt/sync.py:89
 msgid "AnkiWeb ID or password was incorrect; please try again."
-msgstr ""
+msgstr "AnkiWeb ID-ն կամ գաղտնաբառը սխալ է. կրկին փորձեք:"
 
 #: ../dtop/aqt/sync.py:212
 msgid "AnkiWeb ID:"
-msgstr ""
+msgstr "AnkiWeb ID՝"
 
 #: ../dtop/aqt/sync.py:160
 msgid ""
 "AnkiWeb encountered an error. Please try again in a few minutes, and if the "
 "problem persists, please file a bug report."
 msgstr ""
+"AnkiWeb-ը սխալ է հայտնաբերել: Մի քանի րոպեից կրկին փորձեք, եթե խնդիրը "
+"կրկնվի, ապա սխալի մասին հաղորդագրություն ուղարկեք:"
 
 #: ../dtop/aqt/sync.py:171
 msgid "AnkiWeb is too busy at the moment. Please try again in a few minutes."
-msgstr ""
+msgstr "AnkiWeb-ը այս պահին զբաղված է: Մի քանի րոպեից կրկին փորձեք:"
 
 #: ../dtop/aqt/sync.py:169
 msgid "AnkiWeb is under maintenance. Please try again in a few minutes."
 msgstr ""
+"AnkiWeb-ում պրոֆիլակտիկ սպասարկում է ընթանում: Մի քանի րոպեից կրկին փորձեք:"
 
 #: ../dtop/aqt/browser.py:501
 msgid "Answer"
-msgstr ""
+msgstr "Պատասխան"
 
 #: ../dtop/anki/stats.py:580
 msgid "Answer Buttons"
-msgstr ""
+msgstr "Պատասխանի կոճակներ"
 
 #: ../dtop/aqt/forms/clayout.py:178
 msgid "Answer Preview"
-msgstr ""
+msgstr "Պատասխանի նախատեսք"
 
 #: ../dtop/aqt/forms/clayout.py:175
 msgid "Answer Template"
-msgstr ""
+msgstr "Պատասխանի կաղապար"
 
 #: ../dtop/anki/stats.py:338 ../dtop/anki/stats.py:588
 #: ../dtop/anki/stats.py:682
 msgid "Answers"
-msgstr ""
+msgstr "Պատասխաններ"
 
 #: ../dtop/aqt/sync.py:179
 msgid ""
 "Antivirus or firewall software is preventing Anki from connecting to the "
 "internet."
 msgstr ""
+"Հակավիրուսային ծրագիրը կամ հրապատը չի թողնում, որ Anki-ն միանա Համացանցին:"
 
 #: ../dtop/aqt/browser.py:958
 msgid "Any Flag"
-msgstr ""
+msgstr "Որևէ դրոշ"
 
 #: ../dtop/aqt/browser.py:1978
 msgid ""
 "Any cards mapped to nothing will be deleted. If a note has no remaining "
 "cards, it will be lost. Are you sure you want to continue?"
 msgstr ""
+"Բոլոր չարտապատկերված քարտերը ջնջվելու են: Եթե գրառումը քարտ չունի, ապա այն "
+"կվերանա: Վստա՞հ եք, որ ուզում եք շարունակել:"
 
 #: ../dtop/anki/importing/noteimp.py:144
 #, python-format
 msgid "Appeared twice in file: %s"
-msgstr ""
+msgstr "Երկու անգամ հանդիպում է այս նիշքում՝ %s"
 
 #: ../dtop/aqt/deckbrowser.py:265
 #, python-format
 msgid "Are you sure you wish to delete %s?"
-msgstr ""
+msgstr "Վստա՞հ եք, որ ուզում եք ջնջել %s:"
 
 #: ../dtop/aqt/clayout.py:204
 msgid "At least one card type is required."
-msgstr ""
+msgstr "Անրաժեշտ է քարտի առնվազն մեկ տեսակ:"
 
 #: ../dtop/aqt/deckconf.py:242 ../dtop/aqt/dyndeckconf.py:111
 msgid "At least one step is required."
-msgstr ""
+msgstr "Անրաժեշտ է առնվազն մեկ քայլ:"
 
 #: ../dtop/aqt/editor.py:93
 msgid "Attach pictures/audio/video (F3)"
-msgstr ""
+msgstr "Կցեք պատկերներ/ձայնանիշքեր/տեսանյութեր (F3)"
 
 #: ../dtop/aqt/main.py:231
 msgid ""
 "Automatic syncing and backups have been disabled while restoring. To enable "
 "them again, close the profile or restart Anki."
 msgstr ""
+"Վերականգնելու ընթացքում ինքնաշխատ համաժամեցումը և պահուստավորումը անջատվել "
+"են: Նրանք կրկին միացնելու համար փակեք հատկագիրը կամ վերամեկնարկեք Anki-ն:"
 
 #: ../dtop/aqt/forms/dconf.py:374
 msgid "Automatically play audio"
-msgstr ""
+msgstr "Ինքնաշխատորեն նվագարկել ձայնանիշքը"
 
 #: ../dtop/aqt/forms/preferences.py:226
 msgid "Automatically sync on profile open/close"
-msgstr ""
+msgstr "Ինքնաշխատորեն համաժամեցնել հատկագիրը բացելիս/փակելիս"
 
 #: ../dtop/anki/stats.py:236 ../dtop/anki/stats.py:300
 msgid "Average"
-msgstr ""
+msgstr "Միջինը"
 
 #: ../dtop/anki/stats.py:54
 msgid "Average Time"
-msgstr ""
+msgstr "Միջին ժամանակը"
 
 #: ../dtop/anki/stats.py:400
 msgid "Average answer time"
-msgstr ""
+msgstr "Պատասխանելու միջին ժամանակը"
 
 #: ../dtop/anki/stats.py:733
 msgid "Average ease"
-msgstr ""
+msgstr "Միջին հեշտությունը"
 
 #: ../dtop/anki/stats.py:385
 msgid "Average for days studied"
-msgstr ""
+msgstr "Միջինը սովորած օրերի համար"
 
 #: ../dtop/anki/stats.py:540
 msgid "Average interval"
-msgstr ""
+msgstr "Միջին ժամանակամիջոցը"
 
 #: ../dtop/anki/stdmodels.py:18 ../dtop/anki/stdmodels.py:22
 #: ../dtop/anki/stdmodels.py:37 ../dtop/anki/stdmodels.py:40
 #: ../dtop/anki/stdmodels.py:41 ../dtop/anki/stdmodels.py:56
 #: ../dtop/anki/stdmodels.py:74 ../dtop/aqt/forms/addfield.py:75
 msgid "Back"
-msgstr ""
+msgstr "Պատասխան"
 
 #: ../dtop/aqt/forms/preview.py:38
 msgid "Back Preview"
-msgstr ""
+msgstr "Պատասխանի նախատեոք"
 
 #: ../dtop/aqt/forms/template.py:106
 msgid "Back Template"
-msgstr ""
+msgstr "Պատասխանի կաղապար"
 
 #: ../dtop/aqt/main.py:340
 msgid "Backing Up..."
-msgstr ""
+msgstr "Պահուստավորվում է..."
 
 #: ../dtop/aqt/forms/preferences.py:236
 msgid "Backups"
-msgstr ""
+msgstr "Պահուստներ"
 
 #: ../dtop/anki/stdmodels.py:15 ../dtop/anki/stdmodels.py:27
 #: ../dtop/aqt/forms/preferences.py:223
 msgid "Basic"
-msgstr ""
+msgstr "Հիմնական"
 
 #: ../dtop/anki/stdmodels.py:54 ../dtop/anki/stdmodels.py:61
 msgid "Basic (and reversed card)"
-msgstr ""
+msgstr "Հիմնական (+ հետադարձ քարտերը)"
 
 #: ../dtop/anki/stdmodels.py:69 ../dtop/anki/stdmodels.py:79
 msgid "Basic (optional reversed card)"
-msgstr ""
+msgstr "Հիմնական (հետադարձը ըստ ընտրության)"
 
 #: ../dtop/anki/stdmodels.py:34 ../dtop/anki/stdmodels.py:46
 msgid "Basic (type in the answer)"
-msgstr ""
+msgstr "Հիմնական (մուտքագրեք պատասխանը)"
 
 #: ../dtop/aqt/browser.py:956 ../dtop/aqt/reviewer.py:583
 #: ../dtop/aqt/forms/browser.py:324
 msgid "Blue Flag"
-msgstr ""
+msgstr "Կապույտ դրոշ"
 
 #: ../dtop/aqt/editor.py:75
 msgid "Bold text (Ctrl+B)"
-msgstr ""
+msgstr "Թավ տեքստ (Ctrl+B)"
 
 #: ../dtop/aqt/addons.py:409 ../dtop/aqt/toolbar.py:35
 msgid "Browse"
