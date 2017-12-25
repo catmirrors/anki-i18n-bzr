@@ -8,14 +8,14 @@ msgstr ""
 "Project-Id-Version: anki\n"
 "Report-Msgid-Bugs-To: FULL NAME <EMAIL@ADDRESS>\n"
 "POT-Creation-Date: 2017-12-22 21:48+1000\n"
-"PO-Revision-Date: 2017-12-20 11:36+0000\n"
+"PO-Revision-Date: 2017-12-24 20:57+0000\n"
 "Last-Translator: Arman High <Unknown>\n"
 "Language-Team: Armenian <mrarmanhigh@gmail.com>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Launchpad-Export-Date: 2017-12-23 05:18+0000\n"
+"X-Launchpad-Export-Date: 2017-12-25 05:15+0000\n"
 "X-Generator: Launchpad (build 18521)\n"
 "Language: hy\n"
 
@@ -849,7 +849,8 @@ msgstr ""
 "միջամտել Anki-ի աշխատանքին: Փորձեք մեկ առ մեկ անջատել այդ ծրագրերը և "
 "ստուգեք, արդյոք խնդիրը վերացավ:\n"
 "- Ձեր սկավառակը կարող է լցված լինել:\n"
-"- Documents/Anki պանակը կարող է չգրվող լինել:\n"
+"- Documents/Anki պանակը կարող է լինել ցանցային հիշասարքում:\n"
+"- Documents/Anki պանակում գտնվող նիշքերը կարող են չգրվող լինել:\n"
 "- Հնարավոր է, որ կոշտ սկավառակը սխալներ է պարունակում:\n"
 "\n"
 "Լավ կլինի օգտվել Գործիքներ>Ստուգել շտեմարանը գործառույթից, որպեսզի համոզվեք, "
@@ -1318,7 +1319,7 @@ msgstr "Ստուգել նիշքերը մեդիայի գրացուցակում"
 
 #: ../dtop/aqt/sync.py:116
 msgid "Checking media..."
-msgstr ""
+msgstr "Մեդիայի ստուգում..."
 
 #: ../dtop/aqt/sync.py:114
 msgid "Checking..."
@@ -1731,8 +1732,7 @@ msgstr "Ջնջե՞լ դաշտը %s-ից:"
 #, python-format
 msgid "Delete the %(num)d selected add-on?"
 msgid_plural "Delete the %(num)d selected add-ons?"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Ջնջե՞լ %(num)d ընտրված հավելում(ներ)ը:"
 
 #: ../dtop/aqt/clayout.py:208
 #, python-format
@@ -2037,6 +2037,7 @@ msgstr "Զտ&իչ"
 #: ../dtop/anki/importing/mnemo.py:22
 msgid "File version unknown, trying import anyway."
 msgstr ""
+"Նիշքի տարբերակը անհայտ է, միևնույն է ներմուծման փորձ է տեղի ունենում:"
 
 #: ../dtop/aqt/browser.py:997 ../dtop/aqt/forms/dyndconf.py:72
 msgid "Filter"
@@ -3402,7 +3403,7 @@ msgstr "Ցուցադրել պատասխանի ժամանակը"
 
 #: ../dtop/aqt/forms/preferences.py:219
 msgid "Show cards as white on black (night mode)"
-msgstr ""
+msgstr "Ցուցադրել քարտերը սպիտակը սևի վրա (գիշերային գործելաձև)"
 
 #: ../dtop/anki/consts.py:71
 msgid "Show new cards after reviews"
@@ -3465,6 +3466,7 @@ msgstr "Տեսակավորումը ըստ այս սյունակի չի օժան�
 msgid ""
 "Sound and video on cards will not function until mpv or mplayer is installed."
 msgstr ""
+"Ձայնը և տեսանյութը քարտերում չեն աշխատի մինչև mpv-ն կամ mplayer-ը չտեղադրվեն:"
 
 #: ../dtop/aqt/importing.py:139 ../dtop/aqt/reviewer.py:484
 msgid "Space"
@@ -3505,7 +3507,7 @@ msgstr "Կանգնեցվում է..."
 #: ../dtop/anki/stats.py:169 ../dtop/aqt/deckbrowser.py:109
 #, python-format
 msgid "Studied %(a)s %(b)s today."
-msgstr ""
+msgstr "Այսօր %(a)s %(b)s սովորեցիք:"
 
 #: ../dtop/aqt/browser.py:953
 msgid "Studied Today"
@@ -3877,18 +3879,21 @@ msgid ""
 "waiting to be reviewed. For optimum memory, consider increasing\n"
 "the daily limit in the options."
 msgstr ""
+"Հասել եք այսօրվա կրկնությունների սահմանափակմանը, \n"
+"բայց դեռ կրկնվելիք քարտեր կան: Ընտրանքներում կարող եք \n"
+"բարձրացնել օրական սահմանափակումը:"
 
 #: ../dtop/aqt/forms/addons.py:68
 msgid "Toggle Enabled"
-msgstr ""
+msgstr "Փոխարկումը միացված է"
 
 #: ../dtop/aqt/forms/browser.py:330
 msgid "Toggle Mark"
-msgstr ""
+msgstr "Փոխարկել նշանը"
 
 #: ../dtop/aqt/forms/browser.py:308
 msgid "Toggle Suspend"
-msgstr ""
+msgstr "Փոխարկումը անջատել"
 
 #: ../dtop/anki/stats.py:235 ../dtop/anki/stats.py:299
 #: ../dtop/anki/stats.py:380
@@ -3919,16 +3924,18 @@ msgstr "Տեսակ"
 #: ../dtop/aqt/reviewer.py:326
 #, python-format
 msgid "Type answer: unknown field %s"
-msgstr ""
+msgstr "Գրեք պատասխանը՝ անհայտ դաշտ %s"
 
 #: ../dtop/aqt/importing.py:344
 msgid "Unable to import from a read-only file."
-msgstr ""
+msgstr "Չհաջողվեց ներմուծել միայն կարդացվող նիշքը:"
 
 #: ../dtop/aqt/main.py:226
 msgid ""
 "Unable to move existing file to trash - please try restarting your computer."
 msgstr ""
+"Չհաջողվեց տեղափոխել առկա նիշքը աղբարկղի մեջ: Փորձեք վերամեկնարկել "
+"համակարգիչը:"
 
 #: ../dtop/aqt/overview.py:188
 msgid "Unbury"
@@ -3950,7 +3957,7 @@ msgstr "Հետարկել %s"
 #: ../dtop/aqt/editor.py:623
 #, python-format
 msgid "Unexpected response code: %s"
-msgstr ""
+msgstr "Պատասխանի անսպասելի կոդ՝ %s"
 
 #: ../dtop/aqt/importing.py:309
 msgid "Unknown file format."
@@ -3962,16 +3969,16 @@ msgstr "Չի սովորվել"
 
 #: ../dtop/aqt/forms/importing.py:95
 msgid "Update existing notes when first field matches"
-msgstr ""
+msgstr "Թարմացնել առկա գրառումները առաջին դաշտի համընկման դեպքում:"
 
 #: ../dtop/aqt/addons.py:373
 msgid "Update the following add-ons?"
-msgstr ""
+msgstr "Արդիացնե՞լ հետևյալ հավելումները:"
 
 #: ../dtop/anki/importing/anki2.py:118
 #, python-format
 msgid "Updated %(a)d of %(b)d existing notes."
-msgstr ""
+msgstr "Թարմացվեցին առկա գրառումներից %(a)d из %(b)d:"
 
 #: ../dtop/aqt/sync.py:258 ../dtop/aqt/sync.py:263
 msgid "Upload to AnkiWeb"
@@ -4016,7 +4023,7 @@ msgstr ""
 
 #: ../dtop/aqt/forms/preferences.py:220
 msgid "When adding, default to current deck"
-msgstr ""
+msgstr "Սկզբնադրորեն ավելացնել ընթացիկ կապուկի մեջ"
 
 #: ../dtop/aqt/browser.py:839 ../dtop/aqt/browser.py:946
 msgid "Whole Collection"
@@ -4040,34 +4047,38 @@ msgid ""
 "You have a cloze deletion note type but have not made any cloze deletions. "
 "Proceed?"
 msgstr ""
+"Գրառման տեսակը՝ բացթողումների լրացում է ընտրված , բայց Դուք ոչ մի բացթողում "
+"չեք լրացրել: Շարունակե՞լ:"
 
 #: ../dtop/aqt/deckbrowser.py:118
 #, python-format
 msgid "You have a lot of decks. Please see %(a)s. %(b)s"
-msgstr ""
+msgstr "Դուք շատ կապուկներ ունեք: Նայեք %(a)s. %(b)s"
 
 #: ../dtop/aqt/reviewer.py:678
 msgid "You haven't recorded your voice yet."
-msgstr ""
+msgstr "Դուք դեռ չեք ձայնագրել Ձեր ձայնը:"
 
 #: ../dtop/aqt/browser.py:737
 msgid "You must have at least one column."
-msgstr ""
+msgstr "Դուք պետք է առնվազն մեկ սյունակ ունենալ:"
 
 #: ../dtop/anki/stats.py:214 ../dtop/anki/stats.py:332
 #: ../dtop/anki/stats.py:346 ../dtop/anki/stats.py:584
 msgid "Young"
-msgstr ""
+msgstr "Թարմերը"
 
 #: ../dtop/anki/stats.py:719
 msgid "Young+Learn"
-msgstr ""
+msgstr "Թարմերը+Սովորվողները"
 
 #: ../dtop/aqt/deckconf.py:97
 msgid ""
 "Your changes will affect multiple decks. If you wish to change only the "
 "current deck, please add a new options group first."
 msgstr ""
+"Փոփոխությունները կազդեն մի քանի կապուկների վրա: Եթե ուզում եք փոփոխել միայն "
+"ընթացիկ կապուկը, ապա նախ ընտրանքների նոր խումբ ստեղծեք:"
 
 #: ../dtop/aqt/main.py:370
 msgid ""
@@ -4076,16 +4087,22 @@ msgid ""
 "network or cloud drive. If problems persist after restarting your computer, "
 "please open an automatic backup from the profile screen."
 msgstr ""
+"Ձեր հավաքածուի նիշքը վնասված է: Պատճառը կարող է լինել Anki-ն բաց լինելու "
+"ժամանակ նիշքի պատճենումը կամ տեղափոխումը, նաև հավաքածուի ցանցային կամ "
+"ամպային հիշասարքում պահվելը: Եթե համակարգիչը վերագործարկելուց հետո խնդիրները "
+"չեն անհետանում, ապա բացեք ինքնաշխատ պահուստը հատկագրի էկրանից:"
 
 #: ../dtop/aqt/sync.py:276
 msgid ""
 "Your collection is in an inconsistent state. Please run Tools>Check "
 "Database, then sync again."
 msgstr ""
+"Ձեր հավաքածուն գտնվում է անհամատեղելի վիճակում: Մեկնարկեք Գործիքներ>Ստուգել "
+"շտեմարանը, հետո կրկին համաժամեցրեք:"
 
 #: ../dtop/aqt/sync.py:189
 msgid "Your collection or a media file is too large to sync."
-msgstr ""
+msgstr "Ձեր հավաքածուն կամ մեդիա նիշքը շատ մեծ է համաժամեցման համար:"
 
 #: ../dtop/aqt/sync.py:69
 msgid ""
@@ -4095,6 +4112,11 @@ msgid ""
 "the collection you have just uploaded from this computer. After doing so, "
 "future reviews and added cards will be merged automatically."
 msgstr ""
+"Ձեր հավաքածուն հաջողությամբ վերբեռնվել է AnkiWeb:\n"
+"\n"
+"Եթե Դուք օգտվում եք ցանկացած այլ սարքերից, ապա նրանք հիմա համաժամեցրեք և "
+"ներբեռնեք այս համակարգչից հենց նոր վերբեռնված հավաքածուն: Դրանից հետո, "
+"ապագայում կրկնվող և նոր ավելացված քարտերը ինքնաշխատորեն կմիավորվեն:"
 
 #: ../dtop/aqt/sync.py:243
 msgid ""
@@ -4113,12 +4135,28 @@ msgid ""
 "After all devices are in sync, future reviews and added cards can be merged "
 "automatically."
 msgstr ""
+"AnkiWeb-ում գտնվող Ձեր կապուկները տարբերվում են տեղային տարբերակից և չեն "
+"կարող ինքնաշխատորեն միացվել: Հարկավոր է մի կողմի կապուկները մյուսով "
+"վրագրել:\n"
+"\n"
+"Եթե ընտրեք ներբեռնումը, ապա Anki-ն AnkiWeb-ից կներբեռնի կապուկները և այս "
+"համակարգչում վերջին համաժամեցումից ի վեր կատարված փոփոխությունները "
+"կվերանան:\n"
+"\n"
+"Եթե ընտրեք վերբեռնումը, ապա Anki-ն կվերբեռնի կապուկները AnkiWeb և AnkiWeb-"
+"ում կամ այլ սարքերում վերջին համաժամեցումից ի վեր կատարված փոփոխությունները "
+"կվերանան:\n"
+"\n"
+"Բոլոր սարքերի համաժամեցումից հետո ապագայում կրկնվող և նոր ավելացված քարտերը "
+"ինքնաշխատորեն կմիավորվեն:"
 
 #: ../dtop/aqt/errors.py:71
 msgid ""
 "Your firewall or antivirus program is preventing Anki from creating a "
 "connection to itself. Please add an exception for Anki."
 msgstr ""
+"Ձեր հրապատը կամ հակավիրուսային ծրագիրը չեն թողնում Anki-ին միացում հաստատել: "
+"Anki-ի համար բացառություն ավելացրեք այդ ծրագրերում:"
 
 #: ../dtop/anki/decks.py:405
 msgid "[no deck]"
@@ -4187,43 +4225,37 @@ msgstr "ժամ հետո"
 #, python-format
 msgid "in %s day"
 msgid_plural "in %s days"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%s օրում"
 
 #: ../dtop/anki/utils.py:44
 #, python-format
 msgid "in %s hour"
 msgid_plural "in %s hours"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%s ժամում"
 
 #: ../dtop/anki/utils.py:45
 #, python-format
 msgid "in %s minute"
 msgid_plural "in %s minutes"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%s րոպեում"
 
 #: ../dtop/anki/utils.py:42
 #, python-format
 msgid "in %s month"
 msgid_plural "in %s months"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%s ամսում"
 
 #: ../dtop/anki/utils.py:46
 #, python-format
 msgid "in %s second"
 msgid_plural "in %s seconds"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%s վայրկյանում"
 
 #: ../dtop/anki/utils.py:41
 #, python-format
 msgid "in %s year"
 msgid_plural "in %s years"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%s տարում"
 
 #: ../dtop/aqt/forms/dconf.py:363
 msgid "lapses"
