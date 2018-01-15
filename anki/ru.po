@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: 0.9.9.8.4\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2017-12-22 21:48+1000\n"
+"POT-Creation-Date: 2018-01-14 19:45+1000\n"
 "PO-Revision-Date: 2017-12-19 18:48+0000\n"
 "Last-Translator: Max H. <Unknown>\n"
 "Language-Team: JKL\n"
@@ -12,8 +12,8 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
 "n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
-"X-Launchpad-Export-Date: 2017-12-23 05:19+0000\n"
-"X-Generator: Launchpad (build 18521)\n"
+"X-Launchpad-Export-Date: 2018-01-15 04:39+0000\n"
+"X-Generator: Launchpad (build 18532)\n"
 "Language: ru\n"
 
 #: ../dtop/aqt/clayout.py:200
@@ -146,7 +146,7 @@ msgstr[0] "%d группа"
 msgstr[1] "%d группы"
 msgstr[2] "%d групп"
 
-#: ../dtop/anki/sync.py:777
+#: ../dtop/anki/sync.py:782
 #, python-format
 msgid "%d media change to upload"
 msgid_plural "%d media changes to upload"
@@ -154,7 +154,7 @@ msgstr[0] "загрузить изменения в %d медиефайле"
 msgstr[1] "загрузить изменения в %d медиефайлах"
 msgstr[2] "загрузить изменения в %d медиефайлах"
 
-#: ../dtop/anki/sync.py:824
+#: ../dtop/anki/sync.py:829
 #, python-format
 msgid "%d media file downloaded"
 msgid_plural "%d media files downloaded"
@@ -449,7 +449,7 @@ msgstr "(%s правильных)"
 msgid "(Note deleted)"
 msgstr "(Заметка удалена)"
 
-#: ../dtop/anki/sched.py:1219
+#: ../dtop/anki/sched.py:1219 ../dtop/anki/schedv2.py:1303
 msgid "(end)"
 msgstr "(конец)"
 
@@ -826,6 +826,10 @@ msgstr "Не вспомненные сегодня"
 msgid "Again count: %s"
 msgstr "Количество забытых: %s"
 
+#: ../dtop/aqt/overview.py:98
+msgid "All Buried Cards"
+msgstr ""
+
 #: ../dtop/aqt/browser.py:1027
 msgid "All Card Types"
 msgstr ""
@@ -912,7 +916,7 @@ msgstr "Anki"
 msgid "Anki 2.0 Deck"
 msgstr "Колода Anki 2.0"
 
-#: ../dtop/anki/exporting.py:309
+#: ../dtop/anki/exporting.py:312
 msgid "Anki Collection Package"
 msgstr ""
 
@@ -1044,7 +1048,7 @@ msgstr "Вы уверены, что хотите удалить %s?"
 msgid "At least one card type is required."
 msgstr "Должен быть хотя бы один тип карточки."
 
-#: ../dtop/aqt/deckconf.py:242 ../dtop/aqt/dyndeckconf.py:111
+#: ../dtop/aqt/deckconf.py:242 ../dtop/aqt/dyndeckconf.py:131
 msgid "At least one step is required."
 msgstr "Должен быть хотя бы один шаг."
 
@@ -1170,7 +1174,11 @@ msgstr "Сборка"
 msgid "Buried"
 msgstr ""
 
-#: ../dtop/aqt/reviewer.py:661 ../dtop/aqt/reviewer.py:667
+#: ../dtop/aqt/overview.py:97
+msgid "Buried Siblings"
+msgstr ""
+
+#: ../dtop/aqt/reviewer.py:665 ../dtop/aqt/reviewer.py:671
 msgid "Bury"
 msgstr "Отложить"
 
@@ -1200,7 +1208,8 @@ msgstr ""
 "символ табуляции, запятая, и т.д. Если Anki определит символ неправильно,\n"
 "Вы можете ввести его здесь. Используйте \\t для отображения TAB."
 
-#: ../dtop/aqt/sound.py:20 ../dtop/aqt/sync.py:240 ../dtop/aqt/sync.py:260
+#: ../dtop/aqt/overview.py:99 ../dtop/aqt/sound.py:20 ../dtop/aqt/sync.py:240
+#: ../dtop/aqt/sync.py:260
 msgid "Cancel"
 msgstr "Отменить"
 
@@ -1250,11 +1259,11 @@ msgstr "Типы карточек"
 msgid "Card Types for %s"
 msgstr "Типы карточек для %s"
 
-#: ../dtop/aqt/reviewer.py:664
+#: ../dtop/aqt/reviewer.py:668
 msgid "Card buried."
 msgstr "Карточка отложена."
 
-#: ../dtop/aqt/reviewer.py:643
+#: ../dtop/aqt/reviewer.py:647
 msgid "Card suspended."
 msgstr "Карточка исключена"
 
@@ -1275,7 +1284,7 @@ msgstr "Вручную переместить карточки в колоду �
 msgid "Cards in Plain Text"
 msgstr "Карточки в простой текст"
 
-#: ../dtop/aqt/overview.py:121
+#: ../dtop/aqt/overview.py:140
 msgid ""
 "Cards will be automatically returned to their original decks after you "
 "review them."
@@ -1427,7 +1436,7 @@ msgstr "Код:"
 msgid "Collection exported."
 msgstr ""
 
-#: ../dtop/anki/collection.py:698
+#: ../dtop/anki/collection.py:740
 msgid "Collection is corrupt. Please see the manual."
 msgstr ""
 "Коллекция повреждена.  Пожалуйста, обратитесь к руководству пользователя."
@@ -1452,7 +1461,7 @@ msgstr ""
 msgid "Configure interface language and options"
 msgstr "Выбор языка интерфейса и других опций для этой программы"
 
-#: ../dtop/anki/sched.py:1163
+#: ../dtop/anki/sched.py:1163 ../dtop/anki/schedv2.py:1238
 msgid "Congratulations! You have finished this deck for now."
 msgstr "Поздравляем! Вы завершили эту колоду на текущий момент."
 
@@ -1665,7 +1674,7 @@ msgstr "Текущая колода"
 msgid "Current note type:"
 msgstr "Текущий тип записи:"
 
-#: ../dtop/aqt/overview.py:185 ../dtop/aqt/forms/customstudy.py:92
+#: ../dtop/aqt/overview.py:204 ../dtop/aqt/forms/customstudy.py:92
 msgid "Custom Study"
 msgstr "Дополнительное обучение"
 
@@ -1677,7 +1686,7 @@ msgstr "Сеанс дополнительного обучения"
 msgid "Cut"
 msgstr "Вырезать"
 
-#: ../dtop/anki/collection.py:806
+#: ../dtop/anki/collection.py:848
 msgid "Database rebuilt and optimized."
 msgstr "База данных перестроена и оптимизирована."
 
@@ -1730,7 +1739,7 @@ msgid "Delays until reviews are shown again."
 msgstr "Задержки перед следующим повторением"
 
 #: ../dtop/aqt/deckbrowser.py:210 ../dtop/aqt/deckconf.py:72
-#: ../dtop/aqt/models.py:39 ../dtop/aqt/reviewer.py:651
+#: ../dtop/aqt/models.py:39 ../dtop/aqt/reviewer.py:655
 #: ../dtop/aqt/forms/addons.py:69 ../dtop/aqt/forms/browser.py:310
 #: ../dtop/aqt/forms/fields.py:99 ../dtop/aqt/forms/profiles.py:72
 msgid "Delete"
@@ -1793,7 +1802,7 @@ msgstr "Удалить этот неиспользуемый тип записи
 msgid "Delete unused media?"
 msgstr "Удалить неиспользуемые медиа-файлы?"
 
-#: ../dtop/anki/collection.py:759
+#: ../dtop/anki/collection.py:801
 #, python-format
 msgid "Deleted %d card with missing note."
 msgid_plural "Deleted %d cards with missing note."
@@ -1801,7 +1810,7 @@ msgstr[0] "Удалена %d карточка с отсутствующей за
 msgstr[1] "Удалены %d карточки с отсутствующей записью."
 msgstr[2] "Удалено %d карточек с отсутствующей записью."
 
-#: ../dtop/anki/collection.py:728
+#: ../dtop/anki/collection.py:770
 #, python-format
 msgid "Deleted %d card with missing template."
 msgid_plural "Deleted %d cards with missing template."
@@ -1809,7 +1818,7 @@ msgstr[0] "Удалена %d карточка с отсутствующим ша
 msgstr[1] "Удалены %d карточки с отсутствующим шаблоном."
 msgstr[2] "Удалено %d карточек с отсутствующим шаблоном."
 
-#: ../dtop/anki/collection.py:704
+#: ../dtop/anki/collection.py:746
 #, python-format
 msgid "Deleted %d note with missing note type."
 msgid_plural "Deleted %d notes with missing note type."
@@ -1817,7 +1826,7 @@ msgstr[0] "Удалена %d запись с отсутствующим типо
 msgstr[1] "Удалены %d записи с отсутствующим типом записи."
 msgstr[2] "Удалено %d записей с отсутсвующим типом записи."
 
-#: ../dtop/anki/collection.py:750
+#: ../dtop/anki/collection.py:792
 #, python-format
 msgid "Deleted %d note with no cards."
 msgid_plural "Deleted %d notes with no cards."
@@ -1825,7 +1834,7 @@ msgstr[0] "Удалена %d запись без карточек."
 msgstr[1] "Удалены %d записи без карточек."
 msgstr[2] "Удалено %d записей без карточек."
 
-#: ../dtop/anki/collection.py:740
+#: ../dtop/anki/collection.py:782
 #, python-format
 msgid "Deleted %d note with wrong field count."
 msgid_plural "Deleted %d notes with wrong field count."
@@ -1837,7 +1846,7 @@ msgstr[2] "Удалено %d карточек с неверным числом �
 msgid "Deleted."
 msgstr "Удалено."
 
-#: ../dtop/aqt/overview.py:124
+#: ../dtop/aqt/overview.py:143
 msgid ""
 "Deleting this deck from the deck list will return all remaining cards to "
 "their original deck."
@@ -1854,8 +1863,8 @@ msgid "Description to show on study screen (current deck only):"
 msgstr ""
 "Описание, отображаемое на экране обучения (только для текущей колоды):"
 
-#: ../dtop/aqt/forms/dyndconf.py:71 ../dtop/aqt/forms/editaddon.py:37
-#: ../dtop/aqt/forms/editcurrent.py:35
+#: ../dtop/aqt/forms/dyndconf.py:105 ../dtop/aqt/forms/editaddon.py:37
+#: ../dtop/aqt/forms/editcurrent.py:35 ../dtop/aqt/forms/progress.py:37
 msgid "Dialog"
 msgstr "Диалог"
 
@@ -1931,7 +1940,7 @@ msgstr "Отредактировано"
 msgid "Editing Font"
 msgstr "Шрифт в редакторе"
 
-#: ../dtop/aqt/overview.py:183
+#: ../dtop/aqt/overview.py:202
 msgid "Empty"
 msgstr "Очистить"
 
@@ -1939,7 +1948,7 @@ msgstr "Очистить"
 msgid "Empty Cards..."
 msgstr "Пустые карточки…"
 
-#: ../dtop/anki/collection.py:455
+#: ../dtop/anki/collection.py:497
 #, python-format
 msgid ""
 "Empty card numbers: %(c)s\n"
@@ -1960,6 +1969,10 @@ msgstr ""
 #, python-format
 msgid "Empty first field: %s"
 msgstr "Пустое первое поле: %s"
+
+#: ../dtop/aqt/forms/dyndconf.py:116
+msgid "Enable second filter"
+msgstr ""
 
 #: ../dtop/aqt/forms/browser.py:299
 msgid "End"
@@ -2021,7 +2034,7 @@ msgstr ""
 msgid "Error executing %s."
 msgstr "Ошибка выполнения %s."
 
-#: ../dtop/anki/sound.py:286
+#: ../dtop/anki/sound.py:289
 #, python-format
 msgid "Error running %s"
 msgstr "Ошибка при работе %s"
@@ -2098,9 +2111,13 @@ msgstr ""
 msgid "File version unknown, trying import anyway."
 msgstr ""
 
-#: ../dtop/aqt/browser.py:997 ../dtop/aqt/forms/dyndconf.py:72
+#: ../dtop/aqt/browser.py:997 ../dtop/aqt/forms/dyndconf.py:106
 msgid "Filter"
 msgstr "Фильтр"
+
+#: ../dtop/aqt/forms/dyndconf.py:110
+msgid "Filter 2"
+msgstr ""
 
 #: ../dtop/aqt/forms/browser.py:260
 msgid "Filter..."
@@ -2152,7 +2169,7 @@ msgstr "Увидена впервые"
 msgid "First field matched: %s"
 msgstr "Совпадение первого поля: %s"
 
-#: ../dtop/anki/collection.py:768 ../dtop/anki/collection.py:779
+#: ../dtop/anki/collection.py:810 ../dtop/anki/collection.py:821
 #, python-format
 msgid "Fixed %d card with invalid properties."
 msgid_plural "Fixed %d cards with invalid properties."
@@ -2160,11 +2177,11 @@ msgstr[0] "Исправлена %d карточка с неправильным�
 msgstr[1] "Исправлены %d карточки с неправильными свойствами."
 msgstr[2] "Исправлены %d карточек с неправильными свойствами."
 
-#: ../dtop/anki/collection.py:713
+#: ../dtop/anki/collection.py:755
 msgid "Fixed AnkiDroid deck override bug."
 msgstr "Исправлен баг с перезаписью колоды AnkiDroid"
 
-#: ../dtop/anki/collection.py:719
+#: ../dtop/anki/collection.py:761
 #, python-format
 msgid "Fixed note type: %s"
 msgstr "Исправлен тип записи: %s"
@@ -2568,7 +2585,7 @@ msgstr ""
 "%(d)s"
 
 #: ../dtop/anki/stats.py:583 ../dtop/aqt/browser.py:961
-#: ../dtop/aqt/overview.py:160
+#: ../dtop/aqt/overview.py:179
 msgid "Learning"
 msgstr "Обучение"
 
@@ -2584,7 +2601,7 @@ msgstr "Необходимый лимит для \"приставучих\" ка
 msgid "Left"
 msgstr "Слева"
 
-#: ../dtop/aqt/forms/dyndconf.py:73
+#: ../dtop/aqt/forms/dyndconf.py:107 ../dtop/aqt/forms/dyndconf.py:111
 msgid "Limit to"
 msgstr "Ограничить до"
 
@@ -2622,6 +2639,10 @@ msgstr "Управление типами записей…"
 
 #: ../dtop/aqt/browser.py:1016 ../dtop/aqt/forms/dconf.py:339
 msgid "Manage..."
+msgstr ""
+
+#: ../dtop/aqt/overview.py:96
+msgid "Manually Buried Cards"
 msgstr ""
 
 #: ../dtop/aqt/importing.py:33
@@ -2722,7 +2743,7 @@ msgid "Network"
 msgstr "Синхронизация"
 
 #: ../dtop/aqt/browser.py:960 ../dtop/aqt/deckbrowser.py:132
-#: ../dtop/aqt/overview.py:159
+#: ../dtop/aqt/overview.py:178
 msgid "New"
 msgstr "Новые"
 
@@ -2781,7 +2802,7 @@ msgstr ""
 msgid "No cards are due yet."
 msgstr "Пока нет карточек, которые пора повторять"
 
-#: ../dtop/aqt/customstudy.py:167
+#: ../dtop/aqt/customstudy.py:163
 msgid "No cards matched the criteria you provided."
 msgstr "Карточек, соответствующих заданным критериям, не найдено"
 
@@ -2818,7 +2839,7 @@ msgstr "Тип записи"
 msgid "Note Types"
 msgstr "Типы записи"
 
-#: ../dtop/aqt/reviewer.py:656
+#: ../dtop/aqt/reviewer.py:660
 #, python-format
 msgid "Note and its %d card deleted."
 msgid_plural "Note and its %d cards deleted."
@@ -2826,11 +2847,11 @@ msgstr[0] "Запись и %d карточка удалены."
 msgstr[1] "Запись и %d карточки удалены."
 msgstr[2] "Запись и %d карточек удалены."
 
-#: ../dtop/aqt/reviewer.py:670
+#: ../dtop/aqt/reviewer.py:674
 msgid "Note buried."
 msgstr "Запись отложена."
 
-#: ../dtop/aqt/reviewer.py:637
+#: ../dtop/aqt/reviewer.py:641
 msgid "Note suspended."
 msgstr "Запись исключена"
 
@@ -2918,8 +2939,8 @@ msgstr "Опциональный лимит:"
 
 #: ../dtop/aqt/clayout.py:87 ../dtop/aqt/deckbrowser.py:206
 #: ../dtop/aqt/deckconf.py:23 ../dtop/aqt/dyndeckconf.py:23
-#: ../dtop/aqt/overview.py:179 ../dtop/aqt/reviewer.py:587
-#: ../dtop/aqt/forms/dyndconf.py:76 ../dtop/aqt/forms/fields.py:105
+#: ../dtop/aqt/overview.py:198 ../dtop/aqt/reviewer.py:587
+#: ../dtop/aqt/forms/dyndconf.py:114 ../dtop/aqt/forms/fields.py:105
 msgid "Options"
 msgstr "Настройки"
 
@@ -3010,7 +3031,7 @@ msgstr ""
 "Пожалуйста, подсоедините микрофон и убедитесь, что другие программы не "
 "используют это аудиоустройтво."
 
-#: ../dtop/anki/collection.py:541
+#: ../dtop/anki/collection.py:583
 #, python-format
 msgid "Please edit this note and add some cloze deletions. (%s)"
 msgstr ""
@@ -3106,7 +3127,7 @@ msgid_plural "Processed %d media files"
 msgstr[0] ""
 msgstr[1] ""
 
-#: ../dtop/aqt/progress.py:105
+#: ../dtop/aqt/progress.py:111
 msgid "Processing..."
 msgstr "Обработка данных..."
 
@@ -3153,7 +3174,7 @@ msgstr "В случайном порядке"
 msgid "Rating"
 msgstr "Оценка"
 
-#: ../dtop/aqt/dyndeckconf.py:20 ../dtop/aqt/overview.py:182
+#: ../dtop/aqt/dyndeckconf.py:20 ../dtop/aqt/overview.py:201
 msgid "Rebuild"
 msgstr "Перестроить"
 
@@ -3271,7 +3292,7 @@ msgstr "Перенести"
 msgid "Reschedule"
 msgstr "Изменить расписание"
 
-#: ../dtop/aqt/forms/dyndconf.py:77
+#: ../dtop/aqt/forms/dyndconf.py:115
 msgid "Reschedule cards based on my answers in this deck"
 msgstr "Перепланировать карты на основе моих ответов в этой колоде"
 
@@ -3292,7 +3313,7 @@ msgstr ""
 msgid "Reverted to state prior to '%s'."
 msgstr "Возврат к состоянию до '%s'."
 
-#: ../dtop/anki/collection.py:622 ../dtop/aqt/browser.py:962
+#: ../dtop/anki/collection.py:664 ../dtop/aqt/browser.py:962
 #: ../dtop/aqt/browser.py:1138
 msgid "Review"
 msgstr "Повторение"
@@ -3361,7 +3382,7 @@ msgid "Scope: %s"
 msgstr "Охват: %s"
 
 #: ../dtop/aqt/browser.py:1734 ../dtop/aqt/forms/browser.py:257
-#: ../dtop/aqt/forms/dyndconf.py:74
+#: ../dtop/aqt/forms/dyndconf.py:108 ../dtop/aqt/forms/dyndconf.py:112
 msgid "Search"
 msgstr "Поиск"
 
@@ -3435,7 +3456,7 @@ msgstr "Сдвигать позиции других карточек"
 
 #: ../dtop/aqt/browser.py:1245 ../dtop/aqt/browser.py:1263
 #: ../dtop/aqt/deckbrowser.py:286 ../dtop/aqt/main.py:551
-#: ../dtop/aqt/overview.py:192 ../dtop/aqt/reviewer.py:473
+#: ../dtop/aqt/overview.py:211 ../dtop/aqt/reviewer.py:473
 #: ../dtop/aqt/reviewer.py:484 ../dtop/aqt/reviewer.py:542
 #: ../dtop/aqt/toolbar.py:33 ../dtop/aqt/toolbar.py:34
 #: ../dtop/aqt/toolbar.py:35 ../dtop/aqt/toolbar.py:36
@@ -3514,7 +3535,7 @@ msgstr ""
 msgid "Size:"
 msgstr "Размер:"
 
-#: ../dtop/anki/sched.py:1186
+#: ../dtop/anki/sched.py:1186 ../dtop/anki/schedv2.py:1261
 msgid "Some related or buried cards were delayed until a later session."
 msgstr ""
 "Некоторые связанные и отложенные карточки задержаны до другого сеанса."
@@ -3575,7 +3596,7 @@ msgstr "Шаг:"
 msgid "Steps (in minutes)"
 msgstr "Шаги (в минутах)"
 
-#: ../dtop/aqt/deckconf.py:239 ../dtop/aqt/dyndeckconf.py:108
+#: ../dtop/aqt/deckconf.py:239 ../dtop/aqt/dyndeckconf.py:128
 msgid "Steps must be numbers."
 msgstr "Шаги указываются в виде чисел."
 
@@ -3604,7 +3625,7 @@ msgstr "Учить колоду"
 msgid "Study Deck..."
 msgstr "Учить колоду..."
 
-#: ../dtop/aqt/overview.py:162
+#: ../dtop/aqt/overview.py:181
 msgid "Study Now"
 msgstr "Учить"
 
@@ -3632,7 +3653,7 @@ msgstr "Экспорт в Supermemo XML (*.xml)"
 msgid "Superscript (Ctrl++)"
 msgstr ""
 
-#: ../dtop/aqt/reviewer.py:634 ../dtop/aqt/reviewer.py:641
+#: ../dtop/aqt/reviewer.py:638 ../dtop/aqt/reviewer.py:645
 msgid "Suspend"
 msgstr "Исключить"
 
@@ -3809,7 +3830,7 @@ msgstr ""
 msgid "The provided file is not a valid .apkg file."
 msgstr "Указанный файл должен быть в формате .apkg."
 
-#: ../dtop/aqt/dyndeckconf.py:81
+#: ../dtop/aqt/dyndeckconf.py:101
 msgid ""
 "The provided search did not match any cards. Would you like to revise it?"
 msgstr "Нет карточек, удовлетворяющих условиям поиска. Желаете задать новые?"
@@ -3829,7 +3850,7 @@ msgstr ""
 msgid "The time taken to answer the questions."
 msgstr "Время, затраченное на ответы"
 
-#: ../dtop/anki/sched.py:1176
+#: ../dtop/anki/sched.py:1176 ../dtop/anki/schedv2.py:1251
 msgid ""
 "There are more new cards available, but the daily limit has been\n"
 "reached. You can increase the limit in the options, but please\n"
@@ -3874,7 +3895,7 @@ msgstr ""
 msgid "This file exists. Are you sure you want to overwrite it?"
 msgstr "Этот файл уже существует. Вы уверены, что хотите перезаписать его?"
 
-#: ../dtop/aqt/profiles.py:337
+#: ../dtop/aqt/profiles.py:338
 #, python-format
 msgid ""
 "This folder stores all of your Anki data in a single location,\n"
@@ -3889,7 +3910,7 @@ msgstr ""
 "\n"
 "%s\n"
 
-#: ../dtop/aqt/overview.py:119
+#: ../dtop/aqt/overview.py:138
 msgid "This is a special deck for studying outside of the normal schedule."
 msgstr "Это специальная колода для обучения вне обычного расписания."
 
@@ -3920,7 +3941,7 @@ msgstr "Время"
 msgid "Timebox time limit"
 msgstr "Лимит ограничения времени"
 
-#: ../dtop/aqt/overview.py:161
+#: ../dtop/aqt/overview.py:180
 msgid "To Review"
 msgstr "Проверить"
 
@@ -3939,11 +3960,11 @@ msgstr ""
 "Чтобы добавить заполнение пропусков к существующей записи, вы прежде должны "
 "изменить её тип на «пропуски», выбрав Редактировать>Поменять тип записи."
 
-#: ../dtop/anki/sched.py:1183
+#: ../dtop/anki/sched.py:1183 ../dtop/anki/schedv2.py:1258
 msgid "To see them now, click the Unbury button below."
 msgstr "Чтобы увидеть их сейчас, нажмите кнопку «Вернуть отложенные»"
 
-#: ../dtop/anki/sched.py:1189
+#: ../dtop/anki/sched.py:1189 ../dtop/anki/schedv2.py:1264
 msgid ""
 "To study outside of the normal schedule, click the Custom Study button below."
 msgstr ""
@@ -3954,7 +3975,7 @@ msgstr ""
 msgid "Today"
 msgstr "Сегодня"
 
-#: ../dtop/anki/sched.py:1171
+#: ../dtop/anki/sched.py:1171 ../dtop/anki/schedv2.py:1246
 msgid ""
 "Today's review limit has been reached, but there are still cards\n"
 "waiting to be reviewed. For optimum memory, consider increasing\n"
@@ -4016,7 +4037,7 @@ msgid ""
 "Unable to move existing file to trash - please try restarting your computer."
 msgstr ""
 
-#: ../dtop/aqt/overview.py:188
+#: ../dtop/aqt/overview.py:207
 msgid "Unbury"
 msgstr "Вернуть отложенные"
 
@@ -4071,7 +4092,7 @@ msgstr "Загрузка на AnkiWeb…"
 msgid "Used on cards but missing from media folder:"
 msgstr "Использовано в карточках, но отсутствует в медиа-папке:"
 
-#: ../dtop/aqt/profiles.py:335
+#: ../dtop/aqt/profiles.py:336
 msgid "User 1"
 msgstr "1-й пользователь"
 
@@ -4099,6 +4120,10 @@ msgid ""
 msgstr ""
 "Предупреждение. Заполнение пропусков не будет работать, пока вы не смените "
 "тип на «Пропуски» выше."
+
+#: ../dtop/aqt/overview.py:101
+msgid "What would you like to unbury?"
+msgstr ""
 
 #: ../dtop/aqt/forms/preferences.py:220
 msgid "When adding, default to current deck"
@@ -4130,7 +4155,7 @@ msgstr "Тип записи - заполнение, но вы не заполн�
 msgid "You have a lot of decks. Please see %(a)s. %(b)s"
 msgstr "У вас много колод. Пожалуйста, посмотрите %(a)s. %(b)s"
 
-#: ../dtop/aqt/reviewer.py:678
+#: ../dtop/aqt/reviewer.py:682
 msgid "You haven't recorded your voice yet."
 msgstr "Вы ещё не записали своего голоса"
 
@@ -4243,7 +4268,7 @@ msgstr "карточки"
 msgid "cards from the deck"
 msgstr "карточки из колоды"
 
-#: ../dtop/aqt/forms/dyndconf.py:75
+#: ../dtop/aqt/forms/dyndconf.py:109 ../dtop/aqt/forms/dyndconf.py:113
 msgid "cards selected by"
 msgstr "карт, выбранных"
 
@@ -4274,7 +4299,7 @@ msgstr "всё время"
 msgid "duplicate"
 msgstr "дубликат"
 
-#: ../dtop/anki/collection.py:542
+#: ../dtop/anki/collection.py:584
 msgid "help"
 msgstr "справка"
 

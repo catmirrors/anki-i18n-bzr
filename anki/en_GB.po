@@ -14,16 +14,16 @@ msgid ""
 msgstr ""
 "Project-Id-Version: anki\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2017-12-22 21:48+1000\n"
-"PO-Revision-Date: 2017-11-27 04:29+0000\n"
-"Last-Translator: Guillem Palau Salvà <guillempalausalva@gmail.com>\n"
+"POT-Creation-Date: 2018-01-14 19:45+1000\n"
+"PO-Revision-Date: 2018-01-14 18:04+0000\n"
+"Last-Translator: Andi Chandler <Unknown>\n"
 "Language-Team: English (United Kingdom) <en_GB@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Launchpad-Export-Date: 2017-12-23 05:20+0000\n"
-"X-Generator: Launchpad (build 18521)\n"
+"X-Launchpad-Export-Date: 2018-01-15 04:40+0000\n"
+"X-Generator: Launchpad (build 18532)\n"
 "Language: \n"
 
 #: ../dtop/aqt/clayout.py:200
@@ -147,14 +147,14 @@ msgid_plural "%d groups"
 msgstr[0] "%d group"
 msgstr[1] "%d groups"
 
-#: ../dtop/anki/sync.py:777
+#: ../dtop/anki/sync.py:782
 #, python-format
 msgid "%d media change to upload"
 msgid_plural "%d media changes to upload"
 msgstr[0] "%d media change to upload"
 msgstr[1] "%d media changes to upload"
 
-#: ../dtop/anki/sync.py:824
+#: ../dtop/anki/sync.py:829
 #, python-format
 msgid "%d media file downloaded"
 msgid_plural "%d media files downloaded"
@@ -432,7 +432,7 @@ msgstr "(%s correct)"
 msgid "(Note deleted)"
 msgstr "(Note deleted)"
 
-#: ../dtop/anki/sched.py:1219
+#: ../dtop/anki/sched.py:1219 ../dtop/anki/schedv2.py:1303
 msgid "(end)"
 msgstr "(end)"
 
@@ -808,6 +808,10 @@ msgstr "Again Today"
 msgid "Again count: %s"
 msgstr "Again count: %s"
 
+#: ../dtop/aqt/overview.py:98
+msgid "All Buried Cards"
+msgstr "All Buried Cards"
+
 #: ../dtop/aqt/browser.py:1027
 msgid "All Card Types"
 msgstr "All Card Types"
@@ -899,7 +903,7 @@ msgstr "Anki"
 msgid "Anki 2.0 Deck"
 msgstr "Anki 2.0 Deck"
 
-#: ../dtop/anki/exporting.py:309
+#: ../dtop/anki/exporting.py:312
 msgid "Anki Collection Package"
 msgstr "Anki Collection Package"
 
@@ -1033,7 +1037,7 @@ msgstr "Are you sure you wish to delete %s?"
 msgid "At least one card type is required."
 msgstr "At least one card type is required."
 
-#: ../dtop/aqt/deckconf.py:242 ../dtop/aqt/dyndeckconf.py:111
+#: ../dtop/aqt/deckconf.py:242 ../dtop/aqt/dyndeckconf.py:131
 msgid "At least one step is required."
 msgstr "At least one step is required."
 
@@ -1161,7 +1165,11 @@ msgstr "Build"
 msgid "Buried"
 msgstr "Buried"
 
-#: ../dtop/aqt/reviewer.py:661 ../dtop/aqt/reviewer.py:667
+#: ../dtop/aqt/overview.py:97
+msgid "Buried Siblings"
+msgstr "Buried Siblings"
+
+#: ../dtop/aqt/reviewer.py:665 ../dtop/aqt/reviewer.py:671
 msgid "Bury"
 msgstr "Bury"
 
@@ -1191,7 +1199,8 @@ msgstr ""
 "a tab, comma, and so on. If Anki is detecting the character incorrectly,\n"
 "you can enter it here. Use \\t to represent tab."
 
-#: ../dtop/aqt/sound.py:20 ../dtop/aqt/sync.py:240 ../dtop/aqt/sync.py:260
+#: ../dtop/aqt/overview.py:99 ../dtop/aqt/sound.py:20 ../dtop/aqt/sync.py:240
+#: ../dtop/aqt/sync.py:260
 msgid "Cancel"
 msgstr "Cancel"
 
@@ -1241,11 +1250,11 @@ msgstr "Card Types"
 msgid "Card Types for %s"
 msgstr "Card Types for %s"
 
-#: ../dtop/aqt/reviewer.py:664
+#: ../dtop/aqt/reviewer.py:668
 msgid "Card buried."
 msgstr "Card buried."
 
-#: ../dtop/aqt/reviewer.py:643
+#: ../dtop/aqt/reviewer.py:647
 msgid "Card suspended."
 msgstr "Card suspended."
 
@@ -1266,7 +1275,7 @@ msgstr "Cards can't be manually moved into a filtered deck."
 msgid "Cards in Plain Text"
 msgstr "Cards in Plain Text"
 
-#: ../dtop/aqt/overview.py:121
+#: ../dtop/aqt/overview.py:140
 msgid ""
 "Cards will be automatically returned to their original decks after you "
 "review them."
@@ -1420,7 +1429,7 @@ msgstr "Code:"
 msgid "Collection exported."
 msgstr "Collection exported."
 
-#: ../dtop/anki/collection.py:698
+#: ../dtop/anki/collection.py:740
 msgid "Collection is corrupt. Please see the manual."
 msgstr "Collection is corrupt. Please see the manual."
 
@@ -1444,7 +1453,7 @@ msgstr "Configuration"
 msgid "Configure interface language and options"
 msgstr "Configure interface language and options"
 
-#: ../dtop/anki/sched.py:1163
+#: ../dtop/anki/sched.py:1163 ../dtop/anki/schedv2.py:1238
 msgid "Congratulations! You have finished this deck for now."
 msgstr "Congratulations! You have finished this deck for now."
 
@@ -1657,7 +1666,7 @@ msgstr "Current Deck"
 msgid "Current note type:"
 msgstr "Current note type:"
 
-#: ../dtop/aqt/overview.py:185 ../dtop/aqt/forms/customstudy.py:92
+#: ../dtop/aqt/overview.py:204 ../dtop/aqt/forms/customstudy.py:92
 msgid "Custom Study"
 msgstr "Custom Study"
 
@@ -1669,7 +1678,7 @@ msgstr "Custom Study Session"
 msgid "Cut"
 msgstr "Cut"
 
-#: ../dtop/anki/collection.py:806
+#: ../dtop/anki/collection.py:848
 msgid "Database rebuilt and optimized."
 msgstr "Database rebuilt and optimised."
 
@@ -1722,7 +1731,7 @@ msgid "Delays until reviews are shown again."
 msgstr "Delays until reviews are shown again."
 
 #: ../dtop/aqt/deckbrowser.py:210 ../dtop/aqt/deckconf.py:72
-#: ../dtop/aqt/models.py:39 ../dtop/aqt/reviewer.py:651
+#: ../dtop/aqt/models.py:39 ../dtop/aqt/reviewer.py:655
 #: ../dtop/aqt/forms/addons.py:69 ../dtop/aqt/forms/browser.py:310
 #: ../dtop/aqt/forms/fields.py:99 ../dtop/aqt/forms/profiles.py:72
 msgid "Delete"
@@ -1785,35 +1794,35 @@ msgstr "Delete this unused note type?"
 msgid "Delete unused media?"
 msgstr "Delete unused media?"
 
-#: ../dtop/anki/collection.py:759
+#: ../dtop/anki/collection.py:801
 #, python-format
 msgid "Deleted %d card with missing note."
 msgid_plural "Deleted %d cards with missing note."
 msgstr[0] "Deleted %d card with missing note."
 msgstr[1] "Deleted %d cards with missing note."
 
-#: ../dtop/anki/collection.py:728
+#: ../dtop/anki/collection.py:770
 #, python-format
 msgid "Deleted %d card with missing template."
 msgid_plural "Deleted %d cards with missing template."
 msgstr[0] "Deleted %d card with missing template."
 msgstr[1] "Deleted %d cards with missing template."
 
-#: ../dtop/anki/collection.py:704
+#: ../dtop/anki/collection.py:746
 #, python-format
 msgid "Deleted %d note with missing note type."
 msgid_plural "Deleted %d notes with missing note type."
 msgstr[0] "Deleted %d note with missing note type."
 msgstr[1] "Deleted %d notes with missing note type."
 
-#: ../dtop/anki/collection.py:750
+#: ../dtop/anki/collection.py:792
 #, python-format
 msgid "Deleted %d note with no cards."
 msgid_plural "Deleted %d notes with no cards."
 msgstr[0] "Deleted %d note with no cards."
 msgstr[1] "Deleted %d notes with no cards."
 
-#: ../dtop/anki/collection.py:740
+#: ../dtop/anki/collection.py:782
 #, python-format
 msgid "Deleted %d note with wrong field count."
 msgid_plural "Deleted %d notes with wrong field count."
@@ -1824,7 +1833,7 @@ msgstr[1] "Deleted %d notes with wrong field count."
 msgid "Deleted."
 msgstr "Deleted."
 
-#: ../dtop/aqt/overview.py:124
+#: ../dtop/aqt/overview.py:143
 msgid ""
 "Deleting this deck from the deck list will return all remaining cards to "
 "their original deck."
@@ -1840,8 +1849,8 @@ msgstr "Description"
 msgid "Description to show on study screen (current deck only):"
 msgstr "Description to show on study screen (current deck only):"
 
-#: ../dtop/aqt/forms/dyndconf.py:71 ../dtop/aqt/forms/editaddon.py:37
-#: ../dtop/aqt/forms/editcurrent.py:35
+#: ../dtop/aqt/forms/dyndconf.py:105 ../dtop/aqt/forms/editaddon.py:37
+#: ../dtop/aqt/forms/editcurrent.py:35 ../dtop/aqt/forms/progress.py:37
 msgid "Dialog"
 msgstr "Dialogue"
 
@@ -1917,7 +1926,7 @@ msgstr "Edited"
 msgid "Editing Font"
 msgstr "Editing Font"
 
-#: ../dtop/aqt/overview.py:183
+#: ../dtop/aqt/overview.py:202
 msgid "Empty"
 msgstr "Empty"
 
@@ -1925,7 +1934,7 @@ msgstr "Empty"
 msgid "Empty Cards..."
 msgstr "Empty Cards..."
 
-#: ../dtop/anki/collection.py:455
+#: ../dtop/anki/collection.py:497
 #, python-format
 msgid ""
 "Empty card numbers: %(c)s\n"
@@ -1944,6 +1953,10 @@ msgstr "Empty cards found. Please run Tools>Empty Cards."
 #, python-format
 msgid "Empty first field: %s"
 msgstr "Empty first field: %s"
+
+#: ../dtop/aqt/forms/dyndconf.py:116
+msgid "Enable second filter"
+msgstr "Enable second filter"
 
 #: ../dtop/aqt/forms/browser.py:299
 msgid "End"
@@ -1999,7 +2012,7 @@ msgstr ""
 msgid "Error executing %s."
 msgstr "Error executing %s."
 
-#: ../dtop/anki/sound.py:286
+#: ../dtop/anki/sound.py:289
 #, python-format
 msgid "Error running %s"
 msgstr "Error running %s"
@@ -2076,9 +2089,13 @@ msgstr "Fil&ter"
 msgid "File version unknown, trying import anyway."
 msgstr "File version unknown, trying import anyway."
 
-#: ../dtop/aqt/browser.py:997 ../dtop/aqt/forms/dyndconf.py:72
+#: ../dtop/aqt/browser.py:997 ../dtop/aqt/forms/dyndconf.py:106
 msgid "Filter"
 msgstr "Filter"
+
+#: ../dtop/aqt/forms/dyndconf.py:110
+msgid "Filter 2"
+msgstr "Filter 2"
 
 #: ../dtop/aqt/forms/browser.py:260
 msgid "Filter..."
@@ -2130,18 +2147,18 @@ msgstr "First Review"
 msgid "First field matched: %s"
 msgstr "First field matched: %s"
 
-#: ../dtop/anki/collection.py:768 ../dtop/anki/collection.py:779
+#: ../dtop/anki/collection.py:810 ../dtop/anki/collection.py:821
 #, python-format
 msgid "Fixed %d card with invalid properties."
 msgid_plural "Fixed %d cards with invalid properties."
 msgstr[0] "Fixed %d card with invalid properties."
 msgstr[1] "Fixed %d cards with invalid properties."
 
-#: ../dtop/anki/collection.py:713
+#: ../dtop/anki/collection.py:755
 msgid "Fixed AnkiDroid deck override bug."
 msgstr "Fixed AnkiDroid deck override bug."
 
-#: ../dtop/anki/collection.py:719
+#: ../dtop/anki/collection.py:761
 #, python-format
 msgid "Fixed note type: %s"
 msgstr "Fixed note type: %s"
@@ -2538,7 +2555,7 @@ msgid "Learn: %(a)s, Review: %(b)s, Relearn: %(c)s, Filtered: %(d)s"
 msgstr "Learn: %(a)s, Review: %(b)s, Relearn: %(c)s, Filtered: %(d)s"
 
 #: ../dtop/anki/stats.py:583 ../dtop/aqt/browser.py:961
-#: ../dtop/aqt/overview.py:160
+#: ../dtop/aqt/overview.py:179
 msgid "Learning"
 msgstr "Learning"
 
@@ -2554,7 +2571,7 @@ msgstr "Leech threshold"
 msgid "Left"
 msgstr "Left"
 
-#: ../dtop/aqt/forms/dyndconf.py:73
+#: ../dtop/aqt/forms/dyndconf.py:107 ../dtop/aqt/forms/dyndconf.py:111
 msgid "Limit to"
 msgstr "Limit to"
 
@@ -2593,6 +2610,10 @@ msgstr "Manage Note Types..."
 #: ../dtop/aqt/browser.py:1016 ../dtop/aqt/forms/dconf.py:339
 msgid "Manage..."
 msgstr "Manage..."
+
+#: ../dtop/aqt/overview.py:96
+msgid "Manually Buried Cards"
+msgstr "Manually Buried Cards"
 
 #: ../dtop/aqt/importing.py:33
 #, python-format
@@ -2694,7 +2715,7 @@ msgid "Network"
 msgstr "Network"
 
 #: ../dtop/aqt/browser.py:960 ../dtop/aqt/deckbrowser.py:132
-#: ../dtop/aqt/overview.py:159
+#: ../dtop/aqt/overview.py:178
 msgid "New"
 msgstr "New"
 
@@ -2753,7 +2774,7 @@ msgstr "No Flag"
 msgid "No cards are due yet."
 msgstr "No cards are due yet."
 
-#: ../dtop/aqt/customstudy.py:167
+#: ../dtop/aqt/customstudy.py:163
 msgid "No cards matched the criteria you provided."
 msgstr "No cards matched the criteria you provided."
 
@@ -2790,18 +2811,18 @@ msgstr "Note Type"
 msgid "Note Types"
 msgstr "Note Types"
 
-#: ../dtop/aqt/reviewer.py:656
+#: ../dtop/aqt/reviewer.py:660
 #, python-format
 msgid "Note and its %d card deleted."
 msgid_plural "Note and its %d cards deleted."
 msgstr[0] "Note and its %d card deleted."
 msgstr[1] "Note and its %d cards deleted."
 
-#: ../dtop/aqt/reviewer.py:670
+#: ../dtop/aqt/reviewer.py:674
 msgid "Note buried."
 msgstr "Note buried."
 
-#: ../dtop/aqt/reviewer.py:637
+#: ../dtop/aqt/reviewer.py:641
 msgid "Note suspended."
 msgstr "Note suspended."
 
@@ -2889,8 +2910,8 @@ msgstr "Optional limit:"
 
 #: ../dtop/aqt/clayout.py:87 ../dtop/aqt/deckbrowser.py:206
 #: ../dtop/aqt/deckconf.py:23 ../dtop/aqt/dyndeckconf.py:23
-#: ../dtop/aqt/overview.py:179 ../dtop/aqt/reviewer.py:587
-#: ../dtop/aqt/forms/dyndconf.py:76 ../dtop/aqt/forms/fields.py:105
+#: ../dtop/aqt/overview.py:198 ../dtop/aqt/reviewer.py:587
+#: ../dtop/aqt/forms/dyndconf.py:114 ../dtop/aqt/forms/fields.py:105
 msgid "Options"
 msgstr "Options"
 
@@ -2981,7 +3002,7 @@ msgstr ""
 "Please connect a microphone, and ensure other programs are not using the "
 "audio device."
 
-#: ../dtop/anki/collection.py:541
+#: ../dtop/anki/collection.py:583
 #, python-format
 msgid "Please edit this note and add some cloze deletions. (%s)"
 msgstr "Please edit this note and add some cloze deletions. (%s)"
@@ -3072,7 +3093,7 @@ msgid_plural "Processed %d media files"
 msgstr[0] "Processed %d media file"
 msgstr[1] "Processed %d media files"
 
-#: ../dtop/aqt/progress.py:105
+#: ../dtop/aqt/progress.py:111
 msgid "Processing..."
 msgstr "Processing..."
 
@@ -3119,7 +3140,7 @@ msgstr "Randomise order"
 msgid "Rating"
 msgstr "Rating"
 
-#: ../dtop/aqt/dyndeckconf.py:20 ../dtop/aqt/overview.py:182
+#: ../dtop/aqt/dyndeckconf.py:20 ../dtop/aqt/overview.py:201
 msgid "Rebuild"
 msgstr "Rebuild"
 
@@ -3237,7 +3258,7 @@ msgstr "Reschedule"
 msgid "Reschedule"
 msgstr "Reschedule"
 
-#: ../dtop/aqt/forms/dyndconf.py:77
+#: ../dtop/aqt/forms/dyndconf.py:115
 msgid "Reschedule cards based on my answers in this deck"
 msgstr "Reschedule cards based on my answers in this deck"
 
@@ -3258,7 +3279,7 @@ msgstr "Revert to backup"
 msgid "Reverted to state prior to '%s'."
 msgstr "Reverted to state prior to '%s'."
 
-#: ../dtop/anki/collection.py:622 ../dtop/aqt/browser.py:962
+#: ../dtop/anki/collection.py:664 ../dtop/aqt/browser.py:962
 #: ../dtop/aqt/browser.py:1138
 msgid "Review"
 msgstr "Review"
@@ -3327,7 +3348,7 @@ msgid "Scope: %s"
 msgstr "Scope: %s"
 
 #: ../dtop/aqt/browser.py:1734 ../dtop/aqt/forms/browser.py:257
-#: ../dtop/aqt/forms/dyndconf.py:74
+#: ../dtop/aqt/forms/dyndconf.py:108 ../dtop/aqt/forms/dyndconf.py:112
 msgid "Search"
 msgstr "Search"
 
@@ -3400,7 +3421,7 @@ msgstr "Shift position of existing cards"
 
 #: ../dtop/aqt/browser.py:1245 ../dtop/aqt/browser.py:1263
 #: ../dtop/aqt/deckbrowser.py:286 ../dtop/aqt/main.py:551
-#: ../dtop/aqt/overview.py:192 ../dtop/aqt/reviewer.py:473
+#: ../dtop/aqt/overview.py:211 ../dtop/aqt/reviewer.py:473
 #: ../dtop/aqt/reviewer.py:484 ../dtop/aqt/reviewer.py:542
 #: ../dtop/aqt/toolbar.py:33 ../dtop/aqt/toolbar.py:34
 #: ../dtop/aqt/toolbar.py:35 ../dtop/aqt/toolbar.py:36
@@ -3445,7 +3466,7 @@ msgstr "Show answer timer"
 
 #: ../dtop/aqt/forms/preferences.py:219
 msgid "Show cards as white on black (night mode)"
-msgstr ""
+msgstr "Show cards as white on black (night mode)"
 
 #: ../dtop/anki/consts.py:71
 msgid "Show new cards after reviews"
@@ -3479,7 +3500,7 @@ msgstr "Sidebar"
 msgid "Size:"
 msgstr "Size:"
 
-#: ../dtop/anki/sched.py:1186
+#: ../dtop/anki/sched.py:1186 ../dtop/anki/schedv2.py:1261
 msgid "Some related or buried cards were delayed until a later session."
 msgstr "Some related or buried cards were delayed for a later session."
 
@@ -3537,7 +3558,7 @@ msgstr "Step:"
 msgid "Steps (in minutes)"
 msgstr "Steps (in minutes)"
 
-#: ../dtop/aqt/deckconf.py:239 ../dtop/aqt/dyndeckconf.py:108
+#: ../dtop/aqt/deckconf.py:239 ../dtop/aqt/dyndeckconf.py:128
 msgid "Steps must be numbers."
 msgstr "Steps must be numbers."
 
@@ -3548,7 +3569,7 @@ msgstr "Stopping..."
 #: ../dtop/anki/stats.py:169 ../dtop/aqt/deckbrowser.py:109
 #, python-format
 msgid "Studied %(a)s %(b)s today."
-msgstr ""
+msgstr "Studied %(a)s %(b)s today."
 
 #: ../dtop/aqt/browser.py:953
 msgid "Studied Today"
@@ -3566,7 +3587,7 @@ msgstr "Study Deck"
 msgid "Study Deck..."
 msgstr "Study Deck..."
 
-#: ../dtop/aqt/overview.py:162
+#: ../dtop/aqt/overview.py:181
 msgid "Study Now"
 msgstr "Study Now"
 
@@ -3594,7 +3615,7 @@ msgstr "Supermemo XML export (*.xml)"
 msgid "Superscript (Ctrl++)"
 msgstr "Superscript (Ctrl++)"
 
-#: ../dtop/aqt/reviewer.py:634 ../dtop/aqt/reviewer.py:641
+#: ../dtop/aqt/reviewer.py:638 ../dtop/aqt/reviewer.py:645
 msgid "Suspend"
 msgstr "Suspend"
 
@@ -3769,7 +3790,7 @@ msgstr ""
 msgid "The provided file is not a valid .apkg file."
 msgstr "The provided file is not a valid .apkg file."
 
-#: ../dtop/aqt/dyndeckconf.py:81
+#: ../dtop/aqt/dyndeckconf.py:101
 msgid ""
 "The provided search did not match any cards. Would you like to revise it?"
 msgstr ""
@@ -3791,7 +3812,7 @@ msgstr ""
 msgid "The time taken to answer the questions."
 msgstr "The time taken to answer the questions."
 
-#: ../dtop/anki/sched.py:1176
+#: ../dtop/anki/sched.py:1176 ../dtop/anki/schedv2.py:1251
 msgid ""
 "There are more new cards available, but the daily limit has been\n"
 "reached. You can increase the limit in the options, but please\n"
@@ -3839,7 +3860,7 @@ msgstr ""
 msgid "This file exists. Are you sure you want to overwrite it?"
 msgstr "This file exists. Are you sure you want to overwrite it?"
 
-#: ../dtop/aqt/profiles.py:337
+#: ../dtop/aqt/profiles.py:338
 #, python-format
 msgid ""
 "This folder stores all of your Anki data in a single location,\n"
@@ -3854,7 +3875,7 @@ msgstr ""
 "\n"
 "%s\n"
 
-#: ../dtop/aqt/overview.py:119
+#: ../dtop/aqt/overview.py:138
 msgid "This is a special deck for studying outside of the normal schedule."
 msgstr "This is a special deck for studying outside of the normal schedule."
 
@@ -3885,7 +3906,7 @@ msgstr "Time"
 msgid "Timebox time limit"
 msgstr "Timebox time limit"
 
-#: ../dtop/aqt/overview.py:161
+#: ../dtop/aqt/overview.py:180
 msgid "To Review"
 msgstr "To Review"
 
@@ -3907,11 +3928,11 @@ msgstr ""
 "To make a cloze deletion on an existing note, you need to change it to a "
 "cloze type first, via Edit>Change Note Type."
 
-#: ../dtop/anki/sched.py:1183
+#: ../dtop/anki/sched.py:1183 ../dtop/anki/schedv2.py:1258
 msgid "To see them now, click the Unbury button below."
 msgstr "To see them now, click the Unbury button below."
 
-#: ../dtop/anki/sched.py:1189
+#: ../dtop/anki/sched.py:1189 ../dtop/anki/schedv2.py:1264
 msgid ""
 "To study outside of the normal schedule, click the Custom Study button below."
 msgstr ""
@@ -3921,7 +3942,7 @@ msgstr ""
 msgid "Today"
 msgstr "Today"
 
-#: ../dtop/anki/sched.py:1171
+#: ../dtop/anki/sched.py:1171 ../dtop/anki/schedv2.py:1246
 msgid ""
 "Today's review limit has been reached, but there are still cards\n"
 "waiting to be reviewed. For optimum memory, consider increasing\n"
@@ -3985,7 +4006,7 @@ msgstr ""
 "Unable to move existing file to rubbish bin. Please try restarting your "
 "computer."
 
-#: ../dtop/aqt/overview.py:188
+#: ../dtop/aqt/overview.py:207
 msgid "Unbury"
 msgstr "Unbury"
 
@@ -4040,7 +4061,7 @@ msgstr "Uploading to AnkiWeb..."
 msgid "Used on cards but missing from media folder:"
 msgstr "Used on cards but missing from media folder:"
 
-#: ../dtop/aqt/profiles.py:335
+#: ../dtop/aqt/profiles.py:336
 msgid "User 1"
 msgstr "User 1"
 
@@ -4068,6 +4089,10 @@ msgid ""
 msgstr ""
 "Warning, cloze deletions will not work until you switch the type at the top "
 "to Cloze."
+
+#: ../dtop/aqt/overview.py:101
+msgid "What would you like to unbury?"
+msgstr "What would you like to unbury?"
 
 #: ../dtop/aqt/forms/preferences.py:220
 msgid "When adding, default to current deck"
@@ -4103,7 +4128,7 @@ msgstr ""
 msgid "You have a lot of decks. Please see %(a)s. %(b)s"
 msgstr "You have a lot of decks. Please see %(a)s. %(b)s"
 
-#: ../dtop/aqt/reviewer.py:678
+#: ../dtop/aqt/reviewer.py:682
 msgid "You haven't recorded your voice yet."
 msgstr "You haven't recorded your voice yet."
 
@@ -4222,7 +4247,7 @@ msgstr "cards"
 msgid "cards from the deck"
 msgstr "cards from the deck"
 
-#: ../dtop/aqt/forms/dyndconf.py:75
+#: ../dtop/aqt/forms/dyndconf.py:109 ../dtop/aqt/forms/dyndconf.py:113
 msgid "cards selected by"
 msgstr "cards selected by"
 
@@ -4253,7 +4278,7 @@ msgstr "deck life"
 msgid "duplicate"
 msgstr "duplicate"
 
-#: ../dtop/anki/collection.py:542
+#: ../dtop/anki/collection.py:584
 msgid "help"
 msgstr "help"
 
@@ -4273,43 +4298,43 @@ msgstr "hours past midnight"
 #, python-format
 msgid "in %s day"
 msgid_plural "in %s days"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "in %s day"
+msgstr[1] "in %s days"
 
 #: ../dtop/anki/utils.py:44
 #, python-format
 msgid "in %s hour"
 msgid_plural "in %s hours"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "in %s hour"
+msgstr[1] "in %s hours"
 
 #: ../dtop/anki/utils.py:45
 #, python-format
 msgid "in %s minute"
 msgid_plural "in %s minutes"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "in %s minute"
+msgstr[1] "in %s minutes"
 
 #: ../dtop/anki/utils.py:42
 #, python-format
 msgid "in %s month"
 msgid_plural "in %s months"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "in %s month"
+msgstr[1] "in %s months"
 
 #: ../dtop/anki/utils.py:46
 #, python-format
 msgid "in %s second"
 msgid_plural "in %s seconds"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "in %s second"
+msgstr[1] "in %s seconds"
 
 #: ../dtop/anki/utils.py:41
 #, python-format
 msgid "in %s year"
 msgid_plural "in %s years"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "in %s year"
+msgstr[1] "in %s years"
 
 #: ../dtop/aqt/forms/dconf.py:363
 msgid "lapses"

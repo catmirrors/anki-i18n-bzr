@@ -14,7 +14,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Anki Japanese Translation v0.2\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2017-12-22 21:48+1000\n"
+"POT-Creation-Date: 2018-01-14 19:45+1000\n"
 "PO-Revision-Date: 2017-10-28 13:09+0000\n"
 "Last-Translator: snowtimeglass <snowtimeglass@gmail.com>\n"
 "Language-Team: Jarvik7 <jarvik7@gmail.com>\n"
@@ -22,8 +22,8 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Launchpad-Export-Date: 2017-12-23 05:19+0000\n"
-"X-Generator: Launchpad (build 18521)\n"
+"X-Launchpad-Export-Date: 2018-01-15 04:39+0000\n"
+"X-Generator: Launchpad (build 18532)\n"
 "Language: ja_JP\n"
 
 #: ../dtop/aqt/clayout.py:200
@@ -138,13 +138,13 @@ msgid "%d group"
 msgid_plural "%d groups"
 msgstr[0] "%d グループ"
 
-#: ../dtop/anki/sync.py:777
+#: ../dtop/anki/sync.py:782
 #, python-format
 msgid "%d media change to upload"
 msgid_plural "%d media changes to upload"
 msgstr[0] "%d 個の変更したメディアをアップロードします。"
 
-#: ../dtop/anki/sync.py:824
+#: ../dtop/anki/sync.py:829
 #, python-format
 msgid "%d media file downloaded"
 msgid_plural "%d media files downloaded"
@@ -405,7 +405,7 @@ msgstr "(%s 正解)"
 msgid "(Note deleted)"
 msgstr ""
 
-#: ../dtop/anki/sched.py:1219
+#: ../dtop/anki/sched.py:1219 ../dtop/anki/schedv2.py:1303
 msgid "(end)"
 msgstr "(終了)"
 
@@ -771,6 +771,10 @@ msgstr "今日間違えたカード"
 msgid "Again count: %s"
 msgstr "忘却回数: %s"
 
+#: ../dtop/aqt/overview.py:98
+msgid "All Buried Cards"
+msgstr ""
+
 #: ../dtop/aqt/browser.py:1027
 msgid "All Card Types"
 msgstr "全てのカードタイプ"
@@ -859,7 +863,7 @@ msgstr "Anki"
 msgid "Anki 2.0 Deck"
 msgstr "Anki 2.0 デッキ"
 
-#: ../dtop/anki/exporting.py:309
+#: ../dtop/anki/exporting.py:312
 msgid "Anki Collection Package"
 msgstr "Anki コレクションパッケージ"
 
@@ -979,7 +983,7 @@ msgstr "本当に %s を削除しますか？"
 msgid "At least one card type is required."
 msgstr "最低一つのカードタイプが必要です。"
 
-#: ../dtop/aqt/deckconf.py:242 ../dtop/aqt/dyndeckconf.py:111
+#: ../dtop/aqt/deckconf.py:242 ../dtop/aqt/dyndeckconf.py:131
 msgid "At least one step is required."
 msgstr "最低でも一つのステップが必要です。"
 
@@ -1104,7 +1108,11 @@ msgstr "作成"
 msgid "Buried"
 msgstr "延期"
 
-#: ../dtop/aqt/reviewer.py:661 ../dtop/aqt/reviewer.py:667
+#: ../dtop/aqt/overview.py:97
+msgid "Buried Siblings"
+msgstr ""
+
+#: ../dtop/aqt/reviewer.py:665 ../dtop/aqt/reviewer.py:671
 msgid "Bury"
 msgstr "延期する"
 
@@ -1134,7 +1142,8 @@ msgstr ""
 "もし Anki がこのような文字をうまく識別できないときは、ここで入力してください。\n"
 "タブを使う時は \\t と入力します。"
 
-#: ../dtop/aqt/sound.py:20 ../dtop/aqt/sync.py:240 ../dtop/aqt/sync.py:260
+#: ../dtop/aqt/overview.py:99 ../dtop/aqt/sound.py:20 ../dtop/aqt/sync.py:240
+#: ../dtop/aqt/sync.py:260
 msgid "Cancel"
 msgstr "キャンセル"
 
@@ -1184,11 +1193,11 @@ msgstr "カードタイプ"
 msgid "Card Types for %s"
 msgstr "ノート「%s」が使用するカードタイプ"
 
-#: ../dtop/aqt/reviewer.py:664
+#: ../dtop/aqt/reviewer.py:668
 msgid "Card buried."
 msgstr "カードを延期しました。"
 
-#: ../dtop/aqt/reviewer.py:643
+#: ../dtop/aqt/reviewer.py:647
 msgid "Card suspended."
 msgstr "カードを保留しました"
 
@@ -1209,7 +1218,7 @@ msgstr "フィルターデッキには手動でカードを移動できません
 msgid "Cards in Plain Text"
 msgstr "テキストファイル形式のカード"
 
-#: ../dtop/aqt/overview.py:121
+#: ../dtop/aqt/overview.py:140
 msgid ""
 "Cards will be automatically returned to their original decks after you "
 "review them."
@@ -1358,7 +1367,7 @@ msgstr "コード:"
 msgid "Collection exported."
 msgstr "コレクションを書き出しました。"
 
-#: ../dtop/anki/collection.py:698
+#: ../dtop/anki/collection.py:740
 msgid "Collection is corrupt. Please see the manual."
 msgstr "コレクションが壊れています。マニュアルをご覧ください。"
 
@@ -1382,7 +1391,7 @@ msgstr "設定"
 msgid "Configure interface language and options"
 msgstr "インターフェイス言語とオプションを設定"
 
-#: ../dtop/anki/sched.py:1163
+#: ../dtop/anki/sched.py:1163 ../dtop/anki/schedv2.py:1238
 msgid "Congratulations! You have finished this deck for now."
 msgstr "おめでとうございます！このデッキの今日の課題を全て達成しました！"
 
@@ -1592,7 +1601,7 @@ msgstr "現在のデッキ"
 msgid "Current note type:"
 msgstr "現在のノートタイプ:"
 
-#: ../dtop/aqt/overview.py:185 ../dtop/aqt/forms/customstudy.py:92
+#: ../dtop/aqt/overview.py:204 ../dtop/aqt/forms/customstudy.py:92
 msgid "Custom Study"
 msgstr "カスタム学習"
 
@@ -1604,7 +1613,7 @@ msgstr "カスタム学習セッション"
 msgid "Cut"
 msgstr "カット"
 
-#: ../dtop/anki/collection.py:806
+#: ../dtop/anki/collection.py:848
 msgid "Database rebuilt and optimized."
 msgstr "データベースを再構築し最適化しました。"
 
@@ -1657,7 +1666,7 @@ msgid "Delays until reviews are shown again."
 msgstr "次に復習する予定"
 
 #: ../dtop/aqt/deckbrowser.py:210 ../dtop/aqt/deckconf.py:72
-#: ../dtop/aqt/models.py:39 ../dtop/aqt/reviewer.py:651
+#: ../dtop/aqt/models.py:39 ../dtop/aqt/reviewer.py:655
 #: ../dtop/aqt/forms/addons.py:69 ../dtop/aqt/forms/browser.py:310
 #: ../dtop/aqt/forms/fields.py:99 ../dtop/aqt/forms/profiles.py:72
 msgid "Delete"
@@ -1720,31 +1729,31 @@ msgstr "この使用されていないノートタイプを削除しますか？
 msgid "Delete unused media?"
 msgstr "この使用されていないメディアファイルを削除しますか？"
 
-#: ../dtop/anki/collection.py:759
+#: ../dtop/anki/collection.py:801
 #, python-format
 msgid "Deleted %d card with missing note."
 msgid_plural "Deleted %d cards with missing note."
 msgstr[0] "ノートがない %d 枚のカードを削除しました。"
 
-#: ../dtop/anki/collection.py:728
+#: ../dtop/anki/collection.py:770
 #, python-format
 msgid "Deleted %d card with missing template."
 msgid_plural "Deleted %d cards with missing template."
 msgstr[0] "テンプレートがない %d 枚のカードを削除しました。"
 
-#: ../dtop/anki/collection.py:704
+#: ../dtop/anki/collection.py:746
 #, python-format
 msgid "Deleted %d note with missing note type."
 msgid_plural "Deleted %d notes with missing note type."
 msgstr[0] "ノートタイプを設定していない %d 個のノートを削除しました。"
 
-#: ../dtop/anki/collection.py:750
+#: ../dtop/anki/collection.py:792
 #, python-format
 msgid "Deleted %d note with no cards."
 msgid_plural "Deleted %d notes with no cards."
 msgstr[0] "カードがない %d 個のノートを削除しました。"
 
-#: ../dtop/anki/collection.py:740
+#: ../dtop/anki/collection.py:782
 #, python-format
 msgid "Deleted %d note with wrong field count."
 msgid_plural "Deleted %d notes with wrong field count."
@@ -1754,7 +1763,7 @@ msgstr[0] "間違ったフィールド数を持つ %d 個のノートを削除�
 msgid "Deleted."
 msgstr "削除しました。"
 
-#: ../dtop/aqt/overview.py:124
+#: ../dtop/aqt/overview.py:143
 msgid ""
 "Deleting this deck from the deck list will return all remaining cards to "
 "their original deck."
@@ -1768,8 +1777,8 @@ msgstr "説明"
 msgid "Description to show on study screen (current deck only):"
 msgstr "学習画面に表示する説明 (現在選択中のデッキのみ):"
 
-#: ../dtop/aqt/forms/dyndconf.py:71 ../dtop/aqt/forms/editaddon.py:37
-#: ../dtop/aqt/forms/editcurrent.py:35
+#: ../dtop/aqt/forms/dyndconf.py:105 ../dtop/aqt/forms/editaddon.py:37
+#: ../dtop/aqt/forms/editcurrent.py:35 ../dtop/aqt/forms/progress.py:37
 msgid "Dialog"
 msgstr "ダイアログ"
 
@@ -1845,7 +1854,7 @@ msgstr "編集日"
 msgid "Editing Font"
 msgstr "フォントを編集"
 
-#: ../dtop/aqt/overview.py:183
+#: ../dtop/aqt/overview.py:202
 msgid "Empty"
 msgstr "空にする"
 
@@ -1853,7 +1862,7 @@ msgstr "空にする"
 msgid "Empty Cards..."
 msgstr "白紙カードをチェック"
 
-#: ../dtop/anki/collection.py:455
+#: ../dtop/anki/collection.py:497
 #, python-format
 msgid ""
 "Empty card numbers: %(c)s\n"
@@ -1872,6 +1881,10 @@ msgstr "白紙カードが見つかりました。[ツール] から [白紙カ�
 #, python-format
 msgid "Empty first field: %s"
 msgstr "最初のフィールドが空白：%s"
+
+#: ../dtop/aqt/forms/dyndconf.py:116
+msgid "Enable second filter"
+msgstr ""
 
 #: ../dtop/aqt/forms/browser.py:299
 msgid "End"
@@ -1930,7 +1943,7 @@ msgstr ""
 msgid "Error executing %s."
 msgstr "%s 実行中にエラーが発生しました。"
 
-#: ../dtop/anki/sound.py:286
+#: ../dtop/anki/sound.py:289
 #, python-format
 msgid "Error running %s"
 msgstr "%s を実行中にエラー"
@@ -2007,9 +2020,13 @@ msgstr "フィルター (&T)"
 msgid "File version unknown, trying import anyway."
 msgstr ""
 
-#: ../dtop/aqt/browser.py:997 ../dtop/aqt/forms/dyndconf.py:72
+#: ../dtop/aqt/browser.py:997 ../dtop/aqt/forms/dyndconf.py:106
 msgid "Filter"
 msgstr "フィルター"
+
+#: ../dtop/aqt/forms/dyndconf.py:110
+msgid "Filter 2"
+msgstr ""
 
 #: ../dtop/aqt/forms/browser.py:260
 msgid "Filter..."
@@ -2061,17 +2078,17 @@ msgstr "最初の復習"
 msgid "First field matched: %s"
 msgstr "最初のフィールドが一致しました: %s"
 
-#: ../dtop/anki/collection.py:768 ../dtop/anki/collection.py:779
+#: ../dtop/anki/collection.py:810 ../dtop/anki/collection.py:821
 #, python-format
 msgid "Fixed %d card with invalid properties."
 msgid_plural "Fixed %d cards with invalid properties."
 msgstr[0] "無効なプロパティを持っている %d 枚のカードを修正しました。"
 
-#: ../dtop/anki/collection.py:713
+#: ../dtop/anki/collection.py:755
 msgid "Fixed AnkiDroid deck override bug."
 msgstr "AnkiDroid のデッキの指定に関するバグを修正しました。"
 
-#: ../dtop/anki/collection.py:719
+#: ../dtop/anki/collection.py:761
 #, python-format
 msgid "Fixed note type: %s"
 msgstr "修正したノートタイプ: %s"
@@ -2464,7 +2481,7 @@ msgid "Learn: %(a)s, Review: %(b)s, Relearn: %(c)s, Filtered: %(d)s"
 msgstr "学習: %(a)s枚、復習: %(b)s枚、再学習: %(c)s枚、フィルター: %(d)s枚"
 
 #: ../dtop/anki/stats.py:583 ../dtop/aqt/browser.py:961
-#: ../dtop/aqt/overview.py:160
+#: ../dtop/aqt/overview.py:179
 msgid "Learning"
 msgstr "学習中"
 
@@ -2480,7 +2497,7 @@ msgstr "無駄なカードになる回数"
 msgid "Left"
 msgstr "左寄せ"
 
-#: ../dtop/aqt/forms/dyndconf.py:73
+#: ../dtop/aqt/forms/dyndconf.py:107 ../dtop/aqt/forms/dyndconf.py:111
 msgid "Limit to"
 msgstr "最大枚数"
 
@@ -2519,6 +2536,10 @@ msgstr "ノートタイプを管理..."
 #: ../dtop/aqt/browser.py:1016 ../dtop/aqt/forms/dconf.py:339
 msgid "Manage..."
 msgstr "ノートタイプを管理..."
+
+#: ../dtop/aqt/overview.py:96
+msgid "Manually Buried Cards"
+msgstr ""
 
 #: ../dtop/aqt/importing.py:33
 #, python-format
@@ -2618,7 +2639,7 @@ msgid "Network"
 msgstr "ネットワーク"
 
 #: ../dtop/aqt/browser.py:960 ../dtop/aqt/deckbrowser.py:132
-#: ../dtop/aqt/overview.py:159
+#: ../dtop/aqt/overview.py:178
 msgid "New"
 msgstr "新規"
 
@@ -2677,7 +2698,7 @@ msgstr "フラグなし"
 msgid "No cards are due yet."
 msgstr "期日に達したカードはありません。"
 
-#: ../dtop/aqt/customstudy.py:167
+#: ../dtop/aqt/customstudy.py:163
 msgid "No cards matched the criteria you provided."
 msgstr "指定した条件に一致するカードはありませんでした。"
 
@@ -2714,17 +2735,17 @@ msgstr "ノートタイプ"
 msgid "Note Types"
 msgstr "ノートタイプ"
 
-#: ../dtop/aqt/reviewer.py:656
+#: ../dtop/aqt/reviewer.py:660
 #, python-format
 msgid "Note and its %d card deleted."
 msgid_plural "Note and its %d cards deleted."
 msgstr[0] "ノートと %d 枚のカードを削除しました。"
 
-#: ../dtop/aqt/reviewer.py:670
+#: ../dtop/aqt/reviewer.py:674
 msgid "Note buried."
 msgstr "ノートを延期しました。"
 
-#: ../dtop/aqt/reviewer.py:637
+#: ../dtop/aqt/reviewer.py:641
 msgid "Note suspended."
 msgstr "ノートを保留しました。"
 
@@ -2807,8 +2828,8 @@ msgstr "追加条件:"
 
 #: ../dtop/aqt/clayout.py:87 ../dtop/aqt/deckbrowser.py:206
 #: ../dtop/aqt/deckconf.py:23 ../dtop/aqt/dyndeckconf.py:23
-#: ../dtop/aqt/overview.py:179 ../dtop/aqt/reviewer.py:587
-#: ../dtop/aqt/forms/dyndconf.py:76 ../dtop/aqt/forms/fields.py:105
+#: ../dtop/aqt/overview.py:198 ../dtop/aqt/reviewer.py:587
+#: ../dtop/aqt/forms/dyndconf.py:114 ../dtop/aqt/forms/fields.py:105
 msgid "Options"
 msgstr "オプション"
 
@@ -2897,7 +2918,7 @@ msgid ""
 "audio device."
 msgstr "マイクを接続して、他のプログラムがオーディオデバイスを使用していないことを確認してください。"
 
-#: ../dtop/anki/collection.py:541
+#: ../dtop/anki/collection.py:583
 #, python-format
 msgid "Please edit this note and add some cloze deletions. (%s)"
 msgstr "このノートを編集して、穴埋めを追加してください。(%s)"
@@ -2987,7 +3008,7 @@ msgid_plural "Processed %d media files"
 msgstr[0] ""
 msgstr[1] ""
 
-#: ../dtop/aqt/progress.py:105
+#: ../dtop/aqt/progress.py:111
 msgid "Processing..."
 msgstr "処理中..."
 
@@ -3034,7 +3055,7 @@ msgstr "ランダムに並べ替える"
 msgid "Rating"
 msgstr "評価"
 
-#: ../dtop/aqt/dyndeckconf.py:20 ../dtop/aqt/overview.py:182
+#: ../dtop/aqt/dyndeckconf.py:20 ../dtop/aqt/overview.py:201
 msgid "Rebuild"
 msgstr "再構築"
 
@@ -3150,7 +3171,7 @@ msgstr "スケジュール変更"
 msgid "Reschedule"
 msgstr "次の解答時刻を再計算"
 
-#: ../dtop/aqt/forms/dyndconf.py:77
+#: ../dtop/aqt/forms/dyndconf.py:115
 msgid "Reschedule cards based on my answers in this deck"
 msgstr "このデッキの解答に基づいてカードをスケジュールし直す"
 
@@ -3171,7 +3192,7 @@ msgstr "バックアップされたコレクションの復元"
 msgid "Reverted to state prior to '%s'."
 msgstr "「%s」より前の状態に戻りました。"
 
-#: ../dtop/anki/collection.py:622 ../dtop/aqt/browser.py:962
+#: ../dtop/anki/collection.py:664 ../dtop/aqt/browser.py:962
 #: ../dtop/aqt/browser.py:1138
 msgid "Review"
 msgstr "復習"
@@ -3240,7 +3261,7 @@ msgid "Scope: %s"
 msgstr "範囲: %s"
 
 #: ../dtop/aqt/browser.py:1734 ../dtop/aqt/forms/browser.py:257
-#: ../dtop/aqt/forms/dyndconf.py:74
+#: ../dtop/aqt/forms/dyndconf.py:108 ../dtop/aqt/forms/dyndconf.py:112
 msgid "Search"
 msgstr "検索"
 
@@ -3309,7 +3330,7 @@ msgstr "既存のカードの順序を移動する"
 
 #: ../dtop/aqt/browser.py:1245 ../dtop/aqt/browser.py:1263
 #: ../dtop/aqt/deckbrowser.py:286 ../dtop/aqt/main.py:551
-#: ../dtop/aqt/overview.py:192 ../dtop/aqt/reviewer.py:473
+#: ../dtop/aqt/overview.py:211 ../dtop/aqt/reviewer.py:473
 #: ../dtop/aqt/reviewer.py:484 ../dtop/aqt/reviewer.py:542
 #: ../dtop/aqt/toolbar.py:33 ../dtop/aqt/toolbar.py:34
 #: ../dtop/aqt/toolbar.py:35 ../dtop/aqt/toolbar.py:36
@@ -3388,7 +3409,7 @@ msgstr "サイドバー"
 msgid "Size:"
 msgstr "サイズ:"
 
-#: ../dtop/anki/sched.py:1186
+#: ../dtop/anki/sched.py:1186 ../dtop/anki/schedv2.py:1261
 msgid "Some related or buried cards were delayed until a later session."
 msgstr "以後のセッションに先送りした関連カードや延期したカードがあります。"
 
@@ -3445,7 +3466,7 @@ msgstr "間隔:"
 msgid "Steps (in minutes)"
 msgstr "学習ステップ（分間）"
 
-#: ../dtop/aqt/deckconf.py:239 ../dtop/aqt/dyndeckconf.py:108
+#: ../dtop/aqt/deckconf.py:239 ../dtop/aqt/dyndeckconf.py:128
 msgid "Steps must be numbers."
 msgstr "学習ステップは数字で指定してください。"
 
@@ -3474,7 +3495,7 @@ msgstr "デッキを学習する"
 msgid "Study Deck..."
 msgstr "デッキを学習する..."
 
-#: ../dtop/aqt/overview.py:162
+#: ../dtop/aqt/overview.py:181
 msgid "Study Now"
 msgstr "学習する"
 
@@ -3502,7 +3523,7 @@ msgstr "Supermemo 用の XML 形式 (*.xml)"
 msgid "Superscript (Ctrl++)"
 msgstr "上付き文字 (Ctrl++)"
 
-#: ../dtop/aqt/reviewer.py:634 ../dtop/aqt/reviewer.py:641
+#: ../dtop/aqt/reviewer.py:638 ../dtop/aqt/reviewer.py:645
 msgid "Suspend"
 msgstr "保留"
 
@@ -3672,7 +3693,7 @@ msgstr ""
 msgid "The provided file is not a valid .apkg file."
 msgstr "指定したファイルは正当な .apkg ファイルではありません。"
 
-#: ../dtop/aqt/dyndeckconf.py:81
+#: ../dtop/aqt/dyndeckconf.py:101
 msgid ""
 "The provided search did not match any cards. Would you like to revise it?"
 msgstr "指定した検索項目は、どのカードにも一致しませんでした。検索項目を変えてみてください。"
@@ -3691,7 +3712,7 @@ msgstr ""
 msgid "The time taken to answer the questions."
 msgstr "解答にかかった時間"
 
-#: ../dtop/anki/sched.py:1176
+#: ../dtop/anki/sched.py:1176 ../dtop/anki/schedv2.py:1251
 msgid ""
 "There are more new cards available, but the daily limit has been\n"
 "reached. You can increase the limit in the options, but please\n"
@@ -3733,7 +3754,7 @@ msgstr ""
 msgid "This file exists. Are you sure you want to overwrite it?"
 msgstr "このファイルは既に存在します。上書きしますか。"
 
-#: ../dtop/aqt/profiles.py:337
+#: ../dtop/aqt/profiles.py:338
 #, python-format
 msgid ""
 "This folder stores all of your Anki data in a single location,\n"
@@ -3747,7 +3768,7 @@ msgstr ""
 "\n"
 "%s\n"
 
-#: ../dtop/aqt/overview.py:119
+#: ../dtop/aqt/overview.py:138
 msgid "This is a special deck for studying outside of the normal schedule."
 msgstr "これは標準のスケジュールから外れて学習する特別なデッキです。"
 
@@ -3775,7 +3796,7 @@ msgstr "時間"
 msgid "Timebox time limit"
 msgstr "タイムボックスの時間枠"
 
-#: ../dtop/aqt/overview.py:161
+#: ../dtop/aqt/overview.py:180
 msgid "To Review"
 msgstr "復習"
 
@@ -3797,11 +3818,11 @@ msgstr ""
 "[ノートタイプを変更]から、穴埋め問題に対応したノートタイプを選択してください。（Ankiインストール時から付属しているノートタイプのうちでは、「Cloz"
 "e」が穴埋め問題に対応しています。）"
 
-#: ../dtop/anki/sched.py:1183
+#: ../dtop/anki/sched.py:1183 ../dtop/anki/schedv2.py:1258
 msgid "To see them now, click the Unbury button below."
 msgstr "今すぐ表示するには、下にある [延期を解除] ボタンを押してください。"
 
-#: ../dtop/anki/sched.py:1189
+#: ../dtop/anki/sched.py:1189 ../dtop/anki/schedv2.py:1264
 msgid ""
 "To study outside of the normal schedule, click the Custom Study button below."
 msgstr "標準のスケジュールから外れて学習するには、下の [カスタム学習] ボタンを押してください。"
@@ -3810,7 +3831,7 @@ msgstr "標準のスケジュールから外れて学習するには、下の [�
 msgid "Today"
 msgstr "今日"
 
-#: ../dtop/anki/sched.py:1171
+#: ../dtop/anki/sched.py:1171 ../dtop/anki/schedv2.py:1246
 msgid ""
 "Today's review limit has been reached, but there are still cards\n"
 "waiting to be reviewed. For optimum memory, consider increasing\n"
@@ -3871,7 +3892,7 @@ msgid ""
 "Unable to move existing file to trash - please try restarting your computer."
 msgstr "ファイルをゴミ箱に移動することができません。コンピューターを再起動してみてください。"
 
-#: ../dtop/aqt/overview.py:188
+#: ../dtop/aqt/overview.py:207
 msgid "Unbury"
 msgstr "延期を解除"
 
@@ -3926,7 +3947,7 @@ msgstr "AnkiWeb にアップロード中..."
 msgid "Used on cards but missing from media folder:"
 msgstr "カードに使用中で、メディアフォルダーに存在しないファイル:"
 
-#: ../dtop/aqt/profiles.py:335
+#: ../dtop/aqt/profiles.py:336
 msgid "User 1"
 msgstr "ユーザー 1"
 
@@ -3952,6 +3973,10 @@ msgid ""
 "Warning, cloze deletions will not work until you switch the type at the top "
 "to Cloze."
 msgstr "注意: 穴埋め問題は上部にある「ノートタイプ」の設定を「Cloze」（穴埋め）タイプに変更するまで機能しません。"
+
+#: ../dtop/aqt/overview.py:101
+msgid "What would you like to unbury?"
+msgstr ""
 
 #: ../dtop/aqt/forms/preferences.py:220
 msgid "When adding, default to current deck"
@@ -3983,7 +4008,7 @@ msgstr "穴埋め問題のノートタイプがありますが、穴埋め問題
 msgid "You have a lot of decks. Please see %(a)s. %(b)s"
 msgstr "デッキの数が多いようです。%(a)s をご覧ください。%(b)s"
 
-#: ../dtop/aqt/reviewer.py:678
+#: ../dtop/aqt/reviewer.py:682
 msgid "You haven't recorded your voice yet."
 msgstr "まだ録音してません。"
 
@@ -4085,7 +4110,7 @@ msgstr "枚のカード"
 msgid "cards from the deck"
 msgstr "選択中のデッキから取得"
 
-#: ../dtop/aqt/forms/dyndconf.py:75
+#: ../dtop/aqt/forms/dyndconf.py:109 ../dtop/aqt/forms/dyndconf.py:113
 msgid "cards selected by"
 msgstr "枚。出題方法："
 
@@ -4116,7 +4141,7 @@ msgstr "全期間"
 msgid "duplicate"
 msgstr "重複"
 
-#: ../dtop/anki/collection.py:542
+#: ../dtop/anki/collection.py:584
 msgid "help"
 msgstr "ヘルプ"
 

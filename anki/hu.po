@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: anki\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2017-12-22 21:48+1000\n"
+"POT-Creation-Date: 2018-01-14 19:45+1000\n"
 "PO-Revision-Date: 2016-08-20 20:53+0000\n"
 "Last-Translator: Adam <Unknown>\n"
 "Language-Team: Hungarian <hu@li.org>\n"
@@ -15,8 +15,8 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Launchpad-Export-Date: 2017-12-23 05:18+0000\n"
-"X-Generator: Launchpad (build 18521)\n"
+"X-Launchpad-Export-Date: 2018-01-15 04:38+0000\n"
+"X-Generator: Launchpad (build 18532)\n"
 "Language: hu\n"
 
 #: ../dtop/aqt/clayout.py:200
@@ -140,14 +140,14 @@ msgid_plural "%d groups"
 msgstr[0] "%d csoport"
 msgstr[1] "%d csoport"
 
-#: ../dtop/anki/sync.py:777
+#: ../dtop/anki/sync.py:782
 #, python-format
 msgid "%d media change to upload"
 msgid_plural "%d media changes to upload"
 msgstr[0] "Feltöltendő %d megváltozott médiafájl"
 msgstr[1] "Feltöltendő %d megváltozott médiafájl"
 
-#: ../dtop/anki/sync.py:824
+#: ../dtop/anki/sync.py:829
 #, python-format
 msgid "%d media file downloaded"
 msgid_plural "%d media files downloaded"
@@ -425,7 +425,7 @@ msgstr "(%s helyes)"
 msgid "(Note deleted)"
 msgstr ""
 
-#: ../dtop/anki/sched.py:1219
+#: ../dtop/anki/sched.py:1219 ../dtop/anki/schedv2.py:1303
 msgid "(end)"
 msgstr "(vége)"
 
@@ -783,6 +783,10 @@ msgstr "Mai „újra” értékelésűek"
 msgid "Again count: %s"
 msgstr "„Újra” válaszok száma: %s"
 
+#: ../dtop/aqt/overview.py:98
+msgid "All Buried Cards"
+msgstr ""
+
 #: ../dtop/aqt/browser.py:1027
 msgid "All Card Types"
 msgstr ""
@@ -870,7 +874,7 @@ msgstr "Anki"
 msgid "Anki 2.0 Deck"
 msgstr "Anki 2.0-ban készült csomag"
 
-#: ../dtop/anki/exporting.py:309
+#: ../dtop/anki/exporting.py:312
 msgid "Anki Collection Package"
 msgstr ""
 
@@ -1001,7 +1005,7 @@ msgstr "Valóban törölni akarod ezt: %s ?"
 msgid "At least one card type is required."
 msgstr "Legalább egy kártyatípus szükséges."
 
-#: ../dtop/aqt/deckconf.py:242 ../dtop/aqt/dyndeckconf.py:111
+#: ../dtop/aqt/deckconf.py:242 ../dtop/aqt/dyndeckconf.py:131
 msgid "At least one step is required."
 msgstr "Legalább egy lépés szükséges"
 
@@ -1127,7 +1131,11 @@ msgstr "Összeállítás"
 msgid "Buried"
 msgstr ""
 
-#: ../dtop/aqt/reviewer.py:661 ../dtop/aqt/reviewer.py:667
+#: ../dtop/aqt/overview.py:97
+msgid "Buried Siblings"
+msgstr ""
+
+#: ../dtop/aqt/reviewer.py:665 ../dtop/aqt/reviewer.py:671
 msgid "Bury"
 msgstr "Félretevés"
 
@@ -1157,7 +1165,8 @@ msgstr ""
 "a tabulátort, a vesszőt stb. Ha rosszul ismerné fel, akkor itt megadhatod.\n"
 "A tabulátort a \\t jelöli."
 
-#: ../dtop/aqt/sound.py:20 ../dtop/aqt/sync.py:240 ../dtop/aqt/sync.py:260
+#: ../dtop/aqt/overview.py:99 ../dtop/aqt/sound.py:20 ../dtop/aqt/sync.py:240
+#: ../dtop/aqt/sync.py:260
 msgid "Cancel"
 msgstr "Mégsem"
 
@@ -1207,11 +1216,11 @@ msgstr "Kártyatípusok"
 msgid "Card Types for %s"
 msgstr "Kártyatípusok ehhez: %s"
 
-#: ../dtop/aqt/reviewer.py:664
+#: ../dtop/aqt/reviewer.py:668
 msgid "Card buried."
 msgstr "Kártya félretéve."
 
-#: ../dtop/aqt/reviewer.py:643
+#: ../dtop/aqt/reviewer.py:647
 msgid "Card suspended."
 msgstr "Kártya felfüggesztve."
 
@@ -1232,7 +1241,7 @@ msgstr "A kártyákat nem lehet kézzel a szűrt csomagba tenni."
 msgid "Cards in Plain Text"
 msgstr "Kártyák egyszerű szövegként"
 
-#: ../dtop/aqt/overview.py:121
+#: ../dtop/aqt/overview.py:140
 msgid ""
 "Cards will be automatically returned to their original decks after you "
 "review them."
@@ -1383,7 +1392,7 @@ msgstr "Kód:"
 msgid "Collection exported."
 msgstr ""
 
-#: ../dtop/anki/collection.py:698
+#: ../dtop/anki/collection.py:740
 msgid "Collection is corrupt. Please see the manual."
 msgstr "A gyűjtemény sérült. Kérlek, tekintsd meg az útmutatót."
 
@@ -1407,7 +1416,7 @@ msgstr ""
 msgid "Configure interface language and options"
 msgstr "Felület nyelvének és beállításainak módosítása"
 
-#: ../dtop/anki/sched.py:1163
+#: ../dtop/anki/sched.py:1163 ../dtop/anki/schedv2.py:1238
 msgid "Congratulations! You have finished this deck for now."
 msgstr "Gratulálok! Mára végeztél ezzel a csomaggal."
 
@@ -1620,7 +1629,7 @@ msgstr "Aktuális csomag"
 msgid "Current note type:"
 msgstr "Aktuális jegyzettípus:"
 
-#: ../dtop/aqt/overview.py:185 ../dtop/aqt/forms/customstudy.py:92
+#: ../dtop/aqt/overview.py:204 ../dtop/aqt/forms/customstudy.py:92
 msgid "Custom Study"
 msgstr "Egyéni tanulás"
 
@@ -1632,7 +1641,7 @@ msgstr "Egyéni tanulásmenet"
 msgid "Cut"
 msgstr "Kivágás"
 
-#: ../dtop/anki/collection.py:806
+#: ../dtop/anki/collection.py:848
 msgid "Database rebuilt and optimized."
 msgstr "Adatbázis újraépítve és optimalizálva."
 
@@ -1686,7 +1695,7 @@ msgid "Delays until reviews are shown again."
 msgstr "A következő ismétlésig hátralevő idő"
 
 #: ../dtop/aqt/deckbrowser.py:210 ../dtop/aqt/deckconf.py:72
-#: ../dtop/aqt/models.py:39 ../dtop/aqt/reviewer.py:651
+#: ../dtop/aqt/models.py:39 ../dtop/aqt/reviewer.py:655
 #: ../dtop/aqt/forms/addons.py:69 ../dtop/aqt/forms/browser.py:310
 #: ../dtop/aqt/forms/fields.py:99 ../dtop/aqt/forms/profiles.py:72
 msgid "Delete"
@@ -1749,35 +1758,35 @@ msgstr "Törlöd ezt a nem használt jegyzettípust?"
 msgid "Delete unused media?"
 msgstr "Töröljem a nem használt médiaállományokat?"
 
-#: ../dtop/anki/collection.py:759
+#: ../dtop/anki/collection.py:801
 #, python-format
 msgid "Deleted %d card with missing note."
 msgid_plural "Deleted %d cards with missing note."
 msgstr[0] "%d jegyzet nélküli kártya törölve"
 msgstr[1] "%d jegyzet nélküli kártya törölve"
 
-#: ../dtop/anki/collection.py:728
+#: ../dtop/anki/collection.py:770
 #, python-format
 msgid "Deleted %d card with missing template."
 msgid_plural "Deleted %d cards with missing template."
 msgstr[0] "%d sablon nélküli kártya törölve."
 msgstr[1] "%d sablon nélküli kártya törölve."
 
-#: ../dtop/anki/collection.py:704
+#: ../dtop/anki/collection.py:746
 #, python-format
 msgid "Deleted %d note with missing note type."
 msgid_plural "Deleted %d notes with missing note type."
 msgstr[0] "%d jegyzettípus nélküli jegyzet törölve."
 msgstr[1] "%d jegyzettípus nélküli jegyzet törölve."
 
-#: ../dtop/anki/collection.py:750
+#: ../dtop/anki/collection.py:792
 #, python-format
 msgid "Deleted %d note with no cards."
 msgid_plural "Deleted %d notes with no cards."
 msgstr[0] "%d kártya nélküli jegyzet törölve."
 msgstr[1] "%d kártya nélküli jegyzet törölve."
 
-#: ../dtop/anki/collection.py:740
+#: ../dtop/anki/collection.py:782
 #, python-format
 msgid "Deleted %d note with wrong field count."
 msgid_plural "Deleted %d notes with wrong field count."
@@ -1788,7 +1797,7 @@ msgstr[1] "%d jegyzet törölve, amelyeken a mezők száma tévesen szerepelt."
 msgid "Deleted."
 msgstr "Törölve."
 
-#: ../dtop/aqt/overview.py:124
+#: ../dtop/aqt/overview.py:143
 msgid ""
 "Deleting this deck from the deck list will return all remaining cards to "
 "their original deck."
@@ -1804,8 +1813,8 @@ msgstr "Leírás"
 msgid "Description to show on study screen (current deck only):"
 msgstr "A tanulási képernyőn megjelenő leírás (csak az aktuális csomagnál):"
 
-#: ../dtop/aqt/forms/dyndconf.py:71 ../dtop/aqt/forms/editaddon.py:37
-#: ../dtop/aqt/forms/editcurrent.py:35
+#: ../dtop/aqt/forms/dyndconf.py:105 ../dtop/aqt/forms/editaddon.py:37
+#: ../dtop/aqt/forms/editcurrent.py:35 ../dtop/aqt/forms/progress.py:37
 msgid "Dialog"
 msgstr "Párbeszéd"
 
@@ -1881,7 +1890,7 @@ msgstr "Szerkesztve"
 msgid "Editing Font"
 msgstr "Szerkesztési betűtípus"
 
-#: ../dtop/aqt/overview.py:183
+#: ../dtop/aqt/overview.py:202
 msgid "Empty"
 msgstr "Kiürítés"
 
@@ -1889,7 +1898,7 @@ msgstr "Kiürítés"
 msgid "Empty Cards..."
 msgstr "&Üres kártyák..."
 
-#: ../dtop/anki/collection.py:455
+#: ../dtop/anki/collection.py:497
 #, python-format
 msgid ""
 "Empty card numbers: %(c)s\n"
@@ -1910,6 +1919,10 @@ msgstr ""
 #, python-format
 msgid "Empty first field: %s"
 msgstr "Üres az első mezője: %s"
+
+#: ../dtop/aqt/forms/dyndconf.py:116
+msgid "Enable second filter"
+msgstr ""
 
 #: ../dtop/aqt/forms/browser.py:299
 msgid "End"
@@ -1967,7 +1980,7 @@ msgstr ""
 msgid "Error executing %s."
 msgstr "Hiba ennek végrehajtása során: %s"
 
-#: ../dtop/anki/sound.py:286
+#: ../dtop/anki/sound.py:289
 #, python-format
 msgid "Error running %s"
 msgstr "Hiba %s futtatásakor"
@@ -2044,9 +2057,13 @@ msgstr ""
 msgid "File version unknown, trying import anyway."
 msgstr ""
 
-#: ../dtop/aqt/browser.py:997 ../dtop/aqt/forms/dyndconf.py:72
+#: ../dtop/aqt/browser.py:997 ../dtop/aqt/forms/dyndconf.py:106
 msgid "Filter"
 msgstr "Szűrő"
+
+#: ../dtop/aqt/forms/dyndconf.py:110
+msgid "Filter 2"
+msgstr ""
 
 #: ../dtop/aqt/forms/browser.py:260
 msgid "Filter..."
@@ -2098,18 +2115,18 @@ msgstr "Első ismétlés"
 msgid "First field matched: %s"
 msgstr "Az első mező megegyezik: %s"
 
-#: ../dtop/anki/collection.py:768 ../dtop/anki/collection.py:779
+#: ../dtop/anki/collection.py:810 ../dtop/anki/collection.py:821
 #, python-format
 msgid "Fixed %d card with invalid properties."
 msgid_plural "Fixed %d cards with invalid properties."
 msgstr[0] "%d érvénytelen tulajdonságú kártya javítva."
 msgstr[1] "%d érvénytelen tulajdonságú kártya javítva."
 
-#: ../dtop/anki/collection.py:713
+#: ../dtop/anki/collection.py:755
 msgid "Fixed AnkiDroid deck override bug."
 msgstr "Az AnkiDroid általi csomag-felülírás hibája javítva."
 
-#: ../dtop/anki/collection.py:719
+#: ../dtop/anki/collection.py:761
 #, python-format
 msgid "Fixed note type: %s"
 msgstr "Javított jegyzettípus: %s"
@@ -2513,7 +2530,7 @@ msgstr ""
 "Tanulás: %(a)s, ismétlés: %(b)s, újratanulás: %(c)s, szűrtek száma: %(d)s"
 
 #: ../dtop/anki/stats.py:583 ../dtop/aqt/browser.py:961
-#: ../dtop/aqt/overview.py:160
+#: ../dtop/aqt/overview.py:179
 msgid "Learning"
 msgstr "Tanulás"
 
@@ -2529,7 +2546,7 @@ msgstr "Mumus-szavak küszöbértéke"
 msgid "Left"
 msgstr "Bal"
 
-#: ../dtop/aqt/forms/dyndconf.py:73
+#: ../dtop/aqt/forms/dyndconf.py:107 ../dtop/aqt/forms/dyndconf.py:111
 msgid "Limit to"
 msgstr "Legfeljebb"
 
@@ -2567,6 +2584,10 @@ msgstr "&Jegyzettípusok kezelése..."
 
 #: ../dtop/aqt/browser.py:1016 ../dtop/aqt/forms/dconf.py:339
 msgid "Manage..."
+msgstr ""
+
+#: ../dtop/aqt/overview.py:96
+msgid "Manually Buried Cards"
 msgstr ""
 
 #: ../dtop/aqt/importing.py:33
@@ -2667,7 +2688,7 @@ msgid "Network"
 msgstr "Hálózat"
 
 #: ../dtop/aqt/browser.py:960 ../dtop/aqt/deckbrowser.py:132
-#: ../dtop/aqt/overview.py:159
+#: ../dtop/aqt/overview.py:178
 msgid "New"
 msgstr "Új"
 
@@ -2726,7 +2747,7 @@ msgstr ""
 msgid "No cards are due yet."
 msgstr "Egyetlen kártya sem esedékes még."
 
-#: ../dtop/aqt/customstudy.py:167
+#: ../dtop/aqt/customstudy.py:163
 msgid "No cards matched the criteria you provided."
 msgstr "A megadott feltételeknek egyetlen kártya sem felelt meg."
 
@@ -2763,18 +2784,18 @@ msgstr "Jegyzettípus"
 msgid "Note Types"
 msgstr "Jegyzettípusok"
 
-#: ../dtop/aqt/reviewer.py:656
+#: ../dtop/aqt/reviewer.py:660
 #, python-format
 msgid "Note and its %d card deleted."
 msgid_plural "Note and its %d cards deleted."
 msgstr[0] "A jegyzet és a hozzá tartozó %d kártya törölve."
 msgstr[1] "A jegyzet és a hozzá tartozó %d kártya törölve."
 
-#: ../dtop/aqt/reviewer.py:670
+#: ../dtop/aqt/reviewer.py:674
 msgid "Note buried."
 msgstr "Jegyzet félretéve"
 
-#: ../dtop/aqt/reviewer.py:637
+#: ../dtop/aqt/reviewer.py:641
 msgid "Note suspended."
 msgstr "Jegyzet felfüggesztve"
 
@@ -2863,8 +2884,8 @@ msgstr "Felső határ (nem kötelező):"
 
 #: ../dtop/aqt/clayout.py:87 ../dtop/aqt/deckbrowser.py:206
 #: ../dtop/aqt/deckconf.py:23 ../dtop/aqt/dyndeckconf.py:23
-#: ../dtop/aqt/overview.py:179 ../dtop/aqt/reviewer.py:587
-#: ../dtop/aqt/forms/dyndconf.py:76 ../dtop/aqt/forms/fields.py:105
+#: ../dtop/aqt/overview.py:198 ../dtop/aqt/reviewer.py:587
+#: ../dtop/aqt/forms/dyndconf.py:114 ../dtop/aqt/forms/fields.py:105
 msgid "Options"
 msgstr "Beállítások"
 
@@ -2955,7 +2976,7 @@ msgstr ""
 "Kérlek, csatlakoztass mikrofont a géphez, és győződj meg róla, hogy más "
 "program nem használja a hangeszközt."
 
-#: ../dtop/anki/collection.py:541
+#: ../dtop/anki/collection.py:583
 #, python-format
 msgid "Please edit this note and add some cloze deletions. (%s)"
 msgstr "Kérlek, módosítsd ezt a jegyzetet: adj hozzá lyukas szöveget. (%s)"
@@ -3049,7 +3070,7 @@ msgid_plural "Processed %d media files"
 msgstr[0] "%d médiafájl feldolgozva"
 msgstr[1] "%d médiafájl feldolgozva"
 
-#: ../dtop/aqt/progress.py:105
+#: ../dtop/aqt/progress.py:111
 msgid "Processing..."
 msgstr "Feldolgozás…"
 
@@ -3096,7 +3117,7 @@ msgstr "Véletlenszerű sorrend"
 msgid "Rating"
 msgstr "Értékelés"
 
-#: ../dtop/aqt/dyndeckconf.py:20 ../dtop/aqt/overview.py:182
+#: ../dtop/aqt/dyndeckconf.py:20 ../dtop/aqt/overview.py:201
 msgid "Rebuild"
 msgstr "Újraépítés"
 
@@ -3214,7 +3235,7 @@ msgstr "Átütemezés"
 msgid "Reschedule"
 msgstr "Átütemezés"
 
-#: ../dtop/aqt/forms/dyndconf.py:77
+#: ../dtop/aqt/forms/dyndconf.py:115
 msgid "Reschedule cards based on my answers in this deck"
 msgstr "Kártyák átütemezése az e csomagban adott válaszaimnak megfelelően"
 
@@ -3235,7 +3256,7 @@ msgstr ""
 msgid "Reverted to state prior to '%s'."
 msgstr "'%s' előtti állapotba visszaállítva"
 
-#: ../dtop/anki/collection.py:622 ../dtop/aqt/browser.py:962
+#: ../dtop/anki/collection.py:664 ../dtop/aqt/browser.py:962
 #: ../dtop/aqt/browser.py:1138
 msgid "Review"
 msgstr "Ismétlés"
@@ -3304,7 +3325,7 @@ msgid "Scope: %s"
 msgstr "Hatókör: %s"
 
 #: ../dtop/aqt/browser.py:1734 ../dtop/aqt/forms/browser.py:257
-#: ../dtop/aqt/forms/dyndconf.py:74
+#: ../dtop/aqt/forms/dyndconf.py:108 ../dtop/aqt/forms/dyndconf.py:112
 msgid "Search"
 msgstr "Keresés"
 
@@ -3378,7 +3399,7 @@ msgstr "Meglévő kártyák eltolása"
 
 #: ../dtop/aqt/browser.py:1245 ../dtop/aqt/browser.py:1263
 #: ../dtop/aqt/deckbrowser.py:286 ../dtop/aqt/main.py:551
-#: ../dtop/aqt/overview.py:192 ../dtop/aqt/reviewer.py:473
+#: ../dtop/aqt/overview.py:211 ../dtop/aqt/reviewer.py:473
 #: ../dtop/aqt/reviewer.py:484 ../dtop/aqt/reviewer.py:542
 #: ../dtop/aqt/toolbar.py:33 ../dtop/aqt/toolbar.py:34
 #: ../dtop/aqt/toolbar.py:35 ../dtop/aqt/toolbar.py:36
@@ -3457,7 +3478,7 @@ msgstr ""
 msgid "Size:"
 msgstr "Méret:"
 
-#: ../dtop/anki/sched.py:1186
+#: ../dtop/anki/sched.py:1186 ../dtop/anki/schedv2.py:1261
 msgid "Some related or buried cards were delayed until a later session."
 msgstr "Egyes kapcsolódó vagy félretett kártyákat későbbre halasztottunk."
 
@@ -3517,7 +3538,7 @@ msgstr "Lépés:"
 msgid "Steps (in minutes)"
 msgstr "Lépések (percben)"
 
-#: ../dtop/aqt/deckconf.py:239 ../dtop/aqt/dyndeckconf.py:108
+#: ../dtop/aqt/deckconf.py:239 ../dtop/aqt/dyndeckconf.py:128
 msgid "Steps must be numbers."
 msgstr "A lépéseknek számoknak kell lenniük."
 
@@ -3546,7 +3567,7 @@ msgstr "Tanulócsomag"
 msgid "Study Deck..."
 msgstr "Tanuló&csomag..."
 
-#: ../dtop/aqt/overview.py:162
+#: ../dtop/aqt/overview.py:181
 msgid "Study Now"
 msgstr "Kezdjük!"
 
@@ -3574,7 +3595,7 @@ msgstr "XML-be exportált Supermemo-fájl (*.xml)"
 msgid "Superscript (Ctrl++)"
 msgstr ""
 
-#: ../dtop/aqt/reviewer.py:634 ../dtop/aqt/reviewer.py:641
+#: ../dtop/aqt/reviewer.py:638 ../dtop/aqt/reviewer.py:645
 msgid "Suspend"
 msgstr "Felfüggesztés"
 
@@ -3752,7 +3773,7 @@ msgstr ""
 msgid "The provided file is not a valid .apkg file."
 msgstr "A megadott fájl nem érvényes .apkg állomány."
 
-#: ../dtop/aqt/dyndeckconf.py:81
+#: ../dtop/aqt/dyndeckconf.py:101
 msgid ""
 "The provided search did not match any cards. Would you like to revise it?"
 msgstr ""
@@ -3774,7 +3795,7 @@ msgstr ""
 msgid "The time taken to answer the questions."
 msgstr "A kérdések megválaszolásával eltöltött idő"
 
-#: ../dtop/anki/sched.py:1176
+#: ../dtop/anki/sched.py:1176 ../dtop/anki/schedv2.py:1251
 msgid ""
 "There are more new cards available, but the daily limit has been\n"
 "reached. You can increase the limit in the options, but please\n"
@@ -3819,7 +3840,7 @@ msgstr ""
 msgid "This file exists. Are you sure you want to overwrite it?"
 msgstr "A fájl már létezik. Biztosan felül szeretnéd írni?"
 
-#: ../dtop/aqt/profiles.py:337
+#: ../dtop/aqt/profiles.py:338
 #, python-format
 msgid ""
 "This folder stores all of your Anki data in a single location,\n"
@@ -3834,7 +3855,7 @@ msgstr ""
 "\n"
 "%s\n"
 
-#: ../dtop/aqt/overview.py:119
+#: ../dtop/aqt/overview.py:138
 msgid "This is a special deck for studying outside of the normal schedule."
 msgstr ""
 "Ez egy speciális csomag, amely a szokásos ütemezésen kívüli tanulásra "
@@ -3867,7 +3888,7 @@ msgstr "Idő"
 msgid "Timebox time limit"
 msgstr "Időkeret"
 
-#: ../dtop/aqt/overview.py:161
+#: ../dtop/aqt/overview.py:180
 msgid "To Review"
 msgstr "Ismételendő"
 
@@ -3887,12 +3908,12 @@ msgstr ""
 "előbb át kell állítani „lyukas szöveg” típusra a Szerkesztés > Jegyzettípus "
 "módosítása menüponttal."
 
-#: ../dtop/anki/sched.py:1183
+#: ../dtop/anki/sched.py:1183 ../dtop/anki/schedv2.py:1258
 msgid "To see them now, click the Unbury button below."
 msgstr ""
 "Ha meg akarod most nézni, kattints a lenti „Félretevés megszüntetése” gombra."
 
-#: ../dtop/anki/sched.py:1189
+#: ../dtop/anki/sched.py:1189 ../dtop/anki/schedv2.py:1264
 msgid ""
 "To study outside of the normal schedule, click the Custom Study button below."
 msgstr ""
@@ -3903,7 +3924,7 @@ msgstr ""
 msgid "Today"
 msgstr "Ma"
 
-#: ../dtop/anki/sched.py:1171
+#: ../dtop/anki/sched.py:1171 ../dtop/anki/schedv2.py:1246
 msgid ""
 "Today's review limit has been reached, but there are still cards\n"
 "waiting to be reviewed. For optimum memory, consider increasing\n"
@@ -3965,7 +3986,7 @@ msgid ""
 "Unable to move existing file to trash - please try restarting your computer."
 msgstr ""
 
-#: ../dtop/aqt/overview.py:188
+#: ../dtop/aqt/overview.py:207
 msgid "Unbury"
 msgstr "Félretevés megszüntetése"
 
@@ -4020,7 +4041,7 @@ msgstr "Feltöltés az AnkiWebre..."
 msgid "Used on cards but missing from media folder:"
 msgstr "Egyes kártyák hivatkoznak rá, de a médiamappában nem található:"
 
-#: ../dtop/aqt/profiles.py:335
+#: ../dtop/aqt/profiles.py:336
 msgid "User 1"
 msgstr "1. felhasználó"
 
@@ -4048,6 +4069,10 @@ msgid ""
 msgstr ""
 "Figyelem: a lyukas szöveg addig nem működik, amíg a fenti típust be nem "
 "állítod Lyukas szövegre."
+
+#: ../dtop/aqt/overview.py:101
+msgid "What would you like to unbury?"
+msgstr ""
 
 #: ../dtop/aqt/forms/preferences.py:220
 msgid "When adding, default to current deck"
@@ -4081,7 +4106,7 @@ msgstr ""
 msgid "You have a lot of decks. Please see %(a)s. %(b)s"
 msgstr "Sok a kártyacsomagod. Kérlek, nézd meg ezeket: %(a)s. %(b)s"
 
-#: ../dtop/aqt/reviewer.py:678
+#: ../dtop/aqt/reviewer.py:682
 msgid "You haven't recorded your voice yet."
 msgstr "Még nem vetted fel a hangodat."
 
@@ -4196,7 +4221,7 @@ msgstr "kártya"
 msgid "cards from the deck"
 msgstr "kártyát a csomagból"
 
-#: ../dtop/aqt/forms/dyndconf.py:75
+#: ../dtop/aqt/forms/dyndconf.py:109 ../dtop/aqt/forms/dyndconf.py:113
 msgid "cards selected by"
 msgstr "kártya, kiválasztásuk alapja:"
 
@@ -4227,7 +4252,7 @@ msgstr "csomag élettartama"
 msgid "duplicate"
 msgstr "másodpéldány"
 
-#: ../dtop/anki/collection.py:542
+#: ../dtop/anki/collection.py:584
 msgid "help"
 msgstr "súgó"
 

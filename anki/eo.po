@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: anki\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2017-12-22 21:48+1000\n"
+"POT-Creation-Date: 2018-01-14 19:45+1000\n"
 "PO-Revision-Date: 2017-09-26 15:21+0000\n"
 "Last-Translator: Paul H <Unknown>\n"
 "Language-Team: Esperanto <eo@li.org>\n"
@@ -15,8 +15,8 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Launchpad-Export-Date: 2017-12-23 05:18+0000\n"
-"X-Generator: Launchpad (build 18521)\n"
+"X-Launchpad-Export-Date: 2018-01-15 04:38+0000\n"
+"X-Generator: Launchpad (build 18532)\n"
 "Language: eo\n"
 
 #: ../dtop/aqt/clayout.py:200
@@ -140,14 +140,14 @@ msgid_plural "%d groups"
 msgstr[0] "%d grupo"
 msgstr[1] "%d grupoj"
 
-#: ../dtop/anki/sync.py:777
+#: ../dtop/anki/sync.py:782
 #, python-format
 msgid "%d media change to upload"
 msgid_plural "%d media changes to upload"
 msgstr[0] ""
 msgstr[1] ""
 
-#: ../dtop/anki/sync.py:824
+#: ../dtop/anki/sync.py:829
 #, python-format
 msgid "%d media file downloaded"
 msgid_plural "%d media files downloaded"
@@ -425,7 +425,7 @@ msgstr "(%s ĝusta)"
 msgid "(Note deleted)"
 msgstr ""
 
-#: ../dtop/anki/sched.py:1219
+#: ../dtop/anki/sched.py:1219 ../dtop/anki/schedv2.py:1303
 msgid "(end)"
 msgstr "(fino)"
 
@@ -775,6 +775,10 @@ msgstr "Hodiaŭaj Denove markitaj"
 msgid "Again count: %s"
 msgstr "Denove-nombro: %s"
 
+#: ../dtop/aqt/overview.py:98
+msgid "All Buried Cards"
+msgstr ""
+
 #: ../dtop/aqt/browser.py:1027
 msgid "All Card Types"
 msgstr ""
@@ -848,7 +852,7 @@ msgstr "Ankio"
 msgid "Anki 2.0 Deck"
 msgstr "Anki 2.0 kartaro"
 
-#: ../dtop/anki/exporting.py:309
+#: ../dtop/anki/exporting.py:312
 msgid "Anki Collection Package"
 msgstr ""
 
@@ -970,7 +974,7 @@ msgstr "Ĉu vi certas ke vi volas forigi %s-n?"
 msgid "At least one card type is required."
 msgstr "Bezoniĝas almenaŭ unu kartotipo."
 
-#: ../dtop/aqt/deckconf.py:242 ../dtop/aqt/dyndeckconf.py:111
+#: ../dtop/aqt/deckconf.py:242 ../dtop/aqt/dyndeckconf.py:131
 msgid "At least one step is required."
 msgstr "Almenaŭ unu paŝo necesas."
 
@@ -1096,7 +1100,11 @@ msgstr "Kunmeti"
 msgid "Buried"
 msgstr ""
 
-#: ../dtop/aqt/reviewer.py:661 ../dtop/aqt/reviewer.py:667
+#: ../dtop/aqt/overview.py:97
+msgid "Buried Siblings"
+msgstr ""
+
+#: ../dtop/aqt/reviewer.py:665 ../dtop/aqt/reviewer.py:671
 msgid "Bury"
 msgstr "Entombigu"
 
@@ -1126,7 +1134,8 @@ msgstr ""
 "tabulatoron, komon, ktp. Se Anki malkorekte detektas signon,\n"
 "vi povas enmeti ĝin ĉi tie. Uzu \\t por reprezenti tabulatoron."
 
-#: ../dtop/aqt/sound.py:20 ../dtop/aqt/sync.py:240 ../dtop/aqt/sync.py:260
+#: ../dtop/aqt/overview.py:99 ../dtop/aqt/sound.py:20 ../dtop/aqt/sync.py:240
+#: ../dtop/aqt/sync.py:260
 msgid "Cancel"
 msgstr "Nuligi"
 
@@ -1176,11 +1185,11 @@ msgstr "Kartotipoj"
 msgid "Card Types for %s"
 msgstr "Kartotipoj al %s"
 
-#: ../dtop/aqt/reviewer.py:664
+#: ../dtop/aqt/reviewer.py:668
 msgid "Card buried."
 msgstr "Karto entombigita."
 
-#: ../dtop/aqt/reviewer.py:643
+#: ../dtop/aqt/reviewer.py:647
 msgid "Card suspended."
 msgstr "Karto paŭzigita."
 
@@ -1201,7 +1210,7 @@ msgstr "Oni ne povas permane alilokigi kartojn en filtritan kartaron."
 msgid "Cards in Plain Text"
 msgstr ""
 
-#: ../dtop/aqt/overview.py:121
+#: ../dtop/aqt/overview.py:140
 msgid ""
 "Cards will be automatically returned to their original decks after you "
 "review them."
@@ -1353,7 +1362,7 @@ msgstr "Kodo:"
 msgid "Collection exported."
 msgstr ""
 
-#: ../dtop/anki/collection.py:698
+#: ../dtop/anki/collection.py:740
 msgid "Collection is corrupt. Please see the manual."
 msgstr "Kolekto estas difektita. Bonvolu vidi la gvidlibron."
 
@@ -1377,7 +1386,7 @@ msgstr ""
 msgid "Configure interface language and options"
 msgstr "Agordi interfacan lingvon kaj opciojn"
 
-#: ../dtop/anki/sched.py:1163
+#: ../dtop/anki/sched.py:1163 ../dtop/anki/schedv2.py:1238
 msgid "Congratulations! You have finished this deck for now."
 msgstr "Gratulon! Vi finis ĉi tiun kartaron por hodiaŭ."
 
@@ -1588,7 +1597,7 @@ msgstr "Aktuala kartaro"
 msgid "Current note type:"
 msgstr "Aktuala nototipo:"
 
-#: ../dtop/aqt/overview.py:185 ../dtop/aqt/forms/customstudy.py:92
+#: ../dtop/aqt/overview.py:204 ../dtop/aqt/forms/customstudy.py:92
 msgid "Custom Study"
 msgstr "Propra lernado"
 
@@ -1600,7 +1609,7 @@ msgstr "Krei lernadan seancon"
 msgid "Cut"
 msgstr "Eltondi"
 
-#: ../dtop/anki/collection.py:806
+#: ../dtop/anki/collection.py:848
 msgid "Database rebuilt and optimized."
 msgstr "La datumbazo estas rekunmetita kaj optimumigita."
 
@@ -1653,7 +1662,7 @@ msgid "Delays until reviews are shown again."
 msgstr "Intertempoj ĝis ripetoj denove montriĝas."
 
 #: ../dtop/aqt/deckbrowser.py:210 ../dtop/aqt/deckconf.py:72
-#: ../dtop/aqt/models.py:39 ../dtop/aqt/reviewer.py:651
+#: ../dtop/aqt/models.py:39 ../dtop/aqt/reviewer.py:655
 #: ../dtop/aqt/forms/addons.py:69 ../dtop/aqt/forms/browser.py:310
 #: ../dtop/aqt/forms/fields.py:99 ../dtop/aqt/forms/profiles.py:72
 msgid "Delete"
@@ -1716,35 +1725,35 @@ msgstr "Ĉu forigi ĉi tiun neuzitan nototipon?"
 msgid "Delete unused media?"
 msgstr "Ĉu forigi neuzatajn aŭdvidaĵojn?"
 
-#: ../dtop/anki/collection.py:759
+#: ../dtop/anki/collection.py:801
 #, python-format
 msgid "Deleted %d card with missing note."
 msgid_plural "Deleted %d cards with missing note."
 msgstr[0] "Forigis %d karton kies noto mankis."
 msgstr[1] "Forigis %d kartojn kies notoj mankis."
 
-#: ../dtop/anki/collection.py:728
+#: ../dtop/anki/collection.py:770
 #, python-format
 msgid "Deleted %d card with missing template."
 msgid_plural "Deleted %d cards with missing template."
 msgstr[0] "Forigis %d karton kun mankanta ŝablono."
 msgstr[1] "Forigis %d kartojn kun mankanta ŝablono."
 
-#: ../dtop/anki/collection.py:704
+#: ../dtop/anki/collection.py:746
 #, python-format
 msgid "Deleted %d note with missing note type."
 msgid_plural "Deleted %d notes with missing note type."
 msgstr[0] "%d noto sen nototipo estas forigita."
 msgstr[1] "%d notoj sen nototipo estas forigitaj."
 
-#: ../dtop/anki/collection.py:750
+#: ../dtop/anki/collection.py:792
 #, python-format
 msgid "Deleted %d note with no cards."
 msgid_plural "Deleted %d notes with no cards."
 msgstr[0] "%d noto sen karto estas forigita."
 msgstr[1] "%d notoj sen karto estas forigitaj."
 
-#: ../dtop/anki/collection.py:740
+#: ../dtop/anki/collection.py:782
 #, python-format
 msgid "Deleted %d note with wrong field count."
 msgid_plural "Deleted %d notes with wrong field count."
@@ -1755,7 +1764,7 @@ msgstr[1] ""
 msgid "Deleted."
 msgstr "Forigita."
 
-#: ../dtop/aqt/overview.py:124
+#: ../dtop/aqt/overview.py:143
 msgid ""
 "Deleting this deck from the deck list will return all remaining cards to "
 "their original deck."
@@ -1771,8 +1780,8 @@ msgstr "Priskribo"
 msgid "Description to show on study screen (current deck only):"
 msgstr "Priskribo kiu montriĝu sur studekrano (nur por aktuala kartaro):"
 
-#: ../dtop/aqt/forms/dyndconf.py:71 ../dtop/aqt/forms/editaddon.py:37
-#: ../dtop/aqt/forms/editcurrent.py:35
+#: ../dtop/aqt/forms/dyndconf.py:105 ../dtop/aqt/forms/editaddon.py:37
+#: ../dtop/aqt/forms/editcurrent.py:35 ../dtop/aqt/forms/progress.py:37
 msgid "Dialog"
 msgstr "Dialogujo"
 
@@ -1848,7 +1857,7 @@ msgstr "Redaktita"
 msgid "Editing Font"
 msgstr "Redakta tiparo"
 
-#: ../dtop/aqt/overview.py:183
+#: ../dtop/aqt/overview.py:202
 msgid "Empty"
 msgstr "Malplenigi"
 
@@ -1856,7 +1865,7 @@ msgstr "Malplenigi"
 msgid "Empty Cards..."
 msgstr "Malplenaj kartoj..."
 
-#: ../dtop/anki/collection.py:455
+#: ../dtop/anki/collection.py:497
 #, python-format
 msgid ""
 "Empty card numbers: %(c)s\n"
@@ -1875,6 +1884,10 @@ msgstr ""
 #, python-format
 msgid "Empty first field: %s"
 msgstr "Malplena unua kampo: %s"
+
+#: ../dtop/aqt/forms/dyndconf.py:116
+msgid "Enable second filter"
+msgstr ""
 
 #: ../dtop/aqt/forms/browser.py:299
 msgid "End"
@@ -1928,7 +1941,7 @@ msgstr ""
 msgid "Error executing %s."
 msgstr "Eraro ruligante %s-n."
 
-#: ../dtop/anki/sound.py:286
+#: ../dtop/anki/sound.py:289
 #, python-format
 msgid "Error running %s"
 msgstr "Eraro lanĉante %s-n"
@@ -2005,9 +2018,13 @@ msgstr ""
 msgid "File version unknown, trying import anyway."
 msgstr ""
 
-#: ../dtop/aqt/browser.py:997 ../dtop/aqt/forms/dyndconf.py:72
+#: ../dtop/aqt/browser.py:997 ../dtop/aqt/forms/dyndconf.py:106
 msgid "Filter"
 msgstr "Filtrilo"
+
+#: ../dtop/aqt/forms/dyndconf.py:110
+msgid "Filter 2"
+msgstr ""
 
 #: ../dtop/aqt/forms/browser.py:260
 msgid "Filter..."
@@ -2059,18 +2076,18 @@ msgstr "Unua ripeto"
 msgid "First field matched: %s"
 msgstr ""
 
-#: ../dtop/anki/collection.py:768 ../dtop/anki/collection.py:779
+#: ../dtop/anki/collection.py:810 ../dtop/anki/collection.py:821
 #, python-format
 msgid "Fixed %d card with invalid properties."
 msgid_plural "Fixed %d cards with invalid properties."
 msgstr[0] ""
 msgstr[1] ""
 
-#: ../dtop/anki/collection.py:713
+#: ../dtop/anki/collection.py:755
 msgid "Fixed AnkiDroid deck override bug."
 msgstr ""
 
-#: ../dtop/anki/collection.py:719
+#: ../dtop/anki/collection.py:761
 #, python-format
 msgid "Fixed note type: %s"
 msgstr ""
@@ -2452,7 +2469,7 @@ msgid "Learn: %(a)s, Review: %(b)s, Relearn: %(c)s, Filtered: %(d)s"
 msgstr "Por lerni: %(a)s, ripeti: %(b)s, relerni: %(c)s, filtrilaĵo: %(d)s"
 
 #: ../dtop/anki/stats.py:583 ../dtop/aqt/browser.py:961
-#: ../dtop/aqt/overview.py:160
+#: ../dtop/aqt/overview.py:179
 msgid "Learning"
 msgstr "Lernado"
 
@@ -2468,7 +2485,7 @@ msgstr "Sojlo de sangosuĉantoj"
 msgid "Left"
 msgstr "Maldekstra"
 
-#: ../dtop/aqt/forms/dyndconf.py:73
+#: ../dtop/aqt/forms/dyndconf.py:107 ../dtop/aqt/forms/dyndconf.py:111
 msgid "Limit to"
 msgstr "Limigi ĝis"
 
@@ -2506,6 +2523,10 @@ msgstr "Agordu nototipojn..."
 
 #: ../dtop/aqt/browser.py:1016 ../dtop/aqt/forms/dconf.py:339
 msgid "Manage..."
+msgstr ""
+
+#: ../dtop/aqt/overview.py:96
+msgid "Manually Buried Cards"
 msgstr ""
 
 #: ../dtop/aqt/importing.py:33
@@ -2606,7 +2627,7 @@ msgid "Network"
 msgstr "Reto"
 
 #: ../dtop/aqt/browser.py:960 ../dtop/aqt/deckbrowser.py:132
-#: ../dtop/aqt/overview.py:159
+#: ../dtop/aqt/overview.py:178
 msgid "New"
 msgstr "Nova"
 
@@ -2665,7 +2686,7 @@ msgstr ""
 msgid "No cards are due yet."
 msgstr ""
 
-#: ../dtop/aqt/customstudy.py:167
+#: ../dtop/aqt/customstudy.py:163
 msgid "No cards matched the criteria you provided."
 msgstr "Neniu karto laŭis la kriteriojn kiujn vi enigis."
 
@@ -2702,18 +2723,18 @@ msgstr "Nototipo"
 msgid "Note Types"
 msgstr "Nototipoj"
 
-#: ../dtop/aqt/reviewer.py:656
+#: ../dtop/aqt/reviewer.py:660
 #, python-format
 msgid "Note and its %d card deleted."
 msgid_plural "Note and its %d cards deleted."
 msgstr[0] "Noto kaj ĝia %d karto estas forigita."
 msgstr[1] "Noto kaj ĝia %d kartoj estas forigitaj."
 
-#: ../dtop/aqt/reviewer.py:670
+#: ../dtop/aqt/reviewer.py:674
 msgid "Note buried."
 msgstr "Noto estas entombigita."
 
-#: ../dtop/aqt/reviewer.py:637
+#: ../dtop/aqt/reviewer.py:641
 msgid "Note suspended."
 msgstr "La noto estas paŭzigita."
 
@@ -2799,8 +2820,8 @@ msgstr "Malnepra limigo:"
 
 #: ../dtop/aqt/clayout.py:87 ../dtop/aqt/deckbrowser.py:206
 #: ../dtop/aqt/deckconf.py:23 ../dtop/aqt/dyndeckconf.py:23
-#: ../dtop/aqt/overview.py:179 ../dtop/aqt/reviewer.py:587
-#: ../dtop/aqt/forms/dyndconf.py:76 ../dtop/aqt/forms/fields.py:105
+#: ../dtop/aqt/overview.py:198 ../dtop/aqt/reviewer.py:587
+#: ../dtop/aqt/forms/dyndconf.py:114 ../dtop/aqt/forms/fields.py:105
 msgid "Options"
 msgstr "Opcioj"
 
@@ -2891,7 +2912,7 @@ msgstr ""
 "Bonvolu konekti mikrofonon kaj certigu ke neniuj aliaj programoj uzas la "
 "sonilon."
 
-#: ../dtop/anki/collection.py:541
+#: ../dtop/anki/collection.py:583
 #, python-format
 msgid "Please edit this note and add some cloze deletions. (%s)"
 msgstr "Bonvolu redakti ĉi tiun noton kaj aldoni trutekston. (%s)"
@@ -2984,7 +3005,7 @@ msgid_plural "Processed %d media files"
 msgstr[0] ""
 msgstr[1] ""
 
-#: ../dtop/aqt/progress.py:105
+#: ../dtop/aqt/progress.py:111
 msgid "Processing..."
 msgstr "Laborante..."
 
@@ -3031,7 +3052,7 @@ msgstr "Hazardigi ordon"
 msgid "Rating"
 msgstr "Pritakso"
 
-#: ../dtop/aqt/dyndeckconf.py:20 ../dtop/aqt/overview.py:182
+#: ../dtop/aqt/dyndeckconf.py:20 ../dtop/aqt/overview.py:201
 msgid "Rebuild"
 msgstr "Rekunmeti"
 
@@ -3149,7 +3170,7 @@ msgstr "Replani"
 msgid "Reschedule"
 msgstr "Replani"
 
-#: ../dtop/aqt/forms/dyndconf.py:77
+#: ../dtop/aqt/forms/dyndconf.py:115
 msgid "Reschedule cards based on my answers in this deck"
 msgstr "Replani kartojn laŭ miaj respondoj donitaj en ĉi tiu kartaro"
 
@@ -3170,7 +3191,7 @@ msgstr ""
 msgid "Reverted to state prior to '%s'."
 msgstr ""
 
-#: ../dtop/anki/collection.py:622 ../dtop/aqt/browser.py:962
+#: ../dtop/anki/collection.py:664 ../dtop/aqt/browser.py:962
 #: ../dtop/aqt/browser.py:1138
 msgid "Review"
 msgstr ""
@@ -3239,7 +3260,7 @@ msgid "Scope: %s"
 msgstr "Amplekso: %s"
 
 #: ../dtop/aqt/browser.py:1734 ../dtop/aqt/forms/browser.py:257
-#: ../dtop/aqt/forms/dyndconf.py:74
+#: ../dtop/aqt/forms/dyndconf.py:108 ../dtop/aqt/forms/dyndconf.py:112
 msgid "Search"
 msgstr "Serĉi"
 
@@ -3307,7 +3328,7 @@ msgstr "Ŝovi pozicion de ekzistantaj kartoj"
 
 #: ../dtop/aqt/browser.py:1245 ../dtop/aqt/browser.py:1263
 #: ../dtop/aqt/deckbrowser.py:286 ../dtop/aqt/main.py:551
-#: ../dtop/aqt/overview.py:192 ../dtop/aqt/reviewer.py:473
+#: ../dtop/aqt/overview.py:211 ../dtop/aqt/reviewer.py:473
 #: ../dtop/aqt/reviewer.py:484 ../dtop/aqt/reviewer.py:542
 #: ../dtop/aqt/toolbar.py:33 ../dtop/aqt/toolbar.py:34
 #: ../dtop/aqt/toolbar.py:35 ../dtop/aqt/toolbar.py:36
@@ -3386,7 +3407,7 @@ msgstr ""
 msgid "Size:"
 msgstr "Grando:"
 
-#: ../dtop/anki/sched.py:1186
+#: ../dtop/anki/sched.py:1186 ../dtop/anki/schedv2.py:1261
 msgid "Some related or buried cards were delayed until a later session."
 msgstr ""
 
@@ -3443,7 +3464,7 @@ msgstr "Paŝo:"
 msgid "Steps (in minutes)"
 msgstr "Paŝoj (en minutoj)"
 
-#: ../dtop/aqt/deckconf.py:239 ../dtop/aqt/dyndeckconf.py:108
+#: ../dtop/aqt/deckconf.py:239 ../dtop/aqt/dyndeckconf.py:128
 msgid "Steps must be numbers."
 msgstr "Paŝoj devas esti nombroj."
 
@@ -3472,7 +3493,7 @@ msgstr "Lernkartaro"
 msgid "Study Deck..."
 msgstr "&Lernkartaro..."
 
-#: ../dtop/aqt/overview.py:162
+#: ../dtop/aqt/overview.py:181
 msgid "Study Now"
 msgstr "Lernu nun"
 
@@ -3500,7 +3521,7 @@ msgstr "Supermemo XML eksportaĵo (*.xml)"
 msgid "Superscript (Ctrl++)"
 msgstr ""
 
-#: ../dtop/aqt/reviewer.py:634 ../dtop/aqt/reviewer.py:641
+#: ../dtop/aqt/reviewer.py:638 ../dtop/aqt/reviewer.py:645
 msgid "Suspend"
 msgstr "Prokrasti"
 
@@ -3671,7 +3692,7 @@ msgstr ""
 msgid "The provided file is not a valid .apkg file."
 msgstr ""
 
-#: ../dtop/aqt/dyndeckconf.py:81
+#: ../dtop/aqt/dyndeckconf.py:101
 msgid ""
 "The provided search did not match any cards. Would you like to revise it?"
 msgstr "La aldonita serĉo ne laŭis iun karton. Ĉu vi ŝatus revizii ĝin?"
@@ -3692,7 +3713,7 @@ msgstr ""
 msgid "The time taken to answer the questions."
 msgstr "Tempo vi necesis por respondi la demandojn."
 
-#: ../dtop/anki/sched.py:1176
+#: ../dtop/anki/sched.py:1176 ../dtop/anki/schedv2.py:1251
 msgid ""
 "There are more new cards available, but the daily limit has been\n"
 "reached. You can increase the limit in the options, but please\n"
@@ -3732,7 +3753,7 @@ msgstr ""
 msgid "This file exists. Are you sure you want to overwrite it?"
 msgstr "Tiu dosiero ekzistas. Ĉu vi volas anstataŭigi ĝin?"
 
-#: ../dtop/aqt/profiles.py:337
+#: ../dtop/aqt/profiles.py:338
 #, python-format
 msgid ""
 "This folder stores all of your Anki data in a single location,\n"
@@ -3746,7 +3767,7 @@ msgstr ""
 "\n"
 "%s\n"
 
-#: ../dtop/aqt/overview.py:119
+#: ../dtop/aqt/overview.py:138
 msgid "This is a special deck for studying outside of the normal schedule."
 msgstr "Ĉi tiu estas speciala kartaro por lerni krom la normala plano."
 
@@ -3777,7 +3798,7 @@ msgstr "Tempo"
 msgid "Timebox time limit"
 msgstr "Tempokadra limigo"
 
-#: ../dtop/aqt/overview.py:161
+#: ../dtop/aqt/overview.py:180
 msgid "To Review"
 msgstr "Por ripeti"
 
@@ -3796,11 +3817,11 @@ msgstr ""
 "Por krei trutekston ĉe ekzistanta noto, unuafoje vi devas ŝanĝi ĝin al "
 "truteksto-tipo, ĉe Redakti > Ŝanĝi nototipon."
 
-#: ../dtop/anki/sched.py:1183
+#: ../dtop/anki/sched.py:1183 ../dtop/anki/schedv2.py:1258
 msgid "To see them now, click the Unbury button below."
 msgstr "Por vidi ilin nun, klaku la ĉi-suban butonon Eltombigi."
 
-#: ../dtop/anki/sched.py:1189
+#: ../dtop/anki/sched.py:1189 ../dtop/anki/schedv2.py:1264
 msgid ""
 "To study outside of the normal schedule, click the Custom Study button below."
 msgstr ""
@@ -3811,7 +3832,7 @@ msgstr ""
 msgid "Today"
 msgstr "Hodiaŭ"
 
-#: ../dtop/anki/sched.py:1171
+#: ../dtop/anki/sched.py:1171 ../dtop/anki/schedv2.py:1246
 msgid ""
 "Today's review limit has been reached, but there are still cards\n"
 "waiting to be reviewed. For optimum memory, consider increasing\n"
@@ -3873,7 +3894,7 @@ msgid ""
 "Unable to move existing file to trash - please try restarting your computer."
 msgstr ""
 
-#: ../dtop/aqt/overview.py:188
+#: ../dtop/aqt/overview.py:207
 msgid "Unbury"
 msgstr "Eltombigi"
 
@@ -3928,7 +3949,7 @@ msgstr "Alŝutante al AnkiWeb..."
 msgid "Used on cards but missing from media folder:"
 msgstr "Uzita sur kartoj sed mankanta el aŭdvidaĵo-dosierujo:"
 
-#: ../dtop/aqt/profiles.py:335
+#: ../dtop/aqt/profiles.py:336
 msgid "User 1"
 msgstr "1-a uzanto"
 
@@ -3953,6 +3974,10 @@ msgstr "Atendante por fino de redakto."
 msgid ""
 "Warning, cloze deletions will not work until you switch the type at the top "
 "to Cloze."
+msgstr ""
+
+#: ../dtop/aqt/overview.py:101
+msgid "What would you like to unbury?"
 msgstr ""
 
 #: ../dtop/aqt/forms/preferences.py:220
@@ -3985,7 +4010,7 @@ msgstr ""
 msgid "You have a lot of decks. Please see %(a)s. %(b)s"
 msgstr "Vi havas multege da kartaroj. Bonvolu legi %(a)s. %(b)s"
 
-#: ../dtop/aqt/reviewer.py:678
+#: ../dtop/aqt/reviewer.py:682
 msgid "You haven't recorded your voice yet."
 msgstr "Vi ankoraŭ ne registris vian sonon."
 
@@ -4075,7 +4100,7 @@ msgstr "kartoj"
 msgid "cards from the deck"
 msgstr ""
 
-#: ../dtop/aqt/forms/dyndconf.py:75
+#: ../dtop/aqt/forms/dyndconf.py:109 ../dtop/aqt/forms/dyndconf.py:113
 msgid "cards selected by"
 msgstr "kartoj elektitaj laŭ"
 
@@ -4106,7 +4131,7 @@ msgstr ""
 msgid "duplicate"
 msgstr ""
 
-#: ../dtop/anki/collection.py:542
+#: ../dtop/anki/collection.py:584
 msgid "help"
 msgstr "helpo"
 
