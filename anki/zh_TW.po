@@ -14,7 +14,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION1\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2017-12-22 21:48+1000\n"
+"POT-Creation-Date: 2018-01-14 19:45+1000\n"
 "PO-Revision-Date: 2017-08-06 18:42+0000\n"
 "Last-Translator: Victor Lo <Unknown>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -22,8 +22,8 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Launchpad-Export-Date: 2017-12-23 05:20+0000\n"
-"X-Generator: Launchpad (build 18521)\n"
+"X-Launchpad-Export-Date: 2018-01-15 04:40+0000\n"
+"X-Generator: Launchpad (build 18532)\n"
 
 #: ../dtop/aqt/clayout.py:200
 #, python-format
@@ -137,14 +137,14 @@ msgid "%d group"
 msgid_plural "%d groups"
 msgstr[0] "%d 種組合"
 
-#: ../dtop/anki/sync.py:777
+#: ../dtop/anki/sync.py:782
 #, python-format
 msgid "%d media change to upload"
 msgid_plural "%d media changes to upload"
 msgstr[0] ""
 msgstr[1] ""
 
-#: ../dtop/anki/sync.py:824
+#: ../dtop/anki/sync.py:829
 #, python-format
 msgid "%d media file downloaded"
 msgid_plural "%d media files downloaded"
@@ -406,7 +406,7 @@ msgstr "(%s 正確)"
 msgid "(Note deleted)"
 msgstr "(筆記已刪除)"
 
-#: ../dtop/anki/sched.py:1219
+#: ../dtop/anki/sched.py:1219 ../dtop/anki/schedv2.py:1303
 msgid "(end)"
 msgstr "(結束)"
 
@@ -746,6 +746,10 @@ msgstr "今日按「再一次」的"
 msgid "Again count: %s"
 msgstr "按了幾次「再一次」： %s"
 
+#: ../dtop/aqt/overview.py:98
+msgid "All Buried Cards"
+msgstr ""
+
 #: ../dtop/aqt/browser.py:1027
 msgid "All Card Types"
 msgstr ""
@@ -828,7 +832,7 @@ msgstr "Anki"
 msgid "Anki 2.0 Deck"
 msgstr "Anki 2.0 牌組"
 
-#: ../dtop/anki/exporting.py:309
+#: ../dtop/anki/exporting.py:312
 msgid "Anki Collection Package"
 msgstr ""
 
@@ -942,7 +946,7 @@ msgstr "您確定您要刪除 %s?"
 msgid "At least one card type is required."
 msgstr "需要至少一個卡片類型"
 
-#: ../dtop/aqt/deckconf.py:242 ../dtop/aqt/dyndeckconf.py:111
+#: ../dtop/aqt/deckconf.py:242 ../dtop/aqt/dyndeckconf.py:131
 msgid "At least one step is required."
 msgstr "至少要有一步"
 
@@ -1068,7 +1072,11 @@ msgstr "建立"
 msgid "Buried"
 msgstr ""
 
-#: ../dtop/aqt/reviewer.py:661 ../dtop/aqt/reviewer.py:667
+#: ../dtop/aqt/overview.py:97
+msgid "Buried Siblings"
+msgstr ""
+
+#: ../dtop/aqt/reviewer.py:665 ../dtop/aqt/reviewer.py:671
 msgid "Bury"
 msgstr "暫時隱藏"
 
@@ -1097,7 +1105,8 @@ msgstr ""
 "Anki 會自動偵測欄位間的間隔字元，像是定位字元(tab)或是逗點。\n"
 "假如 Anki 偵測錯誤的話，您可以在此輸入。 用 \\t 以代表 tab。"
 
-#: ../dtop/aqt/sound.py:20 ../dtop/aqt/sync.py:240 ../dtop/aqt/sync.py:260
+#: ../dtop/aqt/overview.py:99 ../dtop/aqt/sound.py:20 ../dtop/aqt/sync.py:240
+#: ../dtop/aqt/sync.py:260
 msgid "Cancel"
 msgstr "取消"
 
@@ -1147,11 +1156,11 @@ msgstr "卡片類型"
 msgid "Card Types for %s"
 msgstr "%s的卡片類型"
 
-#: ../dtop/aqt/reviewer.py:664
+#: ../dtop/aqt/reviewer.py:668
 msgid "Card buried."
 msgstr "已暫時隱藏卡片"
 
-#: ../dtop/aqt/reviewer.py:643
+#: ../dtop/aqt/reviewer.py:647
 msgid "Card suspended."
 msgstr "卡片已長久擱置"
 
@@ -1172,7 +1181,7 @@ msgstr "卡片無法手動移到篩選過的牌組"
 msgid "Cards in Plain Text"
 msgstr "純文字的卡片"
 
-#: ../dtop/aqt/overview.py:121
+#: ../dtop/aqt/overview.py:140
 msgid ""
 "Cards will be automatically returned to their original decks after you "
 "review them."
@@ -1322,7 +1331,7 @@ msgstr "代碼："
 msgid "Collection exported."
 msgstr ""
 
-#: ../dtop/anki/collection.py:698
+#: ../dtop/anki/collection.py:740
 msgid "Collection is corrupt. Please see the manual."
 msgstr "收藏已損毀，請查看用戶手冊。"
 
@@ -1346,7 +1355,7 @@ msgstr ""
 msgid "Configure interface language and options"
 msgstr "設定介面語言與選項"
 
-#: ../dtop/anki/sched.py:1163
+#: ../dtop/anki/sched.py:1163 ../dtop/anki/schedv2.py:1238
 msgid "Congratulations! You have finished this deck for now."
 msgstr "恭喜！您完成本牌組了。"
 
@@ -1555,7 +1564,7 @@ msgstr "目前的牌組"
 msgid "Current note type:"
 msgstr "目前的筆記類型："
 
-#: ../dtop/aqt/overview.py:185 ../dtop/aqt/forms/customstudy.py:92
+#: ../dtop/aqt/overview.py:204 ../dtop/aqt/forms/customstudy.py:92
 msgid "Custom Study"
 msgstr "自訂學習"
 
@@ -1567,7 +1576,7 @@ msgstr "自訂學程"
 msgid "Cut"
 msgstr "剪下"
 
-#: ../dtop/anki/collection.py:806
+#: ../dtop/anki/collection.py:848
 msgid "Database rebuilt and optimized."
 msgstr "已重整資料庫並最佳化"
 
@@ -1620,7 +1629,7 @@ msgid "Delays until reviews are shown again."
 msgstr "延遲至複習卡再度出現"
 
 #: ../dtop/aqt/deckbrowser.py:210 ../dtop/aqt/deckconf.py:72
-#: ../dtop/aqt/models.py:39 ../dtop/aqt/reviewer.py:651
+#: ../dtop/aqt/models.py:39 ../dtop/aqt/reviewer.py:655
 #: ../dtop/aqt/forms/addons.py:69 ../dtop/aqt/forms/browser.py:310
 #: ../dtop/aqt/forms/fields.py:99 ../dtop/aqt/forms/profiles.py:72
 msgid "Delete"
@@ -1683,31 +1692,31 @@ msgstr "刪除此未使用的筆記類型？"
 msgid "Delete unused media?"
 msgstr "要刪除未使用的媒體嗎？"
 
-#: ../dtop/anki/collection.py:759
+#: ../dtop/anki/collection.py:801
 #, python-format
 msgid "Deleted %d card with missing note."
 msgid_plural "Deleted %d cards with missing note."
 msgstr[0] "刪除 %d 張遺失筆記的卡片"
 
-#: ../dtop/anki/collection.py:728
+#: ../dtop/anki/collection.py:770
 #, python-format
 msgid "Deleted %d card with missing template."
 msgid_plural "Deleted %d cards with missing template."
 msgstr[0] "刪除 %d 張遺失樣板的卡片"
 
-#: ../dtop/anki/collection.py:704
+#: ../dtop/anki/collection.py:746
 #, python-format
 msgid "Deleted %d note with missing note type."
 msgid_plural "Deleted %d notes with missing note type."
 msgstr[0] "刪除 %d 筆遺失筆記類型的資料"
 
-#: ../dtop/anki/collection.py:750
+#: ../dtop/anki/collection.py:792
 #, python-format
 msgid "Deleted %d note with no cards."
 msgid_plural "Deleted %d notes with no cards."
 msgstr[0] "刪除 %d 筆缺少卡片的筆記"
 
-#: ../dtop/anki/collection.py:740
+#: ../dtop/anki/collection.py:782
 #, python-format
 msgid "Deleted %d note with wrong field count."
 msgid_plural "Deleted %d notes with wrong field count."
@@ -1717,7 +1726,7 @@ msgstr[0] "刪除%d 有錯誤欄位數量的筆記"
 msgid "Deleted."
 msgstr "已刪除"
 
-#: ../dtop/aqt/overview.py:124
+#: ../dtop/aqt/overview.py:143
 msgid ""
 "Deleting this deck from the deck list will return all remaining cards to "
 "their original deck."
@@ -1731,8 +1740,8 @@ msgstr "敘述"
 msgid "Description to show on study screen (current deck only):"
 msgstr "學習畫面上所顯示的敘述 (僅當前牌組)："
 
-#: ../dtop/aqt/forms/dyndconf.py:71 ../dtop/aqt/forms/editaddon.py:37
-#: ../dtop/aqt/forms/editcurrent.py:35
+#: ../dtop/aqt/forms/dyndconf.py:105 ../dtop/aqt/forms/editaddon.py:37
+#: ../dtop/aqt/forms/editcurrent.py:35 ../dtop/aqt/forms/progress.py:37
 msgid "Dialog"
 msgstr "對話視窗"
 
@@ -1808,7 +1817,7 @@ msgstr "已編輯"
 msgid "Editing Font"
 msgstr "編輯字型"
 
-#: ../dtop/aqt/overview.py:183
+#: ../dtop/aqt/overview.py:202
 msgid "Empty"
 msgstr "清空"
 
@@ -1816,7 +1825,7 @@ msgstr "清空"
 msgid "Empty Cards..."
 msgstr "空白卡片"
 
-#: ../dtop/anki/collection.py:455
+#: ../dtop/anki/collection.py:497
 #, python-format
 msgid ""
 "Empty card numbers: %(c)s\n"
@@ -1835,6 +1844,10 @@ msgstr "找到空白卡片，請執行 「工具」>「空白卡片」。"
 #, python-format
 msgid "Empty first field: %s"
 msgstr "清空第一個欄位: %s"
+
+#: ../dtop/aqt/forms/dyndconf.py:116
+msgid "Enable second filter"
+msgstr ""
 
 #: ../dtop/aqt/forms/browser.py:299
 msgid "End"
@@ -1888,7 +1901,7 @@ msgstr "建立安全連線時發生錯誤。這可能是由防毒軟體﹑防火
 msgid "Error executing %s."
 msgstr "執行 %s 發生錯誤"
 
-#: ../dtop/anki/sound.py:286
+#: ../dtop/anki/sound.py:289
 #, python-format
 msgid "Error running %s"
 msgstr "執行 %s 時發生錯誤"
@@ -1964,9 +1977,13 @@ msgstr ""
 msgid "File version unknown, trying import anyway."
 msgstr ""
 
-#: ../dtop/aqt/browser.py:997 ../dtop/aqt/forms/dyndconf.py:72
+#: ../dtop/aqt/browser.py:997 ../dtop/aqt/forms/dyndconf.py:106
 msgid "Filter"
 msgstr "篩選器"
+
+#: ../dtop/aqt/forms/dyndconf.py:110
+msgid "Filter 2"
+msgstr ""
 
 #: ../dtop/aqt/forms/browser.py:260
 msgid "Filter..."
@@ -2018,17 +2035,17 @@ msgstr "首次復習日期"
 msgid "First field matched: %s"
 msgstr "符合第一個欄位： %s"
 
-#: ../dtop/anki/collection.py:768 ../dtop/anki/collection.py:779
+#: ../dtop/anki/collection.py:810 ../dtop/anki/collection.py:821
 #, python-format
 msgid "Fixed %d card with invalid properties."
 msgid_plural "Fixed %d cards with invalid properties."
 msgstr[0] "修復屬性無效的卡片 %d 張"
 
-#: ../dtop/anki/collection.py:713
+#: ../dtop/anki/collection.py:755
 msgid "Fixed AnkiDroid deck override bug."
 msgstr ""
 
-#: ../dtop/anki/collection.py:719
+#: ../dtop/anki/collection.py:761
 #, python-format
 msgid "Fixed note type: %s"
 msgstr "修復筆記類型: %s"
@@ -2416,7 +2433,7 @@ msgid "Learn: %(a)s, Review: %(b)s, Relearn: %(c)s, Filtered: %(d)s"
 msgstr "學習：%(a)s　複習：%(b)s　重複學習：%(c)s　已篩選：%(d)s"
 
 #: ../dtop/anki/stats.py:583 ../dtop/aqt/browser.py:961
-#: ../dtop/aqt/overview.py:160
+#: ../dtop/aqt/overview.py:179
 msgid "Learning"
 msgstr "學習中"
 
@@ -2432,7 +2449,7 @@ msgstr "成為榨時卡片的門檻為"
 msgid "Left"
 msgstr "左對齊"
 
-#: ../dtop/aqt/forms/dyndconf.py:73
+#: ../dtop/aqt/forms/dyndconf.py:107 ../dtop/aqt/forms/dyndconf.py:111
 msgid "Limit to"
 msgstr "上限為"
 
@@ -2470,6 +2487,10 @@ msgstr "管理筆記類型"
 
 #: ../dtop/aqt/browser.py:1016 ../dtop/aqt/forms/dconf.py:339
 msgid "Manage..."
+msgstr ""
+
+#: ../dtop/aqt/overview.py:96
+msgid "Manually Buried Cards"
 msgstr ""
 
 #: ../dtop/aqt/importing.py:33
@@ -2570,7 +2591,7 @@ msgid "Network"
 msgstr "網路"
 
 #: ../dtop/aqt/browser.py:960 ../dtop/aqt/deckbrowser.py:132
-#: ../dtop/aqt/overview.py:159
+#: ../dtop/aqt/overview.py:178
 msgid "New"
 msgstr "新卡片"
 
@@ -2629,7 +2650,7 @@ msgstr ""
 msgid "No cards are due yet."
 msgstr "卡片都尚未到期。"
 
-#: ../dtop/aqt/customstudy.py:167
+#: ../dtop/aqt/customstudy.py:163
 msgid "No cards matched the criteria you provided."
 msgstr "沒有卡片符合您的標準"
 
@@ -2666,17 +2687,17 @@ msgstr "筆記類型"
 msgid "Note Types"
 msgstr "筆記類型"
 
-#: ../dtop/aqt/reviewer.py:656
+#: ../dtop/aqt/reviewer.py:660
 #, python-format
 msgid "Note and its %d card deleted."
 msgid_plural "Note and its %d cards deleted."
 msgstr[0] "已刪除一筆筆記以及相關的 %d 張卡片。"
 
-#: ../dtop/aqt/reviewer.py:670
+#: ../dtop/aqt/reviewer.py:674
 msgid "Note buried."
 msgstr "筆記已暫時隱藏"
 
-#: ../dtop/aqt/reviewer.py:637
+#: ../dtop/aqt/reviewer.py:641
 msgid "Note suspended."
 msgstr "筆記已長久擱置"
 
@@ -2755,8 +2776,8 @@ msgstr "可選用的限制條件："
 
 #: ../dtop/aqt/clayout.py:87 ../dtop/aqt/deckbrowser.py:206
 #: ../dtop/aqt/deckconf.py:23 ../dtop/aqt/dyndeckconf.py:23
-#: ../dtop/aqt/overview.py:179 ../dtop/aqt/reviewer.py:587
-#: ../dtop/aqt/forms/dyndconf.py:76 ../dtop/aqt/forms/fields.py:105
+#: ../dtop/aqt/overview.py:198 ../dtop/aqt/reviewer.py:587
+#: ../dtop/aqt/forms/dyndconf.py:114 ../dtop/aqt/forms/fields.py:105
 msgid "Options"
 msgstr "選項"
 
@@ -2845,7 +2866,7 @@ msgid ""
 "audio device."
 msgstr "請連接麥克風，並且確保沒有其他程式佔用音效裝置。"
 
-#: ../dtop/anki/collection.py:541
+#: ../dtop/anki/collection.py:583
 #, python-format
 msgid "Please edit this note and add some cloze deletions. (%s)"
 msgstr "請編輯此筆記，加上一些克漏字。(%s)"
@@ -2934,7 +2955,7 @@ msgid "Processed %d media file"
 msgid_plural "Processed %d media files"
 msgstr[0] "己處理 %d 個媒體檔"
 
-#: ../dtop/aqt/progress.py:105
+#: ../dtop/aqt/progress.py:111
 msgid "Processing..."
 msgstr "處理中..."
 
@@ -2981,7 +3002,7 @@ msgstr "隨機順序"
 msgid "Rating"
 msgstr "評等"
 
-#: ../dtop/aqt/dyndeckconf.py:20 ../dtop/aqt/overview.py:182
+#: ../dtop/aqt/dyndeckconf.py:20 ../dtop/aqt/overview.py:201
 msgid "Rebuild"
 msgstr "重建"
 
@@ -3097,7 +3118,7 @@ msgstr "重新排程的"
 msgid "Reschedule"
 msgstr "重新排程"
 
-#: ../dtop/aqt/forms/dyndconf.py:77
+#: ../dtop/aqt/forms/dyndconf.py:115
 msgid "Reschedule cards based on my answers in this deck"
 msgstr "依據我在本牌組的回答狀況來重新排程卡片"
 
@@ -3118,7 +3139,7 @@ msgstr ""
 msgid "Reverted to state prior to '%s'."
 msgstr "回復至 「%s」 狀態以前"
 
-#: ../dtop/anki/collection.py:622 ../dtop/aqt/browser.py:962
+#: ../dtop/anki/collection.py:664 ../dtop/aqt/browser.py:962
 #: ../dtop/aqt/browser.py:1138
 msgid "Review"
 msgstr "複習"
@@ -3187,7 +3208,7 @@ msgid "Scope: %s"
 msgstr "範圍： %s"
 
 #: ../dtop/aqt/browser.py:1734 ../dtop/aqt/forms/browser.py:257
-#: ../dtop/aqt/forms/dyndconf.py:74
+#: ../dtop/aqt/forms/dyndconf.py:108 ../dtop/aqt/forms/dyndconf.py:112
 msgid "Search"
 msgstr "搜尋"
 
@@ -3255,7 +3276,7 @@ msgstr "移動現有卡片的順序"
 
 #: ../dtop/aqt/browser.py:1245 ../dtop/aqt/browser.py:1263
 #: ../dtop/aqt/deckbrowser.py:286 ../dtop/aqt/main.py:551
-#: ../dtop/aqt/overview.py:192 ../dtop/aqt/reviewer.py:473
+#: ../dtop/aqt/overview.py:211 ../dtop/aqt/reviewer.py:473
 #: ../dtop/aqt/reviewer.py:484 ../dtop/aqt/reviewer.py:542
 #: ../dtop/aqt/toolbar.py:33 ../dtop/aqt/toolbar.py:34
 #: ../dtop/aqt/toolbar.py:35 ../dtop/aqt/toolbar.py:36
@@ -3334,7 +3355,7 @@ msgstr ""
 msgid "Size:"
 msgstr "大小："
 
-#: ../dtop/anki/sched.py:1186
+#: ../dtop/anki/sched.py:1186 ../dtop/anki/schedv2.py:1261
 msgid "Some related or buried cards were delayed until a later session."
 msgstr "有些相關的卡片或埋藏的卡片被延遲到下一個階段。"
 
@@ -3391,7 +3412,7 @@ msgstr "間隔值："
 msgid "Steps (in minutes)"
 msgstr "步(單位是分鐘)"
 
-#: ../dtop/aqt/deckconf.py:239 ../dtop/aqt/dyndeckconf.py:108
+#: ../dtop/aqt/deckconf.py:239 ../dtop/aqt/dyndeckconf.py:128
 msgid "Steps must be numbers."
 msgstr "步必須是數字。"
 
@@ -3420,7 +3441,7 @@ msgstr "學習牌組"
 msgid "Study Deck..."
 msgstr "快速跳到牌組"
 
-#: ../dtop/aqt/overview.py:162
+#: ../dtop/aqt/overview.py:181
 msgid "Study Now"
 msgstr "開始學習"
 
@@ -3448,7 +3469,7 @@ msgstr "Supermemo XML 匯出檔 (*.xml)"
 msgid "Superscript (Ctrl++)"
 msgstr ""
 
-#: ../dtop/aqt/reviewer.py:634 ../dtop/aqt/reviewer.py:641
+#: ../dtop/aqt/reviewer.py:638 ../dtop/aqt/reviewer.py:645
 msgid "Suspend"
 msgstr "長久擱置"
 
@@ -3615,7 +3636,7 @@ msgstr "您的系統暫存資料夾權限錯誤，Anki 無法自動更正此問�
 msgid "The provided file is not a valid .apkg file."
 msgstr "此檔案並非有效的 .apkg 檔"
 
-#: ../dtop/aqt/dyndeckconf.py:81
+#: ../dtop/aqt/dyndeckconf.py:101
 msgid ""
 "The provided search did not match any cards. Would you like to revise it?"
 msgstr "無任何卡片符合此搜尋條件，您要試著修改嗎？"
@@ -3633,7 +3654,7 @@ msgstr ""
 msgid "The time taken to answer the questions."
 msgstr "答題佔用的時間"
 
-#: ../dtop/anki/sched.py:1176
+#: ../dtop/anki/sched.py:1176 ../dtop/anki/schedv2.py:1251
 msgid ""
 "There are more new cards available, but the daily limit has been\n"
 "reached. You can increase the limit in the options, but please\n"
@@ -3674,7 +3695,7 @@ msgstr ""
 msgid "This file exists. Are you sure you want to overwrite it?"
 msgstr "檔案已經存在了, 請問您要覆蓋檔案嗎?"
 
-#: ../dtop/aqt/profiles.py:337
+#: ../dtop/aqt/profiles.py:338
 #, python-format
 msgid ""
 "This folder stores all of your Anki data in a single location,\n"
@@ -3690,7 +3711,7 @@ msgstr ""
 "\n"
 "%s\n"
 
-#: ../dtop/aqt/overview.py:119
+#: ../dtop/aqt/overview.py:138
 msgid "This is a special deck for studying outside of the normal schedule."
 msgstr "這是專門用來進行額外學習進度的牌組。"
 
@@ -3719,7 +3740,7 @@ msgstr "時間"
 msgid "Timebox time limit"
 msgstr "計時器設定"
 
-#: ../dtop/aqt/overview.py:161
+#: ../dtop/aqt/overview.py:180
 msgid "To Review"
 msgstr "待複習"
 
@@ -3736,11 +3757,11 @@ msgid ""
 "cloze type first, via Edit>Change Note Type."
 msgstr "若要在現有的筆記上做出克漏字，您必須先將其改變成克漏字類型。按一下「編輯」>「改變筆記類型」。"
 
-#: ../dtop/anki/sched.py:1183
+#: ../dtop/anki/sched.py:1183 ../dtop/anki/schedv2.py:1258
 msgid "To see them now, click the Unbury button below."
 msgstr "若現在要查看那些卡片，請按下方的取消暫時隱藏按鈕。"
 
-#: ../dtop/anki/sched.py:1189
+#: ../dtop/anki/sched.py:1189 ../dtop/anki/schedv2.py:1264
 msgid ""
 "To study outside of the normal schedule, click the Custom Study button below."
 msgstr "如果要有額外的學習進度，請按下方的「自訂學習」按鈕。"
@@ -3749,7 +3770,7 @@ msgstr "如果要有額外的學習進度，請按下方的「自訂學習」按
 msgid "Today"
 msgstr "今天"
 
-#: ../dtop/anki/sched.py:1171
+#: ../dtop/anki/sched.py:1171 ../dtop/anki/schedv2.py:1246
 msgid ""
 "Today's review limit has been reached, but there are still cards\n"
 "waiting to be reviewed. For optimum memory, consider increasing\n"
@@ -3810,7 +3831,7 @@ msgid ""
 "Unable to move existing file to trash - please try restarting your computer."
 msgstr ""
 
-#: ../dtop/aqt/overview.py:188
+#: ../dtop/aqt/overview.py:207
 msgid "Unbury"
 msgstr "取消暫時隱藏"
 
@@ -3865,7 +3886,7 @@ msgstr "正在上傳到AnkiWeb..."
 msgid "Used on cards but missing from media folder:"
 msgstr "有卡片使用但在媒體資料夾找不到:"
 
-#: ../dtop/aqt/profiles.py:335
+#: ../dtop/aqt/profiles.py:336
 msgid "User 1"
 msgstr "個人檔案 1"
 
@@ -3891,6 +3912,10 @@ msgid ""
 "Warning, cloze deletions will not work until you switch the type at the top "
 "to Cloze."
 msgstr "警告，除非您將上方的類型改成克漏字，不然無法進行克漏字練習。"
+
+#: ../dtop/aqt/overview.py:101
+msgid "What would you like to unbury?"
+msgstr ""
 
 #: ../dtop/aqt/forms/preferences.py:220
 msgid "When adding, default to current deck"
@@ -3922,7 +3947,7 @@ msgstr "您有克漏字筆記類型，但還沒有任何克漏字，確定要繼
 msgid "You have a lot of decks. Please see %(a)s. %(b)s"
 msgstr "您有許多牌組，請看  %(a)s. %(b)s"
 
-#: ../dtop/aqt/reviewer.py:678
+#: ../dtop/aqt/reviewer.py:682
 msgid "You haven't recorded your voice yet."
 msgstr "您尚未錄音"
 
@@ -4022,7 +4047,7 @@ msgstr "卡片"
 msgid "cards from the deck"
 msgstr "張牌組中的卡片"
 
-#: ../dtop/aqt/forms/dyndconf.py:75
+#: ../dtop/aqt/forms/dyndconf.py:109 ../dtop/aqt/forms/dyndconf.py:113
 msgid "cards selected by"
 msgstr "張卡片，選擇方式為"
 
@@ -4053,7 +4078,7 @@ msgstr "全部時間"
 msgid "duplicate"
 msgstr "重複"
 
-#: ../dtop/anki/collection.py:542
+#: ../dtop/anki/collection.py:584
 msgid "help"
 msgstr "說明"
 

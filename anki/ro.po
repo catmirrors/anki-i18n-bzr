@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: anki\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2017-12-22 21:48+1000\n"
+"POT-Creation-Date: 2018-01-14 19:45+1000\n"
 "PO-Revision-Date: 2016-06-30 19:02+0000\n"
 "Last-Translator: Nicolae Turcan <nturcan@gmail.com>\n"
 "Language-Team: Romanian <ro@li.org>\n"
@@ -16,8 +16,8 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n == 1 ? 0: (((n % 100 > 19) || ((n % 100 "
 "== 0) && (n != 0))) ? 2: 1));\n"
-"X-Launchpad-Export-Date: 2017-12-23 05:19+0000\n"
-"X-Generator: Launchpad (build 18521)\n"
+"X-Launchpad-Export-Date: 2018-01-15 04:39+0000\n"
+"X-Generator: Launchpad (build 18532)\n"
 "Language: ro\n"
 
 #: ../dtop/aqt/clayout.py:200
@@ -150,14 +150,14 @@ msgstr[0] "%d grup"
 msgstr[1] "%d grupuri"
 msgstr[2] "%d grupuri"
 
-#: ../dtop/anki/sync.py:777
+#: ../dtop/anki/sync.py:782
 #, python-format
 msgid "%d media change to upload"
 msgid_plural "%d media changes to upload"
 msgstr[0] ""
 msgstr[1] ""
 
-#: ../dtop/anki/sync.py:824
+#: ../dtop/anki/sync.py:829
 #, python-format
 msgid "%d media file downloaded"
 msgid_plural "%d media files downloaded"
@@ -448,7 +448,7 @@ msgstr "(%s corecte)"
 msgid "(Note deleted)"
 msgstr ""
 
-#: ../dtop/anki/sched.py:1219
+#: ../dtop/anki/sched.py:1219 ../dtop/anki/schedv2.py:1303
 msgid "(end)"
 msgstr "(sfârșit)"
 
@@ -807,6 +807,10 @@ msgstr "Repetate astăzi"
 msgid "Again count: %s"
 msgstr "Numărate din nou: %s"
 
+#: ../dtop/aqt/overview.py:98
+msgid "All Buried Cards"
+msgstr ""
+
 #: ../dtop/aqt/browser.py:1027
 msgid "All Card Types"
 msgstr ""
@@ -880,7 +884,7 @@ msgstr "Anki"
 msgid "Anki 2.0 Deck"
 msgstr "Pachet Anki 2.0"
 
-#: ../dtop/anki/exporting.py:309
+#: ../dtop/anki/exporting.py:312
 msgid "Anki Collection Package"
 msgstr ""
 
@@ -1008,7 +1012,7 @@ msgstr "Sigur vrei să ștergi % s?"
 msgid "At least one card type is required."
 msgstr "E nevoie de cel puțin un tip de card."
 
-#: ../dtop/aqt/deckconf.py:242 ../dtop/aqt/dyndeckconf.py:111
+#: ../dtop/aqt/deckconf.py:242 ../dtop/aqt/dyndeckconf.py:131
 msgid "At least one step is required."
 msgstr "Cel puțin o etapă este necesară."
 
@@ -1134,7 +1138,11 @@ msgstr "Construieşte"
 msgid "Buried"
 msgstr ""
 
-#: ../dtop/aqt/reviewer.py:661 ../dtop/aqt/reviewer.py:667
+#: ../dtop/aqt/overview.py:97
+msgid "Buried Siblings"
+msgstr ""
+
+#: ../dtop/aqt/reviewer.py:665 ../dtop/aqt/reviewer.py:671
 msgid "Bury"
 msgstr "Îngroapă"
 
@@ -1164,7 +1172,8 @@ msgstr ""
 "taburi, virgule, etc. Dacă Anki nu detectează corect caracterul,\n"
 "îl puteți specifica aici. Folosiți \\t pentru tab."
 
-#: ../dtop/aqt/sound.py:20 ../dtop/aqt/sync.py:240 ../dtop/aqt/sync.py:260
+#: ../dtop/aqt/overview.py:99 ../dtop/aqt/sound.py:20 ../dtop/aqt/sync.py:240
+#: ../dtop/aqt/sync.py:260
 msgid "Cancel"
 msgstr "Anulare"
 
@@ -1214,11 +1223,11 @@ msgstr "Tipuri de carduri"
 msgid "Card Types for %s"
 msgstr "Tipuri de card pentru %s"
 
-#: ../dtop/aqt/reviewer.py:664
+#: ../dtop/aqt/reviewer.py:668
 msgid "Card buried."
 msgstr "Card ascuns."
 
-#: ../dtop/aqt/reviewer.py:643
+#: ../dtop/aqt/reviewer.py:647
 msgid "Card suspended."
 msgstr "Card suspendat."
 
@@ -1239,7 +1248,7 @@ msgstr "Cardurile nu pot fi mutate manual într-un pachet filtrat."
 msgid "Cards in Plain Text"
 msgstr "Carduri în Plain Text"
 
-#: ../dtop/aqt/overview.py:121
+#: ../dtop/aqt/overview.py:140
 msgid ""
 "Cards will be automatically returned to their original decks after you "
 "review them."
@@ -1391,7 +1400,7 @@ msgstr "Cod:"
 msgid "Collection exported."
 msgstr ""
 
-#: ../dtop/anki/collection.py:698
+#: ../dtop/anki/collection.py:740
 msgid "Collection is corrupt. Please see the manual."
 msgstr "Colecția este coruptă. Te rog să verifici manualul."
 
@@ -1415,7 +1424,7 @@ msgstr ""
 msgid "Configure interface language and options"
 msgstr "Configurează limba interfeței și alte opțiuni"
 
-#: ../dtop/anki/sched.py:1163
+#: ../dtop/anki/sched.py:1163 ../dtop/anki/schedv2.py:1238
 msgid "Congratulations! You have finished this deck for now."
 msgstr "Felicitări! Ai terminat acest pachet pentru moment."
 
@@ -1628,7 +1637,7 @@ msgstr "Pachetul curent"
 msgid "Current note type:"
 msgstr "Tipul notei curente:"
 
-#: ../dtop/aqt/overview.py:185 ../dtop/aqt/forms/customstudy.py:92
+#: ../dtop/aqt/overview.py:204 ../dtop/aqt/forms/customstudy.py:92
 msgid "Custom Study"
 msgstr "Studiu personalizat"
 
@@ -1640,7 +1649,7 @@ msgstr "Sesiunea de studiu personalizat"
 msgid "Cut"
 msgstr "Tăiere"
 
-#: ../dtop/anki/collection.py:806
+#: ../dtop/anki/collection.py:848
 msgid "Database rebuilt and optimized."
 msgstr "Bază de date reconstruită și optimizată."
 
@@ -1693,7 +1702,7 @@ msgid "Delays until reviews are shown again."
 msgstr "Amână până când repetițiile sunt afișate din nou."
 
 #: ../dtop/aqt/deckbrowser.py:210 ../dtop/aqt/deckconf.py:72
-#: ../dtop/aqt/models.py:39 ../dtop/aqt/reviewer.py:651
+#: ../dtop/aqt/models.py:39 ../dtop/aqt/reviewer.py:655
 #: ../dtop/aqt/forms/addons.py:69 ../dtop/aqt/forms/browser.py:310
 #: ../dtop/aqt/forms/fields.py:99 ../dtop/aqt/forms/profiles.py:72
 msgid "Delete"
@@ -1756,7 +1765,7 @@ msgstr "Ștergi acest tip de notă nefolosit?"
 msgid "Delete unused media?"
 msgstr "Ștergi fișierele media nefolosite?"
 
-#: ../dtop/anki/collection.py:759
+#: ../dtop/anki/collection.py:801
 #, python-format
 msgid "Deleted %d card with missing note."
 msgid_plural "Deleted %d cards with missing note."
@@ -1764,7 +1773,7 @@ msgstr[0] "A fost șters %d card cu nota lipsă."
 msgstr[1] "Au fost șterse %d carduri cu nota lipsă."
 msgstr[2] "Au fost șterse %d carduri cu nota lipsă."
 
-#: ../dtop/anki/collection.py:728
+#: ../dtop/anki/collection.py:770
 #, python-format
 msgid "Deleted %d card with missing template."
 msgid_plural "Deleted %d cards with missing template."
@@ -1772,7 +1781,7 @@ msgstr[0] "A fost șters %d card cu șablonul lipsă."
 msgstr[1] "Au fost șterse %d carduri cu șablonul lipsă."
 msgstr[2] "Au fost șterse %d carduri cu șablonul lipsă."
 
-#: ../dtop/anki/collection.py:704
+#: ../dtop/anki/collection.py:746
 #, python-format
 msgid "Deleted %d note with missing note type."
 msgid_plural "Deleted %d notes with missing note type."
@@ -1780,7 +1789,7 @@ msgstr[0] "A fost ștearsă %d notă cu tipul notei lipsă."
 msgstr[1] "Au fost șterse %d note cu tipul notei lipsă."
 msgstr[2] "Au fost șterse %d note cu tipul notei lipsă."
 
-#: ../dtop/anki/collection.py:750
+#: ../dtop/anki/collection.py:792
 #, python-format
 msgid "Deleted %d note with no cards."
 msgid_plural "Deleted %d notes with no cards."
@@ -1788,7 +1797,7 @@ msgstr[0] "A fost ștearsă %d notă fără carduri."
 msgstr[1] "Au fost șterse %d note fără carduri."
 msgstr[2] "Au fost șterse %d note fără carduri."
 
-#: ../dtop/anki/collection.py:740
+#: ../dtop/anki/collection.py:782
 #, python-format
 msgid "Deleted %d note with wrong field count."
 msgid_plural "Deleted %d notes with wrong field count."
@@ -1800,7 +1809,7 @@ msgstr[2] "Au fost șterse %d note cu câmpul de numărare greșit."
 msgid "Deleted."
 msgstr "Şters."
 
-#: ../dtop/aqt/overview.py:124
+#: ../dtop/aqt/overview.py:143
 msgid ""
 "Deleting this deck from the deck list will return all remaining cards to "
 "their original deck."
@@ -1818,8 +1827,8 @@ msgstr ""
 "Descrierea pentru afișarea ecranului de studiu (numai pentru pachetul "
 "curent):"
 
-#: ../dtop/aqt/forms/dyndconf.py:71 ../dtop/aqt/forms/editaddon.py:37
-#: ../dtop/aqt/forms/editcurrent.py:35
+#: ../dtop/aqt/forms/dyndconf.py:105 ../dtop/aqt/forms/editaddon.py:37
+#: ../dtop/aqt/forms/editcurrent.py:35 ../dtop/aqt/forms/progress.py:37
 msgid "Dialog"
 msgstr "Dialog"
 
@@ -1895,7 +1904,7 @@ msgstr "Modificat"
 msgid "Editing Font"
 msgstr "Editare font"
 
-#: ../dtop/aqt/overview.py:183
+#: ../dtop/aqt/overview.py:202
 msgid "Empty"
 msgstr "Golește"
 
@@ -1903,7 +1912,7 @@ msgstr "Golește"
 msgid "Empty Cards..."
 msgstr "Carduri goale…"
 
-#: ../dtop/anki/collection.py:455
+#: ../dtop/anki/collection.py:497
 #, python-format
 msgid ""
 "Empty card numbers: %(c)s\n"
@@ -1922,6 +1931,10 @@ msgstr "Au fost găsite carduri goale. Te rog să rulezi Unelte>Carduri goale."
 #, python-format
 msgid "Empty first field: %s"
 msgstr "Golește primul câmp: %s"
+
+#: ../dtop/aqt/forms/dyndconf.py:116
+msgid "Enable second filter"
+msgstr ""
 
 #: ../dtop/aqt/forms/browser.py:299
 msgid "End"
@@ -1976,7 +1989,7 @@ msgstr ""
 msgid "Error executing %s."
 msgstr "Eroare la execuția %s."
 
-#: ../dtop/anki/sound.py:286
+#: ../dtop/anki/sound.py:289
 #, python-format
 msgid "Error running %s"
 msgstr "Eroare la pornirea %s"
@@ -2053,9 +2066,13 @@ msgstr ""
 msgid "File version unknown, trying import anyway."
 msgstr ""
 
-#: ../dtop/aqt/browser.py:997 ../dtop/aqt/forms/dyndconf.py:72
+#: ../dtop/aqt/browser.py:997 ../dtop/aqt/forms/dyndconf.py:106
 msgid "Filter"
 msgstr "Filtru"
+
+#: ../dtop/aqt/forms/dyndconf.py:110
+msgid "Filter 2"
+msgstr ""
 
 #: ../dtop/aqt/forms/browser.py:260
 msgid "Filter..."
@@ -2107,7 +2124,7 @@ msgstr "Prima recapitulare"
 msgid "First field matched: %s"
 msgstr "Primul câmp potrivit: %s"
 
-#: ../dtop/anki/collection.py:768 ../dtop/anki/collection.py:779
+#: ../dtop/anki/collection.py:810 ../dtop/anki/collection.py:821
 #, python-format
 msgid "Fixed %d card with invalid properties."
 msgid_plural "Fixed %d cards with invalid properties."
@@ -2115,11 +2132,11 @@ msgstr[0] "Rezolvat %d card cu proprietăți nevalide."
 msgstr[1] "Rezolvate %d carduri cu proprietăți nevalide."
 msgstr[2] "Rezolvate %d carduri cu proprietăți nevalide."
 
-#: ../dtop/anki/collection.py:713
+#: ../dtop/anki/collection.py:755
 msgid "Fixed AnkiDroid deck override bug."
 msgstr "Rezolvat bug de suprascriere a pachetului AnkiDroid"
 
-#: ../dtop/anki/collection.py:719
+#: ../dtop/anki/collection.py:761
 #, python-format
 msgid "Fixed note type: %s"
 msgstr "Rezolvat tipul notei: %s"
@@ -2517,7 +2534,7 @@ msgid "Learn: %(a)s, Review: %(b)s, Relearn: %(c)s, Filtered: %(d)s"
 msgstr "Învățate: %(a)s, Repetate: %(b)s, Reînvățate: %(c)s, Filtrate: %(d)s"
 
 #: ../dtop/anki/stats.py:583 ../dtop/aqt/browser.py:961
-#: ../dtop/aqt/overview.py:160
+#: ../dtop/aqt/overview.py:179
 msgid "Learning"
 msgstr "Învățate"
 
@@ -2533,7 +2550,7 @@ msgstr "Prag pentru lipitoare"
 msgid "Left"
 msgstr "Stânga"
 
-#: ../dtop/aqt/forms/dyndconf.py:73
+#: ../dtop/aqt/forms/dyndconf.py:107 ../dtop/aqt/forms/dyndconf.py:111
 msgid "Limit to"
 msgstr "Limitează la"
 
@@ -2571,6 +2588,10 @@ msgstr "Tipuri de note…"
 
 #: ../dtop/aqt/browser.py:1016 ../dtop/aqt/forms/dconf.py:339
 msgid "Manage..."
+msgstr ""
+
+#: ../dtop/aqt/overview.py:96
+msgid "Manually Buried Cards"
 msgstr ""
 
 #: ../dtop/aqt/importing.py:33
@@ -2671,7 +2692,7 @@ msgid "Network"
 msgstr "Rețea"
 
 #: ../dtop/aqt/browser.py:960 ../dtop/aqt/deckbrowser.py:132
-#: ../dtop/aqt/overview.py:159
+#: ../dtop/aqt/overview.py:178
 msgid "New"
 msgstr "Noi"
 
@@ -2730,7 +2751,7 @@ msgstr ""
 msgid "No cards are due yet."
 msgstr "Niciun card nu este programat încă."
 
-#: ../dtop/aqt/customstudy.py:167
+#: ../dtop/aqt/customstudy.py:163
 msgid "No cards matched the criteria you provided."
 msgstr "Niciun card nu s-a potrivit cu criteriul pe care l-ai oferit"
 
@@ -2767,18 +2788,18 @@ msgstr "Tip notă"
 msgid "Note Types"
 msgstr "Tipuri notă"
 
-#: ../dtop/aqt/reviewer.py:656
+#: ../dtop/aqt/reviewer.py:660
 #, python-format
 msgid "Note and its %d card deleted."
 msgid_plural "Note and its %d cards deleted."
 msgstr[0] ""
 msgstr[1] ""
 
-#: ../dtop/aqt/reviewer.py:670
+#: ../dtop/aqt/reviewer.py:674
 msgid "Note buried."
 msgstr ""
 
-#: ../dtop/aqt/reviewer.py:637
+#: ../dtop/aqt/reviewer.py:641
 msgid "Note suspended."
 msgstr "Notă suspendată."
 
@@ -2857,8 +2878,8 @@ msgstr "Limită opțională:"
 
 #: ../dtop/aqt/clayout.py:87 ../dtop/aqt/deckbrowser.py:206
 #: ../dtop/aqt/deckconf.py:23 ../dtop/aqt/dyndeckconf.py:23
-#: ../dtop/aqt/overview.py:179 ../dtop/aqt/reviewer.py:587
-#: ../dtop/aqt/forms/dyndconf.py:76 ../dtop/aqt/forms/fields.py:105
+#: ../dtop/aqt/overview.py:198 ../dtop/aqt/reviewer.py:587
+#: ../dtop/aqt/forms/dyndconf.py:114 ../dtop/aqt/forms/fields.py:105
 msgid "Options"
 msgstr "Opțiuni"
 
@@ -2947,7 +2968,7 @@ msgid ""
 "audio device."
 msgstr ""
 
-#: ../dtop/anki/collection.py:541
+#: ../dtop/anki/collection.py:583
 #, python-format
 msgid "Please edit this note and add some cloze deletions. (%s)"
 msgstr ""
@@ -3037,7 +3058,7 @@ msgid_plural "Processed %d media files"
 msgstr[0] ""
 msgstr[1] ""
 
-#: ../dtop/aqt/progress.py:105
+#: ../dtop/aqt/progress.py:111
 msgid "Processing..."
 msgstr "Se procesează..."
 
@@ -3084,7 +3105,7 @@ msgstr "Ordine aleatoare"
 msgid "Rating"
 msgstr ""
 
-#: ../dtop/aqt/dyndeckconf.py:20 ../dtop/aqt/overview.py:182
+#: ../dtop/aqt/dyndeckconf.py:20 ../dtop/aqt/overview.py:201
 msgid "Rebuild"
 msgstr ""
 
@@ -3200,7 +3221,7 @@ msgstr ""
 msgid "Reschedule"
 msgstr "Re-planifică"
 
-#: ../dtop/aqt/forms/dyndconf.py:77
+#: ../dtop/aqt/forms/dyndconf.py:115
 msgid "Reschedule cards based on my answers in this deck"
 msgstr ""
 
@@ -3221,7 +3242,7 @@ msgstr ""
 msgid "Reverted to state prior to '%s'."
 msgstr ""
 
-#: ../dtop/anki/collection.py:622 ../dtop/aqt/browser.py:962
+#: ../dtop/anki/collection.py:664 ../dtop/aqt/browser.py:962
 #: ../dtop/aqt/browser.py:1138
 msgid "Review"
 msgstr ""
@@ -3290,7 +3311,7 @@ msgid "Scope: %s"
 msgstr ""
 
 #: ../dtop/aqt/browser.py:1734 ../dtop/aqt/forms/browser.py:257
-#: ../dtop/aqt/forms/dyndconf.py:74
+#: ../dtop/aqt/forms/dyndconf.py:108 ../dtop/aqt/forms/dyndconf.py:112
 msgid "Search"
 msgstr "Caută"
 
@@ -3358,7 +3379,7 @@ msgstr ""
 
 #: ../dtop/aqt/browser.py:1245 ../dtop/aqt/browser.py:1263
 #: ../dtop/aqt/deckbrowser.py:286 ../dtop/aqt/main.py:551
-#: ../dtop/aqt/overview.py:192 ../dtop/aqt/reviewer.py:473
+#: ../dtop/aqt/overview.py:211 ../dtop/aqt/reviewer.py:473
 #: ../dtop/aqt/reviewer.py:484 ../dtop/aqt/reviewer.py:542
 #: ../dtop/aqt/toolbar.py:33 ../dtop/aqt/toolbar.py:34
 #: ../dtop/aqt/toolbar.py:35 ../dtop/aqt/toolbar.py:36
@@ -3437,7 +3458,7 @@ msgstr ""
 msgid "Size:"
 msgstr "Mărime:"
 
-#: ../dtop/anki/sched.py:1186
+#: ../dtop/anki/sched.py:1186 ../dtop/anki/schedv2.py:1261
 msgid "Some related or buried cards were delayed until a later session."
 msgstr ""
 
@@ -3494,7 +3515,7 @@ msgstr "Pas:"
 msgid "Steps (in minutes)"
 msgstr "Pași (în minute)"
 
-#: ../dtop/aqt/deckconf.py:239 ../dtop/aqt/dyndeckconf.py:108
+#: ../dtop/aqt/deckconf.py:239 ../dtop/aqt/dyndeckconf.py:128
 msgid "Steps must be numbers."
 msgstr "Pașii trebuie să fie numere."
 
@@ -3523,7 +3544,7 @@ msgstr "Studiază pachet"
 msgid "Study Deck..."
 msgstr "Studiază pachet…"
 
-#: ../dtop/aqt/overview.py:162
+#: ../dtop/aqt/overview.py:181
 msgid "Study Now"
 msgstr "Studiază acum"
 
@@ -3551,7 +3572,7 @@ msgstr "XML exportat din Supermemo (*.xml)"
 msgid "Superscript (Ctrl++)"
 msgstr ""
 
-#: ../dtop/aqt/reviewer.py:634 ../dtop/aqt/reviewer.py:641
+#: ../dtop/aqt/reviewer.py:638 ../dtop/aqt/reviewer.py:645
 msgid "Suspend"
 msgstr "Suspendă"
 
@@ -3718,7 +3739,7 @@ msgstr ""
 msgid "The provided file is not a valid .apkg file."
 msgstr ""
 
-#: ../dtop/aqt/dyndeckconf.py:81
+#: ../dtop/aqt/dyndeckconf.py:101
 msgid ""
 "The provided search did not match any cards. Would you like to revise it?"
 msgstr ""
@@ -3735,7 +3756,7 @@ msgstr ""
 msgid "The time taken to answer the questions."
 msgstr "Timpul de care a fost nevoie pentru a răspunde întrebărilor"
 
-#: ../dtop/anki/sched.py:1176
+#: ../dtop/anki/sched.py:1176 ../dtop/anki/schedv2.py:1251
 msgid ""
 "There are more new cards available, but the daily limit has been\n"
 "reached. You can increase the limit in the options, but please\n"
@@ -3775,7 +3796,7 @@ msgstr ""
 msgid "This file exists. Are you sure you want to overwrite it?"
 msgstr "Fișierul există. Sunteți sigur(ă) că vreți să îl suprascrieți?"
 
-#: ../dtop/aqt/profiles.py:337
+#: ../dtop/aqt/profiles.py:338
 #, python-format
 msgid ""
 "This folder stores all of your Anki data in a single location,\n"
@@ -3785,7 +3806,7 @@ msgid ""
 "%s\n"
 msgstr ""
 
-#: ../dtop/aqt/overview.py:119
+#: ../dtop/aqt/overview.py:138
 msgid "This is a special deck for studying outside of the normal schedule."
 msgstr ""
 
@@ -3814,7 +3835,7 @@ msgstr ""
 msgid "Timebox time limit"
 msgstr ""
 
-#: ../dtop/aqt/overview.py:161
+#: ../dtop/aqt/overview.py:180
 msgid "To Review"
 msgstr "De revăzut"
 
@@ -3831,11 +3852,11 @@ msgid ""
 "cloze type first, via Edit>Change Note Type."
 msgstr ""
 
-#: ../dtop/anki/sched.py:1183
+#: ../dtop/anki/sched.py:1183 ../dtop/anki/schedv2.py:1258
 msgid "To see them now, click the Unbury button below."
 msgstr ""
 
-#: ../dtop/anki/sched.py:1189
+#: ../dtop/anki/sched.py:1189 ../dtop/anki/schedv2.py:1264
 msgid ""
 "To study outside of the normal schedule, click the Custom Study button below."
 msgstr ""
@@ -3846,7 +3867,7 @@ msgstr ""
 msgid "Today"
 msgstr "Astăzi"
 
-#: ../dtop/anki/sched.py:1171
+#: ../dtop/anki/sched.py:1171 ../dtop/anki/schedv2.py:1246
 msgid ""
 "Today's review limit has been reached, but there are still cards\n"
 "waiting to be reviewed. For optimum memory, consider increasing\n"
@@ -3908,7 +3929,7 @@ msgid ""
 "Unable to move existing file to trash - please try restarting your computer."
 msgstr ""
 
-#: ../dtop/aqt/overview.py:188
+#: ../dtop/aqt/overview.py:207
 msgid "Unbury"
 msgstr ""
 
@@ -3963,7 +3984,7 @@ msgstr ""
 msgid "Used on cards but missing from media folder:"
 msgstr "Folosite în carduri, dar care lipsesc din dosarul media:"
 
-#: ../dtop/aqt/profiles.py:335
+#: ../dtop/aqt/profiles.py:336
 msgid "User 1"
 msgstr ""
 
@@ -3988,6 +4009,10 @@ msgstr ""
 msgid ""
 "Warning, cloze deletions will not work until you switch the type at the top "
 "to Cloze."
+msgstr ""
+
+#: ../dtop/aqt/overview.py:101
+msgid "What would you like to unbury?"
 msgstr ""
 
 #: ../dtop/aqt/forms/preferences.py:220
@@ -4020,7 +4045,7 @@ msgstr ""
 msgid "You have a lot of decks. Please see %(a)s. %(b)s"
 msgstr ""
 
-#: ../dtop/aqt/reviewer.py:678
+#: ../dtop/aqt/reviewer.py:682
 msgid "You haven't recorded your voice yet."
 msgstr "Nu ți-ai înregistrat încă vocea."
 
@@ -4110,7 +4135,7 @@ msgstr "carduri"
 msgid "cards from the deck"
 msgstr "carduri din pachet"
 
-#: ../dtop/aqt/forms/dyndconf.py:75
+#: ../dtop/aqt/forms/dyndconf.py:109 ../dtop/aqt/forms/dyndconf.py:113
 msgid "cards selected by"
 msgstr "carduri selectate de"
 
@@ -4141,7 +4166,7 @@ msgstr "viață pachet"
 msgid "duplicate"
 msgstr ""
 
-#: ../dtop/anki/collection.py:542
+#: ../dtop/anki/collection.py:584
 msgid "help"
 msgstr "ajutor"
 
