@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: 0.9.9.8.4\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2018-01-31 16:01+1000\n"
-"PO-Revision-Date: 2018-01-31 14:45+0000\n"
+"PO-Revision-Date: 2018-02-02 09:24+0000\n"
 "Last-Translator: ankitest <ankitest@inbox.ru>\n"
 "Language-Team: JKL\n"
 "MIME-Version: 1.0\n"
@@ -12,8 +12,8 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
 "n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
-"X-Launchpad-Export-Date: 2018-02-01 05:17+0000\n"
-"X-Generator: Launchpad (build 18534)\n"
+"X-Launchpad-Export-Date: 2018-02-03 04:37+0000\n"
+"X-Generator: Launchpad (build 18544)\n"
 "Language: ru\n"
 
 #: ../dtop/aqt/clayout.py:200
@@ -58,7 +58,7 @@ msgstr "%(a)0.1f %(b)s в день"
 #: ../dtop/aqt/sync.py:81
 #, python-format
 msgid "%(a)0.1fkB up, %(b)0.1fkB down"
-msgstr ""
+msgstr "%(a)0.1fkB отдано, %(b)0.1fkB получено"
 
 #: ../dtop/anki/stats.py:401
 #, python-format
@@ -76,7 +76,7 @@ msgstr[2] "%(a)d из %(b)d записей обновлены"
 #: ../dtop/aqt/browser.py:1032
 #, python-format
 msgid "%(n)d: %(name)s"
-msgstr ""
+msgstr "%(n)d: %(name)s"
 
 #: ../dtop/anki/stats.py:380
 #, python-format
@@ -744,7 +744,7 @@ msgstr "Добавить (комбинация: Ctrl + Enter)"
 
 #: ../dtop/aqt/clayout.py:418
 msgid "Add Card Type..."
-msgstr ""
+msgstr "Добавить тип карточек..."
 
 #: ../dtop/aqt/clayout.py:228 ../dtop/aqt/forms/addfield.py:70
 msgid "Add Field"
@@ -1127,7 +1127,7 @@ msgstr "Шаблон оборотной стороны"
 
 #: ../dtop/aqt/main.py:354
 msgid "Backing Up..."
-msgstr ""
+msgstr "Резервное копирование..."
 
 #: ../dtop/aqt/forms/preferences.py:246
 msgid "Backups"
@@ -1167,8 +1167,9 @@ msgstr "Обзор"
 #, python-format
 msgid "Browse (%(cur)d card shown; %(sel)s)"
 msgid_plural "Browse (%(cur)d cards shown; %(sel)s)"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Обзор (%(cur)d карточка показана; %(sel)s)"
+msgstr[1] "Обзор (%(cur)d карточки показаны; %(sel)s)"
+msgstr[2] "Обзор (%(cur)d карточек показано; %(sel)s)"
 
 #: ../dtop/aqt/forms/browserdisp.py:66
 msgid "Browser Appearance"
@@ -1176,7 +1177,7 @@ msgstr "Вид в обозревателе"
 
 #: ../dtop/aqt/clayout.py:440
 msgid "Browser Appearance..."
-msgstr ""
+msgstr "Вид в обозревателе..."
 
 #: ../dtop/aqt/forms/browseropts.py:66
 msgid "Browser Options"
@@ -1188,11 +1189,11 @@ msgstr "Сборка"
 
 #: ../dtop/aqt/browser.py:966
 msgid "Buried"
-msgstr ""
+msgstr "Отложены"
 
 #: ../dtop/aqt/overview.py:102
 msgid "Buried Siblings"
-msgstr ""
+msgstr "Отложенные связанные карточки"
 
 #: ../dtop/aqt/reviewer.py:665 ../dtop/aqt/reviewer.py:671
 msgid "Bury"
@@ -1256,7 +1257,7 @@ msgstr "Список карточек"
 
 #: ../dtop/aqt/browser.py:958
 msgid "Card State"
-msgstr ""
+msgstr "Состояние карточки"
 
 #: ../dtop/anki/stats.py:58
 msgid "Card Type"
@@ -1264,7 +1265,7 @@ msgstr "Тип карточки"
 
 #: ../dtop/aqt/forms/clayout_top.py:54
 msgid "Card Type:"
-msgstr ""
+msgstr "Тип карточки:"
 
 #: ../dtop/anki/stats.py:739 ../dtop/aqt/clayout.py:33
 msgid "Card Types"
@@ -1363,7 +1364,11 @@ msgid "Changes below will affect the %(cnt)d note that uses this card type."
 msgid_plural ""
 "Changes below will affect the %(cnt)d notes that use this card type."
 msgstr[0] ""
+"Следующие изменения затронут %(cnt)d запись, использующую этот тип карточек."
 msgstr[1] ""
+"Следующие изменения затронут %(cnt)d записи, использующих этот тип карточек."
+msgstr[2] ""
+"Следующие изменения затронут %(cnt)d записей, использующих этот тип карточек."
 
 #: ../dtop/aqt/forms/addons.py:62
 msgid "Changes will take effect when Anki is restarted."
@@ -1730,7 +1735,7 @@ msgstr "Колода"
 
 #: ../dtop/aqt/clayout.py:437
 msgid "Deck Override..."
-msgstr ""
+msgstr "Замена колоды..."
 
 #: ../dtop/aqt/main.py:1200
 msgid "Deck will be imported when a profile is opened."
@@ -1892,7 +1897,7 @@ msgstr "Получить с AnkiWeb"
 #: ../dtop/aqt/addons.py:155
 #, python-format
 msgid "Downloaded %(fname)s"
-msgstr ""
+msgstr "Загружен %(fname)s"
 
 #: ../dtop/aqt/sync.py:112
 msgid "Downloading from AnkiWeb..."
@@ -1939,7 +1944,7 @@ msgstr "Редактирование"
 #: ../dtop/aqt/addcards.py:146
 #, python-format
 msgid "Edit \"%s\""
-msgstr ""
+msgstr "Редактирование \"%s\""
 
 #: ../dtop/aqt/editcurrent.py:19
 msgid "Edit Current"
@@ -1989,7 +1994,7 @@ msgstr "Пустое первое поле: %s"
 
 #: ../dtop/aqt/forms/dyndconf.py:132
 msgid "Enable second filter"
-msgstr ""
+msgstr "Разрешить второй фильтр"
 
 #: ../dtop/aqt/forms/browser.py:299
 msgid "End"
@@ -2739,6 +2744,8 @@ msgid ""
 "Multi-character separators are not supported. Please enter one character "
 "only."
 msgstr ""
+"Разделители из нескольких символов не поддерживаются. Пожалуйста, введите "
+"только один символ."
 
 #: ../dtop/aqt/forms/browser.py:275
 msgid "N&ote"
@@ -2814,7 +2821,7 @@ msgstr "Следующий день начнется с"
 
 #: ../dtop/aqt/browser.py:972
 msgid "No Flag"
-msgstr ""
+msgstr "Нет флага"
 
 #: ../dtop/aqt/overview.py:39
 msgid "No cards are due yet."
@@ -3080,7 +3087,7 @@ msgstr "Пожалуйста, удалите папку %s и попробуйт
 
 #: ../dtop/aqt/preferences.py:68
 msgid "Please restart Anki to complete language change."
-msgstr ""
+msgstr "Пожалуйста, перезагрузите Анки для завершения смены языка."
 
 #: ../dtop/aqt/reviewer.py:323
 msgid "Please run Tools>Empty Cards"
@@ -3142,8 +3149,9 @@ msgstr "Предпросмотр новых карт добавленных в �
 #, python-format
 msgid "Processed %d media file"
 msgid_plural "Processed %d media files"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Обработан %d медиафайл"
+msgstr[1] "Обработано %d медиафайла"
+msgstr[2] "Обработаны %d медиафайлов"
 
 #: ../dtop/aqt/progress.py:111
 msgid "Processing..."
@@ -3160,7 +3168,7 @@ msgstr "Требуется прокси аутентификация."
 #: ../dtop/aqt/browser.py:969 ../dtop/aqt/reviewer.py:575
 #: ../dtop/aqt/forms/browser.py:320
 msgid "Purple Flag"
-msgstr ""
+msgstr "Фиолетовый флаг"
 
 #: ../dtop/aqt/browser.py:515
 msgid "Question"
@@ -3230,23 +3238,23 @@ msgstr "Помнить последние введённые данные"
 #: ../dtop/aqt/browser.py:1076
 #, python-format
 msgid "Remove %s from your saved searches?"
-msgstr ""
+msgstr "Удалить %s из сохраненных поисков?"
 
 #: ../dtop/aqt/clayout.py:421
 msgid "Remove Card Type..."
-msgstr ""
+msgstr "Удалить тип карточек..."
 
 #: ../dtop/aqt/browser.py:1051
 msgid "Remove Current Filter..."
-msgstr ""
+msgstr "Удалить текущий фильтр..."
 
 #: ../dtop/aqt/forms/browser.py:306
 msgid "Remove Tags..."
-msgstr ""
+msgstr "Удалить метки..."
 
 #: ../dtop/aqt/editor.py:81
 msgid "Remove formatting (Ctrl+R)"
-msgstr ""
+msgstr "Удалить форматирование (Ctrl+R)"
 
 #: ../dtop/aqt/clayout.py:213
 msgid ""
@@ -3292,7 +3300,7 @@ msgstr "Переместить"
 
 #: ../dtop/aqt/clayout.py:427
 msgid "Reposition Card Type..."
-msgstr ""
+msgstr "Переместить тип карточек..."
 
 #: ../dtop/aqt/forms/reposition.py:67
 msgid "Reposition New Cards"
@@ -3328,7 +3336,7 @@ msgstr "Направление текста справа-налево"
 
 #: ../dtop/aqt/main.py:218
 msgid "Revert to backup"
-msgstr ""
+msgstr "Возврат к резервной копии"
 
 #: ../dtop/aqt/main.py:749
 #, python-format
@@ -3376,7 +3384,7 @@ msgstr "Повторение"
 #: ../dtop/aqt/customstudy.py:69
 #, python-format
 msgid "Reviews due in deck over today limit: %s"
-msgstr ""
+msgstr "Просмотреть в колоде повторяемые карточки сверх дневного лимита: %s"
 
 #: ../dtop/anki/consts.py:79
 msgid "Right"
@@ -3384,19 +3392,19 @@ msgstr "Справа"
 
 #: ../dtop/aqt/sound.py:18
 msgid "Save"
-msgstr ""
+msgstr "Сохранить"
 
 #: ../dtop/aqt/browser.py:1053
 msgid "Save Current Filter..."
-msgstr ""
+msgstr "Сохранить текущий фильтр..."
 
 #: ../dtop/aqt/stats.py:29 ../dtop/aqt/stats.py:58
 msgid "Save PDF"
-msgstr ""
+msgstr "Сохранить как PDF"
 
 #: ../dtop/aqt/stats.py:70
 msgid "Saved."
-msgstr ""
+msgstr "Сохранено."
 
 #: ../dtop/anki/stats.py:785
 #, python-format
@@ -3463,7 +3471,7 @@ msgstr "Назначить всем подколодам"
 
 #: ../dtop/aqt/editor.py:83
 msgid "Set foreground colour (F7)"
-msgstr ""
+msgstr "Повторить последний использованный цвет шрифта (F7)"
 
 #: ../dtop/aqt/main.py:57
 msgid ""
@@ -3485,15 +3493,15 @@ msgstr "Сдвигать позиции других карточек"
 #: ../dtop/aqt/toolbar.py:37
 #, python-format
 msgid "Shortcut key: %s"
-msgstr "На клавиатуре: %s"
+msgstr "Горячая клавиша: %s"
 
 #: ../dtop/aqt/browser.py:1250
 msgid "Shortcut key: Left arrow"
-msgstr ""
+msgstr "Горячая клавиша: Стрелка влево"
 
 #: ../dtop/aqt/browser.py:1255
 msgid "Shortcut key: Right arrow or Enter"
-msgstr ""
+msgstr "Горячая клавиша: Стрелка вправо или Enter"
 
 #: ../dtop/aqt/addcards.py:77
 #, python-format
@@ -3511,7 +3519,7 @@ msgstr "Показать ответ"
 
 #: ../dtop/aqt/browser.py:1261
 msgid "Show Both Sides"
-msgstr ""
+msgstr "Показать обе стороны"
 
 #: ../dtop/aqt/editor.py:112
 msgid "Show Duplicates"
@@ -3523,11 +3531,12 @@ msgstr "Показывать время ответа"
 
 #: ../dtop/aqt/forms/preferences.py:223
 msgid "Show cards as white on black (night mode)"
-msgstr ""
+msgstr "Показывать карточки белым по чёрному (ночной режим)"
 
 #: ../dtop/aqt/forms/preferences.py:224
 msgid "Show learning cards with larger steps before reviews"
 msgstr ""
+"Показывать разучиваемые карточки с большими интервалами до повторений"
 
 #: ../dtop/anki/consts.py:71
 msgid "Show new cards after reviews"
@@ -3555,7 +3564,7 @@ msgstr "Показывать при просмотре число оставши
 
 #: ../dtop/aqt/browser.py:797 ../dtop/aqt/forms/browser.py:326
 msgid "Sidebar"
-msgstr ""
+msgstr "Боковая панель"
 
 #: ../dtop/aqt/forms/addfield.py:74
 msgid "Size:"
@@ -3593,6 +3602,8 @@ msgstr ""
 msgid ""
 "Sound and video on cards will not function until mpv or mplayer is installed."
 msgstr ""
+"Озвучки и видео на карточках не будут функционировать до установки mpv или "
+"mplayer."
 
 #: ../dtop/aqt/importing.py:139 ../dtop/aqt/reviewer.py:484
 msgid "Space"
@@ -3612,7 +3623,7 @@ msgstr "Статистика"
 
 #: ../dtop/aqt/toolbar.py:36
 msgid "Stats"
-msgstr ""
+msgstr "Статистика"
 
 #: ../dtop/aqt/forms/reposition.py:69
 msgid "Step:"
@@ -3628,12 +3639,12 @@ msgstr "Шаги указываются в виде чисел."
 
 #: ../dtop/aqt/sync.py:59
 msgid "Stopping..."
-msgstr ""
+msgstr "Завершение..."
 
 #: ../dtop/anki/stats.py:169 ../dtop/aqt/deckbrowser.py:109
 #, python-format
 msgid "Studied %(a)s %(b)s today."
-msgstr ""
+msgstr "Просмотрено сегодня %(a)s %(b)s"
 
 #: ../dtop/aqt/browser.py:953
 msgid "Studied Today"
@@ -3669,7 +3680,7 @@ msgstr "Стиль (используется во всех карточках в
 
 #: ../dtop/aqt/editor.py:80
 msgid "Subscript (Ctrl+=)"
-msgstr ""
+msgstr "Нижний индекс (Ctrl+=)"
 
 #: ../dtop/anki/importing/__init__.py:17
 msgid "Supermemo XML export (*.xml)"
@@ -3677,7 +3688,7 @@ msgstr "Экспорт в Supermemo XML (*.xml)"
 
 #: ../dtop/aqt/editor.py:79
 msgid "Superscript (Ctrl++)"
-msgstr ""
+msgstr "Верхний индекс (Ctrl++)"
 
 #: ../dtop/aqt/reviewer.py:638 ../dtop/aqt/reviewer.py:645
 msgid "Suspend"
@@ -3701,7 +3712,7 @@ msgstr "Исключённые + Отложенные"
 
 #: ../dtop/aqt/toolbar.py:37
 msgid "Sync"
-msgstr ""
+msgstr "Синхр."
 
 #: ../dtop/aqt/forms/preferences.py:235
 msgid "Synchronize audio and images too"
@@ -3897,6 +3908,8 @@ msgid ""
 "This column can't be sorted on, but you can search for individual card "
 "types, such as 'card:1'."
 msgstr ""
+"Нельзя сортировать по этому столбцу, но вы можете искать конкретный тип "
+"карточек, например, 'card:1'."
 
 #: ../dtop/aqt/browser.py:684
 msgid ""
@@ -3948,8 +3961,9 @@ msgstr "Вот {{c1::пример}} заполнения пропуска."
 #, python-format
 msgid "This will create %d card. Proceed?"
 msgid_plural "This will create %d cards. Proceed?"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Будет создана %d карточка. Продолжить?"
+msgstr[1] "Будут созданы %d карточки. Продолжить?"
+msgstr[2] "Будет создано %d карточек. Продолжить?"
 
 #: ../dtop/aqt/importing.py:376
 msgid ""
@@ -3977,6 +3991,9 @@ msgid ""
 "found an add-on you like, please paste its code below. You can paste "
 "multiple codes, separated by spaces."
 msgstr ""
+"Для просмотра дополнений, кликните по кнопке Обзор ниже. <br><br>Когда вы "
+"нашли дополнение, которое вам нравится, пожалуйста, вставьте его код ниже. "
+"Вы можете вставить несколько кодов, разделяя их пробелом."
 
 #: ../dtop/aqt/editor.py:476
 msgid ""
@@ -4013,15 +4030,15 @@ msgstr ""
 
 #: ../dtop/aqt/forms/addons.py:68
 msgid "Toggle Enabled"
-msgstr ""
+msgstr "Переключить Enabled"
 
 #: ../dtop/aqt/forms/browser.py:330
 msgid "Toggle Mark"
-msgstr ""
+msgstr "Переключить Отметку"
 
 #: ../dtop/aqt/forms/browser.py:308
 msgid "Toggle Suspend"
-msgstr ""
+msgstr "Переключить Исключение"
 
 #: ../dtop/anki/stats.py:235 ../dtop/anki/stats.py:299
 #: ../dtop/anki/stats.py:380
@@ -4062,6 +4079,8 @@ msgstr "Не удалось импортировать из доступного
 msgid ""
 "Unable to move existing file to trash - please try restarting your computer."
 msgstr ""
+"Невозможно переместить существующий файл в корзину — пожалуйста, "
+"перезагрузите свой комп."
 
 #: ../dtop/aqt/overview.py:212
 msgid "Unbury"
@@ -4069,7 +4088,7 @@ msgstr "Вернуть отложенные"
 
 #: ../dtop/aqt/editor.py:78
 msgid "Underline text (Ctrl+U)"
-msgstr ""
+msgstr "Подчеркнуть текст (Ctrl+U)"
 
 #: ../dtop/aqt/main.py:760
 msgid "Undo"
@@ -4083,7 +4102,7 @@ msgstr "Отменить - %s"
 #: ../dtop/aqt/editor.py:623
 #, python-format
 msgid "Unexpected response code: %s"
-msgstr ""
+msgstr "Неожиданный код ответа: %s"
 
 #: ../dtop/aqt/importing.py:309
 msgid "Unknown file format."
@@ -4133,7 +4152,7 @@ msgstr "Посмотреть страницу дополнения"
 
 #: ../dtop/aqt/forms/addons.py:67
 msgid "View Files"
-msgstr ""
+msgstr "Просмотреть файлы"
 
 #: ../dtop/aqt/main.py:533
 msgid "Waiting for editing to finish."
@@ -4149,7 +4168,7 @@ msgstr ""
 
 #: ../dtop/aqt/overview.py:106
 msgid "What would you like to unbury?"
-msgstr ""
+msgstr "Какие отложенные вам хотелось бы вернуть?"
 
 #: ../dtop/aqt/forms/preferences.py:225
 msgid "When adding, default to current deck"
@@ -4169,6 +4188,8 @@ msgid ""
 "Written by Damien Elmes, with patches, translation,    testing and design "
 "from:<p>%(cont)s"
 msgstr ""
+"Написал Damien Elmes, с патчами, переводами,    проверкой и дизайном "
+"из:<p>%(cont)s"
 
 #: ../dtop/aqt/addcards.py:170
 msgid ""
@@ -4213,6 +4234,11 @@ msgid ""
 "network or cloud drive. If problems persist after restarting your computer, "
 "please open an automatic backup from the profile screen."
 msgstr ""
+"Представляется, что файл вашей коллекции разрушен. Это могло произойти, "
+"когда файл скопировали или переместили при работающей Anki, либо когда "
+"коллекция хранилась на сетевом или облачном диске. Если проблема сохраняется "
+"и после перезапуска вашего компьютера, пожалуйста, откройте автоматическую "
+"резервную копию из экрана профилей."
 
 #: ../dtop/aqt/sync.py:276
 msgid ""
@@ -4224,7 +4250,7 @@ msgstr ""
 
 #: ../dtop/aqt/sync.py:189
 msgid "Your collection or a media file is too large to sync."
-msgstr "Ваша коллекция или медиа-файлы слишком большие для синхронизации."
+msgstr "Ваша коллекция или медиа-файлы слишком велики для синхронизации."
 
 #: ../dtop/aqt/sync.py:69
 msgid ""
@@ -4277,6 +4303,8 @@ msgid ""
 "Your firewall or antivirus program is preventing Anki from creating a "
 "connection to itself. Please add an exception for Anki."
 msgstr ""
+"Ваш брандмауэр или антивирус предохраняет Anki он подключения к самой себе. "
+"Пожалуйста, создайте правило исключения для Анки."
 
 #: ../dtop/anki/decks.py:407
 msgid "[no deck]"
@@ -4345,29 +4373,33 @@ msgstr "часов после полуночи"
 #, python-format
 msgid "in %s day"
 msgid_plural "in %s days"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "за %s день"
+msgstr[1] "за %s дня"
+msgstr[2] "за %s дней"
 
 #: ../dtop/anki/utils.py:44
 #, python-format
 msgid "in %s hour"
 msgid_plural "in %s hours"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "за %s час"
+msgstr[1] "за %s часа"
+msgstr[2] "за %s часов"
 
 #: ../dtop/anki/utils.py:45
 #, python-format
 msgid "in %s minute"
 msgid_plural "in %s minutes"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "за %s минуту"
+msgstr[1] "за %s минуты"
+msgstr[2] "за %s минут"
 
 #: ../dtop/anki/utils.py:42
 #, python-format
 msgid "in %s month"
 msgid_plural "in %s months"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "за %s месяц"
+msgstr[1] "за %s месяца"
+msgstr[2] "за %s месяцев"
 
 #: ../dtop/anki/utils.py:46
 #, python-format
@@ -4381,8 +4413,9 @@ msgstr[2] "в %s секунды"
 #, python-format
 msgid "in %s year"
 msgid_plural "in %s years"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "за %s год"
+msgstr[1] "за %s года"
+msgstr[2] "за %s лет"
 
 #: ../dtop/aqt/forms/dconf.py:363
 msgid "lapses"
