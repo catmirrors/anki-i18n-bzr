@@ -14,15 +14,15 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Anki Japanese Translation v0.2\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2018-06-15 20:17+1000\n"
-"PO-Revision-Date: 2018-06-19 05:05+0000\n"
+"POT-Creation-Date: 2018-06-21 15:44+1000\n"
+"PO-Revision-Date: 2018-06-22 01:57+0000\n"
 "Last-Translator: snowtimeglass <snowtimeglass@gmail.com>\n"
 "Language-Team: Jarvik7 <jarvik7@gmail.com>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Launchpad-Export-Date: 2018-06-20 05:46+0000\n"
+"X-Launchpad-Export-Date: 2018-06-23 05:39+0000\n"
 "X-Generator: Launchpad (build 18688)\n"
 "Language: ja_JP\n"
 
@@ -124,7 +124,7 @@ msgstr[0] "%d 枚のカードを読み込みました。"
 #, python-format
 msgid "%d card studied in"
 msgid_plural "%d cards studied in"
-msgstr[0] "%d 枚のカードを"
+msgstr[0] "今日は%d枚のカードを"
 
 #: ../dtop/aqt/deckconf.py:143
 #, python-format
@@ -415,7 +415,7 @@ msgstr "(フィルター)"
 
 #: ../dtop/aqt/browser.py:272
 msgid "(learning)"
-msgstr "(学習中)"
+msgstr "(基本学習中)"
 
 #: ../dtop/aqt/browser.py:270 ../dtop/aqt/browser.py:276
 msgid "(new)"
@@ -1082,7 +1082,7 @@ msgstr "青フラグ"
 msgid "Bold text (Ctrl+B)"
 msgstr "太字 (Ctrl+B)"
 
-#: ../dtop/aqt/addons.py:418 ../dtop/aqt/toolbar.py:35
+#: ../dtop/aqt/toolbar.py:35
 msgid "Browse"
 msgstr "ブラウザ"
 
@@ -1091,6 +1091,10 @@ msgstr "ブラウザ"
 msgid "Browse (%(cur)d card shown; %(sel)s)"
 msgid_plural "Browse (%(cur)d cards shown; %(sel)s)"
 msgstr[0] "ブラウザ  (%(cur)d 枚のカードを表示; %(sel)s)"
+
+#: ../dtop/aqt/addons.py:418
+msgid "Browse Add-ons"
+msgstr ""
 
 #: ../dtop/aqt/forms/browserdisp.py:66
 msgid "Browser Appearance"
@@ -1397,7 +1401,7 @@ msgstr "インターフェイス言語とオプションを設定"
 
 #: ../dtop/anki/sched.py:1164 ../dtop/anki/schedv2.py:1234
 msgid "Congratulations! You have finished this deck for now."
-msgstr "おめでとうございます！このデッキの今日の課題を全て達成しました！"
+msgstr "おめでとうございます！　このデッキの今日の課題を全て達成しました！"
 
 #: ../dtop/aqt/sync.py:48
 msgid "Connecting..."
@@ -1421,7 +1425,7 @@ msgstr "コピー"
 #: ../dtop/anki/stats.py:189
 #, python-format
 msgid "Correct answers on mature cards: %(a)d/%(b)d (%(c).1f%%)"
-msgstr "熟知なカードの正解: %(a)d/%(b)d (%(c).1f%%)"
+msgstr "復習(熟知)の正解率: %(a)d/%(b)d (%(c).1f%%)"
 
 #: ../dtop/anki/stats.py:613
 #, python-format
@@ -1436,7 +1440,7 @@ msgstr "AnkiWeb に接続できません。ネットワーク接続を確認し�
 
 #: ../dtop/aqt/editor.py:572
 msgid "Couldn't record audio. Have you installed 'lame'?"
-msgstr ""
+msgstr "音声を録音できませんでした。LAMEを"
 
 #: ../dtop/aqt/exporting.py:105
 #, python-format
@@ -1615,7 +1619,7 @@ msgstr "カスタム学習セッション"
 
 #: ../dtop/aqt/forms/dyndconf.py:145
 msgid "Custom steps (in minutes)"
-msgstr ""
+msgstr "カスタム学習ステップ（分）"
 
 #: ../dtop/aqt/editor.py:948
 msgid "Cut"
@@ -1717,8 +1721,7 @@ msgstr "%s からフィールドを削除しますか。"
 #, python-format
 msgid "Delete the %(num)d selected add-on?"
 msgid_plural "Delete the %(num)d selected add-ons?"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "選択した%(num)d個のアドオンを削除しますか？"
 
 #: ../dtop/aqt/clayout.py:208
 #, python-format
@@ -2464,7 +2467,7 @@ msgstr "LaTeX ディスプレイ数式"
 #: ../dtop/anki/stats.py:49 ../dtop/aqt/browser.py:527
 #: ../dtop/aqt/forms/dconf.py:370
 msgid "Lapses"
-msgstr "忘却"
+msgstr "忘却と再基本学習（定着失敗と記憶再固定）"
 
 #: ../dtop/aqt/forms/browser.py:298
 msgid "Last Card"
@@ -2481,21 +2484,21 @@ msgstr "追加時期が新しい順"
 #: ../dtop/anki/stats.py:339 ../dtop/anki/stats.py:353
 #: ../dtop/aqt/browser.py:1138
 msgid "Learn"
-msgstr "学習"
+msgstr "基本学習"
 
 #: ../dtop/aqt/forms/preferences.py:232
 msgid "Learn ahead limit"
-msgstr "先取り学習の限度"
+msgstr "学習の前倒しの限度"
 
 #: ../dtop/anki/stats.py:181
 #, python-format
 msgid "Learn: %(a)s, Review: %(b)s, Relearn: %(c)s, Filtered: %(d)s"
-msgstr "学習: %(a)s枚、復習: %(b)s枚、再学習: %(c)s枚、フィルター: %(d)s枚"
+msgstr "基本学習: %(a)s枚、復習: %(b)s枚、再基本学習: %(c)s枚、フィルター: %(d)s枚"
 
 #: ../dtop/anki/stats.py:588 ../dtop/aqt/browser.py:961
 #: ../dtop/aqt/overview.py:184
 msgid "Learning"
-msgstr "学習中"
+msgstr "基本学習中"
 
 #: ../dtop/aqt/forms/dconf.py:364
 msgid "Leech action"
@@ -2574,7 +2577,7 @@ msgstr ""
 #: ../dtop/anki/stats.py:350 ../dtop/anki/stats.py:590
 #: ../dtop/anki/stats.py:723
 msgid "Mature"
-msgstr "熟知"
+msgstr "復習(熟知)"
 
 #: ../dtop/aqt/forms/dconf.py:356
 msgid "Maximum interval"
@@ -2653,7 +2656,7 @@ msgstr "新規"
 
 #: ../dtop/aqt/forms/dconf.py:350
 msgid "New Cards"
-msgstr "新規カード"
+msgstr "基本学習（新しい記憶の固定）"
 
 #: ../dtop/aqt/customstudy.py:60
 #, python-format
@@ -2704,7 +2707,7 @@ msgstr "フラグなし"
 
 #: ../dtop/aqt/overview.py:39
 msgid "No cards are due yet."
-msgstr "期日に達したカードはありません。"
+msgstr "このデッキの今日の課題はまだ残っていますが、どれもまだ学習予定時刻に達していません"
 
 #: ../dtop/anki/stats.py:194
 msgid "No cards have been studied today."
@@ -2720,7 +2723,7 @@ msgstr "白紙カードはありません。"
 
 #: ../dtop/anki/stats.py:192
 msgid "No mature cards were studied today."
-msgstr "今日は熟知なカードを学習しませんでした。"
+msgstr "復習(熟知)の正解率: -- (未復習)"
 
 #: ../dtop/aqt/main.py:1046
 msgid "No unused or missing files found."
@@ -3096,7 +3099,7 @@ msgstr "期日超過が相対的に大きい順"
 #: ../dtop/anki/stats.py:338 ../dtop/anki/stats.py:352
 #: ../dtop/aqt/browser.py:1138
 msgid "Relearn"
-msgstr "再学習"
+msgstr "再基本学習"
 
 #: ../dtop/aqt/forms/fields.py:104
 msgid "Remember last input when adding"
@@ -3244,7 +3247,7 @@ msgstr "時間帯ごとの正解率"
 #: ../dtop/anki/stats.py:48 ../dtop/anki/stats.py:693
 #: ../dtop/aqt/browser.py:526 ../dtop/aqt/forms/dconf.py:359
 msgid "Reviews"
-msgstr "復習"
+msgstr "復習（記憶の定着確認・強化）"
 
 #: ../dtop/aqt/customstudy.py:69
 #, python-format
@@ -3522,7 +3525,7 @@ msgstr "デッキを学習する"
 
 #: ../dtop/aqt/forms/main.py:144
 msgid "Study Deck..."
-msgstr "デッキを学習する..."
+msgstr "デッキを選択..."
 
 #: ../dtop/aqt/overview.py:186
 msgid "Study Now"
@@ -3744,8 +3747,8 @@ msgid ""
 "bear in mind that the more new cards you introduce, the higher\n"
 "your short-term review workload will become."
 msgstr ""
-"新規カードはまだ残ってますが、今日の最大出題数に達しました。\n"
-"最大出題数を増やすこともできますが、更にカードを追加すると\n"
+"新規カードはまだ残っていますが、今日の最大出題数に達しました。\n"
+"最大出題数を増やすこともできますが、さらにカードを追加すると\n"
 "それだけ短期的に復習の負荷が掛かることに注意してください。"
 
 #: ../dtop/aqt/main.py:203
@@ -3837,8 +3840,8 @@ msgid ""
 "found an add-on you like, please paste its code below. You can paste "
 "multiple codes, separated by spaces."
 msgstr ""
-"下の「ブラウザ」ボタンをクリックすると、アドオンの一覧が表示されます。<br><br>気に入ったアドオンが見つかった場合は、そのアドオンのコードを下の欄に"
-"貼り付けてください。スペースで間隔を空けて複数のコードを入力することも可能です。"
+"下の「ブラウザ」ボタンをクリックすると、使用可能なアドオンの一覧が表示されます。<br><br>使用したいアドオンがある場合は、そのアドオンのコードを下の"
+"欄に貼り付けてください。スペースで間隔を空けて複数のコードを入力することも可能です。"
 
 #: ../dtop/aqt/editor.py:484
 msgid ""
@@ -4056,11 +4059,11 @@ msgstr "最低でも一つの列は必要です。"
 #: ../dtop/anki/stats.py:219 ../dtop/anki/stats.py:337
 #: ../dtop/anki/stats.py:351 ../dtop/anki/stats.py:589
 msgid "Young"
-msgstr "未熟"
+msgstr "復習(未熟)"
 
 #: ../dtop/anki/stats.py:724
 msgid "Young+Learn"
-msgstr "未熟+学習中"
+msgstr "復習(未熟)+基本学習+再基本学習"
 
 #: ../dtop/aqt/deckconf.py:97
 msgid ""
