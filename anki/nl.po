@@ -8,14 +8,14 @@ msgstr ""
 "Project-Id-Version: anki\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2018-07-11 22:40+1000\n"
-"PO-Revision-Date: 2018-07-17 13:10+0000\n"
+"PO-Revision-Date: 2018-07-20 00:37+0000\n"
 "Last-Translator: Michel Smits <Unknown>\n"
 "Language-Team: Dutch <nl@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Launchpad-Export-Date: 2018-07-19 05:38+0000\n"
+"X-Launchpad-Export-Date: 2018-07-20 05:35+0000\n"
 "X-Generator: Launchpad (build 18730)\n"
 "Language: nl\n"
 
@@ -381,7 +381,7 @@ msgstr "&Aantekeningen"
 
 #: ../dtop/aqt/forms/main.py:132
 msgid "&Open Add-ons Folder..."
-msgstr "Map met invoegtoepassingen &openen..."
+msgstr "Map met add-ons &openen..."
 
 #: ../dtop/aqt/forms/main.py:124
 msgid "&Preferences..."
@@ -628,6 +628,22 @@ msgid ""
 "\n"
 "<p>Debug info:</p>\n"
 msgstr ""
+"<h1>Fout</h1>\n"
+"\n"
+"<p>Er is een fout opgetreden. Gelieve Anki te starten terwijl u de toets "
+"Shift vasthoudt. Hierdoor zullen de door u geïnstalleerde add-ons tijdelijk "
+"uitgeschakeld worden.</p>\n"
+"\n"
+"<p>Als het probleem alleen optreedt als de add-ons ingeschakeld zijn, "
+"gebruik het menu-onderdeel Tools&gt;Add-ons om sommige add-ons uit te "
+"schakelen. Start Anki opnieuw en herhaal dit tot u ontdekt welke add-on het "
+"probleem veroorzaakt.</p>\n"
+"\n"
+"<p>Nadat u de add-on hebt ontdekt die het probleem veroorzaakt, gelieve dit "
+"te rapporteren op de <a href=\"https://help.ankiweb.net/discussions/add-"
+"ons/\">sectie add-ons (add-ons section)</a> van onze ondersteuningssite.\n"
+"\n"
+"<p>Debuginformatie:</p>\n"
 
 #: ../dtop/aqt/errors.py:99
 msgid ""
@@ -640,6 +656,14 @@ msgid ""
 "href=\"https://help.ankiweb.net\">support site</a>. Please copy and paste  "
 "the information below into your report.</p>"
 msgstr ""
+"<h1>Fout</h1>\n"
+"\n"
+"<p>Er is een fout opgetreden. Gebruik <b>Extra &gt; Check Database</b> om te "
+"zien of dat het probleem oplost.</p>\n"
+"\n"
+"<p>Als het probleem aanhoudt, gelieve dat op onze <a "
+"href=\"https://help.ankiweb.net\">ondersteuningssite te rapporteren</a>. "
+"Kopieer en plak de onderstaande informatie in uw verslag.</p>"
 
 #: ../dtop/aqt/importing.py:230
 msgid "<ignored>"
@@ -745,15 +769,15 @@ msgstr "Toevoegen aan:"
 
 #: ../dtop/aqt/addons.py:399
 msgid "Add-on has no configuration."
-msgstr "Geen configuratie voor de invoegtoepassing."
+msgstr "Geen configuratie voor de add-on."
 
 #: ../dtop/aqt/addons.py:338
 msgid "Add-on was not downloaded from AnkiWeb."
-msgstr "De invoegtoepassing werd niet gedownload vanuit AnkiWeb."
+msgstr "De add-on werd niet gedownload vanuit AnkiWeb."
 
 #: ../dtop/aqt/forms/addons.py:61 ../dtop/aqt/forms/main.py:151
 msgid "Add-ons"
-msgstr "Invoegtoepassingen"
+msgstr "Add-ons"
 
 #: ../dtop/aqt/models.py:174
 #, python-format
@@ -835,6 +859,12 @@ msgid ""
 "When loading '%(name)s':\n"
 "%(traceback)s\n"
 msgstr ""
+"Een add-on die u hebt geïnstalleerd, kon niet worden geladen. Als het "
+"probleem aanhoudt, ga naar de Extra>Add-ons menu en schakel de add-on uit of "
+"verwijder deze.\n"
+"\n"
+"Bij het laden '%(name)s':\n"
+"%(traceback)s\n"
 
 #: ../dtop/aqt/errors.py:82
 msgid ""
@@ -912,6 +942,7 @@ msgstr ""
 msgid ""
 "Anki does not support files in subfolders of the collection.media folder."
 msgstr ""
+"Anki ondersteunt niet de bestanden in submappen van de map collection.media."
 
 #: ../dtop/aqt/about.py:28
 msgid ""
@@ -937,6 +968,11 @@ msgid ""
 "\n"
 "Debug info:\n"
 msgstr ""
+"Anki kon uw verzamelingsbestand niet openen. Als het probleem aanhoudt nadat "
+"u uw computer opnieuw hebt opgestart, gebruik de knop Open Backup in de "
+"profielbeheerder.\n"
+"\n"
+"Debuginformatie:\n"
 
 #: ../dtop/aqt/sync.py:89
 msgid "AnkiWeb ID or password was incorrect; please try again."
@@ -1026,6 +1062,9 @@ msgid ""
 "Automatic syncing and backups have been disabled while restoring. To enable "
 "them again, close the profile or restart Anki."
 msgstr ""
+"Automatische synchronisatie en back-ups zijn uitgeschakeld tijdens het "
+"herstellen. Om ze weer in te schakelen, sluit het profiel of start Anki "
+"opnieuw."
 
 #: ../dtop/aqt/forms/dconf.py:383
 msgid "Automatically play audio"
@@ -1116,12 +1155,12 @@ msgstr "Bladeren"
 #, python-format
 msgid "Browse (%(cur)d card shown; %(sel)s)"
 msgid_plural "Browse (%(cur)d cards shown; %(sel)s)"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "(%(cur)d getoonde kaarten; %(sel)s) doorzoeken"
+msgstr[1] "(%(cur)d getoonde kaarten; %(sel)s) doorzoeken"
 
 #: ../dtop/aqt/addons.py:418
 msgid "Browse Add-ons"
-msgstr "Invoegtoepassingen doorzoeken"
+msgstr "Add-on verkennen"
 
 #: ../dtop/aqt/forms/browserdisp.py:66
 msgid "Browser Appearance"
@@ -1157,7 +1196,7 @@ msgstr "Begraaf kaart"
 
 #: ../dtop/aqt/reviewer.py:583
 msgid "Bury Note"
-msgstr ""
+msgstr "Aantekening begraven"
 
 #: ../dtop/aqt/forms/dconf.py:355
 msgid "Bury related new cards until the next day"
@@ -1209,7 +1248,7 @@ msgstr "Kaartenlijst"
 
 #: ../dtop/aqt/browser.py:958
 msgid "Card State"
-msgstr ""
+msgstr "Kaartstaat"
 
 #: ../dtop/anki/stats.py:58
 msgid "Card Type"
@@ -1217,7 +1256,7 @@ msgstr "Kaarttype"
 
 #: ../dtop/aqt/forms/clayout_top.py:54
 msgid "Card Type:"
-msgstr ""
+msgstr "Kaarttype:"
 
 #: ../dtop/anki/stats.py:744 ../dtop/aqt/clayout.py:33
 msgid "Card Types"
@@ -1285,7 +1324,7 @@ msgstr "Set veranderen"
 
 #: ../dtop/aqt/forms/browser.py:314
 msgid "Change Deck..."
-msgstr ""
+msgstr "Set veranderen..."
 
 #: ../dtop/aqt/browser.py:2013 ../dtop/aqt/forms/changemodel.py:106
 msgid "Change Note Type"
@@ -1301,7 +1340,7 @@ msgstr "Aantekeningstype veranderen..."
 
 #: ../dtop/aqt/editor.py:88
 msgid "Change colour (F8)"
-msgstr ""
+msgstr "Van kleur veranderen (F8)"
 
 #: ../dtop/aqt/forms/preferences.py:230
 msgid "Change deck depending on note type"
@@ -1317,11 +1356,16 @@ msgid "Changes below will affect the %(cnt)d note that uses this card type."
 msgid_plural ""
 "Changes below will affect the %(cnt)d notes that use this card type."
 msgstr[0] ""
+"De onderstaande wijzigingen zullen een effect hebben op de %(cnt)d "
+"aantekening die dit kaarttype gebruikt."
 msgstr[1] ""
+"De onderstaande wijzigingen zullen een effect hebben op de %(cnt)d "
+"aantekeningen die dit kaarttype gebruiken."
 
 #: ../dtop/aqt/forms/addons.py:62
 msgid "Changes will take effect when Anki is restarted."
 msgstr ""
+"Wijzigingen worden geïmplementeerd wanneer Anki opnieuw wordt opgestart."
 
 #: ../dtop/aqt/forms/main.py:130
 msgid "Check &Media..."
@@ -1329,7 +1373,7 @@ msgstr "Controleer &media..."
 
 #: ../dtop/aqt/forms/addons.py:64
 msgid "Check for Updates"
-msgstr ""
+msgstr "Controleren op Updates"
 
 #: ../dtop/aqt/forms/main.py:131
 msgid "Check the files in the media directory"
@@ -1337,7 +1381,7 @@ msgstr "Bestanden in de media-map controleren"
 
 #: ../dtop/aqt/sync.py:116
 msgid "Checking media..."
-msgstr ""
+msgstr "Media wordt gecontroleerd..."
 
 #: ../dtop/aqt/sync.py:114
 msgid "Checking..."
@@ -1361,15 +1405,15 @@ msgstr "Tags kiezen"
 
 #: ../dtop/aqt/reviewer.py:579 ../dtop/aqt/forms/browser.py:316
 msgid "Clear Flag"
-msgstr ""
+msgstr "Vlag wissen"
 
 #: ../dtop/aqt/browser.py:980
 msgid "Clear Unused"
-msgstr ""
+msgstr "Ongebruikte wissen"
 
 #: ../dtop/aqt/forms/browser.py:328
 msgid "Clear Unused Tags"
-msgstr ""
+msgstr "Ongebruikte tags wissen"
 
 #: ../dtop/aqt/models.py:179
 #, python-format
@@ -1387,7 +1431,7 @@ msgstr "Sluiten en huidige invoer verwerpen?"
 
 #: ../dtop/aqt/main.py:369
 msgid "Closing..."
-msgstr ""
+msgstr "Sluitend..."
 
 #: ../dtop/anki/stdmodels.py:87 ../dtop/anki/stdmodels.py:94
 #: ../dtop/anki/stdmodels.py:110 ../dtop/anki/storage.py:193
@@ -1396,7 +1440,7 @@ msgstr "Cloze"
 
 #: ../dtop/aqt/editor.py:93
 msgid "Cloze deletion (Ctrl+Shift+C)"
-msgstr ""
+msgstr "Cloze (Ctrl+Shift+C)"
 
 #: ../dtop/aqt/forms/getaddons.py:47
 msgid "Code:"
@@ -1404,7 +1448,7 @@ msgstr "Code:"
 
 #: ../dtop/aqt/exporting.py:117
 msgid "Collection exported."
-msgstr ""
+msgstr "Verzameling geëxporteerd."
 
 #: ../dtop/anki/collection.py:748
 msgid "Collection is corrupt. Please see the manual."
@@ -1420,11 +1464,11 @@ msgstr "Komma"
 
 #: ../dtop/aqt/forms/addons.py:66
 msgid "Config"
-msgstr ""
+msgstr "Configuratie"
 
 #: ../dtop/aqt/forms/addonconf.py:64
 msgid "Configuration"
-msgstr ""
+msgstr "Configuratie"
 
 #: ../dtop/aqt/forms/main.py:125
 msgid "Configure interface language and options"
@@ -1474,7 +1518,7 @@ msgstr ""
 
 #: ../dtop/aqt/editor.py:572
 msgid "Couldn't record audio. Have you installed 'lame'?"
-msgstr ""
+msgstr "Kon audio niet opnemen. Hebt u 'lame' geïnstalleerd?"
 
 #: ../dtop/aqt/exporting.py:105
 #, python-format
@@ -1495,7 +1539,7 @@ msgstr "Gefilterde set aanmaken..."
 
 #: ../dtop/aqt/forms/modelopts.py:61
 msgid "Create scalable images with dvisvgm"
-msgstr ""
+msgstr "Schaalbare afbeeldingen met dvisvgm aanmaken"
 
 #: ../dtop/aqt/browser.py:520
 msgid "Created"
@@ -1503,27 +1547,27 @@ msgstr "Aangemaakt"
 
 #: ../dtop/aqt/forms/browser.py:317
 msgid "Ctrl+0"
-msgstr ""
+msgstr "Ctrl+0"
 
 #: ../dtop/aqt/forms/browser.py:319
 msgid "Ctrl+1"
-msgstr ""
+msgstr "Ctrl+1"
 
 #: ../dtop/aqt/forms/browser.py:321
 msgid "Ctrl+2"
-msgstr ""
+msgstr "Ctrl+2"
 
 #: ../dtop/aqt/forms/browser.py:323
 msgid "Ctrl+3"
-msgstr ""
+msgstr "Ctrl+3"
 
 #: ../dtop/aqt/forms/browser.py:325
 msgid "Ctrl+4"
-msgstr ""
+msgstr "Ctrl+4"
 
 #: ../dtop/aqt/forms/browser.py:269
 msgid "Ctrl+Alt+A"
-msgstr ""
+msgstr "Ctrl+Alt+A"
 
 #: ../dtop/aqt/forms/browser.py:287
 msgid "Ctrl+Alt+F"
@@ -1531,7 +1575,7 @@ msgstr "Ctrl+Alt+F"
 
 #: ../dtop/aqt/forms/main.py:129
 msgid "Ctrl+Alt+Z"
-msgstr ""
+msgstr "Ctrl+Alt+Z"
 
 #: ../dtop/aqt/deckchooser.py:30 ../dtop/aqt/forms/browser.py:315
 msgid "Ctrl+D"
@@ -1539,7 +1583,7 @@ msgstr "Ctrl+D"
 
 #: ../dtop/aqt/forms/browser.py:311
 msgid "Ctrl+Del"
-msgstr ""
+msgstr "Ctrl+Del"
 
 #: ../dtop/aqt/forms/browser.py:313 ../dtop/aqt/forms/main.py:141
 msgid "Ctrl+E"
@@ -1551,11 +1595,11 @@ msgstr "Ctrl+F"
 
 #: ../dtop/aqt/forms/browser.py:309
 msgid "Ctrl+J"
-msgstr ""
+msgstr "Ctrl+J"
 
 #: ../dtop/aqt/forms/browser.py:331
 msgid "Ctrl+K"
-msgstr ""
+msgstr "Ctrl+K"
 
 #: ../dtop/aqt/modelchooser.py:32 ../dtop/aqt/forms/browser.py:278
 msgid "Ctrl+N"
@@ -1571,11 +1615,11 @@ msgstr "Ctrl+Q"
 
 #: ../dtop/aqt/forms/browser.py:305 ../dtop/aqt/forms/main.py:152
 msgid "Ctrl+Shift+A"
-msgstr ""
+msgstr "Ctrl+Shift+A"
 
 #: ../dtop/aqt/forms/browser.py:307
 msgid "Ctrl+Shift+D"
-msgstr ""
+msgstr "Ctrl+Shift+D"
 
 #: ../dtop/aqt/forms/browser.py:290
 msgid "Ctrl+Shift+F"
@@ -1583,7 +1627,7 @@ msgstr "Ctrl+Shift+F"
 
 #: ../dtop/aqt/forms/browser.py:303 ../dtop/aqt/forms/main.py:143
 msgid "Ctrl+Shift+I"
-msgstr ""
+msgstr "Ctrl+Shift+I"
 
 #: ../dtop/aqt/forms/browser.py:292
 msgid "Ctrl+Shift+L"
@@ -1604,7 +1648,7 @@ msgstr "Ctrl+Shift+P"
 
 #: ../dtop/aqt/forms/browser.py:327
 msgid "Ctrl+Shift+R"
-msgstr ""
+msgstr "Ctrl+Shift+R"
 
 #: ../dtop/aqt/forms/browser.py:295
 msgid "Ctrl+Shift+S"
@@ -1653,7 +1697,7 @@ msgstr "Aangepaste studiesessie"
 
 #: ../dtop/aqt/forms/dyndconf.py:145
 msgid "Custom steps (in minutes)"
-msgstr ""
+msgstr "Aangepaste leerstappen (in minuten)"
 
 #: ../dtop/aqt/editor.py:948
 msgid "Cut"
@@ -1687,7 +1731,7 @@ msgstr "Set"
 
 #: ../dtop/aqt/clayout.py:437
 msgid "Deck Override..."
-msgstr ""
+msgstr "Set overschijven..."
 
 #: ../dtop/aqt/main.py:1234
 msgid "Deck will be imported when a profile is opened."
@@ -1744,7 +1788,7 @@ msgstr "Tags verwijderen"
 
 #: ../dtop/aqt/main.py:1060
 msgid "Delete Unused Files"
-msgstr ""
+msgstr "Ongebruikte bestanden verwijderen"
 
 #: ../dtop/aqt/fields.py:96
 #, python-format
@@ -1755,8 +1799,8 @@ msgstr "Veld uit %s verwijderen?"
 #, python-format
 msgid "Delete the %(num)d selected add-on?"
 msgid_plural "Delete the %(num)d selected add-ons?"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "De %(num)d geselecteerde add-on verwijderen?"
+msgstr[1] "De %(num)d geselecteerde add-ons verwijderen?"
 
 #: ../dtop/aqt/clayout.py:208
 #, python-format
@@ -1844,7 +1888,7 @@ msgstr "Downloaden van AnkiWeb"
 #: ../dtop/aqt/addons.py:158
 #, python-format
 msgid "Downloaded %(fname)s"
-msgstr ""
+msgstr "Gedownloade %(fname)s"
 
 #: ../dtop/aqt/sync.py:112
 msgid "Downloading from AnkiWeb..."
@@ -1891,7 +1935,7 @@ msgstr "Bewerken"
 #: ../dtop/aqt/addcards.py:144
 #, python-format
 msgid "Edit \"%s\""
-msgstr ""
+msgstr "Bewerk \"%s\""
 
 #: ../dtop/aqt/editcurrent.py:19
 msgid "Edit Current"
@@ -1939,7 +1983,7 @@ msgstr "Leeg eerste veld: %s"
 
 #: ../dtop/aqt/forms/dyndconf.py:141
 msgid "Enable second filter"
-msgstr ""
+msgstr "Tweede filter inschakelen"
 
 #: ../dtop/aqt/forms/browser.py:299
 msgid "End"
@@ -1968,7 +2012,7 @@ msgstr "Voer te verwijderen tags in:"
 #: ../dtop/aqt/addons.py:152
 #, python-format
 msgid "Error downloading %(id)s: %(error)s"
-msgstr ""
+msgstr "Fout bij downloaden van %(id)s: %(error)s"
 
 #: ../dtop/aqt/downloader.py:63
 #, python-format
@@ -2005,7 +2049,7 @@ msgstr "Fout bij uitvoeren van %s"
 
 #: ../dtop/aqt/forms/preferences.py:228
 msgid "Experimental V2 scheduler"
-msgstr ""
+msgstr "Experimentele V2-planner"
 
 #: ../dtop/aqt/deckbrowser.py:210 ../dtop/aqt/exporting.py:90
 #: ../dtop/aqt/forms/exporting.py:68
@@ -2020,8 +2064,8 @@ msgstr "Exporteren..."
 #, python-format
 msgid "Exported %d media file"
 msgid_plural "Exported %d media files"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Geëxporteerde %d mediabestand"
+msgstr[1] "Geëxporteerde %d mediabestanden"
 
 #: ../dtop/anki/stdmodels.py:92 ../dtop/anki/stdmodels.py:105
 msgid "Extra"
@@ -2073,11 +2117,11 @@ msgstr "Velden..."
 
 #: ../dtop/aqt/forms/browser.py:289
 msgid "Fil&ter"
-msgstr ""
+msgstr "Fil&ter"
 
 #: ../dtop/anki/importing/mnemo.py:22
 msgid "File version unknown, trying import anyway."
-msgstr ""
+msgstr "Bestandsversie onbekend, toch proberen te importeren."
 
 #: ../dtop/aqt/browser.py:997 ../dtop/aqt/forms/dyndconf.py:131
 msgid "Filter"
@@ -2085,11 +2129,11 @@ msgstr "Filter"
 
 #: ../dtop/aqt/forms/dyndconf.py:135
 msgid "Filter 2"
-msgstr ""
+msgstr "Filter 2"
 
 #: ../dtop/aqt/forms/browser.py:260
 msgid "Filter..."
-msgstr ""
+msgstr "Filter..."
 
 #: ../dtop/aqt/forms/studydeck.py:43
 msgid "Filter:"
@@ -2155,11 +2199,11 @@ msgstr "Aantekeningtype hersteld: %s"
 
 #: ../dtop/aqt/forms/browser.py:265
 msgid "Flag"
-msgstr ""
+msgstr "Vlag"
 
 #: ../dtop/aqt/reviewer.py:573
 msgid "Flag Card"
-msgstr ""
+msgstr "Kaart markeren"
 
 #: ../dtop/aqt/clayout.py:233
 msgid "Flip"
@@ -2233,7 +2277,7 @@ msgstr "Aangemaakt op %s"
 
 #: ../dtop/aqt/forms/addons.py:63
 msgid "Get Add-ons..."
-msgstr ""
+msgstr "Add-ons downloaden..."
 
 #: ../dtop/aqt/deckbrowser.py:278
 msgid "Get Shared"
@@ -2251,7 +2295,7 @@ msgstr "Interval na leren"
 #: ../dtop/aqt/browser.py:970 ../dtop/aqt/reviewer.py:576
 #: ../dtop/aqt/forms/browser.py:322
 msgid "Green Flag"
-msgstr ""
+msgstr "Groene vlag"
 
 #: ../dtop/aqt/forms/edithtml.py:34
 msgid "HTML Editor"
@@ -2263,11 +2307,11 @@ msgstr "Moeilijk"
 
 #: ../dtop/aqt/forms/dconf.py:367
 msgid "Hard interval"
-msgstr ""
+msgstr "Interval voor moeilijke kaarten"
 
 #: ../dtop/anki/latex.py:142
 msgid "Have you installed latex and dvipng/dvisvgm?"
-msgstr ""
+msgstr "Hebt u latex en dvipng/dvisvgm geïnstalleerd?"
 
 #: ../dtop/aqt/forms/modelopts.py:62
 msgid "Header"
@@ -2437,7 +2481,7 @@ msgstr "Toenemende intervallen"
 
 #: ../dtop/aqt/forms/getaddons.py:45
 msgid "Install Add-on"
-msgstr "Invoegtoepassing installeren"
+msgstr "Add-on installeren"
 
 #: ../dtop/aqt/forms/preferences.py:222 ../dtop/aqt/forms/setlang.py:37
 msgid "Interface language:"
@@ -2458,7 +2502,7 @@ msgstr "Intervallen"
 
 #: ../dtop/aqt/downloader.py:60
 msgid "Invalid code, or add-on not available for your version of Anki."
-msgstr ""
+msgstr "Ongeldige code of add-on niet beschikbaar voor uw versie van Anki."
 
 #: ../dtop/aqt/addons.py:432
 msgid "Invalid code."
@@ -2466,12 +2510,12 @@ msgstr "Ongeldige code."
 
 #: ../dtop/aqt/addons.py:483
 msgid "Invalid configuration: "
-msgstr ""
+msgstr "Ongeldige configuratie: "
 
 #: ../dtop/anki/media.py:298
 #, python-format
 msgid "Invalid file name, please rename: %s"
-msgstr ""
+msgstr "Ongeldige bestandsnaam, hernoem:% s"
 
 #: ../dtop/aqt/importing.py:340
 msgid "Invalid file. Please restore from backup."
@@ -2491,7 +2535,7 @@ msgstr "Ongeldige reguliere expressie."
 
 #: ../dtop/aqt/browser.py:143
 msgid "Invalid search - please check for typing mistakes."
-msgstr ""
+msgstr "Ongeldige zoekopdracht - controleer op typfouten."
 
 #: ../dtop/aqt/reviewer.py:564
 msgid "It has been suspended."
@@ -2499,7 +2543,7 @@ msgstr "Daarom werd hij opgeschort."
 
 #: ../dtop/aqt/editor.py:77
 msgid "Italic text (Ctrl+I)"
-msgstr ""
+msgstr "Cursieve tekst (Ctrl + I)"
 
 #: ../dtop/aqt/editor.py:418
 msgid "Jump to tags with Ctrl+Shift+T"
@@ -2581,6 +2625,7 @@ msgstr "Bezig met laden…"
 #: ../dtop/aqt/sync.py:240
 msgid "Local collection has no cards. Download from AnkiWeb?"
 msgstr ""
+"Lokale verzameling heeft geen kaarten. Wilt u van AnkiWeb downloaden?"
 
 #: ../dtop/anki/stats.py:546
 msgid "Longest interval"
@@ -2596,7 +2641,7 @@ msgstr "Beheren"
 
 #: ../dtop/aqt/forms/main.py:149
 msgid "Manage Note Types"
-msgstr ""
+msgstr "Aantekeningstype beheren"
 
 #: ../dtop/aqt/forms/browser.py:329
 msgid "Manage Note Types..."
@@ -2604,11 +2649,11 @@ msgstr "Aantekeningstypes beheren..."
 
 #: ../dtop/aqt/browser.py:1016 ../dtop/aqt/forms/dconf.py:347
 msgid "Manage..."
-msgstr ""
+msgstr "Beheren..."
 
 #: ../dtop/aqt/overview.py:101
 msgid "Manually Buried Cards"
-msgstr ""
+msgstr "Handmatig begraven kaarten"
 
 #: ../dtop/aqt/importing.py:34
 #, python-format
@@ -2621,15 +2666,15 @@ msgstr "Koppelen aan tags"
 
 #: ../dtop/aqt/reviewer.py:581
 msgid "Mark Note"
-msgstr ""
+msgstr "Aantekening markeren"
 
 #: ../dtop/aqt/editor.py:742
 msgid "MathJax block"
-msgstr ""
+msgstr "MathJaxblok"
 
 #: ../dtop/aqt/editor.py:739
 msgid "MathJax inline"
-msgstr ""
+msgstr "MathJaxinline"
 
 #: ../dtop/anki/stats.py:218 ../dtop/anki/stats.py:336
 #: ../dtop/anki/stats.py:350 ../dtop/anki/stats.py:590
@@ -2686,6 +2731,8 @@ msgid ""
 "Multi-character separators are not supported. Please enter one character "
 "only."
 msgstr ""
+"Scheidingstekens bestaande uit meerdere karakters worden niet ondersteund. "
+"Voer slechts één karakter in."
 
 #: ../dtop/aqt/forms/browser.py:275
 msgid "N&ote"
@@ -2719,7 +2766,7 @@ msgstr "Nieuwe kaarten"
 #: ../dtop/aqt/customstudy.py:61
 #, python-format
 msgid "New cards in deck over today limit: %s"
-msgstr ""
+msgstr "Nieuwe kaarten in de set voorbij de limiet van vandaag: %s"
 
 #: ../dtop/aqt/forms/customstudy.py:107
 msgid "New cards only"
@@ -2761,7 +2808,7 @@ msgstr "Volgende dag begint om"
 
 #: ../dtop/aqt/browser.py:972
 msgid "No Flag"
-msgstr ""
+msgstr "Geen vlag"
 
 #: ../dtop/aqt/overview.py:39
 msgid "No cards are due yet."
@@ -2769,7 +2816,7 @@ msgstr "Er worden nog geen kaarten verwacht."
 
 #: ../dtop/anki/stats.py:194
 msgid "No cards have been studied today."
-msgstr ""
+msgstr "Er zijn vandaag geen kaarten geleerd."
 
 #: ../dtop/aqt/customstudy.py:168
 msgid "No cards matched the criteria you provided."
@@ -2789,7 +2836,7 @@ msgstr "Geen ongebruikte of ontbrekende bestanden gevonden."
 
 #: ../dtop/aqt/addons.py:373
 msgid "No updates available."
-msgstr ""
+msgstr "Geen updates beschikbaar."
 
 #: ../dtop/aqt/browser.py:529
 msgid "Note"
@@ -2896,7 +2943,7 @@ msgstr "Openen"
 
 #: ../dtop/aqt/forms/profiles.py:74
 msgid "Open Backup..."
-msgstr ""
+msgstr "Open back-up..."
 
 #: ../dtop/aqt/main.py:450
 msgid "Optimizing..."
@@ -2904,7 +2951,7 @@ msgstr "Bezig met optimaliseren..."
 
 #: ../dtop/aqt/forms/finddupes.py:60
 msgid "Optional filter:"
-msgstr ""
+msgstr "Optionele filter:"
 
 #: ../dtop/aqt/clayout.py:87 ../dtop/aqt/deckbrowser.py:208
 #: ../dtop/aqt/deckconf.py:23 ../dtop/aqt/dyndeckconf.py:23
@@ -2953,7 +3000,7 @@ msgstr "Voorkant sjabloon overschrijven:"
 
 #: ../dtop/anki/importing/__init__.py:15
 msgid "Packaged Anki Deck/Collection (*.apkg *.colpkg *.zip)"
-msgstr ""
+msgstr "Ingepakte Anki-set/verzameling (* .apkg * .colpkg * .zip)"
 
 #: ../dtop/aqt/sync.py:216
 msgid "Password:"
@@ -3013,7 +3060,7 @@ msgstr ""
 
 #: ../dtop/aqt/browser.py:1066
 msgid "Please give your filter a name:"
-msgstr ""
+msgstr "Gelieve uw filter een naam te geven:"
 
 #: ../dtop/aqt/errors.py:71
 msgid "Please install PyAudio"
@@ -3030,7 +3077,7 @@ msgstr "Probeer de map %s te verwijderen en probeer opnieuw."
 
 #: ../dtop/aqt/preferences.py:69
 msgid "Please restart Anki to complete language change."
-msgstr ""
+msgstr "Gelieve Anki te herstarten om de taalverandering te voltooien."
 
 #: ../dtop/aqt/reviewer.py:323
 msgid "Please run Tools>Empty Cards"
@@ -3092,8 +3139,8 @@ msgstr "Vooraf nieuwe kaarten bekijken die zijn toegevoegd in de laatste"
 #, python-format
 msgid "Processed %d media file"
 msgid_plural "Processed %d media files"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Verwerkte %d mediabestand"
+msgstr[1] "Verwerkte %d mediabestanden"
 
 #: ../dtop/aqt/progress.py:111
 msgid "Processing..."
@@ -3110,7 +3157,7 @@ msgstr "Proxy vereist authenticatie."
 #: ../dtop/aqt/browser.py:969 ../dtop/aqt/reviewer.py:575
 #: ../dtop/aqt/forms/browser.py:320
 msgid "Purple Flag"
-msgstr ""
+msgstr "Paarse vlag"
 
 #: ../dtop/aqt/browser.py:515
 msgid "Question"
@@ -3152,7 +3199,7 @@ msgstr "Eigen stem opnemen"
 
 #: ../dtop/aqt/editor.py:95
 msgid "Record audio (F5)"
-msgstr ""
+msgstr "Audio opnamen (F5)"
 
 #: ../dtop/aqt/sound.py:28
 #, python-format
@@ -3162,11 +3209,11 @@ msgstr "Bezig met opnemen...<br>Tijd: %0.1f"
 #: ../dtop/aqt/browser.py:968 ../dtop/aqt/reviewer.py:574
 #: ../dtop/aqt/forms/browser.py:318
 msgid "Red Flag"
-msgstr ""
+msgstr "Rode vlag"
 
 #: ../dtop/anki/consts.py:92
 msgid "Relative overdueness"
-msgstr ""
+msgstr "Relatieve achterstalligheid"
 
 #: ../dtop/anki/stats.py:338 ../dtop/anki/stats.py:352
 #: ../dtop/aqt/browser.py:1141
@@ -3180,23 +3227,23 @@ msgstr "Laatste invoer tijdens toevoegen onthouden"
 #: ../dtop/aqt/browser.py:1076
 #, python-format
 msgid "Remove %s from your saved searches?"
-msgstr ""
+msgstr "%s uit uw opgeslagen zoekopdrachten verwijderen?"
 
 #: ../dtop/aqt/clayout.py:421
 msgid "Remove Card Type..."
-msgstr ""
+msgstr "Kaarttype verwijderen ..."
 
 #: ../dtop/aqt/browser.py:1051
 msgid "Remove Current Filter..."
-msgstr ""
+msgstr "Huidige filter verwijderen..."
 
 #: ../dtop/aqt/forms/browser.py:306
 msgid "Remove Tags..."
-msgstr ""
+msgstr "Tags verwijderen..."
 
 #: ../dtop/aqt/editor.py:81
 msgid "Remove formatting (Ctrl+R)"
-msgstr ""
+msgstr "Opmaak verwijderen (Ctrl+R)"
 
 #: ../dtop/aqt/clayout.py:213
 msgid ""
@@ -3214,7 +3261,7 @@ msgstr "Hernoemen"
 
 #: ../dtop/aqt/clayout.py:424
 msgid "Rename Card Type..."
-msgstr ""
+msgstr "Kaarttype hernoemen..."
 
 #: ../dtop/aqt/deckbrowser.py:221
 msgid "Rename Deck"
@@ -3222,11 +3269,11 @@ msgstr "Set hernoemen"
 
 #: ../dtop/aqt/forms/dyndconf.py:142
 msgid "Repeat failed cards after"
-msgstr ""
+msgstr "Mislukte kaarten herhalen na"
 
 #: ../dtop/aqt/main.py:213
 msgid "Replace your collection with an earlier backup?"
-msgstr ""
+msgstr "Uw verzameling door een eerdere back-up vervangen?"
 
 #: ../dtop/aqt/browser.py:1245 ../dtop/aqt/reviewer.py:589
 msgid "Replay Audio"
@@ -3242,7 +3289,7 @@ msgstr "Volgorde veranderen"
 
 #: ../dtop/aqt/clayout.py:427
 msgid "Reposition Card Type..."
-msgstr ""
+msgstr "Kaarttype herplaatsen..."
 
 #: ../dtop/aqt/forms/reposition.py:67
 msgid "Reposition New Cards"
@@ -3262,7 +3309,7 @@ msgstr "Herplan"
 
 #: ../dtop/aqt/browser.py:1600 ../dtop/aqt/forms/reschedule.py:70
 msgid "Reschedule"
-msgstr "Planning wijzigen"
+msgstr "Herplannen"
 
 #: ../dtop/aqt/forms/dyndconf.py:140
 msgid "Reschedule cards based on my answers in this deck"
@@ -3278,7 +3325,7 @@ msgstr "Omgekeerde tekstrichting (RNL)"
 
 #: ../dtop/aqt/main.py:220
 msgid "Revert to backup"
-msgstr ""
+msgstr "Naar back-up terugzetten"
 
 #: ../dtop/aqt/main.py:766
 #, python-format
@@ -3326,7 +3373,7 @@ msgstr "Herhalingen"
 #: ../dtop/aqt/customstudy.py:70
 #, python-format
 msgid "Reviews due in deck over today limit: %s"
-msgstr ""
+msgstr "De verwachte herhalingen voor de set over de limiet van vandaag: %s"
 
 #: ../dtop/anki/consts.py:79
 msgid "Right"
@@ -3334,19 +3381,19 @@ msgstr "Rechts"
 
 #: ../dtop/aqt/sound.py:18
 msgid "Save"
-msgstr ""
+msgstr "Opslaan"
 
 #: ../dtop/aqt/browser.py:1053
 msgid "Save Current Filter..."
-msgstr ""
+msgstr "Huidige filter opslaan..."
 
 #: ../dtop/aqt/stats.py:29 ../dtop/aqt/stats.py:58
 msgid "Save PDF"
-msgstr ""
+msgstr "Opslaan als PDF"
 
 #: ../dtop/aqt/stats.py:70
 msgid "Saved."
-msgstr ""
+msgstr "Opgeslagen."
 
 #: ../dtop/anki/stats.py:790
 #, python-format
@@ -3360,7 +3407,7 @@ msgstr "Zoeken"
 
 #: ../dtop/aqt/forms/finddupes.py:61
 msgid "Search in:"
-msgstr ""
+msgstr "Zoeken in:"
 
 #: ../dtop/aqt/forms/browseropts.py:70
 msgid "Search within formatting (slow)"
@@ -3417,14 +3464,14 @@ msgstr "Op alle subsets toepassen"
 
 #: ../dtop/aqt/editor.py:83
 msgid "Set foreground colour (F7)"
-msgstr ""
+msgstr "Voorgrondkleur instellen (F7)"
 
 #: ../dtop/aqt/main.py:57
 msgid ""
 "Shift key was held down. Skipping automatic syncing and add-on loading."
 msgstr ""
-"De shift-toets was ingedrukt. Automatisch synchroniseren en laden van "
-"invoegtoepassingen wordt overgeslagen."
+"De shift-toets was ingedrukt. Automatisch synchroniseren en laden van add-"
+"ons wordt overgeslagen."
 
 #: ../dtop/aqt/forms/reposition.py:71
 msgid "Shift position of existing cards"
@@ -3443,11 +3490,11 @@ msgstr "Sneltoets: %s"
 
 #: ../dtop/aqt/browser.py:1253
 msgid "Shortcut key: Left arrow"
-msgstr ""
+msgstr "Sneltoets: Linkerpijl"
 
 #: ../dtop/aqt/browser.py:1258
 msgid "Shortcut key: Right arrow or Enter"
-msgstr ""
+msgstr "Sneltoets: Rechterpijl of Enter"
 
 #: ../dtop/aqt/addcards.py:75
 #, python-format
@@ -3465,7 +3512,7 @@ msgstr "Antwoord tonen"
 
 #: ../dtop/aqt/browser.py:1264
 msgid "Show Both Sides"
-msgstr ""
+msgstr "Beide zijden weergeven"
 
 #: ../dtop/aqt/editor.py:112
 msgid "Show Duplicates"
@@ -3477,11 +3524,11 @@ msgstr "Antwoordtimer tonen"
 
 #: ../dtop/aqt/forms/preferences.py:226
 msgid "Show cards as white on black (night mode)"
-msgstr ""
+msgstr "Kaarten met witte tekst op zwarte achtergrond weergeven (nachtmodus)"
 
 #: ../dtop/aqt/forms/preferences.py:227
 msgid "Show learning cards with larger steps before reviews"
-msgstr ""
+msgstr "Leerkaarten met grotere leerstappen voor herhalingen weergeven"
 
 #: ../dtop/anki/consts.py:71
 msgid "Show new cards after reviews"
@@ -3509,7 +3556,7 @@ msgstr "Aantal resterende kaarten tijdens leren tonen"
 
 #: ../dtop/aqt/browser.py:797 ../dtop/aqt/forms/browser.py:326
 msgid "Sidebar"
-msgstr ""
+msgstr "Zijbalk"
 
 #: ../dtop/aqt/forms/addfield.py:74
 msgid "Size:"
@@ -3549,6 +3596,8 @@ msgstr "Sorteren op deze kolom is niet mogelijk. Kies een andere kolom."
 msgid ""
 "Sound and video on cards will not function until mpv or mplayer is installed."
 msgstr ""
+"De geluids- en videobestanden op kaarten zullen pas werken indien mpv of "
+"mplayer is geïnstalleerd."
 
 #: ../dtop/aqt/importing.py:140 ../dtop/aqt/reviewer.py:484
 msgid "Space"
@@ -3568,7 +3617,7 @@ msgstr "Statistieken"
 
 #: ../dtop/aqt/toolbar.py:36
 msgid "Stats"
-msgstr ""
+msgstr "Statistieken"
 
 #: ../dtop/aqt/forms/reposition.py:69
 msgid "Step:"
@@ -3584,17 +3633,17 @@ msgstr "Leerstappen moeten in minuten worden ingevoerd."
 
 #: ../dtop/aqt/sync.py:59
 msgid "Stopping..."
-msgstr ""
+msgstr "Stoppen…"
 
 #: ../dtop/anki/stats.py:170
 #, python-format
 msgid "Studied %(a)s %(b)s today (%(secs).1fs/card)"
-msgstr ""
+msgstr "%(a)s %(b)s vandaag geleerd (%(secs).1fs/card)"
 
 #: ../dtop/aqt/deckbrowser.py:110
 #, python-format
 msgid "Studied %(a)s %(b)s today."
-msgstr ""
+msgstr "%(a)s %(b)s vandaag geleerd."
 
 #: ../dtop/aqt/browser.py:953
 msgid "Studied Today"
@@ -3630,7 +3679,7 @@ msgstr "Stijl (gedeeld tussen kaarten)"
 
 #: ../dtop/aqt/editor.py:80
 msgid "Subscript (Ctrl+=)"
-msgstr ""
+msgstr "Onderschrift (Ctrl+=)"
 
 #: ../dtop/anki/importing/__init__.py:17
 msgid "Supermemo XML export (*.xml)"
@@ -3638,7 +3687,7 @@ msgstr "Supermemo XML uitvoer (*.xml)"
 
 #: ../dtop/aqt/editor.py:79
 msgid "Superscript (Ctrl++)"
-msgstr ""
+msgstr "Bovenschrift (Ctrl++)"
 
 #: ../dtop/aqt/reviewer.py:638 ../dtop/aqt/reviewer.py:645
 msgid "Suspend"
@@ -3658,11 +3707,11 @@ msgstr "Opgeschort"
 
 #: ../dtop/anki/stats.py:726
 msgid "Suspended+Buried"
-msgstr ""
+msgstr "Opgeschort+Begraven"
 
 #: ../dtop/aqt/toolbar.py:37
 msgid "Sync"
-msgstr ""
+msgstr "Synchroniseren"
 
 #: ../dtop/aqt/forms/preferences.py:239
 msgid "Synchronize audio and images too"
@@ -3760,13 +3809,15 @@ msgstr "De verdeling van kaarten in uw set(s)."
 
 #: ../dtop/aqt/addons.py:107
 msgid "The download was corrupt. Please try again."
-msgstr ""
+msgstr "De download was beschadigd. Probeer het opnieuw."
 
 #: ../dtop/aqt/preferences.py:125
 msgid ""
 "The experimental scheduler could cause incorrect scheduling. Please ensure "
 "you have read the documentation first. Proceed?"
 msgstr ""
+"De experimentele planner kan een incorrecte planning veroorzaken. Zorg "
+"ervoor dat u eerst de documentatie heeft gelezen. Verdergaan?"
 
 #: ../dtop/aqt/addcards.py:162
 msgid "The first field is empty."
@@ -3851,6 +3902,8 @@ msgid ""
 "This column can't be sorted on, but you can search for individual card "
 "types, such as 'card:1'."
 msgstr ""
+"Op deze kolom kan niet gesorteerd worden, maar u kunt wel zoeken naar "
+"specifieke kaartsoorten, zoals 'kaar:1'."
 
 #: ../dtop/aqt/browser.py:684
 msgid ""
@@ -3905,8 +3958,8 @@ msgstr "Dit is een {{c1::sample}} cloze."
 #, python-format
 msgid "This will create %d card. Proceed?"
 msgid_plural "This will create %d cards. Proceed?"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Dit zal %d kaart aanmaken. Verdergaan?"
+msgstr[1] "Dit zal %d kaarten aanmaken. Verdergaan?"
 
 #: ../dtop/aqt/importing.py:378
 msgid ""
@@ -3921,6 +3974,8 @@ msgid ""
 "This will reset any cards in learning, clear filtered decks, and change the "
 "scheduler version. Proceed?"
 msgstr ""
+"Hiermee worden alle leerkaarten opnieuw ingesteld, gefilterde kaartspellen "
+"gewist en de plannerversie gewijzigd. Verdergaan?"
 
 #: ../dtop/aqt/browser.py:1135
 msgid "Time"
@@ -3940,6 +3995,9 @@ msgid ""
 "found an add-on you like, please paste its code below. You can paste "
 "multiple codes, separated by spaces."
 msgstr ""
+"Om de add-ons te verkennen, klik op de onderstaande Browse-knop.<br><br>Als "
+"u een add-on heeft gevonden die u bevalt, plak de onderstaande code. U kunt "
+"meerdere codes plakken, door ze met spaties te scheiden."
 
 #: ../dtop/aqt/editor.py:484
 msgid ""
@@ -3976,15 +4034,15 @@ msgstr ""
 
 #: ../dtop/aqt/forms/addons.py:68
 msgid "Toggle Enabled"
-msgstr ""
+msgstr "Inschakelen/Uitschakelen"
 
 #: ../dtop/aqt/forms/browser.py:330
 msgid "Toggle Mark"
-msgstr ""
+msgstr "Selecteren/Deselecteren"
 
 #: ../dtop/aqt/forms/browser.py:308
 msgid "Toggle Suspend"
-msgstr ""
+msgstr "Onderbreken/Hervatten"
 
 #: ../dtop/anki/stats.py:240 ../dtop/anki/stats.py:304
 #: ../dtop/anki/stats.py:385
@@ -4022,6 +4080,8 @@ msgid ""
 "Unable to access Anki media folder. The permissions on your system's "
 "temporary folder may be incorrect."
 msgstr ""
+"Geen toegang tot de mediamap van Anki. De toegangsrechten tot de tijdelijke "
+"map van uw systeem zijn mogelijk onjuist."
 
 #: ../dtop/aqt/importing.py:346
 msgid "Unable to import from a read-only file."
@@ -4031,6 +4091,8 @@ msgstr "Kan een alleen-lezen bestand niet importeren."
 msgid ""
 "Unable to move existing file to trash - please try restarting your computer."
 msgstr ""
+"Het bestaande bestand kon niet naar de prullenbak verplaatst worden - "
+"probeer uw computer opnieuw op te starten."
 
 #: ../dtop/aqt/overview.py:213
 msgid "Unbury"
@@ -4038,7 +4100,7 @@ msgstr "Graaf op"
 
 #: ../dtop/aqt/editor.py:78
 msgid "Underline text (Ctrl+U)"
-msgstr ""
+msgstr "Tekst onderstrepen (Ctrl+U)"
 
 #: ../dtop/aqt/main.py:777
 msgid "Undo"
@@ -4052,7 +4114,7 @@ msgstr "%s ongedaan maken"
 #: ../dtop/aqt/editor.py:656
 #, python-format
 msgid "Unexpected response code: %s"
-msgstr ""
+msgstr "Onverwachte reactie code:% s"
 
 #: ../dtop/aqt/importing.py:311
 msgid "Unknown file format."
@@ -4068,7 +4130,7 @@ msgstr "Bestaande aantekeningen aanpassen als het eerste veld overeenkomt"
 
 #: ../dtop/aqt/addons.py:376
 msgid "Update the following add-ons?"
-msgstr ""
+msgstr "De volgende add-ons updaten?"
 
 #: ../dtop/anki/importing/anki2.py:128
 #, python-format
@@ -4098,11 +4160,11 @@ msgstr "Versie %s"
 
 #: ../dtop/aqt/forms/addons.py:65
 msgid "View Add-on Page"
-msgstr ""
+msgstr "Add-onpagina weergeven"
 
 #: ../dtop/aqt/forms/addons.py:67
 msgid "View Files"
-msgstr ""
+msgstr "Bestanden weergeven"
 
 #: ../dtop/aqt/main.py:550
 msgid "Waiting for editing to finish."
@@ -4118,7 +4180,7 @@ msgstr ""
 
 #: ../dtop/aqt/overview.py:106
 msgid "What would you like to unbury?"
-msgstr ""
+msgstr "Wat zou u willen opgraven?"
 
 #: ../dtop/aqt/forms/preferences.py:229
 msgid "When adding, default to current deck"
@@ -4138,6 +4200,8 @@ msgid ""
 "Written by Damien Elmes, with patches, translation,    testing and design "
 "from:<p>%(cont)s"
 msgstr ""
+"Geschreven door Damien Elmes, met patches, vertalingen, testen en ontwerp "
+"van:<p>%(cont)s"
 
 #: ../dtop/aqt/addcards.py:168
 msgid ""
@@ -4185,6 +4249,11 @@ msgid ""
 "network or cloud drive. If problems persist after restarting your computer, "
 "please open an automatic backup from the profile screen."
 msgstr ""
+"Uw verzamelingsbestand lijkt beschadigd te zijn. Dit kan gebeuren wanneer "
+"het bestand gekopieerd of verplaatst wordt terwijl Anki open is, of wanneer "
+"de verzameling opgeslagen is op een netwerk- of cloudstation. Als het "
+"probleem zich blijft voordoen nadat u uw computer opnieuw hebt opgestart, "
+"open een automatische back-up via het profielscherm."
 
 #: ../dtop/aqt/sync.py:278
 msgid ""
@@ -4251,6 +4320,8 @@ msgid ""
 "Your firewall or antivirus program is preventing Anki from creating a "
 "connection to itself. Please add an exception for Anki."
 msgstr ""
+"Uw firewall of antivirusprogramma verhindert dat Anki verbinding maakt met "
+"zichzelf. Gelieve een uitzondering te maken voor Anki."
 
 #: ../dtop/anki/decks.py:408
 msgid "[no deck]"
@@ -4319,43 +4390,43 @@ msgstr "uur na middernacht"
 #, python-format
 msgid "in %s day"
 msgid_plural "in %s days"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "in %s dag"
+msgstr[1] "in %s dagen"
 
 #: ../dtop/anki/utils.py:44
 #, python-format
 msgid "in %s hour"
 msgid_plural "in %s hours"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "in %s uur"
+msgstr[1] "in %s uren"
 
 #: ../dtop/anki/utils.py:45
 #, python-format
 msgid "in %s minute"
 msgid_plural "in %s minutes"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "in %s minuut"
+msgstr[1] "in %s minuten"
 
 #: ../dtop/anki/utils.py:42
 #, python-format
 msgid "in %s month"
 msgid_plural "in %s months"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "in %s maand"
+msgstr[1] "in %s maanden"
 
 #: ../dtop/anki/utils.py:46
 #, python-format
 msgid "in %s second"
 msgid_plural "in %s seconds"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "in %s seconde"
+msgstr[1] "in %s seconden"
 
 #: ../dtop/anki/utils.py:41
 #, python-format
 msgid "in %s year"
 msgid_plural "in %s years"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "in %s jaar"
+msgstr[1] "in %s jaren"
 
 #: ../dtop/aqt/forms/dconf.py:372
 msgid "lapses"
