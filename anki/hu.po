@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: anki\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2018-09-24 19:20+1000\n"
+"POT-Creation-Date: 2018-10-15 10:13+1000\n"
 "PO-Revision-Date: 2016-08-20 20:53+0000\n"
 "Last-Translator: Adam <Unknown>\n"
 "Language-Team: Hungarian <hu@li.org>\n"
@@ -15,8 +15,8 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Launchpad-Export-Date: 2018-09-25 05:35+0000\n"
-"X-Generator: Launchpad (build 18783)\n"
+"X-Launchpad-Export-Date: 2018-10-15 05:28+0000\n"
+"X-Generator: Launchpad (build 18790)\n"
 "Language: hu\n"
 
 #: ../dtop/aqt/clayout.py:200
@@ -455,14 +455,17 @@ msgstr "(kérlek, 1 kártyát válassz ki)"
 msgid "..."
 msgstr "..."
 
-#: ../dtop/aqt/importing.py:307
+#: ../dtop/aqt/importing.py:281
 msgid ""
-".anki2 files are not designed for importing. If you're trying to restore "
-"from a backup, please see the 'Backups' section of the user manual."
+".anki files are from a very old version of Anki. You can import them with "
+"Anki 2.0, available on the Anki website."
 msgstr ""
-"Az .anki2 fájlok nem alkalmasak importálásra. Ha biztonsági mentést "
-"szeretnél helyreállítani, kérlek, nézd meg az útmutató „Biztonsági mentés” "
-"fejezetét."
+
+#: ../dtop/aqt/importing.py:284
+msgid ""
+".anki2 files are not directly importable - please import the .apkg or .zip "
+"file you have received instead."
+msgstr ""
 
 #: ../dtop/aqt/forms/main.py:145
 msgid "/"
@@ -693,7 +696,7 @@ msgstr "Az Anki névjegye"
 
 #: ../dtop/aqt/addcards.py:23 ../dtop/aqt/addcards.py:54
 #: ../dtop/aqt/deckconf.py:70 ../dtop/aqt/models.py:35
-#: ../dtop/aqt/studydeck.py:30 ../dtop/aqt/toolbar.py:34
+#: ../dtop/aqt/studydeck.py:30 ../dtop/aqt/toolbar.py:35
 #: ../dtop/aqt/forms/addcards.py:57 ../dtop/aqt/forms/fields.py:98
 #: ../dtop/aqt/forms/profiles.py:70
 msgid "Add"
@@ -1108,7 +1111,7 @@ msgstr ""
 msgid "Bold text (Ctrl+B)"
 msgstr ""
 
-#: ../dtop/aqt/toolbar.py:35
+#: ../dtop/aqt/toolbar.py:36
 msgid "Browse"
 msgstr "Böngésző"
 
@@ -1452,7 +1455,7 @@ msgstr ""
 msgid "Continue"
 msgstr "Folytatás"
 
-#: ../dtop/aqt/editor.py:978 ../dtop/aqt/webview.py:158
+#: ../dtop/aqt/editor.py:980 ../dtop/aqt/webview.py:159
 msgid "Copy"
 msgstr "Másolás"
 
@@ -1661,7 +1664,7 @@ msgstr "Egyéni tanulásmenet"
 msgid "Custom steps (in minutes)"
 msgstr ""
 
-#: ../dtop/aqt/editor.py:976
+#: ../dtop/aqt/editor.py:978
 msgid "Cut"
 msgstr "Kivágás"
 
@@ -1700,7 +1703,7 @@ msgid "Deck will be imported when a profile is opened."
 msgstr ""
 "A kártyacsomag importálására egy profil megnyitásakor kerül majd sor."
 
-#: ../dtop/aqt/browser.py:1027 ../dtop/aqt/toolbar.py:33
+#: ../dtop/aqt/browser.py:1027 ../dtop/aqt/toolbar.py:34
 msgid "Decks"
 msgstr "Kártyacsomagok"
 
@@ -2360,11 +2363,11 @@ msgstr "Fájl importálása"
 msgid "Import even if existing note has same first field"
 msgstr "Akkor is importálja, ha egy meglévő jegyzetnek azonos az első mezője"
 
-#: ../dtop/aqt/importing.py:173 ../dtop/aqt/importing.py:349
+#: ../dtop/aqt/importing.py:173 ../dtop/aqt/importing.py:354
 msgid "Import failed.\n"
 msgstr "Az importálás sikertelen volt.\n"
 
-#: ../dtop/aqt/importing.py:313
+#: ../dtop/aqt/importing.py:318
 msgid "Import failed. Debugging info:\n"
 msgstr "Az importálás sikertelen volt. Információ a hiba elhárításához:\n"
 
@@ -2483,7 +2486,7 @@ msgstr ""
 msgid "Invalid file name, please rename: %s"
 msgstr ""
 
-#: ../dtop/aqt/importing.py:340
+#: ../dtop/aqt/importing.py:345
 msgid "Invalid file. Please restore from backup."
 msgstr ""
 "Érvénytelen fájl. Kérlek, állítsd vissza az egyik biztonsági mentést."
@@ -2975,7 +2978,7 @@ msgstr ""
 msgid "Password:"
 msgstr "Jelszó:"
 
-#: ../dtop/aqt/editor.py:980
+#: ../dtop/aqt/editor.py:982
 msgid "Paste"
 msgstr "Beillesztés"
 
@@ -3107,7 +3110,7 @@ msgstr "Új kártyák előnézete"
 msgid "Preview new cards added in the last"
 msgstr "Az elmúlt időszakban hozzáadott új kártyák előnézete:"
 
-#: ../dtop/aqt/importing.py:418
+#: ../dtop/aqt/importing.py:423
 #, python-format
 msgid "Processed %d media file"
 msgid_plural "Processed %d media files"
@@ -3453,9 +3456,9 @@ msgstr "Meglévő kártyák eltolása"
 #: ../dtop/aqt/deckbrowser.py:288 ../dtop/aqt/main.py:568
 #: ../dtop/aqt/overview.py:217 ../dtop/aqt/reviewer.py:487
 #: ../dtop/aqt/reviewer.py:498 ../dtop/aqt/reviewer.py:556
-#: ../dtop/aqt/toolbar.py:33 ../dtop/aqt/toolbar.py:34
-#: ../dtop/aqt/toolbar.py:35 ../dtop/aqt/toolbar.py:36
-#: ../dtop/aqt/toolbar.py:37
+#: ../dtop/aqt/toolbar.py:34 ../dtop/aqt/toolbar.py:35
+#: ../dtop/aqt/toolbar.py:36 ../dtop/aqt/toolbar.py:37
+#: ../dtop/aqt/toolbar.py:38
 #, python-format
 msgid "Shortcut key: %s"
 msgstr "Gyorsbillentyű: %s"
@@ -3582,7 +3585,7 @@ msgstr "Kiindulási könnyűség"
 msgid "Statistics"
 msgstr "Statisztikák"
 
-#: ../dtop/aqt/toolbar.py:36
+#: ../dtop/aqt/toolbar.py:37
 msgid "Stats"
 msgstr ""
 
@@ -3676,7 +3679,7 @@ msgstr "Felfüggesztve"
 msgid "Suspended+Buried"
 msgstr "Felfüggesztett+félretett"
 
-#: ../dtop/aqt/toolbar.py:37
+#: ../dtop/aqt/toolbar.py:38
 msgid "Sync"
 msgstr ""
 
@@ -3825,7 +3828,7 @@ msgstr "A továbbiakban esedékes ismétlések száma"
 msgid "The number of times you have pressed each button."
 msgstr "Az egyes gombok lenyomásának száma"
 
-#: ../dtop/aqt/importing.py:409
+#: ../dtop/aqt/importing.py:414
 msgid "The provided file is not a valid .apkg file."
 msgstr "A megadott fájl nem érvényes .apkg állomány."
 
@@ -3880,7 +3883,7 @@ msgstr ""
 "E szerint az oszlop szerint nem lehet rendezni, viszont kereshetsz konkrét "
 "kártyacsomagokra, ha baloldalt rákattintasz valamelyikre."
 
-#: ../dtop/aqt/importing.py:363
+#: ../dtop/aqt/importing.py:368
 msgid ""
 "This file does not appear to be a valid .apkg file. If you're getting this "
 "error from a file downloaded from AnkiWeb, chances are that your download "
@@ -3928,7 +3931,7 @@ msgid_plural "This will create %d cards. Proceed?"
 msgstr[0] ""
 msgstr[1] ""
 
-#: ../dtop/aqt/importing.py:378
+#: ../dtop/aqt/importing.py:383
 msgid ""
 "This will delete your existing collection and replace it with the data in "
 "the file you're importing. Are you sure?"
@@ -4045,7 +4048,7 @@ msgid ""
 "temporary folder may be incorrect."
 msgstr ""
 
-#: ../dtop/aqt/importing.py:346
+#: ../dtop/aqt/importing.py:351
 msgid "Unable to import from a read-only file."
 msgstr "Csak olvasható fájlból nem lehetséges az importálás."
 
@@ -4076,7 +4079,7 @@ msgstr "Visszavonás: %s"
 msgid "Unexpected response code: %s"
 msgstr ""
 
-#: ../dtop/aqt/importing.py:311
+#: ../dtop/aqt/importing.py:316
 msgid "Unknown file format."
 msgstr "Ismeretlen fájlformátum."
 
@@ -4440,3 +4443,11 @@ msgstr "teljes gyűjtemény"
 #: ../dtop/aqt/forms/reschedule.py:73
 msgid "~"
 msgstr "~"
+
+#~ msgid ""
+#~ ".anki2 files are not designed for importing. If you're trying to restore "
+#~ "from a backup, please see the 'Backups' section of the user manual."
+#~ msgstr ""
+#~ "Az .anki2 fájlok nem alkalmasak importálásra. Ha biztonsági mentést "
+#~ "szeretnél helyreállítani, kérlek, nézd meg az útmutató „Biztonsági mentés” "
+#~ "fejezetét."

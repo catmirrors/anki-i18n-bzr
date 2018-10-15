@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: anki\n"
 "Report-Msgid-Bugs-To: FULL NAME <EMAIL@ADDRESS>\n"
-"POT-Creation-Date: 2018-09-24 19:20+1000\n"
+"POT-Creation-Date: 2018-10-15 10:13+1000\n"
 "PO-Revision-Date: 2016-06-30 19:01+0000\n"
 "Last-Translator: Damien Elmes <Unknown>\n"
 "Language-Team: Serbian <sr@li.org>\n"
@@ -16,8 +16,8 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
 "n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
-"X-Launchpad-Export-Date: 2018-09-25 05:36+0000\n"
-"X-Generator: Launchpad (build 18783)\n"
+"X-Launchpad-Export-Date: 2018-10-15 05:29+0000\n"
+"X-Generator: Launchpad (build 18790)\n"
 
 #: ../dtop/aqt/clayout.py:200
 #, python-format
@@ -482,13 +482,17 @@ msgstr "(изаберите 1 карту)"
 msgid "..."
 msgstr "..."
 
-#: ../dtop/aqt/importing.py:307
+#: ../dtop/aqt/importing.py:281
 msgid ""
-".anki2 files are not designed for importing. If you're trying to restore "
-"from a backup, please see the 'Backups' section of the user manual."
+".anki files are from a very old version of Anki. You can import them with "
+"Anki 2.0, available on the Anki website."
 msgstr ""
-"датотеке .anki2 нису намењене за увоз. Ако желите обнављање из резервне "
-"копије \"погледајте одељак 'Backups' и  упутство за употребу."
+
+#: ../dtop/aqt/importing.py:284
+msgid ""
+".anki2 files are not directly importable - please import the .apkg or .zip "
+"file you have received instead."
+msgstr ""
 
 #: ../dtop/aqt/forms/main.py:145
 msgid "/"
@@ -720,7 +724,7 @@ msgstr "О Anki"
 
 #: ../dtop/aqt/addcards.py:23 ../dtop/aqt/addcards.py:54
 #: ../dtop/aqt/deckconf.py:70 ../dtop/aqt/models.py:35
-#: ../dtop/aqt/studydeck.py:30 ../dtop/aqt/toolbar.py:34
+#: ../dtop/aqt/studydeck.py:30 ../dtop/aqt/toolbar.py:35
 #: ../dtop/aqt/forms/addcards.py:57 ../dtop/aqt/forms/fields.py:98
 #: ../dtop/aqt/forms/profiles.py:70
 msgid "Add"
@@ -1130,7 +1134,7 @@ msgstr ""
 msgid "Bold text (Ctrl+B)"
 msgstr ""
 
-#: ../dtop/aqt/toolbar.py:35
+#: ../dtop/aqt/toolbar.py:36
 msgid "Browse"
 msgstr "Прегледај"
 
@@ -1474,7 +1478,7 @@ msgstr ""
 msgid "Continue"
 msgstr "Настави"
 
-#: ../dtop/aqt/editor.py:978 ../dtop/aqt/webview.py:158
+#: ../dtop/aqt/editor.py:980 ../dtop/aqt/webview.py:159
 msgid "Copy"
 msgstr "Копирај"
 
@@ -1683,7 +1687,7 @@ msgstr "Сесија додатног учења"
 msgid "Custom steps (in minutes)"
 msgstr ""
 
-#: ../dtop/aqt/editor.py:976
+#: ../dtop/aqt/editor.py:978
 msgid "Cut"
 msgstr "Исеци"
 
@@ -1721,7 +1725,7 @@ msgstr ""
 msgid "Deck will be imported when a profile is opened."
 msgstr "Шпил ће бити увезен после отварања профила."
 
-#: ../dtop/aqt/browser.py:1027 ../dtop/aqt/toolbar.py:33
+#: ../dtop/aqt/browser.py:1027 ../dtop/aqt/toolbar.py:34
 msgid "Decks"
 msgstr "Шпилови"
 
@@ -2382,11 +2386,11 @@ msgstr "Увези датотеку"
 msgid "Import even if existing note has same first field"
 msgstr "Увези иако постојећа белешка има исто прво поље"
 
-#: ../dtop/aqt/importing.py:173 ../dtop/aqt/importing.py:349
+#: ../dtop/aqt/importing.py:173 ../dtop/aqt/importing.py:354
 msgid "Import failed.\n"
 msgstr "Неуспешан увоз.\n"
 
-#: ../dtop/aqt/importing.py:313
+#: ../dtop/aqt/importing.py:318
 msgid "Import failed. Debugging info:\n"
 msgstr "Неуспео увоз. Информација помоћи:\n"
 
@@ -2507,7 +2511,7 @@ msgstr ""
 msgid "Invalid file name, please rename: %s"
 msgstr ""
 
-#: ../dtop/aqt/importing.py:340
+#: ../dtop/aqt/importing.py:345
 msgid "Invalid file. Please restore from backup."
 msgstr "Датотека је оштећена. Обновите је из резервне копије."
 
@@ -2997,7 +3001,7 @@ msgstr ""
 msgid "Password:"
 msgstr "Лозинка:"
 
-#: ../dtop/aqt/editor.py:980
+#: ../dtop/aqt/editor.py:982
 msgid "Paste"
 msgstr "Налепи"
 
@@ -3128,7 +3132,7 @@ msgstr "Преглед нових карата"
 msgid "Preview new cards added in the last"
 msgstr "Преглед нових карата, које су додате последње"
 
-#: ../dtop/aqt/importing.py:418
+#: ../dtop/aqt/importing.py:423
 #, python-format
 msgid "Processed %d media file"
 msgid_plural "Processed %d media files"
@@ -3474,9 +3478,9 @@ msgstr "Промени позицију других карата"
 #: ../dtop/aqt/deckbrowser.py:288 ../dtop/aqt/main.py:568
 #: ../dtop/aqt/overview.py:217 ../dtop/aqt/reviewer.py:487
 #: ../dtop/aqt/reviewer.py:498 ../dtop/aqt/reviewer.py:556
-#: ../dtop/aqt/toolbar.py:33 ../dtop/aqt/toolbar.py:34
-#: ../dtop/aqt/toolbar.py:35 ../dtop/aqt/toolbar.py:36
-#: ../dtop/aqt/toolbar.py:37
+#: ../dtop/aqt/toolbar.py:34 ../dtop/aqt/toolbar.py:35
+#: ../dtop/aqt/toolbar.py:36 ../dtop/aqt/toolbar.py:37
+#: ../dtop/aqt/toolbar.py:38
 #, python-format
 msgid "Shortcut key: %s"
 msgstr "На тастатури: %s"
@@ -3600,7 +3604,7 @@ msgstr "Почетна лакоћа"
 msgid "Statistics"
 msgstr "Статистика"
 
-#: ../dtop/aqt/toolbar.py:36
+#: ../dtop/aqt/toolbar.py:37
 msgid "Stats"
 msgstr ""
 
@@ -3694,7 +3698,7 @@ msgstr "Обустављено"
 msgid "Suspended+Buried"
 msgstr "Суспендовано+Сачувано"
 
-#: ../dtop/aqt/toolbar.py:37
+#: ../dtop/aqt/toolbar.py:38
 msgid "Sync"
 msgstr ""
 
@@ -3840,7 +3844,7 @@ msgstr "Број понављања планираних у будућности
 msgid "The number of times you have pressed each button."
 msgstr "Колико пута сте притиснули свако дугме."
 
-#: ../dtop/aqt/importing.py:409
+#: ../dtop/aqt/importing.py:414
 msgid "The provided file is not a valid .apkg file."
 msgstr "Датотека .apkg није валидна."
 
@@ -3893,7 +3897,7 @@ msgstr ""
 "Ова колона не може бити сортирана, али можете тражити специфичан шпил, "
 "кликнувши на један са леве стране."
 
-#: ../dtop/aqt/importing.py:363
+#: ../dtop/aqt/importing.py:368
 msgid ""
 "This file does not appear to be a valid .apkg file. If you're getting this "
 "error from a file downloaded from AnkiWeb, chances are that your download "
@@ -3940,7 +3944,7 @@ msgid_plural "This will create %d cards. Proceed?"
 msgstr[0] ""
 msgstr[1] ""
 
-#: ../dtop/aqt/importing.py:378
+#: ../dtop/aqt/importing.py:383
 msgid ""
 "This will delete your existing collection and replace it with the data in "
 "the file you're importing. Are you sure?"
@@ -4054,7 +4058,7 @@ msgid ""
 "temporary folder may be incorrect."
 msgstr ""
 
-#: ../dtop/aqt/importing.py:346
+#: ../dtop/aqt/importing.py:351
 msgid "Unable to import from a read-only file."
 msgstr "Није успео увоз из датотеке која је доступна само за читање."
 
@@ -4085,7 +4089,7 @@ msgstr "Опозови %s"
 msgid "Unexpected response code: %s"
 msgstr ""
 
-#: ../dtop/aqt/importing.py:311
+#: ../dtop/aqt/importing.py:316
 msgid "Unknown file format."
 msgstr "Непознат формат датотеке."
 
@@ -4448,3 +4452,10 @@ msgstr "цела колекција"
 #: ../dtop/aqt/forms/reschedule.py:73
 msgid "~"
 msgstr "~"
+
+#~ msgid ""
+#~ ".anki2 files are not designed for importing. If you're trying to restore "
+#~ "from a backup, please see the 'Backups' section of the user manual."
+#~ msgstr ""
+#~ "датотеке .anki2 нису намењене за увоз. Ако желите обнављање из резервне "
+#~ "копије \"погледајте одељак 'Backups' и  упутство за употребу."

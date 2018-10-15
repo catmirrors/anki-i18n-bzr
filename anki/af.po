@@ -14,7 +14,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: anki\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2018-09-24 19:20+1000\n"
+"POT-Creation-Date: 2018-10-15 10:13+1000\n"
 "PO-Revision-Date: 2017-08-12 19:00+0000\n"
 "Last-Translator: mapache <Unknown>\n"
 "Language-Team: Afrikaans <af@li.org>\n"
@@ -22,8 +22,8 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Launchpad-Export-Date: 2018-09-25 05:34+0000\n"
-"X-Generator: Launchpad (build 18783)\n"
+"X-Launchpad-Export-Date: 2018-10-15 05:27+0000\n"
+"X-Generator: Launchpad (build 18790)\n"
 "Language: af\n"
 
 #: ../dtop/aqt/clayout.py:200
@@ -462,14 +462,17 @@ msgstr "(kies asseblief 1 kaart)"
 msgid "..."
 msgstr "..."
 
-#: ../dtop/aqt/importing.py:307
+#: ../dtop/aqt/importing.py:281
 msgid ""
-".anki2 files are not designed for importing. If you're trying to restore "
-"from a backup, please see the 'Backups' section of the user manual."
+".anki files are from a very old version of Anki. You can import them with "
+"Anki 2.0, available on the Anki website."
 msgstr ""
-".anki2 lêers is nie ontwerp vir invoer nie. As jy probeer om te restoreer "
-"van 'n rugsteen-kopie, sien asseblief die 'Rugsteen-kopie' (Backups) "
-"afdeling van die handleiding."
+
+#: ../dtop/aqt/importing.py:284
+msgid ""
+".anki2 files are not directly importable - please import the .apkg or .zip "
+"file you have received instead."
+msgstr ""
 
 #: ../dtop/aqt/forms/main.py:145
 msgid "/"
@@ -699,7 +702,7 @@ msgstr "Oor Anki"
 
 #: ../dtop/aqt/addcards.py:23 ../dtop/aqt/addcards.py:54
 #: ../dtop/aqt/deckconf.py:70 ../dtop/aqt/models.py:35
-#: ../dtop/aqt/studydeck.py:30 ../dtop/aqt/toolbar.py:34
+#: ../dtop/aqt/studydeck.py:30 ../dtop/aqt/toolbar.py:35
 #: ../dtop/aqt/forms/addcards.py:57 ../dtop/aqt/forms/fields.py:98
 #: ../dtop/aqt/forms/profiles.py:70
 msgid "Add"
@@ -1114,7 +1117,7 @@ msgstr ""
 msgid "Bold text (Ctrl+B)"
 msgstr ""
 
-#: ../dtop/aqt/toolbar.py:35
+#: ../dtop/aqt/toolbar.py:36
 msgid "Browse"
 msgstr "Blaai"
 
@@ -1461,7 +1464,7 @@ msgstr ""
 msgid "Continue"
 msgstr "Gaan voort"
 
-#: ../dtop/aqt/editor.py:978 ../dtop/aqt/webview.py:158
+#: ../dtop/aqt/editor.py:980 ../dtop/aqt/webview.py:159
 msgid "Copy"
 msgstr "Kopieër"
 
@@ -1670,7 +1673,7 @@ msgstr "Pasmaker studie sessie"
 msgid "Custom steps (in minutes)"
 msgstr ""
 
-#: ../dtop/aqt/editor.py:976
+#: ../dtop/aqt/editor.py:978
 msgid "Cut"
 msgstr "Knip"
 
@@ -1708,7 +1711,7 @@ msgstr ""
 msgid "Deck will be imported when a profile is opened."
 msgstr "Kaartpak sal ingevoer word wanneer 'n profiel oopgemaak word."
 
-#: ../dtop/aqt/browser.py:1027 ../dtop/aqt/toolbar.py:33
+#: ../dtop/aqt/browser.py:1027 ../dtop/aqt/toolbar.py:34
 msgid "Decks"
 msgstr "Kaartpak"
 
@@ -2363,11 +2366,11 @@ msgstr "Lêer Invoer"
 msgid "Import even if existing note has same first field"
 msgstr "Voer in al het 'n bestaande nota dieselfde eerste veld"
 
-#: ../dtop/aqt/importing.py:173 ../dtop/aqt/importing.py:349
+#: ../dtop/aqt/importing.py:173 ../dtop/aqt/importing.py:354
 msgid "Import failed.\n"
 msgstr "Invoer het misluk.\n"
 
-#: ../dtop/aqt/importing.py:313
+#: ../dtop/aqt/importing.py:318
 msgid "Import failed. Debugging info:\n"
 msgstr "Invoer het misluk. Probleem inligting:\n"
 
@@ -2486,7 +2489,7 @@ msgstr ""
 msgid "Invalid file name, please rename: %s"
 msgstr ""
 
-#: ../dtop/aqt/importing.py:340
+#: ../dtop/aqt/importing.py:345
 msgid "Invalid file. Please restore from backup."
 msgstr "Ongeldige lêer. Herstel van rugsteun kopie."
 
@@ -2975,7 +2978,7 @@ msgstr ""
 msgid "Password:"
 msgstr "Wagwoord:"
 
-#: ../dtop/aqt/editor.py:980
+#: ../dtop/aqt/editor.py:982
 msgid "Paste"
 msgstr "Plak"
 
@@ -3105,7 +3108,7 @@ msgstr "Voorskou van nuwe kaarte"
 msgid "Preview new cards added in the last"
 msgstr "Voorskou van nuwe kaarte bygevoeg in die laaste"
 
-#: ../dtop/aqt/importing.py:418
+#: ../dtop/aqt/importing.py:423
 #, python-format
 msgid "Processed %d media file"
 msgid_plural "Processed %d media files"
@@ -3449,9 +3452,9 @@ msgstr "Skuif die posisie van bestaande kaarte"
 #: ../dtop/aqt/deckbrowser.py:288 ../dtop/aqt/main.py:568
 #: ../dtop/aqt/overview.py:217 ../dtop/aqt/reviewer.py:487
 #: ../dtop/aqt/reviewer.py:498 ../dtop/aqt/reviewer.py:556
-#: ../dtop/aqt/toolbar.py:33 ../dtop/aqt/toolbar.py:34
-#: ../dtop/aqt/toolbar.py:35 ../dtop/aqt/toolbar.py:36
-#: ../dtop/aqt/toolbar.py:37
+#: ../dtop/aqt/toolbar.py:34 ../dtop/aqt/toolbar.py:35
+#: ../dtop/aqt/toolbar.py:36 ../dtop/aqt/toolbar.py:37
+#: ../dtop/aqt/toolbar.py:38
 #, python-format
 msgid "Shortcut key: %s"
 msgstr "Kortpad sleutel: %s"
@@ -3578,7 +3581,7 @@ msgstr "Begin gemak"
 msgid "Statistics"
 msgstr "Statistieke"
 
-#: ../dtop/aqt/toolbar.py:36
+#: ../dtop/aqt/toolbar.py:37
 msgid "Stats"
 msgstr ""
 
@@ -3672,7 +3675,7 @@ msgstr "Opgeskorte"
 msgid "Suspended+Buried"
 msgstr "Opgeskort+Begrawe"
 
-#: ../dtop/aqt/toolbar.py:37
+#: ../dtop/aqt/toolbar.py:38
 msgid "Sync"
 msgstr ""
 
@@ -3820,7 +3823,7 @@ msgstr "Die getal hersienings uitstaande in die toekoms."
 msgid "The number of times you have pressed each button."
 msgstr "Die aantal kere wat jy elke knoppie gedruk het."
 
-#: ../dtop/aqt/importing.py:409
+#: ../dtop/aqt/importing.py:414
 msgid "The provided file is not a valid .apkg file."
 msgstr "Die verskafde lêer is nie 'n .apkg lêer nie."
 
@@ -3876,7 +3879,7 @@ msgstr ""
 "Hierdie kolom kan nie op gesorteer word nie, maar jy kan soek vir spesifieke "
 "kaartpakke deur op een aan die linkerkant te kliek."
 
-#: ../dtop/aqt/importing.py:363
+#: ../dtop/aqt/importing.py:368
 msgid ""
 "This file does not appear to be a valid .apkg file. If you're getting this "
 "error from a file downloaded from AnkiWeb, chances are that your download "
@@ -3924,7 +3927,7 @@ msgid_plural "This will create %d cards. Proceed?"
 msgstr[0] ""
 msgstr[1] ""
 
-#: ../dtop/aqt/importing.py:378
+#: ../dtop/aqt/importing.py:383
 msgid ""
 "This will delete your existing collection and replace it with the data in "
 "the file you're importing. Are you sure?"
@@ -4039,7 +4042,7 @@ msgid ""
 "temporary folder may be incorrect."
 msgstr ""
 
-#: ../dtop/aqt/importing.py:346
+#: ../dtop/aqt/importing.py:351
 msgid "Unable to import from a read-only file."
 msgstr "Onmoontlik om 'n lees-alleen lêer in te voer."
 
@@ -4070,7 +4073,7 @@ msgstr "Herroep %s"
 msgid "Unexpected response code: %s"
 msgstr ""
 
-#: ../dtop/aqt/importing.py:311
+#: ../dtop/aqt/importing.py:316
 msgid "Unknown file format."
 msgstr "Onbekende lêer formaat."
 
@@ -4431,3 +4434,11 @@ msgstr "hele versameling"
 #: ../dtop/aqt/forms/reschedule.py:73
 msgid "~"
 msgstr "~"
+
+#~ msgid ""
+#~ ".anki2 files are not designed for importing. If you're trying to restore "
+#~ "from a backup, please see the 'Backups' section of the user manual."
+#~ msgstr ""
+#~ ".anki2 lêers is nie ontwerp vir invoer nie. As jy probeer om te restoreer "
+#~ "van 'n rugsteen-kopie, sien asseblief die 'Rugsteen-kopie' (Backups) "
+#~ "afdeling van die handleiding."

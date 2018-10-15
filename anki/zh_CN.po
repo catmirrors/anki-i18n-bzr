@@ -16,7 +16,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2018-09-24 19:20+1000\n"
+"POT-Creation-Date: 2018-10-15 10:13+1000\n"
 "PO-Revision-Date: 2018-08-24 10:39+0000\n"
 "Last-Translator: 框框看起来很好吃 <upday7@163.com>\n"
 "Language-Team: \n"
@@ -24,8 +24,8 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Launchpad-Export-Date: 2018-09-25 05:37+0000\n"
-"X-Generator: Launchpad (build 18783)\n"
+"X-Launchpad-Export-Date: 2018-10-15 05:29+0000\n"
+"X-Generator: Launchpad (build 18790)\n"
 "Language: zh_CN\n"
 
 #: ../dtop/aqt/clayout.py:200
@@ -437,11 +437,17 @@ msgstr "(请选择一张卡片)"
 msgid "..."
 msgstr "..."
 
-#: ../dtop/aqt/importing.py:307
+#: ../dtop/aqt/importing.py:281
 msgid ""
-".anki2 files are not designed for importing. If you're trying to restore "
-"from a backup, please see the 'Backups' section of the user manual."
-msgstr ".anki2文件不能用来导入，如果你想恢复备份，请查看用户手册的备份部分"
+".anki files are from a very old version of Anki. You can import them with "
+"Anki 2.0, available on the Anki website."
+msgstr ""
+
+#: ../dtop/aqt/importing.py:284
+msgid ""
+".anki2 files are not directly importable - please import the .apkg or .zip "
+"file you have received instead."
+msgstr ""
 
 #: ../dtop/aqt/forms/main.py:145
 msgid "/"
@@ -671,7 +677,7 @@ msgstr "关于Anki"
 
 #: ../dtop/aqt/addcards.py:23 ../dtop/aqt/addcards.py:54
 #: ../dtop/aqt/deckconf.py:70 ../dtop/aqt/models.py:35
-#: ../dtop/aqt/studydeck.py:30 ../dtop/aqt/toolbar.py:34
+#: ../dtop/aqt/studydeck.py:30 ../dtop/aqt/toolbar.py:35
 #: ../dtop/aqt/forms/addcards.py:57 ../dtop/aqt/forms/fields.py:98
 #: ../dtop/aqt/forms/profiles.py:70
 msgid "Add"
@@ -1062,7 +1068,7 @@ msgstr "蓝色标注"
 msgid "Bold text (Ctrl+B)"
 msgstr "加粗（Ctrl+B）"
 
-#: ../dtop/aqt/toolbar.py:35
+#: ../dtop/aqt/toolbar.py:36
 msgid "Browse"
 msgstr "浏览"
 
@@ -1402,7 +1408,7 @@ msgstr "连接超时。可能是网络连接有问题，或者在媒体目录里
 msgid "Continue"
 msgstr "继续"
 
-#: ../dtop/aqt/editor.py:978 ../dtop/aqt/webview.py:158
+#: ../dtop/aqt/editor.py:980 ../dtop/aqt/webview.py:159
 msgid "Copy"
 msgstr "复制"
 
@@ -1609,7 +1615,7 @@ msgstr "自定义学习进程"
 msgid "Custom steps (in minutes)"
 msgstr ""
 
-#: ../dtop/aqt/editor.py:976
+#: ../dtop/aqt/editor.py:978
 msgid "Cut"
 msgstr "剪切"
 
@@ -1647,7 +1653,7 @@ msgstr "集合覆盖…"
 msgid "Deck will be imported when a profile is opened."
 msgstr "当一个配置文件打开时记忆库将会被导入。"
 
-#: ../dtop/aqt/browser.py:1027 ../dtop/aqt/toolbar.py:33
+#: ../dtop/aqt/browser.py:1027 ../dtop/aqt/toolbar.py:34
 msgid "Decks"
 msgstr "记忆库"
 
@@ -2285,11 +2291,11 @@ msgstr "导入文件"
 msgid "Import even if existing note has same first field"
 msgstr "即使现有笔记含有相同首字段亦导入。"
 
-#: ../dtop/aqt/importing.py:173 ../dtop/aqt/importing.py:349
+#: ../dtop/aqt/importing.py:173 ../dtop/aqt/importing.py:354
 msgid "Import failed.\n"
 msgstr "导入失败。\n"
 
-#: ../dtop/aqt/importing.py:313
+#: ../dtop/aqt/importing.py:318
 msgid "Import failed. Debugging info:\n"
 msgstr "导入失败. 调试信息:\n"
 
@@ -2405,7 +2411,7 @@ msgstr "配置无效： "
 msgid "Invalid file name, please rename: %s"
 msgstr "非法文件名，请重命名：%s"
 
-#: ../dtop/aqt/importing.py:340
+#: ../dtop/aqt/importing.py:345
 msgid "Invalid file. Please restore from backup."
 msgstr "文件不合法. 请从备份恢复."
 
@@ -2881,7 +2887,7 @@ msgstr "打包的 Anki 集合 (*.apkg *.colpkg *.zip)"
 msgid "Password:"
 msgstr "密码："
 
-#: ../dtop/aqt/editor.py:980
+#: ../dtop/aqt/editor.py:982
 msgid "Paste"
 msgstr "粘贴"
 
@@ -3007,7 +3013,7 @@ msgstr "预览新卡片"
 msgid "Preview new cards added in the last"
 msgstr "预览加到最后的新卡片"
 
-#: ../dtop/aqt/importing.py:418
+#: ../dtop/aqt/importing.py:423
 #, python-format
 msgid "Processed %d media file"
 msgid_plural "Processed %d media files"
@@ -3344,9 +3350,9 @@ msgstr "改变已存在卡片状态"
 #: ../dtop/aqt/deckbrowser.py:288 ../dtop/aqt/main.py:568
 #: ../dtop/aqt/overview.py:217 ../dtop/aqt/reviewer.py:487
 #: ../dtop/aqt/reviewer.py:498 ../dtop/aqt/reviewer.py:556
-#: ../dtop/aqt/toolbar.py:33 ../dtop/aqt/toolbar.py:34
-#: ../dtop/aqt/toolbar.py:35 ../dtop/aqt/toolbar.py:36
-#: ../dtop/aqt/toolbar.py:37
+#: ../dtop/aqt/toolbar.py:34 ../dtop/aqt/toolbar.py:35
+#: ../dtop/aqt/toolbar.py:36 ../dtop/aqt/toolbar.py:37
+#: ../dtop/aqt/toolbar.py:38
 #, python-format
 msgid "Shortcut key: %s"
 msgstr "快捷键: %s"
@@ -3470,7 +3476,7 @@ msgstr "开始简化"
 msgid "Statistics"
 msgstr "统计"
 
-#: ../dtop/aqt/toolbar.py:36
+#: ../dtop/aqt/toolbar.py:37
 msgid "Stats"
 msgstr "统计"
 
@@ -3564,7 +3570,7 @@ msgstr "已暂停"
 msgid "Suspended+Buried"
 msgstr "暂停+搁置的"
 
-#: ../dtop/aqt/toolbar.py:37
+#: ../dtop/aqt/toolbar.py:38
 msgid "Sync"
 msgstr "同步"
 
@@ -3706,7 +3712,7 @@ msgstr "将来到期的复习的数目"
 msgid "The number of times you have pressed each button."
 msgstr "按下每个按钮的次数."
 
-#: ../dtop/aqt/importing.py:409
+#: ../dtop/aqt/importing.py:414
 msgid "The provided file is not a valid .apkg file."
 msgstr "提供的文件不是正确 . apkg文件。"
 
@@ -3755,7 +3761,7 @@ msgid ""
 "clicking on one on the left."
 msgstr "本列不能被排序, 但是你能单击左侧搜索指定的牌组。"
 
-#: ../dtop/aqt/importing.py:363
+#: ../dtop/aqt/importing.py:368
 msgid ""
 "This file does not appear to be a valid .apkg file. If you're getting this "
 "error from a file downloaded from AnkiWeb, chances are that your download "
@@ -3797,7 +3803,7 @@ msgid "This will create %d card. Proceed?"
 msgid_plural "This will create %d cards. Proceed?"
 msgstr[0] "本次操作将创建 %d 张卡片，继续吗？"
 
-#: ../dtop/aqt/importing.py:378
+#: ../dtop/aqt/importing.py:383
 msgid ""
 "This will delete your existing collection and replace it with the data in "
 "the file you're importing. Are you sure?"
@@ -3906,7 +3912,7 @@ msgid ""
 "temporary folder may be incorrect."
 msgstr ""
 
-#: ../dtop/aqt/importing.py:346
+#: ../dtop/aqt/importing.py:351
 msgid "Unable to import from a read-only file."
 msgstr "不能从只读文件中导入."
 
@@ -3937,7 +3943,7 @@ msgstr "撤销 %s"
 msgid "Unexpected response code: %s"
 msgstr ""
 
-#: ../dtop/aqt/importing.py:311
+#: ../dtop/aqt/importing.py:316
 msgid "Unknown file format."
 msgstr "未知的文件格式."
 
@@ -4282,3 +4288,8 @@ msgstr "全部集合"
 #: ../dtop/aqt/forms/reschedule.py:73
 msgid "~"
 msgstr "~"
+
+#~ msgid ""
+#~ ".anki2 files are not designed for importing. If you're trying to restore "
+#~ "from a backup, please see the 'Backups' section of the user manual."
+#~ msgstr ".anki2文件不能用来导入，如果你想恢复备份，请查看用户手册的备份部分"

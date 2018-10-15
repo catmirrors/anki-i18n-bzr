@@ -13,7 +13,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ankiqt_pl_PL\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2018-09-24 19:20+1000\n"
+"POT-Creation-Date: 2018-10-15 10:13+1000\n"
 "PO-Revision-Date: 2018-10-10 06:09+0000\n"
 "Last-Translator: Piotr Kubowicz <derbeth@interia.pl>\n"
 "Language-Team: s120801-translate\n"
@@ -22,7 +22,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=n==1 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 "
 "|| n%100>=20) ? 1 : 2;\n"
-"X-Launchpad-Export-Date: 2018-10-11 05:29+0000\n"
+"X-Launchpad-Export-Date: 2018-10-15 05:28+0000\n"
 "X-Generator: Launchpad (build 18790)\n"
 "Language: pl\n"
 
@@ -489,13 +489,17 @@ msgstr "(wybierz 1 kartę)"
 msgid "..."
 msgstr "..."
 
-#: ../dtop/aqt/importing.py:307
+#: ../dtop/aqt/importing.py:281
 msgid ""
-".anki2 files are not designed for importing. If you're trying to restore "
-"from a backup, please see the 'Backups' section of the user manual."
+".anki files are from a very old version of Anki. You can import them with "
+"Anki 2.0, available on the Anki website."
 msgstr ""
-"Pliki .anki2 nie zą przeznaczone do importowania. Jeśli próbujesz odtworzyć "
-"talię z kopii zapasowej, zobacz sekcję 'Backups' w podręczniku użytkownika."
+
+#: ../dtop/aqt/importing.py:284
+msgid ""
+".anki2 files are not directly importable - please import the .apkg or .zip "
+"file you have received instead."
+msgstr ""
 
 #: ../dtop/aqt/forms/main.py:145
 msgid "/"
@@ -749,7 +753,7 @@ msgstr "O Anki"
 
 #: ../dtop/aqt/addcards.py:23 ../dtop/aqt/addcards.py:54
 #: ../dtop/aqt/deckconf.py:70 ../dtop/aqt/models.py:35
-#: ../dtop/aqt/studydeck.py:30 ../dtop/aqt/toolbar.py:34
+#: ../dtop/aqt/studydeck.py:30 ../dtop/aqt/toolbar.py:35
 #: ../dtop/aqt/forms/addcards.py:57 ../dtop/aqt/forms/fields.py:98
 #: ../dtop/aqt/forms/profiles.py:70
 msgid "Add"
@@ -1179,7 +1183,7 @@ msgstr "Niebieska flaga"
 msgid "Bold text (Ctrl+B)"
 msgstr "Pogrubienie (Ctrl+B)"
 
-#: ../dtop/aqt/toolbar.py:35
+#: ../dtop/aqt/toolbar.py:36
 msgid "Browse"
 msgstr "Przeglądaj"
 
@@ -1528,7 +1532,7 @@ msgstr ""
 msgid "Continue"
 msgstr "Kontynuuj"
 
-#: ../dtop/aqt/editor.py:978 ../dtop/aqt/webview.py:158
+#: ../dtop/aqt/editor.py:980 ../dtop/aqt/webview.py:159
 msgid "Copy"
 msgstr "Kopiuj"
 
@@ -1737,7 +1741,7 @@ msgstr "Sesja nauki niestandardowej"
 msgid "Custom steps (in minutes)"
 msgstr "Własne kroki (w minutach)"
 
-#: ../dtop/aqt/editor.py:976
+#: ../dtop/aqt/editor.py:978
 msgid "Cut"
 msgstr "Wytnij"
 
@@ -1775,7 +1779,7 @@ msgstr "Nadpisz talię..."
 msgid "Deck will be imported when a profile is opened."
 msgstr "Talia zostanie zaimportowana przy otwarciu profilu."
 
-#: ../dtop/aqt/browser.py:1027 ../dtop/aqt/toolbar.py:33
+#: ../dtop/aqt/browser.py:1027 ../dtop/aqt/toolbar.py:34
 msgid "Decks"
 msgstr "Talie"
 
@@ -2435,11 +2439,11 @@ msgstr "Importuj plik"
 msgid "Import even if existing note has same first field"
 msgstr "Importuj nawet jeśli istniejąca notatka ma takie samo pierwsze pole"
 
-#: ../dtop/aqt/importing.py:173 ../dtop/aqt/importing.py:349
+#: ../dtop/aqt/importing.py:173 ../dtop/aqt/importing.py:354
 msgid "Import failed.\n"
 msgstr "Importowanie nie powiodło się.\n"
 
-#: ../dtop/aqt/importing.py:313
+#: ../dtop/aqt/importing.py:318
 msgid "Import failed. Debugging info:\n"
 msgstr "Importowanie nie powiodło się. Informacje debugowania:\n"
 
@@ -2558,7 +2562,7 @@ msgstr "Nieprawidłowa konfiguracja: "
 msgid "Invalid file name, please rename: %s"
 msgstr "Nieprawidłowa nazwa pliku, zmień nazwę: %s"
 
-#: ../dtop/aqt/importing.py:340
+#: ../dtop/aqt/importing.py:345
 msgid "Invalid file. Please restore from backup."
 msgstr "Nieprawidłowy plik. Proszę przywrócić dane z kopii zapasowej."
 
@@ -3050,7 +3054,7 @@ msgstr "Spakowana kolekcja/talia Anki (*.apkg *.colpkg *.zip)"
 msgid "Password:"
 msgstr "Hasło:"
 
-#: ../dtop/aqt/editor.py:980
+#: ../dtop/aqt/editor.py:982
 msgid "Paste"
 msgstr "Wklej"
 
@@ -3181,7 +3185,7 @@ msgstr "Podgląd nowych kart"
 msgid "Preview new cards added in the last"
 msgstr "Podgląd kart dodanych przez ostatnie"
 
-#: ../dtop/aqt/importing.py:418
+#: ../dtop/aqt/importing.py:423
 #, python-format
 msgid "Processed %d media file"
 msgid_plural "Processed %d media files"
@@ -3528,9 +3532,9 @@ msgstr "Zmień pozycję istniejących kart"
 #: ../dtop/aqt/deckbrowser.py:288 ../dtop/aqt/main.py:568
 #: ../dtop/aqt/overview.py:217 ../dtop/aqt/reviewer.py:487
 #: ../dtop/aqt/reviewer.py:498 ../dtop/aqt/reviewer.py:556
-#: ../dtop/aqt/toolbar.py:33 ../dtop/aqt/toolbar.py:34
-#: ../dtop/aqt/toolbar.py:35 ../dtop/aqt/toolbar.py:36
-#: ../dtop/aqt/toolbar.py:37
+#: ../dtop/aqt/toolbar.py:34 ../dtop/aqt/toolbar.py:35
+#: ../dtop/aqt/toolbar.py:36 ../dtop/aqt/toolbar.py:37
+#: ../dtop/aqt/toolbar.py:38
 #, python-format
 msgid "Shortcut key: %s"
 msgstr "Skrót klawiszowy: %s"
@@ -3661,7 +3665,7 @@ msgstr "Początkowa trudność"
 msgid "Statistics"
 msgstr "Statystyki"
 
-#: ../dtop/aqt/toolbar.py:36
+#: ../dtop/aqt/toolbar.py:37
 msgid "Stats"
 msgstr "Statystyki"
 
@@ -3755,7 +3759,7 @@ msgstr "Zawieszone"
 msgid "Suspended+Buried"
 msgstr "Zawieszone+zakopane"
 
-#: ../dtop/aqt/toolbar.py:37
+#: ../dtop/aqt/toolbar.py:38
 msgid "Sync"
 msgstr "Synchronizacja"
 
@@ -3905,7 +3909,7 @@ msgstr "Liczba powtórek oczekujących w przyszłości."
 msgid "The number of times you have pressed each button."
 msgstr "Liczba naciśnięć każdego przycisku."
 
-#: ../dtop/aqt/importing.py:409
+#: ../dtop/aqt/importing.py:414
 msgid "The provided file is not a valid .apkg file."
 msgstr "Podany plik nie jest poprawnym plikiem .apkg."
 
@@ -3964,7 +3968,7 @@ msgstr ""
 "Nie można sortować po tej kolumnie, ale możesz szukać konkretnej talii, "
 "klikając ją po lewej stronie."
 
-#: ../dtop/aqt/importing.py:363
+#: ../dtop/aqt/importing.py:368
 msgid ""
 "This file does not appear to be a valid .apkg file. If you're getting this "
 "error from a file downloaded from AnkiWeb, chances are that your download "
@@ -4010,7 +4014,7 @@ msgstr[0] "Zostanie stworzona %d karta. Kontynuować?"
 msgstr[1] "Zostaną stworzone %d karty. Kontynuować?"
 msgstr[2] "Zostanie stworzonych %d kart. Kontynuować?"
 
-#: ../dtop/aqt/importing.py:378
+#: ../dtop/aqt/importing.py:383
 msgid ""
 "This will delete your existing collection and replace it with the data in "
 "the file you're importing. Are you sure?"
@@ -4132,7 +4136,7 @@ msgstr ""
 "Odmowa dostępu do folderu plików Anki. Być może uprawnienia do systemowego "
 "katalogu tymczasowego są niepoprawne."
 
-#: ../dtop/aqt/importing.py:346
+#: ../dtop/aqt/importing.py:351
 msgid "Unable to import from a read-only file."
 msgstr "Nie można zaimportować z pliku tylko do odczytu."
 
@@ -4164,7 +4168,7 @@ msgstr "Cofnij %s"
 msgid "Unexpected response code: %s"
 msgstr "Niespodziewany kod odpowiedzi: %s"
 
-#: ../dtop/aqt/importing.py:311
+#: ../dtop/aqt/importing.py:316
 msgid "Unknown file format."
 msgstr "Nieznany format pliku."
 
@@ -4544,3 +4548,10 @@ msgstr "cała kolekcja"
 #: ../dtop/aqt/forms/reschedule.py:73
 msgid "~"
 msgstr "~"
+
+#~ msgid ""
+#~ ".anki2 files are not designed for importing. If you're trying to restore "
+#~ "from a backup, please see the 'Backups' section of the user manual."
+#~ msgstr ""
+#~ "Pliki .anki2 nie zą przeznaczone do importowania. Jeśli próbujesz odtworzyć "
+#~ "talię z kopii zapasowej, zobacz sekcję 'Backups' w podręczniku użytkownika."
