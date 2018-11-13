@@ -14,7 +14,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Anki Japanese Translation v0.2\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2018-09-24 19:20+1000\n"
+"POT-Creation-Date: 2018-10-15 10:13+1000\n"
 "PO-Revision-Date: 2018-08-23 04:34+0000\n"
 "Last-Translator: luminousspice <Unknown>\n"
 "Language-Team: Jarvik7 <jarvik7@gmail.com>\n"
@@ -22,8 +22,8 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Launchpad-Export-Date: 2018-09-25 05:35+0000\n"
-"X-Generator: Launchpad (build 18783)\n"
+"X-Launchpad-Export-Date: 2018-10-16 05:29+0000\n"
+"X-Generator: Launchpad (build 18790)\n"
 "Language: ja_JP\n"
 
 #: ../dtop/aqt/clayout.py:200
@@ -435,13 +435,17 @@ msgstr "(カードを一枚選択してください)"
 msgid "..."
 msgstr "..."
 
-#: ../dtop/aqt/importing.py:307
+#: ../dtop/aqt/importing.py:281
 msgid ""
-".anki2 files are not designed for importing. If you're trying to restore "
-"from a backup, please see the 'Backups' section of the user manual."
+".anki files are from a very old version of Anki. You can import them with "
+"Anki 2.0, available on the Anki website."
 msgstr ""
-".anki2 ファイルは読み込み用に設計していません。バックアップの復元をしたい場合は、ユーザーマニュアルの 'Backups' "
-"の項目を参照してください。"
+
+#: ../dtop/aqt/importing.py:284
+msgid ""
+".anki2 files are not directly importable - please import the .apkg or .zip "
+"file you have received instead."
+msgstr ""
 
 #: ../dtop/aqt/forms/main.py:145
 msgid "/"
@@ -681,7 +685,7 @@ msgstr "Anki について"
 
 #: ../dtop/aqt/addcards.py:23 ../dtop/aqt/addcards.py:54
 #: ../dtop/aqt/deckconf.py:70 ../dtop/aqt/models.py:35
-#: ../dtop/aqt/studydeck.py:30 ../dtop/aqt/toolbar.py:34
+#: ../dtop/aqt/studydeck.py:30 ../dtop/aqt/toolbar.py:35
 #: ../dtop/aqt/forms/addcards.py:57 ../dtop/aqt/forms/fields.py:98
 #: ../dtop/aqt/forms/profiles.py:70
 msgid "Add"
@@ -1086,7 +1090,7 @@ msgstr "青フラグ"
 msgid "Bold text (Ctrl+B)"
 msgstr "太字 (Ctrl+B)"
 
-#: ../dtop/aqt/toolbar.py:35
+#: ../dtop/aqt/toolbar.py:36
 msgid "Browse"
 msgstr "ブラウザ"
 
@@ -1426,7 +1430,7 @@ msgstr ""
 msgid "Continue"
 msgstr "継続"
 
-#: ../dtop/aqt/editor.py:978 ../dtop/aqt/webview.py:158
+#: ../dtop/aqt/editor.py:980 ../dtop/aqt/webview.py:159
 msgid "Copy"
 msgstr "コピー"
 
@@ -1633,7 +1637,7 @@ msgstr "カスタム学習セッション"
 msgid "Custom steps (in minutes)"
 msgstr "カスタム学習ステップ（分）"
 
-#: ../dtop/aqt/editor.py:976
+#: ../dtop/aqt/editor.py:978
 msgid "Cut"
 msgstr "カット"
 
@@ -1671,7 +1675,7 @@ msgstr "デッキを強制指定"
 msgid "Deck will be imported when a profile is opened."
 msgstr "プロファイルを開いた時にデッキを読み込みます。"
 
-#: ../dtop/aqt/browser.py:1027 ../dtop/aqt/toolbar.py:33
+#: ../dtop/aqt/browser.py:1027 ../dtop/aqt/toolbar.py:34
 msgid "Decks"
 msgstr "デッキ"
 
@@ -2315,11 +2319,11 @@ msgstr "ファイルを読み込む"
 msgid "Import even if existing note has same first field"
 msgstr "最初のフィールドが既存のノートと同じであっても読み込む"
 
-#: ../dtop/aqt/importing.py:173 ../dtop/aqt/importing.py:349
+#: ../dtop/aqt/importing.py:173 ../dtop/aqt/importing.py:354
 msgid "Import failed.\n"
 msgstr "読み込みは失敗しました。\n"
 
-#: ../dtop/aqt/importing.py:313
+#: ../dtop/aqt/importing.py:318
 msgid "Import failed. Debugging info:\n"
 msgstr "読み込みを失敗しました。デバッグ情報:\n"
 
@@ -2436,7 +2440,7 @@ msgstr "無効な設定: "
 msgid "Invalid file name, please rename: %s"
 msgstr "無効なファイル名です。名前を変更してください: %s"
 
-#: ../dtop/aqt/importing.py:340
+#: ../dtop/aqt/importing.py:345
 msgid "Invalid file. Please restore from backup."
 msgstr "ファイルが壊れています。バックアップから復元してください。"
 
@@ -2918,7 +2922,7 @@ msgstr ""
 msgid "Password:"
 msgstr "パスワード:"
 
-#: ../dtop/aqt/editor.py:980
+#: ../dtop/aqt/editor.py:982
 msgid "Paste"
 msgstr "貼り付け"
 
@@ -3044,7 +3048,7 @@ msgstr "新規カードをプレビューする"
 msgid "Preview new cards added in the last"
 msgstr "新規カードのプレビュー: 追加日が過去"
 
-#: ../dtop/aqt/importing.py:418
+#: ../dtop/aqt/importing.py:423
 #, python-format
 msgid "Processed %d media file"
 msgid_plural "Processed %d media files"
@@ -3383,9 +3387,9 @@ msgstr "既存のカードの順序を移動する"
 #: ../dtop/aqt/deckbrowser.py:288 ../dtop/aqt/main.py:568
 #: ../dtop/aqt/overview.py:217 ../dtop/aqt/reviewer.py:487
 #: ../dtop/aqt/reviewer.py:498 ../dtop/aqt/reviewer.py:556
-#: ../dtop/aqt/toolbar.py:33 ../dtop/aqt/toolbar.py:34
-#: ../dtop/aqt/toolbar.py:35 ../dtop/aqt/toolbar.py:36
-#: ../dtop/aqt/toolbar.py:37
+#: ../dtop/aqt/toolbar.py:34 ../dtop/aqt/toolbar.py:35
+#: ../dtop/aqt/toolbar.py:36 ../dtop/aqt/toolbar.py:37
+#: ../dtop/aqt/toolbar.py:38
 #, python-format
 msgid "Shortcut key: %s"
 msgstr "ショートカットキーは「%s」"
@@ -3509,7 +3513,7 @@ msgstr "復習開始時の「易しさ」（復習間隔の伸び率）"
 msgid "Statistics"
 msgstr "統計"
 
-#: ../dtop/aqt/toolbar.py:36
+#: ../dtop/aqt/toolbar.py:37
 msgid "Stats"
 msgstr "統計"
 
@@ -3603,7 +3607,7 @@ msgstr "保留"
 msgid "Suspended+Buried"
 msgstr "保留+延期"
 
-#: ../dtop/aqt/toolbar.py:37
+#: ../dtop/aqt/toolbar.py:38
 msgid "Sync"
 msgstr "同期"
 
@@ -3745,7 +3749,7 @@ msgstr "復習期日が来るカードの枚数"
 msgid "The number of times you have pressed each button."
 msgstr "各ボタンを押した回数"
 
-#: ../dtop/aqt/importing.py:409
+#: ../dtop/aqt/importing.py:414
 msgid "The provided file is not a valid .apkg file."
 msgstr "指定したファイルは正当な .apkg ファイルではありません。"
 
@@ -3795,7 +3799,7 @@ msgid ""
 "clicking on one on the left."
 msgstr "この列で並び替えることはできませんが、左側のパネルからデッキを一つ選択するとそのデッキで絞り込むことができます。"
 
-#: ../dtop/aqt/importing.py:363
+#: ../dtop/aqt/importing.py:368
 msgid ""
 "This file does not appear to be a valid .apkg file. If you're getting this "
 "error from a file downloaded from AnkiWeb, chances are that your download "
@@ -3838,7 +3842,7 @@ msgid "This will create %d card. Proceed?"
 msgid_plural "This will create %d cards. Proceed?"
 msgstr[0] "%d枚のカードが作成されます。続行しますか？"
 
-#: ../dtop/aqt/importing.py:378
+#: ../dtop/aqt/importing.py:383
 msgid ""
 "This will delete your existing collection and replace it with the data in "
 "the file you're importing. Are you sure?"
@@ -3951,7 +3955,7 @@ msgid ""
 "temporary folder may be incorrect."
 msgstr ""
 
-#: ../dtop/aqt/importing.py:346
+#: ../dtop/aqt/importing.py:351
 msgid "Unable to import from a read-only file."
 msgstr "読み込み専用ファイルは読み込めません。"
 
@@ -3982,7 +3986,7 @@ msgstr "元に戻す - %s"
 msgid "Unexpected response code: %s"
 msgstr ""
 
-#: ../dtop/aqt/importing.py:311
+#: ../dtop/aqt/importing.py:316
 msgid "Unknown file format."
 msgstr "ファイルの種類が不明。"
 

@@ -7,16 +7,16 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2018-09-24 19:20+1000\n"
-"PO-Revision-Date: 2018-02-10 12:55+0000\n"
-"Last-Translator: Choi Byung-gul <knuhepbg@gmail.com>\n"
+"POT-Creation-Date: 2018-10-15 10:13+1000\n"
+"PO-Revision-Date: 2018-10-18 03:55+0000\n"
+"Last-Translator: jnnk <Unknown>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Launchpad-Export-Date: 2018-09-25 05:35+0000\n"
-"X-Generator: Launchpad (build 18783)\n"
+"X-Launchpad-Export-Date: 2018-10-19 05:32+0000\n"
+"X-Generator: Launchpad (build 18790)\n"
 "Language: \n"
 
 #: ../dtop/aqt/clayout.py:200
@@ -117,7 +117,7 @@ msgstr[0] "%d카드를 가져왔습니다."
 #, python-format
 msgid "%d card studied in"
 msgid_plural "%d cards studied in"
-msgstr[0] "%d카드를 공부한 시간"
+msgstr[0] "%d 카드를 공부한 시간"
 
 #: ../dtop/aqt/deckconf.py:143
 #, python-format
@@ -428,12 +428,17 @@ msgstr "(카드 1장 선택해주세요)"
 msgid "..."
 msgstr "..."
 
-#: ../dtop/aqt/importing.py:307
+#: ../dtop/aqt/importing.py:281
 msgid ""
-".anki2 files are not designed for importing. If you're trying to restore "
-"from a backup, please see the 'Backups' section of the user manual."
+".anki files are from a very old version of Anki. You can import them with "
+"Anki 2.0, available on the Anki website."
+msgstr ".anki 파일은 이전 버전의 앙키에서 만든 것입니다.  Anki 2.0으로 해당 파일을 불러올 수 있습니다."
+
+#: ../dtop/aqt/importing.py:284
+msgid ""
+".anki2 files are not directly importable - please import the .apkg or .zip "
+"file you have received instead."
 msgstr ""
-".anki2 파일은 가져오기 용으로 제작되지 않았습니다. 백업 파일에서 복구를 하려면, 사용 설명서에서 '백업' 항목을 참고하세요."
 
 #: ../dtop/aqt/forms/main.py:145
 msgid "/"
@@ -445,7 +450,7 @@ msgstr "0일"
 
 #: ../dtop/aqt/forms/dyndconf.py:144
 msgid "1 10"
-msgstr ""
+msgstr "1 10"
 
 #: ../dtop/anki/stats.py:793 ../dtop/aqt/forms/stats.py:75
 msgid "1 month"
@@ -489,7 +494,7 @@ msgstr ":"
 #, python-format
 msgid "<!--studied-->%d card"
 msgid_plural "<!--studied-->%d cards"
-msgstr[0] "<!--studied-->%d카드"
+msgstr[0] "<!--studied-->%d 카드"
 
 #: ../dtop/aqt/forms/preferences.py:252
 msgid "<a href=\"backups\">Open backup folder</a>"
@@ -647,7 +652,7 @@ msgstr "제안, 버그 신고, 기부를 해주신 모든 분께 감사드립니
 msgid ""
 "A card's <i>ease</i> is the size of the next interval when you answer "
 "\"good\" on a review."
-msgstr "카드의 <i>수월함</i>은 \"알맞음\" 평가 버튼에 지정된 다음 복습 간격의 크기로 나타납니다."
+msgstr "카드의 <i>수월함</i>은 \"알맞음\" 답 버튼에 지정된 다음 복습 간격의 크기로 나타납니다."
 
 #: ../dtop/anki/decks.py:259
 msgid "A filtered deck cannot have subdecks."
@@ -670,7 +675,7 @@ msgstr "Anki 소개"
 
 #: ../dtop/aqt/addcards.py:23 ../dtop/aqt/addcards.py:54
 #: ../dtop/aqt/deckconf.py:70 ../dtop/aqt/models.py:35
-#: ../dtop/aqt/studydeck.py:30 ../dtop/aqt/toolbar.py:34
+#: ../dtop/aqt/studydeck.py:30 ../dtop/aqt/toolbar.py:35
 #: ../dtop/aqt/forms/addcards.py:57 ../dtop/aqt/forms/fields.py:98
 #: ../dtop/aqt/forms/profiles.py:70
 msgid "Add"
@@ -702,7 +707,7 @@ msgstr "노트 유형 추가"
 
 #: ../dtop/aqt/forms/browser.py:314
 msgid "Add Notes..."
-msgstr ""
+msgstr "노트 추가..."
 
 #: ../dtop/anki/stdmodels.py:70
 msgid "Add Reverse"
@@ -791,7 +796,7 @@ msgstr "현재 프로필의 모든 카드, 노트, 미디어 파일이 삭제됩
 
 #: ../dtop/aqt/forms/customstudy.py:111
 msgid "All review cards in random order"
-msgstr ""
+msgstr "모든 복습 카드를 무작위 순서로"
 
 #: ../dtop/aqt/forms/importing.py:98
 msgid "Allow HTML in fields"
@@ -939,7 +944,7 @@ msgstr "답"
 
 #: ../dtop/anki/stats.py:585
 msgid "Answer Buttons"
-msgstr "평가 버튼"
+msgstr "답 버튼"
 
 #: ../dtop/anki/stats.py:343 ../dtop/anki/stats.py:593
 #: ../dtop/anki/stats.py:687
@@ -1061,7 +1066,7 @@ msgstr "기본 (선택적 역방향 카드)"
 
 #: ../dtop/anki/stdmodels.py:34 ../dtop/anki/stdmodels.py:46
 msgid "Basic (type in the answer)"
-msgstr "기본(유형의 답)"
+msgstr "기본 (답 입력)"
 
 #: ../dtop/aqt/browser.py:990 ../dtop/aqt/reviewer.py:591
 #: ../dtop/aqt/forms/browser.py:326
@@ -1072,7 +1077,7 @@ msgstr "파란색 표시"
 msgid "Bold text (Ctrl+B)"
 msgstr "볼드체(Ctrl +B)"
 
-#: ../dtop/aqt/toolbar.py:35
+#: ../dtop/aqt/toolbar.py:36
 msgid "Browse"
 msgstr "탐색"
 
@@ -1084,7 +1089,7 @@ msgstr[0] "(%(cur)d개 카드 탐색; %(sel)s)"
 
 #: ../dtop/aqt/addons.py:434
 msgid "Browse Add-ons"
-msgstr ""
+msgstr "추가기능 탐색"
 
 #: ../dtop/aqt/forms/browserdisp.py:66
 msgid "Browser Appearance"
@@ -1284,7 +1289,7 @@ msgstr "변경한 내용은 Anki를 다시 실행하면 반영됩니다."
 
 #: ../dtop/aqt/preferences.py:109
 msgid "Changes will take effect when you restart Anki."
-msgstr ""
+msgstr "변경 사항은 앙키를 재시작한 뒤 적용됩니다."
 
 #: ../dtop/aqt/forms/main.py:130
 msgid "Check &Media..."
@@ -1300,7 +1305,7 @@ msgstr "미디어 디렉토리에 있는 파일 점검"
 
 #: ../dtop/aqt/sync.py:119
 msgid "Checking media..."
-msgstr ""
+msgstr "미디어 파일 확인 중..."
 
 #: ../dtop/aqt/sync.py:117
 msgid "Checking..."
@@ -1350,16 +1355,16 @@ msgstr "입력한 내용을 포기하고 창을 닫을까요?"
 
 #: ../dtop/aqt/main.py:369
 msgid "Closing..."
-msgstr ""
+msgstr "종료 중..."
 
 #: ../dtop/anki/stdmodels.py:87 ../dtop/anki/stdmodels.py:94
 #: ../dtop/anki/stdmodels.py:110 ../dtop/anki/storage.py:193
 msgid "Cloze"
-msgstr "빈칸"
+msgstr "Cloze"
 
 #: ../dtop/aqt/editor.py:94
 msgid "Cloze deletion (Ctrl+Shift+C)"
-msgstr ""
+msgstr "빈칸 뚫기 (Ctrl+Shift+C)"
 
 #: ../dtop/aqt/forms/getaddons.py:47
 msgid "Code:"
@@ -1367,7 +1372,7 @@ msgstr "코드:"
 
 #: ../dtop/aqt/exporting.py:121
 msgid "Collection exported."
-msgstr ""
+msgstr "모음집 내보내기 완료."
 
 #: ../dtop/anki/collection.py:748
 msgid "Collection is corrupt. Please see the manual."
@@ -1383,11 +1388,11 @@ msgstr "쉼표"
 
 #: ../dtop/aqt/forms/addons.py:66
 msgid "Config"
-msgstr ""
+msgstr "설정"
 
 #: ../dtop/aqt/forms/addonconf.py:64
 msgid "Configuration"
-msgstr ""
+msgstr "설정"
 
 #: ../dtop/aqt/forms/main.py:125
 msgid "Configure interface language and options"
@@ -1411,7 +1416,7 @@ msgstr "연결 시간이 초과되었습니다. 인터넷 연결에 문제가 �
 msgid "Continue"
 msgstr "계속"
 
-#: ../dtop/aqt/editor.py:978 ../dtop/aqt/webview.py:158
+#: ../dtop/aqt/editor.py:980 ../dtop/aqt/webview.py:159
 msgid "Copy"
 msgstr "복사하기"
 
@@ -1433,7 +1438,7 @@ msgstr "AnkiWeb에 연결할 수 없습니다. 네트워크 연결 상태를 확
 
 #: ../dtop/aqt/editor.py:573
 msgid "Couldn't record audio. Have you installed 'lame'?"
-msgstr ""
+msgstr "오디오를 녹음할 수 없음. 'lame'을 설치하겠습니까?"
 
 #: ../dtop/aqt/exporting.py:109
 #, python-format
@@ -1618,7 +1623,7 @@ msgstr "맞춤 공부 세션"
 msgid "Custom steps (in minutes)"
 msgstr ""
 
-#: ../dtop/aqt/editor.py:976
+#: ../dtop/aqt/editor.py:978
 msgid "Cut"
 msgstr "잘라내기"
 
@@ -1656,7 +1661,7 @@ msgstr ""
 msgid "Deck will be imported when a profile is opened."
 msgstr "프로필을 열 때 뭉치를 가져올 것입니다."
 
-#: ../dtop/aqt/browser.py:1027 ../dtop/aqt/toolbar.py:33
+#: ../dtop/aqt/browser.py:1027 ../dtop/aqt/toolbar.py:34
 msgid "Decks"
 msgstr "뭉치"
 
@@ -1792,7 +1797,7 @@ msgstr "대화 상자"
 
 #: ../dtop/aqt/sync.py:246 ../dtop/aqt/sync.py:265 ../dtop/aqt/sync.py:271
 msgid "Download from AnkiWeb"
-msgstr "웹에서 다운로드"
+msgstr "AnkiWeb에서 다운로드"
 
 #: ../dtop/aqt/addons.py:158
 #, python-format
@@ -2296,11 +2301,11 @@ msgstr "파일 가져오기"
 msgid "Import even if existing note has same first field"
 msgstr "기존 노트와 첫째 필드가 같더라도 가져오기"
 
-#: ../dtop/aqt/importing.py:173 ../dtop/aqt/importing.py:349
+#: ../dtop/aqt/importing.py:173 ../dtop/aqt/importing.py:354
 msgid "Import failed.\n"
 msgstr "가져오기 실패.\n"
 
-#: ../dtop/aqt/importing.py:313
+#: ../dtop/aqt/importing.py:318
 msgid "Import failed. Debugging info:\n"
 msgstr "가져오기 실패. 디버깅 정보:\n"
 
@@ -2417,7 +2422,7 @@ msgstr ""
 msgid "Invalid file name, please rename: %s"
 msgstr ""
 
-#: ../dtop/aqt/importing.py:340
+#: ../dtop/aqt/importing.py:345
 msgid "Invalid file. Please restore from backup."
 msgstr "유효하지 않은 파일. 백업에서 복구하세요."
 
@@ -2507,7 +2512,7 @@ msgstr "거머리 처리"
 
 #: ../dtop/aqt/forms/dconf.py:371
 msgid "Leech threshold"
-msgstr "거머리 문턱"
+msgstr "거머리 기준"
 
 #: ../dtop/anki/consts.py:77
 msgid "Left"
@@ -2666,7 +2671,7 @@ msgstr "새 카드"
 #: ../dtop/aqt/customstudy.py:61
 #, python-format
 msgid "New cards in deck over today limit: %s"
-msgstr ""
+msgstr "오늘의 제한량을 초과하는 새 카드 : %s"
 
 #: ../dtop/aqt/forms/customstudy.py:107
 msgid "New cards only"
@@ -2716,7 +2721,7 @@ msgstr "만기된 카드가 없습니다."
 
 #: ../dtop/anki/stats.py:194
 msgid "No cards have been studied today."
-msgstr ""
+msgstr "오늘 학습한 카드가 없습니다."
 
 #: ../dtop/aqt/customstudy.py:168
 msgid "No cards matched the criteria you provided."
@@ -2728,7 +2733,7 @@ msgstr "빈 카드가 없습니다."
 
 #: ../dtop/anki/stats.py:192
 msgid "No mature cards were studied today."
-msgstr "오늘은 성숙한 카드를 공부하지 않았습니다."
+msgstr "오늘 학습한 성숙한 카드가 없습니다."
 
 #: ../dtop/aqt/main.py:1052
 msgid "No unused or missing files found."
@@ -2897,7 +2902,7 @@ msgstr ""
 msgid "Password:"
 msgstr "비밀번호:"
 
-#: ../dtop/aqt/editor.py:980
+#: ../dtop/aqt/editor.py:982
 msgid "Paste"
 msgstr "붙여넣기"
 
@@ -3023,7 +3028,7 @@ msgstr "새 카드 미리 보기"
 msgid "Preview new cards added in the last"
 msgstr "이 기간 전부터 현재까지 추가한 새 카드 미리보기:"
 
-#: ../dtop/aqt/importing.py:418
+#: ../dtop/aqt/importing.py:423
 #, python-format
 msgid "Processed %d media file"
 msgid_plural "Processed %d media files"
@@ -3170,7 +3175,7 @@ msgstr "음성 재생"
 
 #: ../dtop/aqt/browser.py:1597 ../dtop/aqt/forms/fields.py:101
 msgid "Reposition"
-msgstr "위치 재조정"
+msgstr "위치 변경"
 
 #: ../dtop/aqt/clayout.py:427
 msgid "Reposition Card Type..."
@@ -3178,11 +3183,11 @@ msgstr "카드 유형 위치 변경..."
 
 #: ../dtop/aqt/forms/reposition.py:67
 msgid "Reposition New Cards"
-msgstr "새 카드 위치 재조정"
+msgstr "새 카드 위치 변경"
 
 #: ../dtop/aqt/forms/browser.py:296
 msgid "Reposition..."
-msgstr "위치 재조정..."
+msgstr "위치 변경..."
 
 #: ../dtop/aqt/forms/taglimit.py:58
 msgid "Require one or more of these tags:"
@@ -3198,7 +3203,7 @@ msgstr "일정 재조정"
 
 #: ../dtop/aqt/forms/dyndconf.py:140
 msgid "Reschedule cards based on my answers in this deck"
-msgstr "이 뭉치에서 선택한 평가 버튼을 카드의 복습 일정에 반영"
+msgstr "이 뭉치에서 선택한 답 버튼에 기반하여 카드 일정 조정"
 
 #: ../dtop/aqt/main.py:551
 msgid "Resume Now"
@@ -3258,7 +3263,7 @@ msgstr "복습"
 #: ../dtop/aqt/customstudy.py:70
 #, python-format
 msgid "Reviews due in deck over today limit: %s"
-msgstr ""
+msgstr "오늘의 제한량을 초과하는 복습 카드: %s"
 
 #: ../dtop/anki/consts.py:78
 msgid "Right"
@@ -3362,9 +3367,9 @@ msgstr "기존 카드의 위치 이동"
 #: ../dtop/aqt/deckbrowser.py:288 ../dtop/aqt/main.py:568
 #: ../dtop/aqt/overview.py:217 ../dtop/aqt/reviewer.py:487
 #: ../dtop/aqt/reviewer.py:498 ../dtop/aqt/reviewer.py:556
-#: ../dtop/aqt/toolbar.py:33 ../dtop/aqt/toolbar.py:34
-#: ../dtop/aqt/toolbar.py:35 ../dtop/aqt/toolbar.py:36
-#: ../dtop/aqt/toolbar.py:37
+#: ../dtop/aqt/toolbar.py:34 ../dtop/aqt/toolbar.py:35
+#: ../dtop/aqt/toolbar.py:36 ../dtop/aqt/toolbar.py:37
+#: ../dtop/aqt/toolbar.py:38
 #, python-format
 msgid "Shortcut key: %s"
 msgstr "단축키: %s"
@@ -3421,15 +3426,15 @@ msgstr "새 카드는 복습 카드보다 먼저 등장"
 
 #: ../dtop/anki/consts.py:64
 msgid "Show new cards in order added"
-msgstr "새 카드는 추가한 순서대로 등장"
+msgstr "추가한 순서대로 새 카드 공부"
 
 #: ../dtop/anki/consts.py:63
 msgid "Show new cards in random order"
-msgstr "새 카드는 무작위로 등장"
+msgstr "무작위 순서로 새 카드 공부"
 
 #: ../dtop/aqt/forms/preferences.py:228
 msgid "Show next review time above answer buttons"
-msgstr "평가 버튼 위에 다음 복습 시점 표시"
+msgstr "답 버튼 위에 다음 복습 시점 표시"
 
 #: ../dtop/aqt/forms/preferences.py:229
 msgid "Show remaining card count during review"
@@ -3488,9 +3493,9 @@ msgstr "초기 수월함"
 msgid "Statistics"
 msgstr "통계"
 
-#: ../dtop/aqt/toolbar.py:36
+#: ../dtop/aqt/toolbar.py:37
 msgid "Stats"
-msgstr ""
+msgstr "통계"
 
 #: ../dtop/aqt/forms/reposition.py:69
 msgid "Step:"
@@ -3516,7 +3521,7 @@ msgstr ""
 #: ../dtop/aqt/deckbrowser.py:110
 #, python-format
 msgid "Studied %(a)s %(b)s today."
-msgstr ""
+msgstr "오늘은 %(a)s를 %(b)s동안 공부함."
 
 #: ../dtop/aqt/browser.py:972
 msgid "Studied Today"
@@ -3582,9 +3587,9 @@ msgstr "보류됨"
 msgid "Suspended+Buried"
 msgstr "보류된 카드 + 덮어진 카드"
 
-#: ../dtop/aqt/toolbar.py:37
+#: ../dtop/aqt/toolbar.py:38
 msgid "Sync"
-msgstr ""
+msgstr "동기화"
 
 #: ../dtop/aqt/forms/preferences.py:244
 msgid "Synchronize audio and images too"
@@ -3724,7 +3729,7 @@ msgstr "앞으로 공부할 복습량"
 msgid "The number of times you have pressed each button."
 msgstr "각 버튼을 누른 횟수"
 
-#: ../dtop/aqt/importing.py:409
+#: ../dtop/aqt/importing.py:414
 msgid "The provided file is not a valid .apkg file."
 msgstr "유효한 .apkg 파일이 아닙니다."
 
@@ -3775,7 +3780,7 @@ msgid ""
 "clicking on one on the left."
 msgstr "이 세로열을 기준으로 정렬할 수 없습니다. 그러나 왼편의 항목을 클릭해서 특정 뭉치를 검색할 수 있습니다."
 
-#: ../dtop/aqt/importing.py:363
+#: ../dtop/aqt/importing.py:368
 msgid ""
 "This file does not appear to be a valid .apkg file. If you're getting this "
 "error from a file downloaded from AnkiWeb, chances are that your download "
@@ -3810,7 +3815,7 @@ msgstr "이것은 정상 복습 일정에서 벗어난 공부를 할 때 사용�
 
 #: ../dtop/aqt/models.py:132
 msgid "This is a {{c1::sample}} cloze deletion."
-msgstr "이것은 빈칸 뚫기 {{c1::견본}}입니다."
+msgstr "이것은 빈칸 뚫기 {{c1::예시}}입니다."
 
 #: ../dtop/aqt/clayout.py:385
 #, python-format
@@ -3819,7 +3824,7 @@ msgid_plural "This will create %d cards. Proceed?"
 msgstr[0] ""
 msgstr[1] ""
 
-#: ../dtop/aqt/importing.py:378
+#: ../dtop/aqt/importing.py:383
 msgid ""
 "This will delete your existing collection and replace it with the data in "
 "the file you're importing. Are you sure?"
@@ -3856,7 +3861,8 @@ msgstr ""
 msgid ""
 "To make a cloze deletion on an existing note, you need to change it to a "
 "cloze type first, via Edit>Change Note Type."
-msgstr "이미 존재하는 노트에 빈칸 뚫기를 만들려면, 편집>노트 유형 바꾸기를 통해서 빈칸 뚫기 유형으로 먼저 바꾸어야 합니다."
+msgstr ""
+"이미 존재하는 노트에 빈칸 뚫기를 만들려면, 편집>노트 유형 바꾸기를 통해서 빈칸(cloze) 유형으로 먼저 바꾸어야 합니다."
 
 #: ../dtop/anki/sched.py:1191 ../dtop/anki/schedv2.py:1273
 msgid "To see them now, click the Unbury button below."
@@ -3930,7 +3936,7 @@ msgid ""
 "temporary folder may be incorrect."
 msgstr ""
 
-#: ../dtop/aqt/importing.py:346
+#: ../dtop/aqt/importing.py:351
 msgid "Unable to import from a read-only file."
 msgstr "읽기 전용 파일은 가져올 수 없습니다."
 
@@ -3961,7 +3967,7 @@ msgstr "%s 취소"
 msgid "Unexpected response code: %s"
 msgstr ""
 
-#: ../dtop/aqt/importing.py:311
+#: ../dtop/aqt/importing.py:316
 msgid "Unknown file format."
 msgstr "알 수 없는 파일 형식."
 
@@ -4027,7 +4033,7 @@ msgstr ""
 
 #: ../dtop/aqt/forms/preferences.py:234
 msgid "When adding, default to current deck"
-msgstr "카드를 추가할 때, 현재 뭉치에 넣도록 기본 설정"
+msgstr "카드를 추가할 때, 현재 뭉치에 넣음"
 
 #: ../dtop/aqt/browser.py:858 ../dtop/aqt/browser.py:965
 msgid "Whole Collection"
@@ -4082,7 +4088,7 @@ msgstr ""
 msgid ""
 "Your changes will affect multiple decks. If you wish to change only the "
 "current deck, please add a new options group first."
-msgstr "이 변경은 모든 덱에 영향을 미칩니다. 만약 현재 덱만 바꾸시려면, 먼저 새로운 옵션 그룹을 생성하십시요."
+msgstr "이 변경은 모든 뭉치에 영향을 미칩니다. 만약 현재 뭉치만 바꾸시려면, 먼저 새로운 옵션 그룹을 생성하세요."
 
 #: ../dtop/aqt/main.py:387
 msgid ""
@@ -4134,10 +4140,10 @@ msgid ""
 msgstr ""
 "이 기기에 저장된 내용과 AnkiWeb에 저장된 내용이 차이가 나기 때문에, 한쪽의 내용을 다른 쪽으로 덮어써야만 합니다.\n"
 "\n"
-"AnkiWeb의 내용을 이 컴퓨터에 덮어쓰려면 '웹에서 다운로드'를 선택해 주세요. (주의: 마지막 동기화 이후 이 컴퓨터에서 이루어진 "
-"변경 사항은 소실됩니다)\n"
-"이 컴퓨터의 내용을 AnkiWeb에 덮어쓰려면 '웹으로 업로드'를 선택해 주세요. (주의: 마지막 동기화 이후 앙키웹이나 다른 기기에서 "
-"이루어진 변경 사항은 소실됩니다.)\n"
+"AnkiWeb의 내용을 이 컴퓨터에 덮어쓰려면 'AnkiWeb에서 다운로드'를 선택해 주세요. (주의: 마지막 동기화 이후 이 컴퓨터에서 "
+"이루어진 변경 사항은 소실됩니다)\n"
+"이 컴퓨터의 내용을 AnkiWeb에 덮어쓰려면 'AnkiWeb으로 업로드'를 선택해 주세요. (주의: 마지막 동기화 이후 "
+"AnkiWeb이나 다른 기기에서 이루어진 변경 사항은 소실됩니다.)\n"
 "\n"
 "모든 기기들이 동기화되고 나면, 이후의 복습 내용과 추가된 카드는 자동적으로 처리될 수 있습니다."
 
