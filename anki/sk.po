@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: anki\n"
 "Report-Msgid-Bugs-To: FULL NAME <EMAIL@ADDRESS>\n"
-"POT-Creation-Date: 2018-11-13 11:34+1000\n"
+"POT-Creation-Date: 2018-11-14 16:59+1000\n"
 "PO-Revision-Date: 2017-02-13 14:01+0000\n"
 "Last-Translator: pavuk <Unknown>\n"
 "Language-Team: Slovak <sk@li.org>\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n==1) ? 1 : (n>=2 && n<=4) ? 2 : 0;\n"
-"X-Launchpad-Export-Date: 2018-11-14 04:38+0000\n"
+"X-Launchpad-Export-Date: 2018-11-15 05:31+0000\n"
 "X-Generator: Launchpad (build 18816)\n"
 
 #: ../dtop/aqt/clayout.py:200
@@ -115,7 +115,6 @@ msgstr[0] "exportovaných %d kariet."
 msgstr[1] "exportovaná %d karta."
 msgstr[2] "exportované %d karty."
 
-#: ../dtop/anki/importing/anki2.py:338
 #: ../dtop/anki/importing/supermemo_xml.py:181
 #, python-format
 msgid "%d card imported."
@@ -786,7 +785,7 @@ msgid "Add: %s"
 msgstr "Pridať: %s"
 
 #: ../dtop/anki/stats.py:26 ../dtop/anki/stats.py:278
-#: ../dtop/aqt/addcards.py:190
+#: ../dtop/anki/importing/anki2.py:162 ../dtop/aqt/addcards.py:190
 msgid "Added"
 msgstr "Pridané"
 
@@ -2322,6 +2321,10 @@ msgstr "Hodiny"
 msgid "Hours with less than 30 reviews are not shown."
 msgstr "Hodiny s menej ako 30 opakovaniami nie sú zobrazené."
 
+#: ../dtop/anki/importing/anki2.py:165
+msgid "Identical"
+msgstr ""
+
 #: ../dtop/aqt/about.py:124
 msgid ""
 "If you have contributed and are not on this list, please get in touch."
@@ -2858,6 +2861,16 @@ msgid ""
 "browser documentation."
 msgstr "Poznámka: Časť histórie chýba. Viac info v dokumentácii na stránke."
 
+#: ../dtop/anki/importing/anki2.py:145
+#, python-format
+msgid "Notes added from file: %d"
+msgstr ""
+
+#: ../dtop/anki/importing/anki2.py:133
+#, python-format
+msgid "Notes found in file: %d"
+msgstr ""
+
 #: ../dtop/anki/exporting.py:72
 msgid "Notes in Plain Text"
 msgstr "Poznámky ako jednoduchý text"
@@ -2866,9 +2879,24 @@ msgstr "Poznámky ako jednoduchý text"
 msgid "Notes require at least one field."
 msgstr "Poznámky vyžadujú aspoň jedno pole."
 
+#: ../dtop/anki/importing/anki2.py:149
+#, python-format
+msgid "Notes skipped, as they're already in your collection: %d"
+msgstr ""
+
 #: ../dtop/aqt/browser.py:1829
 msgid "Notes tagged."
 msgstr "Poznámky oštítkované."
+
+#: ../dtop/anki/importing/anki2.py:137
+#, python-format
+msgid "Notes that could not be imported as note type has changed: %d"
+msgstr ""
+
+#: ../dtop/anki/importing/anki2.py:141
+#, python-format
+msgid "Notes updated, as file had newer version: %d"
+msgstr ""
 
 #: ../dtop/aqt/browser.py:1976
 msgid "Nothing"
@@ -3539,6 +3567,10 @@ msgstr ""
 msgid "Size:"
 msgstr "Veľkosť:"
 
+#: ../dtop/anki/importing/anki2.py:156
+msgid "Skipped"
+msgstr ""
+
 #: ../dtop/anki/sched.py:1177 ../dtop/anki/schedv2.py:1259
 msgid "Some related or buried cards were delayed until a later session."
 msgstr "Niektoré súvisiace alebo zahrabané karty boli posunuté na neskôr."
@@ -3546,10 +3578,6 @@ msgstr "Niektoré súvisiace alebo zahrabané karty boli posunuté na neskôr."
 #: ../dtop/aqt/forms/preferences.py:254
 msgid "Some settings will take effect after you restart Anki."
 msgstr "Niektoré nastavenia sa prejavia až po reštarte Anki."
-
-#: ../dtop/anki/importing/anki2.py:131
-msgid "Some updates were ignored because note type has changed:"
-msgstr "Niektoré zmeny boli ignorované, pretože typ poznámky sa zmenil:"
 
 #: ../dtop/aqt/browser.py:542
 msgid "Sort Field"
@@ -4088,10 +4116,9 @@ msgstr "Aktualizovať existujúce poznámky, ak je prvé pole rovnaké."
 msgid "Update the following add-ons?"
 msgstr ""
 
-#: ../dtop/anki/importing/anki2.py:128
-#, python-format
-msgid "Updated %(a)d of %(b)d existing notes."
-msgstr "Aktualizovaných %(a)d z %(b)d existujúcich poznámok."
+#: ../dtop/anki/importing/anki2.py:159
+msgid "Updated"
+msgstr ""
 
 #: ../dtop/aqt/sync.py:264 ../dtop/aqt/sync.py:269
 msgid "Upload to AnkiWeb"

@@ -16,7 +16,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ankiqt_fi_FI\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2018-11-13 11:34+1000\n"
+"POT-Creation-Date: 2018-11-14 16:59+1000\n"
 "PO-Revision-Date: 2018-02-08 21:51+0000\n"
 "Last-Translator: Nikolay Korotkiy <sikmir@gmail.com>\n"
 "Language-Team: Finnish <>\n"
@@ -24,7 +24,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Launchpad-Export-Date: 2018-11-14 04:36+0000\n"
+"X-Launchpad-Export-Date: 2018-11-15 05:29+0000\n"
 "X-Generator: Launchpad (build 18816)\n"
 "Language: fi\n"
 
@@ -120,7 +120,6 @@ msgid_plural "%d cards exported."
 msgstr[0] "%d kortti tuotu."
 msgstr[1] "%d korttia tuotu."
 
-#: ../dtop/anki/importing/anki2.py:338
 #: ../dtop/anki/importing/supermemo_xml.py:181
 #, python-format
 msgid "%d card imported."
@@ -772,7 +771,7 @@ msgid "Add: %s"
 msgstr "Lisää: %s"
 
 #: ../dtop/anki/stats.py:26 ../dtop/anki/stats.py:278
-#: ../dtop/aqt/addcards.py:190
+#: ../dtop/anki/importing/anki2.py:162 ../dtop/aqt/addcards.py:190
 msgid "Added"
 msgstr "Lisätty"
 
@@ -2323,6 +2322,10 @@ msgid "Hours with less than 30 reviews are not shown."
 msgstr ""
 "Tunteja, joiden aikana on ollut vähemmän kuin 30 kertausta, ei näytetä."
 
+#: ../dtop/anki/importing/anki2.py:165
+msgid "Identical"
+msgstr ""
+
 #: ../dtop/aqt/about.py:124
 msgid ""
 "If you have contributed and are not on this list, please get in touch."
@@ -2866,6 +2869,16 @@ msgstr ""
 "Huomautus: osa historiasta puuttuu. Katso lisätietoja selaimen "
 "dokumentaatiosta."
 
+#: ../dtop/anki/importing/anki2.py:145
+#, python-format
+msgid "Notes added from file: %d"
+msgstr ""
+
+#: ../dtop/anki/importing/anki2.py:133
+#, python-format
+msgid "Notes found in file: %d"
+msgstr ""
+
 #: ../dtop/anki/exporting.py:72
 msgid "Notes in Plain Text"
 msgstr "Muistiinpanot pelkkänä tekstinä"
@@ -2874,9 +2887,24 @@ msgstr "Muistiinpanot pelkkänä tekstinä"
 msgid "Notes require at least one field."
 msgstr "Muistiinpanoissa täytyy olla vähintään yksi kenttä."
 
+#: ../dtop/anki/importing/anki2.py:149
+#, python-format
+msgid "Notes skipped, as they're already in your collection: %d"
+msgstr ""
+
 #: ../dtop/aqt/browser.py:1829
 msgid "Notes tagged."
 msgstr "Merkityt muistiinpanot"
+
+#: ../dtop/anki/importing/anki2.py:137
+#, python-format
+msgid "Notes that could not be imported as note type has changed: %d"
+msgstr ""
+
+#: ../dtop/anki/importing/anki2.py:141
+#, python-format
+msgid "Notes updated, as file had newer version: %d"
+msgstr ""
 
 #: ../dtop/aqt/browser.py:1976
 msgid "Nothing"
@@ -3545,6 +3573,10 @@ msgstr ""
 msgid "Size:"
 msgstr "Koko:"
 
+#: ../dtop/anki/importing/anki2.py:156
+msgid "Skipped"
+msgstr ""
+
 #: ../dtop/anki/sched.py:1177 ../dtop/anki/schedv2.py:1259
 msgid "Some related or buried cards were delayed until a later session."
 msgstr ""
@@ -3556,12 +3588,6 @@ msgid "Some settings will take effect after you restart Anki."
 msgstr ""
 "Osa asetuksista tulee voimaan vasta\r\n"
 "Ankin uudelleenkäynnistyksen jälkeen."
-
-#: ../dtop/anki/importing/anki2.py:131
-msgid "Some updates were ignored because note type has changed:"
-msgstr ""
-"Jotkin päivityksistä jätettiin huomiotta, koska muistiinpanotyyppi on "
-"muuttunut:"
 
 #: ../dtop/aqt/browser.py:542
 msgid "Sort Field"
@@ -4104,10 +4130,9 @@ msgstr "Päivitä olemassa olevat muistiinpanot kun ensimmäinen kenttä täsmä
 msgid "Update the following add-ons?"
 msgstr ""
 
-#: ../dtop/anki/importing/anki2.py:128
-#, python-format
-msgid "Updated %(a)d of %(b)d existing notes."
-msgstr "Päivitettiin %(a)d/%(b)d olemassa olevista muistiinpanoista."
+#: ../dtop/anki/importing/anki2.py:159
+msgid "Updated"
+msgstr ""
 
 #: ../dtop/aqt/sync.py:264 ../dtop/aqt/sync.py:269
 msgid "Upload to AnkiWeb"
