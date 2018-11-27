@@ -14,7 +14,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: anki\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2018-11-13 11:34+1000\n"
+"POT-Creation-Date: 2018-11-14 16:59+1000\n"
 "PO-Revision-Date: 2017-08-12 19:00+0000\n"
 "Last-Translator: mapache <Unknown>\n"
 "Language-Team: Afrikaans <af@li.org>\n"
@@ -22,7 +22,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Launchpad-Export-Date: 2018-11-14 04:35+0000\n"
+"X-Launchpad-Export-Date: 2018-11-15 05:29+0000\n"
 "X-Generator: Launchpad (build 18816)\n"
 "Language: af\n"
 
@@ -118,7 +118,6 @@ msgid_plural "%d cards exported."
 msgstr[0] "%d kaart uitgevoer."
 msgstr[1] "%d kaarte uitgevoer."
 
-#: ../dtop/anki/importing/anki2.py:338
 #: ../dtop/anki/importing/supermemo_xml.py:181
 #, python-format
 msgid "%d card imported."
@@ -770,7 +769,7 @@ msgid "Add: %s"
 msgstr "Voeg by: %s"
 
 #: ../dtop/anki/stats.py:26 ../dtop/anki/stats.py:278
-#: ../dtop/aqt/addcards.py:190
+#: ../dtop/anki/importing/anki2.py:162 ../dtop/aqt/addcards.py:190
 msgid "Added"
 msgstr "Bygevoeg"
 
@@ -2323,6 +2322,10 @@ msgstr "Ure"
 msgid "Hours with less than 30 reviews are not shown."
 msgstr "Ure met minder as 30 hersiennings word nie aangetoon nie."
 
+#: ../dtop/anki/importing/anki2.py:165
+msgid "Identical"
+msgstr ""
+
 #: ../dtop/aqt/about.py:124
 msgid ""
 "If you have contributed and are not on this list, please get in touch."
@@ -2861,6 +2864,16 @@ msgstr ""
 "Let wel: Sommige van die geskiedenis ontbreek. Vir meer inligting, kan u die "
 "leser dokumentasie sien."
 
+#: ../dtop/anki/importing/anki2.py:145
+#, python-format
+msgid "Notes added from file: %d"
+msgstr ""
+
+#: ../dtop/anki/importing/anki2.py:133
+#, python-format
+msgid "Notes found in file: %d"
+msgstr ""
+
 #: ../dtop/anki/exporting.py:72
 msgid "Notes in Plain Text"
 msgstr "Notas in Gewone Teks"
@@ -2869,9 +2882,24 @@ msgstr "Notas in Gewone Teks"
 msgid "Notes require at least one field."
 msgstr "Notas vereis ten minste een veld."
 
+#: ../dtop/anki/importing/anki2.py:149
+#, python-format
+msgid "Notes skipped, as they're already in your collection: %d"
+msgstr ""
+
 #: ../dtop/aqt/browser.py:1829
 msgid "Notes tagged."
 msgstr "Kaarte gekategoriseer"
+
+#: ../dtop/anki/importing/anki2.py:137
+#, python-format
+msgid "Notes that could not be imported as note type has changed: %d"
+msgstr ""
+
+#: ../dtop/anki/importing/anki2.py:141
+#, python-format
+msgid "Notes updated, as file had newer version: %d"
+msgstr ""
 
 #: ../dtop/aqt/browser.py:1976
 msgid "Nothing"
@@ -3539,6 +3567,10 @@ msgstr ""
 msgid "Size:"
 msgstr "Grootte:"
 
+#: ../dtop/anki/importing/anki2.py:156
+msgid "Skipped"
+msgstr ""
+
 #: ../dtop/anki/sched.py:1177 ../dtop/anki/schedv2.py:1259
 msgid "Some related or buried cards were delayed until a later session."
 msgstr ""
@@ -3547,10 +3579,6 @@ msgstr ""
 #: ../dtop/aqt/forms/preferences.py:254
 msgid "Some settings will take effect after you restart Anki."
 msgstr "Sommige instellings sal in werking tree nadat jy Anki oorbegin."
-
-#: ../dtop/anki/importing/anki2.py:131
-msgid "Some updates were ignored because note type has changed:"
-msgstr "Sommige bywerkings is geignoreer omdat die nota tipe verander het:"
 
 #: ../dtop/aqt/browser.py:542
 msgid "Sort Field"
@@ -4095,10 +4123,9 @@ msgstr "Dateer bestaande notas op wanneer die eerste veld pas"
 msgid "Update the following add-ons?"
 msgstr ""
 
-#: ../dtop/anki/importing/anki2.py:128
-#, python-format
-msgid "Updated %(a)d of %(b)d existing notes."
-msgstr "%(a)d van %(b)d bestaande notas opdateer."
+#: ../dtop/anki/importing/anki2.py:159
+msgid "Updated"
+msgstr ""
 
 #: ../dtop/aqt/sync.py:264 ../dtop/aqt/sync.py:269
 msgid "Upload to AnkiWeb"

@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: anki\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2018-11-13 11:34+1000\n"
+"POT-Creation-Date: 2018-11-14 16:59+1000\n"
 "PO-Revision-Date: 2018-10-27 11:04+0000\n"
 "Last-Translator: Széll Viktor <Unknown>\n"
 "Language-Team: Hungarian <hu@li.org>\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Launchpad-Export-Date: 2018-11-14 04:37+0000\n"
+"X-Launchpad-Export-Date: 2018-11-15 05:29+0000\n"
 "X-Generator: Launchpad (build 18816)\n"
 "Language: hu\n"
 
@@ -111,7 +111,6 @@ msgid_plural "%d cards exported."
 msgstr[0] "%d kártya exportálva."
 msgstr[1] "%d kártya exportálva."
 
-#: ../dtop/anki/importing/anki2.py:338
 #: ../dtop/anki/importing/supermemo_xml.py:181
 #, python-format
 msgid "%d card imported."
@@ -764,7 +763,7 @@ msgid "Add: %s"
 msgstr "Hozzáadás: %s"
 
 #: ../dtop/anki/stats.py:26 ../dtop/anki/stats.py:278
-#: ../dtop/aqt/addcards.py:190
+#: ../dtop/anki/importing/anki2.py:162 ../dtop/aqt/addcards.py:190
 msgid "Added"
 msgstr "Hozzáadva"
 
@@ -2319,6 +2318,10 @@ msgstr ""
 "Azok az órák, amikor 30-nál kevesebb ismétlés történt, nem szerepelnek az "
 "ábrán."
 
+#: ../dtop/anki/importing/anki2.py:165
+msgid "Identical"
+msgstr ""
+
 #: ../dtop/aqt/about.py:124
 msgid ""
 "If you have contributed and are not on this list, please get in touch."
@@ -2860,6 +2863,16 @@ msgstr ""
 "Megjegyzés: az előzmények egy része hiányzik. További tájékoztatást a "
 "böngésző leírásában találhatsz."
 
+#: ../dtop/anki/importing/anki2.py:145
+#, python-format
+msgid "Notes added from file: %d"
+msgstr ""
+
+#: ../dtop/anki/importing/anki2.py:133
+#, python-format
+msgid "Notes found in file: %d"
+msgstr ""
+
 #: ../dtop/anki/exporting.py:72
 msgid "Notes in Plain Text"
 msgstr "Jegyzetek formázatlan szövegként"
@@ -2868,9 +2881,24 @@ msgstr "Jegyzetek formázatlan szövegként"
 msgid "Notes require at least one field."
 msgstr "Egy jegyzeten legalább egy mezőnek lennie kell."
 
+#: ../dtop/anki/importing/anki2.py:149
+#, python-format
+msgid "Notes skipped, as they're already in your collection: %d"
+msgstr ""
+
 #: ../dtop/aqt/browser.py:1829
 msgid "Notes tagged."
 msgstr "Jegyzetek felcímkézve."
+
+#: ../dtop/anki/importing/anki2.py:137
+#, python-format
+msgid "Notes that could not be imported as note type has changed: %d"
+msgstr ""
+
+#: ../dtop/anki/importing/anki2.py:141
+#, python-format
+msgid "Notes updated, as file had newer version: %d"
+msgstr ""
 
 #: ../dtop/aqt/browser.py:1976
 msgid "Nothing"
@@ -3543,6 +3571,10 @@ msgstr ""
 msgid "Size:"
 msgstr "Méret:"
 
+#: ../dtop/anki/importing/anki2.py:156
+msgid "Skipped"
+msgstr ""
+
 #: ../dtop/anki/sched.py:1177 ../dtop/anki/schedv2.py:1259
 msgid "Some related or buried cards were delayed until a later session."
 msgstr "Egyes kapcsolódó vagy félretett kártyákat későbbre halasztottunk."
@@ -3550,12 +3582,6 @@ msgstr "Egyes kapcsolódó vagy félretett kártyákat későbbre halasztottunk.
 #: ../dtop/aqt/forms/preferences.py:254
 msgid "Some settings will take effect after you restart Anki."
 msgstr "Egyes beállítások csak az Anki újraindítása után lépnek életbe."
-
-#: ../dtop/anki/importing/anki2.py:131
-msgid "Some updates were ignored because note type has changed:"
-msgstr ""
-"Egyes frissítéseket a program figyelmen kívül hagyott, mert a jegyzettípus "
-"megváltozott:"
 
 #: ../dtop/aqt/browser.py:542
 msgid "Sort Field"
@@ -4104,10 +4130,9 @@ msgstr "Meglévő jegyzet frissítése, ha első mezője egyezik"
 msgid "Update the following add-ons?"
 msgstr "Frissíti a következő bővítményeket?"
 
-#: ../dtop/anki/importing/anki2.py:128
-#, python-format
-msgid "Updated %(a)d of %(b)d existing notes."
-msgstr "%(b)d meglévő jegyzet közül %(a)d frissítve"
+#: ../dtop/anki/importing/anki2.py:159
+msgid "Updated"
+msgstr ""
 
 #: ../dtop/aqt/sync.py:264 ../dtop/aqt/sync.py:269
 msgid "Upload to AnkiWeb"

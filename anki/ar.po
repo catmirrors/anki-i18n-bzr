@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: anki\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2018-11-13 11:34+1000\n"
+"POT-Creation-Date: 2018-11-14 16:59+1000\n"
 "PO-Revision-Date: 2018-07-26 16:23+0000\n"
 "Last-Translator: PassBir <Unknown>\n"
 "Language-Team: Arabic <ar@li.org>\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n % 100 >= "
 "3 && n % 100 <= 10 ? 3 : n % 100 >= 11 && n % 100 <= 99 ? 4 : 5;\n"
-"X-Launchpad-Export-Date: 2018-11-14 04:36+0000\n"
+"X-Launchpad-Export-Date: 2018-11-15 05:29+0000\n"
 "X-Generator: Launchpad (build 18816)\n"
 "Language: ar\n"
 
@@ -132,7 +132,6 @@ msgstr[3] "%d بطاقات مصدرة."
 msgstr[4] "%d بطاقات مصدرة."
 msgstr[5] "%d بطاقات مصدرة."
 
-#: ../dtop/anki/importing/anki2.py:338
 #: ../dtop/anki/importing/supermemo_xml.py:181
 #, python-format
 msgid "%d card imported."
@@ -891,7 +890,7 @@ msgid "Add: %s"
 msgstr "اضافة: %s"
 
 #: ../dtop/anki/stats.py:26 ../dtop/anki/stats.py:278
-#: ../dtop/aqt/addcards.py:190
+#: ../dtop/anki/importing/anki2.py:162 ../dtop/aqt/addcards.py:190
 msgid "Added"
 msgstr "اُضيفت"
 
@@ -2418,6 +2417,10 @@ msgstr ""
 msgid "Hours with less than 30 reviews are not shown."
 msgstr ""
 
+#: ../dtop/anki/importing/anki2.py:165
+msgid "Identical"
+msgstr ""
+
 #: ../dtop/aqt/about.py:124
 msgid ""
 "If you have contributed and are not on this list, please get in touch."
@@ -2934,6 +2937,16 @@ msgid ""
 "browser documentation."
 msgstr ""
 
+#: ../dtop/anki/importing/anki2.py:145
+#, python-format
+msgid "Notes added from file: %d"
+msgstr ""
+
+#: ../dtop/anki/importing/anki2.py:133
+#, python-format
+msgid "Notes found in file: %d"
+msgstr ""
+
 #: ../dtop/anki/exporting.py:72
 msgid "Notes in Plain Text"
 msgstr ""
@@ -2942,9 +2955,24 @@ msgstr ""
 msgid "Notes require at least one field."
 msgstr ""
 
+#: ../dtop/anki/importing/anki2.py:149
+#, python-format
+msgid "Notes skipped, as they're already in your collection: %d"
+msgstr ""
+
 #: ../dtop/aqt/browser.py:1829
 msgid "Notes tagged."
 msgstr "(tags) ملحوظات بِسِمات"
+
+#: ../dtop/anki/importing/anki2.py:137
+#, python-format
+msgid "Notes that could not be imported as note type has changed: %d"
+msgstr ""
+
+#: ../dtop/anki/importing/anki2.py:141
+#, python-format
+msgid "Notes updated, as file had newer version: %d"
+msgstr ""
 
 #: ../dtop/aqt/browser.py:1976
 msgid "Nothing"
@@ -3597,6 +3625,10 @@ msgstr ""
 msgid "Size:"
 msgstr ""
 
+#: ../dtop/anki/importing/anki2.py:156
+msgid "Skipped"
+msgstr ""
+
 #: ../dtop/anki/sched.py:1177 ../dtop/anki/schedv2.py:1259
 msgid "Some related or buried cards were delayed until a later session."
 msgstr ""
@@ -3604,10 +3636,6 @@ msgstr ""
 #: ../dtop/aqt/forms/preferences.py:254
 msgid "Some settings will take effect after you restart Anki."
 msgstr "بعض الإعدادات سوف تفعل بعد إعادة تشغيل آنكي."
-
-#: ../dtop/anki/importing/anki2.py:131
-msgid "Some updates were ignored because note type has changed:"
-msgstr ""
 
 #: ../dtop/aqt/browser.py:542
 msgid "Sort Field"
@@ -4111,9 +4139,8 @@ msgstr ""
 msgid "Update the following add-ons?"
 msgstr ""
 
-#: ../dtop/anki/importing/anki2.py:128
-#, python-format
-msgid "Updated %(a)d of %(b)d existing notes."
+#: ../dtop/anki/importing/anki2.py:159
+msgid "Updated"
 msgstr ""
 
 #: ../dtop/aqt/sync.py:264 ../dtop/aqt/sync.py:269

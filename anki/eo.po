@@ -7,16 +7,16 @@ msgid ""
 msgstr ""
 "Project-Id-Version: anki\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2018-11-13 11:34+1000\n"
-"PO-Revision-Date: 2018-10-28 14:16+0000\n"
+"POT-Creation-Date: 2018-11-14 16:59+1000\n"
+"PO-Revision-Date: 2018-11-17 17:32+0000\n"
 "Last-Translator: Dennis V <Unknown>\n"
 "Language-Team: Esperanto <eo@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Launchpad-Export-Date: 2018-11-14 04:36+0000\n"
-"X-Generator: Launchpad (build 18816)\n"
+"X-Launchpad-Export-Date: 2018-11-18 04:34+0000\n"
+"X-Generator: Launchpad (build 18824)\n"
 "Language: eo\n"
 
 #: ../dtop/aqt/clayout.py:200
@@ -111,7 +111,6 @@ msgid_plural "%d cards exported."
 msgstr[0] "%d karto estas elportita."
 msgstr[1] "%d kartoj estas elportitaj."
 
-#: ../dtop/anki/importing/anki2.py:338
 #: ../dtop/anki/importing/supermemo_xml.py:181
 #, python-format
 msgid "%d card imported."
@@ -788,7 +787,7 @@ msgid "Add: %s"
 msgstr "Aldoni: %s"
 
 #: ../dtop/anki/stats.py:26 ../dtop/anki/stats.py:278
-#: ../dtop/aqt/addcards.py:190
+#: ../dtop/anki/importing/anki2.py:162 ../dtop/aqt/addcards.py:190
 msgid "Added"
 msgstr "Aldonita"
 
@@ -927,6 +926,8 @@ msgid ""
 "Anki could not read your profile data. Window sizes and your sync login "
 "details have been forgotten."
 msgstr ""
+"Anki ne povis legi vian profilan datumojn. Fenestro-grandoj kaj viaj detaloj "
+"de la sinkonigo-ensaluto estis forgesitaj."
 
 #: ../dtop/aqt/profiles.py:232
 msgid ""
@@ -1664,7 +1665,7 @@ msgstr "Ctrl+W"
 
 #: ../dtop/aqt/forms/browser.py:272 ../dtop/aqt/forms/main.py:129
 msgid "Ctrl+Z"
-msgstr ""
+msgstr "Ctrl+Z"
 
 #: ../dtop/anki/stats.py:223
 msgid "Cumulative"
@@ -2353,6 +2354,10 @@ msgstr "Horoj"
 msgid "Hours with less than 30 reviews are not shown."
 msgstr "Horoj kun malpli ol 30 ripetoj ne videblas."
 
+#: ../dtop/anki/importing/anki2.py:165
+msgid "Identical"
+msgstr "Identa"
+
 #: ../dtop/aqt/about.py:124
 msgid ""
 "If you have contributed and are not on this list, please get in touch."
@@ -2891,6 +2896,16 @@ msgstr ""
 "Noto: iom da historio mankas. Por pli da informoj, bonvolu vidi la foliumilo-"
 "dokumenton."
 
+#: ../dtop/anki/importing/anki2.py:145
+#, python-format
+msgid "Notes added from file: %d"
+msgstr "Notoj estas aldonitaj de la dosiero: %d"
+
+#: ../dtop/anki/importing/anki2.py:133
+#, python-format
+msgid "Notes found in file: %d"
+msgstr "Notoj estas trovitaj en la dosiero: %d"
+
 #: ../dtop/anki/exporting.py:72
 msgid "Notes in Plain Text"
 msgstr "Notoj en plata teksto"
@@ -2899,9 +2914,24 @@ msgstr "Notoj en plata teksto"
 msgid "Notes require at least one field."
 msgstr "Notoj bezonas almenaŭ unu kampon."
 
+#: ../dtop/anki/importing/anki2.py:149
+#, python-format
+msgid "Notes skipped, as they're already in your collection: %d"
+msgstr "Notoj estas preterpasitaj, ĉar ili jam troviĝas en via kolekto: %d"
+
 #: ../dtop/aqt/browser.py:1829
 msgid "Notes tagged."
 msgstr "Etikedoj estas aldonitaj"
+
+#: ../dtop/anki/importing/anki2.py:137
+#, python-format
+msgid "Notes that could not be imported as note type has changed: %d"
+msgstr "Notoj, kiuj ne estas enportebla, ĉar la nototipo ŝanĝiĝis: %d"
+
+#: ../dtop/anki/importing/anki2.py:141
+#, python-format
+msgid "Notes updated, as file had newer version: %d"
+msgstr ""
 
 #: ../dtop/aqt/browser.py:1976
 msgid "Nothing"
@@ -2981,7 +3011,7 @@ msgstr "Opcioj..."
 #: ../dtop/aqt/browser.py:1000 ../dtop/aqt/reviewer.py:590
 #: ../dtop/aqt/forms/browser.py:320
 msgid "Orange Flag"
-msgstr ""
+msgstr "Oranĝkolora flago"
 
 #: ../dtop/aqt/forms/dconf.py:350
 msgid "Order"
@@ -3159,7 +3189,7 @@ msgstr "Laborado..."
 
 #: ../dtop/aqt/profiles.py:166
 msgid "Profile Corrupt"
-msgstr ""
+msgstr "La profilo estas difektohava."
 
 #: ../dtop/aqt/forms/profiles.py:68
 msgid "Profiles"
@@ -3573,6 +3603,10 @@ msgstr "Flankostrio"
 msgid "Size:"
 msgstr "Grando:"
 
+#: ../dtop/anki/importing/anki2.py:156
+msgid "Skipped"
+msgstr "Preterpasita"
+
 #: ../dtop/anki/sched.py:1177 ../dtop/anki/schedv2.py:1259
 msgid "Some related or buried cards were delayed until a later session."
 msgstr ""
@@ -3582,10 +3616,6 @@ msgstr ""
 #: ../dtop/aqt/forms/preferences.py:254
 msgid "Some settings will take effect after you restart Anki."
 msgstr "Kelkaj agordoj efektivos nur post relanĉo de Anki."
-
-#: ../dtop/anki/importing/anki2.py:131
-msgid "Some updates were ignored because note type has changed:"
-msgstr "Kelkaj ĝisdatigoj estis ignoritaj, ĉar la nototipo ŝanĝiĝis."
 
 #: ../dtop/aqt/browser.py:542
 msgid "Sort Field"
@@ -4137,10 +4167,9 @@ msgstr "Ĝisdatigi ekzistantan noton, kiam la unua kampo kongruas kun"
 msgid "Update the following add-ons?"
 msgstr "Ĉu vi volas ĝisdatigi la jenajn aldonaĵojn?"
 
-#: ../dtop/anki/importing/anki2.py:128
-#, python-format
-msgid "Updated %(a)d of %(b)d existing notes."
-msgstr "Ĝisdatigis %(a)d el %(b)d jam ekzistantajn notojn."
+#: ../dtop/anki/importing/anki2.py:159
+msgid "Updated"
+msgstr "Ĝisdatigita"
 
 #: ../dtop/aqt/sync.py:264 ../dtop/aqt/sync.py:269
 msgid "Upload to AnkiWeb"

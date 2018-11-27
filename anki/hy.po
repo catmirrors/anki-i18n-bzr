@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: anki\n"
 "Report-Msgid-Bugs-To: FULL NAME <EMAIL@ADDRESS>\n"
-"POT-Creation-Date: 2018-11-13 11:34+1000\n"
+"POT-Creation-Date: 2018-11-14 16:59+1000\n"
 "PO-Revision-Date: 2018-10-18 20:03+0000\n"
 "Last-Translator: Arman High <Unknown>\n"
 "Language-Team: Armenian <mrarmanhigh@gmail.com>\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Launchpad-Export-Date: 2018-11-14 04:36+0000\n"
+"X-Launchpad-Export-Date: 2018-11-15 05:29+0000\n"
 "X-Generator: Launchpad (build 18816)\n"
 "Language: hy\n"
 
@@ -106,7 +106,6 @@ msgid "%d card exported."
 msgid_plural "%d cards exported."
 msgstr[0] "%d քարտ արտահանվեց:"
 
-#: ../dtop/anki/importing/anki2.py:338
 #: ../dtop/anki/importing/supermemo_xml.py:181
 #, python-format
 msgid "%d card imported."
@@ -764,7 +763,7 @@ msgid "Add: %s"
 msgstr "Ավելացնել՝ %s"
 
 #: ../dtop/anki/stats.py:26 ../dtop/anki/stats.py:278
-#: ../dtop/aqt/addcards.py:190
+#: ../dtop/anki/importing/anki2.py:162 ../dtop/aqt/addcards.py:190
 msgid "Added"
 msgstr "Ավելացվել է"
 
@@ -2316,6 +2315,10 @@ msgstr "Ժամ"
 msgid "Hours with less than 30 reviews are not shown."
 msgstr "30 կրկնություններից պակաս լինելիս, ժամացույցը չի ցուցադրվում"
 
+#: ../dtop/anki/importing/anki2.py:165
+msgid "Identical"
+msgstr ""
+
 #: ../dtop/aqt/about.py:124
 msgid ""
 "If you have contributed and are not on this list, please get in touch."
@@ -2852,6 +2855,16 @@ msgstr ""
 "Նկատառում՝ Պատմության որոշ մասը բացակայում է: Լրացուցիչ տեղեկությունների "
 "համար կարդացեք զննիչի թղթաբանությունը:"
 
+#: ../dtop/anki/importing/anki2.py:145
+#, python-format
+msgid "Notes added from file: %d"
+msgstr ""
+
+#: ../dtop/anki/importing/anki2.py:133
+#, python-format
+msgid "Notes found in file: %d"
+msgstr ""
+
 #: ../dtop/anki/exporting.py:72
 msgid "Notes in Plain Text"
 msgstr "Գրառումները պարզ գրվածքի տեսքով"
@@ -2860,9 +2873,24 @@ msgstr "Գրառումները պարզ գրվածքի տեսքով"
 msgid "Notes require at least one field."
 msgstr "Գրառումները պահանջում են առնվազն մեկ դաշտ:"
 
+#: ../dtop/anki/importing/anki2.py:149
+#, python-format
+msgid "Notes skipped, as they're already in your collection: %d"
+msgstr ""
+
 #: ../dtop/aqt/browser.py:1829
 msgid "Notes tagged."
 msgstr "Գրառումները պիտակավորվեցին:"
+
+#: ../dtop/anki/importing/anki2.py:137
+#, python-format
+msgid "Notes that could not be imported as note type has changed: %d"
+msgstr ""
+
+#: ../dtop/anki/importing/anki2.py:141
+#, python-format
+msgid "Notes updated, as file had newer version: %d"
+msgstr ""
 
 #: ../dtop/aqt/browser.py:1976
 msgid "Nothing"
@@ -3530,6 +3558,10 @@ msgstr "Կողագոտի"
 msgid "Size:"
 msgstr "Չափ՝"
 
+#: ../dtop/anki/importing/anki2.py:156
+msgid "Skipped"
+msgstr ""
+
 #: ../dtop/anki/sched.py:1177 ../dtop/anki/schedv2.py:1259
 msgid "Some related or buried cards were delayed until a later session."
 msgstr ""
@@ -3539,10 +3571,6 @@ msgstr ""
 #: ../dtop/aqt/forms/preferences.py:254
 msgid "Some settings will take effect after you restart Anki."
 msgstr "Որոշ կարգավորումներ ուժի մեջ կմտնեն Anki-ն վերագործարկելուց հետո:"
-
-#: ../dtop/anki/importing/anki2.py:131
-msgid "Some updates were ignored because note type has changed:"
-msgstr "Որոշ թարմացումներ անտեսվել են, որովհետև գրառման տեսակը փոխվել է՝"
 
 #: ../dtop/aqt/browser.py:542
 msgid "Sort Field"
@@ -4090,10 +4118,9 @@ msgstr "Թարմացնել առկա գրառումները առաջին դաշտ
 msgid "Update the following add-ons?"
 msgstr "Արդիացնե՞լ հետևյալ հավելումները:"
 
-#: ../dtop/anki/importing/anki2.py:128
-#, python-format
-msgid "Updated %(a)d of %(b)d existing notes."
-msgstr "Թարմացվեցին առկա գրառումներից %(a)d из %(b)d:"
+#: ../dtop/anki/importing/anki2.py:159
+msgid "Updated"
+msgstr ""
 
 #: ../dtop/aqt/sync.py:264 ../dtop/aqt/sync.py:269
 msgid "Upload to AnkiWeb"

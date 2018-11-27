@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: anki\n"
 "Report-Msgid-Bugs-To: FULL NAME <EMAIL@ADDRESS>\n"
-"POT-Creation-Date: 2018-11-13 11:34+1000\n"
+"POT-Creation-Date: 2018-11-14 16:59+1000\n"
 "PO-Revision-Date: 2016-06-30 19:01+0000\n"
 "Last-Translator: Damien Elmes <Unknown>\n"
 "Language-Team: Serbian <sr@li.org>\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
 "n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
-"X-Launchpad-Export-Date: 2018-11-14 04:37+0000\n"
+"X-Launchpad-Export-Date: 2018-11-15 05:30+0000\n"
 "X-Generator: Launchpad (build 18816)\n"
 
 #: ../dtop/aqt/clayout.py:200
@@ -116,7 +116,6 @@ msgstr[0] "%d карта извезена."
 msgstr[1] "%d карте извезене."
 msgstr[2] "%d карата извезено."
 
-#: ../dtop/anki/importing/anki2.py:338
 #: ../dtop/anki/importing/supermemo_xml.py:181
 #, python-format
 msgid "%d card imported."
@@ -792,7 +791,7 @@ msgid "Add: %s"
 msgstr "Додај: %s"
 
 #: ../dtop/anki/stats.py:26 ../dtop/anki/stats.py:278
-#: ../dtop/aqt/addcards.py:190
+#: ../dtop/anki/importing/anki2.py:162 ../dtop/aqt/addcards.py:190
 msgid "Added"
 msgstr "Додато"
 
@@ -2342,6 +2341,10 @@ msgstr "Часова"
 msgid "Hours with less than 30 reviews are not shown."
 msgstr "Нису приказани часови са мање од 30 понављања."
 
+#: ../dtop/anki/importing/anki2.py:165
+msgid "Identical"
+msgstr ""
+
 #: ../dtop/aqt/about.py:124
 msgid ""
 "If you have contributed and are not on this list, please get in touch."
@@ -2884,6 +2887,16 @@ msgstr ""
 "Напомена: Недостаје део историје. За више информација погледајте "
 "документацију прегледача."
 
+#: ../dtop/anki/importing/anki2.py:145
+#, python-format
+msgid "Notes added from file: %d"
+msgstr ""
+
+#: ../dtop/anki/importing/anki2.py:133
+#, python-format
+msgid "Notes found in file: %d"
+msgstr ""
+
 #: ../dtop/anki/exporting.py:72
 msgid "Notes in Plain Text"
 msgstr "Белешке у прост текст"
@@ -2892,9 +2905,24 @@ msgstr "Белешке у прост текст"
 msgid "Notes require at least one field."
 msgstr "За белешку је потребно бар једно поље."
 
+#: ../dtop/anki/importing/anki2.py:149
+#, python-format
+msgid "Notes skipped, as they're already in your collection: %d"
+msgstr ""
+
 #: ../dtop/aqt/browser.py:1829
 msgid "Notes tagged."
 msgstr "Белешке су означене."
+
+#: ../dtop/anki/importing/anki2.py:137
+#, python-format
+msgid "Notes that could not be imported as note type has changed: %d"
+msgstr ""
+
+#: ../dtop/anki/importing/anki2.py:141
+#, python-format
+msgid "Notes updated, as file had newer version: %d"
+msgstr ""
 
 #: ../dtop/aqt/browser.py:1976
 msgid "Nothing"
@@ -3565,6 +3593,10 @@ msgstr ""
 msgid "Size:"
 msgstr "Величина:"
 
+#: ../dtop/anki/importing/anki2.py:156
+msgid "Skipped"
+msgstr ""
+
 #: ../dtop/anki/sched.py:1177 ../dtop/anki/schedv2.py:1259
 msgid "Some related or buried cards were delayed until a later session."
 msgstr "Неке повезане или сачуване карте ће бити обрисане после ове сесије."
@@ -3572,10 +3604,6 @@ msgstr "Неке повезане или сачуване карте ће бит
 #: ../dtop/aqt/forms/preferences.py:254
 msgid "Some settings will take effect after you restart Anki."
 msgstr "Нека подешавања ће почети деловати тек када поново покренете Anki."
-
-#: ../dtop/anki/importing/anki2.py:131
-msgid "Some updates were ignored because note type has changed:"
-msgstr "Неке исправке су игнорисане јер се променио тип белешке:"
 
 #: ../dtop/aqt/browser.py:542
 msgid "Sort Field"
@@ -4111,10 +4139,9 @@ msgstr "Ажурирај постојеће белешке када се прв�
 msgid "Update the following add-ons?"
 msgstr ""
 
-#: ../dtop/anki/importing/anki2.py:128
-#, python-format
-msgid "Updated %(a)d of %(b)d existing notes."
-msgstr "Ажурирано %(a)d од %(b)d постојећих бележака."
+#: ../dtop/anki/importing/anki2.py:159
+msgid "Updated"
+msgstr ""
 
 #: ../dtop/aqt/sync.py:264 ../dtop/aqt/sync.py:269
 msgid "Upload to AnkiWeb"
