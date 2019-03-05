@@ -9,7 +9,7 @@ then
     exit
 fi
 
-echo "Updating *.po..."
+echo "Compiling *.po..."
 for file in anki/*.po
 do
     outdir=$(echo $file | \
