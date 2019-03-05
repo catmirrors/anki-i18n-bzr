@@ -1,5 +1,5 @@
 all:
-	bzr merge
+	bzr merge --pull
 	./update-pot.sh
 	./update-mos.sh
 	bzr commit -m update
