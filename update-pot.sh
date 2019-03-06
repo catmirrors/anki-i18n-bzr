@@ -18,5 +18,5 @@ for i in ../dtop/aqt/{*.py,forms/*.py}; do
     echo $i >> $all
 done
 
-xgettext -s --no-wrap --files-from=$all --output=anki/anki.pot
+xgettext -cT: -s --no-wrap --files-from=$all --output=anki/anki.pot
 rm $all
